@@ -1,0 +1,1921 @@
+{
+ "course": {
+  "slug": "cpp-debutant",
+  "title": "C++ pour débutants",
+  "subtitle": "Programmation objet et performances.",
+  "description": "C++ est un langage compilé qui associe la performance du C à des outils de haut niveau : classes, bibliothèque standard, gestion automatique des ressources. Cette formation présente le C++ moderne (C++20) : entrées-sorties, fonctions et références, classes et RAII, pointeurs intelligents, conteneurs, algorithmes et lambdas, puis héritage et polymorphisme. Chaque leçon propose des programmes complets compilés et exécutés, des exercices corrigés, et chaque module se termine par un quiz noté sur 20.",
+  "level": "intermediaire",
+  "duration_minutes": 900,
+  "objectives": [
+   "Écrire des classes en C++",
+   "Utiliser la bibliothèque standard",
+   "Gérer les ressources avec RAII"
+  ],
+  "prerequisites": [
+   "Notions de C conseillées"
+  ],
+  "is_premium": false,
+  "position": 15,
+  "status": "published",
+  "id": "b689b4f3-f108-5edf-b784-2d817111566a",
+  "category_slug": "programmation",
+  "topic": "C++",
+  "cover_label": "C++"
+ },
+ "modules": [
+  {
+   "id": "27293aea-7d49-5109-9e21-6f190bb46b1e",
+   "position": 1,
+   "title": "Bases et entrées-sorties",
+   "description": "Compiler un programme, utiliser variables, types et constantes, lire et afficher des données, écrire conditions et boucles.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "c1788ca4-a404-5a24-84ca-2ec721075101",
+     "slug": "decouvrir-cpp",
+     "title": "Découvrir C++",
+     "summary": "Compilation, premier programme, std::cout et premiers repères depuis le C.",
+     "content_md": "## Qu'est-ce que C++ ?\n\nC++ est un langage de programmation **compilé**, conçu par Bjarne Stroustrup à partir du début des années 1980 comme une extension du langage C. Il reprend la syntaxe et l'efficacité du C, et y ajoute des outils pour organiser de gros programmes : **classes**, **surcharge de fonctions**, **modèles** (*templates*) et une riche **bibliothèque standard**.\n\nOn le retrouve partout où la performance compte : moteurs de jeux vidéo, navigateurs web, logiciels de création, systèmes embarqués, calcul scientifique, bases de données.\n\nLe langage est normalisé par l'ISO et évolue par versions : C++98, puis **C++11**, qui a profondément modernisé le langage, puis C++14, C++17, C++20 et C++23. Cette formation utilise **C++20** et enseigne le style « moderne » : pas de gestion manuelle de la mémoire quand on peut l'éviter, et un usage systématique de la bibliothèque standard.\n\n> Si vous connaissez le C, vous serez en terrain connu pour les conditions, les boucles et les types de base. Mais attention : du « C compilé avec un compilateur C++ » n'est pas du bon C++. Nous verrons au fil des leçons comment remplacer `printf`, `malloc` ou les tableaux bruts par des outils plus sûrs.\n\n## Compiler, puis exécuter\n\nUn programme C++ est un fichier texte (extension `.cpp`). Le **compilateur** le traduit en un **exécutable**, un fichier directement compris par le processeur. Avec le compilateur libre **g++** (projet GCC) :\n\n```bash\ng++ -std=c++20 -Wall -Wextra -o bonjour bonjour.cpp\n./bonjour\n```\n\n| Option | Rôle |\n|---|---|\n| `-std=c++20` | utiliser la norme C++20 |\n| `-Wall -Wextra` | activer de nombreux **avertissements** (*warnings*) |\n| `-o bonjour` | nommer l'exécutable produit |\n\nSous Windows, vous pouvez utiliser Visual Studio (compilateur MSVC) ou une distribution de g++ comme MinGW ; sous macOS, `clang++` s'utilise avec les mêmes options. Des sites comme Compiler Explorer permettent aussi d'essayer du code dans le navigateur.\n\n## Votre premier programme\n\n```cpp\n#include <iostream>\n\nint main() {\n    std::cout << \"Bonjour, SMK Academy !\\n\";\n    return 0;\n}\n```\n\n```text\nBonjour, SMK Academy !\n```\n\nDécortiquons-le ligne par ligne :\n\n- `#include <iostream>` inclut la partie de la bibliothèque standard consacrée aux **flux d'entrée-sortie** (*input/output stream*) ;\n- `int main()` est la **fonction principale** : l'exécution commence toujours ici ;\n- `std::cout` est la **sortie standard** (la console). L'opérateur `<<` y « envoie » une valeur ;\n- `\"\\n\"` est un retour à la ligne ;\n- `return 0;` indique au système que le programme s'est bien terminé. Dans `main`, et seulement là, cette ligne est facultative : sans `return`, `main` renvoie 0.\n\n## L'espace de noms `std`\n\nTous les éléments de la bibliothèque standard sont rangés dans l'**espace de noms** (*namespace*) `std`. Le préfixe `std::` évite les conflits de noms entre votre code et la bibliothèque.\n\nVous verrez souvent `using namespace std;` dans des exemples en ligne, pour ne plus écrire `std::`. Nous ne le ferons pas : dans un vrai projet, cette ligne importe des centaines de noms et peut provoquer des conflits difficiles à comprendre. Écrire `std::cout` est un peu plus long, mais toujours clair.\n\n## Enchaîner les affichages\n\nL'opérateur `<<` s'enchaîne, et accepte du texte comme des nombres ou des calculs :\n\n```cpp\n#include <iostream>\n\nint main() {\n    std::cout << \"2 + 3 = \" << 2 + 3 << '\\n';\n    std::cout << \"Prix : \" << 19.9 << \" euros\" << '\\n';\n    std::cout << \"Ligne 1\" << std::endl;\n    std::cout << \"Ligne 2\" << std::endl;\n}\n```\n\n```text\n2 + 3 = 5\nPrix : 19.9 euros\nLigne 1\nLigne 2\n```\n\n- `'\\n'` (entre apostrophes : un seul **caractère**) et `\"\\n\"` (entre guillemets : une **chaîne**) produisent le même retour à la ligne ;\n- `std::endl` va à la ligne **et vide le tampon** de sortie (il force l'écriture immédiate). C'est inutile la plupart du temps et plus lent dans une boucle : préférez `'\\n'`.\n\n## Commentaires et mise en forme\n\n```cpp\n#include <iostream>\n\n// Commentaire sur une ligne\n/* Commentaire\n   sur plusieurs lignes */\nint main() {\n    std::cout << 6 * 7 << '\\n'; // affiche 42\n}\n```\n\n```text\n42\n```\n\nLes espaces et les retours à la ligne n'ont pas de sens pour le compilateur : l'**indentation** sert uniquement à la lecture humaine. Indentez chaque bloc `{ }` de façon cohérente (4 espaces ici).\n\n## Erreurs de compilation et avertissements\n\nLe compilateur vérifie votre code **avant** toute exécution. Un oubli de point-virgule, par exemple `std::cout << \"Bonjour\"` sans `;`, produit une **erreur de compilation** : aucun exécutable n'est créé. Le message ressemble à ceci (la forme exacte dépend du compilateur) :\n\n```text\nbonjour.cpp:4:30: error: expected ';' before 'return'\n```\n\nIl indique le **fichier**, la **ligne**, la **colonne** et la nature du problème.\n\n> Conseils : corrigez toujours **la première erreur** affichée, puis recompilez — une seule faute peut en provoquer des dizaines d'autres en cascade. Et traitez les **avertissements** comme des erreurs : ils signalent presque toujours un vrai défaut.\n\n## Du C au C++ : premiers repères\n\n| En C | En C++ moderne |\n|---|---|\n| `printf(\"%d\\n\", n);` | `std::cout << n << '\\n';` |\n| `char nom[50];` | `std::string nom;` (module 2) |\n| tableau + `malloc` / `free` | `std::vector` (module 2) |\n| `NULL` | `nullptr` |\n| `struct` sans fonctions | classes avec méthodes (module 3) |\n\n## À retenir\n\n- C++ est compilé : `g++ -std=c++20 -Wall -Wextra -o prog prog.cpp`, puis `./prog`.\n- Tout programme commence par `int main()`.\n- `std::cout << valeur` affiche ; `'\\n'` va à la ligne (préféré à `std::endl`).\n- La bibliothèque standard est dans l'espace de noms `std` ; évitez `using namespace std;`.\n- Corrigez la première erreur d'abord et ne négligez aucun avertissement.\n\n## Exercices\n\n### Exercice 1 — Carte de visite\n\nÉcrivez un programme qui affiche sur trois lignes : votre prénom, `Formation C++`, puis le résultat de `365 * 24`.\n\n```solution-cpp\n#include <iostream>\n\nint main() {\n    std::cout << \"Amina\\n\";\n    std::cout << \"Formation C++\\n\";\n    std::cout << 365 * 24 << '\\n';\n}\n```\n\n```text\nAmina\nFormation C++\n8760\n```\n\n### Exercice 2 — Trouvez les erreurs\n\nCe programme contient trois erreurs. Lesquelles ?\n\n```text\n#include <iostream>\nint main() {\n    cout << \"Bonjour\" << '\\n'\n    std::cout << \"Au revoir << '\\n';\n}\n```\n\n```solution-text\n1. cout doit être préfixé : std::cout (ou alors il faudrait un using, que nous évitons).\n2. Il manque le point-virgule à la fin de la première instruction d'affichage.\n3. La chaîne \"Au revoir n'est pas fermée : il manque le guillemet final → \"Au revoir\".\n```\n\n### Exercice 3 — Un seul `cout`\n\nAffichez `10 / 4 = 2` puis `10 % 4 = 2` sur deux lignes, avec une **seule** instruction `std::cout` et des calculs faits par le programme.\n\n```solution-cpp\n#include <iostream>\n\nint main() {\n    std::cout << \"10 / 4 = \" << 10 / 4 << '\\n' << \"10 % 4 = \" << 10 % 4 << '\\n';\n}\n```\n\n```text\n10 / 4 = 2\n10 % 4 = 2\n```\n\n`10 / 4` vaut 2 car la division de deux entiers est une division entière : nous y revenons dans la leçon suivante.",
+     "duration_minutes": 35,
+     "position": 1
+    },
+    {
+     "id": "898bab06-bd70-55f7-a907-fdf74904ecb7",
+     "slug": "variables-types",
+     "title": "Variables, types et constantes",
+     "summary": "Types de base, initialisation par accolades, auto, const, constexpr et conversions.",
+     "content_md": "## Déclarer une variable\n\nEn C++, toute variable a un **type** fixé à la déclaration : le compilateur sait ainsi combien de mémoire réserver et quelles opérations sont permises.\n\n```cpp\n#include <iostream>\n#include <string>\n\nint main() {\n    int age = 28;\n    double taille = 1.72;\n    char initiale = 'S';\n    bool inscrit = true;\n    std::string prenom = \"Sofia\";\n\n    std::cout << prenom << \" (\" << initiale << \"), \" << age << \" ans, \" << taille << \" m\\n\";\n    std::cout << \"Inscrite : \" << inscrit << '\\n';\n}\n```\n\n```text\nSofia (S), 28 ans, 1.72 m\nInscrite : 1\n```\n\n| Type | Exemples | Rôle |\n|---|---|---|\n| `int` | `42`, `-7` | entier (généralement 32 bits sur les machines actuelles) |\n| `double` | `3.14`, `1e-3` | nombre à virgule (double précision) |\n| `char` | `'A'`, `'\\n'` | un caractère, entre **apostrophes** |\n| `bool` | `true`, `false` | vrai ou faux |\n| `std::string` | `\"Bonjour\"` | texte, entre **guillemets** (en-tête `<string>`) |\n\nPar défaut, `std::cout` affiche un booléen sous la forme `1` ou `0`. Le manipulateur `std::boolalpha` affiche `true` ou `false` :\n\n```cpp\n#include <iostream>\n\nint main() {\n    bool actif = true;\n    std::cout << actif << '\\n';\n    std::cout << std::boolalpha << actif << '\\n';\n}\n```\n\n```text\n1\ntrue\n```\n\n## Toujours initialiser\n\nUne variable locale de type `int` ou `double` déclarée **sans valeur** (`int total;`) contient une valeur indéterminée : la lire est un **comportement indéfini** (*undefined behavior*), c'est-à-dire que le programme peut faire n'importe quoi. Donnez toujours une valeur initiale.\n\nC++ propose une syntaxe d'initialisation avec des **accolades**, dite initialisation uniforme :\n\n```cpp\n#include <iostream>\n\nint main() {\n    int a = 10;      // style hérité du C\n    int b{20};       // initialisation avec accolades\n    int c{};         // accolades vides : zéro\n    std::cout << a << ' ' << b << ' ' << c << '\\n';\n}\n```\n\n```text\n10 20 0\n```\n\nL'intérêt des accolades : elles interdisent les **conversions avec perte** (*narrowing*). `int n = 3.7;` compile et tronque silencieusement la valeur à 3, alors que `int n{3.7};` est refusé par le compilateur. Les accolades vous protègent donc d'une perte de données involontaire.\n\n## Laisser le compilateur déduire le type : `auto`\n\nAvec `auto`, le type est **déduit** de la valeur d'initialisation :\n\n```cpp\n#include <iostream>\n#include <string>\n\nint main() {\n    auto quantite = 3;          // int\n    auto prix = 12.5;           // double\n    auto lettre = 'x';          // char\n    auto ville = std::string{\"Lyon\"};\n    std::cout << quantite * prix << ' ' << lettre << ' ' << ville << '\\n';\n}\n```\n\n```text\n37.5 x Lyon\n```\n\nLe type reste **fixé** à la compilation : `auto` n'est pas un type « dynamique » comme en Python ou en JavaScript. Utilisez-le quand le type est évident ou très long à écrire (vous le verrez avec les conteneurs).\n\n> Piège : `auto texte = \"Lyon\";` ne donne **pas** un `std::string`, mais un pointeur vers des caractères hérité du C (`const char*`). Écrivez `std::string texte = \"Lyon\";`.\n\n## Constantes : `const` et `constexpr`\n\n```cpp\n#include <iostream>\n\nint main() {\n    constexpr double TVA = 0.20;   // connue dès la compilation\n    const double prixHt = 80.0;    // ne changera plus\n    std::cout << \"TTC : \" << prixHt * (1 + TVA) << '\\n';\n}\n```\n\n```text\nTTC : 96\n```\n\n- `const` : la variable ne peut plus être modifiée après son initialisation ;\n- `constexpr` : en plus, la valeur est **calculée à la compilation**, ce qui permet de l'utiliser là où une constante est exigée (taille d'un `std::array`, par exemple).\n\nToute tentative de modification (`prixHt = 90;`) est une erreur de compilation. Rendez constant tout ce qui n'a pas vocation à changer : le code est plus sûr et plus lisible.\n\nNotez aussi l'affichage `96` et non `96.0` : par défaut, `std::cout` n'affiche pas les zéros inutiles. Nous verrons comment fixer le nombre de décimales dans la leçon suivante.\n\n## Opérateurs arithmétiques et division entière\n\n```cpp\n#include <iostream>\n\nint main() {\n    std::cout << 7 / 2 << '\\n';\n    std::cout << 7 % 2 << '\\n';\n    std::cout << 7.0 / 2 << '\\n';\n\n    int total = 17;\n    int nombre = 4;\n    std::cout << total / nombre << '\\n';\n    std::cout << static_cast<double>(total) / nombre << '\\n';\n}\n```\n\n```text\n3\n1\n3.5\n4\n4.25\n```\n\n- entre deux **entiers**, `/` fait une **division entière** (la partie décimale est perdue) ;\n- `%` donne le reste, et ne s'applique qu'aux entiers ;\n- dès qu'un opérande est un `double`, le calcul se fait en virgule flottante ;\n- `static_cast<double>(x)` **convertit** explicitement une valeur. C'est la forme à privilégier en C++ plutôt que la conversion du C `(double)x`, car elle est visible et vérifiée par le compilateur.\n\nRaccourcis : `n += 5` équivaut à `n = n + 5`, `++n` ajoute 1, `--n` retire 1.\n\n## Limites des types\n\nChaque type numérique a des limites. L'en-tête `<limits>` permet de les connaître :\n\n```cpp\n#include <iostream>\n#include <limits>\n\nint main() {\n    std::cout << std::numeric_limits<int>::max() << '\\n';\n    std::cout << 0.1 + 0.2 << '\\n';\n}\n```\n\n```text\n2147483647\n0.3\n```\n\nLa première valeur est celle d'un `int` de 32 bits, le cas le plus courant. Dépasser cette limite avec un `int` (un **dépassement**, *overflow*) est un comportement indéfini : pour de très grands entiers, utilisez `long long`.\n\nLa seconde ligne affiche `0.3`, mais la valeur stockée n'est pas exactement 0,3 : `std::cout` arrondit à 6 chiffres significatifs par défaut. Comme dans la plupart des langages, les `double` sont des valeurs approchées ; évitez de les comparer avec `==`.\n\n## À retenir\n\n- Chaque variable a un type fixe : `int`, `double`, `char`, `bool`, `std::string`…\n- Toujours initialiser ; les accolades `int n{3};` interdisent les conversions avec perte.\n- `auto` déduit le type à la compilation ; attention, `auto s = \"texte\"` n'est pas un `std::string`.\n- `const` et `constexpr` pour les valeurs qui ne changent pas.\n- `7 / 2` vaut 3 entre entiers ; convertissez avec `static_cast<double>(…)`.\n\n## Exercices\n\n### Exercice 1 — Moyenne exacte\n\nAvec `int somme = 47;` et `int nbNotes = 4;`, affichez la moyenne exacte (`11.75`).\n\n```solution-cpp\n#include <iostream>\n\nint main() {\n    int somme = 47;\n    int nbNotes = 4;\n    std::cout << static_cast<double>(somme) / nbNotes << '\\n';\n}\n```\n\n```text\n11.75\n```\n\n### Exercice 2 — Conversion d'unités\n\nDéclarez une constante `constexpr int SECONDES_PAR_HEURE = 3600;` puis convertissez `int duree = 7384;` secondes en heures, minutes et secondes.\n\n```solution-cpp\n#include <iostream>\n\nint main() {\n    constexpr int SECONDES_PAR_HEURE = 3600;\n    int duree = 7384;\n    int heures = duree / SECONDES_PAR_HEURE;\n    int minutes = (duree % SECONDES_PAR_HEURE) / 60;\n    int secondes = duree % 60;\n    std::cout << heures << \" h \" << minutes << \" min \" << secondes << \" s\\n\";\n}\n```\n\n```text\n2 h 3 min 4 s\n```\n\n### Exercice 3 — Quel type ?\n\nQuel est le type de chaque variable ? `auto a = 5;`, `auto b = 5.0;`, `auto c = '5';`, `auto d = 5 / 2;`\n\n```solution-text\na : int ; b : double ; c : char ; d : int (division entière de deux int, d vaut 2).\n```",
+     "duration_minutes": 40,
+     "position": 2
+    },
+    {
+     "id": "26c5e875-c9e7-557b-afb4-003fefb92ac3",
+     "slug": "entrees-conditions-boucles",
+     "title": "Entrées, conditions et boucles",
+     "summary": "std::cin, getline, if, switch, boucles et mise en forme avec iomanip.",
+     "content_md": "## Lire une saisie : `std::cin`\n\n`std::cin` est l'**entrée standard** (le clavier). L'opérateur `>>` y lit une valeur et la convertit dans le type de la variable :\n\n```cpp\n#include <iostream>\n\nint main() {\n    int age = 0;\n    std::cout << \"Votre âge : \";\n    if (std::cin >> age) {\n        std::cout << \"Dans 10 ans, vous aurez \" << age + 10 << \" ans.\\n\";\n    } else {\n        std::cout << \"Saisie invalide.\\n\";\n    }\n}\n```\n\nExemple d'exécution, si l'utilisateur tape `30` :\n\n```text\nVotre âge : 30\nDans 10 ans, vous aurez 40 ans.\n```\n\n`std::cin >> age` renvoie le flux lui-même, qui vaut « faux » si la lecture a échoué (l'utilisateur a tapé `abc`, par exemple). Tester la lecture est indispensable : une saisie ne doit **jamais** être considérée comme fiable.\n\n> `>>` s'arrête au premier espace : pour lire « Jean Dupont » d'un coup, il faut `std::getline`.\n\n## Lire une ligne entière : `std::getline`\n\n```cpp\n#include <iostream>\n#include <sstream>\n#include <string>\n\nint main() {\n    // Pour un exemple reproductible, on lit dans un texte au lieu du clavier.\n    std::istringstream entree{\"Jean Dupont\\n42\\n\"};\n\n    std::string nom;\n    int points = 0;\n    std::getline(entree, nom);\n    entree >> points;\n    std::cout << nom << \" a \" << points << \" points.\\n\";\n}\n```\n\n```text\nJean Dupont a 42 points.\n```\n\n`std::istringstream` (en-tête `<sstream>`) est un flux qui lit dans une chaîne : il s'utilise **exactement** comme `std::cin`. Nous nous en servons pour que les exemples aient une sortie fixe ; dans vos programmes, remplacez `entree` par `std::cin`.\n\nPiège classique : après `std::cin >> nombre`, le retour à la ligne tapé par l'utilisateur reste dans le flux, et un `std::getline` qui suit lit une ligne **vide**. La solution : `std::getline(std::cin >> std::ws, texte);`, où `std::ws` saute les espaces et retours à la ligne en attente.\n\n## Conditions : `if`, `else if`, `else`\n\nLa syntaxe est celle du C :\n\n```cpp\n#include <iostream>\n\nint main() {\n    int note = 13;\n    if (note >= 16) {\n        std::cout << \"Très bien\\n\";\n    } else if (note >= 10) {\n        std::cout << \"Validé\\n\";\n    } else {\n        std::cout << \"À retravailler\\n\";\n    }\n}\n```\n\n```text\nValidé\n```\n\n| Opérateur | Sens |\n|---|---|\n| `==`, `!=` | égal, différent |\n| `<`, `<=`, `>`, `>=` | comparaisons |\n| `&&`, `\\|\\|`, `!` | et, ou, non |\n\nContrairement au C historique, C++ possède un vrai type `bool` : une comparaison renvoie `true` ou `false`.\n\n> Piège : `if (note = 10)` **affecte** 10 à `note` au lieu de comparer, et la condition est toujours vraie. Avec `-Wall`, g++ vous avertit : c'est une raison de plus de ne jamais ignorer les avertissements.\n\n## Choisir parmi plusieurs valeurs : `switch`\n\n`switch` compare une valeur **entière** ou un **caractère** à plusieurs constantes (pas de `std::string`) :\n\n```cpp\n#include <iostream>\n\nint main() {\n    char choix = 'b';\n    switch (choix) {\n        case 'a':\n            std::cout << \"Ajouter\\n\";\n            break;\n        case 'b':\n            std::cout << \"Bilan\\n\";\n            break;\n        default:\n            std::cout << \"Choix inconnu\\n\";\n    }\n}\n```\n\n```text\nBilan\n```\n\nSans `break`, l'exécution continue dans le `case` suivant.\n\n## Boucles : `for`, `while`, `do … while`\n\n```cpp\n#include <iostream>\n\nint main() {\n    for (int i = 1; i <= 3; ++i) {\n        std::cout << \"Tour \" << i << '\\n';\n    }\n\n    int capital = 1000;\n    int annees = 0;\n    while (capital < 1300) {\n        capital += capital / 10;   // +10 % par an, en euros entiers\n        ++annees;\n    }\n    std::cout << annees << \" ans, capital : \" << capital << '\\n';\n}\n```\n\n```text\nTour 1\nTour 2\nTour 3\n3 ans, capital : 1331\n```\n\nLa boucle `do { … } while (condition);` exécute son bloc **au moins une fois** : pratique pour redemander une saisie tant qu'elle est invalide. `break` sort d'une boucle, `continue` passe au tour suivant.\n\n> Variables de boucle : déclarez-les **dans** le `for` (`for (int i = 0; …)`) pour limiter leur portée à la boucle.\n\n## Mettre en forme les nombres : `<iomanip>`\n\n```cpp\n#include <iomanip>\n#include <iostream>\n\nint main() {\n    double prix = 12.5;\n    double total = prix * 3;\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Total : \" << total << \" euros\\n\";\n    std::cout << std::setw(8) << 4.5 << '|' << '\\n';\n}\n```\n\n```text\nTotal : 37.50 euros\n    4.50|\n```\n\n- `std::fixed` + `std::setprecision(2)` : 2 décimales, toujours ; ces réglages restent actifs pour les affichages suivants ;\n- `std::setw(8)` : largeur minimale de 8 caractères pour **le prochain** affichage seulement (alignement à droite par défaut) ; idéal pour aligner des colonnes.\n\n## Un programme complet\n\nCombinons lecture, boucle et conditions pour analyser une série de températures lues dans un flux :\n\n```cpp\n#include <iostream>\n#include <sstream>\n\nint main() {\n    std::istringstream entree{\"18 22 25 19 30 27\"};\n    int t = 0;\n    int nombre = 0;\n    int somme = 0;\n    int maximum = 0;\n    while (entree >> t) {          // s'arrête à la fin des données\n        if (nombre == 0 || t > maximum) {\n            maximum = t;\n        }\n        somme += t;\n        ++nombre;\n    }\n    std::cout << nombre << \" valeurs, max \" << maximum\n              << \", moyenne \" << static_cast<double>(somme) / nombre << '\\n';\n}\n```\n\n```text\n6 valeurs, max 30, moyenne 23.5\n```\n\nLa forme `while (flux >> variable)` lit des valeurs tant qu'il y en a : c'est l'idiome standard pour traiter une suite de données, au clavier comme dans un fichier.\n\n## À retenir\n\n- `std::cin >> x` lit une valeur ; testez toujours la réussite de la lecture.\n- `std::getline(flux, texte)` lit une ligne entière ; `std::ws` évite la ligne vide après un `>>`.\n- `if` / `else if` / `else`, `switch` (entiers et caractères), `for`, `while`, `do … while` : comme en C.\n- `std::fixed << std::setprecision(n)` fixe les décimales, `std::setw(n)` la largeur.\n- `while (flux >> valeur)` traite une suite de données jusqu'à la fin.\n\n## Exercices\n\n### Exercice 1 — Table de multiplication alignée\n\nAffichez la table de 7, de 1 à 5, avec les résultats alignés à droite sur 3 caractères (`7 x 1 =   7`).\n\n```solution-cpp\n#include <iomanip>\n#include <iostream>\n\nint main() {\n    for (int i = 1; i <= 5; ++i) {\n        std::cout << \"7 x \" << i << \" = \" << std::setw(3) << 7 * i << '\\n';\n    }\n}\n```\n\n```text\n7 x 1 =   7\n7 x 2 =  14\n7 x 3 =  21\n7 x 4 =  28\n7 x 5 =  35\n```\n\n### Exercice 2 — Bilan de notes\n\nLisez les notes `\"12 8 15 19 10 6\"` depuis un `std::istringstream` et affichez le nombre de notes validées (≥ 10) ainsi que la moyenne avec une décimale.\n\n```solution-cpp\n#include <iomanip>\n#include <iostream>\n#include <sstream>\n\nint main() {\n    std::istringstream entree{\"12 8 15 19 10 6\"};\n    int note = 0;\n    int nombre = 0;\n    int validees = 0;\n    int somme = 0;\n    while (entree >> note) {\n        somme += note;\n        ++nombre;\n        if (note >= 10) {\n            ++validees;\n        }\n    }\n    std::cout << validees << \" notes validées sur \" << nombre << '\\n';\n    std::cout << std::fixed << std::setprecision(1)\n              << \"Moyenne : \" << static_cast<double>(somme) / nombre << '\\n';\n}\n```\n\n```text\n4 notes validées sur 6\nMoyenne : 11.7\n```\n\n### Exercice 3 — Saisie robuste\n\nExpliquez ce que fait la boucle suivante et pourquoi elle est utile : `do { std::cout << \"Note (0-20) : \"; std::cin >> note; } while (note < 0 || note > 20);`\n\n```solution-text\nLa boucle affiche la question au moins une fois (do … while), lit une note, et recommence tant que\nla note est hors de l'intervalle 0-20. Elle garantit qu'après la boucle la note est valide.\nLimite : si l'utilisateur tape du texte, la lecture échoue et le flux reste en erreur ; un programme\ncomplet testerait aussi la réussite de std::cin >> note.\n```",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "b6def8fe-c776-5b7b-a8c3-b7bc5805efbf",
+    "title": "Quiz — Bases et entrées-sorties",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "246b2928-640e-5e86-93b9-9bc6ab38fd14",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que fait la commande g++ -std=c++20 -Wall -o prog prog.cpp ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3922d5c5-17eb-599f-9533-2644ed34d14a",
+        "position": 1,
+        "label": "Elle compile prog.cpp en un exécutable nommé prog, avec la norme C++20 et les avertissements"
+       },
+       {
+        "id": "9b3c20da-d8c2-5546-8785-ceb0801cde68",
+        "position": 2,
+        "label": "Elle exécute directement prog.cpp"
+       },
+       {
+        "id": "ca3d14e4-e0ee-59d0-b41a-4da210ef6762",
+        "position": 3,
+        "label": "Elle convertit le C++ en C"
+       },
+       {
+        "id": "dde61860-4475-56aa-befa-ce010ee0df8b",
+        "position": 4,
+        "label": "Elle installe la norme C++20"
+       }
+      ],
+      "correct": [
+       "3922d5c5-17eb-599f-9533-2644ed34d14a"
+      ],
+      "explanation": "g++ compile le fichier source ; -std=c++20 choisit la norme, -Wall active les avertissements, -o nomme l'exécutable."
+     },
+     {
+      "id": "7373af6e-8b1c-5ff4-93ae-aea9bba10eb2",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Pourquoi préférer '\\n' à std::endl dans une boucle d'affichage ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6b028f16-193f-5944-bdcb-02794abf5252",
+        "position": 1,
+        "label": "std::endl ne va pas à la ligne"
+       },
+       {
+        "id": "1ba98484-80d6-548b-ab77-2867245ce1f2",
+        "position": 2,
+        "label": "'\\n' est obligatoire en C++20"
+       },
+       {
+        "id": "43664843-de2f-5c30-94d6-53d599bf9fbd",
+        "position": 3,
+        "label": "std::endl vide le tampon à chaque appel, ce qui ralentit l'affichage"
+       },
+       {
+        "id": "90654334-9f3c-5065-95f4-b614f23d43cc",
+        "position": 4,
+        "label": "Il n'y a aucune différence"
+       }
+      ],
+      "correct": [
+       "43664843-de2f-5c30-94d6-53d599bf9fbd"
+      ],
+      "explanation": "std::endl va à la ligne et force l'écriture immédiate (vidage du tampon) ; '\\n' va seulement à la ligne, ce qui suffit presque toujours."
+     },
+     {
+      "id": "e50d421b-5e1d-5c0b-b26f-48ad08a64b2e",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Qu'affiche ce programme ?",
+      "code": "#include <iostream>\nint main() {\n    std::cout << 7 / 2 << ' ' << 7.0 / 2 << '\\n';\n}",
+      "points": 2,
+      "options": [
+       {
+        "id": "9a590d74-927c-562d-8487-5a8b60c01ad0",
+        "position": 1,
+        "label": "3.5 3.5"
+       },
+       {
+        "id": "96eeab43-5d97-52db-b823-29dc380c68f0",
+        "position": 2,
+        "label": "4 3.5"
+       },
+       {
+        "id": "c4c632be-0bc4-56b7-8374-fb6bdc156c3f",
+        "position": 3,
+        "label": "3 3"
+       },
+       {
+        "id": "6d64caa4-2a91-5c32-a25b-846ab267b4a4",
+        "position": 4,
+        "label": "3 3.5"
+       }
+      ],
+      "correct": [
+       "6d64caa4-2a91-5c32-a25b-846ab267b4a4"
+      ],
+      "explanation": "Entre deux int, / fait une division entière (3). Avec un double, le calcul est décimal (3.5)."
+     },
+     {
+      "id": "e03e791b-7dd7-5bc0-ba60-978a164d85fa",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quel est le type de x après auto x = 5.0; ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d345e95b-e6c6-5d21-a4b5-d05414c83ca2",
+        "position": 1,
+        "label": "int"
+       },
+       {
+        "id": "4ccdb6d5-2d28-5b4b-a829-48c724b94995",
+        "position": 2,
+        "label": "float"
+       },
+       {
+        "id": "bbd7078e-6e83-522f-b526-3c19fd166bfb",
+        "position": 3,
+        "label": "double"
+       },
+       {
+        "id": "0f470be5-a5e5-5490-a1ba-19b42e029aab",
+        "position": 4,
+        "label": "auto"
+       }
+      ],
+      "correct": [
+       "bbd7078e-6e83-522f-b526-3c19fd166bfb"
+      ],
+      "explanation": "Un littéral décimal comme 5.0 est un double : auto en déduit le type double, fixé à la compilation."
+     },
+     {
+      "id": "83bc5333-8aa5-5de7-a4c2-65dbef679064",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que se passe-t-il avec int n{3.7}; ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a65208c2-5bba-5190-b65c-eddc1fcd12cf",
+        "position": 1,
+        "label": "n vaut 3"
+       },
+       {
+        "id": "05379b85-a925-5f63-97d5-3c24fb732538",
+        "position": 2,
+        "label": "n vaut 4"
+       },
+       {
+        "id": "e79ed996-092d-5d0f-acdd-9068d60c0404",
+        "position": 3,
+        "label": "Le compilateur refuse cette conversion avec perte"
+       },
+       {
+        "id": "e947ee37-9d77-5141-849b-1c2230c6e5f3",
+        "position": 4,
+        "label": "n vaut 3.7"
+       }
+      ],
+      "correct": [
+       "e79ed996-092d-5d0f-acdd-9068d60c0404"
+      ],
+      "explanation": "L'initialisation par accolades interdit les conversions avec perte (narrowing) : 3.7 ne peut pas devenir un int silencieusement."
+     },
+     {
+      "id": "78eb1c9e-fc43-5cce-a237-b466f56202f4",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur les variables sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8f3f79b8-3476-5252-848f-650eab447ffc",
+        "position": 1,
+        "label": "Lire une variable int locale non initialisée est un comportement indéfini."
+       },
+       {
+        "id": "8379fd9c-a64f-5993-b055-cdc43f4c7276",
+        "position": 2,
+        "label": "Une variable const ne peut plus être modifiée après son initialisation."
+       },
+       {
+        "id": "241798f8-2d43-531e-ad7f-a9b5be696ddf",
+        "position": 3,
+        "label": "auto rend le type d'une variable modifiable pendant l'exécution."
+       },
+       {
+        "id": "10579ba7-df04-5859-afbe-afeaa28aed84",
+        "position": 4,
+        "label": "constexpr indique une valeur calculée à la compilation."
+       }
+      ],
+      "correct": [
+       "8f3f79b8-3476-5252-848f-650eab447ffc",
+       "8379fd9c-a64f-5993-b055-cdc43f4c7276",
+       "10579ba7-df04-5859-afbe-afeaa28aed84"
+      ],
+      "explanation": "auto déduit le type à la compilation, puis ce type est fixe : il ne change pas pendant l'exécution. Les trois autres affirmations sont exactes."
+     },
+     {
+      "id": "60788d13-96ff-5e4d-9e20-8e453dfb1ffa",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que vérifie if (std::cin >> age) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ee5dd81e-a804-5581-b66b-1fa4f22dc48c",
+        "position": 1,
+        "label": "Que age est positif"
+       },
+       {
+        "id": "63724d86-02dd-5515-854d-8c5c76a1b979",
+        "position": 2,
+        "label": "Que l'utilisateur a appuyé sur Entrée"
+       },
+       {
+        "id": "6a757eaa-8629-5134-b733-22c82db688ba",
+        "position": 3,
+        "label": "Que la lecture a réussi (la saisie a pu être convertie en nombre)"
+       },
+       {
+        "id": "ec8c508a-2049-5a8d-b001-04c3fbaa353f",
+        "position": 4,
+        "label": "Rien, c'est une erreur"
+       }
+      ],
+      "correct": [
+       "6a757eaa-8629-5134-b733-22c82db688ba"
+      ],
+      "explanation": "L'expression std::cin >> age renvoie le flux, qui vaut faux si la lecture a échoué (texte au lieu d'un nombre, fin des données)."
+     },
+     {
+      "id": "7988a9f1-4724-5ded-a5a6-a9f03342311c",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle fonction lit une ligne complète, espaces compris ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9a20cc8f-459e-512a-8f52-d99617bed952",
+        "position": 1,
+        "label": "std::getline(std::cin, texte)"
+       },
+       {
+        "id": "18197ae4-c750-5eba-ac66-87cacc9fd32a",
+        "position": 2,
+        "label": "std::cin >> texte"
+       },
+       {
+        "id": "e3e208d3-bd7e-5dd4-911e-96634bbfed76",
+        "position": 3,
+        "label": "std::readline()"
+       },
+       {
+        "id": "d935c063-55a6-5928-a892-768e2dae5db6",
+        "position": 4,
+        "label": "std::cout >> texte"
+       }
+      ],
+      "correct": [
+       "9a20cc8f-459e-512a-8f52-d99617bed952"
+      ],
+      "explanation": "L'opérateur >> s'arrête au premier espace ; std::getline lit jusqu'au retour à la ligne."
+     },
+     {
+      "id": "72e8f869-bd5d-5ef1-8823-272ae9735e9e",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Qu'affiche ce programme ?",
+      "code": "#include <iomanip>\n#include <iostream>\nint main() {\n    std::cout << std::fixed << std::setprecision(2) << 2.5 << '\\n';\n}",
+      "points": 2,
+      "options": [
+       {
+        "id": "efb43434-9efd-5b77-87c2-974e9b1db31b",
+        "position": 1,
+        "label": "2.5"
+       },
+       {
+        "id": "5c17fee3-fc92-518a-ba71-98c06ab227d3",
+        "position": 2,
+        "label": "2.50"
+       },
+       {
+        "id": "24a8e414-669b-5039-97da-3ce003d89681",
+        "position": 3,
+        "label": "3"
+       },
+       {
+        "id": "f905f810-f13d-5654-82e3-597c6e382fe2",
+        "position": 4,
+        "label": "2.500000"
+       }
+      ],
+      "correct": [
+       "5c17fee3-fc92-518a-ba71-98c06ab227d3"
+      ],
+      "explanation": "std::fixed avec std::setprecision(2) affiche toujours deux décimales : 2.50."
+     },
+     {
+      "id": "be0a4231-26c9-52cb-95bf-ccfa06d9435e",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Écrire using namespace std; en tête de chaque fichier est la pratique recommandée dans un projet.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "55a06062-dcc7-56f6-84be-fa0ce3d8e45a",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "a2736052-55f9-5dd7-ab13-4d7ad68caca6",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "a2736052-55f9-5dd7-ab13-4d7ad68caca6"
+      ],
+      "explanation": "Cette ligne importe des centaines de noms de la bibliothèque standard et peut créer des conflits ; on préfère écrire std:: explicitement."
+     }
+    ]
+   }
+  },
+  {
+   "id": "57df3d40-d0a8-52df-b42a-abb6e37e9afb",
+   "position": 2,
+   "title": "Fonctions, références, string et vector",
+   "description": "Écrire des fonctions, maîtriser le passage par valeur et par référence, utiliser std::string et std::vector.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "287b80f5-4bb3-5ba7-afd5-f204d45fb071",
+     "slug": "fonctions",
+     "title": "Les fonctions",
+     "summary": "Déclaration, paramètres par défaut, surcharge, portée et récursivité.",
+     "content_md": "## Pourquoi des fonctions ?\n\nUne **fonction** regroupe des instructions sous un nom, pour les réutiliser et rendre le programme lisible. En C++, une fonction déclare le **type** de chacun de ses paramètres et le type de la valeur qu'elle **renvoie**.\n\n```cpp\n#include <iostream>\n\ndouble prixTtc(double prixHt, double taux) {\n    return prixHt * (1 + taux);\n}\n\nint main() {\n    std::cout << prixTtc(100, 0.2) << '\\n';\n    std::cout << prixTtc(50, 0.055) << '\\n';\n}\n```\n\n```text\n120\n52.75\n```\n\n- `double prixTtc(double prixHt, double taux)` est la **signature** : type de retour, nom, paramètres ;\n- `return` renvoie le résultat et termine la fonction ;\n- une fonction qui ne renvoie rien a le type de retour `void`.\n\n## Déclarer avant d'utiliser\n\nLe compilateur lit le fichier de haut en bas : une fonction doit être **déclarée** avant son premier appel. Si vous préférez écrire `main` en premier, placez au début une **déclaration** (ou *prototype*), et la **définition** plus bas :\n\n```cpp\n#include <iostream>\n#include <string>\n\nvoid afficherTitre(const std::string& titre);   // déclaration\n\nint main() {\n    afficherTitre(\"Rapport mensuel\");\n}\n\nvoid afficherTitre(const std::string& titre) {  // définition\n    std::cout << \"=== \" << titre << \" ===\\n\";\n}\n```\n\n```text\n=== Rapport mensuel ===\n```\n\nDans un projet réel, les déclarations sont regroupées dans un **fichier d'en-tête** (`.h` ou `.hpp`) inclus avec `#include \"outils.h\"`, et les définitions dans un fichier `.cpp` compilé séparément. Le paramètre `const std::string&` sera expliqué dans la leçon suivante : retenez pour l'instant que c'est la bonne façon de passer un texte à une fonction.\n\n## Paramètres par défaut\n\nUn paramètre peut recevoir une valeur **par défaut**, utilisée quand l'argument est omis. Les paramètres par défaut se placent **à la fin** de la liste :\n\n```cpp\n#include <iostream>\n\ndouble prixTtc(double prixHt, double taux = 0.2) {\n    return prixHt * (1 + taux);\n}\n\nint main() {\n    std::cout << prixTtc(100) << '\\n';\n    std::cout << prixTtc(100, 0.1) << '\\n';\n}\n```\n\n```text\n120\n110\n```\n\n## La surcharge de fonctions\n\nContrairement au C, C++ autorise plusieurs fonctions **du même nom** si leurs paramètres diffèrent (en nombre ou en types) : c'est la **surcharge** (*overloading*). Le compilateur choisit la bonne version selon les arguments.\n\n```cpp\n#include <iostream>\n#include <string>\n\nvoid afficher(int n) {\n    std::cout << \"Entier : \" << n << '\\n';\n}\n\nvoid afficher(double x) {\n    std::cout << \"Décimal : \" << x << '\\n';\n}\n\nvoid afficher(const std::string& s) {\n    std::cout << \"Texte : \" << s << '\\n';\n}\n\nint main() {\n    afficher(42);\n    afficher(3.5);\n    afficher(std::string{\"bonjour\"});\n}\n```\n\n```text\nEntier : 42\nDécimal : 3.5\nTexte : bonjour\n```\n\nLe type de retour seul ne suffit pas à distinguer deux surcharges : `int f(int)` et `double f(int)` ne peuvent pas coexister.\n\n## Portée des variables\n\nUne variable déclarée dans une fonction (ou dans un bloc `{ }`) est **locale** : elle n'existe que dans ce bloc et disparaît à sa sortie. Deux fonctions peuvent donc utiliser le même nom de variable sans conflit.\n\n```cpp\n#include <iostream>\n\nint carre(int n) {\n    int resultat = n * n;   // locale à carre\n    return resultat;\n}\n\nint main() {\n    int resultat = carre(4) + carre(3);   // une autre variable\n    std::cout << resultat << '\\n';\n}\n```\n\n```text\n25\n```\n\n> Évitez les variables **globales** (déclarées hors de toute fonction) : modifiables de partout, elles rendent un programme difficile à comprendre et à tester. Passez plutôt les données en paramètres.\n\n## La récursivité\n\nUne fonction peut s'appeler elle-même : c'est la **récursivité**. Il faut toujours un **cas de base** qui arrête les appels.\n\n```cpp\n#include <iostream>\n\nlong long factorielle(int n) {\n    if (n <= 1) {\n        return 1;                       // cas de base\n    }\n    return n * factorielle(n - 1);      // appel récursif\n}\n\nint main() {\n    std::cout << factorielle(5) << '\\n';\n    std::cout << factorielle(20) << '\\n';\n}\n```\n\n```text\n120\n2432902008176640000\n```\n\nLe type `long long` (au moins 64 bits) est nécessaire ici : 20! dépasse largement la capacité d'un `int` de 32 bits.\n\n## Bonnes pratiques\n\n- Une fonction = **une tâche**, avec un nom qui la décrit (un verbe : `calculerMoyenne`, `afficherMenu`).\n- Préférez **renvoyer** un résultat plutôt que l'afficher dans la fonction : il reste réutilisable.\n- Gardez les fonctions courtes ; si une fonction dépasse un écran, découpez-la.\n\n## À retenir\n\n- Signature : `typeRetour nom(type param, …)` ; `void` si rien n'est renvoyé.\n- Une fonction doit être déclarée avant d'être appelée (prototype possible).\n- Paramètres par défaut en fin de liste ; surcharge = même nom, paramètres différents.\n- Les variables locales disparaissent à la fin de leur bloc.\n- Une fonction récursive a toujours un cas de base.\n\n## Exercices\n\n### Exercice 1 — Maximum de trois\n\nÉcrivez `int maximum(int a, int b, int c)` et affichez `maximum(4, 11, 7)`.\n\n```solution-cpp\n#include <iostream>\n\nint maximum(int a, int b, int c) {\n    int m = a;\n    if (b > m) m = b;\n    if (c > m) m = c;\n    return m;\n}\n\nint main() {\n    std::cout << maximum(4, 11, 7) << '\\n';\n}\n```\n\n```text\n11\n```\n\n### Exercice 2 — Surcharge d'aire\n\nÉcrivez deux fonctions `aire` : l'une pour un carré (`aire(double cote)`), l'autre pour un rectangle (`aire(double longueur, double largeur)`). Affichez `aire(3)` et `aire(3, 4.5)`.\n\n```solution-cpp\n#include <iostream>\n\ndouble aire(double cote) {\n    return cote * cote;\n}\n\ndouble aire(double longueur, double largeur) {\n    return longueur * largeur;\n}\n\nint main() {\n    std::cout << aire(3) << '\\n';\n    std::cout << aire(3, 4.5) << '\\n';\n}\n```\n\n```text\n9\n13.5\n```\n\n### Exercice 3 — Puissance récursive\n\nÉcrivez une fonction récursive `long long puissance(long long base, int exposant)` (exposant ≥ 0) et affichez `puissance(2, 10)` et `puissance(3, 4)`.\n\n```solution-cpp\n#include <iostream>\n\nlong long puissance(long long base, int exposant) {\n    if (exposant == 0) {\n        return 1;\n    }\n    return base * puissance(base, exposant - 1);\n}\n\nint main() {\n    std::cout << puissance(2, 10) << '\\n';\n    std::cout << puissance(3, 4) << '\\n';\n}\n```\n\n```text\n1024\n81\n```",
+     "duration_minutes": 40,
+     "position": 1
+    },
+    {
+     "id": "6a60f152-ff74-5f69-8d7d-d068f23aa3f3",
+     "slug": "references",
+     "title": "Références et passage de paramètres",
+     "summary": "Valeur, référence, référence constante, pointeurs et liaisons structurées.",
+     "content_md": "## Le passage par valeur : une copie\n\nPar défaut, un argument est **copié** dans le paramètre : la fonction travaille sur sa propre copie, et l'original n'est pas modifié.\n\n```cpp\n#include <iostream>\n\nvoid augmenter(int n) {\n    n += 10;                         // modifie la copie\n    std::cout << \"Dans la fonction : \" << n << '\\n';\n}\n\nint main() {\n    int score = 5;\n    augmenter(score);\n    std::cout << \"Après l'appel : \" << score << '\\n';\n}\n```\n\n```text\nDans la fonction : 15\nAprès l'appel : 5\n```\n\n## Les références\n\nUne **référence** est un **autre nom** pour une variable existante. Elle se déclare avec `&` après le type :\n\n```cpp\n#include <iostream>\n\nint main() {\n    int original = 5;\n    int& alias = original;   // alias désigne la même variable\n    alias = 42;\n    std::cout << original << '\\n';\n}\n```\n\n```text\n42\n```\n\nUne référence doit être initialisée dès sa déclaration et désigne **toujours** la même variable : on ne peut pas la « rediriger » ensuite.\n\n## Passer par référence pour modifier\n\nAvec un paramètre référence, la fonction agit directement sur la variable de l'appelant :\n\n```cpp\n#include <iostream>\n\nvoid augmenter(int& n) {\n    n += 10;\n}\n\nvoid echanger(int& a, int& b) {\n    int temporaire = a;\n    a = b;\n    b = temporaire;\n}\n\nint main() {\n    int score = 5;\n    augmenter(score);\n    std::cout << score << '\\n';\n\n    int x = 1;\n    int y = 2;\n    echanger(x, y);\n    std::cout << x << ' ' << y << '\\n';\n}\n```\n\n```text\n15\n2 1\n```\n\nEn C, il aurait fallu passer des pointeurs (`echanger(&x, &y)` et `*a` dans la fonction). La référence donne le même résultat avec une syntaxe plus simple. (La bibliothèque standard fournit d'ailleurs `std::swap`, en-tête `<utility>`.)\n\n## La référence constante : éviter les copies\n\nCopier un `int` ne coûte rien. Copier un long texte ou une liste de millions d'éléments, si. La **référence constante** `const T&` donne accès à l'original **sans copie et sans droit de modification** :\n\n```cpp\n#include <iostream>\n#include <string>\n\nint compterVoyelles(const std::string& texte) {\n    int nombre = 0;\n    for (char c : texte) {\n        if (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u' || c == 'y') {\n            ++nombre;\n        }\n    }\n    return nombre;\n}\n\nint main() {\n    std::string phrase = \"la programmation objet\";\n    std::cout << compterVoyelles(phrase) << '\\n';\n}\n```\n\n```text\n8\n```\n\nToute tentative de modifier `texte` dans la fonction serait refusée par le compilateur. La boucle `for (char c : texte)` parcourt chaque caractère : c'est la **boucle d'intervalle** (*range-based for*), détaillée dans la leçon suivante.\n\n| Paramètre | Copie ? | Modifie l'original ? | Usage |\n|---|---|---|---|\n| `int n` | oui | non | petits types (`int`, `double`, `char`, `bool`) |\n| `int& n` | non | **oui** | la fonction doit modifier l'argument |\n| `const std::string& s` | non | non | gros objets en lecture seule (chaînes, conteneurs, objets) |\n\n## Références et pointeurs\n\nLes pointeurs du C existent toujours en C++ :\n\n```cpp\n#include <iostream>\n\nint main() {\n    int valeur = 7;\n    int* pointeur = &valeur;     // adresse de valeur\n    *pointeur = 8;               // modification via le pointeur\n    std::cout << valeur << '\\n';\n\n    int* rien = nullptr;         // pointeur qui ne désigne rien\n    if (rien == nullptr) {\n        std::cout << \"Pointeur nul\\n\";\n    }\n}\n```\n\n```text\n8\nPointeur nul\n```\n\n| | Référence `int&` | Pointeur `int*` |\n|---|---|---|\n| Peut être « vide » | non | oui (`nullptr`) |\n| Peut changer de cible | non | oui |\n| Syntaxe d'accès | directe | `*p`, `p->membre` |\n\nRègle pratique : utilisez une **référence** quand l'objet existe forcément ; un pointeur seulement quand l'absence de valeur est possible. En C++, on écrit `nullptr` et plus jamais `NULL` ou `0`.\n\n## Renvoyer plusieurs valeurs\n\nUne fonction ne renvoie qu'une valeur, mais cette valeur peut être une **structure**. Avec les **liaisons structurées** (*structured bindings*, C++17), on récupère chaque champ dans une variable :\n\n```cpp\n#include <iostream>\n\nstruct Division {\n    int quotient;\n    int reste;\n};\n\nDivision diviser(int a, int b) {\n    return {a / b, a % b};\n}\n\nint main() {\n    auto [q, r] = diviser(17, 5);\n    std::cout << \"17 = 5 x \" << q << \" + \" << r << '\\n';\n}\n```\n\n```text\n17 = 5 x 3 + 2\n```\n\nCette solution est plus claire que des « paramètres de sortie » par référence : le résultat se lit dans la signature.\n\n## Le piège de la référence pendante\n\nNe renvoyez **jamais** une référence (ou un pointeur) vers une variable locale : `int& f() { int x = 3; return x; }` renvoie une référence vers une variable détruite à la fin de la fonction. L'utiliser est un comportement indéfini. g++ le signale par un avertissement avec `-Wall` ; renvoyez simplement la valeur (`int f()`).\n\n## À retenir\n\n- Par défaut, les arguments sont **copiés**.\n- `T&` : alias qui permet de modifier l'original ; pas de référence nulle, pas de changement de cible.\n- `const T&` : accès sans copie et en lecture seule, idéal pour les chaînes, conteneurs et objets.\n- Pointeurs : `&x` (adresse), `*p` (valeur pointée), `nullptr` ; à réserver aux cas où l'absence est possible.\n- Pour plusieurs résultats : une `struct` et `auto [a, b] = …`.\n\n## Exercices\n\n### Exercice 1 — Remise à zéro\n\nÉcrivez `void remettreAZero(int& a, int& b)` qui met les deux variables à 0, et vérifiez son effet.\n\n```solution-cpp\n#include <iostream>\n\nvoid remettreAZero(int& a, int& b) {\n    a = 0;\n    b = 0;\n}\n\nint main() {\n    int x = 12;\n    int y = 34;\n    remettreAZero(x, y);\n    std::cout << x << ' ' << y << '\\n';\n}\n```\n\n```text\n0 0\n```\n\n### Exercice 2 — Minimum et maximum\n\nÉcrivez une fonction qui renvoie le minimum et le maximum de trois entiers dans une structure `Bornes`, puis récupérez-les avec une liaison structurée.\n\n```solution-cpp\n#include <iostream>\n\nstruct Bornes {\n    int min;\n    int max;\n};\n\nBornes bornes(int a, int b, int c) {\n    Bornes r{a, a};\n    for (int v : {b, c}) {\n        if (v < r.min) r.min = v;\n        if (v > r.max) r.max = v;\n    }\n    return r;\n}\n\nint main() {\n    auto [mini, maxi] = bornes(8, 3, 15);\n    std::cout << mini << ' ' << maxi << '\\n';\n}\n```\n\n```text\n3 15\n```\n\n### Exercice 3 — Quel paramètre choisir ?\n\nPour chaque fonction, choisissez le type de paramètre : (a) `afficherRapport` reçoit un long texte à afficher ; (b) `incrementer` doit ajouter 1 à un compteur de l'appelant ; (c) `estPair` reçoit un entier.\n\n```solution-text\n(a) const std::string& : pas de copie, et la fonction ne doit pas modifier le texte.\n(b) int& : la fonction doit modifier la variable de l'appelant.\n(c) int (par valeur) : copier un entier ne coûte rien, et la fonction ne le modifie pas.\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "3d15fcc3-4a98-504f-9561-12b9389929e1",
+     "slug": "string-vector",
+     "title": "std::string et std::vector",
+     "summary": "Texte et tableaux dynamiques, boucle d'intervalle et accès sûr aux éléments.",
+     "content_md": "## `std::string` : du texte sans soucis de mémoire\n\nEn C, une chaîne est un tableau de `char` terminé par `'\\0'`, dont il faut gérer la taille à la main. `std::string` (en-tête `<string>`) gère sa mémoire seul et s'agrandit à la demande.\n\n```cpp\n#include <iostream>\n#include <string>\n\nint main() {\n    std::string prenom = \"Karim\";\n    std::string message = \"Bonjour \" + prenom;\n    message += \" !\";\n    std::cout << message << '\\n';\n    std::cout << message.size() << \" caractères\\n\";\n    std::cout << message[0] << message.back() << '\\n';\n    std::cout << std::boolalpha << (prenom == \"Karim\") << '\\n';\n}\n```\n\n```text\nBonjour Karim !\n15 caractères\nB!\ntrue\n```\n\n- `+` et `+=` concatènent ; `==`, `<`… comparent le contenu (en C, il fallait `strcmp`) ;\n- `size()` donne le nombre de caractères (**d'octets**, en réalité : les lettres accentuées en UTF-8 en occupent deux) ;\n- `[i]` accède au caractère d'indice `i` (à partir de 0), `front()` et `back()` au premier et au dernier.\n\n## Méthodes utiles\n\n```cpp\n#include <iostream>\n#include <string>\n\nint main() {\n    std::string email = \"lucas.martin@exemple.fr\";\n    auto arobase = email.find('@');\n    if (arobase != std::string::npos) {\n        std::cout << \"Identifiant : \" << email.substr(0, arobase) << '\\n';\n        std::cout << \"Domaine : \" << email.substr(arobase + 1) << '\\n';\n    }\n    std::cout << std::boolalpha << email.ends_with(\".fr\") << '\\n';\n\n    int quantite = std::stoi(\"42\");\n    std::string texte = \"Total : \" + std::to_string(quantite * 2);\n    std::cout << texte << '\\n';\n}\n```\n\n```text\nIdentifiant : lucas.martin\nDomaine : exemple.fr\ntrue\nTotal : 84\n```\n\n| Méthode | Rôle |\n|---|---|\n| `find(x)` | position de `x`, ou `std::string::npos` si absent |\n| `substr(debut, longueur)` | extrait une partie (jusqu'à la fin si la longueur est omise) |\n| `starts_with`, `ends_with` | teste le début ou la fin (C++20) |\n| `std::stoi`, `std::stod` | texte → `int`, `double` |\n| `std::to_string` | nombre → texte |\n\n> `std::stoi(\"abc\")` lève une **exception** (`std::invalid_argument`) au lieu de renvoyer une valeur absurde. Nous verrons au module 3 comment intercepter une exception.\n\n## `std::vector` : le tableau dynamique\n\n`std::vector<T>` (en-tête `<vector>`) est une liste d'éléments de type `T`, stockés côte à côte en mémoire, dont la taille peut varier. C'est le conteneur à utiliser **par défaut**, à la place des tableaux du C.\n\n```cpp\n#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<int> notes{12, 8, 15};\n    notes.push_back(19);          // ajoute à la fin\n    std::cout << notes.size() << \" notes\\n\";\n    std::cout << \"Première : \" << notes[0] << \", dernière : \" << notes.back() << '\\n';\n    notes[1] = 9;                 // modification\n    notes.pop_back();             // retire la dernière\n    for (int n : notes) {\n        std::cout << n << ' ';\n    }\n    std::cout << '\\n';\n}\n```\n\n```text\n4 notes\nPremière : 12, dernière : 19\n12 9 15\n```\n\nLe vector **libère lui-même** sa mémoire quand il disparaît : ni `malloc`, ni `free`, ni risque d'oubli.\n\n## La boucle d'intervalle (*range-based for*)\n\n`for (déclaration : conteneur)` parcourt chaque élément. Trois formes à connaître :\n\n```cpp\n#include <iostream>\n#include <string>\n#include <vector>\n\nint main() {\n    std::vector<std::string> villes{\"Paris\", \"Lyon\", \"Lille\"};\n\n    for (const auto& ville : villes) {   // lecture sans copie\n        std::cout << ville << ' ';\n    }\n    std::cout << '\\n';\n\n    std::vector<int> prix{10, 20, 30};\n    for (auto& p : prix) {               // référence : modifie les éléments\n        p *= 2;\n    }\n    for (auto p : prix) {                // copie : suffisant pour des int\n        std::cout << p << ' ';\n    }\n    std::cout << '\\n';\n}\n```\n\n```text\nParis Lyon Lille\n20 40 60\n```\n\n| Forme | Effet |\n|---|---|\n| `for (auto x : v)` | copie de chaque élément (bien pour les petits types) |\n| `for (auto& x : v)` | référence : permet de **modifier** les éléments |\n| `for (const auto& x : v)` | référence constante : lecture **sans copie** (chaînes, objets) |\n\n## Indices et `at()`\n\nQuand l'indice est nécessaire, utilisez le type `std::size_t` (entier non signé, le type renvoyé par `size()`) :\n\n```cpp\n#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<double> temperatures{18.5, 21.0, 19.5};\n    for (std::size_t i = 0; i < temperatures.size(); ++i) {\n        std::cout << \"Jour \" << i + 1 << \" : \" << temperatures[i] << '\\n';\n    }\n    std::cout << temperatures.at(2) << '\\n';\n}\n```\n\n```text\nJour 1 : 18.5\nJour 2 : 21\nJour 3 : 19.5\n19.5\n```\n\n- `v[i]` ne vérifie **pas** l'indice : `v[10]` sur un vector de 3 éléments est un comportement indéfini (lecture d'une zone mémoire quelconque) ;\n- `v.at(i)` vérifie l'indice et lève l'exception `std::out_of_range` s'il est invalide.\n\n> Avec `int i` au lieu de `std::size_t i`, g++ avertit d'une comparaison entre entiers signé et non signé (`-Wsign-compare`). Et si vous n'avez pas besoin de l'indice, la boucle d'intervalle est toujours préférable.\n\n## Passer un vector à une fonction\n\nUn vector peut contenir beaucoup de données : passez-le par **référence constante** pour le lire, par **référence** pour le modifier.\n\n```cpp\n#include <iostream>\n#include <vector>\n\ndouble moyenne(const std::vector<int>& valeurs) {\n    if (valeurs.empty()) {\n        return 0.0;\n    }\n    int somme = 0;\n    for (int v : valeurs) {\n        somme += v;\n    }\n    return static_cast<double>(somme) / valeurs.size();\n}\n\nvoid ajouterBonus(std::vector<int>& valeurs, int bonus) {\n    for (auto& v : valeurs) {\n        v += bonus;\n    }\n}\n\nint main() {\n    std::vector<int> notes{12, 9, 15, 10};\n    std::cout << moyenne(notes) << '\\n';\n    ajouterBonus(notes, 1);\n    std::cout << moyenne(notes) << '\\n';\n}\n```\n\n```text\n11.5\n12.5\n```\n\nNotez le test `empty()` : sans lui, un vector vide provoquerait une division par zéro.\n\n## À retenir\n\n- `std::string` : `+`, `==`, `size()`, `find` / `npos`, `substr`, `std::stoi`, `std::to_string`.\n- `std::vector<T>` : conteneur par défaut ; `push_back`, `pop_back`, `size`, `empty`, `back`.\n- Boucle d'intervalle : `const auto&` pour lire, `auto&` pour modifier.\n- `v[i]` ne vérifie rien, `v.at(i)` vérifie ; indices de type `std::size_t`.\n- Vector en paramètre : `const std::vector<T>&` (lecture) ou `std::vector<T>&` (modification).\n\n## Exercices\n\n### Exercice 1 — Mots longs\n\nAvec `std::vector<std::string> mots{\"chat\", \"ordinateur\", \"C++\", \"bibliothèque\"}`, affichez les mots de plus de 5 caractères (au sens de `size()`).\n\n```solution-cpp\n#include <iostream>\n#include <string>\n#include <vector>\n\nint main() {\n    std::vector<std::string> mots{\"chat\", \"ordinateur\", \"C++\", \"bibliothèque\"};\n    for (const auto& mot : mots) {\n        if (mot.size() > 5) {\n            std::cout << mot << '\\n';\n        }\n    }\n}\n```\n\n```text\nordinateur\nbibliothèque\n```\n\n### Exercice 2 — Nombres pairs\n\nÉcrivez `std::vector<int> pairs(const std::vector<int>& v)` qui renvoie un nouveau vector contenant les nombres pairs de `v`. Testez avec `{3, 8, 12, 5, 6}`.\n\n```solution-cpp\n#include <iostream>\n#include <vector>\n\nstd::vector<int> pairs(const std::vector<int>& v) {\n    std::vector<int> resultat;\n    for (int n : v) {\n        if (n % 2 == 0) {\n            resultat.push_back(n);\n        }\n    }\n    return resultat;\n}\n\nint main() {\n    for (int n : pairs({3, 8, 12, 5, 6})) {\n        std::cout << n << ' ';\n    }\n    std::cout << '\\n';\n}\n```\n\n```text\n8 12 6\n```\n\nRenvoyer un vector par valeur est efficace en C++ moderne : le compilateur évite la copie (nous verrons le mécanisme de **déplacement** au module 3).\n\n### Exercice 3 — Initiales\n\nÉcrivez une fonction qui renvoie les initiales en majuscules d'un prénom et d'un nom (`\"sofia\"`, `\"rossi\"` → `\"SR\"`). Indice : `std::toupper` (en-tête `<cctype>`) convertit un caractère.\n\n```solution-cpp\n#include <cctype>\n#include <iostream>\n#include <string>\n\nstd::string initiales(const std::string& prenom, const std::string& nom) {\n    std::string resultat;\n    resultat += static_cast<char>(std::toupper(static_cast<unsigned char>(prenom.at(0))));\n    resultat += static_cast<char>(std::toupper(static_cast<unsigned char>(nom.at(0))));\n    return resultat;\n}\n\nint main() {\n    std::cout << initiales(\"sofia\", \"rossi\") << '\\n';\n}\n```\n\n```text\nSR\n```\n\nLa conversion en `unsigned char` avant `std::toupper` est une précaution recommandée : cette fonction héritée du C n'accepte que des valeurs positives (ou `EOF`).",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "86d79016-08d1-5065-be3a-c16c6e4913e9",
+    "title": "Quiz — Fonctions, références, string et vector",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "4bc082f1-6907-5079-b66a-413fc4691196",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Qu'affiche ce programme ?",
+      "code": "#include <iostream>\nvoid f(int n) { n = 100; }\nint main() {\n    int x = 1;\n    f(x);\n    std::cout << x << '\\n';\n}",
+      "points": 2,
+      "options": [
+       {
+        "id": "0b528fc1-991e-5b43-92c5-3d71c0114155",
+        "position": 1,
+        "label": "1"
+       },
+       {
+        "id": "6d8e8abc-3566-5cd2-9b02-faa332f0ca95",
+        "position": 2,
+        "label": "100"
+       },
+       {
+        "id": "e5dca074-404f-5425-98ca-75650b8fc36c",
+        "position": 3,
+        "label": "0"
+       },
+       {
+        "id": "f8832239-f065-54c3-b7ff-909b82fceb7e",
+        "position": 4,
+        "label": "Erreur de compilation"
+       }
+      ],
+      "correct": [
+       "0b528fc1-991e-5b43-92c5-3d71c0114155"
+      ],
+      "explanation": "Le paramètre est passé par valeur : f modifie une copie, x garde sa valeur 1."
+     },
+     {
+      "id": "735823b2-a9e1-5377-ba44-f8ab7a2a4f55",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Même question, avec une référence :",
+      "code": "#include <iostream>\nvoid f(int& n) { n = 100; }\nint main() {\n    int x = 1;\n    f(x);\n    std::cout << x << '\\n';\n}",
+      "points": 2,
+      "options": [
+       {
+        "id": "f6e73502-eb5b-5729-8b14-8e140e2a0505",
+        "position": 1,
+        "label": "1"
+       },
+       {
+        "id": "f9664f3c-62b2-5ec1-bb21-bdac4a097a27",
+        "position": 2,
+        "label": "0"
+       },
+       {
+        "id": "be033588-4757-5ad8-847e-ab3ffb538d86",
+        "position": 3,
+        "label": "100"
+       },
+       {
+        "id": "f383d93a-5e05-52e9-9a68-4bd789782d57",
+        "position": 4,
+        "label": "Erreur de compilation"
+       }
+      ],
+      "correct": [
+       "be033588-4757-5ad8-847e-ab3ffb538d86"
+      ],
+      "explanation": "Avec int&, n est un autre nom pour x : la modification porte sur x, qui vaut 100."
+     },
+     {
+      "id": "5029ebd5-bbc5-53b5-afdb-52a5f44f4907",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quel paramètre choisir pour une fonction qui lit (sans la modifier) une grande liste de noms ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1f09b097-a150-53e1-b8eb-b934dc5287de",
+        "position": 1,
+        "label": "std::vector<std::string> noms"
+       },
+       {
+        "id": "1bc52416-5075-52be-b176-d522a64214ab",
+        "position": 2,
+        "label": "std::vector<std::string>& noms"
+       },
+       {
+        "id": "86bb1850-2d01-52cd-988a-e6f51518f3dc",
+        "position": 3,
+        "label": "const std::vector<std::string>& noms"
+       },
+       {
+        "id": "bd7ba9fb-524f-5b07-964e-f388b12b22a9",
+        "position": 4,
+        "label": "std::vector<std::string>* noms"
+       }
+      ],
+      "correct": [
+       "86bb1850-2d01-52cd-988a-e6f51518f3dc"
+      ],
+      "explanation": "La référence constante évite la copie de toute la liste et interdit sa modification."
+     },
+     {
+      "id": "b19fc7bb-3462-55ea-a0e8-e386ba3dd00c",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur les références sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6c7c7db4-26db-5b07-8687-779d588d6db6",
+        "position": 1,
+        "label": "Une référence doit être initialisée à sa déclaration."
+       },
+       {
+        "id": "d189baae-eff4-590b-bb1b-14cd8f86e2cd",
+        "position": 2,
+        "label": "Une référence peut valoir nullptr."
+       },
+       {
+        "id": "c76e613f-99c6-5a08-a114-92b3fe598cbb",
+        "position": 3,
+        "label": "Une référence désigne toujours la même variable."
+       },
+       {
+        "id": "15638c41-6b91-5c0e-b1d8-e53d8f484ba1",
+        "position": 4,
+        "label": "Renvoyer une référence vers une variable locale est dangereux."
+       }
+      ],
+      "correct": [
+       "6c7c7db4-26db-5b07-8687-779d588d6db6",
+       "c76e613f-99c6-5a08-a114-92b3fe598cbb",
+       "15638c41-6b91-5c0e-b1d8-e53d8f484ba1"
+      ],
+      "explanation": "Une référence n'est jamais nulle : c'est le pointeur qui peut valoir nullptr. Les trois autres affirmations sont exactes."
+     },
+     {
+      "id": "cd2dbbdf-fcf0-5269-ade9-f47f121cb756",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Deux fonctions peuvent-elles s'appeler afficher(int) et afficher(double) dans le même programme ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "91299751-3a02-5fe2-bb28-9c0e4890ceed",
+        "position": 1,
+        "label": "Non, les noms doivent être uniques"
+       },
+       {
+        "id": "5119bf2c-7ca8-5f66-9606-0199fac50d30",
+        "position": 2,
+        "label": "Oui, mais seulement dans des fichiers différents"
+       },
+       {
+        "id": "330d6dbb-5d94-5482-8b23-89c28b817ca2",
+        "position": 3,
+        "label": "Oui, c'est la surcharge : le compilateur choisit selon le type de l'argument"
+       },
+       {
+        "id": "410f82c6-9e2d-558c-9918-fce9b43a6c26",
+        "position": 4,
+        "label": "Seulement si elles renvoient des types différents"
+       }
+      ],
+      "correct": [
+       "330d6dbb-5d94-5482-8b23-89c28b817ca2"
+      ],
+      "explanation": "La surcharge autorise un même nom avec des paramètres différents. Le type de retour seul ne suffit pas à distinguer deux fonctions."
+     },
+     {
+      "id": "66747aee-d76a-54d4-be68-f9a0153fe602",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Où placer un paramètre par défaut ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "538066ab-6f08-50ef-acc7-a00b435944ce",
+        "position": 1,
+        "label": "N'importe où dans la liste"
+       },
+       {
+        "id": "8ed52e90-2d05-5338-92a4-fc3ba3f208ad",
+        "position": 2,
+        "label": "Les paramètres par défaut n'existent pas en C++"
+       },
+       {
+        "id": "b80a3810-1644-56e8-b1d3-640f8126e681",
+        "position": 3,
+        "label": "En premier"
+       },
+       {
+        "id": "1b9a752f-8fb5-5e9f-8cc6-0ca5061b6433",
+        "position": 4,
+        "label": "En fin de liste"
+       }
+      ],
+      "correct": [
+       "1b9a752f-8fb5-5e9f-8cc6-0ca5061b6433"
+      ],
+      "explanation": "Les paramètres par défaut se placent à la fin : sinon le compilateur ne pourrait pas savoir à quels paramètres correspondent les arguments fournis."
+     },
+     {
+      "id": "16b97caf-ef31-5728-b0d3-057b3257ed31",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que vaut s.substr(0, 3) si s vaut \"Bonjour\" ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8cb2b163-153a-5bad-bf6c-0b7bd8a6324d",
+        "position": 1,
+        "label": "\"Bon\""
+       },
+       {
+        "id": "69ead3d9-6f5e-5526-8423-847c50c68240",
+        "position": 2,
+        "label": "\"onj\""
+       },
+       {
+        "id": "bd89cb6b-b303-53b0-910c-03532ed65871",
+        "position": 3,
+        "label": "\"Bonj\""
+       },
+       {
+        "id": "d6940579-16e3-5338-8ca0-725be9be1c33",
+        "position": 4,
+        "label": "\"our\""
+       }
+      ],
+      "correct": [
+       "8cb2b163-153a-5bad-bf6c-0b7bd8a6324d"
+      ],
+      "explanation": "substr(debut, longueur) extrait 3 caractères à partir de l'indice 0 : \"Bon\"."
+     },
+     {
+      "id": "de577ec4-f099-5926-8d05-3daa11fd355d",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que renvoie s.find('z') si s ne contient pas de 'z' ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "85af28ba-c42a-5fb1-b0d9-b748aa83d3e5",
+        "position": 1,
+        "label": "-1"
+       },
+       {
+        "id": "fcd8d203-0aa7-515e-b23d-d1b2a5803e6a",
+        "position": 2,
+        "label": "0"
+       },
+       {
+        "id": "2bc806ac-7ec9-5e16-98e2-276b33f0cdc6",
+        "position": 3,
+        "label": "std::string::npos"
+       },
+       {
+        "id": "2ed7ad50-9389-50aa-81be-b4da335b2016",
+        "position": 4,
+        "label": "Une exception"
+       }
+      ],
+      "correct": [
+       "2bc806ac-7ec9-5e16-98e2-276b33f0cdc6"
+      ],
+      "explanation": "find renvoie la constante std::string::npos quand l'élément est absent ; on compare le résultat à npos."
+     },
+     {
+      "id": "e1132ed5-9fe9-5689-8afc-6705f3243197",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quelle est la différence entre v[i] et v.at(i) pour un std::vector ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "187e1cd5-251e-599e-b9be-a9e439b753d8",
+        "position": 1,
+        "label": "Aucune"
+       },
+       {
+        "id": "be9ad028-58dc-500d-a0e0-c8b990238614",
+        "position": 2,
+        "label": "v[i] est interdit en C++20"
+       },
+       {
+        "id": "ac5ee891-1a9a-5303-95b6-b2aff41cffc0",
+        "position": 3,
+        "label": "at(i) vérifie l'indice et lève std::out_of_range s'il est invalide ; v[i] ne vérifie rien"
+       },
+       {
+        "id": "925ac66b-cd8a-5192-9c20-dbe8592b1fef",
+        "position": 4,
+        "label": "at(i) renvoie une copie, v[i] une référence"
+       }
+      ],
+      "correct": [
+       "ac5ee891-1a9a-5303-95b6-b2aff41cffc0"
+      ],
+      "explanation": "v[i] n'effectue aucun contrôle (un indice invalide est un comportement indéfini) ; at(i) contrôle et lève une exception."
+     },
+     {
+      "id": "4a9671c3-12f2-50d3-9cb4-2127ee8c96b6",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Qu'affiche ce programme ?",
+      "code": "#include <iostream>\n#include <vector>\nint main() {\n    std::vector<int> v{1, 2, 3};\n    for (auto& x : v) x *= 10;\n    std::cout << v[1] << '\\n';\n}",
+      "points": 2,
+      "options": [
+       {
+        "id": "c2f5d318-2e25-5766-975e-1d4e2b2357e8",
+        "position": 1,
+        "label": "20"
+       },
+       {
+        "id": "5c2f3e01-0443-5c1b-938c-c179d277c83e",
+        "position": 2,
+        "label": "2"
+       },
+       {
+        "id": "804fbb82-41fd-5c02-a24c-69d78da42ef9",
+        "position": 3,
+        "label": "10"
+       },
+       {
+        "id": "06c2e3cf-5b7d-51b0-9c2b-fdd3d54bfa7d",
+        "position": 4,
+        "label": "30"
+       }
+      ],
+      "correct": [
+       "c2f5d318-2e25-5766-975e-1d4e2b2357e8"
+      ],
+      "explanation": "auto& donne une référence vers chaque élément : la boucle les multiplie tous par 10, et v[1] (deuxième élément) vaut 20."
+     }
+    ]
+   }
+  },
+  {
+   "id": "12a1596d-3e5f-5fb2-b609-816faa690087",
+   "position": 3,
+   "title": "Classes et RAII",
+   "description": "Créer des classes, contrôler la durée de vie des objets et gérer les ressources automatiquement.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "a1dbcdc8-0f80-5f5b-8b85-1037ade3b0a5",
+     "slug": "classes-objets",
+     "title": "Classes et objets",
+     "summary": "Attributs, méthodes, encapsulation et méthodes const.",
+     "content_md": "## De la structure à la classe\n\nEn C, une `struct` regroupe des données, et des fonctions séparées les manipulent. En C++, une **classe** réunit les **données** (les *attributs*) et les **fonctions** qui agissent dessus (les *méthodes*). Une variable d'un type classe s'appelle un **objet**.\n\n```cpp\n#include <iostream>\n#include <string>\n\nstruct Point {\n    double x;\n    double y;\n\n    void deplacer(double dx, double dy) {\n        x += dx;\n        y += dy;\n    }\n};\n\nint main() {\n    Point p{1.0, 2.0};\n    p.deplacer(3.0, -1.0);\n    std::cout << \"(\" << p.x << \", \" << p.y << \")\\n\";\n}\n```\n\n```text\n(4, 1)\n```\n\nLa méthode `deplacer` est déclarée **dans** la structure : elle accède directement à `x` et `y`, ceux de l'objet sur lequel on l'appelle (`p`). On appelle une méthode avec le point : `objet.methode(…)`.\n\n## L'encapsulation : `public` et `private`\n\nDans l'exemple précédent, n'importe quel code peut écrire `p.x = …`. Pour un point, ce n'est pas grave. Pour un compte bancaire, si : rien n'empêcherait d'écrire `compte.solde = -5000;`.\n\nL'**encapsulation** consiste à **cacher** les données et à n'autoriser leur modification qu'à travers des méthodes qui vérifient les règles :\n\n```cpp\n#include <iostream>\n#include <string>\n\nclass Compte {\npublic:\n    void deposer(double montant) {\n        if (montant > 0) {\n            solde_ += montant;\n        }\n    }\n\n    bool retirer(double montant) {\n        if (montant <= 0 || montant > solde_) {\n            return false;            // retrait refusé\n        }\n        solde_ -= montant;\n        return true;\n    }\n\n    double solde() const {\n        return solde_;\n    }\n\nprivate:\n    double solde_ = 0.0;\n};\n\nint main() {\n    Compte compte;\n    compte.deposer(100);\n    std::cout << std::boolalpha << compte.retirer(30) << '\\n';\n    std::cout << compte.retirer(500) << '\\n';\n    std::cout << \"Solde : \" << compte.solde() << '\\n';\n}\n```\n\n```text\ntrue\nfalse\nSolde : 70\n```\n\n- `public:` : ce qui suit est accessible de partout (l'**interface** de la classe) ;\n- `private:` : ce qui suit n'est accessible **qu'aux méthodes de la classe**. Écrire `compte.solde_ = -5000;` dans `main` est une erreur de compilation ;\n- `double solde_ = 0.0;` : un **initialiseur de membre**, la valeur de départ de l'attribut.\n\nLa règle que la classe protège (« le solde n'est jamais négatif ») s'appelle un **invariant**. Grâce à `private`, seul le code de la classe peut le briser : en cas de bug, vous savez où chercher.\n\n> Convention : beaucoup de projets distinguent les attributs privés par un suffixe `_` (`solde_`) ou un préfixe `m_` (`m_solde`). Choisissez une convention et respectez-la.\n\n## `struct` ou `class` ?\n\nEn C++, `struct` et `class` sont presque identiques. La seule différence : les membres d'une `struct` sont **publics** par défaut, ceux d'une `class` **privés** par défaut.\n\n| Utilisez | Quand |\n|---|---|\n| `struct` | un simple regroupement de données, sans règle à protéger (`Point`, `Date` d'affichage) |\n| `class` | un objet avec un invariant et des méthodes qui le garantissent (`Compte`, `Panier`) |\n\n## Les méthodes `const`\n\nLa méthode `solde()` est suivie du mot-clé `const` : elle **promet de ne pas modifier** l'objet. C'est indispensable pour l'appeler sur un objet constant ou une référence constante :\n\n```cpp\n#include <iostream>\n#include <string>\n\nclass Produit {\npublic:\n    std::string nom = \"Clavier\";\n    double prix = 49.9;\n\n    double prixTtc() const {          // ne modifie rien : const\n        return prix * 1.2;\n    }\n};\n\nvoid afficher(const Produit& p) {     // référence constante\n    std::cout << p.nom << \" : \" << p.prixTtc() << \" euros TTC\\n\";\n}\n\nint main() {\n    Produit clavier;\n    afficher(clavier);\n}\n```\n\n```text\nClavier : 59.88 euros TTC\n```\n\nSi `prixTtc()` n'était pas marquée `const`, l'appel `p.prixTtc()` sur la référence constante serait refusé. Règle simple : **toute méthode qui ne modifie pas l'objet doit être `const`**.\n\n## Définir les méthodes hors de la classe\n\nPour des méthodes longues, on **déclare** la méthode dans la classe et on la **définit** ensuite, avec l'opérateur de portée `::`. C'est la forme utilisée dans les projets, avec la déclaration de classe dans un fichier `.h` et les définitions dans un `.cpp`.\n\n```cpp\n#include <iostream>\n\nclass Rectangle {\npublic:\n    double largeur = 0;\n    double hauteur = 0;\n\n    double aire() const;\n    double perimetre() const;\n};\n\ndouble Rectangle::aire() const {\n    return largeur * hauteur;\n}\n\ndouble Rectangle::perimetre() const {\n    return 2 * (largeur + hauteur);\n}\n\nint main() {\n    Rectangle r;\n    r.largeur = 4;\n    r.hauteur = 2.5;\n    std::cout << r.aire() << ' ' << r.perimetre() << '\\n';\n}\n```\n\n```text\n10 13\n```\n\n`Rectangle::aire` se lit « la méthode `aire` de la classe `Rectangle` ».\n\n## Le pointeur `this`\n\nDans une méthode, le mot-clé `this` est un pointeur vers l'objet courant. On s'en sert rarement explicitement, mais il permet par exemple de renvoyer l'objet lui-même pour **enchaîner** les appels :\n\n```cpp\n#include <iostream>\n\nclass Compteur {\npublic:\n    Compteur& ajouter(int n) {\n        valeur_ += n;\n        return *this;            // l'objet lui-même, par référence\n    }\n    int valeur() const { return valeur_; }\n\nprivate:\n    int valeur_ = 0;\n};\n\nint main() {\n    Compteur c;\n    c.ajouter(5).ajouter(10).ajouter(1);\n    std::cout << c.valeur() << '\\n';\n}\n```\n\n```text\n16\n```\n\n## À retenir\n\n- Une classe réunit attributs et méthodes ; un objet est une variable de ce type.\n- `private` cache les données, `public` expose l'interface : c'est l'encapsulation.\n- La classe garantit ses **invariants** en contrôlant toute modification.\n- `struct` : public par défaut ; `class` : privé par défaut.\n- Toute méthode qui ne modifie pas l'objet est marquée `const`.\n\n## Exercices\n\n### Exercice 1 — Classe `Thermostat`\n\nÉcrivez une classe `Thermostat` dont la température de consigne (privée, initialement 19) ne peut être réglée qu'entre 10 et 30 via `regler(int)` ; une valeur hors limites est ignorée. Ajoutez une méthode `consigne() const`.\n\n```solution-cpp\n#include <iostream>\n\nclass Thermostat {\npublic:\n    void regler(int temperature) {\n        if (temperature >= 10 && temperature <= 30) {\n            consigne_ = temperature;\n        }\n    }\n    int consigne() const { return consigne_; }\n\nprivate:\n    int consigne_ = 19;\n};\n\nint main() {\n    Thermostat t;\n    t.regler(22);\n    t.regler(45);          // ignoré\n    std::cout << t.consigne() << '\\n';\n}\n```\n\n```text\n22\n```\n\n### Exercice 2 — Panier\n\nÉcrivez une classe `Panier` qui stocke des prix dans un `std::vector<double>` privé, avec `ajouter(double)`, `nombreArticles() const` et `total() const`.\n\n```solution-cpp\n#include <iostream>\n#include <vector>\n\nclass Panier {\npublic:\n    void ajouter(double prix) {\n        if (prix > 0) {\n            prix_.push_back(prix);\n        }\n    }\n    std::size_t nombreArticles() const { return prix_.size(); }\n    double total() const {\n        double somme = 0;\n        for (double p : prix_) {\n            somme += p;\n        }\n        return somme;\n    }\n\nprivate:\n    std::vector<double> prix_;\n};\n\nint main() {\n    Panier panier;\n    panier.ajouter(12.5);\n    panier.ajouter(7.25);\n    std::cout << panier.nombreArticles() << \" articles, \" << panier.total() << \" euros\\n\";\n}\n```\n\n```text\n2 articles, 19.75 euros\n```\n\n### Exercice 3 — Pourquoi `private` ?\n\nUn collègue propose de rendre `solde_` public « pour simplifier ». Que répondez-vous ?\n\n```solution-text\nUn attribut public peut être modifié de n'importe où (compte.solde_ = -5000), ce qui permet de briser\nl'invariant « solde jamais négatif » sans passer par les contrôles de retirer(). En le gardant privé,\nseules les méthodes de la classe le modifient : la règle est garantie, et l'on pourra changer la\nreprésentation interne plus tard sans modifier le code qui utilise la classe.\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "2978613e-6ece-541f-bf05-d174fb0cb021",
+     "slug": "constructeurs-destructeurs",
+     "title": "Constructeurs, destructeurs et exceptions",
+     "summary": "Initialiser un objet, valider ses données, suivre sa durée de vie.",
+     "content_md": "## Le constructeur : un objet valide dès sa création\n\nUn **constructeur** est une méthode spéciale, du même nom que la classe et sans type de retour, appelée automatiquement à la création de l'objet. Son rôle : garantir que l'objet est **valide dès le départ**.\n\n```cpp\n#include <iostream>\n#include <string>\n\nclass Etudiant {\npublic:\n    Etudiant(std::string nom, int annee)\n        : nom_{std::move(nom)}, annee_{annee} {\n    }\n\n    void presenter() const {\n        std::cout << nom_ << \", inscrit(e) en \" << annee_ << '\\n';\n    }\n\nprivate:\n    std::string nom_;\n    int annee_;\n};\n\nint main() {\n    Etudiant e{\"Amina Diallo\", 2025};\n    e.presenter();\n}\n```\n\n```text\nAmina Diallo, inscrit(e) en 2025\n```\n\nLa partie `: nom_{…}, annee_{annee}` est la **liste d'initialisation** : elle initialise les attributs **avant** l'exécution du corps du constructeur. C'est la forme à privilégier (plutôt qu'une affectation dans le corps) : elle évite une initialisation suivie d'une affectation, et c'est la seule possible pour les attributs `const` ou références.\n\n`std::move(nom)` (en-tête `<utility>`, inclus ici par `<string>`) **déplace** le texte reçu dans l'attribut au lieu de le copier. Nous expliquons le déplacement dans la leçon suivante ; retenez la forme « paramètre par valeur + `std::move` » pour les chaînes reçues par un constructeur.\n\n> Les attributs sont initialisés dans **l'ordre de leur déclaration dans la classe**, pas dans l'ordre de la liste. Écrivez la liste dans le même ordre pour éviter les surprises (g++ avertit sinon, avec `-Wall`).\n\n## Plusieurs constructeurs et constructeur par défaut\n\nLes constructeurs se surchargent comme les fonctions. Un constructeur sans paramètre est le **constructeur par défaut** :\n\n```cpp\n#include <iostream>\n\nclass Duree {\npublic:\n    Duree() = default;                              // 0 minute\n    explicit Duree(int minutes) : minutes_{minutes} {}\n    Duree(int heures, int minutes) : minutes_{heures * 60 + minutes} {}\n\n    int minutes() const { return minutes_; }\n\nprivate:\n    int minutes_ = 0;\n};\n\nint main() {\n    Duree a;\n    Duree b{90};\n    Duree c{1, 45};\n    std::cout << a.minutes() << ' ' << b.minutes() << ' ' << c.minutes() << '\\n';\n}\n```\n\n```text\n0 90 105\n```\n\n- `= default` demande au compilateur de générer le constructeur par défaut ; il utilise ici l'initialiseur `minutes_ = 0` ;\n- dès que vous écrivez un constructeur, le compilateur ne génère plus le constructeur par défaut : il faut le demander ;\n- `explicit` interdit les **conversions implicites** : sans lui, une fonction attendant une `Duree` accepterait un simple `int` (`attendre(90)`), ce qui masque souvent une erreur. Marquez `explicit` les constructeurs à un seul paramètre.\n\n## Refuser un objet invalide : les exceptions\n\nQue faire si on demande `Etudiant{\"\", 2025}` ? Un constructeur ne renvoie rien : pour signaler l'erreur, il **lève une exception** avec `throw`. L'objet n'est alors pas créé, et l'exception remonte jusqu'à un bloc `try … catch` qui la traite.\n\n```cpp\n#include <iostream>\n#include <stdexcept>\n#include <string>\n\nclass Note {\npublic:\n    explicit Note(double valeur) : valeur_{valeur} {\n        if (valeur < 0 || valeur > 20) {\n            throw std::invalid_argument(\"note hors de l'intervalle 0-20\");\n        }\n    }\n    double valeur() const { return valeur_; }\n\nprivate:\n    double valeur_;\n};\n\nint main() {\n    try {\n        Note a{15.5};\n        std::cout << \"Note créée : \" << a.valeur() << '\\n';\n        Note b{25};\n        std::cout << \"Cette ligne n'est jamais affichée\\n\";\n    } catch (const std::invalid_argument& e) {\n        std::cout << \"Erreur : \" << e.what() << '\\n';\n    }\n    std::cout << \"Le programme continue\\n\";\n}\n```\n\n```text\nNote créée : 15.5\nErreur : note hors de l'intervalle 0-20\nLe programme continue\n```\n\n- `throw` interrompt immédiatement l'exécution et remonte les appels jusqu'au premier `catch` compatible ;\n- on intercepte une exception **par référence constante** (`const std::invalid_argument& e`) ; `e.what()` renvoie le message ;\n- l'en-tête `<stdexcept>` fournit des exceptions standard : `std::invalid_argument`, `std::out_of_range`, `std::runtime_error`… et toutes dérivent de `std::exception`, que l'on peut intercepter en dernier recours ;\n- une exception non interceptée termine le programme.\n\n> Les exceptions servent aux situations **exceptionnelles** (donnée invalide, fichier introuvable) ; pas au déroulement normal du programme.\n\n## Le destructeur et la durée de vie\n\nLe **destructeur** `~NomDeLaClasse()` est appelé automatiquement quand l'objet **disparaît**. Pour une variable locale, c'est à la fin du bloc `{ }` où elle est déclarée. Observons-le :\n\n```cpp\n#include <iostream>\n#include <string>\n\nclass Trace {\npublic:\n    explicit Trace(std::string nom) : nom_{std::move(nom)} {\n        std::cout << \"Construction de \" << nom_ << '\\n';\n    }\n    ~Trace() {\n        std::cout << \"Destruction de \" << nom_ << '\\n';\n    }\n\nprivate:\n    std::string nom_;\n};\n\nint main() {\n    Trace a{\"A\"};\n    {\n        Trace b{\"B\"};\n        Trace c{\"C\"};\n        std::cout << \"Fin du bloc intérieur\\n\";\n    }\n    std::cout << \"Fin de main\\n\";\n}\n```\n\n```text\nConstruction de A\nConstruction de B\nConstruction de C\nFin du bloc intérieur\nDestruction de C\nDestruction de B\nFin de main\nDestruction de A\n```\n\nDeux règles fondamentales :\n\n1. la destruction est **automatique** et **déterministe** : on sait exactement quand elle a lieu (pas de ramasse-miettes comme en Java ou en Python) ;\n2. les objets d'un même bloc sont détruits **dans l'ordre inverse** de leur construction.\n\nCes deux propriétés sont la base de la technique RAII, sujet de la leçon suivante.\n\n## Afficher un objet avec `<<`\n\nOn peut définir l'opérateur `<<` pour afficher un objet comme un type de base : c'est la **surcharge d'opérateur**.\n\n```cpp\n#include <iostream>\n\nclass Fraction {\npublic:\n    Fraction(int numerateur, int denominateur)\n        : num_{numerateur}, den_{denominateur} {}\n    int num() const { return num_; }\n    int den() const { return den_; }\n\nprivate:\n    int num_;\n    int den_;\n};\n\nstd::ostream& operator<<(std::ostream& flux, const Fraction& f) {\n    return flux << f.num() << '/' << f.den();\n}\n\nint main() {\n    Fraction f{3, 4};\n    std::cout << \"f = \" << f << '\\n';\n}\n```\n\n```text\nf = 3/4\n```\n\nLa fonction reçoit le flux par référence et le **renvoie**, ce qui permet d'enchaîner les `<<`.\n\n## À retenir\n\n- Le constructeur rend l'objet valide dès sa création ; initialisez les attributs dans la **liste d'initialisation**.\n- `= default` pour le constructeur par défaut ; `explicit` sur les constructeurs à un paramètre.\n- Une donnée invalide → `throw std::invalid_argument(…)` ; interception avec `try { } catch (const … & e) { }`.\n- Le destructeur `~Classe()` est appelé automatiquement à la fin de la portée, dans l'ordre inverse des constructions.\n- `operator<<` permet d'afficher un objet avec `std::cout`.\n\n## Exercices\n\n### Exercice 1 — Produit validé\n\nÉcrivez une classe `Produit` dont le constructeur reçoit un nom et un prix, et lève `std::invalid_argument` si le prix est négatif. Testez avec un prix valide puis un prix de `-3`.\n\n```solution-cpp\n#include <iostream>\n#include <stdexcept>\n#include <string>\n\nclass Produit {\npublic:\n    Produit(std::string nom, double prix) : nom_{std::move(nom)}, prix_{prix} {\n        if (prix < 0) {\n            throw std::invalid_argument(\"prix négatif pour \" + nom_);\n        }\n    }\n    const std::string& nom() const { return nom_; }\n\nprivate:\n    std::string nom_;\n    double prix_;\n};\n\nint main() {\n    try {\n        Produit souris{\"Souris\", 19.9};\n        std::cout << souris.nom() << \" créé\\n\";\n        Produit erreur{\"Écran\", -3};\n    } catch (const std::invalid_argument& e) {\n        std::cout << \"Refusé : \" << e.what() << '\\n';\n    }\n}\n```\n\n```text\nSouris créé\nRefusé : prix négatif pour Écran\n```\n\n### Exercice 2 — Prédisez l'affichage\n\nAvec la classe `Trace` de la leçon, qu'affiche ce `main` ? `Trace x{\"X\"}; for (int i = 0; i < 2; ++i) { Trace t{\"T\"}; }`\n\n```solution-cpp\n#include <iostream>\n#include <string>\n\nclass Trace {\npublic:\n    explicit Trace(std::string nom) : nom_{std::move(nom)} {\n        std::cout << \"Construction de \" << nom_ << '\\n';\n    }\n    ~Trace() {\n        std::cout << \"Destruction de \" << nom_ << '\\n';\n    }\n\nprivate:\n    std::string nom_;\n};\n\nint main() {\n    Trace x{\"X\"};\n    for (int i = 0; i < 2; ++i) {\n        Trace t{\"T\"};\n    }\n}\n```\n\n```text\nConstruction de X\nConstruction de T\nDestruction de T\nConstruction de T\nDestruction de T\nDestruction de X\n```\n\nÀ chaque tour, `t` est créé puis détruit à la fin du bloc de la boucle ; `x` est détruit en dernier, à la fin de `main`.\n\n### Exercice 3 — Affichage d'une durée\n\nAjoutez à la classe `Duree` un `operator<<` qui affiche `1 h 45 min` pour 105 minutes.\n\n```solution-cpp\n#include <iostream>\n\nclass Duree {\npublic:\n    explicit Duree(int minutes) : minutes_{minutes} {}\n    int minutes() const { return minutes_; }\n\nprivate:\n    int minutes_;\n};\n\nstd::ostream& operator<<(std::ostream& flux, const Duree& d) {\n    return flux << d.minutes() / 60 << \" h \" << d.minutes() % 60 << \" min\";\n}\n\nint main() {\n    std::cout << Duree{105} << '\\n';\n}\n```\n\n```text\n1 h 45 min\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "ae2b3bd2-4c31-5a5f-9b33-63c03e1faf05",
+     "slug": "raii-pointeurs-intelligents",
+     "title": "RAII et pointeurs intelligents",
+     "summary": "Ressources libérées automatiquement, unique_ptr, shared_ptr et déplacement.",
+     "content_md": "## Le problème : les ressources gérées à la main\n\nUne **ressource** est quelque chose qu'il faut acquérir puis **rendre** : de la mémoire allouée, un fichier ouvert, une connexion réseau, un verrou. En C, et en C++ « à l'ancienne », on écrit :\n\n```cpp\n#include <iostream>\n\nint calculer(bool erreur) {\n    int* tableau = new int[1000];   // acquisition\n    if (erreur) {\n        return -1;                  // oubli : la mémoire n'est jamais libérée !\n    }\n    tableau[0] = 42;\n    int resultat = tableau[0];\n    delete[] tableau;               // libération\n    return resultat;\n}\n\nint main() {\n    std::cout << calculer(false) << '\\n';\n    std::cout << calculer(true) << '\\n';\n}\n```\n\n```text\n42\n-1\n```\n\nLe programme fonctionne en apparence, mais le second appel provoque une **fuite de mémoire** (*memory leak*) : le `return` anticipé saute le `delete[]`. Même problème si une exception est levée entre l'acquisition et la libération. Plus le code grandit, plus il y a de chemins de sortie, et plus il est difficile de n'en oublier aucun.\n\n## La solution : RAII\n\n**RAII** (*Resource Acquisition Is Initialization*, « l'acquisition d'une ressource est une initialisation ») est **l'idée centrale du C++** :\n\n1. on confie chaque ressource à un **objet** ;\n2. le **constructeur** acquiert la ressource ;\n3. le **destructeur** la libère.\n\nComme le destructeur est appelé automatiquement à la fin de la portée — quelle que soit la sortie : fin normale, `return`, exception — la ressource est **toujours** libérée. Voici une classe RAII minimale, qui simule une connexion :\n\n```cpp\n#include <iostream>\n#include <stdexcept>\n#include <string>\n\nclass Connexion {\npublic:\n    explicit Connexion(std::string serveur) : serveur_{std::move(serveur)} {\n        std::cout << \"Ouverture de \" << serveur_ << '\\n';\n    }\n    ~Connexion() {\n        std::cout << \"Fermeture de \" << serveur_ << '\\n';\n    }\n    Connexion(const Connexion&) = delete;            // pas de copie\n    Connexion& operator=(const Connexion&) = delete;\n\nprivate:\n    std::string serveur_;\n};\n\nvoid traiter(bool echec) {\n    Connexion c{\"serveur.exemple.fr\"};\n    if (echec) {\n        throw std::runtime_error(\"traitement impossible\");\n    }\n    std::cout << \"Traitement terminé\\n\";\n}\n\nint main() {\n    traiter(false);\n    try {\n        traiter(true);\n    } catch (const std::runtime_error& e) {\n        std::cout << \"Erreur : \" << e.what() << '\\n';\n    }\n}\n```\n\n```text\nOuverture de serveur.exemple.fr\nTraitement terminé\nFermeture de serveur.exemple.fr\nOuverture de serveur.exemple.fr\nFermeture de serveur.exemple.fr\nErreur : traitement impossible\n```\n\nLors du second appel, l'exception quitte `traiter`, et **la connexion est fermée avant même** que le `catch` ne s'exécute. Les lignes `= delete` interdisent la copie : deux objets qui croiraient posséder la même connexion la fermeraient deux fois.\n\n## Vous utilisez déjà RAII\n\n`std::string` et `std::vector` sont des classes RAII : elles allouent leur mémoire et la libèrent dans leur destructeur. Les fichiers aussi : `std::ofstream` (écriture) et `std::ifstream` (lecture), en-tête `<fstream>`, ferment le fichier automatiquement.\n\n```cpp\n#include <fstream>\n#include <iostream>\n#include <string>\n\nint main() {\n    {\n        std::ofstream fichier{\"notes.txt\"};\n        if (!fichier) {\n            std::cout << \"Impossible de créer le fichier\\n\";\n            return 1;\n        }\n        fichier << \"Amina 15\\n\" << \"Lucas 12\\n\";\n    }   // fermeture automatique ici : les données sont écrites\n\n    std::ifstream lecture{\"notes.txt\"};\n    std::string nom;\n    int note = 0;\n    while (lecture >> nom >> note) {\n        std::cout << nom << \" : \" << note << '\\n';\n    }\n}\n```\n\n```text\nAmina : 15\nLucas : 12\n```\n\nAucun `fclose` : la fermeture a lieu à la fin du bloc. Et la lecture utilise la même syntaxe que `std::cin`.\n\n## `std::unique_ptr` : un propriétaire unique\n\nQuand un objet doit être alloué dynamiquement (taille inconnue, objet polymorphe au module 5, durée de vie à contrôler), on n'écrit plus `new`/`delete` : on utilise un **pointeur intelligent** (*smart pointer*), en-tête `<memory>`.\n\n`std::unique_ptr<T>` **possède** l'objet pointé et le détruit dans son destructeur :\n\n```cpp\n#include <iostream>\n#include <memory>\n#include <string>\n\nclass Document {\npublic:\n    explicit Document(std::string titre) : titre_{std::move(titre)} {\n        std::cout << \"Création de \" << titre_ << '\\n';\n    }\n    ~Document() { std::cout << \"Destruction de \" << titre_ << '\\n'; }\n    const std::string& titre() const { return titre_; }\n\nprivate:\n    std::string titre_;\n};\n\nint main() {\n    auto doc = std::make_unique<Document>(\"Rapport\");\n    std::cout << \"Titre : \" << doc->titre() << '\\n';\n\n    std::unique_ptr<Document> autre = std::move(doc);   // transfert de propriété\n    std::cout << std::boolalpha << (doc == nullptr) << '\\n';\n    std::cout << \"Fin de main\\n\";\n}\n```\n\n```text\nCréation de Rapport\nTitre : Rapport\ntrue\nFin de main\nDestruction de Rapport\n```\n\n- `std::make_unique<T>(arguments)` crée l'objet et son propriétaire en une étape ;\n- `->` accède aux membres, comme avec un pointeur ordinaire ;\n- un `unique_ptr` **ne se copie pas** (il n'y a qu'un propriétaire) : `auto autre = doc;` ne compile pas ;\n- il se **déplace** avec `std::move` : la propriété passe à `autre`, et `doc` devient vide (`nullptr`).\n\n## Le déplacement en deux mots\n\n**Déplacer** un objet, c'est transférer ses ressources vers un autre au lieu de les dupliquer. Pour un `std::vector` d'un million d'éléments, la copie duplique le million d'éléments ; le déplacement se contente de transférer le bloc mémoire. Après `std::move`, l'objet source reste valide mais dans un état non précisé (vide, en pratique pour `std::string` et `std::vector`) : ne l'utilisez plus sans lui réaffecter une valeur.\n\n## `std::shared_ptr` : la propriété partagée\n\nPlus rarement, plusieurs objets doivent **partager** la propriété d'une ressource. `std::shared_ptr` compte ses propriétaires et détruit l'objet quand le dernier disparaît :\n\n```cpp\n#include <iostream>\n#include <memory>\n#include <string>\n\nint main() {\n    auto config = std::make_shared<std::string>(\"mode=production\");\n    std::cout << config.use_count() << '\\n';\n    {\n        auto copie = config;                 // copie autorisée : 2 propriétaires\n        std::cout << config.use_count() << '\\n';\n    }\n    std::cout << config.use_count() << '\\n';\n    std::cout << *config << '\\n';\n}\n```\n\n```text\n1\n2\n1\nmode=production\n```\n\n> Préférez `unique_ptr` par défaut : il ne coûte rien de plus qu'un pointeur brut. N'utilisez `shared_ptr` que si la propriété est **réellement** partagée.\n\n## La règle du zéro\n\nSi vos attributs sont des types RAII (`std::string`, `std::vector`, `std::unique_ptr`…), vous n'avez à écrire **ni destructeur, ni constructeur de copie, ni opérateur d'affectation** : ceux générés par le compilateur font la bonne chose. C'est la **règle du zéro**. Écrire un destructeur n'est nécessaire que dans une classe qui gère elle-même une ressource brute (comme `Connexion`) ; il faut alors aussi décider du sort de la copie et du déplacement (règle « des trois » ou « des cinq »).\n\nUn pointeur brut `T*` reste acceptable pour **observer** un objet sans le posséder (paramètre optionnel, par exemple). Ce qui disparaît du C++ moderne, ce sont les `new` et `delete` écrits à la main.\n\n## À retenir\n\n- RAII : le constructeur acquiert la ressource, le destructeur la libère, quelle que soit la sortie de la portée.\n- `std::string`, `std::vector`, `std::ofstream`/`std::ifstream` sont des classes RAII.\n- `std::make_unique<T>(…)` : propriétaire unique, non copiable, déplaçable avec `std::move`.\n- `std::make_shared<T>(…)` : propriété partagée, comptée ; à utiliser seulement si nécessaire.\n- Règle du zéro : avec des attributs RAII, pas de destructeur à écrire ; plus de `new`/`delete` à la main.\n\n## Exercices\n\n### Exercice 1 — Corrigez la fuite\n\nRéécrivez la fonction `calculer` du début de la leçon sans `new` ni `delete`.\n\n```solution-cpp\n#include <iostream>\n#include <vector>\n\nint calculer(bool erreur) {\n    std::vector<int> tableau(1000);   // 1000 entiers initialisés à 0\n    if (erreur) {\n        return -1;                    // le vector est libéré automatiquement\n    }\n    tableau[0] = 42;\n    return tableau[0];\n}\n\nint main() {\n    std::cout << calculer(false) << '\\n';\n    std::cout << calculer(true) << '\\n';\n}\n```\n\n```text\n42\n-1\n```\n\nAttention aux parenthèses : `std::vector<int>(1000)` crée 1000 éléments, alors que `std::vector<int>{1000}` crée un seul élément valant 1000.\n\n### Exercice 2 — Chronomètre de portée\n\nÉcrivez une classe RAII `Section` qui affiche `>> début de <nom>` à sa construction et `<< fin de <nom>` à sa destruction, et utilisez-la dans deux blocs imbriqués.\n\n```solution-cpp\n#include <iostream>\n#include <string>\n\nclass Section {\npublic:\n    explicit Section(std::string nom) : nom_{std::move(nom)} {\n        std::cout << \">> début de \" << nom_ << '\\n';\n    }\n    ~Section() { std::cout << \"<< fin de \" << nom_ << '\\n'; }\n    Section(const Section&) = delete;\n    Section& operator=(const Section&) = delete;\n\nprivate:\n    std::string nom_;\n};\n\nint main() {\n    Section principale{\"chargement\"};\n    {\n        Section interne{\"lecture du fichier\"};\n    }\n}\n```\n\n```text\n>> début de chargement\n>> début de lecture du fichier\n<< fin de lecture du fichier\n<< fin de chargement\n```\n\n### Exercice 3 — unique_ptr ou shared_ptr ?\n\nPour chaque cas, choisissez : (a) un objet `Partie` créé dynamiquement et possédé par une seule classe `Jeu` ; (b) une image en cache utilisée par plusieurs fenêtres, qui doit rester en mémoire tant qu'au moins une fenêtre l'affiche.\n\n```solution-text\n(a) std::unique_ptr<Partie> : un seul propriétaire, coût nul, destruction automatique avec le Jeu.\n(b) std::shared_ptr<Image> : plusieurs propriétaires ; l'image est détruite quand la dernière fenêtre\n    qui la référence disparaît.\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "d91c0251-0f7d-5347-95e0-183932a8b355",
+    "title": "Quiz — Classes et RAII",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "62fe769b-16ae-58d0-8d41-45fa9c5c4b22",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle est la différence entre struct et class en C++ ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ccad2c7f-ff70-5c49-a121-76ba0995c615",
+        "position": 1,
+        "label": "Les membres sont publics par défaut dans une struct, privés par défaut dans une class"
+       },
+       {
+        "id": "24721d46-e16b-5711-b849-ec07babfd830",
+        "position": 2,
+        "label": "struct ne peut pas avoir de méthodes"
+       },
+       {
+        "id": "06c631f0-df36-5ced-9786-ed7d60cf8bf3",
+        "position": 3,
+        "label": "class est réservée à l'héritage"
+       },
+       {
+        "id": "ee87ec4c-ad88-504f-a40e-06a87800c56d",
+        "position": 4,
+        "label": "Il n'y en a aucune"
+       }
+      ],
+      "correct": [
+       "ccad2c7f-ff70-5c49-a121-76ba0995c615"
+      ],
+      "explanation": "struct et class sont presque identiques ; seul l'accès par défaut diffère (public pour struct, private pour class)."
+     },
+     {
+      "id": "13d23ef8-956d-51fa-9f68-2acf971afc78",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Pourquoi déclarer un attribut private ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c4f0401f-f960-5af8-bcf5-87348307970a",
+        "position": 1,
+        "label": "Pour accélérer le programme"
+       },
+       {
+        "id": "af3e87ec-aa8c-51e6-be9c-610d5663c6b3",
+        "position": 2,
+        "label": "Pour qu'il ne prenne pas de mémoire"
+       },
+       {
+        "id": "320b7365-5025-50c7-9ae3-167fc49f7a81",
+        "position": 3,
+        "label": "Pour que seules les méthodes de la classe puissent le modifier et garantir ses invariants"
+       },
+       {
+        "id": "bcd09905-9892-5753-bf7e-66dfb9208d22",
+        "position": 4,
+        "label": "Pour pouvoir le modifier depuis main"
+       }
+      ],
+      "correct": [
+       "320b7365-5025-50c7-9ae3-167fc49f7a81"
+      ],
+      "explanation": "L'encapsulation empêche le reste du programme de modifier directement les données : la classe contrôle toute modification et garantit ses règles."
+     },
+     {
+      "id": "13df3677-6c7c-5a48-8b63-96d511e824e0",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que signifie le mot-clé const après une méthode, comme dans double solde() const ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3e63deca-b88d-5d70-af08-8bbdf5cb9dd6",
+        "position": 1,
+        "label": "La méthode renvoie une constante"
+       },
+       {
+        "id": "5da426ae-30c9-5a83-939d-fb0e4b550e0f",
+        "position": 2,
+        "label": "La méthode est évaluée à la compilation"
+       },
+       {
+        "id": "fb8ad686-5cda-59e3-b190-f486a214a9c2",
+        "position": 3,
+        "label": "La méthode ne peut être appelée qu'une fois"
+       },
+       {
+        "id": "6b7d8feb-8fa3-50ab-b424-319fae516d97",
+        "position": 4,
+        "label": "La méthode ne modifie pas l'objet et peut être appelée sur un objet constant"
+       }
+      ],
+      "correct": [
+       "6b7d8feb-8fa3-50ab-b424-319fae516d97"
+      ],
+      "explanation": "Une méthode const promet de ne pas modifier l'objet ; c'est nécessaire pour l'appeler via une référence constante."
+     },
+     {
+      "id": "16b5cacd-ac47-5e14-90dc-e7e2933b45bc",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Dans quel ordre ces objets locaux sont-ils détruits ?",
+      "code": "{\n    Trace a{\"A\"};\n    Trace b{\"B\"};\n    Trace c{\"C\"};\n}",
+      "points": 2,
+      "options": [
+       {
+        "id": "de177957-b5ce-5903-91b1-87c804ea4930",
+        "position": 1,
+        "label": "A, B, C"
+       },
+       {
+        "id": "0814c663-3c35-581f-8b9a-01fff68a26ee",
+        "position": 2,
+        "label": "B, A, C"
+       },
+       {
+        "id": "8b1430be-dcb4-59a1-b03e-11625f084cf6",
+        "position": 3,
+        "label": "C, B, A"
+       },
+       {
+        "id": "05f8b818-3803-57a4-832a-c7c55b2959a7",
+        "position": 4,
+        "label": "L'ordre n'est pas défini"
+       }
+      ],
+      "correct": [
+       "8b1430be-dcb4-59a1-b03e-11625f084cf6"
+      ],
+      "explanation": "Les objets locaux sont détruits automatiquement à la fin du bloc, dans l'ordre inverse de leur construction."
+     },
+     {
+      "id": "fef2b999-41d2-557f-a443-203fed648de8",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quel est l'avantage de la liste d'initialisation : nom_{nom}, annee_{annee} dans un constructeur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7018c6b4-31ad-51ad-a65a-e4ab78fe7200",
+        "position": 1,
+        "label": "Elle initialise les attributs directement, avant le corps du constructeur"
+       },
+       {
+        "id": "f6e930d5-5e7c-5777-912b-e16139384c0a",
+        "position": 2,
+        "label": "Elle est obligatoire pour tous les attributs"
+       },
+       {
+        "id": "370bf60b-2206-5e54-9ea1-cc4e3a85cccb",
+        "position": 3,
+        "label": "Elle rend les attributs publics"
+       },
+       {
+        "id": "b4e7cb76-a686-570a-b282-29758ffb137c",
+        "position": 4,
+        "label": "Elle évite d'écrire un destructeur"
+       }
+      ],
+      "correct": [
+       "7018c6b4-31ad-51ad-a65a-e4ab78fe7200"
+      ],
+      "explanation": "La liste d'initialisation construit les attributs directement avec la bonne valeur, sans initialisation suivie d'une affectation ; elle est indispensable pour les attributs const ou références."
+     },
+     {
+      "id": "b6f2749a-651b-5369-9bd8-10faefe78807",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur les exceptions sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ea8508ba-ba1a-5ef7-8467-5437702ddde4",
+        "position": 1,
+        "label": "Un constructeur peut lever une exception pour refuser des données invalides."
+       },
+       {
+        "id": "42a795ba-3e10-554a-a6a6-44aad2a52a97",
+        "position": 2,
+        "label": "On intercepte de préférence une exception par référence constante."
+       },
+       {
+        "id": "4a9ed69d-a573-5f42-ba21-1b9cd331347d",
+        "position": 3,
+        "label": "Une exception non interceptée est ignorée et le programme continue."
+       },
+       {
+        "id": "54734665-6d5a-5dd7-8f06-790c52f94676",
+        "position": 4,
+        "label": "e.what() renvoie le message de l'exception."
+       }
+      ],
+      "correct": [
+       "ea8508ba-ba1a-5ef7-8467-5437702ddde4",
+       "42a795ba-3e10-554a-a6a6-44aad2a52a97",
+       "54734665-6d5a-5dd7-8f06-790c52f94676"
+      ],
+      "explanation": "Une exception non interceptée termine le programme ; elle n'est jamais ignorée. Les trois autres affirmations sont exactes."
+     },
+     {
+      "id": "b3f7b83c-78dc-5172-82d7-958e7cb86c0d",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que signifie RAII ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8884b134-3e5a-53d1-8241-f0b8cb32bc66",
+        "position": 1,
+        "label": "Une ressource est acquise par le constructeur d'un objet et libérée par son destructeur"
+       },
+       {
+        "id": "ca9af671-c3bc-50e8-b70e-f092e7fb0fa2",
+        "position": 2,
+        "label": "Une technique pour accélérer les accès mémoire"
+       },
+       {
+        "id": "04964306-1945-56dc-95dd-fa40b7ddb2f3",
+        "position": 3,
+        "label": "Un ramasse-miettes intégré au C++"
+       },
+       {
+        "id": "825ab7ee-313f-552b-bd91-00c8202f5b98",
+        "position": 4,
+        "label": "Une règle de nommage des classes"
+       }
+      ],
+      "correct": [
+       "8884b134-3e5a-53d1-8241-f0b8cb32bc66"
+      ],
+      "explanation": "RAII (Resource Acquisition Is Initialization) lie une ressource à la durée de vie d'un objet : le destructeur la libère automatiquement, quelle que soit la sortie de la portée."
+     },
+     {
+      "id": "097107dc-9731-5f49-8fd4-ac4c19adf987",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que se passe-t-il avec ce code ?",
+      "code": "auto a = std::make_unique<int>(5);\nauto b = a;",
+      "points": 2,
+      "options": [
+       {
+        "id": "e40d8024-f81b-5259-ab07-04cc2dd2b863",
+        "position": 1,
+        "label": "b et a partagent l'entier"
+       },
+       {
+        "id": "2d343b42-e9d9-53c8-bfda-d2a58dd9b796",
+        "position": 2,
+        "label": "Erreur de compilation : un unique_ptr ne se copie pas"
+       },
+       {
+        "id": "d3344f8c-532a-5e34-9de6-a03e0a6dfdf3",
+        "position": 3,
+        "label": "b vaut nullptr"
+       },
+       {
+        "id": "aaa0a681-9f1d-5549-8023-696fe57e8227",
+        "position": 4,
+        "label": "L'entier est copié"
+       }
+      ],
+      "correct": [
+       "2d343b42-e9d9-53c8-bfda-d2a58dd9b796"
+      ],
+      "explanation": "unique_ptr a un propriétaire unique : la copie est interdite. Pour transférer la propriété, on écrit auto b = std::move(a);"
+     },
+     {
+      "id": "a04daf5c-34e8-5ffa-9783-4b710bd91fee",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quand un std::shared_ptr détruit-il l'objet qu'il gère ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9f3822ba-b15d-5a0e-acef-cd266341def4",
+        "position": 1,
+        "label": "Dès que l'un de ses propriétaires disparaît"
+       },
+       {
+        "id": "572d6aa0-6fd0-58e8-9f48-d31ad9e5e59c",
+        "position": 2,
+        "label": "Quand le dernier shared_ptr qui le possède disparaît"
+       },
+       {
+        "id": "9b238071-359d-54c6-8840-9216d460e549",
+        "position": 3,
+        "label": "Jamais, il faut appeler delete"
+       },
+       {
+        "id": "a1b84c15-e0e0-5d8e-ac86-e4c6c0cc9ddf",
+        "position": 4,
+        "label": "À la fin du programme seulement"
+       }
+      ],
+      "correct": [
+       "572d6aa0-6fd0-58e8-9f48-d31ad9e5e59c"
+      ],
+      "explanation": "shared_ptr compte ses propriétaires (use_count) et détruit l'objet quand ce compteur tombe à zéro."
+     },
+     {
+      "id": "b9d7f7eb-64ee-5f0f-b26c-c8cd6516207c",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Avec la règle du zéro, une classe dont les attributs sont des std::string et des std::vector n'a pas besoin de destructeur écrit à la main.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "158e24b3-663b-59a5-b33a-b536defafc81",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "66b0da17-459c-5aad-bea9-ccc494343d45",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "158e24b3-663b-59a5-b33a-b536defafc81"
+      ],
+      "explanation": "Ces attributs sont des types RAII : le destructeur généré par le compilateur les détruit correctement, ce qui libère leur mémoire."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bda71e90-df66-5ed5-bde3-036854d3ed6b",
+   "position": 4,
+   "title": "La bibliothèque standard",
+   "description": "Choisir le bon conteneur, utiliser les itérateurs et les algorithmes, écrire des lambdas.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "c8ddbfaf-4226-590c-9caa-05e1e5cf59d4",
+     "slug": "conteneurs",
+     "title": "Les conteneurs",
+     "summary": "vector, array, map, unordered_map et set : lequel choisir ?",
+     "content_md": "## La bibliothèque standard en un coup d'œil\n\nLa **bibliothèque standard** du C++ fournit des **conteneurs** (des structures pour stocker des données), des **algorithmes** (trier, chercher, compter…) et des **itérateurs** qui relient les deux. Ces composants sont des **modèles** (*templates*) : `std::vector<int>`, `std::vector<std::string>`… le type des éléments est donné entre chevrons.\n\nIls sont testés, efficaces et connus de tous les développeurs C++ : avant d'écrire une structure de données vous-même, cherchez si elle existe déjà.\n\n## `std::vector`, encore plus loin\n\n```cpp\n#include <iostream>\n#include <string>\n#include <vector>\n\nstruct Livre {\n    std::string titre;\n    int annee;\n};\n\nint main() {\n    std::vector<Livre> livres;\n    livres.reserve(3);                          // prévoit la place pour 3 éléments\n    livres.push_back(Livre{\"Les Misérables\", 1862});\n    livres.emplace_back(\"Germinal\", 1885);      // construit l'élément sur place\n\n    std::vector<int> v{10, 20, 30, 40};\n    v.insert(v.begin() + 1, 15);                // insère à l'indice 1\n    v.erase(v.begin() + 3);                     // supprime l'indice 3\n    for (int x : v) std::cout << x << ' ';\n    std::cout << '\\n' << livres.size() << \" livres, capacité \" << livres.capacity() << '\\n';\n}\n```\n\n```text\n10 15 20 40\n2 livres, capacité 3\n```\n\n- `reserve(n)` réserve la mémoire à l'avance : utile quand on connaît le nombre d'éléments, pour éviter des réallocations successives ;\n- `emplace_back(arguments)` construit l'élément directement dans le vector ;\n- `insert` et `erase` prennent une **position** sous forme d'itérateur (`v.begin() + i`, voir leçon suivante). Ils décalent tous les éléments suivants : sur un grand vector, ils sont coûteux au milieu, rapides à la fin.\n\n> Les éléments d'un vector sont **contigus** en mémoire, ce qui le rend très rapide à parcourir : c'est pourquoi il reste le meilleur choix dans la grande majorité des cas, même face à des structures théoriquement plus adaptées.\n\n## `std::array` : taille fixe\n\nQuand la taille est connue à la compilation, `std::array<T, N>` (en-tête `<array>`) remplace le tableau du C, sans aucun surcoût, mais avec `size()`, `at()` et la copie :\n\n```cpp\n#include <array>\n#include <iostream>\n\nint main() {\n    std::array<int, 7> ventes{12, 8, 15, 9, 20, 25, 5};\n    int total = 0;\n    for (int v : ventes) total += v;\n    std::cout << ventes.size() << \" jours, \" << total << \" ventes\\n\";\n}\n```\n\n```text\n7 jours, 94 ventes\n```\n\n## `std::map` : associer des clés à des valeurs\n\n`std::map<Cle, Valeur>` (en-tête `<map>`) est un **dictionnaire** : il associe chaque clé unique à une valeur, et conserve les clés **triées**.\n\n```cpp\n#include <iostream>\n#include <map>\n#include <string>\n\nint main() {\n    std::map<std::string, int> stock;\n    stock[\"pommes\"] = 50;\n    stock[\"bananes\"] = 30;\n    stock[\"cerises\"] = 12;\n    stock[\"pommes\"] -= 5;                      // modification\n\n    for (const auto& [produit, quantite] : stock) {\n        std::cout << produit << \" : \" << quantite << '\\n';\n    }\n\n    if (stock.contains(\"kiwis\")) {\n        std::cout << \"Kiwis en stock\\n\";\n    } else {\n        std::cout << \"Pas de kiwis\\n\";\n    }\n    std::cout << stock.size() << \" produits\\n\";\n}\n```\n\n```text\nbananes : 30\ncerises : 12\npommes : 45\nPas de kiwis\n3 produits\n```\n\n- la boucle d'intervalle donne des paires clé-valeur, que la liaison structurée `[produit, quantite]` sépare ; l'ordre est **alphabétique** (tri des clés) ;\n- `contains(cle)` (C++20) teste la présence d'une clé ; avant C++20, on utilisait `find(cle) != stock.end()` ;\n- `at(cle)` lève `std::out_of_range` si la clé est absente.\n\n> Piège : `stock[\"kiwis\"]` en **lecture** crée la clé `\"kiwis\"` avec la valeur 0 si elle n'existe pas ! Pour tester une présence, utilisez `contains` ou `find`, jamais `[]`.\n\nCette particularité de `[]` est en revanche idéale pour **compter** :\n\n```cpp\n#include <iostream>\n#include <map>\n#include <sstream>\n#include <string>\n\nint main() {\n    std::istringstream texte{\"le chat et le chien et le lapin\"};\n    std::map<std::string, int> frequences;\n    std::string mot;\n    while (texte >> mot) {\n        ++frequences[mot];        // crée la clé à 0 si besoin, puis ajoute 1\n    }\n    for (const auto& [m, n] : frequences) {\n        std::cout << m << \" \" << n << '\\n';\n    }\n}\n```\n\n```text\nchat 1\nchien 1\net 2\nlapin 1\nle 3\n```\n\n## `std::unordered_map` : sans ordre, plus rapide en moyenne\n\n`std::unordered_map` (en-tête `<unordered_map>`) s'utilise comme `std::map`, mais range les clés dans une **table de hachage** : la recherche est en moyenne en temps constant, plus rapide qu'une `map` sur de gros volumes, mais l'**ordre de parcours n'est pas défini** (il peut varier d'une implémentation à l'autre).\n\n```cpp\n#include <iostream>\n#include <string>\n#include <unordered_map>\n\nint main() {\n    std::unordered_map<std::string, std::string> capitales{\n        {\"France\", \"Paris\"}, {\"Italie\", \"Rome\"}, {\"Japon\", \"Tokyo\"}};\n    std::cout << capitales.at(\"Italie\") << '\\n';\n    std::cout << capitales.count(\"Espagne\") << '\\n';\n}\n```\n\n```text\nRome\n0\n```\n\n## `std::set` : des valeurs uniques et triées\n\n`std::set<T>` (en-tête `<set>`) stocke des valeurs **sans doublon**, triées :\n\n```cpp\n#include <iostream>\n#include <set>\n#include <string>\n\nint main() {\n    std::set<std::string> tags{\"cpp\", \"web\", \"cpp\", \"algo\", \"web\"};\n    tags.insert(\"debutant\");\n    for (const auto& t : tags) std::cout << t << ' ';\n    std::cout << '\\n' << tags.size() << \" tags distincts\\n\";\n}\n```\n\n```text\nalgo cpp debutant web\n4 tags distincts\n```\n\n## Quel conteneur choisir ?\n\n| Besoin | Conteneur |\n|---|---|\n| une liste, cas général | `std::vector` |\n| une taille fixe connue à la compilation | `std::array` |\n| associer clé → valeur, parcours trié | `std::map` |\n| associer clé → valeur, recherche rapide, ordre indifférent | `std::unordered_map` |\n| un ensemble de valeurs uniques | `std::set` (ou `std::unordered_set`) |\n\nLa bibliothèque propose aussi `std::deque` (ajouts rapides aux deux extrémités), `std::list` (liste chaînée, rarement le bon choix) ou `std::queue` et `std::stack` (files et piles).\n\n## À retenir\n\n- `std::vector` par défaut ; `reserve`, `emplace_back`, `insert`, `erase`.\n- `std::array<T, N>` remplace les tableaux du C de taille fixe.\n- `std::map` : clés triées ; `++m[cle]` pour compter ; `contains` ou `find` pour tester une clé.\n- `std::unordered_map` : recherche rapide, ordre de parcours non défini.\n- `std::set` : valeurs uniques et triées.\n\n## Exercices\n\n### Exercice 1 — Annuaire\n\nCréez une `std::map<std::string, std::string>` associant trois prénoms à des emails en `@exemple.fr`, puis affichez l'email de `\"Sofia\"` s'il existe, et `Inconnu` pour `\"Paul\"`.\n\n```solution-cpp\n#include <iostream>\n#include <map>\n#include <string>\n\nvoid chercher(const std::map<std::string, std::string>& annuaire, const std::string& nom) {\n    auto it = annuaire.find(nom);\n    if (it != annuaire.end()) {\n        std::cout << nom << \" : \" << it->second << '\\n';\n    } else {\n        std::cout << nom << \" : Inconnu\\n\";\n    }\n}\n\nint main() {\n    std::map<std::string, std::string> annuaire{\n        {\"Amina\", \"amina@exemple.fr\"},\n        {\"Lucas\", \"lucas@exemple.fr\"},\n        {\"Sofia\", \"sofia@exemple.fr\"}};\n    chercher(annuaire, \"Sofia\");\n    chercher(annuaire, \"Paul\");\n}\n```\n\n```text\nSofia : sofia@exemple.fr\nPaul : Inconnu\n```\n\n`find` renvoie un itérateur vers la paire trouvée (`it->first` est la clé, `it->second` la valeur), ou `end()` si la clé est absente.\n\n### Exercice 2 — Lettres distinctes\n\nAffichez les lettres distinctes du mot `\"programmation\"`, triées, à l'aide d'un `std::set<char>`.\n\n```solution-cpp\n#include <iostream>\n#include <set>\n#include <string>\n\nint main() {\n    std::string mot = \"programmation\";\n    std::set<char> lettres(mot.begin(), mot.end());\n    for (char c : lettres) std::cout << c;\n    std::cout << '\\n';\n}\n```\n\n```text\nagimnoprt\n```\n\n### Exercice 3 — Total par catégorie\n\nAvec les dépenses `{\"loyer\", 800}, {\"courses\", 60}, {\"transport\", 45}, {\"courses\", 85}`, calculez le total par catégorie dans une `std::map`.\n\n```solution-cpp\n#include <iostream>\n#include <map>\n#include <string>\n#include <utility>\n#include <vector>\n\nint main() {\n    std::vector<std::pair<std::string, int>> depenses{\n        {\"loyer\", 800}, {\"courses\", 60}, {\"transport\", 45}, {\"courses\", 85}};\n    std::map<std::string, int> totaux;\n    for (const auto& [categorie, montant] : depenses) {\n        totaux[categorie] += montant;\n    }\n    for (const auto& [categorie, total] : totaux) {\n        std::cout << categorie << \" : \" << total << '\\n';\n    }\n}\n```\n\n```text\ncourses : 145\nloyer : 800\ntransport : 45\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "1205d704-5f19-5966-8871-b027e114b856",
+     "slug": "iterateurs-algorithmes",
+     "title": "Itérateurs et algorithmes",
+     "summary": "sort, find, count, accumulate, ranges et suppression d'éléments.",
+     "content_md": "## Les itérateurs : des positions dans un conteneur\n\nUn **itérateur** désigne une **position** dans un conteneur. Il s'utilise comme un pointeur : `*it` donne l'élément, `++it` avance d'une position.\n\n- `c.begin()` désigne le premier élément ;\n- `c.end()` désigne la position **juste après** le dernier (ce n'est pas un élément : ne le déréférencez jamais).\n\n```cpp\n#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<int> v{3, 1, 4};\n    for (auto it = v.begin(); it != v.end(); ++it) {\n        std::cout << *it << ' ';\n    }\n    std::cout << '\\n';\n}\n```\n\n```text\n3 1 4\n```\n\nLa boucle d'intervalle `for (int x : v)` fait exactement cela, en plus lisible. Les itérateurs prennent tout leur intérêt avec les **algorithmes** : un algorithme reçoit un intervalle `[début, fin)` et fonctionne avec **n'importe quel** conteneur qui fournit des itérateurs.\n\n## Trier, inverser, chercher\n\nL'en-tête `<algorithm>` regroupe plus d'une centaine d'algorithmes. Les plus courants :\n\n```cpp\n#include <algorithm>\n#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<int> v{42, 7, 19, 7, 3, 25};\n\n    std::sort(v.begin(), v.end());\n    for (int x : v) std::cout << x << ' ';\n    std::cout << '\\n';\n\n    std::reverse(v.begin(), v.end());\n    for (int x : v) std::cout << x << ' ';\n    std::cout << '\\n';\n\n    std::cout << \"Nombre de 7 : \" << std::count(v.begin(), v.end(), 7) << '\\n';\n\n    auto it = std::find(v.begin(), v.end(), 19);\n    if (it != v.end()) {\n        std::cout << \"19 trouvé à l'indice \" << it - v.begin() << '\\n';\n    }\n}\n```\n\n```text\n3 7 7 19 25 42\n42 25 19 7 7 3\nNombre de 7 : 2\n19 trouvé à l'indice 2\n```\n\n- `std::sort` trie par ordre croissant ;\n- `std::find` renvoie un itérateur vers le premier élément égal, ou `end()` s'il n'y en a pas : **testez toujours** le résultat ;\n- la différence de deux itérateurs d'un vector donne une distance, donc un indice.\n\n## Minimum, maximum et somme\n\n```cpp\n#include <algorithm>\n#include <iostream>\n#include <numeric>\n#include <vector>\n\nint main() {\n    std::vector<double> prix{19.9, 5.5, 42.0, 12.6};\n\n    auto plusCher = std::max_element(prix.begin(), prix.end());\n    auto moinsCher = std::min_element(prix.begin(), prix.end());\n    double total = std::accumulate(prix.begin(), prix.end(), 0.0);\n\n    std::cout << \"Max : \" << *plusCher << \", min : \" << *moinsCher << '\\n';\n    std::cout << \"Total : \" << total << '\\n';\n}\n```\n\n```text\nMax : 42, min : 5.5\nTotal : 80\n```\n\n`std::accumulate` (en-tête `<numeric>`) additionne les éléments à partir d'une valeur initiale. **Piège** : le type du résultat est celui de la valeur initiale. Avec `0` (un `int`) au lieu de `0.0`, chaque somme intermédiaire serait convertie en entier et le résultat faux.\n\n`min_element` et `max_element` renvoient des **itérateurs** (on lit la valeur avec `*`), ce qui permet aussi de connaître la position.\n\n## Les versions « ranges » (C++20)\n\nC++20 a ajouté dans l'espace de noms `std::ranges` des versions des algorithmes qui prennent **directement le conteneur**, sans `begin()`/`end()` :\n\n```cpp\n#include <algorithm>\n#include <iostream>\n#include <string>\n#include <vector>\n\nint main() {\n    std::vector<std::string> noms{\"Lucas\", \"Amina\", \"Sofia\", \"Karim\"};\n    std::ranges::sort(noms);\n    for (const auto& n : noms) std::cout << n << ' ';\n    std::cout << '\\n';\n\n    auto it = std::ranges::find(noms, \"Sofia\");\n    std::cout << std::boolalpha << (it != noms.end()) << '\\n';\n    std::cout << std::ranges::count(noms, \"Paul\") << '\\n';\n}\n```\n\n```text\nAmina Karim Lucas Sofia\ntrue\n0\n```\n\nMoins verbeuses et moins sujettes aux erreurs (impossible de mélanger les itérateurs de deux conteneurs), ces versions sont à privilégier quand votre compilateur prend en charge C++20. Vous rencontrerez cependant longtemps la forme classique dans le code existant.\n\n## Supprimer des éléments\n\nSupprimer toutes les occurrences d'une valeur dans un vector se faisait autrefois avec l'idiome « *erase-remove* ». C++20 fournit des fonctions directes, `std::erase` et `std::erase_if` :\n\n```cpp\n#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<int> v{5, 0, 8, 0, 3, 0};\n    auto retires = std::erase(v, 0);       // supprime tous les 0\n    std::cout << retires << \" éléments supprimés : \";\n    for (int x : v) std::cout << x << ' ';\n    std::cout << '\\n';\n}\n```\n\n```text\n3 éléments supprimés : 5 8 3\n```\n\n`std::erase_if` supprime les éléments qui vérifient une **condition** : nous l'utiliserons avec les lambdas dans la leçon suivante.\n\n> Ne supprimez jamais d'éléments d'un vector **pendant** une boucle d'intervalle sur ce même vector : la suppression invalide les itérateurs utilisés par la boucle, ce qui est un comportement indéfini.\n\n## Éliminer les doublons\n\n`std::unique` regroupe les doublons **consécutifs** : on trie donc d'abord, puis on efface la fin :\n\n```cpp\n#include <algorithm>\n#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<int> v{4, 2, 4, 1, 2, 4};\n    std::sort(v.begin(), v.end());\n    v.erase(std::unique(v.begin(), v.end()), v.end());\n    for (int x : v) std::cout << x << ' ';\n    std::cout << '\\n';\n}\n```\n\n```text\n1 2 4\n```\n\n`std::unique` ne change pas la taille du vector : il déplace les valeurs à garder au début et renvoie un itérateur vers la nouvelle « fin », que l'on passe à `erase`.\n\n## Pourquoi utiliser les algorithmes ?\n\n- Le **nom** dit l'intention : `std::count` se lit mieux qu'une boucle avec un compteur.\n- Ils sont **testés** et optimisés.\n- Ils fonctionnent sur **tous** les conteneurs : `std::find` marche sur un `std::vector`, une `std::list` ou un `std::array`.\n\n## À retenir\n\n- Un itérateur est une position : `*it`, `++it` ; `end()` est après le dernier élément.\n- `<algorithm>` : `sort`, `reverse`, `find`, `count`, `min_element`, `max_element`, `unique`.\n- `<numeric>` : `accumulate` ; attention au type de la valeur initiale (`0.0` pour des `double`).\n- C++20 : `std::ranges::sort(v)`, `std::ranges::find(v, x)` ; `std::erase(v, x)`, `std::erase_if`.\n- Testez toujours le résultat de `find` contre `end()`.\n\n## Exercices\n\n### Exercice 1 — Médiane\n\nTriez `{12, 3, 19, 8, 15}` et affichez la valeur centrale.\n\n```solution-cpp\n#include <algorithm>\n#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<int> v{12, 3, 19, 8, 15};\n    std::ranges::sort(v);\n    std::cout << \"Médiane : \" << v[v.size() / 2] << '\\n';\n}\n```\n\n```text\nMédiane : 12\n```\n\n### Exercice 2 — Écart de températures\n\nAvec `{14.5, 18.0, 9.5, 21.0, 16.5}`, affichez la température maximale, minimale et l'écart entre les deux.\n\n```solution-cpp\n#include <algorithm>\n#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<double> t{14.5, 18.0, 9.5, 21.0, 16.5};\n    double maxi = *std::max_element(t.begin(), t.end());\n    double mini = *std::min_element(t.begin(), t.end());\n    std::cout << maxi << ' ' << mini << \" écart \" << maxi - mini << '\\n';\n}\n```\n\n```text\n21 9.5 écart 11.5\n```\n\nLe déréférencement `*` est sûr ici car le vector n'est pas vide ; sur un vector vide, `max_element` renverrait `end()`.\n\n### Exercice 3 — Corrigez la somme\n\nCe code affiche `6` au lieu de `7.5`. Pourquoi ? `std::vector<double> v{2.5, 2.5, 2.5}; std::cout << std::accumulate(v.begin(), v.end(), 0);`\n\n```solution-cpp\n#include <iostream>\n#include <numeric>\n#include <vector>\n\nint main() {\n    std::vector<double> v{2.5, 2.5, 2.5};\n    std::cout << std::accumulate(v.begin(), v.end(), 0.0) << '\\n';\n}\n```\n\n```text\n7.5\n```\n\nAvec `0`, la valeur initiale est un `int` : chaque somme intermédiaire est convertie en entier (2, puis 4, puis 6). Avec `0.0`, le calcul se fait en `double`.",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "922c9e50-c696-5b16-a4bf-ced47c930fe9",
+     "slug": "lambdas",
+     "title": "Les lambdas",
+     "summary": "Fonctions anonymes, captures et algorithmes personnalisés.",
+     "content_md": "## Qu'est-ce qu'une lambda ?\n\nUne **lambda** est une **fonction anonyme** écrite directement là où on en a besoin. Sa syntaxe :\n\n`[captures](paramètres) { corps }`\n\n```cpp\n#include <iostream>\n#include <string>\n\nint main() {\n    auto carre = [](int n) { return n * n; };\n    auto saluer = [](const std::string& prenom) {\n        std::cout << \"Bonjour \" << prenom << '\\n';\n    };\n    std::cout << carre(7) << '\\n';\n    saluer(\"Emma\");\n}\n```\n\n```text\n49\nBonjour Emma\n```\n\nOn stocke une lambda dans une variable `auto` (son type exact est généré par le compilateur), puis on l'appelle comme une fonction. Le type de retour est déduit du `return`.\n\nLeur vrai intérêt : **personnaliser les algorithmes** de la bibliothèque standard.\n\n## Lambdas et algorithmes\n\nBeaucoup d'algorithmes ont une variante `_if` qui prend un **prédicat** (une fonction qui renvoie `bool`) :\n\n```cpp\n#include <algorithm>\n#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<int> notes{12, 8, 15, 19, 10, 6};\n\n    auto validees = std::ranges::count_if(notes, [](int n) { return n >= 10; });\n    std::cout << validees << \" notes validées\\n\";\n\n    auto it = std::ranges::find_if(notes, [](int n) { return n < 10; });\n    if (it != notes.end()) {\n        std::cout << \"Première note insuffisante : \" << *it << '\\n';\n    }\n\n    bool toutesPositives = std::ranges::all_of(notes, [](int n) { return n >= 0; });\n    std::cout << std::boolalpha << toutesPositives << '\\n';\n}\n```\n\n```text\n4 notes validées\nPremière note insuffisante : 8\ntrue\n```\n\n| Algorithme | Rôle |\n|---|---|\n| `count_if` | compte les éléments qui vérifient le prédicat |\n| `find_if` | premier élément qui le vérifie |\n| `all_of`, `any_of`, `none_of` | tous, au moins un, aucun |\n| `std::erase_if(v, pred)` | supprime ceux qui le vérifient |\n\n## Trier selon un critère\n\n`std::sort` accepte un **comparateur** : une lambda qui reçoit deux éléments et renvoie `true` si le premier doit être placé **avant** le second.\n\n```cpp\n#include <algorithm>\n#include <iostream>\n#include <string>\n#include <vector>\n\nstruct Etudiant {\n    std::string nom;\n    double moyenne;\n};\n\nint main() {\n    std::vector<Etudiant> promo{\n        {\"Lucas\", 12.5}, {\"Amina\", 16.0}, {\"Karim\", 9.5}, {\"Sofia\", 14.0}};\n\n    std::ranges::sort(promo, [](const Etudiant& a, const Etudiant& b) {\n        return a.moyenne > b.moyenne;          // ordre décroissant\n    });\n\n    for (const auto& e : promo) {\n        std::cout << e.nom << \" \" << e.moyenne << '\\n';\n    }\n}\n```\n\n```text\nAmina 16\nSofia 14\nLucas 12.5\nKarim 9.5\n```\n\nLes paramètres sont des `const Etudiant&` : comme pour toute fonction, on évite de copier des objets.\n\nLes versions `ranges` acceptent aussi une **projection** : `std::ranges::sort(promo, {}, &Etudiant::moyenne);` trie par moyenne croissante, sans écrire de comparateur (`{}` désigne le comparateur par défaut, « plus petit que »).\n\n## Les captures : utiliser des variables extérieures\n\nPar défaut, une lambda n'a **pas accès** aux variables locales qui l'entourent. Les **captures**, entre crochets, les lui donnent :\n\n```cpp\n#include <algorithm>\n#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<int> ventes{120, 45, 300, 80, 210};\n    int seuil = 100;\n\n    auto grosses = std::ranges::count_if(ventes, [seuil](int v) { return v > seuil; });\n    std::cout << grosses << \" ventes au-dessus de \" << seuil << '\\n';\n\n    int total = 0;\n    std::ranges::for_each(ventes, [&total](int v) { total += v; });\n    std::cout << \"Total : \" << total << '\\n';\n}\n```\n\n```text\n3 ventes au-dessus de 100\nTotal : 755\n```\n\n| Capture | Effet |\n|---|---|\n| `[seuil]` | copie de `seuil` (lecture seule dans la lambda) |\n| `[&total]` | référence vers `total` (la lambda peut le modifier) |\n| `[=]` | copie de toutes les variables utilisées |\n| `[&]` | référence vers toutes les variables utilisées |\n| `[this]` | accès aux membres de l'objet courant (dans une méthode) |\n\n> Préférez les captures **explicites** (`[seuil, &total]`) : on voit d'un coup d'œil ce que la lambda utilise. Et méfiez-vous des captures par référence dans une lambda conservée plus longtemps que les variables capturées : elle utiliserait des variables détruites.\n\n## Transformer et filtrer\n\n`std::ranges::transform` applique une fonction à chaque élément et écrit le résultat ailleurs ; `std::erase_if` filtre « sur place » :\n\n```cpp\n#include <algorithm>\n#include <iostream>\n#include <string>\n#include <vector>\n\nint main() {\n    std::vector<double> prixHt{10.0, 25.0, 4.5};\n    std::vector<double> prixTtc(prixHt.size());\n    std::ranges::transform(prixHt, prixTtc.begin(), [](double p) { return p * 1.2; });\n    for (double p : prixTtc) std::cout << p << ' ';\n    std::cout << '\\n';\n\n    std::vector<std::string> fichiers{\"cours.pdf\", \"photo.jpg\", \"notes.pdf\", \"video.mp4\"};\n    std::erase_if(fichiers, [](const std::string& f) { return !f.ends_with(\".pdf\"); });\n    for (const auto& f : fichiers) std::cout << f << ' ';\n    std::cout << '\\n';\n}\n```\n\n```text\n12 30 5.4\ncours.pdf notes.pdf\n```\n\nLe vector de destination `prixTtc` doit avoir **la bonne taille** avant `transform` : l'algorithme écrit dans des cases existantes, il n'en crée pas.\n\n## Stocker une lambda : `std::function`\n\nPour passer une lambda à **votre** fonction ou la ranger dans un conteneur, on utilise `std::function<TypeRetour(Paramètres)>` (en-tête `<functional>`) :\n\n```cpp\n#include <functional>\n#include <iostream>\n#include <map>\n#include <string>\n\nint main() {\n    std::map<std::string, std::function<double(double, double)>> operations{\n        {\"+\", [](double a, double b) { return a + b; }},\n        {\"*\", [](double a, double b) { return a * b; }},\n        {\"max\", [](double a, double b) { return a > b ? a : b; }}};\n\n    for (const auto& [nom, f] : operations) {\n        std::cout << nom << \" -> \" << f(6, 4) << '\\n';\n    }\n}\n```\n\n```text\n* -> 24\n+ -> 10\nmax -> 6\n```\n\n`std::function` a un petit coût à l'exécution : pour un simple paramètre de fonction, on peut aussi utiliser `auto` comme type de paramètre (C++20), qui accepte n'importe quelle lambda sans ce coût.\n\n## À retenir\n\n- Lambda : `[captures](paramètres) { corps }`, stockée dans une variable `auto`.\n- Prédicats avec `count_if`, `find_if`, `all_of`, `any_of`, `none_of`, `std::erase_if`.\n- `sort` avec un comparateur `(a, b) -> bool` : `true` si `a` passe avant `b`.\n- Captures : `[x]` par copie, `[&x]` par référence ; préférez les captures explicites.\n- `std::function<R(A…)>` pour stocker une lambda dans une variable ou un conteneur.\n\n## Exercices\n\n### Exercice 1 — Mots courts\n\nAvec `{\"cpp\", \"algorithme\", \"lambda\", \"map\", \"conteneur\"}`, comptez les mots de moins de 4 caractères avec `count_if`.\n\n```solution-cpp\n#include <algorithm>\n#include <iostream>\n#include <string>\n#include <vector>\n\nint main() {\n    std::vector<std::string> mots{\"cpp\", \"algorithme\", \"lambda\", \"map\", \"conteneur\"};\n    auto n = std::ranges::count_if(mots, [](const std::string& m) { return m.size() < 4; });\n    std::cout << n << '\\n';\n}\n```\n\n```text\n2\n```\n\n### Exercice 2 — Tri par longueur puis alphabétique\n\nTriez `{\"poire\", \"kiwi\", \"banane\", \"figue\", \"noix\"}` par longueur croissante, et par ordre alphabétique à longueur égale.\n\n```solution-cpp\n#include <algorithm>\n#include <iostream>\n#include <string>\n#include <vector>\n\nint main() {\n    std::vector<std::string> fruits{\"poire\", \"kiwi\", \"banane\", \"figue\", \"noix\"};\n    std::ranges::sort(fruits, [](const std::string& a, const std::string& b) {\n        if (a.size() != b.size()) {\n            return a.size() < b.size();\n        }\n        return a < b;\n    });\n    for (const auto& f : fruits) std::cout << f << ' ';\n    std::cout << '\\n';\n}\n```\n\n```text\nkiwi noix figue poire banane\n```\n\n### Exercice 3 — Remise conditionnelle\n\nAvec `std::vector<double> prix{80, 15, 120, 40}` et `double remise = 0.1`, appliquez la remise (capturée) aux seuls prix supérieurs à 50, sur place, avec `std::ranges::for_each`.\n\n```solution-cpp\n#include <algorithm>\n#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<double> prix{80, 15, 120, 40};\n    double remise = 0.1;\n    std::ranges::for_each(prix, [remise](double& p) {\n        if (p > 50) {\n            p *= 1 - remise;\n        }\n    });\n    for (double p : prix) std::cout << p << ' ';\n    std::cout << '\\n';\n}\n```\n\n```text\n72 15 108 40\n```\n\nLe paramètre `double& p` est une référence : la lambda modifie directement les éléments du vector.",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "eaf06152-239b-566e-98e7-0f461d7c408c",
+    "title": "Quiz — La bibliothèque standard",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "267bd546-057c-5493-a0fb-bd55c877f1ae",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel conteneur choisir par défaut pour une liste d'éléments ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bbbdafdc-c895-5c9c-b63b-0922a8581c2a",
+        "position": 1,
+        "label": "std::list"
+       },
+       {
+        "id": "1fa7ad31-aa09-52dc-9ade-03f2eeb93448",
+        "position": 2,
+        "label": "std::map"
+       },
+       {
+        "id": "d67ee7a6-e6c0-5f0d-94a8-db75935e6cd9",
+        "position": 3,
+        "label": "std::vector"
+       },
+       {
+        "id": "9955a6ed-b05f-5efe-86f0-4f5e32fa06ef",
+        "position": 4,
+        "label": "std::set"
+       }
+      ],
+      "correct": [
+       "d67ee7a6-e6c0-5f0d-94a8-db75935e6cd9"
+      ],
+      "explanation": "std::vector stocke ses éléments de façon contiguë : il est simple et très rapide à parcourir. C'est le choix par défaut."
+     },
+     {
+      "id": "2c91c21a-bf40-557b-b674-eda7ccbebf12",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que se passe-t-il si l'on lit stock[\"kiwis\"] sur une std::map<std::string, int> qui ne contient pas cette clé ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ebbbde60-1628-5447-bf6a-afe9bd793109",
+        "position": 1,
+        "label": "La clé est créée avec la valeur 0"
+       },
+       {
+        "id": "aac84dc4-796a-571b-8e2f-961da5c4886b",
+        "position": 2,
+        "label": "Une exception est levée"
+       },
+       {
+        "id": "f131b3e9-1279-51de-a752-52f894a51ebe",
+        "position": 3,
+        "label": "Le programme s'arrête"
+       },
+       {
+        "id": "81d78078-6a38-5b76-8869-8ce4fa4daa65",
+        "position": 4,
+        "label": "La valeur -1 est renvoyée"
+       }
+      ],
+      "correct": [
+       "ebbbde60-1628-5447-bf6a-afe9bd793109"
+      ],
+      "explanation": "L'opérateur [] crée la clé absente avec une valeur par défaut (0 pour un int). Pour tester une présence, on utilise contains ou find."
+     },
+     {
+      "id": "1d5fd763-0cef-5db3-b1b6-51c71b354145",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Dans quel ordre une boucle sur une std::map<std::string, int> parcourt-elle les éléments ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "85088725-b333-56f5-9f2f-a1007a9fa98d",
+        "position": 1,
+        "label": "Dans l'ordre d'insertion"
+       },
+       {
+        "id": "76e86a01-6e99-5ea0-9204-80c2916e6e57",
+        "position": 2,
+        "label": "Dans un ordre aléatoire"
+       },
+       {
+        "id": "899ecb1c-4eee-5408-b517-1ebd225a736f",
+        "position": 3,
+        "label": "Dans l'ordre croissant des clés"
+       },
+       {
+        "id": "87bb4c2b-ad0b-56ae-8a18-5b633e66ca74",
+        "position": 4,
+        "label": "Dans l'ordre croissant des valeurs"
+       }
+      ],
+      "correct": [
+       "899ecb1c-4eee-5408-b517-1ebd225a736f"
+      ],
+      "explanation": "std::map maintient ses clés triées ; c'est std::unordered_map dont l'ordre de parcours n'est pas défini."
+     },
+     {
+      "id": "09b761b4-045f-54a4-96ec-3df19d63db70",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Qu'affiche ce programme ?",
+      "code": "#include <iostream>\n#include <set>\nint main() {\n    std::set<int> s{3, 1, 3, 2, 1};\n    std::cout << s.size() << '\\n';\n}",
+      "points": 2,
+      "options": [
+       {
+        "id": "f17b5a7a-64c0-5140-9508-e9eea62a065f",
+        "position": 1,
+        "label": "5"
+       },
+       {
+        "id": "d932aa64-db40-5188-8c18-d22cd16666df",
+        "position": 2,
+        "label": "1"
+       },
+       {
+        "id": "ebd811a0-cc08-5850-b755-ecc49ef878ab",
+        "position": 3,
+        "label": "2"
+       },
+       {
+        "id": "174ace6c-508e-590d-85a2-c0975f2dfc6b",
+        "position": 4,
+        "label": "3"
+       }
+      ],
+      "correct": [
+       "174ace6c-508e-590d-85a2-c0975f2dfc6b"
+      ],
+      "explanation": "Un set ne garde que des valeurs distinctes : {1, 2, 3}, soit 3 éléments."
+     },
+     {
+      "id": "ec52e53d-6f93-576e-b26d-ebd23010e475",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que renvoie std::find(v.begin(), v.end(), x) si x est absent ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "315db607-42eb-5634-9a6d-d8e4e49abb3f",
+        "position": 1,
+        "label": "-1"
+       },
+       {
+        "id": "2910d4af-0045-5d56-8bf7-85b99c68199d",
+        "position": 2,
+        "label": "nullptr"
+       },
+       {
+        "id": "ad0093a4-a612-5a97-8584-74cb405b7af4",
+        "position": 3,
+        "label": "v.end()"
+       },
+       {
+        "id": "6134e46c-0a11-534f-8c1b-5f279ed7069e",
+        "position": 4,
+        "label": "v.begin()"
+       }
+      ],
+      "correct": [
+       "ad0093a4-a612-5a97-8584-74cb405b7af4"
+      ],
+      "explanation": "Les algorithmes de recherche renvoient l'itérateur de fin pour signaler l'absence ; il faut comparer le résultat à v.end()."
+     },
+     {
+      "id": "c73b4a71-bb6a-5963-b101-294136f16980",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Pourquoi std::accumulate(v.begin(), v.end(), 0) donne-t-il un résultat faux pour un vector de double ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e8c32dd4-b0ab-58e9-8b8a-4bc8ffd8d246",
+        "position": 1,
+        "label": "accumulate ne fonctionne qu'avec des int"
+       },
+       {
+        "id": "96cd5320-62d1-5e8b-8d65-9921a07c018c",
+        "position": 2,
+        "label": "Il faut trier le vector avant"
+       },
+       {
+        "id": "c551e458-5bf4-52ab-a6e3-234192fc26c9",
+        "position": 3,
+        "label": "La valeur initiale 0 est un int : chaque somme intermédiaire est convertie en entier"
+       },
+       {
+        "id": "345c09b4-8bf2-52d8-8f04-9cb1770dfdb9",
+        "position": 4,
+        "label": "accumulate renvoie toujours un entier"
+       }
+      ],
+      "correct": [
+       "c551e458-5bf4-52ab-a6e3-234192fc26c9"
+      ],
+      "explanation": "Le type du résultat est celui de la valeur initiale. Il faut écrire 0.0 pour calculer en double."
+     },
+     {
+      "id": "5557182d-8c83-5652-b7e3-f9c7e3c4d9cc",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Quelles écritures trient le vector v par ordre croissant ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b54c267c-8942-5d34-8954-99658b1b0c46",
+        "position": 1,
+        "label": "std::sort(v.begin(), v.end());"
+       },
+       {
+        "id": "ff89ff0d-3d6c-56f5-b53b-610e9cc41eb5",
+        "position": 2,
+        "label": "std::ranges::sort(v);"
+       },
+       {
+        "id": "7e58e4e4-efba-5579-9692-2492fdd2b2a2",
+        "position": 3,
+        "label": "v.sort();"
+       },
+       {
+        "id": "7ed74a61-8440-54e5-a202-5710cfdb190b",
+        "position": 4,
+        "label": "std::sort(v);"
+       }
+      ],
+      "correct": [
+       "b54c267c-8942-5d34-8954-99658b1b0c46",
+       "ff89ff0d-3d6c-56f5-b53b-610e9cc41eb5"
+      ],
+      "explanation": "std::vector n'a pas de méthode sort, et std::sort classique attend deux itérateurs ; std::ranges::sort (C++20) accepte directement le conteneur."
+     },
+     {
+      "id": "4fa2992b-5872-5e9e-87d0-d8cf66de9dfd",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que compte cette instruction ?",
+      "code": "auto n = std::ranges::count_if(notes, [](int x) { return x >= 10; });",
+      "points": 2,
+      "options": [
+       {
+        "id": "ca13e75f-2c1c-507c-a998-5a765b5a0652",
+        "position": 1,
+        "label": "Le nombre de notes supérieures ou égales à 10"
+       },
+       {
+        "id": "7b17e7d1-2e20-54e3-b175-d204b07d11b0",
+        "position": 2,
+        "label": "Le nombre total de notes"
+       },
+       {
+        "id": "72ec28f4-3440-5947-b9ea-8426d1c3f576",
+        "position": 3,
+        "label": "La somme des notes"
+       },
+       {
+        "id": "c91d7cdc-7898-59fe-a6f0-3a21e02dd459",
+        "position": 4,
+        "label": "Le nombre de notes égales à 10"
+       }
+      ],
+      "correct": [
+       "ca13e75f-2c1c-507c-a998-5a765b5a0652"
+      ],
+      "explanation": "count_if compte les éléments pour lesquels la lambda (le prédicat) renvoie true, ici les notes d'au moins 10."
+     },
+     {
+      "id": "8ad1707a-7594-554b-aef0-ec30cc1d5077",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Dans une lambda, que signifie la capture [&total] ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c8a69e51-9797-5276-9ef9-fe141b5e8f2f",
+        "position": 1,
+        "label": "total est copié dans la lambda"
+       },
+       {
+        "id": "c5cae92e-7731-501e-9aea-4302fea0edbd",
+        "position": 2,
+        "label": "La lambda accède à total par référence et peut le modifier"
+       },
+       {
+        "id": "e3dcd891-4ac1-5214-8dcc-8e53a3ef3200",
+        "position": 3,
+        "label": "total est passé en paramètre"
+       },
+       {
+        "id": "84c82d0f-bf67-5bf7-aa3f-9248d4bf58bb",
+        "position": 4,
+        "label": "toutes les variables sont capturées"
+       }
+      ],
+      "correct": [
+       "c5cae92e-7731-501e-9aea-4302fea0edbd"
+      ],
+      "explanation": "Le & capture par référence : la lambda agit sur la variable d'origine. [total] en ferait une copie en lecture seule."
+     },
+     {
+      "id": "70cf5a10-baf7-5985-86a2-d07355d6ce1f",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Un comparateur passé à std::sort doit renvoyer true quand le premier élément doit être placé avant le second.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "acaed9b5-c8a0-5a76-be8c-e72d64d05c72",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "090fd781-2c1e-5a29-95c1-48da7e9f9dbc",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "acaed9b5-c8a0-5a76-be8c-e72d64d05c72"
+      ],
+      "explanation": "C'est la convention « plus petit que » de la bibliothèque standard : sort place a avant b quand comp(a, b) vaut true."
+     }
+    ]
+   }
+  },
+  {
+   "id": "d80979cb-d6dc-52a8-a9f8-6ab313c65cb3",
+   "position": 5,
+   "title": "Héritage, polymorphisme et mini-projet",
+   "description": "Spécialiser des classes, appeler la bonne méthode à l'exécution, puis réaliser un programme complet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "b9437269-7b2c-5ce4-94e2-d16560755333",
+     "slug": "heritage",
+     "title": "L'héritage",
+     "summary": "Classes dérivées, protected, constructeurs et composition.",
+     "content_md": "## L'idée de l'héritage\n\nL'**héritage** permet de définir une classe à partir d'une autre : la **classe dérivée** (ou *fille*) reçoit les attributs et méthodes de la **classe de base** (ou *mère*), et y ajoute ses propres éléments. Il exprime une relation « **est un** » : un `Salarie` **est un** `Employe`, une `Voiture` **est un** `Vehicule`.\n\n```cpp\n#include <iostream>\n#include <string>\n\nclass Vehicule {\npublic:\n    explicit Vehicule(std::string immatriculation)\n        : immatriculation_{std::move(immatriculation)} {}\n\n    void afficher() const {\n        std::cout << \"Véhicule \" << immatriculation_ << '\\n';\n    }\n    const std::string& immatriculation() const { return immatriculation_; }\n\nprivate:\n    std::string immatriculation_;\n};\n\nclass Voiture : public Vehicule {\npublic:\n    Voiture(std::string immatriculation, int places)\n        : Vehicule{std::move(immatriculation)}, places_{places} {}\n\n    int places() const { return places_; }\n\nprivate:\n    int places_;\n};\n\nint main() {\n    Voiture v{\"AB-123-CD\", 5};\n    v.afficher();                          // hérité de Vehicule\n    std::cout << v.places() << \" places\\n\";\n}\n```\n\n```text\nVéhicule AB-123-CD\n5 places\n```\n\n- `class Voiture : public Vehicule` : `Voiture` hérite **publiquement** de `Vehicule` ; ce qui est public dans `Vehicule` reste public dans `Voiture`. C'est la forme d'héritage à utiliser presque toujours ;\n- le constructeur de `Voiture` appelle celui de `Vehicule` **dans sa liste d'initialisation** : la partie « base » de l'objet est construite en premier.\n\n## Ce que la classe dérivée peut voir : `protected`\n\nLes membres **privés** de la base existent dans l'objet dérivé, mais la classe dérivée n'y a **pas accès** directement : `Voiture` doit passer par `immatriculation()`. Le niveau intermédiaire `protected` ouvre l'accès aux classes dérivées seulement :\n\n| Niveau | La classe elle-même | Classes dérivées | Reste du programme |\n|---|---|---|---|\n| `public` | oui | oui | oui |\n| `protected` | oui | oui | non |\n| `private` | oui | non | non |\n\n> Préférez garder les **attributs** privés et offrir des méthodes `protected` ou `public` : si une classe dérivée peut modifier directement un attribut, la base ne peut plus garantir ses invariants.\n\n## Ordre de construction et de destruction\n\n```cpp\n#include <iostream>\n\nclass Base {\npublic:\n    Base() { std::cout << \"Construction Base\\n\"; }\n    ~Base() { std::cout << \"Destruction Base\\n\"; }\n};\n\nclass Derivee : public Base {\npublic:\n    Derivee() { std::cout << \"Construction Derivee\\n\"; }\n    ~Derivee() { std::cout << \"Destruction Derivee\\n\"; }\n};\n\nint main() {\n    Derivee d;\n    std::cout << \"--- objet prêt ---\\n\";\n}\n```\n\n```text\nConstruction Base\nConstruction Derivee\n--- objet prêt ---\nDestruction Derivee\nDestruction Base\n```\n\nLa base est construite **avant** la partie dérivée, et détruite **après** : la classe dérivée peut ainsi compter sur une base valide pendant toute sa vie.\n\n## Redéfinir une méthode… et sa limite\n\nUne classe dérivée peut déclarer une méthode du même nom que dans la base. Mais attention à ce qui se passe quand on manipule l'objet **à travers une référence vers la base** :\n\n```cpp\n#include <iostream>\n#include <string>\n\nclass Employe {\npublic:\n    explicit Employe(std::string nom) : nom_{std::move(nom)} {}\n    double salaireMensuel() const { return 2000; }\n    const std::string& nom() const { return nom_; }\n\nprivate:\n    std::string nom_;\n};\n\nclass Manager : public Employe {\npublic:\n    using Employe::Employe;                    // reprend les constructeurs de Employe\n    double salaireMensuel() const { return 3500; }\n};\n\nvoid afficherPaie(const Employe& e) {\n    std::cout << e.nom() << \" : \" << e.salaireMensuel() << '\\n';\n}\n\nint main() {\n    Manager m{\"Sofia\"};\n    std::cout << \"Direct : \" << m.salaireMensuel() << '\\n';\n    afficherPaie(m);\n}\n```\n\n```text\nDirect : 3500\nSofia : 2000\n```\n\nAppelée directement sur `m`, la version de `Manager` est utilisée. Mais dans `afficherPaie`, qui reçoit un `const Employe&`, c'est la version d'`Employe` qui est appelée : le compilateur choisit la méthode d'après le **type déclaré** (`Employe`), pas d'après l'objet réel. On dit que la méthode de `Manager` **masque** celle de la base sans la remplacer.\n\nPasser un `Manager` là où on attend un `Employe&` est permis, puisqu'un manager **est un** employé. Pour que l'appel choisisse la bonne version selon l'objet réel, il faut le mot-clé `virtual` : c'est le **polymorphisme**, sujet de la leçon suivante.\n\n`using Employe::Employe;` est un raccourci : `Manager` hérite des constructeurs d'`Employe` au lieu de les réécrire.\n\n## Héritage ou composition ?\n\nL'héritage est une relation forte. Une autre façon de réutiliser du code est la **composition** : une classe **contient** un objet d'une autre classe (relation « **a un** »).\n\n```cpp\n#include <iostream>\n#include <string>\n\nclass Moteur {\npublic:\n    explicit Moteur(int puissance) : puissance_{puissance} {}\n    int puissance() const { return puissance_; }\n\nprivate:\n    int puissance_;\n};\n\nclass Voiture {\npublic:\n    Voiture(std::string modele, int puissance)\n        : modele_{std::move(modele)}, moteur_{puissance} {}\n    void decrire() const {\n        std::cout << modele_ << \", \" << moteur_.puissance() << \" ch\\n\";\n    }\n\nprivate:\n    std::string modele_;\n    Moteur moteur_;              // une voiture A UN moteur\n};\n\nint main() {\n    Voiture v{\"Citadine\", 90};\n    v.decrire();\n}\n```\n\n```text\nCitadine, 90 ch\n```\n\nUne voiture n'**est** pas un moteur, elle **a** un moteur : la composition est le bon choix. Règle générale : **préférez la composition**, et réservez l'héritage aux vraies relations « est un », surtout quand vous avez besoin de polymorphisme.\n\n## À retenir\n\n- `class Fille : public Mere` : la fille hérite des membres de la mère (relation « est un »).\n- Le constructeur dérivé appelle celui de la base dans sa liste d'initialisation ; `using Base::Base;` hérite des constructeurs.\n- Base construite en premier, détruite en dernier.\n- `private` : invisible pour les dérivées ; `protected` : visible pour elles seulement.\n- Sans `virtual`, une méthode est choisie d'après le type déclaré ; préférez la composition quand la relation est « a un ».\n\n## Exercices\n\n### Exercice 1 — Animal et Chien\n\nÉcrivez une classe `Animal` (nom privé, méthode `nom() const`) et une classe `Chien` qui en hérite et ajoute `aboyer() const` affichant `<nom> : Wouf !`.\n\n```solution-cpp\n#include <iostream>\n#include <string>\n\nclass Animal {\npublic:\n    explicit Animal(std::string nom) : nom_{std::move(nom)} {}\n    const std::string& nom() const { return nom_; }\n\nprivate:\n    std::string nom_;\n};\n\nclass Chien : public Animal {\npublic:\n    using Animal::Animal;\n    void aboyer() const { std::cout << nom() << \" : Wouf !\\n\"; }\n};\n\nint main() {\n    Chien rex{\"Rex\"};\n    rex.aboyer();\n}\n```\n\n```text\nRex : Wouf !\n```\n\n### Exercice 2 — Est un ou a un ?\n\nPour chaque paire, choisissez héritage ou composition : (a) `Facture` et `LigneDeFacture` ; (b) `CompteEpargne` et `Compte` ; (c) `Ordinateur` et `Clavier`.\n\n```solution-text\n(a) Composition : une facture A des lignes (par exemple un std::vector<LigneDeFacture>).\n(b) Héritage : un compte épargne EST un compte, avec des règles en plus.\n(c) Composition : un ordinateur A un clavier.\n```\n\n### Exercice 3 — Prédisez l'affichage\n\nAvec les classes `Employe` et `Manager` de la leçon, qu'affiche `Manager m{\"Lucas\"}; const Employe& e = m; std::cout << e.salaireMensuel();` et pourquoi ?\n\n```solution-text\n2000. La référence e est de type const Employe& : sans virtual, le compilateur appelle\nEmploye::salaireMensuel d'après le type déclaré, même si l'objet réel est un Manager.\n```",
+     "duration_minutes": 40,
+     "position": 1
+    },
+    {
+     "id": "9568a46b-9823-50e1-98e4-a6ddc522e6c0",
+     "slug": "polymorphisme",
+     "title": "Polymorphisme et classes abstraites",
+     "summary": "virtual, override, destructeur virtuel et collections polymorphes.",
+     "content_md": "## Le polymorphisme avec `virtual`\n\nLe **polymorphisme** (du grec « plusieurs formes ») permet d'écrire du code qui manipule des objets **à travers leur classe de base**, tout en appelant la méthode **de leur classe réelle**. En C++, on l'obtient en déclarant la méthode `virtual` dans la base et en la redéfinissant avec `override` dans les dérivées :\n\n```cpp\n#include <iostream>\n#include <string>\n\nclass Employe {\npublic:\n    explicit Employe(std::string nom) : nom_{std::move(nom)} {}\n    virtual ~Employe() = default;\n    virtual double salaireMensuel() const { return 2000; }\n    const std::string& nom() const { return nom_; }\n\nprivate:\n    std::string nom_;\n};\n\nclass Manager : public Employe {\npublic:\n    using Employe::Employe;\n    double salaireMensuel() const override { return 3500; }\n};\n\nvoid afficherPaie(const Employe& e) {\n    std::cout << e.nom() << \" : \" << e.salaireMensuel() << '\\n';\n}\n\nint main() {\n    Employe a{\"Lucas\"};\n    Manager b{\"Sofia\"};\n    afficherPaie(a);\n    afficherPaie(b);\n}\n```\n\n```text\nLucas : 2000\nSofia : 3500\n```\n\nCette fois, `afficherPaie` appelle la version de `Manager` pour Sofia : le choix se fait **à l'exécution**, d'après l'objet réel. On parle de **liaison dynamique** (*dynamic dispatch*). Elle ne fonctionne qu'à travers une **référence** ou un **pointeur** vers la base.\n\n> Si l'on passait l'`Employe` **par valeur** (`void afficherPaie(Employe e)`), la partie `Manager` serait « tranchée » lors de la copie (*object slicing*) et c'est la version d'`Employe` qui serait appelée. Passez toujours les objets polymorphes par référence ou par pointeur.\n\n## Toujours écrire `override`\n\nLe mot-clé `override` (C++11) demande au compilateur de vérifier que la méthode **redéfinit bien** une méthode virtuelle de la base. Sans lui, une faute de frappe ou un `const` oublié créerait silencieusement une **nouvelle** méthode, et le polymorphisme ne fonctionnerait pas — sans aucune erreur. Avec `override`, c'est une erreur de compilation. Écrivez-le systématiquement.\n\nLe mot-clé `final` interdit, lui, toute redéfinition ou dérivation supplémentaire (`class Manager final : public Employe`).\n\n## Classes abstraites et méthodes virtuelles pures\n\nSouvent, la classe de base n'a pas de comportement par défaut sensé : quelle est l'aire d'une « forme » en général ? On déclare alors une **méthode virtuelle pure** avec `= 0`. Une classe qui en possède une est **abstraite** : on ne peut pas créer d'objet de ce type, seulement de ses classes dérivées, qui **doivent** redéfinir la méthode.\n\n```cpp\n#include <iostream>\n#include <memory>\n#include <numbers>\n#include <string>\n#include <vector>\n\nclass Forme {\npublic:\n    virtual ~Forme() = default;\n    virtual double aire() const = 0;            // virtuelle pure\n    virtual std::string nom() const = 0;\n};\n\nclass Rectangle : public Forme {\npublic:\n    Rectangle(double l, double h) : l_{l}, h_{h} {}\n    double aire() const override { return l_ * h_; }\n    std::string nom() const override { return \"Rectangle\"; }\n\nprivate:\n    double l_;\n    double h_;\n};\n\nclass Cercle : public Forme {\npublic:\n    explicit Cercle(double rayon) : r_{rayon} {}\n    double aire() const override { return std::numbers::pi * r_ * r_; }\n    std::string nom() const override { return \"Cercle\"; }\n\nprivate:\n    double r_;\n};\n\nint main() {\n    std::vector<std::unique_ptr<Forme>> formes;\n    formes.push_back(std::make_unique<Rectangle>(4, 2.5));\n    formes.push_back(std::make_unique<Cercle>(1));\n    formes.push_back(std::make_unique<Rectangle>(3, 3));\n\n    double total = 0;\n    for (const auto& f : formes) {\n        std::cout << f->nom() << \" : \" << f->aire() << '\\n';\n        total += f->aire();\n    }\n    std::cout << \"Aire totale : \" << total << '\\n';\n}\n```\n\n```text\nRectangle : 10\nCercle : 3.14159\nRectangle : 9\nAire totale : 22.1416\n```\n\nPoints clés de ce programme :\n\n- une **collection polymorphe** se stocke sous la forme `std::vector<std::unique_ptr<Base>>` : on ne peut pas mettre directement des `Forme` dans un vector (elle est abstraite, et les objets seraient tranchés) ;\n- les `unique_ptr` détruisent automatiquement chaque forme à la fin de `main` : aucun `delete` ;\n- `std::numbers::pi` (en-tête `<numbers>`, C++20) fournit la constante π ;\n- `Forme` définit une **interface** : le code de `main` ne connaît que `aire()` et `nom()`. Ajouter une classe `Triangle` ne demande aucune modification de ce code.\n\n## Le destructeur virtuel : indispensable\n\nQuand un objet dérivé est détruit **à travers un pointeur vers la base** (ce que fait `unique_ptr<Forme>`), seul un destructeur **virtuel** garantit que le destructeur de la classe dérivée est appelé. Sans lui, le comportement est indéfini (en pratique, les ressources de la partie dérivée ne sont pas libérées).\n\n```cpp\n#include <iostream>\n#include <memory>\n\nclass Base {\npublic:\n    virtual ~Base() { std::cout << \"~Base\\n\"; }\n};\n\nclass Fichier : public Base {\npublic:\n    ~Fichier() override { std::cout << \"~Fichier : fermeture\\n\"; }\n};\n\nint main() {\n    std::unique_ptr<Base> p = std::make_unique<Fichier>();\n}\n```\n\n```text\n~Fichier : fermeture\n~Base\n```\n\n> Règle : **toute classe destinée à servir de base polymorphe a un destructeur virtuel**, au minimum `virtual ~Base() = default;`. Avec `-Wall`, g++ signale un `delete` explicite à travers un pointeur vers une classe polymorphe sans destructeur virtuel, mais pas forcément la même erreur commise via un `unique_ptr` : ne comptez pas sur le compilateur, appliquez la règle.\n\n## Quand utiliser le polymorphisme ?\n\n| Situation | Outil |\n|---|---|\n| des objets de types différents traités de manière uniforme (formes, paiements, notifications) | classe de base abstraite + `virtual` |\n| réutiliser du code sans relation « est un » | composition |\n| un simple choix entre quelques valeurs | `enum class` + `switch` |\n\nLe polymorphisme a un léger coût (un appel indirect) et complique un peu le code : utilisez-le quand il simplifie vraiment l'ajout de nouveaux cas.\n\n## À retenir\n\n- `virtual` dans la base + `override` dans la dérivée = choix de la méthode à l'exécution.\n- Le polymorphisme passe par une **référence** ou un **pointeur** ; une copie tranche l'objet.\n- `= 0` déclare une méthode virtuelle pure ; la classe devient abstraite (une interface).\n- Collection polymorphe : `std::vector<std::unique_ptr<Base>>`.\n- Toute base polymorphe a un destructeur virtuel : `virtual ~Base() = default;`.\n\n## Exercices\n\n### Exercice 1 — Notifications\n\nCréez une interface `Notification` (méthode virtuelle pure `envoyer(const std::string&) const`) et deux implémentations `Email` et `Sms` qui affichent `[Email] …` et `[SMS] …`. Envoyez `Cours disponible` par les deux canaux à l'aide d'un vector de `unique_ptr`.\n\n```solution-cpp\n#include <iostream>\n#include <memory>\n#include <string>\n#include <vector>\n\nclass Notification {\npublic:\n    virtual ~Notification() = default;\n    virtual void envoyer(const std::string& message) const = 0;\n};\n\nclass Email : public Notification {\npublic:\n    void envoyer(const std::string& message) const override {\n        std::cout << \"[Email] \" << message << '\\n';\n    }\n};\n\nclass Sms : public Notification {\npublic:\n    void envoyer(const std::string& message) const override {\n        std::cout << \"[SMS] \" << message << '\\n';\n    }\n};\n\nint main() {\n    std::vector<std::unique_ptr<Notification>> canaux;\n    canaux.push_back(std::make_unique<Email>());\n    canaux.push_back(std::make_unique<Sms>());\n    for (const auto& canal : canaux) {\n        canal->envoyer(\"Cours disponible\");\n    }\n}\n```\n\n```text\n[Email] Cours disponible\n[SMS] Cours disponible\n```\n\n### Exercice 2 — Ajouter un triangle\n\nAjoutez au programme des formes une classe `Triangle` (base, hauteur) et calculez l'aire totale d'un rectangle 2 × 3 et d'un triangle de base 4 et de hauteur 5.\n\n```solution-cpp\n#include <iostream>\n#include <memory>\n#include <string>\n#include <vector>\n\nclass Forme {\npublic:\n    virtual ~Forme() = default;\n    virtual double aire() const = 0;\n};\n\nclass Rectangle : public Forme {\npublic:\n    Rectangle(double l, double h) : l_{l}, h_{h} {}\n    double aire() const override { return l_ * h_; }\n\nprivate:\n    double l_;\n    double h_;\n};\n\nclass Triangle : public Forme {\npublic:\n    Triangle(double base, double hauteur) : b_{base}, h_{hauteur} {}\n    double aire() const override { return b_ * h_ / 2; }\n\nprivate:\n    double b_;\n    double h_;\n};\n\nint main() {\n    std::vector<std::unique_ptr<Forme>> formes;\n    formes.push_back(std::make_unique<Rectangle>(2, 3));\n    formes.push_back(std::make_unique<Triangle>(4, 5));\n    double total = 0;\n    for (const auto& f : formes) total += f->aire();\n    std::cout << total << '\\n';\n}\n```\n\n```text\n16\n```\n\n### Exercice 3 — Trouvez le bug\n\nDans une classe dérivée de `Forme`, un collègue a écrit `double aire() { return 1.0; }` (sans `const` ni `override`). Que se passe-t-il, et comment `override` aurait aidé ?\n\n```solution-text\nSans const, la signature ne correspond pas à « double aire() const » : c'est une nouvelle méthode,\nqui ne redéfinit pas la méthode virtuelle. La classe reste donc abstraite (aire() const n'est pas\ndéfinie) et ne peut pas être instanciée ; dans d'autres cas (méthode virtuelle non pure), l'ancienne\nversion serait appelée silencieusement. Avec override, le compilateur signale immédiatement que la\nméthode ne redéfinit rien, et l'on voit qu'il manque const.\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "44b18d2d-8e34-5139-865b-ef29bf2556ee",
+     "slug": "mini-projet",
+     "title": "Mini-projet : gestion d'une médiathèque",
+     "summary": "Un programme complet : classes, RAII, conteneurs, algorithmes et polymorphisme.",
+     "content_md": "## Le projet\n\nVous allez réaliser le cœur d'un logiciel de **médiathèque** : un catalogue de livres et de films, avec emprunts, retours, recherches et statistiques. Ce mini-projet mobilise toute la formation :\n\n| Notion | Où elle intervient |\n|---|---|\n| classes, encapsulation, constructeurs | `Media`, `Livre`, `Film`, `Mediatheque` |\n| exceptions | emprunt d'un média déjà sorti, identifiant inconnu |\n| héritage et polymorphisme | `Media` abstraite, `description()` et `dureeEmprunt()` virtuelles |\n| RAII et `unique_ptr` | le catalogue possède ses médias, export dans un fichier |\n| conteneurs | `std::vector`, `std::map` |\n| algorithmes et lambdas | tri, recherche, comptage |\n\n## Le cahier des charges\n\n1. Un **média** a un identifiant, un titre, une année et un état (disponible ou emprunté).\n2. Un **livre** a en plus un auteur et un nombre de pages ; il s'emprunte **21 jours**.\n3. Un **film** a un réalisateur et une durée en minutes ; il s'emprunte **7 jours**.\n4. La **médiathèque** permet d'ajouter un média, d'emprunter et de rendre par identifiant, de lister le catalogue trié par année, de chercher par mot du titre, et d'afficher des statistiques par type.\n5. Toute opération invalide lève une exception avec un message clair.\n6. Le catalogue peut être exporté dans un fichier texte.\n\n## Le programme complet\n\nLisez le programme en entier, puis les explications qui suivent. Compilez-le avec `g++ -std=c++20 -Wall -Wextra -o mediatheque mediatheque.cpp`.\n\n```cpp\n#include <algorithm>\n#include <fstream>\n#include <iostream>\n#include <map>\n#include <memory>\n#include <stdexcept>\n#include <string>\n#include <vector>\n\n// ---------- Classe de base abstraite ----------\nclass Media {\npublic:\n    Media(int id, std::string titre, int annee)\n        : id_{id}, titre_{std::move(titre)}, annee_{annee} {\n        if (titre_.empty()) {\n            throw std::invalid_argument(\"titre vide\");\n        }\n    }\n    virtual ~Media() = default;\n\n    int id() const { return id_; }\n    const std::string& titre() const { return titre_; }\n    int annee() const { return annee_; }\n    bool disponible() const { return disponible_; }\n\n    void emprunter() {\n        if (!disponible_) {\n            throw std::logic_error(\"« \" + titre_ + \" » est déjà emprunté\");\n        }\n        disponible_ = false;\n    }\n    void rendre() { disponible_ = true; }\n\n    virtual std::string type() const = 0;\n    virtual std::string description() const = 0;\n    virtual int dureeEmprunt() const = 0;\n\nprivate:\n    int id_;\n    std::string titre_;\n    int annee_;\n    bool disponible_ = true;\n};\n\n// ---------- Classes dérivées ----------\nclass Livre : public Media {\npublic:\n    Livre(int id, std::string titre, int annee, std::string auteur, int pages)\n        : Media{id, std::move(titre), annee}, auteur_{std::move(auteur)}, pages_{pages} {}\n\n    std::string type() const override { return \"Livre\"; }\n    std::string description() const override {\n        return titre() + \" (\" + std::to_string(annee()) + \"), \" + auteur_ + \", \"\n               + std::to_string(pages_) + \" p.\";\n    }\n    int dureeEmprunt() const override { return 21; }\n\nprivate:\n    std::string auteur_;\n    int pages_;\n};\n\nclass Film : public Media {\npublic:\n    Film(int id, std::string titre, int annee, std::string realisateur, int minutes)\n        : Media{id, std::move(titre), annee}, realisateur_{std::move(realisateur)},\n          minutes_{minutes} {}\n\n    std::string type() const override { return \"Film\"; }\n    std::string description() const override {\n        return titre() + \" (\" + std::to_string(annee()) + \"), \" + realisateur_ + \", \"\n               + std::to_string(minutes_) + \" min\";\n    }\n    int dureeEmprunt() const override { return 7; }\n\nprivate:\n    std::string realisateur_;\n    int minutes_;\n};\n\n// ---------- La médiathèque ----------\nclass Mediatheque {\npublic:\n    void ajouter(std::unique_ptr<Media> media) {\n        medias_.push_back(std::move(media));\n    }\n\n    int emprunter(int id) {\n        Media& m = trouver(id);\n        m.emprunter();\n        return m.dureeEmprunt();\n    }\n\n    void rendre(int id) { trouver(id).rendre(); }\n\n    void afficherCatalogue() const {\n        std::vector<const Media*> tries;\n        for (const auto& m : medias_) {\n            tries.push_back(m.get());\n        }\n        std::ranges::sort(tries, [](const Media* a, const Media* b) {\n            return a->annee() < b->annee();\n        });\n        for (const Media* m : tries) {\n            std::cout << \"  [\" << m->id() << \"] \" << m->type() << \" - \" << m->description()\n                      << (m->disponible() ? \"\" : \" (emprunté)\") << '\\n';\n        }\n    }\n\n    std::vector<const Media*> rechercher(const std::string& mot) const {\n        std::vector<const Media*> resultats;\n        for (const auto& m : medias_) {\n            if (m->titre().find(mot) != std::string::npos) {\n                resultats.push_back(m.get());\n            }\n        }\n        return resultats;\n    }\n\n    std::map<std::string, int> statistiques() const {\n        std::map<std::string, int> parType;\n        for (const auto& m : medias_) {\n            ++parType[m->type()];\n        }\n        return parType;\n    }\n\n    long nombreDisponibles() const {\n        return std::ranges::count_if(medias_, [](const auto& m) { return m->disponible(); });\n    }\n\n    void exporter(const std::string& chemin) const {\n        std::ofstream fichier{chemin};\n        if (!fichier) {\n            throw std::runtime_error(\"impossible d'ouvrir \" + chemin);\n        }\n        for (const auto& m : medias_) {\n            fichier << m->id() << ';' << m->type() << ';' << m->titre() << '\\n';\n        }\n    }   // le fichier est fermé ici (RAII)\n\nprivate:\n    Media& trouver(int id) {\n        auto it = std::ranges::find_if(medias_, [id](const auto& m) { return m->id() == id; });\n        if (it == medias_.end()) {\n            throw std::out_of_range(\"aucun média n° \" + std::to_string(id));\n        }\n        return **it;\n    }\n\n    std::vector<std::unique_ptr<Media>> medias_;\n};\n\n// ---------- Programme principal ----------\nint main() {\n    Mediatheque mt;\n    mt.ajouter(std::make_unique<Livre>(1, \"Le Jardin des algorithmes\", 2019, \"C. Martin\", 320));\n    mt.ajouter(std::make_unique<Film>(2, \"Nuit sur le port\", 2004, \"L. Bernard\", 112));\n    mt.ajouter(std::make_unique<Livre>(3, \"Cuisine des saisons\", 2011, \"A. Petit\", 184));\n    mt.ajouter(std::make_unique<Film>(4, \"Le Jardin secret du port\", 2021, \"S. Moreau\", 95));\n\n    std::cout << \"Catalogue :\\n\";\n    mt.afficherCatalogue();\n\n    std::cout << \"\\nEmprunts :\\n\";\n    std::cout << \"  Média 2 emprunté pour \" << mt.emprunter(2) << \" jours\\n\";\n    std::cout << \"  Média 1 emprunté pour \" << mt.emprunter(1) << \" jours\\n\";\n    for (int id : {2, 9}) {\n        try {\n            mt.emprunter(id);\n        } catch (const std::exception& e) {\n            std::cout << \"  Refusé : \" << e.what() << '\\n';\n        }\n    }\n    mt.rendre(1);\n\n    std::cout << \"\\nRecherche « Jardin » :\\n\";\n    for (const Media* m : mt.rechercher(\"Jardin\")) {\n        std::cout << \"  \" << m->titre() << '\\n';\n    }\n\n    std::cout << \"\\nStatistiques :\\n\";\n    for (const auto& [type, nombre] : mt.statistiques()) {\n        std::cout << \"  \" << type << \" : \" << nombre << '\\n';\n    }\n    std::cout << \"  Disponibles : \" << mt.nombreDisponibles() << '\\n';\n\n    mt.exporter(\"catalogue.txt\");\n    std::ifstream relu{\"catalogue.txt\"};\n    std::string ligne;\n    int lignes = 0;\n    while (std::getline(relu, ligne)) {\n        ++lignes;\n    }\n    std::cout << \"\\nExport : \" << lignes << \" lignes écrites\\n\";\n}\n```\n\n```text\nCatalogue :\n  [2] Film - Nuit sur le port (2004), L. Bernard, 112 min\n  [3] Livre - Cuisine des saisons (2011), A. Petit, 184 p.\n  [1] Livre - Le Jardin des algorithmes (2019), C. Martin, 320 p.\n  [4] Film - Le Jardin secret du port (2021), S. Moreau, 95 min\n\nEmprunts :\n  Média 2 emprunté pour 7 jours\n  Média 1 emprunté pour 21 jours\n  Refusé : « Nuit sur le port » est déjà emprunté\n  Refusé : aucun média n° 9\n\nRecherche « Jardin » :\n  Le Jardin des algorithmes\n  Le Jardin secret du port\n\nStatistiques :\n  Film : 2\n  Livre : 2\n  Disponibles : 3\n\nExport : 4 lignes écrites\n```\n\n## Les choix de conception expliqués\n\n**La classe abstraite `Media`.** Elle porte tout ce qui est commun (identifiant, titre, année, état) et garantit ses invariants : titre non vide à la construction, impossible d'emprunter deux fois. Les attributs sont **privés** : les classes dérivées passent par `titre()` et `annee()`. Les trois méthodes virtuelles pures (`type`, `description`, `dureeEmprunt`) obligent chaque type de média à fournir son comportement. Son destructeur est **virtuel**, car les médias sont détruits à travers des `unique_ptr<Media>`.\n\n**Les classes dérivées.** `Livre` et `Film` appellent le constructeur de `Media` dans leur liste d'initialisation, et redéfinissent les méthodes avec `override`. Ajouter un type `Magazine` ne demanderait **aucune** modification de `Mediatheque` : c'est le bénéfice du polymorphisme.\n\n**La propriété des objets.** `Mediatheque` possède ses médias via `std::vector<std::unique_ptr<Media>>`. `ajouter` reçoit un `unique_ptr` **par valeur** et le déplace dans le vector : l'appelant cède explicitement la propriété. Aucun `delete` n'apparaît : à la fin de `main`, le vector est détruit, qui détruit chaque `unique_ptr`, qui détruit chaque média — dans la bonne classe grâce au destructeur virtuel.\n\n**Les pointeurs bruts qui observent.** `afficherCatalogue` et `rechercher` utilisent des `const Media*` : ce sont des **observateurs** qui ne possèdent rien (obtenus avec `get()`). Trier ces pointeurs permet d'afficher le catalogue par année **sans modifier** l'ordre interne et sans copier les médias. Ils restent valides tant que la médiathèque existe.\n\n**Les exceptions.** Trois types standard, choisis selon le sens de l'erreur : `std::invalid_argument` (donnée invalide), `std::logic_error` (opération interdite dans l'état actuel), `std::out_of_range` (identifiant inconnu). Comme ils dérivent tous de `std::exception`, un seul `catch (const std::exception& e)` les intercepte. Le programme continue après chaque refus.\n\n**Les algorithmes et lambdas.** `std::ranges::sort` avec un comparateur, `std::ranges::find_if` avec une capture `[id]`, `std::ranges::count_if` : aucune boucle de recherche écrite à la main. Dans `trouver`, `it` désigne un `unique_ptr` : `*it` donne le `unique_ptr`, `**it` le média lui-même.\n\n**La `std::map` des statistiques.** `++parType[m->type()]` compte par type, et la map affiche les types par ordre alphabétique.\n\n**RAII pour le fichier.** `exporter` ouvre un `std::ofstream`, vérifie l'ouverture, et ne ferme rien explicitement : la fermeture a lieu à la sortie de la fonction, même si une exception était levée pendant l'écriture.\n\n## Pour aller plus loin\n\nVoici des évolutions pour vous entraîner ; chacune ne touche qu'une petite partie du programme.\n\n1. **Ajoutez un type `Magazine`** (numéro, emprunt de 3 jours). Vérifiez que vous n'avez rien à changer dans `Mediatheque` ni dans `main`, à part l'ajout.\n2. **Interdisez les identifiants en double** : `ajouter` lève `std::invalid_argument` si l'identifiant existe déjà (utilisez `std::ranges::any_of`).\n3. **Recherche insensible à la casse** : convertissez titre et mot en minuscules avant la comparaison (avec `std::tolower` et `std::ranges::transform`).\n4. **Statistique « pages lues »** : ajoutez une méthode `pages() const` à `Livre`, puis réfléchissez à la manière de la calculer depuis `Mediatheque`. Vous rencontrerez la limite d'une interface commune : faut-il une méthode virtuelle `pages()` renvoyant 0 dans `Media`, ou un `dynamic_cast<const Livre*>` ? Comparez les deux approches.\n5. **Séparez le code en fichiers** : `media.h` / `media.cpp`, `mediatheque.h` / `mediatheque.cpp`, `main.cpp`, compilés ensemble avec `g++ -std=c++20 -Wall -Wextra -o mediatheque main.cpp media.cpp mediatheque.cpp`.\n\n## Bilan de la formation\n\nVous savez maintenant :\n\n- compiler un programme C++ et lire ses erreurs ;\n- manipuler types, fonctions, références et références constantes ;\n- concevoir des classes qui protègent leurs invariants, avec constructeurs et exceptions ;\n- gérer toute ressource avec RAII et les pointeurs intelligents, sans `new` ni `delete` ;\n- choisir un conteneur, utiliser les algorithmes et les lambdas ;\n- organiser des objets avec l'héritage et le polymorphisme.\n\nPour progresser, les prochaines étapes naturelles sont les **modèles** (*templates*) pour écrire votre propre code générique, la sémantique de **déplacement** en détail, la programmation **concurrente** (`std::thread`, `std::jthread`), et un outil de construction comme **CMake** pour organiser des projets de plusieurs fichiers.\n\n## À retenir\n\n- Une base abstraite avec destructeur virtuel, des dérivées avec `override` : ajouter un type ne modifie pas le reste du code.\n- Le propriétaire détient des `unique_ptr` ; les autres observent avec des pointeurs bruts ou des références.\n- Des exceptions standard choisies selon le sens de l'erreur, interceptées par `const std::exception&`.\n- Algorithmes + lambdas plutôt que des boucles écrites à la main ; `std::map` pour regrouper et compter.\n- RAII partout : mémoire, fichiers, et toute autre ressource.",
+     "duration_minutes": 60,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "c319c00b-0860-517a-9d02-a329493deff2",
+    "title": "Quiz — Héritage, polymorphisme et mini-projet",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "6fed9a60-68bc-5faf-b24d-7a6d0a87699c",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle relation l'héritage public doit-il exprimer ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5a7b54d0-ec81-5d5d-ae66-0a342f4c81cc",
+        "position": 1,
+        "label": "« est un »"
+       },
+       {
+        "id": "31321671-6cb0-5f46-a599-87765e04c24a",
+        "position": 2,
+        "label": "« a un »"
+       },
+       {
+        "id": "6eefd48d-6bd3-562f-a23c-4df7a532fdbf",
+        "position": 3,
+        "label": "« utilise un »"
+       },
+       {
+        "id": "865ed603-6194-5693-94b9-4649ba9ca34c",
+        "position": 4,
+        "label": "« contient plusieurs »"
+       }
+      ],
+      "correct": [
+       "5a7b54d0-ec81-5d5d-ae66-0a342f4c81cc"
+      ],
+      "explanation": "L'héritage exprime une relation « est un » (un Manager est un Employe). Pour « a un », on utilise la composition."
+     },
+     {
+      "id": "dcc50411-4c1e-594f-b340-a6b96af0f72d",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Dans quel ordre sont construites la partie base et la partie dérivée d'un objet ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a7cfc6a6-b1bf-50b8-a4a7-c253cccb12e3",
+        "position": 1,
+        "label": "La partie dérivée, puis la base"
+       },
+       {
+        "id": "c29fe532-dc35-5d0e-a9a3-63ab468043ff",
+        "position": 2,
+        "label": "En même temps"
+       },
+       {
+        "id": "aad6f037-56a8-5c05-8e6f-bbaed9c2b1c4",
+        "position": 3,
+        "label": "La base, puis la partie dérivée"
+       },
+       {
+        "id": "90616028-ddee-5c86-8afa-debdc65461d2",
+        "position": 4,
+        "label": "L'ordre n'est pas défini"
+       }
+      ],
+      "correct": [
+       "aad6f037-56a8-5c05-8e6f-bbaed9c2b1c4"
+      ],
+      "explanation": "La base est construite en premier (la dérivée peut compter sur elle) et détruite en dernier."
+     },
+     {
+      "id": "ba8bd514-6e78-56e8-a7c9-f3b5d9e342f3",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Une classe dérivée peut-elle accéder directement à un attribut private de sa classe de base ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b508706d-fc60-5b27-97d5-11d308a33c19",
+        "position": 1,
+        "label": "Oui, toujours"
+       },
+       {
+        "id": "b367b8b6-2e6b-5567-a87e-a928b90744fe",
+        "position": 2,
+        "label": "Seulement dans son constructeur"
+       },
+       {
+        "id": "2fea9245-752c-5315-8560-9422318b8e14",
+        "position": 3,
+        "label": "Oui, si l'héritage est public"
+       },
+       {
+        "id": "9852fd74-229c-5267-9a14-fc064b985689",
+        "position": 4,
+        "label": "Non ; elle doit passer par des méthodes publiques ou protégées"
+       }
+      ],
+      "correct": [
+       "9852fd74-229c-5267-9a14-fc064b985689"
+      ],
+      "explanation": "Les membres private ne sont accessibles qu'à la classe elle-même ; protected ouvrirait l'accès aux classes dérivées."
+     },
+     {
+      "id": "9efb7a19-f7e5-5db8-89cf-2b5814376964",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Qu'affiche ce programme ?",
+      "code": "#include <iostream>\nstruct A {\n    virtual ~A() = default;\n    virtual void f() const { std::cout << \"A\\n\"; }\n};\nstruct B : A {\n    void f() const override { std::cout << \"B\\n\"; }\n};\nint main() {\n    B b;\n    const A& r = b;\n    r.f();\n}",
+      "points": 2,
+      "options": [
+       {
+        "id": "1a55dbd2-869e-51fe-a0ac-19db09a24292",
+        "position": 1,
+        "label": "A"
+       },
+       {
+        "id": "3317fbde-3ca9-543c-9117-cb4e8743e487",
+        "position": 2,
+        "label": "AB"
+       },
+       {
+        "id": "016eb054-8b7c-5626-855c-4ffae70c8c67",
+        "position": 3,
+        "label": "B"
+       },
+       {
+        "id": "db941576-032e-593b-aad3-41326144423f",
+        "position": 4,
+        "label": "Erreur de compilation"
+       }
+      ],
+      "correct": [
+       "016eb054-8b7c-5626-855c-4ffae70c8c67"
+      ],
+      "explanation": "f est virtuelle : l'appel via la référence r choisit la version de l'objet réel, B."
+     },
+     {
+      "id": "1974b2f6-6ac4-58cb-a824-eb6be1141ac7",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Même programme, mais f n'est PAS déclarée virtual dans A (et sans override dans B). Qu'affiche-t-il ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bd72f16e-2e28-555c-af44-1f820392413d",
+        "position": 1,
+        "label": "A"
+       },
+       {
+        "id": "3577d9d9-d513-513a-85d7-eea9548cd18b",
+        "position": 2,
+        "label": "B"
+       },
+       {
+        "id": "f4c5e892-d801-535c-af7e-10e1c09c4927",
+        "position": 3,
+        "label": "AB"
+       },
+       {
+        "id": "7bbeff8a-b478-51e6-8993-1cceb41acd5a",
+        "position": 4,
+        "label": "Rien"
+       }
+      ],
+      "correct": [
+       "bd72f16e-2e28-555c-af44-1f820392413d"
+      ],
+      "explanation": "Sans virtual, la méthode est choisie d'après le type déclaré de la référence (A) : c'est A::f qui est appelée."
+     },
+     {
+      "id": "727c8f16-ce81-5728-87d7-80c659965d77",
+      "position": 6,
+      "kind": "single",
+      "prompt": "À quoi sert le mot-clé override ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "06acfe79-bddb-5f6c-8ae6-9be9c72db088",
+        "position": 1,
+        "label": "À rendre une méthode virtuelle pure"
+       },
+       {
+        "id": "6d38b7b7-80a8-53d1-8a14-09806a96093b",
+        "position": 2,
+        "label": "À demander au compilateur de vérifier que la méthode redéfinit bien une méthode virtuelle de la base"
+       },
+       {
+        "id": "1f0dcba7-856f-52d1-b29e-f9e7c14ffb03",
+        "position": 3,
+        "label": "À empêcher toute redéfinition"
+       },
+       {
+        "id": "83ac2678-9526-51f1-a203-7686f9d36619",
+        "position": 4,
+        "label": "À appeler la méthode de la base"
+       }
+      ],
+      "correct": [
+       "6d38b7b7-80a8-53d1-8a14-09806a96093b"
+      ],
+      "explanation": "override transforme une erreur silencieuse (signature légèrement différente) en erreur de compilation. final, lui, interdit la redéfinition."
+     },
+     {
+      "id": "dac49c15-9792-5686-be8e-020488a629ef",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que déclare virtual double aire() const = 0; ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "213608be-1edc-59b1-af1a-7d95c466fe93",
+        "position": 1,
+        "label": "Une méthode qui renvoie toujours 0"
+       },
+       {
+        "id": "d393db02-d5e0-53a2-b738-39b7bff942de",
+        "position": 2,
+        "label": "Une méthode virtuelle pure : la classe devient abstraite"
+       },
+       {
+        "id": "4e852ad5-e68b-5d63-b1ec-274d3c12033e",
+        "position": 3,
+        "label": "Une méthode supprimée"
+       },
+       {
+        "id": "7ff654df-b91e-5335-9d7c-9def285187ab",
+        "position": 4,
+        "label": "Une méthode statique"
+       }
+      ],
+      "correct": [
+       "d393db02-d5e0-53a2-b738-39b7bff942de"
+      ],
+      "explanation": "= 0 déclare une méthode virtuelle pure ; la classe ne peut plus être instanciée et les dérivées doivent fournir la méthode."
+     },
+     {
+      "id": "4fa9ad5f-a62f-53e8-ac2d-a4809a4a404f",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur une classe de base polymorphe sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "92a369a5-f323-532d-a29a-eac5238bff5f",
+        "position": 1,
+        "label": "Elle doit avoir un destructeur virtuel."
+       },
+       {
+        "id": "c1f13274-af0a-5bef-b6db-4540d94bc3aa",
+        "position": 2,
+        "label": "On stocke ses objets dérivés dans un std::vector<std::unique_ptr<Base>>."
+       },
+       {
+        "id": "a234e605-f76b-512e-b267-37bbb1e1970b",
+        "position": 3,
+        "label": "On peut passer ses objets par valeur sans perte."
+       },
+       {
+        "id": "cf1379dd-e28f-5b23-a16c-ceec9018d3ba",
+        "position": 4,
+        "label": "Le polymorphisme fonctionne via une référence ou un pointeur."
+       }
+      ],
+      "correct": [
+       "92a369a5-f323-532d-a29a-eac5238bff5f",
+       "c1f13274-af0a-5bef-b6db-4540d94bc3aa",
+       "cf1379dd-e28f-5b23-a16c-ceec9018d3ba"
+      ],
+      "explanation": "Passer par valeur copie seulement la partie base (object slicing) : le comportement dérivé est perdu. Les trois autres affirmations sont exactes."
+     },
+     {
+      "id": "1d277cff-5d56-5552-9a79-8cacee7b375c",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Dans le mini-projet, pourquoi Mediatheque stocke-t-elle des std::unique_ptr<Media> ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b1a5afa8-f719-59be-9d1c-7492d0c61ccc",
+        "position": 1,
+        "label": "Parce que Media est abstraite et que la médiathèque doit posséder des objets de types dérivés différents"
+       },
+       {
+        "id": "2883ec0a-d78f-549f-8e56-ccd7bc7beb1b",
+        "position": 2,
+        "label": "Pour pouvoir copier facilement la médiathèque"
+       },
+       {
+        "id": "e2595dfb-f44a-541d-b33e-84b376d233c7",
+        "position": 3,
+        "label": "Parce que std::vector n'accepte pas les classes"
+       },
+       {
+        "id": "2c473f9d-7919-53d5-800b-7cacb4944f92",
+        "position": 4,
+        "label": "Pour partager les médias entre plusieurs médiathèques"
+       }
+      ],
+      "correct": [
+       "b1a5afa8-f719-59be-9d1c-7492d0c61ccc"
+      ],
+      "explanation": "Une classe abstraite ne peut pas être stockée par valeur ; les unique_ptr permettent une collection polymorphe dont la médiathèque est l'unique propriétaire."
+     },
+     {
+      "id": "af2c5146-2724-5d3b-b0f0-a2c47ad04d40",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Toujours dans le mini-projet, pourquoi un seul catch (const std::exception& e) intercepte-t-il std::logic_error et std::out_of_range ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9d3e5497-28b6-59a0-8397-94bcdffae708",
+        "position": 1,
+        "label": "Parce que catch intercepte toutes les erreurs du programme"
+       },
+       {
+        "id": "bc3e94b4-dd65-5249-a8b5-8cc36df2e91f",
+        "position": 2,
+        "label": "Parce que ces exceptions dérivent de std::exception et sont interceptées par référence"
+       },
+       {
+        "id": "e6305a7c-9c8a-5ae1-9b36-1fd41e60db7d",
+        "position": 3,
+        "label": "Parce que ce sont les mêmes classes"
+       },
+       {
+        "id": "58caeef1-35e3-5be8-af60-0a4fe3b69904",
+        "position": 4,
+        "label": "Parce que what() est statique"
+       }
+      ],
+      "correct": [
+       "bc3e94b4-dd65-5249-a8b5-8cc36df2e91f"
+      ],
+      "explanation": "Les exceptions standard dérivent toutes de std::exception ; l'interception par référence conserve le type réel, donc what() renvoie le bon message."
+     }
+    ]
+   }
+  }
+ ]
+}

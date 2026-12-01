@@ -1,0 +1,1904 @@
+{
+ "course": {
+  "slug": "php-debutant",
+  "title": "PHP pour débutants",
+  "subtitle": "Créer des pages web dynamiques.",
+  "description": "PHP est le langage côté serveur qui génère les pages de très nombreux sites web. Cette formation part des bases (variables, conditions, boucles, tableaux, fonctions) en PHP 8 moderne, puis aborde le traitement des formulaires en toute sécurité (XSS, CSRF, mots de passe), la programmation orientée objet et l'accès à une base de données avec PDO et les requêtes préparées. Chaque leçon propose des exemples exécutés et des exercices corrigés ; la formation se termine par un livre d'or sécurisé.",
+  "level": "debutant",
+  "duration_minutes": 660,
+  "objectives": [
+   "Écrire des scripts PHP 8 : variables, conditions, boucles, tableaux et fonctions",
+   "Traiter des formulaires en toute sécurité (validation, XSS, CSRF, mots de passe)",
+   "Organiser son code avec la programmation orientée objet",
+   "Se connecter à une base de données avec PDO et des requêtes préparées"
+  ],
+  "prerequisites": [
+   "HTML et CSS"
+  ],
+  "is_premium": false,
+  "position": 17,
+  "status": "published",
+  "id": "05a20975-3904-5754-8f56-6e55fac55322",
+  "category_slug": "programmation",
+  "topic": "PHP",
+  "cover_label": "PHP"
+ },
+ "modules": [
+  {
+   "id": "9aa5e005-115e-505b-9937-f043d0b0aa04",
+   "position": 1,
+   "title": "Les bases de PHP",
+   "description": "Exécuter un script, utiliser variables, types et opérateurs, prendre des décisions et répéter.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "7d19ac7d-bf4d-5443-aa76-a9207c7c9794",
+     "slug": "decouvrir-php",
+     "title": "Découvrir PHP",
+     "summary": "Le rôle de PHP côté serveur, installer, exécuter et mélanger PHP et HTML.",
+     "content_md": "## Qu'est-ce que PHP ?\n\n**PHP** est un langage de programmation exécuté **côté serveur**. Quand un visiteur demande une page, le serveur web exécute le script PHP, qui **fabrique** une page HTML ; le navigateur ne reçoit que ce HTML, jamais le code PHP.\n\n| Étape | Où ? | Que se passe-t-il ? |\n|---|---|---|\n| 1 | Navigateur | Le visiteur demande `https://exemple.fr/accueil.php` |\n| 2 | Serveur | PHP exécute `accueil.php` (calculs, base de données…) |\n| 3 | Serveur | Le script produit du HTML |\n| 4 | Navigateur | Le HTML reçu est affiché |\n\nC'est la grande différence avec JavaScript dans le navigateur : PHP a accès aux fichiers et à la base de données du serveur, mais il ne « voit » pas la page une fois envoyée.\n\n> Comme le code PHP reste sur le serveur, le visiteur ne peut pas le lire. En revanche, il peut envoyer **n'importe quelles données** à votre script : c'est pourquoi la sécurité occupe une place importante dans cette formation.\n\n## Installer PHP et exécuter un script\n\nPour suivre la formation, il vous faut PHP 8 sur votre ordinateur : soit un paquet tout-en-un (XAMPP, MAMP, Laragon…), soit PHP seul installé depuis le site officiel ou le gestionnaire de paquets de votre système. Vérifiez la version dans un terminal :\n\n```bash\nphp -v\n```\n\nDeux façons d'exécuter un script :\n\n```bash\n# 1. En ligne de commande : la sortie s'affiche dans le terminal\nphp bonjour.php\n\n# 2. Avec le serveur web intégré (pour le développement uniquement)\nphp -S localhost:8000\n# puis ouvrez http://localhost:8000/bonjour.php dans le navigateur\n```\n\n> Le serveur intégré `php -S` est pratique pour apprendre, mais il n'est pas conçu pour un site en production.\n\n## Votre premier script\n\nUn fichier PHP porte l'extension `.php`. Le code PHP commence par la balise d'ouverture `<?php` :\n\n```php\n<?php\necho \"Bonjour, SMK Academy !\\n\";\necho \"PHP sait calculer : \";\necho 12 * 4;\necho \"\\n\";\n```\n\n```text\nBonjour, SMK Academy !\nPHP sait calculer : 48\n```\n\n- `echo` affiche une ou plusieurs valeurs.\n- Chaque instruction se termine par un **point-virgule** `;` (obligatoire en PHP).\n- `\"\\n\"` est un **retour à la ligne** dans le terminal. Dans une page web, on utilise plutôt des balises HTML comme `<p>` ou `<br>`.\n\n> Dans un fichier qui ne contient que du PHP, on **ne ferme pas** la balise avec `?>` : cela évite d'envoyer par erreur des espaces ou des lignes vides après le code.\n\n## Mélanger PHP et HTML\n\nUn fichier `.php` peut contenir du HTML. Tout ce qui se trouve en dehors des balises `<?php … ?>` est envoyé tel quel au navigateur :\n\n```php\n<?php $prenom = \"Amina\"; ?>\n<!DOCTYPE html>\n<html lang=\"fr\">\n  <body>\n    <h1>Bonjour <?= $prenom ?> !</h1>\n    <p>Nous sommes en <?= date(\"Y\") ?>.</p>\n  </body>\n</html>\n```\n\nLa balise courte `<?= … ?>` est un raccourci pour `<?php echo …; ?>`. Elle est idéale pour insérer une valeur dans un gabarit HTML. Le navigateur reçoit uniquement le résultat : `<h1>Bonjour Amina !</h1>`, etc.\n\n> Plus loin dans la formation, vous apprendrez à **échapper** toute valeur venant de l'utilisateur avant de l'afficher. Retenez dès maintenant le réflexe : `<?= htmlspecialchars($valeur) ?>`.\n\n## Les commentaires\n\n```php\n<?php\n// Commentaire sur une ligne\n# Autre forme de commentaire sur une ligne\n/* Commentaire\n   sur plusieurs lignes */\necho 2 + 3; // affiche 5\necho \"\\n\";\n```\n\n```text\n5\n```\n\n## Lire un message d'erreur\n\nPHP indique le type d'erreur, un message, le fichier et la ligne. Voici un script avec une faute de frappe dans le nom d'une fonction :\n\n```php\n<?php\necho \"Début\\n\";\necrire(\"test\");\n```\n\n```text\nDébut\nPHP Fatal error:  Uncaught Error: Call to undefined function ecrire() in /chemin/script.php:3\nStack trace:\n#0 {main}\n```\n\nLe texte « Début » s'affiche, puis le script s'arrête sur l'erreur (le message se termine par une ligne `thrown in … on line 3`, et le vrai chemin du fichier remplace `/chemin/script.php`). Dans le navigateur, avec l'affichage des erreurs activé, le même message apparaît sans le préfixe `PHP`. Le message signifie : « appel d'une fonction indéfinie `ecrire()` à la ligne 3 ». Lisez toujours le message en entier : il désigne le plus souvent le problème exact. Les principaux niveaux :\n\n| Niveau | Effet |\n|---|---|\n| `Warning` (avertissement) | le script continue, mais quelque chose ne va pas |\n| `Fatal error` (erreur fatale) | le script s'arrête immédiatement |\n| `Parse error` (erreur de syntaxe) | le script ne démarre même pas (souvent un `;` ou une accolade oubliés) |\n\n> En développement, affichez les erreurs (`display_errors = On` dans la configuration). En production, ne les affichez jamais aux visiteurs : enregistrez-les dans un fichier journal (*log*), car elles peuvent révéler des informations sensibles.\n\n## À retenir\n\n- PHP s'exécute sur le serveur et envoie du HTML au navigateur ; le code PHP n'est jamais visible par le visiteur.\n- Un script commence par `<?php` ; chaque instruction se termine par `;`.\n- `echo` affiche ; `<?= … ?>` insère une valeur dans du HTML.\n- `php fichier.php` exécute un script dans le terminal ; `php -S localhost:8000` lance un serveur de développement.\n- Les commentaires s'écrivent avec `//`, `#` ou `/* … */`.\n\n## Exercices\n\n### Exercice 1 — Présentation\n\nÉcrivez un script qui affiche, sur deux lignes, « Je m'appelle Lucas » puis le résultat de `365 * 24`.\n\n```solution-php\n<?php\necho \"Je m'appelle Lucas\\n\";\necho 365 * 24;\necho \"\\n\";\n```\n\n```text\nJe m'appelle Lucas\n8760\n```\n\n### Exercice 2 — Trouvez les erreurs\n\nCe script ne fonctionne pas. Trouvez les deux erreurs :\n\n```text\n<?php\necho \"Bonjour\"\necho \"Au revoir;\n```\n\n```solution-text\n1. Il manque le point-virgule à la fin de la première instruction : echo \"Bonjour\";\n2. La chaîne \"Au revoir n'est pas fermée : il manque le guillemet final → echo \"Au revoir\";\nPHP signale ce type de faute par une « Parse error » (erreur de syntaxe) avant même d'exécuter le script.\n```\n\n### Exercice 3 — Côté serveur ou côté navigateur ?\n\nUn visiteur affiche le code source d'une page `profil.php` dans son navigateur. Que voit-il : le code PHP ou autre chose ?\n\n```solution-text\nIl voit uniquement le HTML produit par le script. Le code PHP a été exécuté sur le serveur\net n'est jamais envoyé au navigateur.\n```",
+     "duration_minutes": 40,
+     "position": 1
+    },
+    {
+     "id": "1f9a9ec0-eb2b-55aa-b189-0f9b04087812",
+     "slug": "variables-types",
+     "title": "Variables, types et opérateurs",
+     "summary": "Variables, types de base, concaténation, comparaisons et conversions.",
+     "content_md": "## Les variables\n\nEn PHP, une **variable** commence toujours par le signe `$`. On la crée simplement en lui affectant une valeur avec `=` :\n\n```php\n<?php\n$prenom = \"Sofia\";\n$age = 25;\necho $prenom;\necho \"\\n\";\necho $age;\necho \"\\n\";\n$age = 26;   // on peut changer la valeur\necho $age;\necho \"\\n\";\n```\n\n```text\nSofia\n25\n26\n```\n\nRègles de nommage :\n\n- après `$`, une lettre ou `_`, puis lettres, chiffres ou `_` ;\n- PHP **distingue les majuscules** : `$age` et `$Age` sont deux variables différentes ;\n- choisissez des noms explicites : `$prixTotal` (style *camelCase*) ou `$prix_total` (style *snake_case*), mais restez cohérent.\n\n## Les types de base\n\n| Type | Exemples | Rôle |\n|---|---|---|\n| `int` | `42`, `-7` | nombre entier |\n| `float` | `3.14`, `0.5` | nombre décimal |\n| `string` | `\"Bonjour\"`, `'Paris'` | texte (chaîne de caractères) |\n| `bool` | `true`, `false` | vrai ou faux |\n| `null` | `null` | absence de valeur |\n\nLa fonction `var_dump()` affiche le **type** et la **valeur** : c'est l'outil idéal pour comprendre ce que contient une variable.\n\n```php\n<?php\nvar_dump(42);\nvar_dump(3.14);\nvar_dump(\"Bonjour\");\nvar_dump(true);\nvar_dump(null);\n```\n\n```text\nint(42)\nfloat(3.14)\nstring(7) \"Bonjour\"\nbool(true)\nNULL\n```\n\nPour une chaîne, `var_dump` indique aussi sa longueur en **octets** (7 ici).\n\n## Les opérateurs arithmétiques\n\n```php\n<?php\necho 7 + 2, \"\\n\";\necho 7 - 2, \"\\n\";\necho 7 * 2, \"\\n\";\necho 7 / 2, \"\\n\";\necho 7 % 2, \"\\n\";\necho 2 ** 3, \"\\n\";\necho intdiv(7, 2), \"\\n\";\n```\n\n```text\n9\n5\n14\n3.5\n1\n8\n3\n```\n\n- `%` (modulo) donne le **reste** de la division entière : 7 = 2 × 3 + 1.\n- `**` est la puissance ; `intdiv()` donne le quotient entier.\n- `echo` accepte plusieurs valeurs séparées par des virgules.\n\nRaccourcis : `$score += 5;` équivaut à `$score = $score + 5;` et `$compteur++;` ajoute 1.\n\n## Concaténer : l'opérateur point\n\nEn PHP, on assemble des chaînes avec le **point** `.` (et non `+`) :\n\n```php\n<?php\n$prenom = \"Lucas\";\n$message = \"Bonjour \" . $prenom . \" !\";\necho $message . \"\\n\";\n$message .= \" Bienvenue.\";\necho $message . \"\\n\";\n```\n\n```text\nBonjour Lucas !\nBonjour Lucas ! Bienvenue.\n```\n\n`.=` ajoute du texte à la fin d'une variable.\n\n## Guillemets simples ou doubles ?\n\nEntre **guillemets doubles**, PHP remplace les variables par leur valeur (on parle d'**interpolation**) et interprète `\\n`. Entre **guillemets simples**, le texte est pris tel quel.\n\n```php\n<?php\n$ville = \"Lyon\";\necho \"J'habite à $ville.\\n\";\necho 'J\\'habite à $ville.';\necho \"\\n\";\necho \"Total : {$ville}-Centre\\n\";\n```\n\n```text\nJ'habite à Lyon.\nJ'habite à $ville.\nTotal : Lyon-Centre\n```\n\nLes accolades `{$variable}` délimitent clairement le nom de la variable dans une chaîne. Dans une chaîne entre guillemets simples, `\\'` permet d'écrire une apostrophe.\n\n## Comparer : `==` ou `===` ?\n\n| Opérateur | Signification |\n|---|---|\n| `===` | égal **en valeur et en type** |\n| `!==` | différent en valeur ou en type |\n| `==` | égal après conversion éventuelle des types |\n| `<`, `>`, `<=`, `>=` | inférieur, supérieur… |\n\n```php\n<?php\nvar_dump(42 == \"42\");\nvar_dump(42 === \"42\");\nvar_dump(1.0 === 1);\nvar_dump(10 <=> 5);\n```\n\n```text\nbool(true)\nbool(false)\nbool(false)\nint(1)\n```\n\n`42` (entier) et `\"42\"` (chaîne) sont égaux avec `==` mais pas avec `===`. L'opérateur `<=>` (dit « vaisseau spatial ») renvoie -1, 0 ou 1 selon que la valeur de gauche est inférieure, égale ou supérieure : il sert surtout pour les tris.\n\n> Règle pratique : utilisez **`===` par défaut**. La comparaison souple `==` réserve des surprises.\n\n## Les conversions de types\n\nLes données venant d'un formulaire arrivent toujours sous forme de **chaînes**. On les convertit explicitement :\n\n```php\n<?php\n$saisie = \"19.5\";\n$note = (float) $saisie;\nvar_dump($note);\nvar_dump((int) \"42 ans\");\nvar_dump(is_numeric(\"12a\"));\nvar_dump((bool) \"0\");\n```\n\n```text\nfloat(19.5)\nint(42)\nbool(false)\nbool(false)\n```\n\n- `(int)`, `(float)`, `(string)`, `(bool)` convertissent une valeur.\n- `is_numeric()` vérifie qu'une chaîne représente bien un nombre : à utiliser **avant** de convertir une saisie.\n- Attention : la chaîne `\"0\"` est considérée comme fausse, comme `\"\"`, `0`, `null` et le tableau vide.\n\n## Tester l'existence d'une valeur : `isset` et `empty`\n\nDeux fonctions reviennent sans cesse, notamment avec les formulaires :\n\n```php\n<?php\n$pseudo = \"\";\n$ville = null;\nvar_dump(isset($pseudo));\nvar_dump(isset($ville));\nvar_dump(isset($inconnue));\nvar_dump(empty($pseudo));\n```\n\n```text\nbool(true)\nbool(false)\nbool(false)\nbool(true)\n```\n\n- `isset($x)` vaut `true` si la variable **existe et n'est pas `null`** (une chaîne vide compte comme existante) ;\n- `empty($x)` vaut `true` si la variable est absente **ou** considérée comme fausse (`\"\"`, `\"0\"`, `0`, `null`…).\n\n> `empty()` est pratique, mais attention : une saisie valant `\"0\"` est considérée comme vide. Pour un champ texte, préférez tester `trim($saisie) === \"\"`.\n\n## Les constantes\n\nUne **constante** ne change jamais. Par convention, son nom est en majuscules et ne prend pas de `$` :\n\n```php\n<?php\nconst TVA = 0.2;\n$prixHt = 50;\necho \"Prix TTC : \" . $prixHt * (1 + TVA) . \" €\\n\";\necho \"Version de PHP : \" . PHP_MAJOR_VERSION . \"\\n\";\n```\n\n```text\nPrix TTC : 60 €\nVersion de PHP : 8\n```\n\n`PHP_MAJOR_VERSION` est une constante prédéfinie par PHP.\n\n## À retenir\n\n- Une variable commence par `$` ; PHP distingue les majuscules.\n- Types de base : `int`, `float`, `string`, `bool`, `null` ; `var_dump()` affiche type et valeur.\n- On concatène avec `.` ; les guillemets doubles interprètent les variables, les simples non.\n- Préférez `===` à `==` ; convertissez explicitement les saisies avec `(int)`, `(float)` après `is_numeric()`.\n- `const NOM = valeur;` déclare une constante.\n\n## Exercices\n\n### Exercice 1 — Facture\n\nAvec `$quantite = 3` et `$prixUnitaire = 12.5`, affichez « Total : 37.5 € ».\n\n```solution-php\n<?php\n$quantite = 3;\n$prixUnitaire = 12.5;\n$total = $quantite * $prixUnitaire;\necho \"Total : $total €\\n\";\n```\n\n```text\nTotal : 37.5 €\n```\n\n### Exercice 2 — Pair ou impair ?\n\nAffichez le reste de la division de 17 par 2, puis indiquez avec `var_dump` si 17 est pair (le reste vaut-il 0 ?).\n\n```solution-php\n<?php\n$nombre = 17;\necho $nombre % 2, \"\\n\";\nvar_dump($nombre % 2 === 0);\n```\n\n```text\n1\nbool(false)\n```\n\n### Exercice 3 — Prédire les types\n\nSans exécuter, donnez le résultat de `var_dump(\"5\" + 3)` puis de `var_dump(\"5\" . 3)`. Vérifiez ensuite.\n\n```solution-php\n<?php\nvar_dump(\"5\" + 3);\nvar_dump(\"5\" . 3);\n```\n\n```text\nint(8)\nstring(2) \"53\"\n```\n\n`+` est un opérateur arithmétique : la chaîne `\"5\"` est convertie en nombre. `.` concatène : le nombre 3 devient du texte.",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "9474248b-7ef9-5086-a08b-3c99560bc05d",
+     "slug": "conditions-boucles",
+     "title": "Conditions et boucles",
+     "summary": "if, match, opérateur ??, for, while, foreach, break et continue.",
+     "content_md": "## Prendre une décision : `if`, `elseif`, `else`\n\n```php\n<?php\n$note = 13;\n\nif ($note >= 16) {\n    echo \"Très bien\\n\";\n} elseif ($note >= 10) {\n    echo \"Admis\\n\";\n} else {\n    echo \"Ajourné\\n\";\n}\n```\n\n```text\nAdmis\n```\n\nPHP teste les conditions **dans l'ordre** et exécute le premier bloc dont la condition est vraie. Les accolades délimitent chaque bloc.\n\n## Combiner des conditions\n\n| Opérateur | Signification | Exemple |\n|---|---|---|\n| `&&` | ET : les deux conditions | `$age >= 18 && $inscrit` |\n| `\\|\\|` | OU : au moins une | `$admin \\|\\| $auteur` |\n| `!` | NON : inverse | `!$connecte` |\n\n```php\n<?php\n$age = 20;\n$aPayé = false;\n\nif ($age >= 18 && $aPayé) {\n    echo \"Accès autorisé\\n\";\n} else {\n    echo \"Accès refusé\\n\";\n}\nvar_dump(!$aPayé);\n```\n\n```text\nAccès refusé\nbool(true)\n```\n\n## L'opérateur ternaire et l'opérateur `??`\n\nPour choisir entre deux valeurs, le **ternaire** `condition ? siVrai : siFaux` est plus court qu'un `if` :\n\n```php\n<?php\n$stock = 0;\necho $stock > 0 ? \"Disponible\\n\" : \"Épuisé\\n\";\n\n$parametres = [\"langue\" => \"fr\"];\n$theme = $parametres[\"theme\"] ?? \"clair\";\necho \"Thème : $theme\\n\";\n```\n\n```text\nÉpuisé\nThème : clair\n```\n\nL'opérateur `??` (dit *null coalescing*) renvoie la valeur de gauche si elle **existe et n'est pas `null`**, sinon la valeur de droite. Il est très utilisé pour lire un champ de formulaire qui peut être absent, sans provoquer d'avertissement.\n\n## Choisir parmi plusieurs cas : `match`\n\nL'expression `match` (PHP 8) compare une valeur à plusieurs cas et **renvoie** un résultat :\n\n```php\n<?php\n$code = 404;\n\n$message = match ($code) {\n    200 => \"OK\",\n    301, 302 => \"Redirection\",\n    404 => \"Page introuvable\",\n    500 => \"Erreur du serveur\",\n    default => \"Code inconnu\",\n};\necho $message . \"\\n\";\n```\n\n```text\nPage introuvable\n```\n\n- La comparaison est **stricte** (`===`) : `match (\"404\")` ne correspondrait pas au cas `404`.\n- Plusieurs valeurs peuvent partager un résultat (`301, 302`).\n- Sans cas correspondant ni `default`, PHP lève une erreur `UnhandledMatchError`.\n\nPour tester des **intervalles**, on écrit `match (true)` :\n\n```php\n<?php\n$note = 17;\n$mention = match (true) {\n    $note >= 16 => \"Très bien\",\n    $note >= 14 => \"Bien\",\n    $note >= 12 => \"Assez bien\",\n    default => \"Sans mention\",\n};\necho $mention . \"\\n\";\n```\n\n```text\nTrès bien\n```\n\n> Vous croiserez aussi `switch`, plus ancien : il compare avec `==` (souple) et exige un `break` à la fin de chaque cas. Dans du code neuf, `match` est plus sûr et plus concis.\n\n## Répéter : la boucle `for`\n\n```php\n<?php\nfor ($i = 1; $i <= 3; $i++) {\n    echo \"Tour n°$i\\n\";\n}\n```\n\n```text\nTour n°1\nTour n°2\nTour n°3\n```\n\nUne boucle `for` a trois parties : l'**initialisation** (`$i = 1`), la **condition** pour continuer (`$i <= 3`) et l'**incrément** exécuté après chaque tour (`$i++`).\n\n## La boucle `while`\n\n`while` répète tant qu'une condition est vraie. Elle convient quand on ne connaît pas le nombre de tours à l'avance :\n\n```php\n<?php\n$capital = 1000;\n$annees = 0;\nwhile ($capital < 1200) {\n    $capital = $capital * 1.05;\n    $annees++;\n}\necho \"Il faut $annees ans pour dépasser 1200 €.\\n\";\necho \"Capital final : \" . round($capital, 2) . \" €\\n\";\n```\n\n```text\nIl faut 4 ans pour dépasser 1200 €.\nCapital final : 1215.51 €\n```\n\n> Vérifiez que la condition finira par devenir fausse : sinon, la boucle tourne indéfiniment (boucle infinie).\n\n## Parcourir une liste : `foreach`\n\n`foreach` parcourt chaque élément d'un tableau. Les tableaux seront détaillés au module 2, mais cette boucle est si courante qu'il faut la connaître dès maintenant :\n\n```php\n<?php\n$fruits = [\"pomme\", \"poire\", \"kiwi\"];\nforeach ($fruits as $fruit) {\n    echo \"- $fruit\\n\";\n}\n```\n\n```text\n- pomme\n- poire\n- kiwi\n```\n\n## La boucle `do … while`\n\nVariante de `while`, la boucle `do … while` teste sa condition **après** le bloc : elle s'exécute donc **au moins une fois**, même si la condition est fausse dès le départ.\n\n```php\n<?php\n$n = 10;\ndo {\n    echo \"n vaut $n\n\";\n    $n++;\n} while ($n < 5);\n\n$m = 10;\nwhile ($m < 5) {\n    echo \"jamais affiché\n\";\n}\necho \"Fin\n\";\n```\n\n```text\nn vaut 10\nFin\n```\n\nLa condition `$n < 5` est fausse dès le départ, mais le bloc `do` a quand même été exécuté une fois ; la boucle `while`, elle, n'a fait aucun tour. On s'en sert par exemple pour demander une saisie au moins une fois, puis la redemander tant qu'elle est invalide.\n\n## `break` et `continue`\n\n- `break` **arrête** la boucle ;\n- `continue` **passe** directement au tour suivant.\n\n```php\n<?php\nfor ($i = 1; $i <= 10; $i++) {\n    if ($i % 2 === 0) {\n        continue;   // on saute les nombres pairs\n    }\n    if ($i > 7) {\n        break;      // on s'arrête après 7\n    }\n    echo $i, \" \";\n}\necho \"\\n\";\n```\n\n```text\n1 3 5 7\n```\n\n## À retenir\n\n- `if` / `elseif` / `else` teste des conditions dans l'ordre ; `&&`, `||`, `!` les combinent.\n- `condition ? a : b` choisit entre deux valeurs ; `$x ?? \"défaut\"` fournit une valeur par défaut.\n- `match` compare strictement et renvoie une valeur ; `match (true)` teste des intervalles.\n- `for` pour un nombre de tours connu, `while` pour une condition, `foreach` pour parcourir un tableau.\n- `break` sort de la boucle, `continue` passe au tour suivant.\n\n## Exercices\n\n### Exercice 1 — Tarif du cinéma\n\nUn billet coûte 6 € pour les moins de 14 ans, 8 € pour les 65 ans et plus, 11 € sinon. Avec `match (true)`, affichez le tarif pour `$age = 70`.\n\n```solution-php\n<?php\n$age = 70;\n$tarif = match (true) {\n    $age < 14 => 6,\n    $age >= 65 => 8,\n    default => 11,\n};\necho \"Tarif : $tarif €\\n\";\n```\n\n```text\nTarif : 8 €\n```\n\n### Exercice 2 — Table de multiplication\n\nAffichez la table de 7, de 7 × 1 à 7 × 5, au format `7 x 1 = 7`.\n\n```solution-php\n<?php\nfor ($i = 1; $i <= 5; $i++) {\n    echo \"7 x $i = \" . 7 * $i . \"\\n\";\n}\n```\n\n```text\n7 x 1 = 7\n7 x 2 = 14\n7 x 3 = 21\n7 x 4 = 28\n7 x 5 = 35\n```\n\n### Exercice 3 — FizzBuzz\n\nPour les nombres de 1 à 15, affichez « Fizz » s'ils sont divisibles par 3, « Buzz » par 5, « FizzBuzz » par les deux, et le nombre sinon, séparés par des espaces.\n\n```solution-php\n<?php\nfor ($n = 1; $n <= 15; $n++) {\n    echo match (true) {\n        $n % 15 === 0 => \"FizzBuzz\",\n        $n % 3 === 0 => \"Fizz\",\n        $n % 5 === 0 => \"Buzz\",\n        default => $n,\n    }, \" \";\n}\necho \"\\n\";\n```\n\n```text\n1 2 Fizz 4 Buzz Fizz 7 8 Fizz Buzz 11 Fizz 13 14 FizzBuzz\n```\n\nLe cas `FizzBuzz` (divisible par 15) doit être testé **en premier** : `match` s'arrête au premier cas vrai.",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "a18d089c-f80d-55ee-b23c-a25d7b31c596",
+    "title": "Quiz — Les bases de PHP",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "b456d656-9422-569d-9d38-4519bfb6114c",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Où le code PHP est-il exécuté ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5cf2cd26-9419-57db-ba39-a84ba3109434",
+        "position": 1,
+        "label": "Dans le navigateur du visiteur"
+       },
+       {
+        "id": "ef894a24-2845-5ded-a018-2e4dd5f66289",
+        "position": 2,
+        "label": "Sur le serveur, qui envoie ensuite du HTML"
+       },
+       {
+        "id": "aca0fc64-d9bf-5cb9-bdec-76968d0620d1",
+        "position": 3,
+        "label": "Dans la base de données"
+       },
+       {
+        "id": "084232de-5c3f-5247-a448-7cbf9dce76a2",
+        "position": 4,
+        "label": "Dans l'éditeur de code"
+       }
+      ],
+      "correct": [
+       "ef894a24-2845-5ded-a018-2e4dd5f66289"
+      ],
+      "explanation": "PHP s'exécute côté serveur : le navigateur reçoit uniquement le HTML produit, jamais le code PHP."
+     },
+     {
+      "id": "a883ea35-8309-561a-b689-6bb176f60f0a",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Par quel caractère commence le nom d'une variable PHP ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "38593d54-6e5c-530f-98c7-6e0d4ec56346",
+        "position": 1,
+        "label": "#"
+       },
+       {
+        "id": "bda587a0-4661-54ca-8302-8c82af3e0c71",
+        "position": 2,
+        "label": "@"
+       },
+       {
+        "id": "b2e9af77-7473-5fc2-9a27-ab1e4f8e2edd",
+        "position": 3,
+        "label": "$"
+       },
+       {
+        "id": "78461077-66de-50d1-8866-8b08ae5fc227",
+        "position": 4,
+        "label": "&"
+       }
+      ],
+      "correct": [
+       "b2e9af77-7473-5fc2-9a27-ab1e4f8e2edd"
+      ],
+      "explanation": "Toute variable PHP commence par $, par exemple $prenom."
+     },
+     {
+      "id": "7d0f73d1-0262-572a-84c1-bb966fd02ddc",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Qu'affiche ce code ?",
+      "code": "<?php\n$ville = \"Lyon\";\necho 'Ville : $ville';",
+      "points": 2,
+      "options": [
+       {
+        "id": "1965fe27-c109-573b-bfd1-a1feedbb1a7b",
+        "position": 1,
+        "label": "Ville : Lyon"
+       },
+       {
+        "id": "8c81755d-39d9-5310-ab4c-554c8a7e9e7d",
+        "position": 2,
+        "label": "Ville : $ville"
+       },
+       {
+        "id": "5925cf4e-a172-5bdb-8aa5-f57417d88c9c",
+        "position": 3,
+        "label": "Ville :"
+       },
+       {
+        "id": "1d2748af-edfe-594e-a21f-77a48c256a07",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "8c81755d-39d9-5310-ab4c-554c8a7e9e7d"
+      ],
+      "explanation": "Entre guillemets simples, PHP n'interprète pas les variables : le texte $ville est affiché tel quel."
+     },
+     {
+      "id": "594bee3c-4056-54d0-a4da-cae594aa82b3",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quel opérateur concatène deux chaînes en PHP ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "383417de-f2c5-58a8-bba3-d62272b48753",
+        "position": 1,
+        "label": "+"
+       },
+       {
+        "id": "d9828d1e-7b17-53c0-bd2c-29de9fe4ae1c",
+        "position": 2,
+        "label": "."
+       },
+       {
+        "id": "77c58872-a9aa-5ed7-932e-044ece2d922c",
+        "position": 3,
+        "label": "&"
+       },
+       {
+        "id": "1206907f-6261-54c5-9ed2-5ef9b6e4c4f9",
+        "position": 4,
+        "label": ","
+       }
+      ],
+      "correct": [
+       "d9828d1e-7b17-53c0-bd2c-29de9fe4ae1c"
+      ],
+      "explanation": "En PHP, on assemble des chaînes avec le point : \"Bonjour \" . $prenom."
+     },
+     {
+      "id": "841db5ba-b2ef-513c-998d-7289ca94b334",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que renvoie var_dump(42 === \"42\") ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a16a4f48-78fa-51f8-90fd-7f44b2edb508",
+        "position": 1,
+        "label": "bool(true)"
+       },
+       {
+        "id": "9001611e-fc32-5dac-b7d8-a9f1ed5ed063",
+        "position": 2,
+        "label": "bool(false)"
+       },
+       {
+        "id": "8c8c8e56-5677-5eb8-b891-b75cb3beb03f",
+        "position": 3,
+        "label": "int(42)"
+       },
+       {
+        "id": "4fc3b879-f194-5171-8012-fad36a6e0c6c",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "9001611e-fc32-5dac-b7d8-a9f1ed5ed063"
+      ],
+      "explanation": "=== compare la valeur ET le type : un entier et une chaîne ne sont jamais identiques."
+     },
+     {
+      "id": "49b1b550-be74-5d1b-b186-45024b4d0808",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que vaut 17 % 5 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5f817653-9cb9-5214-9329-be82993dc1aa",
+        "position": 1,
+        "label": "3.4"
+       },
+       {
+        "id": "b9dfbdf3-e5d2-5d9b-844e-23dfdf750987",
+        "position": 2,
+        "label": "3"
+       },
+       {
+        "id": "f4c6db15-44c0-5429-be67-1c2af38808c2",
+        "position": 3,
+        "label": "2"
+       },
+       {
+        "id": "aec69535-cf46-52b4-bdc6-18655cb239e8",
+        "position": 4,
+        "label": "12"
+       }
+      ],
+      "correct": [
+       "f4c6db15-44c0-5429-be67-1c2af38808c2"
+      ],
+      "explanation": "% donne le reste de la division entière : 17 = 5 × 3 + 2."
+     },
+     {
+      "id": "965d6f12-8fc8-5fcd-a36f-f5b907c14708",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que vaut $theme après ce code ?",
+      "code": "<?php\n$options = [\"langue\" => \"fr\"];\n$theme = $options[\"theme\"] ?? \"clair\";",
+      "points": 2,
+      "options": [
+       {
+        "id": "a6fd59de-2dd8-5537-80e2-d889d5c873b6",
+        "position": 1,
+        "label": "null"
+       },
+       {
+        "id": "38c80602-4c02-594b-9a97-51e30c637bf6",
+        "position": 2,
+        "label": "\"fr\""
+       },
+       {
+        "id": "901f5ce6-6bf4-572e-a4b9-fc95603f2f1d",
+        "position": 3,
+        "label": "\"clair\""
+       },
+       {
+        "id": "c5fc7bc9-8e95-5d29-9994-7233c352f2ea",
+        "position": 4,
+        "label": "Une erreur Undefined array key"
+       }
+      ],
+      "correct": [
+       "901f5ce6-6bf4-572e-a4b9-fc95603f2f1d"
+      ],
+      "explanation": "?? renvoie la valeur de droite quand la clé de gauche n'existe pas (ou vaut null), sans avertissement."
+     },
+     {
+      "id": "e91ce567-b5a2-51fb-a1b9-446c89a24c49",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur match sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "47e493a5-8049-525c-80bc-6ec6e9d6c9bd",
+        "position": 1,
+        "label": "match compare avec === (comparaison stricte)"
+       },
+       {
+        "id": "b5f0f384-5ee8-5684-abfd-23a8343463d7",
+        "position": 2,
+        "label": "match renvoie une valeur"
+       },
+       {
+        "id": "06161785-52ae-5b24-a55e-8737119fe93a",
+        "position": 3,
+        "label": "Chaque cas doit se terminer par break"
+       },
+       {
+        "id": "8088b19a-0045-5019-a76b-a52c5fd4dd52",
+        "position": 4,
+        "label": "Sans cas correspondant ni default, PHP lève une UnhandledMatchError"
+       }
+      ],
+      "correct": [
+       "47e493a5-8049-525c-80bc-6ec6e9d6c9bd",
+       "b5f0f384-5ee8-5684-abfd-23a8343463d7",
+       "8088b19a-0045-5019-a76b-a52c5fd4dd52"
+      ],
+      "explanation": "match est une expression stricte qui renvoie une valeur et lève UnhandledMatchError si aucun cas ne correspond. C'est switch, pas match, qui exige des break."
+     },
+     {
+      "id": "743ed047-9590-506c-a920-a1b8f45effa9",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Combien de fois ce code affiche-t-il « x » ?",
+      "code": "<?php\nfor ($i = 0; $i < 6; $i += 2) {\n    echo \"x\";\n}",
+      "points": 2,
+      "options": [
+       {
+        "id": "76fd492a-9060-5733-b3e7-343e78e0ae83",
+        "position": 1,
+        "label": "2"
+       },
+       {
+        "id": "4ea5ef3f-e5f2-5cf2-8787-363d638be14b",
+        "position": 2,
+        "label": "3"
+       },
+       {
+        "id": "5654b608-b823-57f1-89a5-888f34fc11ef",
+        "position": 3,
+        "label": "6"
+       },
+       {
+        "id": "d7d235a5-a653-555f-b759-09ca381bc441",
+        "position": 4,
+        "label": "7"
+       }
+      ],
+      "correct": [
+       "4ea5ef3f-e5f2-5cf2-8787-363d638be14b"
+      ],
+      "explanation": "$i prend les valeurs 0, 2 et 4 ; à 6, la condition $i < 6 est fausse. La boucle tourne donc 3 fois."
+     },
+     {
+      "id": "c20183b0-41e7-543e-a5c4-484e326e2f53",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Dans un fichier qui ne contient que du PHP, il est recommandé de ne pas écrire la balise de fermeture ?>.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b476b9ea-d062-5889-b76e-33be71aa56ea",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "17db4958-3c96-5333-8544-778271c4447b",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "b476b9ea-d062-5889-b76e-33be71aa56ea"
+      ],
+      "explanation": "Omettre ?> évite d'envoyer par accident des espaces ou lignes vides après le code, ce qui peut casser l'envoi d'en-têtes HTTP."
+     }
+    ]
+   }
+  },
+  {
+   "id": "1a58df59-b7b4-5f14-a520-976ec1ebbcc9",
+   "position": 2,
+   "title": "Tableaux et fonctions",
+   "description": "Organiser les données dans des tableaux, écrire des fonctions typées et manipuler textes et dates.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "c98ce105-acac-5df3-b2f0-05537f5585d4",
+     "slug": "tableaux",
+     "title": "Les tableaux",
+     "summary": "Tableaux indexés et associatifs, parcours, fonctions utiles et tris.",
+     "content_md": "## Les tableaux indexés\n\nUn **tableau** (*array*) range plusieurs valeurs dans une seule variable. Dans un tableau **indexé**, chaque valeur a une position numérotée à partir de **0** :\n\n```php\n<?php\n$villes = [\"Paris\", \"Lyon\", \"Marseille\"];\necho $villes[0], \"\\n\";\necho $villes[2], \"\\n\";\necho count($villes), \"\\n\";\n\n$villes[] = \"Lille\";      // ajoute à la fin\n$villes[1] = \"Nantes\";    // remplace l'élément 1\nprint_r($villes);\n```\n\n```text\nParis\nMarseille\n3\nArray\n(\n    [0] => Paris\n    [1] => Nantes\n    [2] => Marseille\n    [3] => Lille\n)\n```\n\n- `count()` donne le nombre d'éléments.\n- `$tableau[] = valeur;` ajoute un élément à la fin.\n- `print_r()` affiche un tableau de façon lisible : très utile pour déboguer.\n\n## Les tableaux associatifs\n\nDans un tableau **associatif**, chaque valeur est rangée sous une **clé** choisie (souvent une chaîne). C'est l'équivalent d'une fiche :\n\n```php\n<?php\n$etudiant = [\n    \"nom\" => \"Durand\",\n    \"prenom\" => \"Léa\",\n    \"age\" => 22,\n];\necho $etudiant[\"prenom\"] . \" \" . $etudiant[\"nom\"] . \"\\n\";\n$etudiant[\"ville\"] = \"Bordeaux\";\necho count($etudiant), \" informations\\n\";\nvar_dump(array_key_exists(\"email\", $etudiant));\necho $etudiant[\"email\"] ?? \"pas d'email\", \"\\n\";\n```\n\n```text\nLéa Durand\n4 informations\nbool(false)\npas d'email\n```\n\nLire une clé qui n'existe pas provoque un avertissement (`Warning: Undefined array key`). Pour l'éviter, testez avec `array_key_exists()` / `isset()` ou utilisez `??`.\n\n## Parcourir avec `foreach`\n\n`foreach` peut récupérer la clé **et** la valeur :\n\n```php\n<?php\n$prix = [\"café\" => 2.5, \"thé\" => 2.2, \"chocolat\" => 3.1];\nforeach ($prix as $boisson => $montant) {\n    echo \"$boisson : $montant €\\n\";\n}\n```\n\n```text\ncafé : 2.5 €\nthé : 2.2 €\nchocolat : 3.1 €\n```\n\n## Les tableaux de tableaux\n\nUne liste d'enregistrements se représente par un tableau de tableaux associatifs. C'est exactement la forme des résultats d'une base de données (module 5) :\n\n```php\n<?php\n$commandes = [\n    [\"client\" => \"Amina\", \"montant\" => 45.0],\n    [\"client\" => \"Hugo\", \"montant\" => 120.5],\n    [\"client\" => \"Chloé\", \"montant\" => 18.9],\n];\n$total = 0;\nforeach ($commandes as $commande) {\n    echo $commande[\"client\"] . \" : \" . $commande[\"montant\"] . \" €\\n\";\n    $total += $commande[\"montant\"];\n}\necho \"Total : $total €\\n\";\n```\n\n```text\nAmina : 45 €\nHugo : 120.5 €\nChloé : 18.9 €\nTotal : 184.4 €\n```\n\nRemarquez que `45.0` s'affiche `45` : PHP n'écrit pas les décimales nulles. Pour formater un montant, on utilisera `number_format()` (leçon 3).\n\n## Fonctions utiles sur les tableaux\n\n| Fonction | Rôle |\n|---|---|\n| `in_array($valeur, $t, true)` | la valeur est-elle présente ? (`true` = comparaison stricte) |\n| `array_search($valeur, $t, true)` | clé de la valeur, ou `false` |\n| `array_keys($t)` / `array_values($t)` | liste des clés / des valeurs |\n| `array_sum($t)` | somme des valeurs |\n| `max($t)` / `min($t)` | plus grande / plus petite valeur |\n| `array_push($t, …)` / `array_pop($t)` | ajouter / retirer à la fin |\n| `array_merge($a, $b)` | fusionner deux tableaux |\n\n```php\n<?php\n$notes = [12, 15, 9, 18];\nvar_dump(in_array(15, $notes, true));\necho array_sum($notes) / count($notes), \"\\n\";\necho max($notes), \" / \", min($notes), \"\\n\";\n$derniere = array_pop($notes);\necho \"Retirée : $derniere, reste \", count($notes), \" notes\\n\";\n```\n\n```text\nbool(true)\n13.5\n18 / 9\nRetirée : 18, reste 3 notes\n```\n\n## Trier un tableau\n\n| Fonction | Trie selon… | Garde les clés ? |\n|---|---|---|\n| `sort` / `rsort` | les valeurs, croissant / décroissant | non (renumérote) |\n| `asort` / `arsort` | les valeurs | oui |\n| `ksort` / `krsort` | les clés | oui |\n| `usort` | une fonction de comparaison | non |\n\nCes fonctions **modifient** le tableau directement et renvoient `true` :\n\n```php\n<?php\n$scores = [\"Léo\" => 14, \"Inès\" => 18, \"Tom\" => 11];\narsort($scores);\nprint_r($scores);\n\n$nombres = [5, 3, 9, 1];\nsort($nombres);\necho implode(\", \", $nombres), \"\\n\";\n```\n\n```text\nArray\n(\n    [Inès] => 18\n    [Léo] => 14\n    [Tom] => 11\n)\n1, 3, 5, 9\n```\n\n`implode(\", \", $tableau)` assemble les éléments en une chaîne, séparés par `\", \"`.\n\nPour trier des enregistrements selon un champ, `usort` utilise une fonction de comparaison ; l'opérateur `<=>` la rend très courte :\n\n```php\n<?php\n$produits = [\n    [\"nom\" => \"Clavier\", \"prix\" => 49],\n    [\"nom\" => \"Souris\", \"prix\" => 19],\n    [\"nom\" => \"Écran\", \"prix\" => 189],\n];\nusort($produits, fn($a, $b) => $a[\"prix\"] <=> $b[\"prix\"]);\nforeach ($produits as $p) {\n    echo $p[\"nom\"], \" (\", $p[\"prix\"], \" €)\\n\";\n}\n```\n\n```text\nSouris (19 €)\nClavier (49 €)\nÉcran (189 €)\n```\n\n`fn($a, $b) => …` est une **fonction fléchée**, que vous découvrirez en détail à la leçon suivante.\n\n## À retenir\n\n- Tableau indexé : positions à partir de 0 ; tableau associatif : clés choisies (`\"nom\" => \"Durand\"`).\n- `$t[] = x` ajoute ; `count()` compte ; `print_r()` affiche pour déboguer.\n- `foreach ($t as $cle => $valeur)` parcourt clés et valeurs.\n- Avant de lire une clé incertaine : `isset()`, `array_key_exists()` ou `??`.\n- `sort`, `asort`, `ksort`, `usort` trient en modifiant le tableau.\n\n## Exercices\n\n### Exercice 1 — Moyenne et meilleure note\n\nAvec `$notes = [\"Maths\" => 14, \"Français\" => 11, \"Anglais\" => 17]`, affichez la moyenne arrondie à 2 décimales et la matière de la meilleure note.\n\n```solution-php\n<?php\n$notes = [\"Maths\" => 14, \"Français\" => 11, \"Anglais\" => 17];\n$moyenne = array_sum($notes) / count($notes);\necho \"Moyenne : \" . round($moyenne, 2) . \"\\n\";\n$meilleure = array_search(max($notes), $notes, true);\necho \"Meilleure matière : $meilleure\\n\";\n```\n\n```text\nMoyenne : 14\nMeilleure matière : Anglais\n```\n\n### Exercice 2 — Stock bas\n\nÀ partir du tableau ci-dessous, affichez uniquement les produits dont le stock est inférieur à 5.\n\n```solution-php\n<?php\n$stock = [\"stylos\" => 120, \"cahiers\" => 4, \"classeurs\" => 2, \"gommes\" => 35];\nforeach ($stock as $produit => $quantite) {\n    if ($quantite < 5) {\n        echo \"$produit : $quantite\\n\";\n    }\n}\n```\n\n```text\ncahiers : 4\nclasseurs : 2\n```\n\n### Exercice 3 — Classement\n\nTriez ces joueurs par score décroissant et affichez le classement `1. Nom (score)`.\n\n```solution-php\n<?php\n$joueurs = [\n    [\"nom\" => \"Nora\", \"score\" => 870],\n    [\"nom\" => \"Yanis\", \"score\" => 1240],\n    [\"nom\" => \"Emma\", \"score\" => 990],\n];\nusort($joueurs, fn($a, $b) => $b[\"score\"] <=> $a[\"score\"]);\nforeach ($joueurs as $rang => $j) {\n    echo ($rang + 1) . \". {$j['nom']} ({$j['score']})\\n\";\n}\n```\n\n```text\n1. Yanis (1240)\n2. Emma (990)\n3. Nora (870)\n```\n\nInverser `$a` et `$b` dans la comparaison donne l'ordre décroissant. Après `usort`, les clés sont renumérotées à partir de 0 : `$rang + 1` donne la place.",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "86c6924b-4b50-5b66-9773-6f77a49810de",
+     "slug": "fonctions",
+     "title": "Les fonctions",
+     "summary": "Types, strict_types, valeurs par défaut, arguments nommés et fonctions fléchées.",
+     "content_md": "## Déclarer et appeler une fonction\n\nUne **fonction** regroupe des instructions sous un nom pour les réutiliser. Elle reçoit des **paramètres** et peut **renvoyer** une valeur avec `return` :\n\n```php\n<?php\nfunction prixTtc(float $prixHt, float $taux): float\n{\n    return $prixHt * (1 + $taux);\n}\n\necho prixTtc(100, 0.2), \"\\n\";\necho prixTtc(19.99, 0.055), \"\\n\";\n```\n\n```text\n120\n21.08945\n```\n\n- `float $prixHt` : le paramètre est **typé** (*type declaration*) ; PHP vérifie le type reçu.\n- `: float` après les parenthèses indique le **type de retour**.\n- `return` renvoie la valeur et **termine** la fonction.\n\nLes types courants : `int`, `float`, `string`, `bool`, `array`, `void` (ne renvoie rien), `?string` (une chaîne **ou** `null`), `int|float` (l'un ou l'autre : type *union*).\n\n## Le typage strict\n\nPar défaut, PHP convertit quand il le peut : passer `\"100\"` à un paramètre `float` fonctionne. En ajoutant `declare(strict_types=1);` **tout en haut du fichier**, PHP refuse les conversions implicites et signale l'erreur. C'est une bonne pratique dans du code neuf :\n\n```php\n<?php\ndeclare(strict_types=1);\n\nfunction doubler(int $n): int\n{\n    return $n * 2;\n}\n\necho doubler(21), \"\\n\";\ntry {\n    echo doubler(\"21\");\n} catch (TypeError $e) {\n    echo \"Appel refusé : \", $e::class, \"\\n\";\n}\n```\n\n```text\n42\nAppel refusé : TypeError\n```\n\nLe bloc `try … catch` intercepte l'erreur ; vous l'étudierez en détail au module 4. Le message complet de l'erreur, `doubler(): Argument #1 ($n) must be of type int, string given`, indique précisément le paramètre fautif et le type reçu.\n\n## Valeurs par défaut et arguments nommés\n\nUn paramètre peut avoir une **valeur par défaut** ; il devient alors facultatif. Depuis PHP 8, on peut aussi passer les arguments **par leur nom**, dans n'importe quel ordre :\n\n```php\n<?php\nfunction saluer(string $prenom, string $formule = \"Bonjour\", bool $poli = true): string\n{\n    $fin = $poli ? \", ravi de vous voir.\" : \" !\";\n    return \"$formule $prenom$fin\";\n}\n\necho saluer(\"Amina\"), \"\\n\";\necho saluer(\"Hugo\", \"Salut\", false), \"\\n\";\necho saluer(\"Chloé\", poli: false), \"\\n\";\n```\n\n```text\nBonjour Amina, ravi de vous voir.\nSalut Hugo !\nBonjour Chloé !\n```\n\nLes **arguments nommés** (`poli: false`) évitent de répéter les valeurs par défaut et rendent l'appel plus lisible.\n\n## La portée des variables\n\nUne variable créée **dans** une fonction n'existe que dans cette fonction (portée **locale**). Et une fonction ne voit pas les variables du reste du script :\n\n```php\n<?php\n$taux = 0.2;\n\nfunction calculer(float $montant): float\n{\n    // $taux n'existe pas ici : on le passe en paramètre\n    return $montant * 0.2;\n}\n\nfunction calculerAvecTaux(float $montant, float $taux): float\n{\n    return $montant * $taux;\n}\n\necho calculer(50), \"\\n\";\necho calculerAvecTaux(50, $taux), \"\\n\";\n```\n\n```text\n10\n10\n```\n\n> Passez les données dont une fonction a besoin **en paramètres**. Le mot-clé `global` existe, mais il rend le code difficile à suivre et à tester.\n\n## Les fonctions anonymes et fléchées\n\nUne fonction peut être rangée dans une variable ou passée à une autre fonction. La **fonction fléchée** `fn(…) => expression` (PHP 7.4 et plus) renvoie directement le résultat d'une expression et **voit automatiquement** les variables extérieures :\n\n```php\n<?php\n$remise = 0.1;\n$appliquerRemise = fn(float $prix): float => $prix * (1 - $remise);\necho $appliquerRemise(80), \"\\n\";\n\n// Fonction anonyme classique : les variables extérieures passent par use\n$ajouterTaxe = function (float $prix) use ($remise): float {\n    $reduit = $prix * (1 - $remise);\n    return round($reduit * 1.2, 2);\n};\necho $ajouterTaxe(80), \"\\n\";\n```\n\n```text\n72\n86.4\n```\n\n## Transformer des tableaux : `array_map`, `array_filter`, `array_reduce`\n\nCes trois fonctions, associées aux fonctions fléchées, remplacent beaucoup de boucles :\n\n```php\n<?php\n$prixHt = [10, 25, 40, 8];\n\n$prixTtc = array_map(fn($p) => $p * 1.2, $prixHt);\necho implode(\" | \", $prixTtc), \"\\n\";\n\n$chers = array_filter($prixHt, fn($p) => $p >= 20);\nprint_r($chers);\n\n$total = array_reduce($prixHt, fn($somme, $p) => $somme + $p, 0);\necho \"Total HT : $total\\n\";\n```\n\n```text\n12 | 30 | 48 | 9.6\nArray\n(\n    [1] => 25\n    [2] => 40\n)\nTotal HT : 83\n```\n\n| Fonction | Rôle | Résultat |\n|---|---|---|\n| `array_map(f, $t)` | applique `f` à chaque élément | tableau de même taille |\n| `array_filter($t, f)` | garde les éléments pour lesquels `f` renvoie `true` | tableau plus court, **clés conservées** |\n| `array_reduce($t, f, départ)` | combine tous les éléments en une valeur | une seule valeur |\n\n> Attention à l'ordre des arguments : `array_map` prend la fonction **en premier**, `array_filter` **en second**. Et `array_filter` garde les clés d'origine (1 et 2 ci-dessus) : appliquez `array_values()` si vous voulez une liste renumérotée.\n\n## À retenir\n\n- `function nom(type $param): typeRetour { … return …; }` ; typez paramètres et retours.\n- `declare(strict_types=1);` en tête de fichier interdit les conversions implicites.\n- Valeurs par défaut pour les paramètres facultatifs ; arguments nommés : `saluer(\"Chloé\", poli: false)`.\n- Les variables d'une fonction sont locales ; passez les données en paramètres.\n- `fn($x) => …` est une fonction fléchée ; `array_map`, `array_filter`, `array_reduce` transforment des tableaux.\n\n## Exercices\n\n### Exercice 1 — Mention\n\nÉcrivez une fonction `mention(float $note): string` qui renvoie « Très bien » (≥ 16), « Bien » (≥ 14), « Assez bien » (≥ 12), « Passable » (≥ 10) ou « Ajourné ». Testez-la avec 15 et 8.\n\n```solution-php\n<?php\ndeclare(strict_types=1);\n\nfunction mention(float $note): string\n{\n    return match (true) {\n        $note >= 16 => \"Très bien\",\n        $note >= 14 => \"Bien\",\n        $note >= 12 => \"Assez bien\",\n        $note >= 10 => \"Passable\",\n        default => \"Ajourné\",\n    };\n}\n\necho mention(15), \"\\n\";\necho mention(8), \"\\n\";\n```\n\n```text\nBien\nAjourné\n```\n\nAvec `strict_types`, passer l'entier `15` à un paramètre `float` reste autorisé : c'est la seule conversion que le mode strict accepte.\n\n### Exercice 2 — Noms en majuscules\n\nAvec `array_map` et `strtoupper`, transformez `[\"ada\", \"linus\", \"grace\"]` en majuscules, puis affichez-les séparés par des virgules.\n\n```solution-php\n<?php\n$noms = [\"ada\", \"linus\", \"grace\"];\n$majuscules = array_map(fn($n) => strtoupper($n), $noms);\necho implode(\", \", $majuscules), \"\\n\";\n```\n\n```text\nADA, LINUS, GRACE\n```\n\nOn peut aussi écrire `array_map('strtoupper', $noms)` : le nom d'une fonction sous forme de chaîne est accepté.\n\n### Exercice 3 — Total d'un panier\n\nÉcrivez une fonction `totalPanier(array $panier): float` qui renvoie la somme des `prix * quantite`, avec `array_reduce`.\n\n```solution-php\n<?php\nfunction totalPanier(array $panier): float\n{\n    return array_reduce(\n        $panier,\n        fn(float $total, array $ligne) => $total + $ligne[\"prix\"] * $ligne[\"quantite\"],\n        0.0\n    );\n}\n\n$panier = [\n    [\"produit\" => \"Cahier\", \"prix\" => 3.5, \"quantite\" => 4],\n    [\"produit\" => \"Stylo\", \"prix\" => 1.2, \"quantite\" => 10],\n];\necho totalPanier($panier), \" €\\n\";\n```\n\n```text\n26 €\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "759d8208-6a23-5427-aeb3-eb893a12a218",
+     "slug": "chaines-dates-fichiers",
+     "title": "Chaînes, dates et organisation du code",
+     "summary": "Fonctions mb_, formatage, dates et inclusion de fichiers.",
+     "content_md": "## Mesurer et transformer du texte\n\nPHP propose de nombreuses fonctions sur les chaînes. Point important : les fonctions historiques (`strlen`, `strtoupper`, `substr`) comptent en **octets** et non en caractères. Pour un texte en français (accents) encodé en UTF-8, utilisez les versions **`mb_`** (*multibyte*) :\n\n```php\n<?php\n$mot = \"été\";\necho strlen($mot), \"\\n\";\necho mb_strlen($mot), \"\\n\";\necho strtoupper($mot), \"\\n\";\necho mb_strtoupper($mot), \"\\n\";\n```\n\n```text\n5\n3\néTé\nÉTÉ\n```\n\n`strlen` compte 5 octets, car chaque « é » occupe 2 octets en UTF-8 ; `mb_strlen` compte bien 3 caractères. `strtoupper` ne sait pas mettre « é » en majuscule, `mb_strtoupper` oui.\n\n## Les fonctions courantes\n\n| Fonction | Rôle | Exemple → résultat |\n|---|---|---|\n| `trim($s)` | retire les espaces au début et à la fin | `\"  a  \"` → `\"a\"` |\n| `mb_strtolower($s)` | minuscules | `\"ÉTÉ\"` → `\"été\"` |\n| `ucfirst($s)` | première lettre en majuscule | `\"paris\"` → `\"Paris\"` |\n| `str_contains($s, $x)` | contient `$x` ? (PHP 8) | `true` / `false` |\n| `str_starts_with` / `str_ends_with` | commence / finit par ? (PHP 8) | `true` / `false` |\n| `str_replace($a, $b, $s)` | remplace `$a` par `$b` | |\n| `mb_substr($s, $debut, $long)` | extrait une partie | |\n| `explode($sep, $s)` | découpe en tableau | `\"a,b\"` → `[\"a\", \"b\"]` |\n| `implode($sep, $t)` | assemble un tableau | `[\"a\", \"b\"]` → `\"a,b\"` |\n\n```php\n<?php\n$email = \"  Lea.Martin@Exemple.fr \";\n$propre = mb_strtolower(trim($email));\necho \"[$propre]\\n\";\nvar_dump(str_ends_with($propre, \"@exemple.fr\"));\n\n$phrase = \"PHP est lent, PHP est vieux\";\necho str_replace([\"lent\", \"vieux\"], [\"rapide\", \"moderne\"], $phrase), \"\\n\";\n\n$tags = explode(\",\", \"php,web,sécurité\");\necho count($tags), \" tags, le dernier : \", $tags[2], \"\\n\";\necho mb_substr(\"Bienvenue\", 0, 4), \"…\\n\";\n```\n\n```text\n[lea.martin@exemple.fr]\nbool(true)\nPHP est rapide, PHP est moderne\n3 tags, le dernier : sécurité\nBien…\n```\n\n> `trim()` est indispensable sur les saisies de formulaire : un espace invisible en fin d'email suffit à faire échouer une comparaison.\n\n## Formater des nombres et des textes\n\n`number_format()` formate un nombre (décimales, séparateurs) ; `sprintf()` construit une chaîne à partir d'un **modèle** et de valeurs :\n\n```php\n<?php\n$montant = 1234.5;\necho number_format($montant, 2, \",\", \" \"), \" €\\n\";\n\n$ligne = sprintf(\"%-10s|%6.2f €|%03d\", \"Clavier\", 49.9, 7);\necho $ligne, \"\\n\";\nprintf(\"%s a obtenu %d/%d\\n\", \"Inès\", 17, 20);\n```\n\n```text\n1 234,50 €\nClavier   | 49.90 €|007\nInès a obtenu 17/20\n```\n\n| Marqueur | Signification |\n|---|---|\n| `%s` | chaîne |\n| `%d` | entier |\n| `%.2f` | nombre décimal avec 2 décimales |\n| `%-10s` | chaîne alignée à gauche sur 10 caractères |\n| `%03d` | entier sur 3 chiffres, complété par des zéros |\n\n`printf()` affiche directement le résultat, alors que `sprintf()` le renvoie.\n\n## Les dates\n\n`date()` formate la date actuelle ; la classe `DateTimeImmutable` permet de calculer sur des dates. Les exemples ci-dessous utilisent une date **fixée** pour donner toujours le même résultat :\n\n```php\n<?php\n$debut = new DateTimeImmutable(\"2026-03-02\");\necho $debut->format(\"d/m/Y\"), \"\\n\";\n$fin = $debut->modify(\"+6 weeks\");\necho \"Fin de la formation : \", $fin->format(\"d/m/Y\"), \"\\n\";\necho \"Durée : \", $debut->diff($fin)->days, \" jours\\n\";\n```\n\n```text\n02/03/2026\nFin de la formation : 13/04/2026\nDurée : 42 jours\n```\n\nLettres de format courantes : `d` (jour sur 2 chiffres), `m` (mois), `Y` (année sur 4 chiffres), `H:i` (heures:minutes). Les dates utilisent le **fuseau horaire** configuré (`date.timezone` dans la configuration, ou `date_default_timezone_set(\"Europe/Paris\")`).\n\n## Découper son code en fichiers : `require`\n\nDès qu'un site grandit, on range les fonctions dans des fichiers séparés, qu'on inclut là où on en a besoin :\n\n```php\n<?php\n// fichier fonctions.php\ndeclare(strict_types=1);\n\nfunction formaterPrix(float $prix): string\n{\n    return number_format($prix, 2, \",\", \" \") . \" €\";\n}\n```\n\n```php\n<?php\n// fichier index.php\ndeclare(strict_types=1);\n\nrequire_once __DIR__ . '/fonctions.php';\n\necho formaterPrix(19.9);   // 19,90 €\n```\n\n| Instruction | Si le fichier est absent | Si déjà inclus |\n|---|---|---|\n| `require` | erreur fatale, le script s'arrête | inclus à nouveau |\n| `require_once` | erreur fatale | **ignoré** |\n| `include` | simple avertissement | inclus à nouveau |\n\n- Préférez `require_once` pour les fichiers de fonctions ou de configuration : une fonction déclarée deux fois provoquerait une erreur.\n- `__DIR__` est le dossier du fichier courant : il rend le chemin fiable quel que soit le dossier depuis lequel le script est lancé.\n\nOn utilise aussi l'inclusion pour les morceaux de page communs (en-tête, pied de page) : `require __DIR__ . '/entete.php';`.\n\n> Ne construisez jamais un chemin d'inclusion à partir d'une donnée de l'utilisateur (`require $_GET['page']`) : un attaquant pourrait faire inclure un fichier de son choix.\n\n## À retenir\n\n- Pour du texte UTF-8 accentué, utilisez les fonctions `mb_` (`mb_strlen`, `mb_strtoupper`, `mb_substr`).\n- `trim`, `str_contains`, `str_replace`, `explode`, `implode` couvrent la plupart des besoins.\n- `number_format` et `sprintf` formatent nombres et textes.\n- `DateTimeImmutable` calcule sur les dates (`modify`, `diff`, `format`).\n- `require_once __DIR__ . '/fichier.php'` inclut un fichier une seule fois, avec un chemin fiable.\n\n## Exercices\n\n### Exercice 1 — Initiales\n\nÉcrivez une fonction `initiales(string $nomComplet): string` qui renvoie les initiales en majuscules, séparées par des points : « marie curie » → « M.C. ».\n\n```solution-php\n<?php\nfunction initiales(string $nomComplet): string\n{\n    $mots = explode(\" \", trim($nomComplet));\n    $lettres = array_map(fn($m) => mb_strtoupper(mb_substr($m, 0, 1)) . \".\", $mots);\n    return implode(\"\", $lettres);\n}\n\necho initiales(\"marie curie\"), \"\\n\";\necho initiales(\"émile zola\"), \"\\n\";\n```\n\n```text\nM.C.\nÉ.Z.\n```\n\n### Exercice 2 — Ticket de caisse\n\nAffichez chaque article aligné, le prix avec deux décimales et une virgule, puis le total.\n\n```solution-php\n<?php\n$articles = [\"Pain\" => 1.3, \"Fromage\" => 6.85, \"Pommes\" => 3];\n$total = 0;\nforeach ($articles as $nom => $prix) {\n    printf(\"%-10s %8s €\\n\", $nom, number_format($prix, 2, \",\", \" \"));\n    $total += $prix;\n}\nprintf(\"%-10s %8s €\\n\", \"TOTAL\", number_format($total, 2, \",\", \" \"));\n```\n\n```text\nPain           1,30 €\nFromage        6,85 €\nPommes         3,00 €\nTOTAL         11,15 €\n```\n\n### Exercice 3 — Slug d'article\n\nTransformez un titre en « slug » d'URL : minuscules, espaces remplacés par des tirets, espaces en trop supprimés. « Mon Premier Article » → « mon-premier-article ».\n\n```solution-php\n<?php\nfunction slug(string $titre): string\n{\n    return str_replace(\" \", \"-\", mb_strtolower(trim($titre)));\n}\n\necho slug(\"  Mon Premier Article \"), \"\\n\";\n```\n\n```text\nmon-premier-article\n```\n\nUne version complète retirerait aussi les accents et les caractères spéciaux ; celle-ci suffit pour des titres simples.",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "f39f4799-936b-56ab-96ff-7374a9788259",
+    "title": "Quiz — Tableaux et fonctions",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "05b5ba13-11a9-5ef5-ac7c-a57c8301b5a9",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que contient $t[1] après ce code ?",
+      "code": "<?php\n$t = [\"a\", \"b\", \"c\"];\n$t[] = \"d\";",
+      "points": 2,
+      "options": [
+       {
+        "id": "a54a01ec-89d1-50bd-8f74-ebf86ef33821",
+        "position": 1,
+        "label": "\"a\""
+       },
+       {
+        "id": "cc6443d3-2bf3-57b5-8e10-ab4640f72750",
+        "position": 2,
+        "label": "\"b\""
+       },
+       {
+        "id": "dc383741-adbf-548e-886c-bc0077226352",
+        "position": 3,
+        "label": "\"c\""
+       },
+       {
+        "id": "e2bb4959-c4f6-5d49-b2b5-2482331f3982",
+        "position": 4,
+        "label": "\"d\""
+       }
+      ],
+      "correct": [
+       "cc6443d3-2bf3-57b5-8e10-ab4640f72750"
+      ],
+      "explanation": "Les positions commencent à 0 : $t[1] est le deuxième élément, \"b\". $t[] = \"d\" ajoute en position 3."
+     },
+     {
+      "id": "bbcb3351-e9f4-5f7b-a72f-be6c7c02d1a1",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle syntaxe crée un tableau associatif ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1478a96e-f762-58d7-a58d-26707ff81b76",
+        "position": 1,
+        "label": "[\"nom\" : \"Léa\"]"
+       },
+       {
+        "id": "23e3f96a-d0e7-5e30-b508-3280caf4b56e",
+        "position": 2,
+        "label": "[\"nom\" => \"Léa\"]"
+       },
+       {
+        "id": "a78fe087-252c-51ac-98db-b313f1846a8a",
+        "position": 3,
+        "label": "{\"nom\" = \"Léa\"}"
+       },
+       {
+        "id": "330c42f6-1232-5038-ab5e-231132b25159",
+        "position": 4,
+        "label": "array(nom -> \"Léa\")"
+       }
+      ],
+      "correct": [
+       "23e3f96a-d0e7-5e30-b508-3280caf4b56e"
+      ],
+      "explanation": "En PHP, une clé est associée à sa valeur avec => : [\"nom\" => \"Léa\"]."
+     },
+     {
+      "id": "b8af3a3c-2ebe-5951-8603-aa3ea69a9322",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quelle boucle récupère à la fois la clé et la valeur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ab8ed1db-d4e0-50b4-aa7a-441e7aee1fff",
+        "position": 1,
+        "label": "foreach ($t as $valeur)"
+       },
+       {
+        "id": "fd3ed0fa-168b-518c-af91-39379504c3b7",
+        "position": 2,
+        "label": "foreach ($t as $cle => $valeur)"
+       },
+       {
+        "id": "35ee2774-f784-54d1-8dc4-ad7a0f832f6b",
+        "position": 3,
+        "label": "for ($cle in $t)"
+       },
+       {
+        "id": "d1f0606c-3c41-5153-ad81-f2ec675c07c8",
+        "position": 4,
+        "label": "while ($t => $valeur)"
+       }
+      ],
+      "correct": [
+       "fd3ed0fa-168b-518c-af91-39379504c3b7"
+      ],
+      "explanation": "foreach ($t as $cle => $valeur) fournit la clé et la valeur à chaque tour."
+     },
+     {
+      "id": "50be581a-8832-597f-ab1b-d2838ce888bc",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Quels moyens évitent l'avertissement « Undefined array key » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "77157d4a-ad5b-581c-b990-f8adce7e0029",
+        "position": 1,
+        "label": "isset($t[\"cle\"])"
+       },
+       {
+        "id": "a4b0e194-1ccf-5d52-b5e9-24b610435d96",
+        "position": 2,
+        "label": "array_key_exists(\"cle\", $t)"
+       },
+       {
+        "id": "58173ec6-32ec-5137-b13b-a42585e088e0",
+        "position": 3,
+        "label": "$t[\"cle\"] ?? \"défaut\""
+       },
+       {
+        "id": "f0167a3f-cae4-55a1-9fe7-03f848edb00e",
+        "position": 4,
+        "label": "echo $t[\"cle\"]"
+       }
+      ],
+      "correct": [
+       "77157d4a-ad5b-581c-b990-f8adce7e0029",
+       "a4b0e194-1ccf-5d52-b5e9-24b610435d96",
+       "58173ec6-32ec-5137-b13b-a42585e088e0"
+      ],
+      "explanation": "isset, array_key_exists et ?? vérifient l'existence de la clé. Un echo direct d'une clé absente provoque l'avertissement."
+     },
+     {
+      "id": "75bbfc91-e45e-5675-8d7e-bbfa5818285d",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quelle fonction trie un tableau associatif selon ses valeurs en gardant les clés ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "60da4ddd-3a0b-5ffd-852a-b8c4381e3a34",
+        "position": 1,
+        "label": "sort"
+       },
+       {
+        "id": "53918625-d634-555f-840e-d054ceac7ce5",
+        "position": 2,
+        "label": "asort"
+       },
+       {
+        "id": "7cd27936-69b6-559f-bac4-bc7b70267b59",
+        "position": 3,
+        "label": "ksort"
+       },
+       {
+        "id": "05d60908-1dae-5dff-a870-6b728ef285dd",
+        "position": 4,
+        "label": "array_values"
+       }
+      ],
+      "correct": [
+       "53918625-d634-555f-840e-d054ceac7ce5"
+      ],
+      "explanation": "asort trie par valeur et conserve l'association clé-valeur ; sort renumérote, ksort trie par clé."
+     },
+     {
+      "id": "c140632c-161e-5277-aaf8-f3eb92bb9efc",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Qu'affiche ce code ?",
+      "code": "<?php\nfunction saluer(string $nom, string $formule = \"Bonjour\"): string\n{\n    return \"$formule $nom\";\n}\necho saluer(\"Inès\");",
+      "points": 2,
+      "options": [
+       {
+        "id": "eab65951-93a0-5000-8778-2ccedf885d01",
+        "position": 1,
+        "label": "Bonjour Inès"
+       },
+       {
+        "id": "5cfdb560-d526-5f52-b0b7-303bb76a9a06",
+        "position": 2,
+        "label": "Inès Bonjour"
+       },
+       {
+        "id": "f549ed94-e06e-5be5-9e20-775eb3139910",
+        "position": 3,
+        "label": " Inès"
+       },
+       {
+        "id": "db6f433a-5757-5ddb-86a7-63ed75a782ce",
+        "position": 4,
+        "label": "Une erreur : il manque un argument"
+       }
+      ],
+      "correct": [
+       "eab65951-93a0-5000-8778-2ccedf885d01"
+      ],
+      "explanation": "Le paramètre $formule a une valeur par défaut, \"Bonjour\" : il est donc facultatif."
+     },
+     {
+      "id": "03e0a052-48da-5c60-8754-8edfda6a0d8f",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Avec declare(strict_types=1), que se passe-t-il si l'on passe \"21\" à un paramètre int ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b0a32b02-5818-5c14-92ad-d56802907025",
+        "position": 1,
+        "label": "La chaîne est convertie en 21"
+       },
+       {
+        "id": "2584ef67-1e9e-59b2-bbfe-61a2900d378e",
+        "position": 2,
+        "label": "Une TypeError est levée"
+       },
+       {
+        "id": "3e848c34-d2bb-5b44-a72b-a0ebfbd10f99",
+        "position": 3,
+        "label": "La fonction reçoit null"
+       },
+       {
+        "id": "57e9a90c-108c-51b9-8a4f-8a92af0a3e29",
+        "position": 4,
+        "label": "Un simple avertissement est affiché"
+       }
+      ],
+      "correct": [
+       "2584ef67-1e9e-59b2-bbfe-61a2900d378e"
+      ],
+      "explanation": "Le mode strict refuse les conversions implicites : passer une chaîne à un paramètre int lève une TypeError."
+     },
+     {
+      "id": "0ac5f75e-7793-5ea1-9490-33505b284d60",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que renvoie array_map(fn($x) => $x * 2, [1, 2, 3]) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "df19d6f5-48fe-54b5-870b-ae3b02d6db2e",
+        "position": 1,
+        "label": "[2, 4, 6]"
+       },
+       {
+        "id": "a70fa122-3291-5b5b-bdd0-c532a60e39ca",
+        "position": 2,
+        "label": "12"
+       },
+       {
+        "id": "b0c0a33f-de1e-5eae-8f3e-f4a05f6f0789",
+        "position": 3,
+        "label": "[1, 2, 3, 1, 2, 3]"
+       },
+       {
+        "id": "557f3183-a816-5bfd-a9b9-bab2742a7bcf",
+        "position": 4,
+        "label": "[2]"
+       }
+      ],
+      "correct": [
+       "df19d6f5-48fe-54b5-870b-ae3b02d6db2e"
+      ],
+      "explanation": "array_map applique la fonction à chaque élément et renvoie un tableau de même taille : [2, 4, 6]."
+     },
+     {
+      "id": "f79f82f8-a501-59d8-b133-58a766c88346",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Pourquoi utiliser mb_strlen plutôt que strlen sur « été » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7452f19f-1c02-5c88-941d-31fdc99df29d",
+        "position": 1,
+        "label": "mb_strlen est plus rapide"
+       },
+       {
+        "id": "873aa72c-d8f6-5fa4-b1d9-27699e7b1921",
+        "position": 2,
+        "label": "strlen compte des octets : il renvoie 5 au lieu de 3 caractères"
+       },
+       {
+        "id": "8075d6c0-d794-56cc-84e7-58d698f930d7",
+        "position": 3,
+        "label": "strlen n'existe plus en PHP 8"
+       },
+       {
+        "id": "8a1bad06-befd-5080-9c0f-066e22934ea2",
+        "position": 4,
+        "label": "mb_strlen supprime les accents"
+       }
+      ],
+      "correct": [
+       "873aa72c-d8f6-5fa4-b1d9-27699e7b1921"
+      ],
+      "explanation": "En UTF-8, « é » occupe 2 octets ; strlen compte les octets (5), mb_strlen les caractères (3)."
+     },
+     {
+      "id": "a1e36f94-8a6b-585b-90ad-8f6a8257c0d1",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "require_once inclut un fichier une seule fois, même s'il est demandé plusieurs fois.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9738fe99-f23f-5387-b5a0-019fe7eda32f",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "73554eba-2e4c-5079-8a63-b15a8fac032e",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "9738fe99-f23f-5387-b5a0-019fe7eda32f"
+      ],
+      "explanation": "require_once ignore un fichier déjà inclus : on évite ainsi de déclarer deux fois les mêmes fonctions."
+     }
+    ]
+   }
+  },
+  {
+   "id": "b1c6317b-a619-5388-882f-6d3ba8bef990",
+   "position": 3,
+   "title": "Formulaires et sécurité",
+   "description": "Recevoir des données, les valider, les afficher sans faille XSS et protéger sessions, mots de passe et formulaires.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "9e6145aa-5a7e-52c1-bf27-f89c4ea676b3",
+     "slug": "formulaires",
+     "title": "Recevoir les données d'un formulaire",
+     "summary": "GET et POST, $_GET et $_POST, lire les champs sans erreur.",
+     "content_md": "## Le formulaire HTML\n\nUn formulaire envoie des données au serveur. Deux attributs de la balise `<form>` décident de **où** et **comment** elles partent :\n\n```html\n<form action=\"inscription.php\" method=\"post\">\n  <label for=\"prenom\">Prénom</label>\n  <input type=\"text\" id=\"prenom\" name=\"prenom\" required>\n\n  <label for=\"email\">Email</label>\n  <input type=\"email\" id=\"email\" name=\"email\" required>\n\n  <button type=\"submit\">S'inscrire</button>\n</form>\n```\n\n- `action` : le script PHP qui recevra les données (s'il est absent, la page courante) ;\n- `method` : `get` ou `post` ;\n- `name` : **indispensable**. C'est le nom sous lequel PHP retrouvera la valeur. Un champ sans `name` n'est pas envoyé.\n\n## GET ou POST ?\n\n| | GET | POST |\n|---|---|---|\n| Où passent les données ? | dans l'URL : `recherche.php?q=php&page=2` | dans le corps de la requête |\n| Visibles dans l'historique et les journaux ? | oui | non |\n| Usage | **lire** : recherche, filtre, pagination | **modifier** : inscription, commentaire, paiement |\n| Variable PHP | `$_GET` | `$_POST` |\n\n> Règle : une requête GET ne doit jamais modifier de données. Un lien peut être suivi par un robot d'indexation ou préchargé par le navigateur : s'il supprimait un article, ce serait une catastrophe. Et ne mettez jamais un mot de passe dans une URL.\n\nAttention : POST n'est **pas** une protection en soi. Les données ne sont pas visibles dans l'URL, mais elles circulent en clair sans HTTPS et n'importe qui peut envoyer une requête POST de son choix.\n\n## Lire les données : `$_GET` et `$_POST`\n\nPHP range automatiquement les données reçues dans deux tableaux associatifs dits **superglobaux** (accessibles partout) : `$_GET` pour les paramètres de l'URL, `$_POST` pour un formulaire envoyé en POST. La clé est l'attribut `name` du champ.\n\nVoici une page complète qui affiche le formulaire **et** traite son envoi. Elle s'exécute sur un serveur web (par exemple `php -S localhost:8000`) :\n\n```php\n<?php\n// bonjour.php\ndeclare(strict_types=1);\n\n$prenom = '';\n$message = '';\n\nif ($_SERVER['REQUEST_METHOD'] === 'POST') {\n    $prenom = trim((string) ($_POST['prenom'] ?? ''));\n    if ($prenom === '') {\n        $message = 'Veuillez indiquer votre prénom.';\n    } else {\n        $message = 'Bonjour ' . $prenom . ' !';\n    }\n}\n?>\n<!DOCTYPE html>\n<html lang=\"fr\">\n<head><meta charset=\"utf-8\"><title>Bonjour</title></head>\n<body>\n  <form method=\"post\">\n    <label for=\"prenom\">Prénom</label>\n    <input type=\"text\" id=\"prenom\" name=\"prenom\"\n           value=\"<?= htmlspecialchars($prenom) ?>\">\n    <button type=\"submit\">Envoyer</button>\n  </form>\n  <?php if ($message !== ''): ?>\n    <p><?= htmlspecialchars($message) ?></p>\n  <?php endif; ?>\n</body>\n</html>\n```\n\nPoints essentiels :\n\n1. `$_SERVER['REQUEST_METHOD']` indique si la page a été demandée en `GET` (premier affichage) ou en `POST` (formulaire envoyé).\n2. `$_POST['prenom'] ?? ''` évite l'avertissement si le champ est absent : **ne supposez jamais** qu'un champ est présent, un visiteur malveillant peut envoyer ce qu'il veut.\n3. `(string)` et `trim()` normalisent la valeur.\n4. Toute valeur réaffichée passe par `htmlspecialchars()` : la leçon suivante explique pourquoi en détail.\n5. `if (…):` … `endif;` est la **syntaxe alternative** des structures de contrôle, plus lisible au milieu du HTML.\n\n## Une fonction pour lire un champ proprement\n\nComme `$_POST` n'est qu'un tableau, on peut écrire une petite fonction réutilisable, et la tester en ligne de commande avec un **tableau simulé** :\n\n```php\n<?php\ndeclare(strict_types=1);\n\nfunction champ(array $source, string $nom): string\n{\n    $valeur = $source[$nom] ?? '';\n    return is_string($valeur) ? trim($valeur) : '';\n}\n\n// Simulation de ce que contiendrait $_POST\n$post = ['prenom' => '  Amina ', 'ville' => ['Paris', 'Lyon']];\n\nvar_dump(champ($post, 'prenom'));\nvar_dump(champ($post, 'email'));\nvar_dump(champ($post, 'ville'));\n```\n\n```text\nstring(5) \"Amina\"\nstring(0) \"\"\nstring(0) \"\"\n```\n\nPourquoi `is_string()` ? Parce qu'un visiteur peut envoyer `ville[]=Paris&ville[]=Lyon` : PHP reçoit alors un **tableau**, et `trim()` sur un tableau provoquerait une erreur. Notre fonction renvoie une chaîne vide dans ce cas.\n\n## Les champs à valeurs multiples\n\nPour des cases à cocher qui partagent un nom, on ajoute `[]` au nom ; PHP construit alors un tableau :\n\n```html\n<fieldset>\n  <legend>Vos centres d'intérêt</legend>\n  <label><input type=\"checkbox\" name=\"interets[]\" value=\"web\"> Web</label>\n  <label><input type=\"checkbox\" name=\"interets[]\" value=\"data\"> Data</label>\n  <label><input type=\"checkbox\" name=\"interets[]\" value=\"mobile\"> Mobile</label>\n</fieldset>\n```\n\nCôté PHP, on vérifie que l'on a bien reçu un tableau et on ne garde que les valeurs **autorisées** (liste blanche) :\n\n```php\n<?php\n$autorises = ['web', 'data', 'mobile'];\n$recu = ['web', 'piratage', 'mobile'];   // simulation de $_POST['interets']\n\n$interets = is_array($recu)\n    ? array_values(array_intersect($recu, $autorises))\n    : [];\nprint_r($interets);\n```\n\n```text\nArray\n(\n    [0] => web\n    [1] => mobile\n)\n```\n\n`array_intersect()` garde les valeurs présentes dans les deux tableaux : la valeur inventée `piratage` est écartée.\n\n## Valider un format avec `filter_var`\n\n`filter_var()` vérifie qu'une valeur respecte un format et renvoie la valeur convertie, ou `false` :\n\n```php\n<?php\nvar_dump(filter_var('lea@exemple.fr', FILTER_VALIDATE_EMAIL));\nvar_dump(filter_var('lea@', FILTER_VALIDATE_EMAIL));\nvar_dump(filter_var('42', FILTER_VALIDATE_INT));\nvar_dump(filter_var('4.2', FILTER_VALIDATE_INT));\nvar_dump(filter_var('150', FILTER_VALIDATE_INT, [\n    'options' => ['min_range' => 1, 'max_range' => 120],\n]));\n```\n\n```text\nstring(14) \"lea@exemple.fr\"\nbool(false)\nint(42)\nbool(false)\nbool(false)\n```\n\nAvec `min_range` et `max_range`, un âge de 150 est refusé. Testez le résultat avec `=== false` : pour un entier, la valeur `0` est valide mais « fausse » au sens large.\n\n## Construire une URL avec des paramètres\n\nPour créer un lien vers une page avec des paramètres GET, `http_build_query()` encode correctement les caractères spéciaux (espaces, accents, `&`) :\n\n```php\n<?php\n$params = ['q' => 'café & thé', 'page' => 2];\necho 'recherche.php?' . http_build_query($params), \"\\n\";\n```\n\n```text\nrecherche.php?q=caf%C3%A9+%26+th%C3%A9&page=2\n```\n\nSans cet encodage, le `&` de « café & thé » serait pris pour un séparateur de paramètres. À l'arrivée, PHP décode automatiquement : `$_GET['q']` vaudra bien `café & thé`.\n\n## À retenir\n\n- L'attribut `name` d'un champ devient la clé dans `$_GET` ou `$_POST`.\n- GET pour lire (paramètres dans l'URL), POST pour modifier ; aucun des deux n'est une protection.\n- Ne supposez jamais qu'un champ existe ni qu'il est une chaîne : `?? ''`, `is_string()`, `trim()`.\n- Les valeurs multiples (`name=\"x[]\"`) arrivent sous forme de tableau : filtrez-les avec une liste blanche.\n- `filter_var()` valide emails et entiers ; `http_build_query()` construit des URL sûres.\n\n## Exercices\n\n### Exercice 1 — Lire un entier\n\nÉcrivez une fonction `entier(array $source, string $nom, int $min, int $max): ?int` qui renvoie l'entier reçu s'il est valide et dans l'intervalle, sinon `null`. Testez-la avec un tableau simulé.\n\n```solution-php\n<?php\ndeclare(strict_types=1);\n\nfunction entier(array $source, string $nom, int $min, int $max): ?int\n{\n    $valeur = $source[$nom] ?? null;\n    if (!is_string($valeur)) {\n        return null;\n    }\n    $n = filter_var($valeur, FILTER_VALIDATE_INT, [\n        'options' => ['min_range' => $min, 'max_range' => $max],\n    ]);\n    return $n === false ? null : $n;\n}\n\n$get = ['page' => '3', 'quantite' => '-5', 'age' => 'trente'];\nvar_dump(entier($get, 'page', 1, 100));\nvar_dump(entier($get, 'quantite', 1, 10));\nvar_dump(entier($get, 'age', 0, 120));\nvar_dump(entier($get, 'absent', 1, 10));\n```\n\n```text\nint(3)\nNULL\nNULL\nNULL\n```\n\n### Exercice 2 — GET ou POST ?\n\nPour chaque formulaire, choisissez la méthode : (a) une barre de recherche d'articles, (b) un formulaire de connexion, (c) un bouton « Supprimer mon compte », (d) un filtre « trier par prix ».\n\n```solution-text\n(a) GET : on lit des données, et l'URL de résultats peut être partagée ou mise en favori.\n(b) POST : le mot de passe ne doit jamais apparaître dans l'URL ni dans l'historique.\n(c) POST : l'action modifie des données ; un lien GET pourrait être déclenché par erreur.\n(d) GET : simple lecture, l'URL reste partageable.\n```\n\n### Exercice 3 — Taille de t-shirt\n\nLe formulaire propose `S`, `M`, `L`, `XL`. Écrivez le code qui accepte la taille reçue seulement si elle fait partie de la liste, sinon `M` par défaut.\n\n```solution-php\n<?php\n$tailles = ['S', 'M', 'L', 'XL'];\n$post = ['taille' => 'XXXL'];   // simulation de $_POST\n\n$recue = $post['taille'] ?? '';\n$taille = in_array($recue, $tailles, true) ? $recue : 'M';\necho \"Taille retenue : $taille\\n\";\n```\n\n```text\nTaille retenue : M\n```\n\nLe troisième argument `true` de `in_array()` impose une comparaison stricte.",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "2138021a-73b5-5508-8028-664bf74bc298",
+     "slug": "validation-xss",
+     "title": "Valider les données et éviter le XSS",
+     "summary": "Validation côté serveur, htmlspecialchars et redirection après envoi.",
+     "content_md": "## Ne jamais faire confiance aux données reçues\n\nTout ce qui vient du navigateur (`$_GET`, `$_POST`, `$_COOKIE`, en-têtes HTTP, fichiers envoyés) peut être **modifié** par le visiteur. Les attributs HTML `required`, `maxlength` ou `type=\"email\"` améliorent le confort, mais ils se contournent en quelques secondes avec les outils de développement du navigateur, ou en envoyant la requête avec un autre outil.\n\n> La validation côté navigateur sert le **confort** de l'utilisateur. La validation côté serveur, en PHP, garantit la **sécurité** et la cohérence des données. Elle est obligatoire.\n\nDeux réflexes complémentaires :\n\n| Réflexe | Quand ? | Outil |\n|---|---|---|\n| **Valider** à l'entrée | dès la réception | conditions, `filter_var`, listes blanches |\n| **Échapper** à la sortie | au moment d'afficher (ou d'envoyer à la base) | `htmlspecialchars` (HTML), requêtes préparées (SQL, module 5) |\n\n## Valider : un tableau d'erreurs\n\nLa méthode la plus lisible consiste à vérifier chaque champ et à collecter les messages dans un tableau associatif `champ => message`. Si le tableau est vide, les données sont valides :\n\n```php\n<?php\ndeclare(strict_types=1);\n\nfunction validerInscription(array $donnees): array\n{\n    $erreurs = [];\n\n    $nom = trim((string) ($donnees['nom'] ?? ''));\n    if ($nom === '') {\n        $erreurs['nom'] = 'Le nom est obligatoire.';\n    } elseif (mb_strlen($nom) > 50) {\n        $erreurs['nom'] = 'Le nom ne doit pas dépasser 50 caractères.';\n    }\n\n    $email = trim((string) ($donnees['email'] ?? ''));\n    if (filter_var($email, FILTER_VALIDATE_EMAIL) === false) {\n        $erreurs['email'] = 'L\\'adresse email est invalide.';\n    }\n\n    $age = filter_var($donnees['age'] ?? '', FILTER_VALIDATE_INT, [\n        'options' => ['min_range' => 16, 'max_range' => 120],\n    ]);\n    if ($age === false) {\n        $erreurs['age'] = 'L\\'âge doit être un nombre entre 16 et 120.';\n    }\n\n    return $erreurs;\n}\n\nprint_r(validerInscription(['nom' => 'Hugo', 'email' => 'hugo@exemple.fr', 'age' => '31']));\nprint_r(validerInscription(['nom' => '   ', 'email' => 'hugo@', 'age' => '12']));\n```\n\n```text\nArray\n(\n)\nArray\n(\n    [nom] => Le nom est obligatoire.\n    [email] => L'adresse email est invalide.\n    [age] => L'âge doit être un nombre entre 16 et 120.\n)\n```\n\nSéparer la validation dans une fonction a deux avantages : la page reste lisible, et la fonction se **teste** facilement avec des tableaux simulés, comme ci-dessus.\n\n## La faille XSS\n\nImaginez une page de commentaires qui affiche directement ce que les visiteurs ont écrit :\n\n```php\n<?php\n$commentaire = '<script>alert(\"piraté\")</script>';\necho \"<p>$commentaire</p>\\n\";\n```\n\n```text\n<p><script>alert(\"piraté\")</script></p>\n```\n\nLe navigateur reçoit une vraie balise `<script>` et **exécute** le code. Un attaquant pourrait ainsi voler des informations de session, modifier la page ou rediriger les visiteurs. C'est la faille **XSS** (*Cross-Site Scripting*, injection de script) : l'une des plus répandues sur le web.\n\n## La solution : `htmlspecialchars`\n\n`htmlspecialchars()` convertit les caractères qui ont un sens en HTML en **entités** inoffensives. Le navigateur les affiche comme du texte au lieu de les interpréter :\n\n```php\n<?php\n$commentaire = '<script>alert(\"piraté\")</script>';\necho '<p>' . htmlspecialchars($commentaire) . \"</p>\\n\";\necho htmlspecialchars(\"Tom & Jerry's \\\"show\\\"\"), \"\\n\";\n```\n\n```text\n<p>&lt;script&gt;alert(&quot;piraté&quot;)&lt;/script&gt;</p>\nTom &amp; Jerry&#039;s &quot;show&quot;\n```\n\n| Caractère | Devient |\n|---|---|\n| `<` | `&lt;` |\n| `>` | `&gt;` |\n| `&` | `&amp;` |\n| `\"` | `&quot;` |\n| `'` | `&#039;` |\n\nDepuis PHP 8.1, les apostrophes sont converties par défaut. Pour un code clair et compatible, beaucoup de projets définissent une petite fonction `e()` (pour *escape*) qui fixe explicitement les options :\n\n```php\n<?php\nfunction e(?string $texte): string\n{\n    return htmlspecialchars($texte ?? '', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');\n}\n\n$nom = 'Léa \"la rapide\" <b>';\necho '<input name=\"nom\" value=\"' . e($nom) . '\">', \"\\n\";\n```\n\n```text\n<input name=\"nom\" value=\"Léa &quot;la rapide&quot; &lt;b&gt;\">\n```\n\n- `ENT_QUOTES` convertit les guillemets doubles **et** simples : indispensable dans un attribut HTML.\n- `ENT_SUBSTITUTE` remplace les séquences UTF-8 invalides au lieu de renvoyer une chaîne vide.\n- Mettez toujours les valeurs d'attribut **entre guillemets** : `value=\"<?= e($x) ?>\"`.\n\n> Règle d'or : **échappez au moment d'afficher**, pour chaque valeur venant de l'extérieur (formulaire, base de données, URL). Ne stockez pas du texte déjà échappé dans la base : vous risqueriez de l'échapper deux fois (`&amp;lt;`).\n\n`htmlspecialchars` protège le **contenu HTML** et les **attributs**. Il ne suffit pas dans d'autres contextes : n'insérez jamais une donnée utilisateur directement dans un bloc `<script>`, et vérifiez qu'une URL fournie par un visiteur commence bien par `https://` avant d'en faire un lien (une URL `javascript:…` serait dangereuse même échappée).\n\n## Réafficher le formulaire avec les erreurs\n\nQuand la validation échoue, on réaffiche le formulaire avec les messages **et** les valeurs déjà saisies, pour que l'utilisateur n'ait pas tout à retaper. Extrait d'une page `inscription.php` :\n\n```php\n<?php\ndeclare(strict_types=1);\nrequire_once __DIR__ . '/fonctions.php';   // e() et validerInscription()\n\n$donnees = ['nom' => '', 'email' => '', 'age' => ''];\n$erreurs = [];\n\nif ($_SERVER['REQUEST_METHOD'] === 'POST') {\n    foreach ($donnees as $cle => $_) {\n        $donnees[$cle] = trim((string) ($_POST[$cle] ?? ''));\n    }\n    $erreurs = validerInscription($donnees);\n    if ($erreurs === []) {\n        // … enregistrement (module 5) …\n        header('Location: merci.php', true, 303);\n        exit;\n    }\n}\n?>\n<form method=\"post\" novalidate>\n  <label for=\"nom\">Nom</label>\n  <input id=\"nom\" name=\"nom\" value=\"<?= e($donnees['nom']) ?>\">\n  <?php if (isset($erreurs['nom'])): ?>\n    <p class=\"erreur\"><?= e($erreurs['nom']) ?></p>\n  <?php endif; ?>\n  <!-- même principe pour email et age -->\n  <button type=\"submit\">Valider</button>\n</form>\n```\n\nL'attribut `novalidate` désactive la validation du navigateur : pratique **pendant le développement** pour vérifier que la validation PHP fonctionne seule.\n\n## Rediriger après l'envoi : le motif PRG\n\nAprès un envoi réussi, si la page affiche directement « Merci ! », un rafraîchissement (F5) renvoie le formulaire : inscription en double, commande payée deux fois… Le motif **Post/Redirect/Get** (PRG) évite ce problème :\n\n1. le navigateur envoie le formulaire en **POST** ;\n2. le serveur traite les données, puis répond par une **redirection** (`header('Location: …')`) ;\n3. le navigateur charge la nouvelle page en **GET** ; un rafraîchissement ne renvoie plus rien.\n\n```php\n<?php\nheader('Location: merci.php', true, 303);\nexit;\n```\n\n- Le code HTTP `303 See Other` demande explicitement au navigateur de suivre la redirection en GET.\n- `exit` est indispensable : `header()` n'arrête pas le script, le code suivant s'exécuterait quand même.\n- `header()` doit être appelé **avant tout affichage** (même un espace avant `<?php`), sinon PHP signale `headers already sent`.\n\n## À retenir\n\n- Toute donnée reçue est suspecte ; la validation côté navigateur ne protège rien.\n- Validez à l'entrée (tableau d'erreurs), échappez à la sortie.\n- La faille XSS consiste à injecter du HTML/JavaScript ; `htmlspecialchars()` (ou une fonction `e()`) la neutralise.\n- Valeurs d'attributs toujours entre guillemets ; pas de donnée utilisateur dans un `<script>`.\n- Après un POST réussi : `header('Location: …', true, 303); exit;` (motif PRG).\n\n## Exercices\n\n### Exercice 1 — Repérer la faille\n\nCe code affiche le résultat d'une recherche : `echo \"Résultats pour : \" . $_GET['q'];`. Quels sont les deux problèmes, et comment les corriger ?\n\n```solution-text\n1. Faille XSS : la valeur de q est affichée sans échappement. Une URL comme\n   recherche.php?q=<script>…</script> exécuterait du code chez la victime à qui on envoie ce lien.\n2. Si le paramètre q est absent, PHP émet un avertissement « Undefined array key ».\nCorrection :\n$q = trim((string) ($_GET['q'] ?? ''));\necho 'Résultats pour : ' . htmlspecialchars($q);\n```\n\n### Exercice 2 — Valider un message\n\nÉcrivez `validerMessage(array $d): array` : le pseudo est obligatoire (2 à 30 caractères), le message obligatoire (au plus 500 caractères). Testez avec un pseudo d'une lettre et un message vide.\n\n```solution-php\n<?php\ndeclare(strict_types=1);\n\nfunction validerMessage(array $d): array\n{\n    $erreurs = [];\n    $pseudo = trim((string) ($d['pseudo'] ?? ''));\n    $longueur = mb_strlen($pseudo);\n    if ($longueur < 2 || $longueur > 30) {\n        $erreurs['pseudo'] = 'Le pseudo doit contenir 2 à 30 caractères.';\n    }\n    $message = trim((string) ($d['message'] ?? ''));\n    if ($message === '') {\n        $erreurs['message'] = 'Le message est obligatoire.';\n    } elseif (mb_strlen($message) > 500) {\n        $erreurs['message'] = 'Le message ne doit pas dépasser 500 caractères.';\n    }\n    return $erreurs;\n}\n\nprint_r(validerMessage(['pseudo' => 'A', 'message' => '  ']));\n```\n\n```text\nArray\n(\n    [pseudo] => Le pseudo doit contenir 2 à 30 caractères.\n    [message] => Le message est obligatoire.\n)\n```\n\n### Exercice 3 — Affichage sûr d'une liste\n\nAffichez une liste HTML `<ul>` des pseudos ci-dessous, en les échappant correctement.\n\n```solution-php\n<?php\nfunction e(?string $texte): string\n{\n    return htmlspecialchars($texte ?? '', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');\n}\n\n$pseudos = ['Nora', '<img src=x onerror=alert(1)>', 'Max & Co'];\necho \"<ul>\\n\";\nforeach ($pseudos as $pseudo) {\n    echo '  <li>' . e($pseudo) . \"</li>\\n\";\n}\necho \"</ul>\\n\";\n```\n\n```text\n<ul>\n  <li>Nora</li>\n  <li>&lt;img src=x onerror=alert(1)&gt;</li>\n  <li>Max &amp; Co</li>\n</ul>\n```\n\nLe deuxième pseudo est une tentative d'attaque classique : une image invalide dont l'erreur déclencherait du JavaScript. Une fois échappée, elle s'affiche comme du simple texte.",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "5565c404-ee70-5ef9-96e2-ebd00bbd970e",
+     "slug": "sessions-mots-de-passe-csrf",
+     "title": "Sessions, mots de passe et CSRF",
+     "summary": "$_SESSION, cookies, password_hash et jeton anti-CSRF.",
+     "content_md": "## Pourquoi des sessions ?\n\nHTTP est un protocole **sans mémoire** : chaque requête est indépendante, le serveur ne sait pas que deux pages ont été demandées par la même personne. Pour se souvenir d'un utilisateur connecté ou d'un panier, PHP propose les **sessions** :\n\n1. au premier appel de `session_start()`, PHP crée un **identifiant de session** aléatoire et l'envoie au navigateur dans un **cookie** (par défaut nommé `PHPSESSID`) ;\n2. les données, elles, restent **sur le serveur**, dans le tableau `$_SESSION` ;\n3. à chaque requête suivante, le navigateur renvoie le cookie et PHP retrouve les données correspondantes.\n\n```php\n<?php\n// compteur.php\ndeclare(strict_types=1);\n\nsession_start();   // avant tout affichage\n\n$_SESSION['visites'] = ($_SESSION['visites'] ?? 0) + 1;\n?>\n<p>Vous avez vu cette page <?= (int) $_SESSION['visites'] ?> fois.</p>\n```\n\n- `session_start()` doit être appelé **avant tout affichage**, car il envoie un cookie dans les en-têtes HTTP.\n- `$_SESSION` s'utilise comme un tableau associatif ordinaire.\n\nPour **déconnecter** un utilisateur, on vide la session puis on la détruit :\n\n```php\n<?php\n// deconnexion.php\nsession_start();\n$_SESSION = [];\nsession_destroy();\nheader('Location: index.php', true, 303);\nexit;\n```\n\n## Les cookies\n\nUn **cookie** est une petite donnée que le serveur demande au navigateur de conserver et de renvoyer. On l'utilise pour des préférences sans enjeu de sécurité (langue, thème) :\n\n```php\n<?php\nsetcookie('theme', 'sombre', [\n    'expires' => time() + 30 * 24 * 3600,   // 30 jours\n    'path' => '/',\n    'secure' => true,      // envoyé uniquement en HTTPS\n    'httponly' => true,    // invisible pour JavaScript\n    'samesite' => 'Lax',   // limite l'envoi depuis d'autres sites\n]);\n\n$theme = $_COOKIE['theme'] ?? 'clair';\n```\n\n> Un cookie est stocké chez le visiteur, qui peut le lire et le modifier : n'y mettez jamais une information de confiance comme `est_admin=1`. Les données sensibles vont dans `$_SESSION`, sur le serveur.\n\n## Sécuriser la session\n\nL'identifiant de session est la **clé** du compte : quiconque le vole peut se faire passer pour l'utilisateur. Quelques réglages, à placer **avant** `session_start()` :\n\n```php\n<?php\nini_set('session.use_strict_mode', '1');   // refuse les identifiants inventés\nsession_set_cookie_params([\n    'lifetime' => 0,         // cookie supprimé à la fermeture du navigateur\n    'path' => '/',\n    'secure' => true,\n    'httponly' => true,\n    'samesite' => 'Lax',\n]);\nsession_start();\n```\n\nEt surtout, **juste après une connexion réussie**, changez l'identifiant de session :\n\n```php\n<?php\nsession_regenerate_id(true);\n```\n\nCela empêche la **fixation de session** : un attaquant qui aurait réussi à imposer un identifiant connu à sa victime avant la connexion ne pourrait pas l'utiliser ensuite. Le `true` supprime l'ancienne session.\n\n## Stocker les mots de passe : `password_hash`\n\nOn ne stocke **jamais** un mot de passe en clair : en cas de fuite de la base, tous les comptes seraient compromis (et souvent d'autres sites, car beaucoup de gens réutilisent leurs mots de passe). On stocke une **empreinte** (*hash*) calculée par un algorithme conçu pour être lent à attaquer :\n\n```php\n<?php\n$motDePasse = 'Soleil-Matin-2026';\n\n$hash1 = password_hash($motDePasse, PASSWORD_DEFAULT);\n$hash2 = password_hash($motDePasse, PASSWORD_DEFAULT);\n\nvar_dump($hash1 === $hash2);\nvar_dump(password_verify('Soleil-Matin-2026', $hash1));\nvar_dump(password_verify('soleil-matin-2026', $hash1));\nvar_dump(password_get_info($hash1)['algoName']);\n```\n\n```text\nbool(false)\nbool(true)\nbool(false)\nstring(6) \"bcrypt\"\n```\n\n- `password_hash()` ajoute automatiquement un **sel** (*salt*) aléatoire : deux empreintes du même mot de passe sont différentes, ce qui déjoue les tables de correspondance précalculées.\n- `password_verify()` compare un mot de passe saisi avec l'empreinte stockée. On ne compare jamais des empreintes avec `===`.\n- `PASSWORD_DEFAULT` désigne l'algorithme recommandé par PHP (bcrypt ici). Il peut évoluer : prévoyez une colonne de **255 caractères** dans la base.\n- `password_needs_rehash($hash, PASSWORD_DEFAULT)` indique, après une connexion réussie, s'il faut recalculer l'empreinte avec des paramètres plus récents.\n\n> N'utilisez jamais `md5()` ou `sha1()` pour des mots de passe : ces fonctions sont conçues pour être **rapides**, ce qui permet de tester des milliards de combinaisons.\n\n## Un formulaire de connexion\n\nVoici le cœur d'une page de connexion. `trouverUtilisateurParEmail()` interrogerait la base de données (module 5) et renverrait un tableau ou `null` :\n\n```php\n<?php\ndeclare(strict_types=1);\nsession_start();\nrequire_once __DIR__ . '/fonctions.php';\n\n$erreur = '';\nif ($_SERVER['REQUEST_METHOD'] === 'POST') {\n    $email = trim((string) ($_POST['email'] ?? ''));\n    $motDePasse = (string) ($_POST['mot_de_passe'] ?? '');\n\n    $utilisateur = trouverUtilisateurParEmail($email);\n    if ($utilisateur !== null && password_verify($motDePasse, $utilisateur['hash'])) {\n        session_regenerate_id(true);\n        $_SESSION['utilisateur_id'] = $utilisateur['id'];\n        header('Location: compte.php', true, 303);\n        exit;\n    }\n    $erreur = 'Email ou mot de passe incorrect.';\n}\n```\n\nRemarquez le message d'erreur **unique** : dire « cet email n'existe pas » permettrait à un attaquant de savoir quels comptes existent. On ne fait pas non plus de `trim()` sur un mot de passe : les espaces en font partie.\n\n## La faille CSRF\n\nSupposons que votre site supprime un compte quand il reçoit un POST sur `supprimer-compte.php`. Un attaquant crée une page piégée sur **son** site, avec un formulaire caché qui s'envoie automatiquement vers votre site. Si la victime, connectée chez vous, visite cette page, son navigateur envoie la requête **avec son cookie de session** : votre script croit que c'est elle. C'est la faille **CSRF** (*Cross-Site Request Forgery*, falsification de requête intersite).\n\nLa parade classique est le **jeton anti-CSRF** (*CSRF token*) :\n\n1. le serveur génère un jeton aléatoire, le garde en session et l'insère dans chaque formulaire, dans un champ caché ;\n2. à la réception, il vérifie que le jeton envoyé est identique à celui de la session ;\n3. le site de l'attaquant ne peut pas lire ce jeton : sa requête est refusée.\n\n```php\n<?php\ndeclare(strict_types=1);\n\nfunction jetonCsrf(array &$session): string\n{\n    if (empty($session['csrf'])) {\n        $session['csrf'] = bin2hex(random_bytes(32));\n    }\n    return $session['csrf'];\n}\n\nfunction verifierCsrf(array $session, mixed $jetonRecu): bool\n{\n    return is_string($jetonRecu)\n        && isset($session['csrf'])\n        && hash_equals($session['csrf'], $jetonRecu);\n}\n\n$session = [];                         // dans une vraie page : $_SESSION\n$jeton = jetonCsrf($session);\necho strlen($jeton), \" caractères hexadécimaux\\n\";\nvar_dump($jeton === jetonCsrf($session));\nvar_dump(verifierCsrf($session, $jeton));\nvar_dump(verifierCsrf($session, 'jeton-invente'));\nvar_dump(verifierCsrf($session, null));\n```\n\n```text\n64 caractères hexadécimaux\nbool(true)\nbool(true)\nbool(false)\nbool(false)\n```\n\n- `random_bytes(32)` produit 32 octets **cryptographiquement sûrs** ; `bin2hex` les écrit en 64 caractères hexadécimaux. N'utilisez pas `rand()` ni `uniqid()` pour un jeton de sécurité : ils sont prévisibles.\n- `hash_equals()` compare deux chaînes en **temps constant**, ce qui évite de laisser deviner le jeton caractère par caractère en mesurant le temps de réponse.\n- `array &$session` : le `&` passe le tableau **par référence**, la fonction peut donc le modifier. Dans une vraie page, on appelle `jetonCsrf($_SESSION)`.\n\nDans le formulaire :\n\n```php\n<form method=\"post\" action=\"supprimer-compte.php\">\n  <input type=\"hidden\" name=\"csrf\" value=\"<?= e(jetonCsrf($_SESSION)) ?>\">\n  <button type=\"submit\">Supprimer mon compte</button>\n</form>\n```\n\nEt au début du script qui traite le formulaire :\n\n```php\n<?php\nif (!verifierCsrf($_SESSION, $_POST['csrf'] ?? null)) {\n    http_response_code(403);\n    exit('Requête refusée.');\n}\n```\n\n> L'attribut de cookie `SameSite=Lax` limite déjà fortement le CSRF dans les navigateurs récents, mais il ne remplace pas le jeton : protégez **chaque** formulaire qui modifie des données.\n\n## À retenir\n\n- `session_start()` avant tout affichage ; les données de `$_SESSION` restent sur le serveur.\n- Cookies et sessions : options `secure`, `httponly`, `samesite` ; jamais d'information de confiance dans un cookie.\n- `session_regenerate_id(true)` après chaque connexion réussie.\n- Mots de passe : `password_hash()` pour stocker, `password_verify()` pour vérifier ; jamais `md5` ni `sha1`.\n- Chaque formulaire qui modifie des données porte un jeton CSRF (`random_bytes`, vérifié avec `hash_equals`).\n\n## Exercices\n\n### Exercice 1 — Inscription et connexion simulées\n\nSimulez une inscription (stockez l'empreinte de `\"Bleu-Lagon-77\"` dans un tableau `$utilisateur`), puis deux tentatives de connexion : la bonne et une avec une faute de frappe. Affichez « Connexion réussie » ou « Identifiants incorrects ».\n\n```solution-php\n<?php\n$utilisateur = [\n    'email' => 'nina@exemple.fr',\n    'hash' => password_hash('Bleu-Lagon-77', PASSWORD_DEFAULT),\n];\n\nforeach (['Bleu-Lagon-77', 'Bleu-Lagon-78'] as $tentative) {\n    echo password_verify($tentative, $utilisateur['hash'])\n        ? \"Connexion réussie\\n\"\n        : \"Identifiants incorrects\\n\";\n}\n```\n\n```text\nConnexion réussie\nIdentifiants incorrects\n```\n\n### Exercice 2 — Diagnostic de sécurité\n\nUn site stocke `md5($motDePasse)` dans sa base et place `role=admin` dans un cookie pour les administrateurs. Expliquez les deux problèmes et les corrections.\n\n```solution-text\n1. md5 est rapide et sans sel : en cas de fuite, les mots de passe sont retrouvés très vite.\n   Correction : password_hash() à l'inscription, password_verify() à la connexion.\n2. Le cookie est modifiable par le visiteur : n'importe qui peut écrire role=admin.\n   Correction : garder l'identifiant de l'utilisateur dans $_SESSION (côté serveur) et lire\n   son rôle dans la base de données à chaque requête qui en a besoin.\n```\n\n### Exercice 3 — Où est le jeton ?\n\nPourquoi le site de l'attaquant ne peut-il pas simplement lire le jeton CSRF dans votre formulaire, puis l'envoyer ?\n\n```solution-text\nLe jeton est propre à la session de la victime et n'apparaît que dans les pages de votre site.\nLe navigateur interdit à une page d'un autre site de lire le contenu de vos pages (politique de\nmême origine) : l'attaquant peut envoyer une requête à l'aveugle, mais pas lire la réponse ni le\nformulaire. Sans le bon jeton, sa requête est refusée.\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "f0751ad5-6a89-5274-b00a-03d8f4aca5dd",
+    "title": "Quiz — Formulaires et sécurité",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "162af346-acc1-5dd7-9d3c-28340cd35ee5",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel attribut d'un champ de formulaire détermine sa clé dans $_POST ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "441cb052-607c-5731-b0c4-54e7252b28a1",
+        "position": 1,
+        "label": "id"
+       },
+       {
+        "id": "2ef0e3b8-bbf0-5c63-a054-ecaf05ddda30",
+        "position": 2,
+        "label": "name"
+       },
+       {
+        "id": "93652a0b-ff20-57ab-95ab-3d89522fd12a",
+        "position": 3,
+        "label": "value"
+       },
+       {
+        "id": "5ee46c73-26e2-53fc-9c70-7a887106a859",
+        "position": 4,
+        "label": "for"
+       }
+      ],
+      "correct": [
+       "2ef0e3b8-bbf0-5c63-a054-ecaf05ddda30"
+      ],
+      "explanation": "C'est l'attribut name qui sert de clé : <input name=\"email\"> arrive dans $_POST['email']. Un champ sans name n'est pas envoyé."
+     },
+     {
+      "id": "3d4ce0fd-6e0f-5730-95f6-4d0d3427b6f4",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle méthode choisir pour un formulaire de connexion ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7b7e2783-5563-5747-97da-ef4061ea4a06",
+        "position": 1,
+        "label": "GET, pour pouvoir partager l'URL"
+       },
+       {
+        "id": "93f9d584-8f0e-5d9b-8901-b7391a52b011",
+        "position": 2,
+        "label": "POST, car il ne faut pas exposer le mot de passe dans l'URL"
+       },
+       {
+        "id": "23b89ce1-600b-565f-a2e3-e90bc2785a8a",
+        "position": 3,
+        "label": "Peu importe"
+       },
+       {
+        "id": "0968b496-937c-5404-8f14-3798a834f82e",
+        "position": 4,
+        "label": "GET, car c'est plus rapide"
+       }
+      ],
+      "correct": [
+       "93f9d584-8f0e-5d9b-8901-b7391a52b011"
+      ],
+      "explanation": "Avec GET, le mot de passe apparaîtrait dans l'URL, l'historique et les journaux du serveur. On utilise POST (et HTTPS)."
+     },
+     {
+      "id": "44a8d0b1-d4e4-530d-9a88-e05d184ecafd",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que renvoie filter_var('lea@', FILTER_VALIDATE_EMAIL) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "924de728-64bc-5aa5-8247-6e7690b8a7e4",
+        "position": 1,
+        "label": "\"lea@\""
+       },
+       {
+        "id": "225f385b-2be7-596c-806c-238dab8f3a8d",
+        "position": 2,
+        "label": "true"
+       },
+       {
+        "id": "643c1f05-6d81-59b4-acfb-f8cc8de34e18",
+        "position": 3,
+        "label": "false"
+       },
+       {
+        "id": "e8f683d9-6c47-53d8-8d4d-b2895be386db",
+        "position": 4,
+        "label": "null"
+       }
+      ],
+      "correct": [
+       "643c1f05-6d81-59b4-acfb-f8cc8de34e18"
+      ],
+      "explanation": "filter_var renvoie la valeur si elle est valide, sinon false : \"lea@\" n'est pas une adresse email valide."
+     },
+     {
+      "id": "67a20c72-2a62-58b5-974e-5f1e6cd53550",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que produit htmlspecialchars('<b>Tom & Léa</b>') ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bc9cce52-8932-527c-8f3b-535799522996",
+        "position": 1,
+        "label": "<b>Tom & Léa</b>"
+       },
+       {
+        "id": "c1466df0-109b-5559-a2ac-023bbb857884",
+        "position": 2,
+        "label": "&lt;b&gt;Tom &amp; Léa&lt;/b&gt;"
+       },
+       {
+        "id": "ae744d8a-17a6-5b1e-b59d-e66f5eca22e9",
+        "position": 3,
+        "label": "Tom & Léa"
+       },
+       {
+        "id": "dbd12679-77de-5415-bfeb-212d5d4b908c",
+        "position": 4,
+        "label": "Une chaîne vide"
+       }
+      ],
+      "correct": [
+       "c1466df0-109b-5559-a2ac-023bbb857884"
+      ],
+      "explanation": "Les caractères < > & sont convertis en entités : le navigateur affiche le texte au lieu d'interpréter la balise."
+     },
+     {
+      "id": "43a9a23a-6529-570b-aa2d-966ba6f54cb7",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur la validation sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f9622bbb-5c37-50f0-910a-ca76a14ab83a",
+        "position": 1,
+        "label": "L'attribut HTML required suffit à garantir que le champ est rempli"
+       },
+       {
+        "id": "d67fd570-bd6e-569e-bafc-c51ffdecb4f1",
+        "position": 2,
+        "label": "La validation en PHP est obligatoire, même si le navigateur valide aussi"
+       },
+       {
+        "id": "ac59fb2f-e902-5584-9d4c-e16efb7de346",
+        "position": 3,
+        "label": "Un visiteur peut envoyer des champs supplémentaires ou des tableaux au lieu de chaînes"
+       },
+       {
+        "id": "535de360-89e6-58b8-815e-601f1455208c",
+        "position": 4,
+        "label": "On échappe les valeurs au moment de les afficher"
+       }
+      ],
+      "correct": [
+       "d67fd570-bd6e-569e-bafc-c51ffdecb4f1",
+       "ac59fb2f-e902-5584-9d4c-e16efb7de346",
+       "535de360-89e6-58b8-815e-601f1455208c"
+      ],
+      "explanation": "Les contrôles HTML se contournent facilement : seule la validation côté serveur protège. Les données reçues peuvent avoir n'importe quelle forme, et l'échappement se fait à l'affichage."
+     },
+     {
+      "id": "0ada4dd6-9ec4-558a-a331-6d01433b1114",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Pourquoi rediriger avec header('Location: …', true, 303) après un envoi réussi ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b7b33a26-607e-5801-96a3-c7b46b430b9d",
+        "position": 1,
+        "label": "Pour accélérer le site"
+       },
+       {
+        "id": "92950dc5-64ae-5357-af12-19a8a26c272f",
+        "position": 2,
+        "label": "Pour éviter qu'un rafraîchissement renvoie le formulaire (motif PRG)"
+       },
+       {
+        "id": "b013dc9c-3227-55e3-a9e7-2e1f7fa8258c",
+        "position": 3,
+        "label": "Pour chiffrer les données"
+       },
+       {
+        "id": "54a8b08a-c63c-504a-819f-6e611adaedaa",
+        "position": 4,
+        "label": "Pour vider la session"
+       }
+      ],
+      "correct": [
+       "92950dc5-64ae-5357-af12-19a8a26c272f"
+      ],
+      "explanation": "Après la redirection, la page est chargée en GET : un rafraîchissement ne renvoie plus le POST, ce qui évite les doublons."
+     },
+     {
+      "id": "e87bfe07-f869-563a-bf5b-6455b55c5d88",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quelle fonction utiliser pour stocker un mot de passe ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "956331e5-5820-5085-8f9f-fa90eb5d45c3",
+        "position": 1,
+        "label": "md5()"
+       },
+       {
+        "id": "569d418d-a981-5049-8eff-9c9500f893dd",
+        "position": 2,
+        "label": "sha1()"
+       },
+       {
+        "id": "f8918edd-7b33-597a-b8b8-0392c5b11f47",
+        "position": 3,
+        "label": "password_hash()"
+       },
+       {
+        "id": "4a315ad1-3dc8-569b-b8bb-04774f2cbdfc",
+        "position": 4,
+        "label": "base64_encode()"
+       }
+      ],
+      "correct": [
+       "f8918edd-7b33-597a-b8b8-0392c5b11f47"
+      ],
+      "explanation": "password_hash utilise un algorithme lent et un sel aléatoire. md5 et sha1 sont trop rapides, base64 n'est qu'un encodage réversible."
+     },
+     {
+      "id": "615d61d4-47cf-5b70-8aa9-3b480be57537",
+      "position": 8,
+      "kind": "true_false",
+      "prompt": "Deux appels à password_hash() avec le même mot de passe donnent la même empreinte.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f4ee0b5b-f15d-5015-a97e-85ce5195154c",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "85c5a3b7-13cc-5fa4-86bd-426a556e6111",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "85c5a3b7-13cc-5fa4-86bd-426a556e6111"
+      ],
+      "explanation": "Chaque appel utilise un sel aléatoire différent : les empreintes diffèrent. C'est pourquoi on vérifie avec password_verify() et non avec ===."
+     },
+     {
+      "id": "2b50a77c-8823-50f9-8e82-8747a77e950b",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que faut-il appeler juste après une connexion réussie ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a3d0c574-e1d1-5c08-bd0a-44abf4c55bd8",
+        "position": 1,
+        "label": "session_destroy()"
+       },
+       {
+        "id": "0bb80d87-9373-5cbb-a32f-939288f98b27",
+        "position": 2,
+        "label": "session_regenerate_id(true)"
+       },
+       {
+        "id": "9076b346-3939-5afb-b81f-d3019863758e",
+        "position": 3,
+        "label": "setcookie('connecte', '1')"
+       },
+       {
+        "id": "72a9d2ab-3d8d-5892-af84-6bd21d390472",
+        "position": 4,
+        "label": "password_hash()"
+       }
+      ],
+      "correct": [
+       "0bb80d87-9373-5cbb-a32f-939288f98b27"
+      ],
+      "explanation": "Changer l'identifiant de session après la connexion empêche la fixation de session."
+     },
+     {
+      "id": "c69b9332-1d26-5ff9-ac7f-6a96cb6b800b",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Comment protéger un formulaire contre le CSRF ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "02677f88-226d-5e24-b900-14ee30e083ca",
+        "position": 1,
+        "label": "Un jeton aléatoire en session, inséré dans un champ caché"
+       },
+       {
+        "id": "1c77367b-5e90-574a-bfd3-0a506ca941ef",
+        "position": 2,
+        "label": "Comparer le jeton reçu avec hash_equals()"
+       },
+       {
+        "id": "7f8b6109-e252-5373-bdce-1577194a95c6",
+        "position": 3,
+        "label": "Passer le formulaire en GET"
+       },
+       {
+        "id": "544f54bb-ac36-504f-b6f2-919b5dea0049",
+        "position": 4,
+        "label": "Générer le jeton avec random_bytes()"
+       }
+      ],
+      "correct": [
+       "02677f88-226d-5e24-b900-14ee30e083ca",
+       "1c77367b-5e90-574a-bfd3-0a506ca941ef",
+       "544f54bb-ac36-504f-b6f2-919b5dea0049"
+      ],
+      "explanation": "Le jeton doit être imprévisible (random_bytes), stocké en session et comparé en temps constant (hash_equals). Passer en GET aggraverait le problème."
+     }
+    ]
+   }
+  },
+  {
+   "id": "403eebac-7e98-55e1-8997-62b82f1d779b",
+   "position": 4,
+   "title": "Programmation orientée objet",
+   "description": "Créer des classes et des objets, utiliser héritage et interfaces, gérer les erreurs avec les exceptions.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "508de3b6-4434-5a09-ac8d-59c66841f026",
+     "slug": "classes-objets",
+     "title": "Classes et objets",
+     "summary": "Propriétés typées, constructeur, méthodes, visibilité et readonly.",
+     "content_md": "## Pourquoi des objets ?\n\nJusqu'ici, un produit était un tableau associatif : `[\"nom\" => \"Clavier\", \"prix\" => 49]`. C'est simple, mais rien n'empêche d'écrire `\"prx\"` par erreur, d'oublier une clé ou de mettre un prix négatif. La **programmation orientée objet** (POO) regroupe dans une même entité :\n\n- des **données** : les **propriétés** (le nom, le prix) ;\n- des **comportements** : les **méthodes** (calculer le prix TTC, appliquer une remise).\n\nUne **classe** est le plan de construction ; un **objet** (ou **instance**) est un exemplaire construit à partir de ce plan. La plupart des bibliothèques et frameworks PHP modernes (Symfony, Laravel…) sont écrits en objet : savoir lire une classe est indispensable.\n\n## Une première classe\n\n```php\n<?php\ndeclare(strict_types=1);\n\nclass Produit\n{\n    public string $nom;\n    public float $prixHt;\n\n    public function __construct(string $nom, float $prixHt)\n    {\n        $this->nom = $nom;\n        $this->prixHt = $prixHt;\n    }\n\n    public function prixTtc(): float\n    {\n        return round($this->prixHt * 1.2, 2);\n    }\n}\n\n$clavier = new Produit('Clavier', 49.9);\n$souris = new Produit('Souris', 19.0);\n\necho $clavier->nom, ' : ', $clavier->prixTtc(), \" € TTC\\n\";\necho $souris->nom, ' : ', $souris->prixTtc(), \" € TTC\\n\";\n```\n\n```text\nClavier : 59.88 € TTC\nSouris : 22.8 € TTC\n```\n\n- `class Produit { … }` déclare la classe ; par convention, son nom commence par une majuscule (*PascalCase*).\n- Les **propriétés typées** (`public string $nom;`) indiquent le type attendu.\n- `__construct()` est le **constructeur** : il s'exécute automatiquement à la création avec `new`.\n- `$this` désigne l'objet courant ; `->` accède à une propriété ou appelle une méthode.\n\n## La promotion des propriétés du constructeur\n\nPHP 8 permet de déclarer et d'initialiser les propriétés **directement dans les paramètres** du constructeur. Le code devient beaucoup plus court :\n\n```php\n<?php\ndeclare(strict_types=1);\n\nclass Etudiant\n{\n    public function __construct(\n        public string $prenom,\n        public string $nom,\n        public array $notes = [],\n    ) {\n    }\n\n    public function nomComplet(): string\n    {\n        return \"$this->prenom $this->nom\";\n    }\n\n    public function moyenne(): ?float\n    {\n        if ($this->notes === []) {\n            return null;\n        }\n        return round(array_sum($this->notes) / count($this->notes), 2);\n    }\n}\n\n$lea = new Etudiant('Léa', 'Martin', [14, 16, 11]);\necho $lea->nomComplet(), ' : ', $lea->moyenne(), \"\\n\";\n$tom = new Etudiant('Tom', 'Bernard');\nvar_dump($tom->moyenne());\n```\n\n```text\nLéa Martin : 13.67\nNULL\n```\n\nLe mot-clé de visibilité (`public`, `private`…) devant un paramètre du constructeur suffit à en faire une propriété.\n\n## La visibilité : protéger l'état de l'objet\n\n| Mot-clé | Accessible depuis… |\n|---|---|\n| `public` | partout |\n| `protected` | la classe et ses classes filles (leçon suivante) |\n| `private` | la classe elle-même uniquement |\n\nLe principe d'**encapsulation** : on rend les propriétés `private` et on n'expose que des méthodes qui **garantissent** la cohérence des données. Un compte bancaire ne doit jamais avoir un solde modifié sans contrôle :\n\n```php\n<?php\ndeclare(strict_types=1);\n\nclass CompteBancaire\n{\n    private float $solde = 0.0;\n\n    public function __construct(private string $titulaire)\n    {\n    }\n\n    public function deposer(float $montant): void\n    {\n        if ($montant <= 0) {\n            throw new InvalidArgumentException('Le montant doit être positif.');\n        }\n        $this->solde += $montant;\n    }\n\n    public function retirer(float $montant): bool\n    {\n        if ($montant <= 0 || $montant > $this->solde) {\n            return false;\n        }\n        $this->solde -= $montant;\n        return true;\n    }\n\n    public function solde(): float\n    {\n        return $this->solde;\n    }\n}\n\n$compte = new CompteBancaire('Inès');\n$compte->deposer(100);\nvar_dump($compte->retirer(30));\nvar_dump($compte->retirer(500));\necho 'Solde : ', $compte->solde(), \" €\\n\";\n```\n\n```text\nbool(true)\nbool(false)\nSolde : 70 €\n```\n\nÉcrire `$compte->solde = 1000000;` depuis l'extérieur provoquerait une erreur `Cannot access private property`. La seule façon de modifier le solde passe par `deposer()` et `retirer()`, qui contrôlent les montants. `throw` lève une **exception** : vous les étudierez à la leçon 3.\n\n## Les propriétés en lecture seule : `readonly`\n\nDepuis PHP 8.1, une propriété `readonly` ne peut être initialisée **qu'une seule fois**, depuis l'intérieur de la classe (en général dans le constructeur). Idéal pour des valeurs qui ne doivent jamais changer, comme un identifiant ou une adresse email :\n\n```php\n<?php\ndeclare(strict_types=1);\n\nclass Utilisateur\n{\n    public function __construct(\n        public readonly int $id,\n        public readonly string $email,\n    ) {\n    }\n}\n\n$u = new Utilisateur(42, 'amina@exemple.fr');\necho $u->email, \"\\n\";\ntry {\n    $u->email = 'pirate@exemple.fr';\n} catch (Error $e) {\n    echo $e->getMessage(), \"\\n\";\n}\n```\n\n```text\namina@exemple.fr\nCannot modify readonly property Utilisateur::$email\n```\n\n## Les objets sont manipulés par « poignée »\n\nQuand on affecte un objet à une autre variable, on ne le **copie pas** : les deux variables désignent le **même** objet. Pour obtenir une copie indépendante, on utilise `clone` :\n\n```php\n<?php\nclass Panier\n{\n    public array $articles = [];\n}\n\n$a = new Panier();\n$b = $a;              // même objet\n$b->articles[] = 'livre';\necho count($a->articles), \"\\n\";\n\n$c = clone $a;        // copie\n$c->articles[] = 'stylo';\necho count($a->articles), ' / ', count($c->articles), \"\\n\";\n```\n\n```text\n1\n1 / 2\n```\n\nC'est une différence importante avec les tableaux, qui eux sont **copiés** lors d'une affectation.\n\n## Afficher un objet : `__toString`\n\nLa méthode spéciale `__toString()` définit le texte utilisé quand on affiche l'objet avec `echo` :\n\n```php\n<?php\nclass Prix\n{\n    public function __construct(private float $montant)\n    {\n    }\n\n    public function __toString(): string\n    {\n        return number_format($this->montant, 2, ',', ' ') . ' €';\n    }\n}\n\necho new Prix(1299.5), \"\\n\";\n```\n\n```text\n1 299,50 €\n```\n\nLes méthodes dont le nom commence par `__` (`__construct`, `__toString`…) sont appelées **méthodes magiques** : PHP les appelle automatiquement dans certaines situations.\n\n## À retenir\n\n- Une classe regroupe propriétés (données) et méthodes (comportements) ; `new` crée un objet.\n- `$this->propriete` dans la classe, `$objet->methode()` à l'extérieur.\n- La promotion du constructeur (`public function __construct(private string $nom)`) déclare et initialise en une ligne.\n- Encapsulation : propriétés `private`, méthodes publiques qui contrôlent les modifications.\n- `readonly` interdit toute modification après l'initialisation ; `clone` copie un objet.\n\n## Exercices\n\n### Exercice 1 — Rectangle\n\nCréez une classe `Rectangle` (largeur, hauteur promues dans le constructeur) avec les méthodes `aire()` et `perimetre()`. Testez avec 4 × 2,5.\n\n```solution-php\n<?php\ndeclare(strict_types=1);\n\nclass Rectangle\n{\n    public function __construct(\n        private float $largeur,\n        private float $hauteur,\n    ) {\n    }\n\n    public function aire(): float\n    {\n        return $this->largeur * $this->hauteur;\n    }\n\n    public function perimetre(): float\n    {\n        return 2 * ($this->largeur + $this->hauteur);\n    }\n}\n\n$r = new Rectangle(4, 2.5);\necho 'Aire : ', $r->aire(), \"\\n\";\necho 'Périmètre : ', $r->perimetre(), \"\\n\";\n```\n\n```text\nAire : 10\nPérimètre : 13\n```\n\n### Exercice 2 — Compteur de stock\n\nÉcrivez une classe `Stock` avec une quantité privée, une méthode `ajouter(int $n)`, une méthode `sortir(int $n): bool` qui refuse de descendre sous zéro, et une méthode `quantite()`.\n\n```solution-php\n<?php\ndeclare(strict_types=1);\n\nclass Stock\n{\n    private int $quantite = 0;\n\n    public function ajouter(int $n): void\n    {\n        if ($n > 0) {\n            $this->quantite += $n;\n        }\n    }\n\n    public function sortir(int $n): bool\n    {\n        if ($n <= 0 || $n > $this->quantite) {\n            return false;\n        }\n        $this->quantite -= $n;\n        return true;\n    }\n\n    public function quantite(): int\n    {\n        return $this->quantite;\n    }\n}\n\n$stock = new Stock();\n$stock->ajouter(10);\nvar_dump($stock->sortir(4));\nvar_dump($stock->sortir(7));\necho $stock->quantite(), \"\\n\";\n```\n\n```text\nbool(true)\nbool(false)\n6\n```\n\n### Exercice 3 — Copie ou pas ?\n\nQu'affiche ce code, et pourquoi ? `$p1 = new Produit('Lampe', 20); $p2 = $p1; $p2->prixHt = 30; echo $p1->prixHt;`\n\n```solution-text\nIl affiche 30. $p2 = $p1 ne copie pas l'objet : les deux variables désignent le même objet.\nPour une copie indépendante, il faut écrire $p2 = clone $p1;\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "b30123fb-29c2-534d-b530-a17361fbb30a",
+     "slug": "heritage-interfaces",
+     "title": "Héritage, interfaces et membres statiques",
+     "summary": "extends, classes abstraites, interfaces et static.",
+     "content_md": "## L'héritage : `extends`\n\nL'**héritage** permet de créer une classe **fille** à partir d'une classe **mère** : la fille récupère les propriétés et méthodes de la mère, et peut en ajouter ou en **redéfinir**.\n\n```php\n<?php\ndeclare(strict_types=1);\n\nclass Formation\n{\n    public function __construct(\n        protected string $titre,\n        protected int $dureeHeures,\n    ) {\n    }\n\n    public function description(): string\n    {\n        return \"$this->titre ($this->dureeHeures h)\";\n    }\n}\n\nclass FormationCertifiante extends Formation\n{\n    public function __construct(\n        string $titre,\n        int $dureeHeures,\n        private string $certificat,\n    ) {\n        parent::__construct($titre, $dureeHeures);\n    }\n\n    public function description(): string\n    {\n        return parent::description() . \" — certificat : $this->certificat\";\n    }\n}\n\n$f1 = new Formation('PHP pour débutants', 11);\n$f2 = new FormationCertifiante('Cybersécurité', 30, 'SMK Sécurité');\necho $f1->description(), \"\\n\";\necho $f2->description(), \"\\n\";\nvar_dump($f2 instanceof Formation);\n```\n\n```text\nPHP pour débutants (11 h)\nCybersécurité (30 h) — certificat : SMK Sécurité\nbool(true)\n```\n\n- `extends Formation` : `FormationCertifiante` hérite de `Formation`.\n- Les propriétés `protected` de la mère sont accessibles dans la fille, mais pas depuis l'extérieur.\n- `parent::__construct(…)` appelle le constructeur de la mère ; `parent::description()` réutilise sa méthode avant de la compléter.\n- `instanceof` vérifie qu'un objet est d'une classe donnée **ou d'une de ses filles** : une formation certifiante **est une** formation.\n\n> Utilisez l'héritage seulement pour une vraie relation « **est un** » (une formation certifiante est une formation). Pour réutiliser du code entre classes sans lien, préférez passer un objet en paramètre (on parle de **composition**).\n\n## Les classes abstraites\n\nUne classe **abstraite** (`abstract`) ne peut pas être instanciée : elle sert de modèle commun. Elle peut déclarer des **méthodes abstraites**, sans corps, que chaque fille est **obligée** d'écrire :\n\n```php\n<?php\ndeclare(strict_types=1);\n\nabstract class Forme\n{\n    abstract public function aire(): float;\n\n    public function decrire(): string\n    {\n        return static::class . ' d\\'aire ' . round($this->aire(), 2);\n    }\n}\n\nclass Cercle extends Forme\n{\n    public function __construct(private float $rayon)\n    {\n    }\n\n    public function aire(): float\n    {\n        return M_PI * $this->rayon ** 2;\n    }\n}\n\nclass Carre extends Forme\n{\n    public function __construct(private float $cote)\n    {\n    }\n\n    public function aire(): float\n    {\n        return $this->cote ** 2;\n    }\n}\n\n$formes = [new Cercle(1), new Carre(3)];\nforeach ($formes as $forme) {\n    echo $forme->decrire(), \"\\n\";\n}\n```\n\n```text\nCercle d'aire 3.14\nCarre d'aire 9\n```\n\nLa méthode `decrire()`, écrite une seule fois dans `Forme`, appelle `aire()` : chaque objet utilise **sa propre** version. C'est le **polymorphisme** : un même appel, des comportements adaptés à chaque classe. `static::class` donne le nom de la classe réelle de l'objet. Écrire `new Forme()` provoquerait l'erreur `Cannot instantiate abstract class Forme`.\n\n## Les interfaces\n\nUne **interface** est un **contrat** : elle liste des méthodes publiques qu'une classe s'engage à fournir, sans dire comment. Une classe peut implémenter **plusieurs** interfaces (alors qu'elle n'hérite que d'une seule classe) :\n\n```php\n<?php\ndeclare(strict_types=1);\n\ninterface Notifiable\n{\n    public function envoyer(string $message): string;\n}\n\nclass NotificationEmail implements Notifiable\n{\n    public function __construct(private string $adresse)\n    {\n    }\n\n    public function envoyer(string $message): string\n    {\n        return \"Email à $this->adresse : $message\";\n    }\n}\n\nclass NotificationSms implements Notifiable\n{\n    public function __construct(private string $numero)\n    {\n    }\n\n    public function envoyer(string $message): string\n    {\n        return \"SMS au $this->numero : $message\";\n    }\n}\n\nfunction prevenir(Notifiable $canal, string $message): void\n{\n    echo $canal->envoyer($message), \"\\n\";\n}\n\nprevenir(new NotificationEmail('hugo@exemple.fr'), 'Votre certificat est prêt.');\nprevenir(new NotificationSms('06 00 00 00 00'), 'Votre certificat est prêt.');\n```\n\n```text\nEmail à hugo@exemple.fr : Votre certificat est prêt.\nSMS au 06 00 00 00 00 : Votre certificat est prêt.\n```\n\nLa fonction `prevenir()` accepte **n'importe quel** objet qui respecte le contrat `Notifiable`. On peut ajouter demain une notification par messagerie sans modifier `prevenir()`.\n\n| | Classe abstraite | Interface |\n|---|---|---|\n| Contient du code ? | oui (méthodes concrètes et abstraites) | non, seulement des signatures (et des constantes) |\n| Propriétés ? | oui | non |\n| Combien par classe ? | une seule (`extends`) | plusieurs (`implements A, B`) |\n| Relation exprimée | « est un » | « sait faire » |\n\n## Les membres statiques\n\nUne propriété ou une méthode `static` appartient à la **classe** elle-même, et non à chaque objet. On y accède avec `::` :\n\n```php\n<?php\ndeclare(strict_types=1);\n\nclass Commande\n{\n    private static int $compteur = 0;\n    public const TVA = 0.2;\n\n    public readonly string $reference;\n\n    public function __construct(public readonly float $montantHt)\n    {\n        self::$compteur++;\n        $this->reference = sprintf('CMD-%04d', self::$compteur);\n    }\n\n    public static function nombreCreees(): int\n    {\n        return self::$compteur;\n    }\n\n    public function montantTtc(): float\n    {\n        return round($this->montantHt * (1 + self::TVA), 2);\n    }\n}\n\n$c1 = new Commande(100);\n$c2 = new Commande(45.5);\necho $c1->reference, ' : ', $c1->montantTtc(), \" €\\n\";\necho $c2->reference, ' : ', $c2->montantTtc(), \" €\\n\";\necho 'Commandes créées : ', Commande::nombreCreees(), \"\\n\";\necho 'TVA : ', Commande::TVA * 100, \" %\\n\";\n```\n\n```text\nCMD-0001 : 120 €\nCMD-0002 : 54.6 €\nCommandes créées : 2\nTVA : 20 %\n```\n\n- `self::` désigne la classe courante ; `Commande::nombreCreees()` s'appelle sans objet.\n- `const` dans une classe définit une **constante de classe** (`Commande::TVA`).\n- Une méthode statique n'a pas de `$this` : elle ne connaît aucun objet en particulier.\n\n> Les propriétés statiques sont partagées par tout le script, comme des variables globales : utilisez-les avec modération. Les constantes de classe et les méthodes statiques « de fabrication » sont, elles, très courantes.\n\n## Empêcher l'héritage : `final`\n\nLe mot-clé `final` interdit d'hériter d'une classe (`final class Facture`) ou de redéfinir une méthode (`final public function total()`). Il protège un comportement qui ne doit pas être modifié par une classe fille.\n\n## À retenir\n\n- `class Fille extends Mere` : la fille hérite et peut redéfinir ; `parent::` appelle la version de la mère.\n- `protected` : visible dans la classe et ses filles.\n- Une classe `abstract` ne s'instancie pas et impose ses méthodes abstraites aux filles.\n- Une `interface` est un contrat ; une classe peut en implémenter plusieurs ; on type les paramètres avec l'interface.\n- `static` et `const` appartiennent à la classe : `Classe::methode()`, `self::CONSTANTE`.\n\n## Exercices\n\n### Exercice 1 — Employés\n\nCréez une classe `Employe` (nom, salaire mensuel, méthode `salaireAnnuel()` = 12 mois) et une classe fille `Manager` qui ajoute une prime annuelle à `salaireAnnuel()`. Testez avec 2 500 € par mois et une prime de 5 000 €.\n\n```solution-php\n<?php\ndeclare(strict_types=1);\n\nclass Employe\n{\n    public function __construct(\n        protected string $nom,\n        protected float $salaireMensuel,\n    ) {\n    }\n\n    public function salaireAnnuel(): float\n    {\n        return $this->salaireMensuel * 12;\n    }\n}\n\nclass Manager extends Employe\n{\n    public function __construct(string $nom, float $salaireMensuel, private float $prime)\n    {\n        parent::__construct($nom, $salaireMensuel);\n    }\n\n    public function salaireAnnuel(): float\n    {\n        return parent::salaireAnnuel() + $this->prime;\n    }\n}\n\necho (new Employe('Nora', 2500))->salaireAnnuel(), \"\\n\";\necho (new Manager('Yanis', 2500, 5000))->salaireAnnuel(), \"\\n\";\n```\n\n```text\n30000\n35000\n```\n\n### Exercice 2 — Interface Exportable\n\nÉcrivez une interface `Exportable` avec la méthode `versCsv(): string`, et une classe `Contact` (nom, email) qui l'implémente. Affichez la ligne CSV de deux contacts.\n\n```solution-php\n<?php\ndeclare(strict_types=1);\n\ninterface Exportable\n{\n    public function versCsv(): string;\n}\n\nclass Contact implements Exportable\n{\n    public function __construct(\n        private string $nom,\n        private string $email,\n    ) {\n    }\n\n    public function versCsv(): string\n    {\n        return \"$this->nom;$this->email\";\n    }\n}\n\n$contacts = [new Contact('Chloé Petit', 'chloe@exemple.fr'), new Contact('Max Roux', 'max@exemple.fr')];\nforeach ($contacts as $contact) {\n    echo $contact->versCsv(), \"\\n\";\n}\n```\n\n```text\nChloé Petit;chloe@exemple.fr\nMax Roux;max@exemple.fr\n```\n\n### Exercice 3 — Abstraite ou interface ?\n\nVous modélisez des moyens de paiement (carte, virement, portefeuille électronique). Chacun doit fournir `payer(float $montant)`, et tous partagent une méthode `journaliser()` identique. Que choisissez-vous ?\n\n```solution-text\nUne interface MoyenDePaiement déclarant payer(), pour pouvoir typer les paramètres sur le contrat,\net une classe abstraite qui implémente cette interface et fournit le code commun journaliser().\nChaque moyen de paiement hérite de la classe abstraite et écrit sa propre méthode payer().\nUne classe abstraite seule fonctionnerait aussi ; l'interface laisse la liberté d'ajouter plus tard\nun moyen de paiement qui n'hérite pas de cette classe.\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "7c56851a-059f-5103-b31b-ccf4a1c83ff9",
+     "slug": "exceptions-enums",
+     "title": "Exceptions, énumérations et espaces de noms",
+     "summary": "try/catch/finally, exceptions personnalisées, enum et namespace.",
+     "content_md": "## Les exceptions\n\nQuand une opération ne peut pas aboutir (fichier absent, donnée invalide, base de données injoignable), le code **lève une exception** avec `throw`. L'exécution s'interrompt et « remonte » jusqu'au premier bloc `catch` capable de la traiter :\n\n```php\n<?php\ndeclare(strict_types=1);\n\nfunction diviser(float $a, float $b): float\n{\n    if ($b == 0) {\n        throw new InvalidArgumentException('Division par zéro impossible.');\n    }\n    return $a / $b;\n}\n\ntry {\n    echo diviser(10, 4), \"\\n\";\n    echo diviser(1, 0), \"\\n\";\n    echo \"Cette ligne n'est jamais atteinte.\\n\";\n} catch (InvalidArgumentException $e) {\n    echo 'Erreur : ', $e->getMessage(), \"\\n\";\n} finally {\n    echo \"Calcul terminé.\\n\";\n}\n```\n\n```text\n2.5\nErreur : Division par zéro impossible.\nCalcul terminé.\n```\n\n- `try { … }` contient le code qui peut échouer.\n- `catch (Type $e)` traite les exceptions de ce type ; `$e->getMessage()` donne le message.\n- `finally { … }` s'exécute **dans tous les cas**, exception ou non : utile pour libérer une ressource.\n- Une exception que personne n'attrape arrête le script avec une `Fatal error: Uncaught …`.\n\n## La hiérarchie des erreurs\n\nToutes les erreurs que l'on peut attraper implémentent l'interface `Throwable` :\n\n| Famille | Exemples | Origine |\n|---|---|---|\n| `Exception` | `InvalidArgumentException`, `RuntimeException`, `PDOException`, `JsonException` | problèmes « métier » ou externes, levés par le code ou les extensions |\n| `Error` | `TypeError`, `ValueError`, `DivisionByZeroError`, `UnhandledMatchError` | erreurs de programmation détectées par PHP |\n\nOn peut enchaîner plusieurs `catch`, du plus précis au plus général, ou regrouper des types avec `|` :\n\n```php\n<?php\ndeclare(strict_types=1);\n\nfunction lireAge(string $json): int\n{\n    $donnees = json_decode($json, true, flags: JSON_THROW_ON_ERROR);\n    $age = $donnees['age'] ?? throw new RuntimeException('Champ « age » manquant.');\n    return intdiv(100, $age);\n}\n\nforeach (['{\"age\": 25}', '{\"age\": 0}', '{\"nom\": \"Léo\"}', '{age: 25'] as $entree) {\n    try {\n        echo lireAge($entree), \"\\n\";\n    } catch (JsonException $e) {\n        echo \"JSON invalide\\n\";\n    } catch (DivisionByZeroError | RuntimeException $e) {\n        echo get_class($e), ' : ', $e->getMessage(), \"\\n\";\n    }\n}\n```\n\n```text\n4\nDivisionByZeroError : Division by zero\nRuntimeException : Champ « age » manquant.\nJSON invalide\n```\n\nDepuis PHP 8, `throw` est une **expression** : on peut l'écrire après `??`, comme ci-dessus. L'argument nommé `flags:` évite de préciser les paramètres intermédiaires de `json_decode`.\n\n> N'attrapez une exception que si vous savez quoi en faire (afficher un message, réessayer, journaliser). Un `catch` vide qui « avale » l'erreur cache les problèmes au lieu de les résoudre.\n\n## Créer ses propres exceptions\n\nUne classe d'exception personnalisée rend le code plus expressif et permet de traiter précisément un cas :\n\n```php\n<?php\ndeclare(strict_types=1);\n\nclass StockInsuffisantException extends RuntimeException\n{\n    public function __construct(string $produit, int $demande, int $disponible)\n    {\n        parent::__construct(\"Stock insuffisant pour $produit : $demande demandés, $disponible disponibles.\");\n    }\n}\n\nfunction commander(array &$stock, string $produit, int $quantite): void\n{\n    $disponible = $stock[$produit] ?? 0;\n    if ($quantite > $disponible) {\n        throw new StockInsuffisantException($produit, $quantite, $disponible);\n    }\n    $stock[$produit] = $disponible - $quantite;\n}\n\n$stock = ['cahier' => 5];\ntry {\n    commander($stock, 'cahier', 3);\n    echo \"Commande 1 validée, reste {$stock['cahier']}\\n\";\n    commander($stock, 'cahier', 4);\n} catch (StockInsuffisantException $e) {\n    echo $e->getMessage(), \"\\n\";\n}\n```\n\n```text\nCommande 1 validée, reste 2\nStock insuffisant pour cahier : 4 demandés, 2 disponibles.\n```\n\n> Sur un site en production, n'affichez jamais `$e->getMessage()` d'une erreur technique (base de données, fichier) au visiteur : enregistrez-la avec `error_log()` et affichez un message générique.\n\n## Les énumérations : `enum`\n\nUne **énumération** (PHP 8.1) définit une liste **fermée** de valeurs possibles. Plus sûre qu'une chaîne libre, elle empêche les fautes de frappe comme `\"publie\"` au lieu de `\"publié\"` :\n\n```php\n<?php\ndeclare(strict_types=1);\n\nenum Statut: string\n{\n    case Brouillon = 'brouillon';\n    case Publie = 'publie';\n    case Archive = 'archive';\n\n    public function libelle(): string\n    {\n        return match ($this) {\n            Statut::Brouillon => 'Brouillon',\n            Statut::Publie => 'Publié',\n            Statut::Archive => 'Archivé',\n        };\n    }\n}\n\n$statut = Statut::from('publie');\necho $statut->libelle(), \"\\n\";\necho $statut->value, \"\\n\";\nvar_dump($statut === Statut::Publie);\nvar_dump(Statut::tryFrom('supprime'));\necho count(Statut::cases()), \" statuts possibles\\n\";\n```\n\n```text\nPublié\npublie\nbool(true)\nNULL\n3 statuts possibles\n```\n\n- `enum Statut: string` est une énumération **adossée** (*backed enum*) : chaque cas a une valeur stockable en base de données.\n- `Statut::from('publie')` retrouve le cas à partir de la valeur (exception `ValueError` si elle n'existe pas) ; `tryFrom()` renvoie `null` à la place, pratique pour une donnée venant d'un formulaire.\n- `->value` donne la valeur ; `cases()` la liste des cas ; une énumération peut avoir des méthodes.\n- Le `match` sur `$this` est exhaustif : si l'on ajoute un cas sans le traiter, PHP lèvera une `UnhandledMatchError`.\n\n## Organiser son code : espaces de noms et autoloading\n\nDans un vrai projet, chaque classe est rangée dans son propre fichier, et les classes sont regroupées dans des **espaces de noms** (*namespaces*) pour éviter les conflits de noms (deux bibliothèques peuvent chacune avoir une classe `Client`) :\n\n```php\n<?php\n// src/Boutique/Produit.php\ndeclare(strict_types=1);\n\nnamespace App\\Boutique;\n\nclass Produit\n{\n    public function __construct(public readonly string $nom)\n    {\n    }\n}\n```\n\n```php\n<?php\n// public/index.php\ndeclare(strict_types=1);\n\nrequire __DIR__ . '/../vendor/autoload.php';\n\nuse App\\Boutique\\Produit;\n\n$p = new Produit('Lampe');\necho $p->nom;\n```\n\n- `namespace App\\Boutique;` place la classe dans cet espace ; son nom complet est `App\\Boutique\\Produit`.\n- `use App\\Boutique\\Produit;` permet ensuite d'écrire simplement `Produit`.\n- Plutôt que d'écrire un `require` par classe, on utilise un **chargeur automatique** (*autoloader*) : PHP charge le fichier d'une classe la première fois qu'on l'utilise.\n\nL'outil standard pour cela est **Composer**, le gestionnaire de dépendances de PHP. Dans le fichier `composer.json` du projet, on associe un préfixe d'espace de noms à un dossier (convention **PSR-4**) :\n\n```json\n{\n    \"autoload\": {\n        \"psr-4\": {\n            \"App\\\\\": \"src/\"\n        }\n    }\n}\n```\n\nAprès la commande `composer dump-autoload`, la classe `App\\Boutique\\Produit` est cherchée automatiquement dans `src/Boutique/Produit.php`. Composer sert aussi à installer des bibliothèques (`composer require …`) : vous le rencontrerez dans tous les projets PHP professionnels.\n\n## À retenir\n\n- `throw` lève une exception ; `try` / `catch` / `finally` la traite ; plusieurs `catch` du plus précis au plus général.\n- `Exception` pour les problèmes métier ou externes, `Error` pour les erreurs de programmation ; les deux sont des `Throwable`.\n- Créez vos exceptions en héritant de `RuntimeException` ou `InvalidArgumentException`.\n- `enum Statut: string` définit une liste fermée de valeurs ; `from`, `tryFrom`, `cases`, `->value`.\n- `namespace` et `use` organisent les classes ; Composer fournit l'autoloading (PSR-4).\n\n## Exercices\n\n### Exercice 1 — Validation par exception\n\nÉcrivez une fonction `creerPseudo(string $pseudo): string` qui lève une `InvalidArgumentException` si le pseudo (après `trim`) fait moins de 3 caractères, et le renvoie sinon. Testez avec « Zoé » puis « Al ».\n\n```solution-php\n<?php\ndeclare(strict_types=1);\n\nfunction creerPseudo(string $pseudo): string\n{\n    $pseudo = trim($pseudo);\n    if (mb_strlen($pseudo) < 3) {\n        throw new InvalidArgumentException(\"Pseudo trop court : « $pseudo ».\");\n    }\n    return $pseudo;\n}\n\nforeach (['Zoé', 'Al'] as $essai) {\n    try {\n        $pseudo = creerPseudo($essai);\n        echo \"Accepté : $pseudo\\n\";\n    } catch (InvalidArgumentException $e) {\n        echo 'Refusé. ', $e->getMessage(), \"\\n\";\n    }\n}\n```\n\n```text\nAccepté : Zoé\nRefusé. Pseudo trop court : « Al ».\n```\n\nPiège : n'écrivez pas `echo 'Accepté : ', creerPseudo($essai);`. Avec des virgules, `echo` affiche chaque valeur l'une après l'autre : « Accepté : » serait déjà affiché au moment où l'exception est levée. On appelle donc la fonction **avant** d'afficher.\n\n### Exercice 2 — Énumération de niveaux\n\nCréez une énumération `Niveau: string` avec les cas `Debutant = 'debutant'`, `Intermediaire = 'intermediaire'`, `Avance = 'avance'` et une méthode `etoiles(): string` qui renvoie `*`, `**` ou `***`. Affichez le niveau correspondant à la chaîne `\"avance\"`, puis testez une valeur inconnue avec `tryFrom`.\n\n```solution-php\n<?php\ndeclare(strict_types=1);\n\nenum Niveau: string\n{\n    case Debutant = 'debutant';\n    case Intermediaire = 'intermediaire';\n    case Avance = 'avance';\n\n    public function etoiles(): string\n    {\n        return match ($this) {\n            Niveau::Debutant => '*',\n            Niveau::Intermediaire => '**',\n            Niveau::Avance => '***',\n        };\n    }\n}\n\necho Niveau::from('avance')->etoiles(), \"\\n\";\n$inconnu = Niveau::tryFrom('expert');\necho $inconnu === null ? \"Niveau inconnu\\n\" : $inconnu->etoiles() . \"\\n\";\n```\n\n```text\n***\nNiveau inconnu\n```\n\n### Exercice 3 — Ordre des catch\n\nPourquoi ce code pose-t-il problème ? `try { … } catch (Exception $e) { … } catch (InvalidArgumentException $e) { … }`\n\n```solution-text\nInvalidArgumentException hérite de Exception : le premier catch attrape donc déjà toutes les\nInvalidArgumentException, et le second ne sera jamais exécuté. Il faut placer les types les plus\nprécis en premier : catch (InvalidArgumentException $e) puis catch (Exception $e).\n```",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "c05a6915-7238-520b-8e07-afa0945f164e",
+    "title": "Quiz — Programmation orientée objet",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "ecb91427-55ed-5ef4-a6e4-86149a1b6e65",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel mot-clé crée un objet à partir d'une classe ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9a9a8ff3-8b9b-5517-ac85-ae26825121e1",
+        "position": 1,
+        "label": "class"
+       },
+       {
+        "id": "72bd52c5-c7af-5e57-8f51-931b87cc7890",
+        "position": 2,
+        "label": "new"
+       },
+       {
+        "id": "3f32cc33-9d12-5803-ab98-972cd786913b",
+        "position": 3,
+        "label": "this"
+       },
+       {
+        "id": "efd811be-2a0e-5ea4-b1a4-556881ba4a7c",
+        "position": 4,
+        "label": "static"
+       }
+      ],
+      "correct": [
+       "72bd52c5-c7af-5e57-8f51-931b87cc7890"
+      ],
+      "explanation": "new NomDeClasse(...) crée une instance et appelle automatiquement le constructeur."
+     },
+     {
+      "id": "0fefaa27-7a86-527f-96f3-98905867f741",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que permet la promotion des propriétés du constructeur ?",
+      "code": "class Point\n{\n    public function __construct(private int $x, private int $y) {}\n}",
+      "points": 2,
+      "options": [
+       {
+        "id": "48605ac0-ba4e-550c-8fa6-f311381a252e",
+        "position": 1,
+        "label": "Rien : ce code est invalide"
+       },
+       {
+        "id": "42a473c5-25d0-5888-a199-bf5067b898bb",
+        "position": 2,
+        "label": "Déclarer et initialiser les propriétés $x et $y en une seule ligne"
+       },
+       {
+        "id": "5626c6cc-b96b-5051-af75-3ab9f2027512",
+        "position": 3,
+        "label": "Rendre la classe abstraite"
+       },
+       {
+        "id": "30bac9c9-f85b-57f6-94cc-35441e02b157",
+        "position": 4,
+        "label": "Créer des constantes"
+       }
+      ],
+      "correct": [
+       "42a473c5-25d0-5888-a199-bf5067b898bb"
+      ],
+      "explanation": "Depuis PHP 8, un paramètre du constructeur précédé d'une visibilité devient automatiquement une propriété initialisée."
+     },
+     {
+      "id": "c2d3c2d8-2969-5e16-ba0a-1e042af96325",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Une propriété private est accessible…",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9f2de87b-4672-56f8-b4d5-aefd30132c63",
+        "position": 1,
+        "label": "partout"
+       },
+       {
+        "id": "a7cd5896-db9d-5f0b-af2a-7f118a47ba08",
+        "position": 2,
+        "label": "dans la classe et ses classes filles"
+       },
+       {
+        "id": "ab46294d-e7f4-5237-810b-342a1bd8ca84",
+        "position": 3,
+        "label": "uniquement dans la classe qui la déclare"
+       },
+       {
+        "id": "187f415b-5510-55f1-88df-0cb68afc332c",
+        "position": 4,
+        "label": "uniquement dans les fonctions statiques"
+       }
+      ],
+      "correct": [
+       "ab46294d-e7f4-5237-810b-342a1bd8ca84"
+      ],
+      "explanation": "private limite l'accès à la classe elle-même ; protected l'étend aux classes filles ; public l'ouvre partout."
+     },
+     {
+      "id": "22b19931-266e-5e5d-bc28-a30d71d0a8d9",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Qu'affiche ce code ?",
+      "code": "class Boite { public int $n = 1; }\n$a = new Boite();\n$b = $a;\n$b->n = 5;\necho $a->n;",
+      "points": 2,
+      "options": [
+       {
+        "id": "020a1b0e-d50d-50bb-a164-a8435bfe5d90",
+        "position": 1,
+        "label": "1"
+       },
+       {
+        "id": "5d3072b3-2cbe-5360-b894-63b2c6f364ed",
+        "position": 2,
+        "label": "5"
+       },
+       {
+        "id": "9c365da1-2829-51b0-be5a-be2d31bcfdb8",
+        "position": 3,
+        "label": "6"
+       },
+       {
+        "id": "9198bdc8-471d-5e44-8bf9-1a8339e98eda",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "5d3072b3-2cbe-5360-b894-63b2c6f364ed"
+      ],
+      "explanation": "$b = $a ne copie pas l'objet : les deux variables désignent le même objet. Pour une copie, il faut clone."
+     },
+     {
+      "id": "801879db-9e12-521d-9774-6a0d8d704215",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Comment appeler la version de la classe mère d'une méthode redéfinie ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5c83b130-8729-56e4-8010-3bda67d14ed4",
+        "position": 1,
+        "label": "self::methode()"
+       },
+       {
+        "id": "05070c4c-3954-54b0-99d4-17f7f190c5fc",
+        "position": 2,
+        "label": "parent::methode()"
+       },
+       {
+        "id": "fa6003f3-4633-5388-afe4-0a71fb8aeffc",
+        "position": 3,
+        "label": "super.methode()"
+       },
+       {
+        "id": "ee9cdc40-3810-57f1-9d43-174c3aec8ef7",
+        "position": 4,
+        "label": "$this->mere()"
+       }
+      ],
+      "correct": [
+       "05070c4c-3954-54b0-99d4-17f7f190c5fc"
+      ],
+      "explanation": "parent:: désigne la classe mère ; on l'utilise par exemple dans le constructeur : parent::__construct(...)."
+     },
+     {
+      "id": "4e27a5dc-3ecf-5e88-93bd-948b1554a40c",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur les interfaces sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1f4c2944-7bae-5ba8-a716-6b0dcd44fdf7",
+        "position": 1,
+        "label": "Une classe peut implémenter plusieurs interfaces"
+       },
+       {
+        "id": "fe333ab2-4430-57c0-ac47-e2555dc33077",
+        "position": 2,
+        "label": "Une interface contient le code de ses méthodes"
+       },
+       {
+        "id": "55aacc02-69d5-5ebb-84d7-98d5c0a6f0c8",
+        "position": 3,
+        "label": "On peut typer un paramètre avec une interface"
+       },
+       {
+        "id": "201bc175-6446-5b5b-9592-359f30c7f54a",
+        "position": 4,
+        "label": "On instancie une interface avec new"
+       }
+      ],
+      "correct": [
+       "1f4c2944-7bae-5ba8-a716-6b0dcd44fdf7",
+       "55aacc02-69d5-5ebb-84d7-98d5c0a6f0c8"
+      ],
+      "explanation": "Une interface est un contrat sans code ni instance ; une classe peut en implémenter plusieurs, et typer avec l'interface permet d'accepter toute classe qui la respecte."
+     },
+     {
+      "id": "4372295e-d3be-53e7-9f47-136f67d4cc57",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que se passe-t-il si l'on écrit new Forme() alors que Forme est abstraite ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e45d1976-76ba-5537-9280-4ec1e832e395",
+        "position": 1,
+        "label": "Un objet vide est créé"
+       },
+       {
+        "id": "7fc7f4d5-b1fb-51e2-afbc-eb35a435bacc",
+        "position": 2,
+        "label": "Une erreur : une classe abstraite ne peut pas être instanciée"
+       },
+       {
+        "id": "3ca5e9f5-3a84-523b-bad6-04dc0958a35a",
+        "position": 3,
+        "label": "PHP crée une classe fille automatiquement"
+       },
+       {
+        "id": "660d1715-db52-560d-af02-17f308a8e0e9",
+        "position": 4,
+        "label": "La méthode abstraite renvoie null"
+       }
+      ],
+      "correct": [
+       "7fc7f4d5-b1fb-51e2-afbc-eb35a435bacc"
+      ],
+      "explanation": "Une classe abstraite sert uniquement de modèle : on instancie ses classes filles concrètes."
+     },
+     {
+      "id": "c98fde67-8132-5e9a-a191-f9487d06946a",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quel bloc s'exécute que l'exception soit levée ou non ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2baa7cb1-b246-5c74-b918-3c766519a529",
+        "position": 1,
+        "label": "catch"
+       },
+       {
+        "id": "de8a2de3-75eb-5e83-81ce-10263eb33ceb",
+        "position": 2,
+        "label": "finally"
+       },
+       {
+        "id": "52d99f52-e9e1-5e40-8398-8a7386ded161",
+        "position": 3,
+        "label": "else"
+       },
+       {
+        "id": "fe165f50-91b2-5dba-9a0e-d4f3118ddf7d",
+        "position": 4,
+        "label": "throw"
+       }
+      ],
+      "correct": [
+       "de8a2de3-75eb-5e83-81ce-10263eb33ceb"
+      ],
+      "explanation": "finally s'exécute dans tous les cas, ce qui permet de libérer une ressource ou d'afficher un message de fin."
+     },
+     {
+      "id": "4bbe278a-15b0-5d0b-b6c8-bed92a14b3ee",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que renvoie Statut::tryFrom('inconnu') si aucun cas n'a cette valeur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "58d1dc3e-cc79-5b1a-8633-5322aa104316",
+        "position": 1,
+        "label": "Une ValueError"
+       },
+       {
+        "id": "a07502b4-af7c-5013-a2f9-bb9f0671d3da",
+        "position": 2,
+        "label": "null"
+       },
+       {
+        "id": "f31dd840-00b8-593d-bba3-a211f6a75e17",
+        "position": 3,
+        "label": "false"
+       },
+       {
+        "id": "251f8e7d-8046-57ac-8eda-8a2eb5b1e8a1",
+        "position": 4,
+        "label": "Le premier cas de l'énumération"
+       }
+      ],
+      "correct": [
+       "a07502b4-af7c-5013-a2f9-bb9f0671d3da"
+      ],
+      "explanation": "tryFrom renvoie null pour une valeur inconnue ; from, lui, lève une ValueError."
+     },
+     {
+      "id": "180a6ed2-8c4a-53c4-a9dd-5474f8a935e0",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Une propriété readonly peut être modifiée après son initialisation depuis une méthode de la classe.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5d08b4ec-3b6d-57d3-a09c-6a723f918500",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "c4d54b6b-64c3-5ba6-a65a-62ce71cb6ecf",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "c4d54b6b-64c3-5ba6-a65a-62ce71cb6ecf"
+      ],
+      "explanation": "Une propriété readonly ne peut être initialisée qu'une seule fois ; toute modification ultérieure lève une erreur, même depuis la classe."
+     }
+    ]
+   }
+  },
+  {
+   "id": "729853e7-c68b-54b8-9581-d2015433d5a6",
+   "position": 5,
+   "title": "Base de données avec PDO",
+   "description": "Se connecter à une base, lire et écrire avec des requêtes préparées, puis construire un livre d'or sécurisé.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "9a938f33-204c-5823-99e8-8402c4790511",
+     "slug": "pdo-connexion",
+     "title": "Se connecter avec PDO",
+     "summary": "DSN, options, gestion des erreurs et lecture des résultats.",
+     "content_md": "## PDO : une interface pour toutes les bases\n\nUn site dynamique stocke ses données (utilisateurs, articles, commandes) dans une **base de données**. PHP dispose de **PDO** (*PHP Data Objects*), une interface orientée objet qui fonctionne de la même façon avec MySQL/MariaDB, PostgreSQL, SQLite et d'autres : seule la chaîne de connexion change. (L'extension `mysqli` existe aussi, mais elle ne fonctionne qu'avec MySQL.)\n\nCe module suppose que vous connaissez les bases du SQL (`SELECT`, `INSERT`, `UPDATE`, `DELETE`, `WHERE`). Si ce n'est pas le cas, la formation « SQL pour débutants » vous les apprendra.\n\n## Se connecter à MySQL\n\nLa connexion se fait en créant un objet `PDO` avec trois informations : le **DSN** (*Data Source Name*, la description de la base), l'utilisateur et le mot de passe.\n\n```php\n<?php\n// connexion.php\ndeclare(strict_types=1);\n\nfunction connexion(): PDO\n{\n    $dsn = sprintf(\n        'mysql:host=%s;port=%s;dbname=%s;charset=utf8mb4',\n        getenv('DB_HOST') ?: '127.0.0.1',\n        getenv('DB_PORT') ?: '3306',\n        getenv('DB_NAME') ?: 'boutique'\n    );\n\n    return new PDO($dsn, getenv('DB_USER') ?: 'boutique_app', getenv('DB_PASSWORD') ?: '', [\n        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,\n        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,\n        PDO::ATTR_EMULATE_PREPARES => false,\n    ]);\n}\n\ntry {\n    $pdo = connexion();\n} catch (PDOException $e) {\n    error_log('Connexion à la base impossible : ' . $e->getMessage());\n    http_response_code(503);\n    exit('Service momentanément indisponible.');\n}\n```\n\nLes éléments importants :\n\n| Élément | Rôle |\n|---|---|\n| `charset=utf8mb4` | encodage complet de l'Unicode (accents, emojis) ; `utf8` seul est incomplet dans MySQL |\n| `ATTR_ERRMODE => ERRMODE_EXCEPTION` | toute erreur SQL lève une `PDOException` (c'est le comportement par défaut depuis PHP 8, mais on l'écrit explicitement) |\n| `ATTR_DEFAULT_FETCH_MODE => FETCH_ASSOC` | chaque ligne est un tableau associatif `colonne => valeur` |\n| `ATTR_EMULATE_PREPARES => false` | demande au serveur MySQL de préparer réellement les requêtes (leçon suivante) |\n\n> **Jamais de mot de passe dans le code.** Le code finit dans un dépôt Git, partagé, copié… Lisez les identifiants dans des **variables d'environnement** (`getenv()`), ou dans un fichier de configuration placé **en dehors** du dossier public du site et exclu du dépôt (`.gitignore`).\n\nRemarquez aussi le `catch` : le message technique (qui peut contenir le nom du serveur ou de l'utilisateur) part dans le journal avec `error_log()` ; le visiteur ne voit qu'un message neutre.\n\n> Un compte de base de données dédié à l'application, avec **uniquement** les droits nécessaires (par exemple `SELECT`, `INSERT`, `UPDATE` sur ses tables), limite les dégâts en cas de faille. N'utilisez jamais le compte administrateur `root` dans une application.\n\n## S'entraîner avec SQLite\n\nPour pratiquer sans installer de serveur, PDO peut utiliser **SQLite**, une base contenue dans un simple fichier, ou même **en mémoire** (`sqlite::memory:`) : la base disparaît à la fin du script. Toutes les méthodes PDO s'utilisent exactement de la même façon qu'avec MySQL ; seules quelques syntaxes SQL diffèrent (par exemple `INTEGER PRIMARY KEY AUTOINCREMENT` au lieu de `INT AUTO_INCREMENT`).\n\n```php\n<?php\ndeclare(strict_types=1);\n\n$pdo = new PDO('sqlite::memory:', options: [\n    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,\n    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,\n]);\n\n$pdo->exec('CREATE TABLE produits (\n    id INTEGER PRIMARY KEY AUTOINCREMENT,\n    nom TEXT NOT NULL,\n    prix REAL NOT NULL,\n    stock INTEGER NOT NULL\n)');\n\n$ajoutes = $pdo->exec(\"INSERT INTO produits (nom, prix, stock) VALUES\n    ('Clavier', 49.9, 12),\n    ('Souris', 19.0, 40),\n    ('Écran', 189.0, 3)\");\necho \"$ajoutes produits ajoutés\\n\";\n```\n\n```text\n3 produits ajoutés\n```\n\n`exec()` exécute une requête et renvoie le **nombre de lignes concernées**. On la réserve aux requêtes **fixes**, sans aucune donnée venant de l'utilisateur.\n\n## Lire des résultats\n\n`query()` exécute un `SELECT` sans paramètre et renvoie un objet `PDOStatement` (le résultat). Plusieurs façons de le lire :\n\n```php\n<?php\ndeclare(strict_types=1);\n\n$pdo = new PDO('sqlite::memory:', options: [PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]);\n$pdo->exec('CREATE TABLE produits (id INTEGER PRIMARY KEY, nom TEXT, prix REAL, stock INTEGER)');\n$pdo->exec(\"INSERT INTO produits (nom, prix, stock) VALUES\n    ('Clavier', 49.9, 12), ('Souris', 19.0, 40), ('Écran', 189.0, 3)\");\n\n// 1. Toutes les lignes d'un coup\n$produits = $pdo->query('SELECT nom, prix FROM produits ORDER BY prix')->fetchAll();\nprint_r($produits[0]);\n\n// 2. Ligne par ligne, avec foreach\nforeach ($pdo->query('SELECT nom, stock FROM produits WHERE stock < 20') as $ligne) {\n    echo \"{$ligne['nom']} : {$ligne['stock']} en stock\\n\";\n}\n\n// 3. Une seule ligne\n$cher = $pdo->query('SELECT nom, prix FROM produits ORDER BY prix DESC LIMIT 1')->fetch();\necho \"Le plus cher : {$cher['nom']}\\n\";\n\n// 4. Une seule valeur\n$nombre = $pdo->query('SELECT COUNT(*) FROM produits')->fetchColumn();\necho \"Nombre de produits : $nombre\\n\";\n\n// 5. Un tableau clé => valeur\nprint_r($pdo->query('SELECT nom, prix FROM produits')->fetchAll(PDO::FETCH_KEY_PAIR));\n```\n\n```text\nArray\n(\n    [nom] => Souris\n    [prix] => 19\n)\nClavier : 12 en stock\nÉcran : 3 en stock\nLe plus cher : Écran\nNombre de produits : 3\nArray\n(\n    [Clavier] => 49.9\n    [Souris] => 19\n    [Écran] => 189\n)\n```\n\n| Méthode | Renvoie |\n|---|---|\n| `fetchAll()` | un tableau de toutes les lignes |\n| `fetch()` | la ligne suivante, ou `false` s'il n'y en a plus |\n| `fetchColumn()` | la première colonne de la ligne suivante |\n| `fetchAll(PDO::FETCH_KEY_PAIR)` | un tableau `colonne1 => colonne2` |\n\n> `fetchAll()` charge tout en mémoire : parfait pour quelques centaines de lignes. Pour des volumes importants, parcourez le résultat avec `foreach` et limitez toujours le nombre de lignes avec `LIMIT`.\n\nLes valeurs reçues dépendent du pilote et de sa configuration : selon les cas, un nombre peut arriver sous forme d'entier ou de **chaîne** (`\"49.9\"`). Convertissez explicitement avec `(int)` ou `(float)` quand le type compte.\n\n## Gérer les erreurs SQL\n\nAvec `ERRMODE_EXCEPTION`, une requête invalide lève une `PDOException` :\n\n```php\n<?php\n$pdo = new PDO('sqlite::memory:', options: [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]);\ntry {\n    $pdo->query('SELECT * FROM produit');\n} catch (PDOException $e) {\n    echo 'Code SQLSTATE : ', $e->getCode(), \"\\n\";\n    echo $e->getMessage(), \"\\n\";\n}\n```\n\n```text\nCode SQLSTATE : HY000\nSQLSTATE[HY000]: General error: 1 no such table: produit\n```\n\nLa table s'appelle `produits` et non `produit` : l'exception le signale immédiatement. Sans ce mode, l'erreur pourrait passer inaperçue et provoquer des bogues plus loin.\n\n## À retenir\n\n- PDO offre la même interface pour MySQL, PostgreSQL, SQLite… ; seul le DSN change.\n- DSN MySQL avec `charset=utf8mb4` ; options `ERRMODE_EXCEPTION`, `FETCH_ASSOC`, `EMULATE_PREPARES => false`.\n- Identifiants dans des variables d'environnement, jamais dans le code ; un compte de base aux droits limités.\n- `exec()` pour des requêtes fixes ; `query()` puis `fetchAll()`, `fetch()`, `fetchColumn()` pour lire.\n- En cas de `PDOException` : `error_log()` pour le détail, message neutre pour le visiteur.\n\n## Exercices\n\n### Exercice 1 — Inventaire\n\nCréez en mémoire une table `livres (titre, auteur, annee)` avec trois livres de votre choix, puis affichez-les du plus ancien au plus récent au format `annee — titre (auteur)`.\n\n```solution-php\n<?php\ndeclare(strict_types=1);\n\n$pdo = new PDO('sqlite::memory:', options: [\n    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,\n    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,\n]);\n$pdo->exec('CREATE TABLE livres (id INTEGER PRIMARY KEY, titre TEXT, auteur TEXT, annee INTEGER)');\n$pdo->exec(\"INSERT INTO livres (titre, auteur, annee) VALUES\n    ('Les Misérables', 'Victor Hugo', 1862),\n    ('Madame Bovary', 'Gustave Flaubert', 1857),\n    ('Germinal', 'Émile Zola', 1885)\");\n\nforeach ($pdo->query('SELECT titre, auteur, annee FROM livres ORDER BY annee') as $livre) {\n    echo \"{$livre['annee']} — {$livre['titre']} ({$livre['auteur']})\\n\";\n}\n```\n\n```text\n1857 — Madame Bovary (Gustave Flaubert)\n1862 — Les Misérables (Victor Hugo)\n1885 — Germinal (Émile Zola)\n```\n\n### Exercice 2 — Statistiques\n\nAvec la même table, affichez en une requête le nombre de livres et l'année moyenne de publication (arrondie à l'entier) en utilisant `fetch()`.\n\n```solution-php\n<?php\ndeclare(strict_types=1);\n\n$pdo = new PDO('sqlite::memory:', options: [PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]);\n$pdo->exec('CREATE TABLE livres (id INTEGER PRIMARY KEY, titre TEXT, auteur TEXT, annee INTEGER)');\n$pdo->exec(\"INSERT INTO livres (titre, auteur, annee) VALUES\n    ('Les Misérables', 'Victor Hugo', 1862),\n    ('Madame Bovary', 'Gustave Flaubert', 1857),\n    ('Germinal', 'Émile Zola', 1885)\");\n\n$stats = $pdo->query('SELECT COUNT(*) AS nombre, AVG(annee) AS moyenne FROM livres')->fetch();\necho \"{$stats['nombre']} livres, année moyenne : \" . round((float) $stats['moyenne']) . \"\\n\";\n```\n\n```text\n3 livres, année moyenne : 1868\n```\n\nLes alias `AS nombre` et `AS moyenne` donnent des noms de clés lisibles dans le tableau associatif.\n\n### Exercice 3 — Où ranger le mot de passe ?\n\nUn collègue a écrit `new PDO('mysql:host=db;dbname=shop', 'root', 'Azerty123')` dans `index.php`. Listez les problèmes.\n\n```solution-text\n1. Le mot de passe est écrit dans le code : il se retrouvera dans le dépôt Git et chez toute\n   personne ayant accès au code. Il faut le lire dans une variable d'environnement.\n2. Le compte root a tous les droits : une faille permettrait de tout lire ou tout supprimer.\n   Il faut un compte dédié aux droits limités.\n3. Le DSN ne précise pas charset=utf8mb4 : risque de problèmes d'encodage.\n4. Aucune option n'est passée (FETCH_ASSOC, EMULATE_PREPARES) et l'erreur de connexion n'est pas\n   interceptée : le visiteur pourrait voir un message technique.\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "ad6f6756-5279-5cae-a31e-7a063738690d",
+     "slug": "requetes-preparees",
+     "title": "Requêtes préparées et injection SQL",
+     "summary": "prepare, execute, paramètres, insertion, mise à jour et transactions.",
+     "content_md": "## La faille d'injection SQL\n\nImaginons une recherche d'utilisateur écrite en **concaténant** la saisie dans la requête :\n\n```php\n<?php\ndeclare(strict_types=1);\n\n$pdo = new PDO('sqlite::memory:', options: [PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]);\n$pdo->exec('CREATE TABLE utilisateurs (id INTEGER PRIMARY KEY, email TEXT, role TEXT)');\n$pdo->exec(\"INSERT INTO utilisateurs (email, role) VALUES\n    ('lea@exemple.fr', 'membre'), ('admin@exemple.fr', 'admin'), ('tom@exemple.fr', 'membre')\");\n\n// DANGER : ne faites jamais cela\n$saisie = \"x' OR '1'='1\";\n$sql = \"SELECT email, role FROM utilisateurs WHERE email = '$saisie'\";\necho $sql, \"\\n\";\nforeach ($pdo->query($sql) as $ligne) {\n    echo \"{$ligne['email']} ({$ligne['role']})\\n\";\n}\n```\n\n```text\nSELECT email, role FROM utilisateurs WHERE email = 'x' OR '1'='1'\nlea@exemple.fr (membre)\nadmin@exemple.fr (admin)\ntom@exemple.fr (membre)\n```\n\nLa saisie contient une apostrophe qui **ferme** la chaîne SQL, puis ajoute une condition toujours vraie : la requête renvoie **tous** les comptes. Avec d'autres saisies, un attaquant pourrait lire des tables entières, contourner une connexion ou modifier des données. C'est l'**injection SQL**, l'une des failles les plus graves et les plus connues du web.\n\n## La solution : les requêtes préparées\n\nUne **requête préparée** sépare complètement le **code SQL** des **données** :\n\n1. `prepare()` envoie la requête avec des **marqueurs** (*placeholders*) à la place des valeurs ;\n2. `execute()` envoie les valeurs séparément ; elles sont toujours traitées comme des données, jamais comme du SQL.\n\n```php\n<?php\ndeclare(strict_types=1);\n\n$pdo = new PDO('sqlite::memory:', options: [PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]);\n$pdo->exec('CREATE TABLE utilisateurs (id INTEGER PRIMARY KEY, email TEXT, role TEXT)');\n$pdo->exec(\"INSERT INTO utilisateurs (email, role) VALUES\n    ('lea@exemple.fr', 'membre'), ('admin@exemple.fr', 'admin'), ('tom@exemple.fr', 'membre')\");\n\n$requete = $pdo->prepare('SELECT email, role FROM utilisateurs WHERE email = :email');\n\nforeach ([\"x' OR '1'='1\", 'tom@exemple.fr'] as $saisie) {\n    $requete->execute(['email' => $saisie]);\n    $resultats = $requete->fetchAll();\n    echo count($resultats), \" résultat(s) pour « $saisie »\\n\";\n}\n```\n\n```text\n0 résultat(s) pour « x' OR '1'='1 »\n1 résultat(s) pour « tom@exemple.fr »\n```\n\nLa saisie malveillante est cherchée **telle quelle** comme adresse email : aucun compte ne correspond. Une même requête préparée peut être exécutée plusieurs fois avec des valeurs différentes.\n\nDeux styles de marqueurs :\n\n| Style | Requête | Exécution |\n|---|---|---|\n| Nommés | `WHERE email = :email AND role = :role` | `execute(['email' => $e, 'role' => $r])` |\n| Positionnels | `WHERE email = ? AND role = ?` | `execute([$e, $r])` (dans l'ordre) |\n\n> Règle absolue : **toute valeur** venant de l'extérieur (formulaire, URL, cookie, fichier, API… et même de votre propre base) passe par un marqueur. Ne cherchez pas à « nettoyer » la saisie à la main : les requêtes préparées règlent le problème à la racine.\n\n## Insérer, modifier, supprimer\n\n```php\n<?php\ndeclare(strict_types=1);\n\n$pdo = new PDO('sqlite::memory:', options: [\n    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,\n    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,\n]);\n$pdo->exec('CREATE TABLE taches (id INTEGER PRIMARY KEY AUTOINCREMENT, titre TEXT NOT NULL, faite INTEGER NOT NULL DEFAULT 0)');\n\n// INSERT\n$ajout = $pdo->prepare('INSERT INTO taches (titre) VALUES (:titre)');\nforeach (['Réviser PDO', 'Écrire le livre d\\'or', 'Relire la sécurité'] as $titre) {\n    $ajout->execute(['titre' => $titre]);\n}\necho 'Dernier identifiant : ', $pdo->lastInsertId(), \"\\n\";\n\n// UPDATE\n$maj = $pdo->prepare('UPDATE taches SET faite = 1 WHERE id = :id');\n$maj->execute(['id' => 1]);\necho 'Lignes modifiées : ', $maj->rowCount(), \"\\n\";\n\n// DELETE\n$suppr = $pdo->prepare('DELETE FROM taches WHERE id = :id');\n$suppr->execute(['id' => 99]);\necho 'Lignes supprimées : ', $suppr->rowCount(), \"\\n\";\n\nforeach ($pdo->query('SELECT id, titre, faite FROM taches') as $t) {\n    echo $t['id'], '. [', $t['faite'] ? 'x' : ' ', '] ', $t['titre'], \"\\n\";\n}\n```\n\n```text\nDernier identifiant : 3\nLignes modifiées : 1\nLignes supprimées : 0\n1. [x] Réviser PDO\n2. [ ] Écrire le livre d'or\n3. [ ] Relire la sécurité\n```\n\n- `lastInsertId()` renvoie l'identifiant généré par le dernier `INSERT` (sous forme de chaîne).\n- `rowCount()` indique combien de lignes un `UPDATE` ou un `DELETE` a touchées : 0 ici, car la tâche 99 n'existe pas. Pratique pour afficher « élément introuvable ».\n\n## Les cas particuliers\n\n**`LIMIT` et `OFFSET`.** Avec `execute([...])`, toutes les valeurs sont envoyées comme des chaînes ; certaines bases (MySQL avec l'émulation des requêtes préparées) refusent alors `LIMIT '10'`. Utilisez `bindValue()` avec le type entier :\n\n```php\n<?php\ndeclare(strict_types=1);\n\n$pdo = new PDO('sqlite::memory:', options: [PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]);\n$pdo->exec('CREATE TABLE articles (id INTEGER PRIMARY KEY, titre TEXT)');\nfor ($i = 1; $i <= 7; $i++) {\n    $pdo->exec(\"INSERT INTO articles (titre) VALUES ('Article $i')\");\n}\n\n$parPage = 3;\n$page = 2;\n$requete = $pdo->prepare('SELECT titre FROM articles ORDER BY id LIMIT :limite OFFSET :decalage');\n$requete->bindValue('limite', $parPage, PDO::PARAM_INT);\n$requete->bindValue('decalage', ($page - 1) * $parPage, PDO::PARAM_INT);\n$requete->execute();\necho implode(', ', $requete->fetchAll(PDO::FETCH_COLUMN)), \"\\n\";\n```\n\n```text\nArticle 4, Article 5, Article 6\n```\n\n**Une liste de valeurs (`IN`).** Il faut un marqueur par valeur :\n\n```php\n<?php\n$ids = [2, 5, 7];\n$marqueurs = implode(', ', array_fill(0, count($ids), '?'));\necho \"SELECT * FROM articles WHERE id IN ($marqueurs)\\n\";\n// puis : $pdo->prepare(...)->execute($ids);\n```\n\n```text\nSELECT * FROM articles WHERE id IN (?, ?, ?)\n```\n\n**Les noms de colonnes ou de tables** (par exemple pour un tri choisi par l'utilisateur) **ne peuvent pas** être des marqueurs. On utilise alors une **liste blanche** :\n\n```php\n<?php\n$triDemande = $_GET['tri'] ?? 'date';\n$colonne = match ($triDemande) {\n    'prix' => 'prix',\n    'nom' => 'nom',\n    default => 'cree_le',\n};\n$sql = \"SELECT nom, prix FROM produits ORDER BY $colonne\";\necho $sql, \"\\n\";\n```\n\n```text\nSELECT nom, prix FROM produits ORDER BY cree_le\n```\n\nSeules des valeurs écrites **par vous** dans le code peuvent ainsi finir dans la requête.\n\n## Les transactions\n\nCertaines opérations doivent réussir **entièrement ou pas du tout** : un virement retire de l'argent d'un compte **et** l'ajoute à un autre. Une **transaction** regroupe plusieurs requêtes ; en cas d'erreur, `rollBack()` annule tout ce qui a été fait depuis `beginTransaction()` :\n\n```php\n<?php\ndeclare(strict_types=1);\n\n$pdo = new PDO('sqlite::memory:', options: [\n    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,\n    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,\n]);\n$pdo->exec('CREATE TABLE comptes (id INTEGER PRIMARY KEY, titulaire TEXT, solde REAL)');\n$pdo->exec(\"INSERT INTO comptes (titulaire, solde) VALUES ('Amina', 100), ('Hugo', 50)\");\n\nfunction virer(PDO $pdo, int $de, int $vers, float $montant): void\n{\n    $pdo->beginTransaction();\n    try {\n        $debit = $pdo->prepare('UPDATE comptes SET solde = solde - :m WHERE id = :id AND solde >= :m');\n        $debit->execute(['m' => $montant, 'id' => $de]);\n        if ($debit->rowCount() !== 1) {\n            throw new RuntimeException('Solde insuffisant.');\n        }\n        $credit = $pdo->prepare('UPDATE comptes SET solde = solde + :m WHERE id = :id');\n        $credit->execute(['m' => $montant, 'id' => $vers]);\n        $pdo->commit();\n    } catch (Throwable $e) {\n        $pdo->rollBack();\n        throw $e;\n    }\n}\n\nvirer($pdo, 1, 2, 30);\ntry {\n    virer($pdo, 2, 1, 500);\n} catch (RuntimeException $e) {\n    echo 'Virement refusé : ', $e->getMessage(), \"\\n\";\n}\nprint_r($pdo->query('SELECT titulaire, solde FROM comptes')->fetchAll(PDO::FETCH_KEY_PAIR));\n```\n\n```text\nVirement refusé : Solde insuffisant.\nArray\n(\n    [Amina] => 70\n    [Hugo] => 80\n)\n```\n\n- `commit()` valide définitivement toutes les requêtes de la transaction.\n- Dans le `catch`, `rollBack()` annule, puis `throw $e;` relance l'exception pour que l'appelant soit prévenu.\n- Avec MySQL, les transactions nécessitent le moteur de stockage InnoDB (le moteur par défaut des versions actuelles).\n\n## À retenir\n\n- Concaténer une saisie dans du SQL ouvre la porte à l'injection SQL.\n- `prepare()` avec des marqueurs (`:nom` ou `?`), puis `execute([...])` : les valeurs ne sont jamais interprétées comme du SQL.\n- `lastInsertId()` après un `INSERT`, `rowCount()` après un `UPDATE` ou un `DELETE`.\n- `bindValue(..., PDO::PARAM_INT)` pour `LIMIT` ; un marqueur par valeur pour `IN` ; liste blanche pour les noms de colonnes.\n- `beginTransaction()`, `commit()`, `rollBack()` pour les opérations indissociables.\n\n## Exercices\n\n### Exercice 1 — Trouver un produit\n\nÉcrivez une fonction `produitParId(PDO $pdo, int $id): ?array` qui renvoie le produit ou `null` s'il n'existe pas. Testez avec l'identifiant 2 puis 42.\n\n```solution-php\n<?php\ndeclare(strict_types=1);\n\nfunction produitParId(PDO $pdo, int $id): ?array\n{\n    $requete = $pdo->prepare('SELECT id, nom, prix FROM produits WHERE id = :id');\n    $requete->execute(['id' => $id]);\n    $produit = $requete->fetch();\n    return $produit === false ? null : $produit;\n}\n\n$pdo = new PDO('sqlite::memory:', options: [PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]);\n$pdo->exec('CREATE TABLE produits (id INTEGER PRIMARY KEY, nom TEXT, prix REAL)');\n$pdo->exec(\"INSERT INTO produits (nom, prix) VALUES ('Clavier', 49.9), ('Souris', 19.5)\");\n\n$p = produitParId($pdo, 2);\necho $p['nom'] ?? 'introuvable', \"\\n\";\nvar_dump(produitParId($pdo, 42));\n```\n\n```text\nSouris\nNULL\n```\n\n`fetch()` renvoie `false` quand il n'y a aucune ligne : la fonction le transforme en `null`, plus explicite avec le type de retour `?array`.\n\n### Exercice 2 — Corriger une requête dangereuse\n\nRéécrivez ce code de façon sûre : `$pdo->query(\"DELETE FROM commentaires WHERE id = \" . $_POST['id']);`\n\n```solution-php\n<?php\n$id = filter_var($_POST['id'] ?? '', FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);\nif ($id === false) {\n    http_response_code(400);\n    exit('Identifiant invalide.');\n}\n$requete = $pdo->prepare('DELETE FROM commentaires WHERE id = :id');\n$requete->execute(['id' => $id]);\n```\n\nOn valide d'abord que l'identifiant est un entier positif, puis on l'envoie par un marqueur. Dans une vraie page, on vérifierait aussi le jeton CSRF et le droit de l'utilisateur à supprimer **ce** commentaire.\n\n### Exercice 3 — Inscription\n\nÉcrivez une fonction `inscrire(PDO $pdo, string $email, string $motDePasse): int` qui enregistre l'utilisateur avec une empreinte du mot de passe et renvoie son identifiant. Vérifiez ensuite le mot de passe à partir de la base.\n\n```solution-php\n<?php\ndeclare(strict_types=1);\n\nfunction inscrire(PDO $pdo, string $email, string $motDePasse): int\n{\n    $requete = $pdo->prepare('INSERT INTO utilisateurs (email, hash) VALUES (:email, :hash)');\n    $requete->execute([\n        'email' => mb_strtolower(trim($email)),\n        'hash' => password_hash($motDePasse, PASSWORD_DEFAULT),\n    ]);\n    return (int) $pdo->lastInsertId();\n}\n\n$pdo = new PDO('sqlite::memory:', options: [\n    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,\n    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,\n]);\n$pdo->exec('CREATE TABLE utilisateurs (id INTEGER PRIMARY KEY AUTOINCREMENT, email TEXT UNIQUE NOT NULL, hash TEXT NOT NULL)');\n\n$id = inscrire($pdo, ' Nina@Exemple.fr', 'Vent-du-Nord-12');\necho \"Utilisateur n°$id créé\\n\";\n\n$requete = $pdo->prepare('SELECT hash FROM utilisateurs WHERE email = :email');\n$requete->execute(['email' => 'nina@exemple.fr']);\nvar_dump(password_verify('Vent-du-Nord-12', $requete->fetchColumn()));\n```\n\n```text\nUtilisateur n°1 créé\nbool(true)\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "bf727e16-5935-56f3-a584-317544219f89",
+     "slug": "mini-projet-livre-or",
+     "title": "Mini-projet : un livre d'or sécurisé",
+     "summary": "Formulaire, validation, CSRF, PDO et affichage échappé réunis.",
+     "content_md": "## Le projet\n\nVous allez construire un **livre d'or** : les visiteurs laissent un pseudo et un message, qui s'affichent du plus récent au plus ancien. Ce petit projet mobilise toute la formation :\n\n| Notion | Module | Utilisation dans le projet |\n|---|---|---|\n| Fonctions typées, tableaux | 1–2 | organisation du code, validation |\n| Formulaire, validation, XSS | 3 | saisie, messages d'erreur, affichage échappé |\n| Sessions, CSRF, PRG | 3 | jeton anti-CSRF, message de confirmation, redirection |\n| Exceptions | 4 | erreur de connexion à la base |\n| PDO, requêtes préparées | 5 | enregistrement et lecture des messages |\n\nCahier des charges :\n\n1. Le pseudo est obligatoire (2 à 30 caractères) ; le message aussi (au plus 500 caractères).\n2. En cas d'erreur, le formulaire est réaffiché avec les messages et les valeurs saisies.\n3. Après un envoi réussi, le visiteur est redirigé (motif PRG) et voit « Merci, votre message a été publié. ».\n4. Les 20 derniers messages s'affichent, avec la date, en respectant les retours à la ligne.\n5. Aucune faille XSS, CSRF ni injection SQL.\n\n## Étape 1 — La table\n\nDans MySQL (ou MariaDB), créez la table et un compte dédié qui n'a que les droits nécessaires :\n\n```sql\nCREATE TABLE messages (\n    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,\n    pseudo VARCHAR(30) NOT NULL,\n    message VARCHAR(500) NOT NULL,\n    cree_le DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;\n\nCREATE USER 'livre_or'@'localhost' IDENTIFIED BY 'remplacez-par-un-mot-de-passe-long';\nGRANT SELECT, INSERT ON livre_or.messages TO 'livre_or'@'localhost';\n```\n\nLe compte `livre_or` peut lire et ajouter des messages, mais pas les modifier ni les supprimer : même en cas de faille, les dégâts resteraient limités. (Ici, la base s'appelle `livre_or`.) Choisissez un vrai mot de passe long et transmettez-le à PHP par une variable d'environnement.\n\n## Étape 2 — La logique, testée en ligne de commande\n\nAvant d'écrire la page, on écrit et on **teste** les fonctions. Le script ci-dessous utilise SQLite en mémoire : les fonctions PDO sont identiques, seule la création de table diffère. Il essaie volontairement une attaque XSS et une injection SQL :\n\n```php\n<?php\ndeclare(strict_types=1);\n\nfunction e(?string $texte): string\n{\n    return htmlspecialchars($texte ?? '', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');\n}\n\nfunction validerMessage(array $saisie): array\n{\n    $erreurs = [];\n    $longueur = mb_strlen($saisie['pseudo']);\n    if ($longueur < 2 || $longueur > 30) {\n        $erreurs['pseudo'] = 'Le pseudo doit contenir 2 à 30 caractères.';\n    }\n    if ($saisie['message'] === '') {\n        $erreurs['message'] = 'Le message est obligatoire.';\n    } elseif (mb_strlen($saisie['message']) > 500) {\n        $erreurs['message'] = 'Le message ne doit pas dépasser 500 caractères.';\n    }\n    return $erreurs;\n}\n\nfunction enregistrerMessage(PDO $pdo, string $pseudo, string $message): void\n{\n    $requete = $pdo->prepare('INSERT INTO messages (pseudo, message) VALUES (:pseudo, :message)');\n    $requete->execute(['pseudo' => $pseudo, 'message' => $message]);\n}\n\nfunction derniersMessages(PDO $pdo, int $limite): array\n{\n    $requete = $pdo->prepare('SELECT pseudo, message, cree_le FROM messages ORDER BY id DESC LIMIT :limite');\n    $requete->bindValue('limite', $limite, PDO::PARAM_INT);\n    $requete->execute();\n    return $requete->fetchAll();\n}\n\n// --- Tests ---\n$pdo = new PDO('sqlite::memory:', options: [\n    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,\n    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,\n]);\n$pdo->exec(\"CREATE TABLE messages (\n    id INTEGER PRIMARY KEY AUTOINCREMENT,\n    pseudo TEXT NOT NULL,\n    message TEXT NOT NULL,\n    cree_le TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP\n)\");\n\n$essais = [\n    ['pseudo' => 'A', 'message' => ''],\n    ['pseudo' => 'Léa', 'message' => \"Super formation !\\nMerci à toute l'équipe.\"],\n    ['pseudo' => 'Pirate', 'message' => '<script>alert(\"XSS\")</script>'],\n    ['pseudo' => \"Bob'); DROP TABLE messages; --\", 'message' => 'Injection ?'],\n];\n\nforeach ($essais as $saisie) {\n    $erreurs = validerMessage($saisie);\n    if ($erreurs !== []) {\n        echo 'Refusé : ', implode(' ', $erreurs), \"\\n\";\n        continue;\n    }\n    enregistrerMessage($pdo, $saisie['pseudo'], $saisie['message']);\n}\n\necho \"--- Affichage ---\\n\";\nforeach (derniersMessages($pdo, 20) as $m) {\n    echo '<p><strong>', e($m['pseudo']), '</strong> : ', nl2br(e($m['message'])), \"</p>\\n\";\n}\n```\n\n```text\nRefusé : Le pseudo doit contenir 2 à 30 caractères. Le message est obligatoire.\n--- Affichage ---\n<p><strong>Bob&#039;); DROP TABLE messages; --</strong> : Injection ?</p>\n<p><strong>Pirate</strong> : &lt;script&gt;alert(&quot;XSS&quot;)&lt;/script&gt;</p>\n<p><strong>Léa</strong> : Super formation !<br />\nMerci à toute l&#039;équipe.</p>\n```\n\nLes résultats confirment la sécurité :\n\n- la tentative d'**injection SQL** a été enregistrée comme un simple pseudo : la table existe toujours, puisqu'on a pu la relire ;\n- le **script** est affiché comme du texte, grâce à `e()` ;\n- `nl2br()` transforme les retours à la ligne en `<br />`. Il s'applique **après** `e()` : dans l'autre ordre, les balises `<br />` seraient elles-mêmes échappées.\n\n## Étape 3 — La page complète\n\nVoici `livre-or.php`, qui réunit tout. Les fonctions de l'étape 2 sont reprises à l'identique (ici, dans le même fichier pour simplifier ; dans un projet plus grand, on les placerait dans un fichier inclus avec `require_once`).\n\n```php\n<?php\n// livre-or.php\ndeclare(strict_types=1);\n\n// 1. Session sécurisée\nini_set('session.use_strict_mode', '1');\nsession_set_cookie_params([\n    'lifetime' => 0,\n    'path' => '/',\n    'secure' => true,   // en HTTP local, certains navigateurs refusent ce cookie : passez à false pour vos tests uniquement\n    'httponly' => true,\n    'samesite' => 'Lax',\n]);\nsession_start();\n\n// 2. Fonctions\nfunction e(?string $texte): string\n{\n    return htmlspecialchars($texte ?? '', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');\n}\n\nfunction jetonCsrf(): string\n{\n    if (empty($_SESSION['csrf'])) {\n        $_SESSION['csrf'] = bin2hex(random_bytes(32));\n    }\n    return $_SESSION['csrf'];\n}\n\nfunction csrfValide(mixed $jeton): bool\n{\n    return is_string($jeton) && isset($_SESSION['csrf']) && hash_equals($_SESSION['csrf'], $jeton);\n}\n\nfunction connexion(): PDO\n{\n    $dsn = sprintf('mysql:host=%s;dbname=%s;charset=utf8mb4',\n        getenv('DB_HOST') ?: '127.0.0.1', getenv('DB_NAME') ?: 'livre_or');\n    return new PDO($dsn, getenv('DB_USER') ?: 'livre_or', getenv('DB_PASSWORD') ?: '', [\n        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,\n        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,\n        PDO::ATTR_EMULATE_PREPARES => false,\n    ]);\n}\n\nfunction validerMessage(array $saisie): array\n{\n    $erreurs = [];\n    $longueur = mb_strlen($saisie['pseudo']);\n    if ($longueur < 2 || $longueur > 30) {\n        $erreurs['pseudo'] = 'Le pseudo doit contenir 2 à 30 caractères.';\n    }\n    if ($saisie['message'] === '') {\n        $erreurs['message'] = 'Le message est obligatoire.';\n    } elseif (mb_strlen($saisie['message']) > 500) {\n        $erreurs['message'] = 'Le message ne doit pas dépasser 500 caractères.';\n    }\n    return $erreurs;\n}\n\nfunction enregistrerMessage(PDO $pdo, string $pseudo, string $message): void\n{\n    $requete = $pdo->prepare('INSERT INTO messages (pseudo, message) VALUES (:pseudo, :message)');\n    $requete->execute(['pseudo' => $pseudo, 'message' => $message]);\n}\n\nfunction derniersMessages(PDO $pdo, int $limite): array\n{\n    $requete = $pdo->prepare('SELECT pseudo, message, cree_le FROM messages ORDER BY id DESC LIMIT :limite');\n    $requete->bindValue('limite', $limite, PDO::PARAM_INT);\n    $requete->execute();\n    return $requete->fetchAll();\n}\n\n// 3. Connexion à la base\ntry {\n    $pdo = connexion();\n} catch (PDOException $e) {\n    error_log('Livre d\\'or, connexion impossible : ' . $e->getMessage());\n    http_response_code(503);\n    exit('Le livre d\\'or est momentanément indisponible.');\n}\n\n// 4. Traitement du formulaire\n$saisie = ['pseudo' => '', 'message' => ''];\n$erreurs = [];\n\nif (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {\n    if (!csrfValide($_POST['csrf'] ?? null)) {\n        http_response_code(403);\n        exit('Requête refusée : rechargez la page et réessayez.');\n    }\n    foreach ($saisie as $cle => $_) {\n        $valeur = $_POST[$cle] ?? '';\n        $saisie[$cle] = is_string($valeur) ? trim($valeur) : '';\n    }\n    $erreurs = validerMessage($saisie);\n    if ($erreurs === []) {\n        enregistrerMessage($pdo, $saisie['pseudo'], $saisie['message']);\n        $_SESSION['flash'] = 'Merci, votre message a été publié.';\n        header('Location: livre-or.php', true, 303);\n        exit;\n    }\n}\n\n// 5. Données pour l'affichage\n$flash = $_SESSION['flash'] ?? '';\nunset($_SESSION['flash']);\n$messages = derniersMessages($pdo, 20);\n?>\n<!DOCTYPE html>\n<html lang=\"fr\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>Livre d'or</title>\n</head>\n<body>\n  <h1>Livre d'or</h1>\n\n  <?php if ($flash !== ''): ?>\n    <p role=\"status\"><?= e($flash) ?></p>\n  <?php endif; ?>\n\n  <form method=\"post\" action=\"livre-or.php\">\n    <input type=\"hidden\" name=\"csrf\" value=\"<?= e(jetonCsrf()) ?>\">\n\n    <label for=\"pseudo\">Pseudo</label>\n    <input id=\"pseudo\" name=\"pseudo\" maxlength=\"30\" required value=\"<?= e($saisie['pseudo']) ?>\">\n    <?php if (isset($erreurs['pseudo'])): ?><p class=\"erreur\"><?= e($erreurs['pseudo']) ?></p><?php endif; ?>\n\n    <label for=\"message\">Message</label>\n    <textarea id=\"message\" name=\"message\" maxlength=\"500\" required><?= e($saisie['message']) ?></textarea>\n    <?php if (isset($erreurs['message'])): ?><p class=\"erreur\"><?= e($erreurs['message']) ?></p><?php endif; ?>\n\n    <button type=\"submit\">Publier</button>\n  </form>\n\n  <h2>Derniers messages</h2>\n  <?php if ($messages === []): ?>\n    <p>Soyez le premier à laisser un message !</p>\n  <?php endif; ?>\n  <?php foreach ($messages as $m): ?>\n    <article>\n      <h3><?= e($m['pseudo']) ?></h3>\n      <p><small>Le <?= e((new DateTimeImmutable($m['cree_le']))->format('d/m/Y à H:i')) ?></small></p>\n      <p><?= nl2br(e($m['message'])) ?></p>\n    </article>\n  <?php endforeach; ?>\n</body>\n</html>\n```\n\n## Relire le code : la liste de contrôle sécurité\n\nAvant de mettre en ligne, relisez votre code avec cette liste :\n\n| Risque | Protection dans le livre d'or |\n|---|---|\n| Injection SQL | uniquement des requêtes préparées ; `LIMIT` lié en entier |\n| XSS | `e()` sur **chaque** valeur affichée, y compris les messages d'erreur et le jeton |\n| CSRF | jeton aléatoire en session, vérifié avec `hash_equals` avant tout traitement |\n| Envoi en double | redirection 303 après l'enregistrement (PRG) |\n| Données inattendues | `is_string()`, `trim()`, longueurs vérifiées côté serveur (les `maxlength` ne sont qu'un confort) |\n| Fuite d'informations | message neutre en cas d'erreur de base ; détail dans `error_log()` |\n| Secrets | identifiants dans des variables d'environnement ; compte MySQL limité à `SELECT` et `INSERT` |\n| Session | cookie `httponly`, `secure`, `samesite`, mode strict |\n\nPour tester en local : définissez les variables d'environnement `DB_USER` et `DB_PASSWORD` (et `DB_NAME` si besoin), lancez `php -S localhost:8000` dans le dossier du fichier et ouvrez `http://localhost:8000/livre-or.php`. Essayez ensuite vous-même les attaques de l'étape 2 dans le formulaire.\n\n## Pour aller plus loin\n\nQuelques améliorations, de la plus simple à la plus ambitieuse :\n\n1. **Compteur de caractères** : afficher le nombre de caractères restants (en JavaScript, pour le confort, la limite restant vérifiée en PHP).\n2. **Pagination** : `?page=2` lu avec `filter_var(..., FILTER_VALIDATE_INT)` et `OFFSET` lié en entier.\n3. **Anti-spam** : refuser plus d'un message par minute et par session (stocker l'heure du dernier envoi dans `$_SESSION`).\n4. **Modération** : une colonne `statut` (énumération `Statut` du module 4), des messages publiés seulement après validation, et une page d'administration protégée par connexion (`password_verify`, `session_regenerate_id`).\n5. **Organisation** : une classe `MessageRepository` qui reçoit le `PDO` dans son constructeur et regroupe `enregistrer()` et `derniers()`, rangée dans `src/` avec l'autoloading de Composer.\n\n### Exemple d'amélioration — l'anti-spam\n\n```solution-php\n<?php\ndeclare(strict_types=1);\n\nfunction peutPublier(array &$session, int $maintenant, int $delaiSecondes = 60): bool\n{\n    $dernier = $session['dernier_envoi'] ?? 0;\n    if ($maintenant - $dernier < $delaiSecondes) {\n        return false;\n    }\n    $session['dernier_envoi'] = $maintenant;\n    return true;\n}\n\n$session = [];                       // dans la page : $_SESSION\n$t = 1_000_000;                      // horodatage fixé pour le test ; dans la page : time()\nvar_dump(peutPublier($session, $t));\nvar_dump(peutPublier($session, $t + 20));\nvar_dump(peutPublier($session, $t + 75));\n```\n\n```text\nbool(true)\nbool(false)\nbool(true)\n```\n\nDans la page, on appelle `peutPublier($_SESSION, time())` après la validation, et on ajoute une erreur « Merci de patienter une minute entre deux messages. » si elle renvoie `false`. Passer l'heure en paramètre rend la fonction facile à tester. Cette protection reste simple : un robot peut ouvrir une nouvelle session à chaque envoi. Un vrai site combinerait plusieurs mesures (limitation par adresse IP, modération).\n\n## À retenir\n\n- Écrivez d'abord la logique dans des fonctions, testez-la (ici avec SQLite en mémoire), puis construisez la page.\n- Validez à l'entrée, échappez à la sortie (`e()`, puis `nl2br()`), utilisez toujours des requêtes préparées.\n- Un jeton CSRF protège chaque formulaire ; la redirection 303 évite les doubles envois.\n- Les secrets restent hors du code ; le compte de base n'a que les droits nécessaires.\n- Une liste de contrôle sécurité se relit avant chaque mise en ligne.\n\nFélicitations : vous savez maintenant créer une application web PHP complète et sécurisée. Bonne continuation !",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "05bdbb5d-d2b0-5189-b2e4-39252b99e8d1",
+    "title": "Quiz — Base de données avec PDO",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "a0b5bc50-763f-50df-8a77-9b6b1a7663b4",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel est l'intérêt principal de PDO ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b6303a39-23a7-59eb-b165-bca98991de3a",
+        "position": 1,
+        "label": "Il est réservé à MySQL"
+       },
+       {
+        "id": "6eea67c6-1f69-507f-9dce-4db5cc4036d9",
+        "position": 2,
+        "label": "Il offre la même interface pour plusieurs bases de données"
+       },
+       {
+        "id": "411136fe-4168-530a-9bf7-c82f6065a159",
+        "position": 3,
+        "label": "Il chiffre automatiquement les données"
+       },
+       {
+        "id": "b10c66d7-a1e2-5820-90b0-c37e84cfc922",
+        "position": 4,
+        "label": "Il remplace le langage SQL"
+       }
+      ],
+      "correct": [
+       "6eea67c6-1f69-507f-9dce-4db5cc4036d9"
+      ],
+      "explanation": "PDO s'utilise de la même façon avec MySQL, PostgreSQL, SQLite… ; seul le DSN change. On écrit toujours du SQL."
+     },
+     {
+      "id": "d67b473b-7c33-5bf8-928e-f1c106079ac2",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Pourquoi ajouter charset=utf8mb4 au DSN MySQL ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "00502a02-fc14-56d0-959c-2fb51d1f113d",
+        "position": 1,
+        "label": "Pour accélérer les requêtes"
+       },
+       {
+        "id": "bdee5021-635f-57d5-9d1e-a00bf362e517",
+        "position": 2,
+        "label": "Pour gérer tout l'Unicode, y compris les emojis"
+       },
+       {
+        "id": "5f838276-72cb-586a-9766-192f74816355",
+        "position": 3,
+        "label": "Pour chiffrer la connexion"
+       },
+       {
+        "id": "e8d5ff97-9fe8-596f-b800-1d9b4350d2e2",
+        "position": 4,
+        "label": "C'est obligatoire pour SQLite"
+       }
+      ],
+      "correct": [
+       "bdee5021-635f-57d5-9d1e-a00bf362e517"
+      ],
+      "explanation": "utf8mb4 est l'encodage UTF-8 complet dans MySQL ; l'ancien utf8 de MySQL ne gère pas tous les caractères."
+     },
+     {
+      "id": "fa888e94-2318-56d3-9186-be0aaeb936e4",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Où ranger le mot de passe de la base de données ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "aca09f09-9be3-5609-924a-7277d00844ce",
+        "position": 1,
+        "label": "Dans une variable d'environnement"
+       },
+       {
+        "id": "aa0a2619-df8f-55e2-809a-8e8946d41c32",
+        "position": 2,
+        "label": "Directement dans index.php"
+       },
+       {
+        "id": "bb9229f3-2ddc-5c0f-8d32-5250083a3fca",
+        "position": 3,
+        "label": "Dans un fichier de configuration hors du dossier public et exclu du dépôt Git"
+       },
+       {
+        "id": "2c10637b-73f9-5323-bd32-aaee38474374",
+        "position": 4,
+        "label": "Dans un commentaire HTML"
+       }
+      ],
+      "correct": [
+       "aca09f09-9be3-5609-924a-7277d00844ce",
+       "bb9229f3-2ddc-5c0f-8d32-5250083a3fca"
+      ],
+      "explanation": "Les secrets ne doivent jamais se trouver dans le code versionné ni dans une page : variables d'environnement ou fichier de configuration protégé."
+     },
+     {
+      "id": "ee986b3a-c063-5752-9a63-0239c92a1270",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que renvoie fetch() quand il n'y a plus de ligne ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5edd5b1f-fb07-5c55-af4f-dd5f8fa3a54d",
+        "position": 1,
+        "label": "null"
+       },
+       {
+        "id": "88a29ed7-91f5-5fde-a86a-69f202438c58",
+        "position": 2,
+        "label": "false"
+       },
+       {
+        "id": "d9e44dcd-a0fc-54b8-81de-83c67ea59fb0",
+        "position": 3,
+        "label": "un tableau vide"
+       },
+       {
+        "id": "4775fb35-c5f7-53d5-9bca-c5483876fd93",
+        "position": 4,
+        "label": "0"
+       }
+      ],
+      "correct": [
+       "88a29ed7-91f5-5fde-a86a-69f202438c58"
+      ],
+      "explanation": "fetch() renvoie false quand le résultat est épuisé (ou vide) ; on le transforme souvent en null dans une fonction typée ?array."
+     },
+     {
+      "id": "c73d55f8-a993-5d5a-808f-44aa2f1cf952",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Pourquoi ce code est-il dangereux ?",
+      "code": "$pdo->query(\"SELECT * FROM clients WHERE nom = '\" . $_GET['nom'] . \"'\");",
+      "points": 2,
+      "options": [
+       {
+        "id": "eb126cba-30f2-504c-9eb4-a62fc3171ec0",
+        "position": 1,
+        "label": "Il est trop lent"
+       },
+       {
+        "id": "688c6252-112d-520b-86ea-0408b00f63d6",
+        "position": 2,
+        "label": "La saisie est concaténée dans le SQL : injection SQL possible"
+       },
+       {
+        "id": "8e6f5973-7a4c-56ab-9263-5387816bccf6",
+        "position": 3,
+        "label": "query() n'existe pas"
+       },
+       {
+        "id": "648b035d-cb45-5b28-b29c-f37601bc96a5",
+        "position": 4,
+        "label": "Il manque un LIMIT"
+       }
+      ],
+      "correct": [
+       "688c6252-112d-520b-86ea-0408b00f63d6"
+      ],
+      "explanation": "Une saisie contenant une apostrophe peut modifier la requête (par exemple ' OR '1'='1). Il faut une requête préparée."
+     },
+     {
+      "id": "1d6251f3-1439-5a9a-ae95-19d4efcf68e3",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quelle écriture est correcte pour une requête préparée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a08cccda-c085-5d9f-879f-f214bfa1b1c1",
+        "position": 1,
+        "label": "$pdo->prepare(\"... WHERE id = $id\")->execute()"
+       },
+       {
+        "id": "a7d6b8aa-5b30-5d8b-bba9-22b0ae8b62e1",
+        "position": 2,
+        "label": "$r = $pdo->prepare('... WHERE id = :id'); $r->execute(['id' => $id]);"
+       },
+       {
+        "id": "926f6bcf-26cc-5687-ae15-3d56c535b325",
+        "position": 3,
+        "label": "$pdo->query('... WHERE id = :id', $id)"
+       },
+       {
+        "id": "1cb3572f-895d-5af9-b81c-a8bfd8fd854a",
+        "position": 4,
+        "label": "$pdo->exec('... WHERE id = ?', [$id])"
+       }
+      ],
+      "correct": [
+       "a7d6b8aa-5b30-5d8b-bba9-22b0ae8b62e1"
+      ],
+      "explanation": "On prépare la requête avec un marqueur, puis on passe les valeurs à execute() : elles ne sont jamais interprétées comme du SQL."
+     },
+     {
+      "id": "aafbf933-1c7c-59da-a3cd-9e87b94d7b71",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment savoir combien de lignes un UPDATE a modifiées ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3a645b00-4ee5-5407-994a-19fef0b23ee6",
+        "position": 1,
+        "label": "$pdo->lastInsertId()"
+       },
+       {
+        "id": "478bb240-06e8-568d-b8eb-0f28163dc436",
+        "position": 2,
+        "label": "$requete->rowCount()"
+       },
+       {
+        "id": "a4e3f555-1a31-5af6-a667-04628e2cb03f",
+        "position": 3,
+        "label": "count($requete)"
+       },
+       {
+        "id": "3bdf5fb0-c380-59da-b65f-9936a8702264",
+        "position": 4,
+        "label": "$requete->fetchColumn()"
+       }
+      ],
+      "correct": [
+       "478bb240-06e8-568d-b8eb-0f28163dc436"
+      ],
+      "explanation": "rowCount() donne le nombre de lignes touchées par un UPDATE ou un DELETE ; lastInsertId() concerne les INSERT."
+     },
+     {
+      "id": "bdfba3c5-e736-545f-b492-640787c4bc6a",
+      "position": 8,
+      "kind": "true_false",
+      "prompt": "On peut utiliser un marqueur (:colonne) pour le nom de colonne d'un ORDER BY.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "dab6449d-5cda-5228-884e-e8329b9fe577",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "bdfca143-ce9d-5502-887a-421af39a6640",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "bdfca143-ce9d-5502-887a-421af39a6640"
+      ],
+      "explanation": "Les marqueurs ne remplacent que des valeurs. Pour un nom de colonne choisi par l'utilisateur, on utilise une liste blanche de noms écrits dans le code."
+     },
+     {
+      "id": "955eb4d3-590f-5593-bc21-c91f442cff78",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Dans une transaction, que fait rollBack() ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f2d16ba0-ced2-5b21-b3f0-7ef2f0b6ca05",
+        "position": 1,
+        "label": "Valide les requêtes"
+       },
+       {
+        "id": "f9f8b272-5c0f-576d-a661-08c35e1e311e",
+        "position": 2,
+        "label": "Annule toutes les requêtes depuis beginTransaction()"
+       },
+       {
+        "id": "50f6c204-7fb9-5049-9581-574b1f74a22a",
+        "position": 3,
+        "label": "Ferme la connexion"
+       },
+       {
+        "id": "0d1c6747-7ead-5087-97f3-307e096f62af",
+        "position": 4,
+        "label": "Recommence la dernière requête"
+       }
+      ],
+      "correct": [
+       "f9f8b272-5c0f-576d-a661-08c35e1e311e"
+      ],
+      "explanation": "rollBack() annule l'ensemble des modifications de la transaction ; commit() les valide définitivement."
+     },
+     {
+      "id": "9ea6e397-242d-542b-af67-ea5535f664df",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Dans le livre d'or, quelles mesures protègent contre le XSS ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7ac7adcb-4ca5-5f45-b25c-35f7d571620f",
+        "position": 1,
+        "label": "Les requêtes préparées"
+       },
+       {
+        "id": "4b924a35-6c13-5555-9ec9-e47556387d90",
+        "position": 2,
+        "label": "La fonction e() (htmlspecialchars) sur chaque valeur affichée"
+       },
+       {
+        "id": "9e3e5aa9-7bf9-5f1d-9ab5-4d848a6d6d0f",
+        "position": 3,
+        "label": "Appliquer nl2br() après e() et non avant"
+       },
+       {
+        "id": "1ee206f7-4c75-56f1-80b5-454da53734ab",
+        "position": 4,
+        "label": "Le jeton CSRF"
+       }
+      ],
+      "correct": [
+       "4b924a35-6c13-5555-9ec9-e47556387d90",
+       "9e3e5aa9-7bf9-5f1d-9ab5-4d848a6d6d0f"
+      ],
+      "explanation": "Le XSS se combat à l'affichage : échapper chaque valeur, puis seulement ajouter les <br />. Les requêtes préparées protègent du SQL, le jeton du CSRF."
+     }
+    ]
+   }
+  }
+ ]
+}

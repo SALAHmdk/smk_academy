@@ -1,0 +1,13 @@
+# Go pour débutants — rapport de rédaction
+- Modules / leçons / questions : 5 / 15 / 50 (durées cumulées : 600 min ; leçons de 5 700 à 12 300 caractères)
+- Code exécuté : 117 blocs vérifiés (`go run`, Go 1.24.7), 4 avertissements, 0 échec. `validate_course.py` : OK.
+  - Avertissement `paquets-tests` : exemple de projet multi-paquets (`import "exemple.fr/boutique/calcul"`) non autonome. Vérifié à la main dans un vrai module (`go run .` et `go test ./...`, sorties identiques au texte).
+  - Avertissement `serveur-http` : serveur réel (`http.ListenAndServe`) qui ne se termine jamais, donc délai dépassé ; c'est attendu. Les exemples de la leçon utilisant `httptest` sont, eux, exécutés et comparés.
+  - Deux avertissements `mini-projet-api` : le serveur complet (port 8080 occupé par le serveur du bloc précédent laissé actif par le contrôleur) et le fichier de test (dépend de `main.go`). Vérifiés à la main dans un module : `go vet`, `gofmt`, `go test -race` OK ; le serveur a été lancé et les 6 requêtes `curl` de la leçon reproduisent les sorties annoncées (y compris `Content-Length: 58`).
+- Non exécutable ici : rien de non exécutable ; blocs `bash` (go mod init, curl) donnés à titre indicatif ; les exemples sans sortie (condition de compétition `compteur++`, `go run -race`) montrent un comportement non déterministe, volontairement non affichés.
+- Points d'attention pour la relecture :
+  - Les sorties dépendant de l'ordre (maps, goroutines) sont déterministes : clés triées, écriture à des indices distincts, résultats triés.
+  - Exemples de durée (`time`) : on affiche des comparaisons (`< 200 ms`), jamais une durée exacte.
+  - Le bloc `go.mod` annonce `go 1.24.7` (version locale) ; la leçon précise que la valeur dépend de la machine. Les motifs de routage `"GET /taches/{id}"` exigent Go 1.22+, `slices.Sorted(maps.Keys())` Go 1.23+ (mentionnés).
+  - La sortie `go test` de la leçon « paquets-tests » et `Date:` du `curl -i` sont donnés avec durée/date variables (signalé dans le texte).
+  - Le tri d'`inventaire` (exercice maps) place `écrous` après `vis` (ordre des octets UTF-8) : expliqué dans la correction.

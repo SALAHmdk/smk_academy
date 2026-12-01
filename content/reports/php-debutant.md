@@ -1,0 +1,15 @@
+# PHP pour débutants — rapport de rédaction
+- Modules / leçons / questions : 5 / 15 / 50 (durées cumulées : 660 min, conforme au catalogue)
+- Code exécuté : 119 blocs vérifiés (PHP 8.3.6 CLI), 6 avertissements, 0 échec. `validate_course.py` : OK.
+- Avertissements (tous des fragments non autonomes, acceptables) :
+  - `chaines-dates-fichiers` : exemple `index.php` qui fait `require_once fonctions.php` (fichier voisin absent du bloc).
+  - `validation-xss` : page `inscription.php` qui inclut `fonctions.php` et lit `$_POST`.
+  - `sessions-mots-de-passe-csrf` (3) : page de connexion (`require_once`), formulaire HTML appelant `e()`/`jetonCsrf()`, extrait `verifierCsrf()` défini dans le bloc précédent.
+  - `exceptions-enums` : `public/index.php` avec `require vendor/autoload.php` (Composer absent).
+- Non exécutable ici (relu à la main) : formulaires servis par un serveur web (`bonjour.php`), sessions et cookies (`session_start`, `setcookie`, déconnexion), connexion PDO MySQL, SQL MySQL (CREATE TABLE/USER/GRANT du livre d'or), page complète `livre-or.php`. Les exemples PDO exécutés utilisent SQLite en mémoire (même API PDO) ; les sorties sont réelles.
+- Points d'attention pour la relecture :
+  - Sorties d'erreur fatale (M1_L1) : le chemin du fichier est remplacé par `/chemin/script.php` et la sortie est tronquée à l'essentiel ; elle n'est pas comparée par le script (erreur volontaire).
+  - `livre-or.php` : `secure => true` sur le cookie de session peut bloquer la session en HTTP local (commentaire dans le code) ; MySQL non testé, notamment `LIMIT :limite` avec `EMULATE_PREPARES => false` et `bindValue(PARAM_INT)`.
+  - Les types renvoyés par PDO (entier/flottant ou chaîne) dépendent du pilote ; la leçon le signale.
+  - `password_hash` : sortie `bcrypt` valable pour PHP 8.3 (`PASSWORD_DEFAULT` peut évoluer dans de futures versions).
+  - Aucune note sur les versions de PHP au-delà de 8.3 ; `readonly` et `enum` annoncés comme PHP 8.1.

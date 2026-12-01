@@ -1,0 +1,1914 @@
+{
+ "course": {
+  "slug": "angular",
+  "title": "Angular",
+  "subtitle": "Le framework complet pour les applications web.",
+  "description": "Angular est un framework complet, écrit en TypeScript, pour construire des applications web riches : composants, routage, formulaires et communication avec une API sont fournis d'origine. Cette formation suit l'approche moderne du framework : composants autonomes, signaux, nouvelle syntaxe de contrôle (@if, @for), injection de dépendances, formulaires réactifs et HttpClient. Chaque leçon propose des exemples commentés et des exercices corrigés, chaque module un quiz noté sur 20, et la formation se termine par une application complète de gestion de tâches.",
+  "level": "intermediaire",
+  "duration_minutes": 780,
+  "objectives": [
+   "Créer composants et services",
+   "Utiliser le routage et les formulaires",
+   "Communiquer avec une API"
+  ],
+  "prerequisites": [
+   "TypeScript"
+  ],
+  "is_premium": false,
+  "position": 23,
+  "status": "published",
+  "id": "02534b2c-19ab-5a51-a9ab-cf21df0c21d7",
+  "category_slug": "developpement-web",
+  "topic": "Angular",
+  "cover_label": "Ng"
+ },
+ "modules": [
+  {
+   "id": "55c79745-5744-5913-a0a8-b4c30a0cb716",
+   "position": 1,
+   "title": "Premiers pas avec Angular",
+   "description": "Découvrir le framework et la CLI, créer des composants et relier la classe au template.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "37c5463c-aea9-5afe-bbd0-875341a6bb52",
+     "slug": "decouvrir-angular",
+     "title": "Découvrir Angular",
+     "summary": "Le framework, les rappels TypeScript, la CLI et la structure d'un projet.",
+     "content_md": "## Qu'est-ce qu'Angular ?\n\n**Angular** est un *framework* (cadre de travail) open source, maintenu par Google, pour construire des **applications web monopages** (*single-page applications*, SPA) : le navigateur charge l'application une fois, puis seules les données et les portions d'écran nécessaires changent, sans rechargement complet de la page.\n\nOn dit d'Angular que c'est un framework **complet** (on parle aussi de framework « batteries incluses ») : là où d'autres solutions vous laissent choisir une bibliothèque pour chaque besoin, Angular fournit d'origine un ensemble cohérent d'outils.\n\n| Besoin | Ce qu'Angular fournit |\n|---|---|\n| Découper l'interface | les **composants** |\n| Partager de la logique | les **services** et l'**injection de dépendances** |\n| Naviguer entre les écrans | le **routeur** (`@angular/router`) |\n| Saisir des données | les **formulaires** (`@angular/forms`) |\n| Appeler une API | **HttpClient** (`@angular/common/http`) |\n| Créer, lancer, compiler le projet | l'outil en ligne de commande **Angular CLI** |\n\n> Ne confondez pas **Angular** et **AngularJS**. AngularJS est l'ancien framework, aujourd'hui abandonné ; Angular en est une réécriture complète, avec une architecture différente. Les tutoriels qui parlent de `$scope` ou de `ng-controller` concernent AngularJS.\n\n## Une approche moderne\n\nAngular publie régulièrement de nouvelles versions majeures, et sa manière d'écrire le code a beaucoup évolué ces dernières années. Cette formation suit l'approche **moderne**, recommandée aujourd'hui :\n\n- des **composants autonomes** (*standalone*), sans les anciens `NgModule` ;\n- les **signaux** pour gérer l'état et la mise à jour de l'affichage ;\n- la **syntaxe de contrôle** `@if`, `@for`, `@switch` dans les templates ;\n- la fonction `inject()` pour l'injection de dépendances.\n\nLes détails (noms de fichiers générés, options par défaut, API encore expérimentales) changent d'une version à l'autre : en cas de doute, la documentation officielle (angular.dev) fait référence. Vous rencontrerez aussi du code plus ancien ; nous signalerons à chaque fois l'équivalent historique pour que vous sachiez le lire.\n\n## Les rappels TypeScript indispensables\n\nAngular s'écrit en **TypeScript**, JavaScript enrichi de types vérifiés à la compilation. Voici les notions que nous utiliserons en permanence : interfaces, types union, classes et génériques.\n\n```ts\ninterface Tache {\n  id: number;\n  titre: string;\n  terminee: boolean;\n  priorite: \"basse\" | \"normale\" | \"haute\";\n}\n\nclass Registre<T> {\n  private elements: T[] = [];\n\n  ajouter(element: T): void {\n    this.elements.push(element);\n  }\n\n  get taille(): number {\n    return this.elements.length;\n  }\n}\n\nconst registre = new Registre<Tache>();\nregistre.ajouter({ id: 1, titre: \"Lire la documentation\", terminee: false, priorite: \"haute\" });\nregistre.ajouter({ id: 2, titre: \"Installer Node.js\", terminee: true, priorite: \"normale\" });\nconsole.log(`Tâches enregistrées : ${registre.taille}`);\n```\n\n```text\nTâches enregistrées : 2\n```\n\n- `interface` décrit la **forme** d'un objet ; le compilateur refuse un objet incomplet ;\n- `\"basse\" | \"normale\" | \"haute\"` est un **type union** : seules ces trois chaînes sont acceptées ;\n- `Registre<T>` est une classe **générique** : `T` sera remplacé par un type réel (`Tache` ici) ;\n- `private` interdit l'accès à `elements` depuis l'extérieur de la classe.\n\nAngular ajoute une notion moins courante en TypeScript : les **décorateurs**, ces annotations commençant par `@` (comme `@Component`) placées au-dessus d'une classe. Un décorateur attache des **métadonnées** à la classe ; Angular les lit pour savoir comment l'utiliser. Vous n'aurez pas à en écrire vous-même.\n\n## Installer Angular CLI\n\nIl vous faut **Node.js** (une version LTS, c'est-à-dire à support long, récente) et son gestionnaire de paquets **npm**. On installe ensuite l'outil en ligne de commande :\n\n```bash\nnpm install -g @angular/cli\nng version\n```\n\nLa commande `ng` est désormais disponible. Créez un projet et lancez-le :\n\n```bash\nng new gestion-taches\ncd gestion-taches\nng serve\n```\n\n`ng new` pose quelques questions (format des feuilles de style, rendu côté serveur…) : les réponses par défaut conviennent pour cette formation. `ng serve` compile l'application et démarre un **serveur de développement**, par défaut sur `http://localhost:4200`. À chaque enregistrement d'un fichier, la page se met à jour automatiquement.\n\n## La structure d'un projet\n\n| Fichier ou dossier | Rôle |\n|---|---|\n| `src/index.html` | la seule page HTML ; elle contient la balise du composant racine (`<app-root>`) |\n| `src/main.ts` | le point d'entrée : il démarre l'application |\n| `src/styles.css` | les styles globaux |\n| `src/app/` | votre code : composant racine, configuration, routes |\n| `src/app/app.config.ts` | la configuration de l'application (routeur, HttpClient…) |\n| `src/app/app.routes.ts` | la liste des routes |\n| `angular.json` | la configuration de la CLI (compilation, serveur, tests) |\n| `package.json` | les dépendances npm et les scripts |\n\nSelon la version de la CLI, le composant racine s'appelle `app.ts` (classe `App`) ou `app.component.ts` (classe `AppComponent`) : le principe est identique. Nous utiliserons la première convention, plus récente.\n\n## Le démarrage de l'application\n\nLe fichier `main.ts` est très court :\n\n```angular-ts\nimport { bootstrapApplication } from '@angular/platform-browser';\nimport { appConfig } from './app/app.config';\nimport { App } from './app/app';\n\nbootstrapApplication(App, appConfig).catch((err) => console.error(err));\n```\n\n`bootstrapApplication` crée le composant racine `App` et l'affiche à la place de la balise `<app-root>` de `index.html`. Le second argument, `appConfig`, liste les **fournisseurs** (*providers*) dont l'application a besoin :\n\n```angular-ts\nimport { ApplicationConfig } from '@angular/core';\nimport { provideRouter } from '@angular/router';\nimport { routes } from './app.routes';\n\nexport const appConfig: ApplicationConfig = {\n  providers: [provideRouter(routes)],\n};\n```\n\nLe fichier généré par la CLI peut contenir d'autres fournisseurs selon la version et les options choisies : conservez-les.\n\n## Les commandes de la CLI\n\n| Commande | Effet |\n|---|---|\n| `ng serve` | serveur de développement avec rechargement automatique |\n| `ng generate component taches` (ou `ng g c taches`) | crée un composant (TypeScript, template, styles, test) |\n| `ng generate service taches` (ou `ng g s taches`) | crée un service |\n| `ng build` | compile une version optimisée pour la production, dans `dist/` |\n| `ng test` | lance les tests unitaires |\n\n> Prenez l'habitude de générer les fichiers avec `ng generate` : la CLI respecte les conventions de nommage et crée le fichier de test associé.\n\n## À retenir\n\n- Angular est un framework complet : composants, routeur, formulaires, HTTP et CLI sont fournis.\n- Angular n'est pas AngularJS, son ancêtre abandonné.\n- Le code s'écrit en TypeScript ; les décorateurs (`@Component`…) ajoutent des métadonnées aux classes.\n- `ng new`, `ng serve`, `ng generate`, `ng build` : les commandes du quotidien.\n- `main.ts` démarre l'application avec `bootstrapApplication(App, appConfig)`.\n\n## Exercices\n\n### Exercice 1 — Une interface et une fonction\n\nDéclarez une interface `Formation` (`titre` : texte, `duree` : nombre de minutes, `niveau` : `\"debutant\"` ou `\"intermediaire\"`), puis une fonction `resumer` qui renvoie `Angular (intermediaire) : 13 h`. La durée est convertie en heures entières.\n\n```solution-ts\ninterface Formation {\n  titre: string;\n  duree: number;\n  niveau: \"debutant\" | \"intermediaire\";\n}\n\nfunction resumer(f: Formation): string {\n  return `${f.titre} (${f.niveau}) : ${Math.floor(f.duree / 60)} h`;\n}\n\nconsole.log(resumer({ titre: \"Angular\", duree: 780, niveau: \"intermediaire\" }));\n```\n\n```text\nAngular (intermediaire) : 13 h\n```\n\n### Exercice 2 — Qui fait quoi ?\n\nAssociez chaque fichier à son rôle : `index.html`, `main.ts`, `app.config.ts`, `angular.json`.\n\n```solution-text\nindex.html    : la page HTML unique, qui contient la balise <app-root>.\nmain.ts       : le point d'entrée, qui démarre l'application avec bootstrapApplication.\napp.config.ts : la configuration de l'application (fournisseurs : routeur, HttpClient…).\nangular.json  : la configuration de la CLI (compilation, serveur de développement, tests).\n```\n\n### Exercice 3 — Les bonnes commandes\n\nÉcrivez les commandes pour : créer un projet `agenda`, y entrer, générer un composant `calendrier`, puis lancer le serveur de développement.\n\n```solution-bash\nng new agenda\ncd agenda\nng generate component calendrier\nng serve\n```",
+     "duration_minutes": 40,
+     "position": 1
+    },
+    {
+     "id": "79f46add-106d-54c9-880b-ba1aa4cb991c",
+     "slug": "premier-composant",
+     "title": "Votre premier composant",
+     "summary": "@Component, sélecteur, template, styles, imports et cycle de vie.",
+     "content_md": "## Qu'est-ce qu'un composant ?\n\nUne application Angular est un **arbre de composants**. Chaque composant gère une portion de l'écran : un en-tête, une liste, une carte, un bouton… Il réunit trois éléments :\n\n1. une **classe TypeScript**, qui contient les données et les actions ;\n2. un **template** (gabarit HTML), qui décrit l'affichage ;\n3. des **styles** CSS, qui ne s'appliquent qu'à ce composant.\n\nLe décorateur `@Component` relie ces trois éléments.\n\n## Un premier composant\n\n```angular-ts\nimport { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-carte-tache',\n  template: `\n    <article class=\"carte\">\n      <h2>{{ titre }}</h2>\n      <p>Priorité : {{ priorite }}</p>\n    </article>\n  `,\n  styles: [`\n    .carte { border: 1px solid #ccc; border-radius: 8px; padding: 1rem; }\n  `],\n})\nexport class CarteTache {\n  titre = 'Préparer la réunion';\n  priorite = 'haute';\n}\n```\n\nDétaillons les métadonnées :\n\n| Propriété | Rôle |\n|---|---|\n| `selector` | le nom de la balise qui affichera le composant : `<app-carte-tache>` |\n| `template` | le HTML du composant (ou `templateUrl` pour un fichier séparé) |\n| `styles` | le CSS du composant (ou `styleUrl` pour un fichier séparé) |\n| `imports` | les autres composants, directives et pipes utilisés dans le template |\n\nLa syntaxe `{{ titre }}` est une **interpolation** : Angular remplace l'expression par la valeur de la propriété `titre` de la classe. Le préfixe `app-` du sélecteur est une convention qui évite les collisions avec les balises HTML standard.\n\n## Fichiers séparés\n\nPour un composant de plus de quelques lignes, on sépare le template et les styles. C'est ce que produit `ng generate component carte-tache` :\n\n```text\ncarte-tache/\n├── carte-tache.ts        la classe et le décorateur\n├── carte-tache.html      le template\n├── carte-tache.css       les styles\n└── carte-tache.spec.ts   le test unitaire\n```\n\n```angular-ts\n@Component({\n  selector: 'app-carte-tache',\n  templateUrl: './carte-tache.html',\n  styleUrl: './carte-tache.css',\n})\nexport class CarteTache {\n  titre = 'Préparer la réunion';\n  priorite = 'haute';\n}\n```\n\nSelon la version de la CLI, les fichiers peuvent porter le suffixe `.component` (`carte-tache.component.ts`) et la classe le suffixe `Component` (`CarteTacheComponent`). Dans d'anciens projets, vous verrez aussi `styleUrls` (au pluriel, avec un tableau).\n\n## Utiliser un composant dans un autre\n\nPour afficher `CarteTache` dans le composant racine, il faut **l'importer** dans le tableau `imports`, puis utiliser sa balise :\n\n```angular-ts\nimport { Component } from '@angular/core';\nimport { CarteTache } from './carte-tache/carte-tache';\n\n@Component({\n  selector: 'app-root',\n  imports: [CarteTache],\n  template: `\n    <h1>Mes tâches</h1>\n    <app-carte-tache></app-carte-tache>\n    <app-carte-tache></app-carte-tache>\n  `,\n})\nexport class App {}\n```\n\nChaque balise crée une **instance** distincte du composant. Si vous oubliez l'import, la compilation échoue avec un message du type `'app-carte-tache' is not a known element` : c'est l'erreur la plus fréquente chez les débutants.\n\n## Les composants autonomes\n\nUn composant qui déclare lui-même ses dépendances dans `imports` est dit **autonome** (*standalone*). Dans les versions récentes d'Angular, c'est le comportement par défaut. Dans un code plus ancien, vous rencontrerez :\n\n- l'option `standalone: true` écrite explicitement dans `@Component` ;\n- ou des **NgModule** (classes décorées par `@NgModule`) qui déclaraient des groupes de composants.\n\nLes NgModule fonctionnent toujours, mais les composants autonomes sont plus simples : chaque composant indique clairement ce dont il a besoin.\n\n## Ajouter une action\n\nUne méthode de la classe peut être appelée depuis le template, par exemple au clic sur un bouton grâce à la syntaxe `(click)` (détaillée dans la leçon suivante) :\n\n```angular-ts\n@Component({\n  selector: 'app-carte-tache',\n  template: `\n    <h2>{{ titre }}</h2>\n    <p>{{ terminee ? 'Terminée' : 'À faire' }}</p>\n    <button type=\"button\" (click)=\"basculer()\">Changer l'état</button>\n  `,\n})\nexport class CarteTache {\n  titre = 'Préparer la réunion';\n  terminee = false;\n\n  basculer(): void {\n    this.terminee = !this.terminee;\n  }\n}\n```\n\nAu clic, la méthode modifie la propriété et Angular met l'affichage à jour. Dans le module 2, nous remplacerons ces propriétés simples par des **signaux**, qui indiquent précisément à Angular ce qui a changé.\n\n## L'encapsulation des styles\n\nPar défaut, les styles d'un composant ne s'appliquent **qu'à son propre template** : une règle `h2 { color: navy; }` dans `CarteTache` ne modifie pas les autres `h2` de la page. Angular obtient ce résultat en ajoutant automatiquement des attributs uniques aux éléments. Les styles communs à toute l'application vont dans `src/styles.css`.\n\n## Le cycle de vie\n\nAngular crée, met à jour puis détruit les composants. Il appelle au passage des méthodes particulières, dites **hooks de cycle de vie** :\n\n| Méthode | Moment |\n|---|---|\n| `constructor` | création de la classe (évitez d'y placer une logique lourde) |\n| `ngOnInit` | une fois, après l'initialisation des entrées du composant |\n| `ngOnDestroy` | juste avant la destruction (nettoyage : minuteries, abonnements) |\n\n```angular-ts\nimport { Component, OnDestroy, OnInit } from '@angular/core';\n\n@Component({ selector: 'app-horloge', template: `<p>{{ heure }}</p>` })\nexport class Horloge implements OnInit, OnDestroy {\n  heure = new Date().toLocaleTimeString('fr-FR');\n  private minuterie?: ReturnType<typeof setInterval>;\n\n  ngOnInit(): void {\n    this.minuterie = setInterval(() => {\n      this.heure = new Date().toLocaleTimeString('fr-FR');\n    }, 1000);\n  }\n\n  ngOnDestroy(): void {\n    clearInterval(this.minuterie);\n  }\n}\n```\n\n> Sans `clearInterval` dans `ngOnDestroy`, la minuterie continuerait à tourner après la disparition du composant : c'est une **fuite de mémoire** classique.\n\n## À retenir\n\n- Un composant = une classe + `@Component` (sélecteur, template, styles, imports).\n- `{{ expression }}` affiche une valeur de la classe dans le template.\n- Pour utiliser un composant, ajoutez sa classe dans `imports` puis sa balise dans le template.\n- Les composants autonomes sont la norme ; `standalone: true` et `@NgModule` appartiennent au code plus ancien.\n- Les styles d'un composant sont isolés ; `ngOnInit` et `ngOnDestroy` encadrent sa vie.\n\n## Exercices\n\n### Exercice 1 — Un composant profil\n\nCréez un composant `Profil` (sélecteur `app-profil`) qui affiche le prénom `Amina` dans un titre et la ville `Lyon` dans un paragraphe, avec deux propriétés de classe.\n\n```solution-angular-ts\nimport { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-profil',\n  template: `\n    <h2>{{ prenom }}</h2>\n    <p>Ville : {{ ville }}</p>\n  `,\n})\nexport class Profil {\n  prenom = 'Amina';\n  ville = 'Lyon';\n}\n```\n\n### Exercice 2 — Trouvez l'erreur\n\nLe composant racine affiche `<app-profil></app-profil>` mais la compilation signale `'app-profil' is not a known element`. Que manque-t-il ?\n\n```solution-text\nLe composant Profil n'est pas déclaré dans le tableau imports du composant racine.\nIl faut l'importer en TypeScript (import { Profil } from './profil/profil';)\npuis l'ajouter dans @Component : imports: [Profil].\n```\n\n### Exercice 3 — Un compteur de clics\n\nÉcrivez un composant `Compteur` qui affiche `Clics : 0` et un bouton `+1` qui augmente le nombre.\n\n```solution-angular-ts\nimport { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-compteur',\n  template: `\n    <p>Clics : {{ clics }}</p>\n    <button type=\"button\" (click)=\"incrementer()\">+1</button>\n  `,\n})\nexport class Compteur {\n  clics = 0;\n\n  incrementer(): void {\n    this.clics++;\n  }\n}\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "9e827e4e-3299-5023-b94f-63f8fdb95a04",
+     "slug": "templates-et-liaisons",
+     "title": "Templates et liaisons de données",
+     "summary": "Interpolation, liaisons de propriété et d'événement, classes, styles et pipes.",
+     "content_md": "## Relier la classe et le template\n\nLe template n'est pas du HTML figé : il est relié à la classe par des **liaisons de données** (*data binding*). Il en existe quatre formes principales.\n\n| Syntaxe | Sens | Exemple |\n|---|---|---|\n| `{{ expr }}` | classe → texte affiché | `{{ titre }}` |\n| `[propriete]=\"expr\"` | classe → propriété d'un élément | `[disabled]=\"enCours\"` |\n| `(evenement)=\"instruction\"` | élément → classe | `(click)=\"valider()\"` |\n| `[(ngModel)]=\"propriete\"` | dans les deux sens | `[(ngModel)]=\"recherche\"` |\n\n## L'interpolation\n\nEntre `{{ }}`, on écrit une **expression** : une propriété, un calcul, un appel de méthode, un ternaire.\n\n```html\n<h2>{{ titre }}</h2>\n<p>{{ terminees }} tâche(s) terminée(s) sur {{ total }}</p>\n<p>Progression : {{ total > 0 ? (terminees / total) * 100 : 0 }} %</p>\n<p>{{ titre.toUpperCase() }}</p>\n```\n\nLes expressions de template restent volontairement simples : pas d'affectation avec `=`, pas de `new`, pas de boucle. Dès qu'un calcul devient long, placez-le dans la classe.\n\n> L'interpolation **échappe** le HTML : si `titre` vaut `<b>Urgent</b>`, la page affiche les balises comme du texte au lieu de les interpréter. C'est une protection contre l'injection de code (attaques XSS).\n\n## La liaison de propriété\n\nLes crochets relient une **propriété DOM** d'un élément à une expression :\n\n```html\n<img [src]=\"photoUrl\" [alt]=\"description\">\n<button type=\"button\" [disabled]=\"enregistrementEnCours\">Enregistrer</button>\n<input [value]=\"titre\">\n```\n\nSans crochets, `disabled=\"enregistrementEnCours\"` passerait la **chaîne** `\"enregistrementEnCours\"`, et non la valeur de la propriété. Pour un attribut HTML qui n'a pas de propriété DOM correspondante (comme les attributs `aria-*`), on utilise le préfixe `attr.` :\n\n```html\n<button type=\"button\" [attr.aria-label]=\"'Supprimer ' + titre\">×</button>\n```\n\n## Classes et styles\n\nDeux formes très utilisées permettent d'ajouter une classe CSS ou un style selon une condition :\n\n```html\n<li [class.terminee]=\"estTerminee\" [class.urgente]=\"priorite === 'haute'\">\n  {{ titre }}\n</li>\n<div class=\"barre\" [style.width.%]=\"progression\"></div>\n```\n\n- `[class.terminee]=\"condition\"` ajoute la classe `terminee` si la condition est vraie, la retire sinon ;\n- `[style.width.%]=\"progression\"` fixe la largeur en pourcentage (l'unité est indiquée après le nom du style).\n\n## La liaison d'événement\n\nLes parenthèses écoutent un **événement** du DOM et exécutent une instruction :\n\n```html\n<button type=\"button\" (click)=\"supprimer()\">Supprimer</button>\n<input (keyup.enter)=\"ajouter()\">\n<input (input)=\"mettreAJour($event)\">\n```\n\n- `(click)` réagit au clic ;\n- `(keyup.enter)` ne réagit qu'à la touche Entrée : Angular propose ce raccourci pour les touches du clavier ;\n- `$event` est l'objet événement transmis par le navigateur.\n\nPour lire la valeur d'un champ, une **variable de référence de template** est souvent plus simple : `#champ` donne accès à l'élément dans tout le template.\n\n```html\n<input #champ placeholder=\"Nouvelle tâche\" (keyup.enter)=\"ajouter(champ.value); champ.value = ''\">\n<button type=\"button\" (click)=\"ajouter(champ.value)\">Ajouter</button>\n```\n\nDans une liaison d'événement, l'affectation `champ.value = ''` est autorisée : elle vide le champ après l'ajout.\n\n## Les pipes : formater l'affichage\n\nUn **pipe** transforme une valeur au moment de l'afficher, avec la barre verticale `|`. Les paramètres suivent un deux-points.\n\n```html\n<p>{{ titre | uppercase }}</p>\n<p>Échéance : {{ echeance | date: 'dd/MM/yyyy' }}</p>\n<p>Budget : {{ budget | currency: 'EUR' }}</p>\n<p>Avancement : {{ ratio | percent }}</p>\n```\n\n| Pipe | Exemple de résultat |\n|---|---|\n| `uppercase`, `lowercase`, `titlecase` | changement de casse |\n| `date` | une date mise en forme |\n| `currency` | un montant avec sa devise |\n| `percent` | `0.25` devient `25%` |\n| `json` | l'objet affiché en JSON (pratique pour déboguer) |\n\nAvec les composants autonomes, chaque pipe utilisé doit figurer dans `imports` :\n\n```angular-ts\nimport { Component } from '@angular/core';\nimport { CurrencyPipe, DatePipe, UpperCasePipe } from '@angular/common';\n\n@Component({\n  selector: 'app-resume',\n  imports: [CurrencyPipe, DatePipe, UpperCasePipe],\n  template: `\n    <h2>{{ titre | uppercase }}</h2>\n    <p>{{ echeance | date: 'dd/MM/yyyy' }} · {{ budget | currency: 'EUR' }}</p>\n  `,\n})\nexport class Resume {\n  titre = 'Refonte du site';\n  echeance = new Date(2026, 0, 15);\n  budget = 1500;\n}\n```\n\nPar défaut, les formats suivent les conventions anglo-américaines (`€1,500.00`). Pour les conventions françaises (`1 500,00 €`), enregistrez les données de la langue et déclarez la locale dans `app.config.ts` :\n\n```angular-ts\nimport { ApplicationConfig, LOCALE_ID } from '@angular/core';\nimport { registerLocaleData } from '@angular/common';\nimport localeFr from '@angular/common/locales/fr';\n\nregisterLocaleData(localeFr);\n\nexport const appConfig: ApplicationConfig = {\n  providers: [{ provide: LOCALE_ID, useValue: 'fr-FR' }],\n};\n```\n\n## La liaison bidirectionnelle\n\n`[(ngModel)]` combine une liaison de propriété et une liaison d'événement : le champ affiche la propriété, et toute saisie la met à jour. Cette syntaxe, surnommée « banane dans une boîte » à cause de la forme `[( )]`, nécessite d'importer `FormsModule` depuis `@angular/forms`. Nous lui préférerons les **formulaires réactifs** (module 4) pour les vrais formulaires, mais elle reste pratique pour un simple champ de recherche.\n\n## Mettre la logique dans la classe\n\nUn template lisible appelle des méthodes ou des propriétés bien nommées plutôt que de longues expressions. Mieux : une logique « pure » (sans dépendance à Angular) peut être écrite dans une fonction séparée et testée seule.\n\n```ts\nfunction progression(terminees: number, total: number): number {\n  if (total === 0) return 0;\n  return Math.round((terminees / total) * 100);\n}\n\nconsole.log(progression(3, 8));\nconsole.log(progression(0, 0));\nconsole.log(progression(5, 5));\n```\n\n```text\n38\n0\n100\n```\n\nLe template se contente alors de `[style.width.%]=\"progression(terminees, total)\"` (après avoir rendu la fonction accessible depuis la classe).\n\n## À retenir\n\n- `{{ }}` affiche, `[ ]` lie une propriété, `( )` écoute un événement, `[( )]` fait les deux.\n- `[class.nom]` et `[style.prop]` appliquent classes et styles selon une condition.\n- `#ref` donne accès à un élément du template ; `(keyup.enter)` réagit à la touche Entrée.\n- Les pipes (`date`, `currency`, `uppercase`…) formatent l'affichage et s'importent dans `imports`.\n- L'interpolation échappe le HTML ; la logique complexe va dans la classe.\n\n## Exercices\n\n### Exercice 1 — Bouton conditionnel\n\nÉcrivez le template d'un bouton « Envoyer », désactivé quand la propriété `message` est vide, qui appelle `envoyer()` au clic.\n\n```solution-html\n<button type=\"button\" [disabled]=\"message === ''\" (click)=\"envoyer()\">Envoyer</button>\n```\n\n### Exercice 2 — Classe conditionnelle\n\nUne tâche affiche son titre dans un `<span>`. Ajoutez la classe `en-retard` lorsque la propriété `joursRestants` est négative, et affichez le titre en majuscules avec un pipe.\n\n```solution-html\n<span [class.en-retard]=\"joursRestants < 0\">{{ titre | uppercase }}</span>\n```\n\n### Exercice 3 — Une fonction de libellé\n\nÉcrivez une fonction `libelleRestant(n: number)` qui renvoie `Aucune tâche restante`, `1 tâche restante` ou `n tâches restantes`. Testez-la avec 0, 1 et 4.\n\n```solution-ts\nfunction libelleRestant(n: number): string {\n  if (n === 0) return \"Aucune tâche restante\";\n  if (n === 1) return \"1 tâche restante\";\n  return `${n} tâches restantes`;\n}\n\nconsole.log(libelleRestant(0));\nconsole.log(libelleRestant(1));\nconsole.log(libelleRestant(4));\n```\n\n```text\nAucune tâche restante\n1 tâche restante\n4 tâches restantes\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "f44ba476-7efa-5c5b-bc4f-efaa2c34286a",
+    "title": "Quiz — Premiers pas avec Angular",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "5cb90de4-97fa-5c97-a621-8895f01f10b0",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Qu'est-ce qui distingue Angular d'une simple bibliothèque d'affichage ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c5af301e-4f6c-54a9-ba13-7d5beb8fc09d",
+        "position": 1,
+        "label": "Il ne fonctionne qu'avec Google Chrome"
+       },
+       {
+        "id": "61f3c4f0-a991-53ac-84c8-ee82667b16d1",
+        "position": 2,
+        "label": "Il fournit d'origine routeur, formulaires, client HTTP et outil en ligne de commande"
+       },
+       {
+        "id": "184f696f-27a8-5961-a8cd-2b175b79f1a2",
+        "position": 3,
+        "label": "Il remplace HTML et CSS"
+       },
+       {
+        "id": "353831ae-57d6-53d5-926c-77410649bc13",
+        "position": 4,
+        "label": "Il s'exécute uniquement côté serveur"
+       }
+      ],
+      "correct": [
+       "61f3c4f0-a991-53ac-84c8-ee82667b16d1"
+      ],
+      "explanation": "Angular est un framework complet : composants, routeur, formulaires, HttpClient et Angular CLI forment un ensemble cohérent fourni d'origine."
+     },
+     {
+      "id": "8bbd8d8f-7e3c-5404-9364-bb5f6b625c6d",
+      "position": 2,
+      "kind": "true_false",
+      "prompt": "Angular et AngularJS désignent le même framework, dans deux versions compatibles.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "52fb201e-b13a-517d-99f1-edc521de2538",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "6c7d1c28-d295-519d-aa24-5c73bdd98f25",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "6c7d1c28-d295-519d-aa24-5c73bdd98f25"
+      ],
+      "explanation": "AngularJS est l'ancien framework, abandonné ; Angular en est une réécriture complète avec une architecture différente, non compatible."
+     },
+     {
+      "id": "754e896b-6404-5ccb-ab3d-ba13f9dca8fd",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quelle commande démarre le serveur de développement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f8be3c0b-ac99-5878-bdc2-11461c4ce0c0",
+        "position": 1,
+        "label": "ng build"
+       },
+       {
+        "id": "1a56e747-e486-50c0-98ce-be451126a028",
+        "position": 2,
+        "label": "ng new"
+       },
+       {
+        "id": "ab09064c-336a-5028-8df4-f7817fec8310",
+        "position": 3,
+        "label": "ng serve"
+       },
+       {
+        "id": "2247ce2a-18dd-5f4b-a109-5d6f8f908ebe",
+        "position": 4,
+        "label": "npm install -g @angular/cli"
+       }
+      ],
+      "correct": [
+       "ab09064c-336a-5028-8df4-f7817fec8310"
+      ],
+      "explanation": "ng serve compile l'application et la sert localement (par défaut sur le port 4200), avec rechargement automatique."
+     },
+     {
+      "id": "4a6a5448-6646-5ffd-804e-2ebd2b4bd444",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quel est le rôle de bootstrapApplication dans main.ts ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "278d68fd-877f-5221-a43b-bf324de8a119",
+        "position": 1,
+        "label": "Installer les dépendances npm"
+       },
+       {
+        "id": "acf76f9f-e785-59ed-ab47-30e93b35956f",
+        "position": 2,
+        "label": "Créer le composant racine et démarrer l'application avec sa configuration"
+       },
+       {
+        "id": "772d8f77-a579-5277-8c43-b4a4b9e50d57",
+        "position": 3,
+        "label": "Compiler le projet pour la production"
+       },
+       {
+        "id": "9a5b49de-7d39-5ea2-92c1-4caea3d9738e",
+        "position": 4,
+        "label": "Déclarer les routes"
+       }
+      ],
+      "correct": [
+       "acf76f9f-e785-59ed-ab47-30e93b35956f"
+      ],
+      "explanation": "bootstrapApplication(App, appConfig) crée le composant racine, l'affiche à la place de <app-root> et applique les fournisseurs de appConfig."
+     },
+     {
+      "id": "edc308b2-3838-54af-9d28-504ae4d9714e",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Dans @Component, à quoi sert la propriété selector ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d383127c-d4ed-567f-a064-a7ecc79f4fb8",
+        "position": 1,
+        "label": "À choisir le fichier CSS"
+       },
+       {
+        "id": "80df7e3a-b654-5db4-b870-a8c0af043433",
+        "position": 2,
+        "label": "À indiquer la balise HTML qui affichera le composant"
+       },
+       {
+        "id": "796c8e7f-3db2-5fb7-864c-cdbe5f57210d",
+        "position": 3,
+        "label": "À sélectionner les éléments du DOM à modifier"
+       },
+       {
+        "id": "14854069-527a-5a92-a179-338c46b02adf",
+        "position": 4,
+        "label": "À nommer la classe"
+       }
+      ],
+      "correct": [
+       "80df7e3a-b654-5db4-b870-a8c0af043433"
+      ],
+      "explanation": "Le sélecteur (par exemple app-carte-tache) est le nom de la balise utilisée dans le template d'un autre composant."
+     },
+     {
+      "id": "6d02e403-5664-570b-b548-61b70dcda13a",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Le compilateur signale « 'app-profil' is not a known element ». Quelle est la cause la plus probable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a613a9ba-c55f-5f7c-8a7d-58bac1f313cf",
+        "position": 1,
+        "label": "Le composant Profil n'est pas dans le tableau imports du composant qui l'utilise"
+       },
+       {
+        "id": "e00cb3a3-b374-55d3-8fa4-12103c6951f3",
+        "position": 2,
+        "label": "Le serveur n'est pas lancé"
+       },
+       {
+        "id": "b626b34c-22fb-5a85-97a7-ff96f9f301b2",
+        "position": 3,
+        "label": "Le fichier CSS est vide"
+       },
+       {
+        "id": "8e81856b-be06-500e-acf4-f56d528baae2",
+        "position": 4,
+        "label": "Le sélecteur contient un tiret"
+       }
+      ],
+      "correct": [
+       "a613a9ba-c55f-5f7c-8a7d-58bac1f313cf"
+      ],
+      "explanation": "Un composant autonome doit déclarer dans imports les composants qu'il utilise ; sans cela, la balise est inconnue du compilateur."
+     },
+     {
+      "id": "8dbfb9f5-e904-59fe-92e9-c8dac3feb500",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Quelles liaisons sont correctement associées à leur sens ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "019ff7d0-8ab4-5b18-b0fc-ce75b36c59bc",
+        "position": 1,
+        "label": "{{ titre }} : de la classe vers le texte affiché"
+       },
+       {
+        "id": "051ce731-b898-5a95-8690-dcfa57ca1917",
+        "position": 2,
+        "label": "[disabled]=\"enCours\" : de la classe vers une propriété de l'élément"
+       },
+       {
+        "id": "893856dc-a993-5aa8-b12d-1c3c48d85489",
+        "position": 3,
+        "label": "(click)=\"valider()\" : de l'élément vers la classe"
+       },
+       {
+        "id": "4fd23cf8-3de2-5830-943f-5531c29d357d",
+        "position": 4,
+        "label": "[(ngModel)] : uniquement de l'élément vers la classe"
+       }
+      ],
+      "correct": [
+       "019ff7d0-8ab4-5b18-b0fc-ce75b36c59bc",
+       "051ce731-b898-5a95-8690-dcfa57ca1917",
+       "893856dc-a993-5aa8-b12d-1c3c48d85489"
+      ],
+      "explanation": "Interpolation et crochets transmettent la valeur de la classe vers le template ; les parenthèses remontent un événement. [(ngModel)] fonctionne dans les deux sens."
+     },
+     {
+      "id": "652f5c67-9c56-5bee-ae86-9815dbaa80d9",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que produit [class.terminee]=\"estTerminee\" ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b4d6ec85-a1ff-5312-8d72-c560b602e97d",
+        "position": 1,
+        "label": "Il remplace toutes les classes de l'élément par « terminee »"
+       },
+       {
+        "id": "15d10070-1894-5d7d-bdb2-a41f3bd43d73",
+        "position": 2,
+        "label": "Il ajoute la classe terminee quand estTerminee est vrai et la retire sinon"
+       },
+       {
+        "id": "336b15fd-6126-5c61-b540-8e71cd8f09d5",
+        "position": 3,
+        "label": "Il crée une propriété terminee dans la classe"
+       },
+       {
+        "id": "7918a882-78ac-51b9-bec3-e94105bf8cd9",
+        "position": 4,
+        "label": "Il affiche le texte « terminee »"
+       }
+      ],
+      "correct": [
+       "15d10070-1894-5d7d-bdb2-a41f3bd43d73"
+      ],
+      "explanation": "La liaison de classe ajoute ou retire une seule classe CSS selon la valeur de l'expression, sans toucher aux autres classes."
+     },
+     {
+      "id": "0975d211-755f-52ef-962f-c17ac3a02a15",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Dans un composant autonome, que faut-il faire pour utiliser le pipe date dans le template ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f6724340-b9d7-514a-af9b-5b0d4560af0a",
+        "position": 1,
+        "label": "Rien, tous les pipes sont toujours disponibles"
+       },
+       {
+        "id": "e980af1d-6112-5a38-8837-d63a5b95b6c6",
+        "position": 2,
+        "label": "Importer DatePipe (ou CommonModule) dans le tableau imports"
+       },
+       {
+        "id": "8a37bf63-d026-5b13-bd2f-c3881cef5e9c",
+        "position": 3,
+        "label": "Appeler registerLocaleData"
+       },
+       {
+        "id": "fda01310-ebff-58ad-98fc-22b5929558d8",
+        "position": 4,
+        "label": "Déclarer une propriété date dans la classe"
+       }
+      ],
+      "correct": [
+       "e980af1d-6112-5a38-8837-d63a5b95b6c6"
+      ],
+      "explanation": "Avec les composants autonomes, chaque pipe utilisé dans le template doit figurer dans imports. registerLocaleData sert seulement aux formats d'une langue."
+     },
+     {
+      "id": "f010ae4c-80bf-5d8f-b0e9-6f7bd7d4ba3a",
+      "position": 10,
+      "kind": "single",
+      "prompt": "À quel moment Angular appelle-t-il ngOnDestroy ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ea2458b9-1048-5b98-af53-5689d85c41f6",
+        "position": 1,
+        "label": "À la création de la classe"
+       },
+       {
+        "id": "09868341-29b9-5e53-8e5d-ccaa3db1324c",
+        "position": 2,
+        "label": "Après chaque clic"
+       },
+       {
+        "id": "5551e927-6c8b-5f99-bd09-e8c987490db3",
+        "position": 3,
+        "label": "Juste avant la destruction du composant"
+       },
+       {
+        "id": "2471eb06-c1b4-5183-b24f-c3308e9bb771",
+        "position": 4,
+        "label": "Au démarrage de l'application"
+       }
+      ],
+      "correct": [
+       "5551e927-6c8b-5f99-bd09-e8c987490db3"
+      ],
+      "explanation": "ngOnDestroy est appelé juste avant la destruction du composant : c'est l'endroit pour arrêter minuteries et abonnements et éviter les fuites de mémoire."
+     }
+    ]
+   }
+  },
+  {
+   "id": "d4e1c800-989f-5c04-a991-b3a4f91163ef",
+   "position": 2,
+   "title": "Signaux et templates dynamiques",
+   "description": "Gérer l'état avec les signaux, afficher avec @if, @for et @switch, faire communiquer les composants.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "d9a4ea4d-17f3-5d53-a662-7abb8e87b0e3",
+     "slug": "signaux",
+     "title": "Les signaux",
+     "summary": "signal, computed, effect et mises à jour immuables.",
+     "content_md": "## Pourquoi des signaux ?\n\nQuand une donnée change, Angular doit mettre à jour les parties de l'écran qui l'affichent : c'est la **détection des changements**. Historiquement, Angular vérifiait l'ensemble des composants après chaque événement (clic, réponse HTTP, minuterie), grâce à une bibliothèque appelée Zone.js. Cela fonctionne, mais Angular ne sait pas **précisément** ce qui a changé.\n\nUn **signal** est une boîte qui contient une valeur et qui **prévient** ceux qui la lisent quand elle change. Angular sait ainsi exactement quels affichages mettre à jour. Les signaux sont aujourd'hui la façon recommandée de gérer l'état d'un composant, et ils permettent au framework de fonctionner sans Zone.js.\n\n## Créer et lire un signal\n\n```angular-ts\nimport { Component, signal } from '@angular/core';\n\n@Component({\n  selector: 'app-compteur',\n  template: `\n    <p>Valeur : {{ compteur() }}</p>\n    <button type=\"button\" (click)=\"incrementer()\">+1</button>\n    <button type=\"button\" (click)=\"reinitialiser()\">Remettre à zéro</button>\n  `,\n})\nexport class Compteur {\n  compteur = signal(0);\n\n  incrementer(): void {\n    this.compteur.update((valeur) => valeur + 1);\n  }\n\n  reinitialiser(): void {\n    this.compteur.set(0);\n  }\n}\n```\n\n- `signal(0)` crée un signal de valeur initiale `0` ; son type (`WritableSignal<number>`) est déduit ;\n- on **lit** un signal en l'appelant comme une fonction : `compteur()`, dans la classe comme dans le template ;\n- `set(valeur)` remplace la valeur ;\n- `update(fn)` calcule la nouvelle valeur à partir de l'ancienne.\n\n> Oublier les parenthèses est l'erreur la plus courante : `{{ compteur }}` n'affiche pas la valeur, mais une représentation de la fonction elle-même.\n\n## Les signaux calculés : `computed`\n\nUn **signal calculé** dérive sa valeur d'autres signaux. Il se recalcule automatiquement quand l'un d'eux change, et seulement à ce moment-là : le résultat est mémorisé entre deux lectures.\n\n```angular-ts\nimport { Component, computed, signal } from '@angular/core';\n\n@Component({\n  selector: 'app-panier',\n  template: `\n    <p>{{ quantite() }} × {{ prixUnitaire() }} € = {{ total() }} €</p>\n    @if (livraisonOfferte()) {\n      <p>Livraison offerte !</p>\n    }\n    <button type=\"button\" (click)=\"quantite.update(q => q + 1)\">Ajouter</button>\n  `,\n})\nexport class Panier {\n  quantite = signal(1);\n  prixUnitaire = signal(12);\n  total = computed(() => this.quantite() * this.prixUnitaire());\n  livraisonOfferte = computed(() => this.total() >= 50);\n}\n```\n\nUn signal calculé est en **lecture seule** : il n'a ni `set` ni `update`. Pour changer `total`, on modifie `quantite` ou `prixUnitaire`. (Le bloc `@if` est présenté dans la leçon suivante.)\n\n## Les effets : `effect`\n\nUn **effet** exécute du code chaque fois que les signaux qu'il lit changent. Il sert aux **effets de bord** : écrire dans le stockage local, envoyer une mesure d'audience, journaliser.\n\n```angular-ts\nimport { Component, effect, signal } from '@angular/core';\n\n@Component({ selector: 'app-preferences', template: `…` })\nexport class Preferences {\n  theme = signal<'clair' | 'sombre'>('clair');\n\n  constructor() {\n    effect(() => {\n      localStorage.setItem('theme', this.theme());\n    });\n  }\n}\n```\n\n- un effet s'exécute au moins une fois, puis à chaque changement des signaux lus ;\n- il doit être créé dans un **contexte d'injection** : le constructeur, ou l'initialisation d'une propriété ;\n- il est arrêté automatiquement quand le composant est détruit.\n\n> N'utilisez pas `effect` pour recopier un signal dans un autre : c'est le rôle de `computed`. Un effet qui modifie des signaux rend le flux de données difficile à suivre.\n\n## Signaux et objets : toujours remplacer, jamais modifier\n\nUn signal prévient ses lecteurs quand sa **valeur change**, et il compare l'ancienne et la nouvelle valeur avec `Object.is`. Pour un tableau ou un objet, modifier le contenu sans changer la **référence** ne déclenche donc rien. Observez la différence en TypeScript :\n\n```ts\nconst taches = [\"Lire\", \"Écrire\"];\n\nconst memeTableau = taches;\nmemeTableau.push(\"Relire\");\nconsole.log(Object.is(taches, memeTableau));\n\nconst nouveauTableau = [...taches, \"Publier\"];\nconsole.log(Object.is(taches, nouveauTableau));\nconsole.log(nouveauTableau);\n```\n\n```text\ntrue\nfalse\n[ 'Lire', 'Écrire', 'Relire', 'Publier' ]\n```\n\n`push` modifie le tableau existant : c'est toujours « le même » pour `Object.is`. La syntaxe de décomposition `[...taches, x]` crée un **nouveau** tableau. Avec un signal, on écrit donc :\n\n```angular-ts\ntaches = signal<string[]>([]);\n\najouter(titre: string): void {\n  this.taches.update((liste) => [...liste, titre]);          // nouveau tableau\n}\n\nretirer(index: number): void {\n  this.taches.update((liste) => liste.filter((_, i) => i !== index));\n}\n```\n\n`filter` et `map` renvoient eux aussi un nouveau tableau : ce sont des alliés naturels des signaux.\n\n## Exposer un signal en lecture seule\n\nPour empêcher qu'un autre composant modifie un signal directement, on expose une version en lecture seule avec `asReadonly()` :\n\n```angular-ts\nprivate readonly _total = signal(0);\nreadonly total = this._total.asReadonly();   // lisible partout, modifiable seulement ici\n```\n\nNous utiliserons ce schéma dans les services (module 3).\n\n## Et ensuite ?\n\nLes versions récentes d'Angular enrichissent régulièrement la famille des signaux (par exemple `linkedSignal` ou `resource`, dont certaines API sont encore marquées expérimentales). Les trois briques de cette leçon — `signal`, `computed`, `effect` — en restent le socle.\n\n## À retenir\n\n- `signal(valeur)` crée un état ; on le lit en l'appelant : `compteur()`.\n- `set` remplace la valeur, `update` la calcule à partir de l'ancienne.\n- `computed` dérive une valeur en lecture seule, recalculée seulement si nécessaire.\n- `effect` sert aux effets de bord, jamais à synchroniser des signaux entre eux.\n- Tableaux et objets : créez une nouvelle référence (`[...liste, x]`, `filter`, `map`).\n\n## Exercices\n\n### Exercice 1 — Compteur borné\n\nÉcrivez un composant avec un signal `note` (valeur initiale 10), deux boutons `-1` et `+1`, et un signal calculé `appreciation` qui vaut `Validé` si la note est au moins 10, `Non validé` sinon. La note doit rester entre 0 et 20.\n\n```solution-angular-ts\nimport { Component, computed, signal } from '@angular/core';\n\n@Component({\n  selector: 'app-note',\n  template: `\n    <p>{{ note() }}/20 : {{ appreciation() }}</p>\n    <button type=\"button\" (click)=\"changer(-1)\">-1</button>\n    <button type=\"button\" (click)=\"changer(1)\">+1</button>\n  `,\n})\nexport class Note {\n  note = signal(10);\n  appreciation = computed(() => (this.note() >= 10 ? 'Validé' : 'Non validé'));\n\n  changer(delta: number): void {\n    this.note.update((n) => Math.min(20, Math.max(0, n + delta)));\n  }\n}\n```\n\n### Exercice 2 — Pourquoi rien ne s'affiche ?\n\nCe code ajoute bien l'élément au tableau, mais l'affichage ne se met pas à jour de façon fiable. Pourquoi, et comment corriger ?\n\n```angular-ts\najouter(titre: string): void {\n  this.taches().push(titre);\n}\n```\n\n```solution-text\nthis.taches() renvoie le tableau existant ; push le modifie sans changer sa référence.\nLe signal compare l'ancienne et la nouvelle valeur avec Object.is : il ne détecte aucun changement\net ne prévient pas ses lecteurs. Il faut créer un nouveau tableau :\nthis.taches.update((liste) => [...liste, titre]);\n```\n\n### Exercice 3 — La logique d'un retrait immuable\n\nÉcrivez une fonction TypeScript `retirer(liste, index)` qui renvoie un **nouveau** tableau sans l'élément à cette position, sans modifier l'original. Affichez les deux tableaux.\n\n```solution-ts\nfunction retirer<T>(liste: T[], index: number): T[] {\n  return liste.filter((_, i) => i !== index);\n}\n\nconst original = [\"Lire\", \"Écrire\", \"Relire\"];\nconst resultat = retirer(original, 1);\nconsole.log(original);\nconsole.log(resultat);\n```\n\n```text\n[ 'Lire', 'Écrire', 'Relire' ]\n[ 'Lire', 'Relire' ]\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "4e88e742-0a1d-59b3-9f06-374373b3da54",
+     "slug": "flux-de-controle",
+     "title": "Le flux de contrôle : @if, @for, @switch",
+     "summary": "Conditions, boucles avec track, choix multiples et chargement différé.",
+     "content_md": "## Le flux de contrôle dans les templates\n\nAfficher un message seulement dans certains cas, répéter un élément pour chaque tâche, choisir un affichage selon un statut : c'est le rôle du **flux de contrôle** (*control flow*). Angular propose pour cela des **blocs** introduits par `@` directement dans le template : `@if`, `@for` et `@switch`. Ils ne nécessitent aucun import.\n\n## Afficher sous condition : `@if`\n\n```html\n@if (taches().length === 0) {\n  <p>Aucune tâche pour le moment.</p>\n} @else if (taches().length === 1) {\n  <p>Une seule tâche : courage !</p>\n} @else {\n  <p>{{ taches().length }} tâches à traiter.</p>\n}\n```\n\nLa condition s'écrit entre parenthèses, le contenu entre accolades. `@else if` et `@else` sont facultatifs. Le contenu non affiché n'est pas simplement masqué : il **n'existe pas** dans la page.\n\nQuand la condition porte sur une valeur qui peut être absente, on peut la nommer avec `as` pour l'utiliser dans le bloc :\n\n```html\n@if (utilisateur(); as u) {\n  <p>Bonjour {{ u.prenom }} !</p>\n} @else {\n  <a href=\"/connexion\">Se connecter</a>\n}\n```\n\n## Répéter : `@for`\n\n```html\n<ul>\n  @for (tache of taches(); track tache.id) {\n    <li>{{ tache.titre }}</li>\n  } @empty {\n    <li>La liste est vide.</li>\n  }\n</ul>\n```\n\n- `tache of taches()` parcourt le tableau ;\n- `track tache.id` est **obligatoire** : il indique à Angular comment reconnaître chaque élément d'un affichage à l'autre ;\n- `@empty` (facultatif) s'affiche quand le tableau est vide.\n\nGrâce à `track`, quand un élément est ajouté, retiré ou déplacé, Angular ne recrée que les éléments concernés au lieu de reconstruire toute la liste. Choisissez une valeur **unique et stable** : un identifiant. `track $index` (la position) n'est acceptable que pour une liste qui ne change jamais d'ordre.\n\n## Les variables de `@for`\n\nPlusieurs variables sont disponibles dans le bloc :\n\n| Variable | Valeur |\n|---|---|\n| `$index` | la position de l'élément (à partir de 0) |\n| `$first`, `$last` | vrai pour le premier / le dernier élément |\n| `$even`, `$odd` | vrai pour une position paire / impaire |\n| `$count` | le nombre total d'éléments |\n\n```html\n<ol>\n  @for (tache of taches(); track tache.id; let i = $index, dernier = $last) {\n    <li [class.separateur]=\"!dernier\">{{ i + 1 }}. {{ tache.titre }}</li>\n  }\n</ol>\n```\n\n`let i = $index` donne un nom plus parlant à une variable, ce qui est utile quand deux `@for` sont imbriqués.\n\n## Choisir parmi plusieurs cas : `@switch`\n\n```html\n@switch (tache.priorite) {\n  @case ('haute') {\n    <span class=\"badge rouge\">Urgent</span>\n  }\n  @case ('normale') {\n    <span class=\"badge\">Normal</span>\n  }\n  @default {\n    <span class=\"badge gris\">Plus tard</span>\n  }\n}\n```\n\nLa valeur est comparée à chaque `@case` avec une égalité stricte (`===`) ; `@default` traite les autres cas. Contrairement au `switch` de JavaScript, il n'y a pas de `break` à écrire : un seul bloc est affiché.\n\n## Combiner les blocs\n\nLes blocs s'imbriquent librement. Voici une liste complète, avec un signal calculé pour le filtre :\n\n```angular-ts\nimport { Component, computed, signal } from '@angular/core';\n\ninterface Tache {\n  id: number;\n  titre: string;\n  terminee: boolean;\n}\n\n@Component({\n  selector: 'app-liste-taches',\n  template: `\n    <label>\n      <input type=\"checkbox\" [checked]=\"masquerTerminees()\"\n             (change)=\"masquerTerminees.set(!masquerTerminees())\">\n      Masquer les tâches terminées\n    </label>\n    <ul>\n      @for (tache of visibles(); track tache.id) {\n        <li [class.terminee]=\"tache.terminee\">\n          {{ tache.titre }}\n          @if (tache.terminee) { <span>(terminée)</span> }\n        </li>\n      } @empty {\n        <li>Rien à afficher.</li>\n      }\n    </ul>\n  `,\n})\nexport class ListeTaches {\n  taches = signal<Tache[]>([\n    { id: 1, titre: 'Rédiger le cahier des charges', terminee: true },\n    { id: 2, titre: 'Créer les maquettes', terminee: false },\n  ]);\n  masquerTerminees = signal(false);\n  visibles = computed(() =>\n    this.masquerTerminees() ? this.taches().filter((t) => !t.terminee) : this.taches(),\n  );\n}\n```\n\nLe template reste simple : le filtrage est calculé dans la classe, par `computed`.\n\n## Le chargement différé : `@defer`\n\nLe bloc `@defer` charge une partie du template **plus tard**, par exemple quand elle devient visible à l'écran, ce qui allège le chargement initial :\n\n```html\n@defer (on viewport) {\n  <app-statistiques></app-statistiques>\n} @placeholder {\n  <p>Les statistiques s'afficheront ici.</p>\n}\n```\n\nLe composant `app-statistiques` et son code ne sont téléchargés que lorsque l'espace réservé apparaît à l'écran. D'autres déclencheurs existent (au survol, après un délai, à l'inactivité du navigateur…) : consultez la documentation au moment de l'utiliser.\n\n## Lire du code plus ancien\n\nAvant ces blocs, Angular utilisait des **directives structurelles**, reconnaissables à l'astérisque. Vous les croiserez souvent :\n\n| Ancienne syntaxe | Nouvelle syntaxe |\n|---|---|\n| `<p *ngIf=\"condition\">…</p>` | `@if (condition) { <p>…</p> }` |\n| `<li *ngFor=\"let t of taches; trackBy: suivre\">` | `@for (t of taches; track t.id) { <li>…</li> }` |\n| `[ngSwitch]`, `*ngSwitchCase` | `@switch`, `@case` |\n\nCes directives devaient être importées (`NgIf`, `NgFor` ou `CommonModule`) ; les blocs `@` sont intégrés au compilateur. Angular propose une migration automatique de l'ancienne syntaxe vers la nouvelle. Les versions récentes ajoutent aussi `@let`, qui déclare une variable locale dans le template.\n\n## À retenir\n\n- `@if (…) { } @else if (…) { } @else { }` ; `as` nomme la valeur testée.\n- `@for (x of liste; track x.id) { } @empty { }` : `track` est obligatoire, choisissez un identifiant stable.\n- Variables de boucle : `$index`, `$first`, `$last`, `$even`, `$odd`, `$count`.\n- `@switch` / `@case` / `@default` sans `break` ; `@defer` pour charger plus tard.\n- `*ngIf` et `*ngFor` sont l'ancienne syntaxe, encore très présente dans les projets existants.\n\n## Exercices\n\n### Exercice 1 — Message selon le stock\n\nAvec un signal `stock`, affichez `Rupture` si le stock vaut 0, `Dernières pièces` s'il est inférieur à 5, sinon `En stock`.\n\n```solution-html\n@if (stock() === 0) {\n  <p>Rupture</p>\n} @else if (stock() < 5) {\n  <p>Dernières pièces</p>\n} @else {\n  <p>En stock</p>\n}\n```\n\n### Exercice 2 — Liste numérotée\n\nAffichez un tableau `etudiants()` (objets `{ id, nom }`) sous forme de liste où chaque ligne commence par son numéro (à partir de 1), avec `Aucun étudiant inscrit.` si le tableau est vide.\n\n```solution-html\n<ul>\n  @for (etudiant of etudiants(); track etudiant.id) {\n    <li>{{ $index + 1 }}. {{ etudiant.nom }}</li>\n  } @empty {\n    <li>Aucun étudiant inscrit.</li>\n  }\n</ul>\n```\n\n### Exercice 3 — Préparer les données d'un `@for`\n\nPour afficher les tâches regroupées par priorité, écrivez une fonction TypeScript `compterParPriorite` qui renvoie le nombre de tâches pour chaque priorité. Testez-la.\n\n```solution-ts\ntype Priorite = \"basse\" | \"normale\" | \"haute\";\n\nfunction compterParPriorite(taches: { priorite: Priorite }[]): Record<Priorite, number> {\n  const compte: Record<Priorite, number> = { basse: 0, normale: 0, haute: 0 };\n  for (const t of taches) {\n    compte[t.priorite]++;\n  }\n  return compte;\n}\n\nconsole.log(compterParPriorite([\n  { priorite: \"haute\" }, { priorite: \"basse\" }, { priorite: \"haute\" },\n]));\n```\n\n```text\n{ basse: 1, normale: 0, haute: 2 }\n```",
+     "duration_minutes": 40,
+     "position": 2
+    },
+    {
+     "id": "32eefb13-9372-5626-b8db-9d33ff1c5b87",
+     "slug": "communication-composants",
+     "title": "Communication entre composants",
+     "summary": "input, output, model et projection de contenu.",
+     "content_md": "## Des composants qui collaborent\n\nUne application se découpe en composants **parents** et **enfants**. Le parent transmet des données à l'enfant par des **entrées** (*inputs*) ; l'enfant prévient le parent de ce qui se passe par des **sorties** (*outputs*). Les données descendent, les événements remontent.\n\n```text\nListeTaches (parent)\n ├── [tache] ──────▶ ElementTache (enfant)\n └── ◀────── (supprimer)\n```\n\n## Recevoir des données : `input()`\n\n```angular-ts\nimport { Component, input } from '@angular/core';\n\nexport interface Tache {\n  id: number;\n  titre: string;\n  terminee: boolean;\n}\n\n@Component({\n  selector: 'app-element-tache',\n  template: `\n    <span [class.terminee]=\"tache().terminee\">{{ tache().titre }}</span>\n    @if (afficherId()) {\n      <small>#{{ tache().id }}</small>\n    }\n  `,\n})\nexport class ElementTache {\n  tache = input.required<Tache>();\n  afficherId = input(false);\n}\n```\n\n- `input.required<Tache>()` déclare une entrée **obligatoire** : le compilateur signale une erreur si le parent ne la fournit pas ;\n- `input(false)` déclare une entrée **facultative** avec une valeur par défaut ;\n- une entrée est un **signal en lecture seule** : on la lit avec des parenthèses, `tache()`, et l'enfant ne peut pas la modifier.\n\nLe parent fournit les valeurs avec la liaison de propriété :\n\n```html\n<app-element-tache [tache]=\"maTache\" [afficherId]=\"true\"></app-element-tache>\n```\n\nComme une entrée est un signal, on peut en dériver un `computed` :\n\n```angular-ts\nlibelle = computed(() => (this.tache().terminee ? '✔ ' : '') + this.tache().titre);\n```\n\n## Émettre un événement : `output()`\n\n```angular-ts\nimport { Component, input, output } from '@angular/core';\n\n@Component({\n  selector: 'app-element-tache',\n  template: `\n    <span>{{ tache().titre }}</span>\n    <button type=\"button\" (click)=\"basculer.emit(tache().id)\">Terminer</button>\n    <button type=\"button\" (click)=\"supprimer.emit(tache().id)\">Supprimer</button>\n  `,\n})\nexport class ElementTache {\n  tache = input.required<Tache>();\n  basculer = output<number>();\n  supprimer = output<number>();\n}\n```\n\n`output<number>()` déclare un événement qui transporte un nombre ; `emit(valeur)` le déclenche. Le parent l'écoute comme un événement du DOM, et reçoit la valeur dans `$event` :\n\n```angular-ts\nimport { Component, signal } from '@angular/core';\nimport { ElementTache, Tache } from './element-tache';\n\n@Component({\n  selector: 'app-liste-taches',\n  imports: [ElementTache],\n  template: `\n    <ul>\n      @for (t of taches(); track t.id) {\n        <li>\n          <app-element-tache [tache]=\"t\" (basculer)=\"basculer($event)\"\n                             (supprimer)=\"supprimer($event)\"></app-element-tache>\n        </li>\n      }\n    </ul>\n  `,\n})\nexport class ListeTaches {\n  taches = signal<Tache[]>([\n    { id: 1, titre: 'Écrire les tests', terminee: false },\n    { id: 2, titre: 'Mettre en ligne', terminee: false },\n  ]);\n\n  basculer(id: number): void {\n    this.taches.update((liste) =>\n      liste.map((t) => (t.id === id ? { ...t, terminee: !t.terminee } : t)),\n    );\n  }\n\n  supprimer(id: number): void {\n    this.taches.update((liste) => liste.filter((t) => t.id !== id));\n  }\n}\n```\n\nRemarquez la répartition des rôles : l'enfant **affiche** et **signale** ; le parent **possède** les données et les **modifie**. L'enfant reste réutilisable partout, puisqu'il ne sait rien de l'endroit où les tâches sont stockées.\n\n## La liaison bidirectionnelle : `model()`\n\nPour qu'un enfant puisse modifier une valeur du parent (un champ de saisie personnalisé, un interrupteur), on utilise `model()`. C'est à la fois une entrée et une sortie :\n\n```angular-ts\nimport { Component, model } from '@angular/core';\n\n@Component({\n  selector: 'app-interrupteur',\n  template: `\n    <button type=\"button\" (click)=\"actif.set(!actif())\">\n      {{ actif() ? 'Activé' : 'Désactivé' }}\n    </button>\n  `,\n})\nexport class Interrupteur {\n  actif = model(false);\n}\n```\n\nLe parent écrit `<app-interrupteur [(actif)]=\"notifications\"></app-interrupteur>`, où `notifications` est un signal du parent : les deux restent synchronisés.\n\n## Projeter du contenu : `<ng-content>`\n\nUn composant peut aussi recevoir du **contenu HTML** placé entre ses balises. C'est idéal pour des composants « cadres » : carte, boîte de dialogue, panneau.\n\n```html\n<!-- template du composant app-carte -->\n<section class=\"carte\">\n  <header><ng-content select=\"[titre]\"></ng-content></header>\n  <ng-content></ng-content>\n</section>\n```\n\n```html\n<!-- utilisation dans un parent -->\n<app-carte>\n  <h2 titre>Statistiques</h2>\n  <p>12 tâches terminées cette semaine.</p>\n</app-carte>\n```\n\n`select=\"[titre]\"` reçoit les éléments portant l'attribut `titre` ; le `<ng-content>` sans sélecteur reçoit tout le reste.\n\n## Lire du code plus ancien\n\nAvant `input()` et `output()`, on utilisait des décorateurs sur les propriétés. Les deux syntaxes coexistent dans de nombreux projets :\n\n```angular-ts\nimport { Component, EventEmitter, Input, Output } from '@angular/core';\n\n@Component({ selector: 'app-element-tache', template: `…` })\nexport class ElementTacheAncien {\n  @Input({ required: true }) tache!: Tache;\n  @Output() supprimer = new EventEmitter<number>();\n}\n```\n\nAvec cette syntaxe, `tache` est une propriété ordinaire (sans parenthèses à la lecture) ; `EventEmitter` joue le rôle de `output()`.\n\n## À retenir\n\n- Données vers l'enfant : `input()` / `input.required<T>()`, lues comme des signaux (`tache()`).\n- Événements vers le parent : `output<T>()` puis `emit(valeur)` ; le parent lit `$event`.\n- `model()` permet la liaison bidirectionnelle `[(valeur)]`.\n- `<ng-content>` projette le contenu placé entre les balises du composant.\n- Le parent possède et modifie les données ; l'enfant affiche et signale.\n\n## Exercices\n\n### Exercice 1 — Un badge configurable\n\nCréez un composant `Badge` avec une entrée obligatoire `texte` (chaîne) et une entrée facultative `couleur` (par défaut `'gris'`), affichés dans un `<span>` dont la classe est la couleur.\n\n```solution-angular-ts\nimport { Component, input } from '@angular/core';\n\n@Component({\n  selector: 'app-badge',\n  template: `<span [class]=\"couleur()\">{{ texte() }}</span>`,\n})\nexport class Badge {\n  texte = input.required<string>();\n  couleur = input('gris');\n}\n```\n\n### Exercice 2 — Une note par étoiles\n\nCréez un composant `Etoiles` qui reçoit une entrée `note` (nombre) et émet une sortie `noter` avec la valeur choisie quand on clique sur l'un des cinq boutons `1` à `5`.\n\n```solution-angular-ts\nimport { Component, input, output } from '@angular/core';\n\n@Component({\n  selector: 'app-etoiles',\n  template: `\n    <p>Note actuelle : {{ note() }}/5</p>\n    @for (valeur of valeurs; track valeur) {\n      <button type=\"button\" (click)=\"noter.emit(valeur)\">{{ valeur }}</button>\n    }\n  `,\n})\nexport class Etoiles {\n  note = input(0);\n  noter = output<number>();\n  valeurs = [1, 2, 3, 4, 5];\n}\n```\n\n### Exercice 3 — Basculer sans modifier\n\nÉcrivez la fonction TypeScript utilisée par le parent : `basculer(liste, id)` renvoie un nouveau tableau dans lequel seule la tâche d'identifiant `id` voit son champ `terminee` inversé.\n\n```solution-ts\ninterface Tache {\n  id: number;\n  titre: string;\n  terminee: boolean;\n}\n\nfunction basculer(liste: Tache[], id: number): Tache[] {\n  return liste.map((t) => (t.id === id ? { ...t, terminee: !t.terminee } : t));\n}\n\nconst avant: Tache[] = [\n  { id: 1, titre: \"Tests\", terminee: false },\n  { id: 2, titre: \"Mise en ligne\", terminee: false },\n];\nconst apres = basculer(avant, 2);\nconsole.log(apres.map((t) => `${t.titre} : ${t.terminee}`));\nconsole.log(avant[1].terminee);\n```\n\n```text\n[ 'Tests : false', 'Mise en ligne : true' ]\nfalse\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "705393fe-1ac2-5fc6-a583-12a60ea72a33",
+    "title": "Quiz — Signaux et templates dynamiques",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "72d910a3-5280-5c24-9cc9-b6de163fb1ea",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Comment lit-on la valeur d'un signal compteur dans un template ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "976cc127-7f7b-553a-8b87-d2ad26fb7708",
+        "position": 1,
+        "label": "{{ compteur }}"
+       },
+       {
+        "id": "eb758696-ff43-5a61-8e58-d8b8902b91eb",
+        "position": 2,
+        "label": "{{ compteur() }}"
+       },
+       {
+        "id": "c46084da-9ff9-5096-aef3-96c0ca2ec978",
+        "position": 3,
+        "label": "{{ compteur.value }}"
+       },
+       {
+        "id": "ee009589-c7aa-5a1b-9de2-3c7ca31b7719",
+        "position": 4,
+        "label": "{{ compteur.get() }}"
+       }
+      ],
+      "correct": [
+       "eb758696-ff43-5a61-8e58-d8b8902b91eb"
+      ],
+      "explanation": "Un signal se lit en l'appelant comme une fonction, dans la classe comme dans le template : compteur()."
+     },
+     {
+      "id": "7d26aa72-e1bb-5aed-9fe8-c7b4dbc5bcce",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle instruction augmente de 1 la valeur du signal compteur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2e5dc943-3f1d-5b45-bfcd-38e901d28ac6",
+        "position": 1,
+        "label": "this.compteur++"
+       },
+       {
+        "id": "1f09896c-8a61-546e-8e13-bd4f39dfbc8e",
+        "position": 2,
+        "label": "this.compteur = this.compteur + 1"
+       },
+       {
+        "id": "b82e63cb-006a-5d61-a180-0d6b2b4c9196",
+        "position": 3,
+        "label": "this.compteur.update((v) => v + 1)"
+       },
+       {
+        "id": "da2b38e8-44b9-5dd3-a2cd-1ab06b4a6637",
+        "position": 4,
+        "label": "this.compteur.emit(1)"
+       }
+      ],
+      "correct": [
+       "b82e63cb-006a-5d61-a180-0d6b2b4c9196"
+      ],
+      "explanation": "update calcule la nouvelle valeur à partir de l'ancienne. Un signal n'est pas un nombre : ++ et l'affectation ne fonctionnent pas."
+     },
+     {
+      "id": "8ff91e1a-47e2-5f1b-af11-b3e387659943",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur computed sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a4490d10-c2de-58c4-aab3-510b924fefea",
+        "position": 1,
+        "label": "Sa valeur est recalculée quand un signal qu'il lit change"
+       },
+       {
+        "id": "5e81fbc9-150e-5355-9926-970445df7879",
+        "position": 2,
+        "label": "Il possède une méthode set"
+       },
+       {
+        "id": "2dd45b9d-52a4-5005-ab9d-a5cec3238e4a",
+        "position": 3,
+        "label": "Son résultat est mémorisé entre deux lectures"
+       },
+       {
+        "id": "988df9bd-f51d-5f14-9815-a03b8b9c4cb2",
+        "position": 4,
+        "label": "Il est en lecture seule"
+       }
+      ],
+      "correct": [
+       "a4490d10-c2de-58c4-aab3-510b924fefea",
+       "2dd45b9d-52a4-5005-ab9d-a5cec3238e4a",
+       "988df9bd-f51d-5f14-9815-a03b8b9c4cb2"
+      ],
+      "explanation": "Un signal calculé dérive sa valeur d'autres signaux, la mémorise et la recalcule seulement si nécessaire. Il n'a ni set ni update."
+     },
+     {
+      "id": "a9b91acd-5062-5e0b-be10-3bb751072ff5",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Pour quel usage effect est-il adapté ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0141b848-1bde-58f6-9569-ccb621ded603",
+        "position": 1,
+        "label": "Calculer un total à partir de deux signaux"
+       },
+       {
+        "id": "b462077a-7fc1-570d-b70a-208900f0a357",
+        "position": 2,
+        "label": "Écrire une préférence dans le stockage local quand elle change"
+       },
+       {
+        "id": "a720ad81-6e7a-5fc3-9706-6385202c6b68",
+        "position": 3,
+        "label": "Remplacer un input()"
+       },
+       {
+        "id": "a07c2af5-8f8d-5c8a-bce4-71bbba415acc",
+        "position": 4,
+        "label": "Déclarer une route"
+       }
+      ],
+      "correct": [
+       "b462077a-7fc1-570d-b70a-208900f0a357"
+      ],
+      "explanation": "effect sert aux effets de bord (stockage, journalisation…). Pour dériver une valeur d'autres signaux, on utilise computed."
+     },
+     {
+      "id": "1e39de2e-e24f-52e8-ba95-c643e9dd42e4",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Pourquoi this.taches().push(t) ne met-il pas l'affichage à jour de façon fiable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bada1f46-9b12-570b-80aa-db94b09794e6",
+        "position": 1,
+        "label": "push n'existe pas sur les tableaux TypeScript"
+       },
+       {
+        "id": "3e1f7799-622a-5590-bc11-48243a68fa04",
+        "position": 2,
+        "label": "Le tableau est modifié sans changer de référence : le signal ne détecte aucun changement"
+       },
+       {
+        "id": "caa18579-4dfe-5eb1-90d9-5a5c57bc5226",
+        "position": 3,
+        "label": "Les signaux ne peuvent pas contenir de tableaux"
+       },
+       {
+        "id": "98567959-20ea-585f-9e52-6e681c2e720a",
+        "position": 4,
+        "label": "Il faudrait appeler ngOnInit"
+       }
+      ],
+      "correct": [
+       "3e1f7799-622a-5590-bc11-48243a68fa04"
+      ],
+      "explanation": "Le signal compare l'ancienne et la nouvelle valeur avec Object.is ; il faut créer un nouveau tableau, par exemple avec update((l) => [...l, t])."
+     },
+     {
+      "id": "71f53570-34fe-502d-806f-eb4dca61f2ba",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Dans @for (t of taches(); track t.id), à quoi sert track ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ade2e502-f24c-5bb0-a791-1a4210e3f376",
+        "position": 1,
+        "label": "À trier la liste"
+       },
+       {
+        "id": "b1e81fe5-ad33-559d-a6f2-279f044ff3d2",
+        "position": 2,
+        "label": "À permettre à Angular de reconnaître chaque élément entre deux affichages"
+       },
+       {
+        "id": "d822f159-e864-5eff-88a8-b3f09bdb5079",
+        "position": 3,
+        "label": "À filtrer les éléments vides"
+       },
+       {
+        "id": "a972c0e2-3d1b-59e4-a0ef-58ccbe3c20f3",
+        "position": 4,
+        "label": "À numéroter les éléments"
+       }
+      ],
+      "correct": [
+       "b1e81fe5-ad33-559d-a6f2-279f044ff3d2"
+      ],
+      "explanation": "track identifie chaque élément : Angular ne recrée que les éléments ajoutés, retirés ou déplacés. Il est obligatoire avec @for."
+     },
+     {
+      "id": "4c20d6ba-0647-5864-94f8-29664d330196",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quel bloc s'affiche quand le tableau parcouru par @for est vide ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6b77314a-26fc-52e7-a385-f3af1d91e5c6",
+        "position": 1,
+        "label": "@else"
+       },
+       {
+        "id": "6ec73117-1f7f-5dba-999c-da895cda1149",
+        "position": 2,
+        "label": "@default"
+       },
+       {
+        "id": "d97eb338-667e-5480-9b22-746f9c99c04c",
+        "position": 3,
+        "label": "@placeholder"
+       },
+       {
+        "id": "6d4ec558-885f-59c2-90f3-13b6cf56679f",
+        "position": 4,
+        "label": "@empty"
+       }
+      ],
+      "correct": [
+       "6d4ec558-885f-59c2-90f3-13b6cf56679f"
+      ],
+      "explanation": "@empty, placé après le bloc @for, s'affiche lorsque la collection ne contient aucun élément."
+     },
+     {
+      "id": "f86b781e-1341-577c-b7e6-ee35cf7aa64e",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quelles variables sont disponibles dans un bloc @for ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "599f5106-8c0d-5111-ba07-56800dfab840",
+        "position": 1,
+        "label": "$index"
+       },
+       {
+        "id": "e6fb7770-7185-5412-aedd-630a986b28ed",
+        "position": 2,
+        "label": "$last"
+       },
+       {
+        "id": "bf81f151-c9c7-58b7-864e-d07f22a930bc",
+        "position": 3,
+        "label": "$count"
+       },
+       {
+        "id": "9ad98d39-f6e5-52e5-9878-c0557344c6a9",
+        "position": 4,
+        "label": "$event"
+       }
+      ],
+      "correct": [
+       "599f5106-8c0d-5111-ba07-56800dfab840",
+       "e6fb7770-7185-5412-aedd-630a986b28ed",
+       "bf81f151-c9c7-58b7-864e-d07f22a930bc"
+      ],
+      "explanation": "$index, $first, $last, $even, $odd et $count sont fournis par @for. $event désigne l'objet d'un événement dans une liaison d'événement."
+     },
+     {
+      "id": "cbdfdc48-ee63-5376-8522-b40884b1a028",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment un composant enfant déclare-t-il une entrée obligatoire de type Tache ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c2960300-0ec0-5b14-a217-831efdb04ca7",
+        "position": 1,
+        "label": "tache = output<Tache>()"
+       },
+       {
+        "id": "15535edb-fb22-576a-b083-9c9f02617481",
+        "position": 2,
+        "label": "tache = input.required<Tache>()"
+       },
+       {
+        "id": "7d59440f-0611-555b-ad39-ed8f4ccee56c",
+        "position": 3,
+        "label": "tache = signal<Tache>()"
+       },
+       {
+        "id": "1addbf09-567e-5fb9-adf4-a4b2831cc12c",
+        "position": 4,
+        "label": "tache = model.required()"
+       }
+      ],
+      "correct": [
+       "15535edb-fb22-576a-b083-9c9f02617481"
+      ],
+      "explanation": "input.required<Tache>() déclare une entrée obligatoire ; le compilateur signale une erreur si le parent ne la fournit pas."
+     },
+     {
+      "id": "01e98ba3-d64a-56bb-a996-f22800e44714",
+      "position": 10,
+      "kind": "single",
+      "prompt": "L'enfant déclare supprimer = output<number>(). Comment le parent récupère-t-il le nombre émis ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7e60f8c7-79e1-5aaf-8445-01b5ec97636f",
+        "position": 1,
+        "label": "(supprimer)=\"retirer($event)\""
+       },
+       {
+        "id": "c0de2158-07a2-53eb-9259-14df26078c21",
+        "position": 2,
+        "label": "[supprimer]=\"retirer()\""
+       },
+       {
+        "id": "081e3536-30a5-539b-b313-e70a1e48526b",
+        "position": 3,
+        "label": "{{ supprimer }}"
+       },
+       {
+        "id": "14e15c96-c84d-559e-b840-fcb113c437aa",
+        "position": 4,
+        "label": "#supprimer"
+       }
+      ],
+      "correct": [
+       "7e60f8c7-79e1-5aaf-8445-01b5ec97636f"
+      ],
+      "explanation": "Le parent écoute la sortie avec la syntaxe d'événement (supprimer) ; la valeur passée à emit est disponible dans $event."
+     }
+    ]
+   }
+  },
+  {
+   "id": "e0815c0b-bd73-535a-8158-92ad5a9c1175",
+   "position": 3,
+   "title": "Services, injection et routage",
+   "description": "Partager la logique avec les services, naviguer entre les écrans et protéger les routes.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "a91775e0-b9ef-567d-b579-64c344498b25",
+     "slug": "services-injection",
+     "title": "Services et injection de dépendances",
+     "summary": "@Injectable, inject(), portée des fournisseurs et état partagé.",
+     "content_md": "## Pourquoi des services ?\n\nJusqu'ici, chaque composant possédait ses propres données. Mais que faire quand **plusieurs** composants ont besoin des mêmes tâches : la liste, le compteur de l'en-tête, la page de statistiques ? Recopier les données dans chacun serait une source d'incohérences.\n\nUn **service** est une classe qui regroupe une logique ou un état **partagé** : accès à une API, panier d'achat, utilisateur connecté, journalisation. Les composants se concentrent sur l'affichage et délèguent le reste aux services.\n\n| Composant | Service |\n|---|---|\n| affiche des données et réagit aux actions | fournit et modifie les données |\n| possède un template | n'a pas de template |\n| une instance par balise | en général une seule instance pour toute l'application |\n\n## Créer un service\n\n```bash\nng generate service taches\n```\n\n```angular-ts\nimport { Injectable } from '@angular/core';\n\n@Injectable({ providedIn: 'root' })\nexport class TacheService {\n  private compteur = 0;\n\n  prochainId(): number {\n    this.compteur++;\n    return this.compteur;\n  }\n}\n```\n\n- `@Injectable` indique que la classe peut être fournie par le système d'**injection de dépendances** ;\n- `providedIn: 'root'` la rend disponible dans toute l'application, sous la forme d'une **instance unique** (un *singleton*), créée seulement la première fois qu'elle est demandée.\n\n## L'injection de dépendances\n\nUn composant ne crée jamais lui-même son service avec `new`. Il le **demande** à Angular, qui le lui fournit : c'est l'**injection de dépendances** (*dependency injection*, DI). La façon moderne de le demander est la fonction `inject()` :\n\n```angular-ts\nimport { Component, inject } from '@angular/core';\nimport { TacheService } from './tache.service';\n\n@Component({ selector: 'app-identifiant', template: `<p>{{ id }}</p>` })\nexport class Identifiant {\n  private readonly taches = inject(TacheService);\n  id = this.taches.prochainId();\n}\n```\n\nPourquoi ne pas écrire `new TacheService()` ? Parce que chaque composant aurait alors **sa propre** instance : les données ne seraient plus partagées. Avec l'injection, tous reçoivent la même. De plus, dans les tests, on peut fournir une fausse version du service sans toucher au composant.\n\nVous rencontrerez aussi l'injection **par le constructeur**, équivalente :\n\n```angular-ts\nexport class Identifiant {\n  constructor(private readonly taches: TacheService) {}\n}\n```\n\n> `inject()` doit être appelé dans un **contexte d'injection** : l'initialisation d'une propriété, le constructeur, ou une fonction exécutée par Angular (une garde de route, par exemple). Appelé ailleurs, dans une méthode déclenchée par un clic notamment, il provoque une erreur.\n\n## Un état partagé avec des signaux\n\nCombinons service et signaux pour obtenir une source unique de vérité pour les tâches :\n\n```angular-ts\nimport { Injectable, computed, signal } from '@angular/core';\n\nexport interface Tache {\n  id: number;\n  titre: string;\n  terminee: boolean;\n}\n\n@Injectable({ providedIn: 'root' })\nexport class TacheService {\n  private readonly _taches = signal<Tache[]>([]);\n  private dernierId = 0;\n\n  readonly taches = this._taches.asReadonly();\n  readonly restantes = computed(() => this._taches().filter((t) => !t.terminee).length);\n\n  ajouter(titre: string): void {\n    const tache: Tache = { id: ++this.dernierId, titre: titre.trim(), terminee: false };\n    this._taches.update((liste) => [...liste, tache]);\n  }\n\n  basculer(id: number): void {\n    this._taches.update((liste) =>\n      liste.map((t) => (t.id === id ? { ...t, terminee: !t.terminee } : t)),\n    );\n  }\n\n  supprimer(id: number): void {\n    this._taches.update((liste) => liste.filter((t) => t.id !== id));\n  }\n}\n```\n\nLe signal modifiable `_taches` est **privé** ; les composants ne voient que `taches` (lecture seule) et les méthodes du service. Toute modification passe donc par `ajouter`, `basculer` ou `supprimer` : le comportement est centralisé et facile à vérifier.\n\nDeux composants qui injectent ce service restent synchronisés sans rien faire de plus :\n\n```angular-ts\n@Component({\n  selector: 'app-entete',\n  template: `<header>Mes tâches ({{ service.restantes() }} restantes)</header>`,\n})\nexport class Entete {\n  protected readonly service = inject(TacheService);\n}\n```\n\nLe mot-clé `protected` rend la propriété utilisable dans le template tout en la cachant aux autres classes.\n\n## Tester la logique sans Angular\n\nLa logique d'un service peut souvent s'écrire en TypeScript pur, ce qui la rend simple à tester. Voici la même mécanique, sans signaux :\n\n```ts\ninterface Tache {\n  id: number;\n  titre: string;\n  terminee: boolean;\n}\n\nclass Magasin {\n  private taches: Tache[] = [];\n  private dernierId = 0;\n\n  ajouter(titre: string): void {\n    this.taches = [...this.taches, { id: ++this.dernierId, titre: titre.trim(), terminee: false }];\n  }\n\n  basculer(id: number): void {\n    this.taches = this.taches.map((t) => (t.id === id ? { ...t, terminee: !t.terminee } : t));\n  }\n\n  get restantes(): number {\n    return this.taches.filter((t) => !t.terminee).length;\n  }\n}\n\nconst magasin = new Magasin();\nmagasin.ajouter(\"  Préparer la démo \");\nmagasin.ajouter(\"Envoyer le compte rendu\");\nmagasin.basculer(1);\nconsole.log(`Restantes : ${magasin.restantes}`);\n```\n\n```text\nRestantes : 1\n```\n\n## La portée des fournisseurs\n\n`providedIn: 'root'` convient à la grande majorité des services. Il existe d'autres façons de **fournir** un service :\n\n| Où | Effet |\n|---|---|\n| `@Injectable({ providedIn: 'root' })` | une instance pour toute l'application |\n| `providers: [...]` dans `app.config.ts` | une instance pour toute l'application, déclarée explicitement |\n| `providers: [MonService]` dans un `@Component` | une **nouvelle** instance pour ce composant et ses enfants |\n\nLa dernière option est utile pour un état propre à un écran, par exemple un assistant en plusieurs étapes : chaque assistant ouvert a son propre état, détruit avec le composant.\n\n## Injecter une valeur de configuration\n\nOn peut aussi injecter une simple valeur, grâce à un **jeton** (`InjectionToken`) :\n\n```angular-ts\nimport { InjectionToken } from '@angular/core';\n\nexport const API_URL = new InjectionToken<string>('API_URL');\n\n// app.config.ts\nproviders: [{ provide: API_URL, useValue: '/api' }]\n\n// dans un service\nprivate readonly apiUrl = inject(API_URL);\n```\n\nAinsi, l'adresse de l'API n'est écrite qu'à un seul endroit, et on peut la remplacer facilement dans les tests.\n\n## À retenir\n\n- Un service regroupe une logique ou un état partagé ; il n'a pas de template.\n- `@Injectable({ providedIn: 'root' })` : une instance unique pour toute l'application.\n- On obtient un service avec `inject(MonService)`, jamais avec `new`.\n- Un signal privé + `asReadonly()` + des méthodes : l'état est modifié en un seul endroit.\n- `providers` d'un composant : une instance par composant ; `InjectionToken` pour injecter une valeur.\n\n## Exercices\n\n### Exercice 1 — Un service de notifications\n\nÉcrivez un service `NotificationService` disponible dans toute l'application, avec un signal privé `_messages` (tableau de chaînes), une version en lecture seule `messages`, une méthode `afficher(message)` et une méthode `effacer()`.\n\n```solution-angular-ts\nimport { Injectable, signal } from '@angular/core';\n\n@Injectable({ providedIn: 'root' })\nexport class NotificationService {\n  private readonly _messages = signal<string[]>([]);\n  readonly messages = this._messages.asReadonly();\n\n  afficher(message: string): void {\n    this._messages.update((liste) => [...liste, message]);\n  }\n\n  effacer(): void {\n    this._messages.set([]);\n  }\n}\n```\n\n### Exercice 2 — Pourquoi pas new ?\n\nUn développeur écrit `service = new TacheService();` dans deux composants. Quels problèmes cela pose-t-il ?\n\n```solution-text\n1. Chaque composant possède sa propre instance : les tâches ajoutées dans l'un n'apparaissent pas dans l'autre.\n2. Si TacheService dépend lui-même d'autres services (HttpClient…), new ne les fournit pas.\n3. Dans les tests, on ne peut plus remplacer le service par une version simulée.\nIl faut écrire : service = inject(TacheService);\n```\n\n### Exercice 3 — Un panier en TypeScript\n\nÉcrivez une classe `Panier` avec `ajouter(nom, prix)` et un accesseur `total`. Ajoutez un livre à 12,50 € et un stylo à 2 €, puis affichez le total avec deux décimales.\n\n```solution-ts\nclass Panier {\n  private lignes: { nom: string; prix: number }[] = [];\n\n  ajouter(nom: string, prix: number): void {\n    this.lignes = [...this.lignes, { nom, prix }];\n  }\n\n  get total(): number {\n    return this.lignes.reduce((somme, l) => somme + l.prix, 0);\n  }\n}\n\nconst panier = new Panier();\npanier.ajouter(\"Livre\", 12.5);\npanier.ajouter(\"Stylo\", 2);\nconsole.log(`Total : ${panier.total.toFixed(2)} €`);\n```\n\n```text\nTotal : 14.50 €\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "4171a82f-71b3-5d6a-8439-f9ba8f379847",
+     "slug": "routage",
+     "title": "Le routage",
+     "summary": "Routes, router-outlet, routerLink, paramètres et navigation.",
+     "content_md": "## Une application, plusieurs écrans\n\nUne application monopage n'a qu'une page HTML, mais elle présente plusieurs **écrans** : la liste des tâches, le détail d'une tâche, le formulaire de création… Le **routeur** associe chaque adresse (URL) à un composant, et change de composant sans recharger la page. L'URL reste significative : on peut la partager, la mettre en favori, utiliser les boutons Précédent et Suivant du navigateur.\n\n## Déclarer les routes\n\nLes routes sont un tableau d'objets, habituellement dans `app.routes.ts` :\n\n```angular-ts\nimport { Routes } from '@angular/router';\nimport { Accueil } from './accueil/accueil';\nimport { ListeTaches } from './liste-taches/liste-taches';\nimport { DetailTache } from './detail-tache/detail-tache';\nimport { PageIntrouvable } from './page-introuvable/page-introuvable';\n\nexport const routes: Routes = [\n  { path: '', component: Accueil, title: 'Accueil' },\n  { path: 'taches', component: ListeTaches, title: 'Mes tâches' },\n  { path: 'taches/:id', component: DetailTache, title: 'Détail de la tâche' },\n  { path: '**', component: PageIntrouvable, title: 'Page introuvable' },\n];\n```\n\n| Élément | Rôle |\n|---|---|\n| `path` | le chemin, **sans** barre oblique initiale |\n| `component` | le composant à afficher |\n| `:id` | un **paramètre** : `taches/12`, `taches/45`… |\n| `'**'` | le joker : toute adresse qui ne correspond à aucune route |\n| `title` | le titre de l'onglet du navigateur pour cette page |\n\n> L'**ordre compte** : le routeur retient la **première** route qui correspond. Le joker `'**'` se place donc toujours en dernier, sinon il intercepterait toutes les adresses.\n\nLes routes sont enregistrées dans `app.config.ts` avec `provideRouter(routes)`, comme nous l'avons vu dans le module 1.\n\n## Où s'affiche la page : `<router-outlet>`\n\nLe composant racine indique l'emplacement où le routeur affiche le composant de la route active :\n\n```angular-ts\nimport { Component } from '@angular/core';\nimport { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';\n\n@Component({\n  selector: 'app-root',\n  imports: [RouterOutlet, RouterLink, RouterLinkActive],\n  template: `\n    <nav>\n      <a routerLink=\"/\" routerLinkActive=\"actif\" [routerLinkActiveOptions]=\"{ exact: true }\">Accueil</a>\n      <a routerLink=\"/taches\" routerLinkActive=\"actif\">Mes tâches</a>\n    </nav>\n    <main>\n      <router-outlet></router-outlet>\n    </main>\n  `,\n})\nexport class App {}\n```\n\nTout ce qui est en dehors de `<router-outlet>` (ici la navigation) reste affiché sur tous les écrans.\n\n## Les liens : `routerLink`\n\nPour naviguer, on utilise `routerLink` au lieu de `href` :\n\n- `href=\"/taches\"` ferait **recharger** toute l'application par le navigateur ;\n- `routerLink=\"/taches\"` demande au routeur de changer d'écran, sans rechargement.\n\n`routerLinkActive=\"actif\"` ajoute la classe `actif` au lien quand sa route est active, pour le mettre en valeur dans le menu. L'option `exact: true` évite que le lien d'accueil `/` soit considéré comme actif sur toutes les pages.\n\nPour un lien qui contient une valeur, on utilise la forme tableau :\n\n```html\n<ul>\n  @for (t of taches(); track t.id) {\n    <li><a [routerLink]=\"['/taches', t.id]\">{{ t.titre }}</a></li>\n  }\n</ul>\n```\n\n`['/taches', t.id]` produit l'adresse `/taches/3` pour la tâche numéro 3. Les paramètres de requête (`?filtre=terminees`) s'ajoutent avec `[queryParams]=\"{ filtre: 'terminees' }\"`.\n\n## Lire un paramètre de route\n\nDeux techniques existent pour récupérer l'`id` de `taches/:id`.\n\n**1. Lier les paramètres aux entrées du composant.** En activant l'option `withComponentInputBinding()`, le routeur transmet automatiquement les paramètres aux `input()` portant le même nom :\n\n```angular-ts\n// app.config.ts\nproviders: [provideRouter(routes, withComponentInputBinding())]\n```\n\n```angular-ts\nimport { Component, computed, inject, input } from '@angular/core';\nimport { TacheService } from '../tache.service';\n\n@Component({\n  selector: 'app-detail-tache',\n  template: `\n    @if (tache(); as t) {\n      <h1>{{ t.titre }}</h1>\n      <p>{{ t.terminee ? 'Terminée' : 'À faire' }}</p>\n    } @else {\n      <p>Cette tâche n'existe pas.</p>\n    }\n  `,\n})\nexport class DetailTache {\n  private readonly service = inject(TacheService);\n  id = input.required<string>();\n  tache = computed(() => this.service.taches().find((t) => t.id === Number(this.id())));\n}\n```\n\nLes paramètres d'URL sont **toujours des chaînes** : d'où la conversion `Number(this.id())`.\n\n**2. Injecter `ActivatedRoute`.** C'est la méthode historique, toujours valable :\n\n```angular-ts\nimport { ActivatedRoute } from '@angular/router';\n\nexport class DetailTache {\n  private readonly route = inject(ActivatedRoute);\n  id = Number(this.route.snapshot.paramMap.get('id'));\n}\n```\n\n`snapshot` donne la valeur au moment de la création du composant. Si l'utilisateur passe de `/taches/1` à `/taches/2`, Angular peut **réutiliser** le même composant : il faut alors s'abonner à `route.paramMap` (un Observable, module 5) pour suivre les changements. La liaison aux entrées gère ce cas automatiquement, puisqu'une entrée est un signal.\n\n## Naviguer depuis le code\n\nAprès l'enregistrement d'un formulaire, on veut souvent revenir à la liste. Le service `Router` le permet :\n\n```angular-ts\nimport { Router } from '@angular/router';\n\nexport class NouvelleTache {\n  private readonly router = inject(Router);\n\n  enregistrer(): void {\n    // … enregistrement …\n    this.router.navigate(['/taches']);\n  }\n}\n```\n\n`navigate` accepte le même tableau que `routerLink`, par exemple `['/taches', id]`. `navigateByUrl('/taches')` accepte une adresse complète.\n\n## Les redirections\n\n```angular-ts\n{ path: '', redirectTo: 'taches', pathMatch: 'full' },\n```\n\n`pathMatch: 'full'` exige que l'adresse **entière** soit vide. Sans cette option, le chemin vide correspondrait au début de toutes les adresses.\n\n## À retenir\n\n- Routes : `{ path, component }`, paramètres `:id`, joker `'**'` en dernier, `title` pour l'onglet.\n- `<router-outlet>` marque l'emplacement de l'écran actif.\n- `routerLink` (jamais `href`) pour naviguer ; `routerLinkActive` pour le lien actif.\n- Paramètres : `withComponentInputBinding()` + `input()`, ou `ActivatedRoute` ; ce sont des chaînes.\n- `Router.navigate([...])` pour naviguer depuis le code ; `redirectTo` + `pathMatch: 'full'`.\n\n## Exercices\n\n### Exercice 1 — Les routes d'un blog\n\nDéclarez les routes d'un blog : `''` redirige vers `articles`, `articles` affiche `ListeArticles`, `articles/:slug` affiche `Article`, toute autre adresse affiche `PageIntrouvable`.\n\n```solution-angular-ts\nexport const routes: Routes = [\n  { path: '', redirectTo: 'articles', pathMatch: 'full' },\n  { path: 'articles', component: ListeArticles },\n  { path: 'articles/:slug', component: Article },\n  { path: '**', component: PageIntrouvable },\n];\n```\n\n### Exercice 2 — Un lien vers un article\n\nDans une boucle sur `articles()` (objets `{ slug, titre }`), écrivez un lien vers la page de chaque article.\n\n```solution-html\n@for (a of articles(); track a.slug) {\n  <a [routerLink]=\"['/articles', a.slug]\">{{ a.titre }}</a>\n}\n```\n\n### Exercice 3 — Construire une adresse\n\nPour vérifier vos liens, écrivez une fonction TypeScript `cheminTache(id, filtre?)` qui renvoie `/taches/3` ou, si un filtre est fourni, `/taches/3?filtre=urgent`. Utilisez `URLSearchParams` pour encoder correctement le filtre.\n\n```solution-ts\nfunction cheminTache(id: number, filtre?: string): string {\n  const base = `/taches/${id}`;\n  if (!filtre) return base;\n  return `${base}?${new URLSearchParams({ filtre }).toString()}`;\n}\n\nconsole.log(cheminTache(3));\nconsole.log(cheminTache(3, \"urgent\"));\nconsole.log(cheminTache(7, \"à faire\"));\n```\n\n```text\n/taches/3\n/taches/3?filtre=urgent\n/taches/7?filtre=%C3%A0+faire\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "74b6114f-0182-5683-b6c4-bda96c95be37",
+     "slug": "routage-avance",
+     "title": "Routage avancé",
+     "summary": "Routes imbriquées, chargement différé et gardes.",
+     "content_md": "## Des routes imbriquées\n\nCertains écrans en contiennent d'autres : un espace « Paramètres » avec des onglets *Profil* et *Sécurité*, par exemple. Les **routes enfants** (`children`) s'affichent dans un `<router-outlet>` placé dans le composant parent.\n\n```angular-ts\nexport const routes: Routes = [\n  {\n    path: 'parametres',\n    component: Parametres,\n    children: [\n      { path: '', redirectTo: 'profil', pathMatch: 'full' },\n      { path: 'profil', component: ParametresProfil },\n      { path: 'securite', component: ParametresSecurite },\n    ],\n  },\n];\n```\n\n```html\n<!-- template de Parametres -->\n<h1>Paramètres</h1>\n<nav>\n  <a routerLink=\"profil\" routerLinkActive=\"actif\">Profil</a>\n  <a routerLink=\"securite\" routerLinkActive=\"actif\">Sécurité</a>\n</nav>\n<router-outlet></router-outlet>\n```\n\nSans barre oblique initiale, `routerLink=\"profil\"` est **relatif** à la route courante : il mène à `/parametres/profil`.\n\n## Le chargement différé\n\nPar défaut, tout le code de l'application est téléchargé au premier chargement. Pour une grande application, c'est inutilement lourd : l'utilisateur qui ne visite jamais l'administration n'a pas besoin de son code. Le **chargement différé** (*lazy loading*) ne télécharge le code d'une route qu'au moment où on la visite.\n\n```angular-ts\nexport const routes: Routes = [\n  { path: '', component: Accueil },\n  {\n    path: 'statistiques',\n    loadComponent: () => import('./statistiques/statistiques').then((m) => m.Statistiques),\n  },\n  {\n    path: 'admin',\n    loadChildren: () => import('./admin/admin.routes').then((m) => m.ADMIN_ROUTES),\n  },\n];\n```\n\n- `loadComponent` charge un seul composant ;\n- `loadChildren` charge un **fichier de routes** entier (`admin.routes.ts` exporte un tableau `ADMIN_ROUTES`).\n\n`import()` est l'import **dynamique** de JavaScript : l'outil de compilation crée automatiquement un fichier séparé pour ce code. Vous pouvez le constater dans le dossier `dist/` après un `ng build`.\n\n## Protéger une route : les gardes\n\nUne **garde** (*guard*) est une fonction que le routeur exécute avant d'activer une route. Elle renvoie :\n\n- `true` : la navigation continue ;\n- `false` : la navigation est annulée ;\n- un `UrlTree` : la navigation est **redirigée** vers une autre adresse.\n\n```angular-ts\nimport { inject } from '@angular/core';\nimport { CanActivateFn, Router } from '@angular/router';\nimport { AuthService } from './auth.service';\n\nexport const authGuard: CanActivateFn = () => {\n  const auth = inject(AuthService);\n  const router = inject(Router);\n  return auth.estConnecte() ? true : router.createUrlTree(['/connexion']);\n};\n```\n\n```angular-ts\n{ path: 'taches', component: ListeTaches, canActivate: [authGuard] },\n```\n\nLes gardes sont de simples fonctions, exécutées dans un contexte d'injection : `inject()` y est donc autorisé. Une garde peut aussi renvoyer une promesse ou un Observable, par exemple pour interroger le serveur.\n\n> Une garde améliore l'**expérience utilisateur**, pas la sécurité. Le code de l'application est téléchargé dans le navigateur : un utilisateur déterminé peut contourner n'importe quelle vérification côté client. La vraie protection des données se fait **sur le serveur**, qui doit vérifier les droits à chaque requête.\n\n## Les différents types de gardes\n\n| Type | Question posée |\n|---|---|\n| `CanActivateFn` | peut-on entrer dans cette route ? |\n| `CanActivateChildFn` | peut-on entrer dans les routes enfants ? |\n| `CanDeactivateFn` | peut-on **quitter** cette route ? |\n| `CanMatchFn` | cette route doit-elle même être prise en compte ? |\n\n`CanDeactivateFn` sert typiquement à prévenir la perte d'un formulaire non enregistré :\n\n```angular-ts\nimport { CanDeactivateFn } from '@angular/router';\n\nexport interface AvecModifications {\n  aDesModifications(): boolean;\n}\n\nexport const quitterGuard: CanDeactivateFn<AvecModifications> = (composant) =>\n  composant.aDesModifications()\n    ? confirm('Des modifications ne sont pas enregistrées. Quitter quand même ?')\n    : true;\n```\n\n```angular-ts\n{ path: 'taches/nouvelle', component: NouvelleTache, canDeactivate: [quitterGuard] },\n```\n\nLe composant `NouvelleTache` implémente la méthode `aDesModifications()`, par exemple en renvoyant l'état `dirty` de son formulaire (module 4).\n\n## Gardes avec paramètres : une fabrique\n\nPour une garde par rôle, on écrit une fonction qui **fabrique** une garde :\n\n```angular-ts\nexport function roleGuard(role: string): CanActivateFn {\n  return () => {\n    const auth = inject(AuthService);\n    return auth.aLeRole(role) || inject(Router).createUrlTree(['/acces-refuse']);\n  };\n}\n\n// utilisation\n{ path: 'admin', loadChildren: () => import('./admin/admin.routes').then((m) => m.ADMIN_ROUTES),\n  canMatch: [roleGuard('admin')] },\n```\n\nAvec `canMatch`, si la garde refuse, le routeur ignore la route ; combiné à `loadChildren`, le code de l'administration n'est même pas téléchargé.\n\n## La logique d'une garde, testée seule\n\nLa décision elle-même (« cet utilisateur peut-il entrer ? ») est une fonction pure, facile à tester sans Angular :\n\n```ts\ninterface Utilisateur {\n  nom: string;\n  roles: string[];\n}\n\nfunction peutAcceder(utilisateur: Utilisateur | null, roleRequis?: string): boolean {\n  if (utilisateur === null) return false;\n  if (roleRequis === undefined) return true;\n  return utilisateur.roles.includes(roleRequis);\n}\n\nconst lea: Utilisateur = { nom: \"Léa\", roles: [\"editeur\"] };\nconsole.log(peutAcceder(null));\nconsole.log(peutAcceder(lea));\nconsole.log(peutAcceder(lea, \"admin\"));\nconsole.log(peutAcceder(lea, \"editeur\"));\n```\n\n```text\nfalse\ntrue\nfalse\ntrue\n```\n\nLa garde Angular se limite alors à injecter le service d'authentification, appeler `peutAcceder` et choisir entre `true` et une redirection.\n\n## À retenir\n\n- `children` déclare des routes imbriquées, affichées dans le `<router-outlet>` du parent.\n- `loadComponent` et `loadChildren` chargent le code d'une route à la demande.\n- Une garde renvoie `true`, `false` ou un `UrlTree` (redirection) ; `inject()` y est autorisé.\n- `canActivate` pour entrer, `canDeactivate` pour quitter, `canMatch` pour ignorer une route.\n- Les gardes protègent l'interface, pas les données : le serveur doit toujours vérifier les droits.\n\n## Exercices\n\n### Exercice 1 — Une garde « invité »\n\nÉcrivez une garde `inviteGuard` pour la page de connexion : si l'utilisateur est **déjà** connecté (`auth.estConnecte()`), il est redirigé vers `/taches`.\n\n```solution-angular-ts\nexport const inviteGuard: CanActivateFn = () => {\n  const auth = inject(AuthService);\n  return auth.estConnecte() ? inject(Router).createUrlTree(['/taches']) : true;\n};\n\n// { path: 'connexion', component: Connexion, canActivate: [inviteGuard] }\n```\n\n### Exercice 2 — Charger à la demande\n\nTransformez la route `{ path: 'aide', component: Aide }` pour que le composant `Aide` (fichier `./aide/aide.ts`) ne soit chargé qu'à la première visite.\n\n```solution-angular-ts\n{\n  path: 'aide',\n  loadComponent: () => import('./aide/aide').then((m) => m.Aide),\n}\n```\n\n### Exercice 3 — Vrai ou faux ?\n\n« Comme la route `admin` est protégée par une garde, l'API d'administration n'a pas besoin de vérifier les droits. » Justifiez.\n\n```solution-text\nFaux. La garde s'exécute dans le navigateur, sur du code que l'utilisateur peut lire et modifier ;\nil peut aussi appeler l'API directement, sans passer par l'interface. Le serveur doit vérifier\nl'identité et les droits à chaque requête. La garde sert seulement à offrir une navigation cohérente.\n```",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "d232a4a5-2a0d-5822-9084-115b5877c115",
+    "title": "Quiz — Services, injection et routage",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "6226a08d-206f-56a9-bcf2-d6aebe6d3b92",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que signifie providedIn: 'root' dans @Injectable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "60711506-3dc8-51e5-a153-d4a934350c64",
+        "position": 1,
+        "label": "Le service est recréé à chaque injection"
+       },
+       {
+        "id": "9058dc20-e708-5fbf-a336-e370afcc96f9",
+        "position": 2,
+        "label": "Une instance unique est disponible dans toute l'application"
+       },
+       {
+        "id": "1c3934f1-2108-56d2-a95b-bf6647a26d67",
+        "position": 3,
+        "label": "Le service n'est utilisable que dans le composant racine"
+       },
+       {
+        "id": "996d9d2e-83dd-516d-bb06-37ceabcc914d",
+        "position": 4,
+        "label": "Le service est chargé à la compilation seulement"
+       }
+      ],
+      "correct": [
+       "9058dc20-e708-5fbf-a336-e370afcc96f9"
+      ],
+      "explanation": "providedIn: 'root' enregistre le service au niveau de l'application : une seule instance (singleton) est créée à la première demande et partagée partout."
+     },
+     {
+      "id": "58f56634-dfe1-5d90-bcd2-621c3d6508da",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment un composant moderne obtient-il un service TacheService ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c0db60a7-537d-56b1-8bbc-64e610c83d7c",
+        "position": 1,
+        "label": "const s = new TacheService()"
+       },
+       {
+        "id": "ee14eba3-a23c-57a3-b214-dfce3631ad2f",
+        "position": 2,
+        "label": "const s = inject(TacheService)"
+       },
+       {
+        "id": "fd5bbe02-61b3-5b55-a30d-205a94ced5e8",
+        "position": 3,
+        "label": "const s = import(TacheService)"
+       },
+       {
+        "id": "7a68a19c-71bf-5fa6-a13f-4ea7b492e32e",
+        "position": 4,
+        "label": "const s = signal(TacheService)"
+       }
+      ],
+      "correct": [
+       "ee14eba3-a23c-57a3-b214-dfce3631ad2f"
+      ],
+      "explanation": "inject() demande le service à Angular, qui fournit l'instance partagée. new créerait une instance isolée, sans les dépendances du service."
+     },
+     {
+      "id": "2ce69f27-abf0-58ce-8943-189409c21bbf",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quels avantages apporte un signal privé exposé avec asReadonly() dans un service ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "10eb0212-60ad-5a1d-8b3a-4c42ababc7e9",
+        "position": 1,
+        "label": "Les composants ne peuvent pas modifier l'état directement"
+       },
+       {
+        "id": "1faca835-822e-5722-8885-0a2abbcd18f4",
+        "position": 2,
+        "label": "Toutes les modifications passent par les méthodes du service"
+       },
+       {
+        "id": "6727fa3a-9ea6-5996-b0b9-625ae68be595",
+        "position": 3,
+        "label": "Le signal devient automatiquement un Observable"
+       },
+       {
+        "id": "cd809ea2-7d70-5aa7-a8b8-d25f3a1e5927",
+        "position": 4,
+        "label": "L'état reste lisible par les composants"
+       }
+      ],
+      "correct": [
+       "10eb0212-60ad-5a1d-8b3a-4c42ababc7e9",
+       "1faca835-822e-5722-8885-0a2abbcd18f4",
+       "cd809ea2-7d70-5aa7-a8b8-d25f3a1e5927"
+      ],
+      "explanation": "asReadonly() permet la lecture partout mais interdit set et update depuis l'extérieur ; l'état est donc modifié à un seul endroit. Cela ne le transforme pas en Observable."
+     },
+     {
+      "id": "6759a5d3-95b6-5856-a403-b71bcc3af534",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que fait routerLink par rapport à un href classique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6d0ef712-17b7-5a5b-a49a-aa65204c2ca9",
+        "position": 1,
+        "label": "Il recharge toute la page plus vite"
+       },
+       {
+        "id": "df0b1fec-8f92-5688-a45e-40030e8826fb",
+        "position": 2,
+        "label": "Il demande au routeur de changer d'écran sans recharger l'application"
+       },
+       {
+        "id": "81e4f8d3-9d6c-5049-9c58-60e2719fbc95",
+        "position": 3,
+        "label": "Il ouvre un nouvel onglet"
+       },
+       {
+        "id": "a41b9dbc-923b-5ff6-baf1-3724e02fb32f",
+        "position": 4,
+        "label": "Il ne fonctionne que pour les liens externes"
+       }
+      ],
+      "correct": [
+       "df0b1fec-8f92-5688-a45e-40030e8826fb"
+      ],
+      "explanation": "routerLink délègue la navigation au routeur Angular : seul le composant affiché change, sans rechargement complet de la page."
+     },
+     {
+      "id": "c4bd92c9-2272-5368-b16b-687e9fe1935b",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Où place-t-on la route joker { path: '**' } ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9e9b43b3-0925-5743-a909-919df5be23ff",
+        "position": 1,
+        "label": "En première position"
+       },
+       {
+        "id": "6a6b7075-cdff-5141-bc00-8f28395c202f",
+        "position": 2,
+        "label": "En dernier, car le routeur retient la première route qui correspond"
+       },
+       {
+        "id": "9a297620-530b-5116-8619-ba35cd3bae88",
+        "position": 3,
+        "label": "N'importe où, l'ordre est sans effet"
+       },
+       {
+        "id": "c60e7f3a-fcba-5ce0-a42f-46eae2d0be3e",
+        "position": 4,
+        "label": "Dans app.config.ts"
+       }
+      ],
+      "correct": [
+       "6a6b7075-cdff-5141-bc00-8f28395c202f"
+      ],
+      "explanation": "Le routeur prend la première route correspondante : un joker placé trop tôt intercepterait toutes les adresses."
+     },
+     {
+      "id": "4f5ecdc4-b4db-5f55-a378-c609ea6ad632",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quel est le type de la valeur d'un paramètre de route comme :id ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "46d4a703-98ef-5784-b1b1-5c1da5a43958",
+        "position": 1,
+        "label": "number"
+       },
+       {
+        "id": "f2f1ba33-a3aa-571c-8fe2-2ecffddf046d",
+        "position": 2,
+        "label": "string"
+       },
+       {
+        "id": "28416347-0937-56ef-840f-bc6dee005c32",
+        "position": 3,
+        "label": "boolean"
+       },
+       {
+        "id": "a92c3464-7f3b-53c7-b85e-be54bd3ea9a6",
+        "position": 4,
+        "label": "Date"
+       }
+      ],
+      "correct": [
+       "f2f1ba33-a3aa-571c-8fe2-2ecffddf046d"
+      ],
+      "explanation": "Les paramètres d'URL sont toujours des chaînes : il faut les convertir, par exemple avec Number(id)."
+     },
+     {
+      "id": "7de1191d-c8f1-5c53-8e08-2a8bc170eba2",
+      "position": 7,
+      "kind": "single",
+      "prompt": "À quoi sert loadComponent avec import() ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "94404326-4f7f-5bb3-bbb9-83fee0cd8b31",
+        "position": 1,
+        "label": "À précharger tous les composants"
+       },
+       {
+        "id": "844d01ab-0861-5b0b-bcdf-1b9a61484de4",
+        "position": 2,
+        "label": "À charger le code d'une route seulement lorsqu'on la visite"
+       },
+       {
+        "id": "7d4d2dac-0f77-5333-942b-aacfb1b20e7e",
+        "position": 3,
+        "label": "À remplacer le template d'un composant"
+       },
+       {
+        "id": "675420b2-c510-5c5f-bebf-c21ec18af7b2",
+        "position": 4,
+        "label": "À créer un service"
+       }
+      ],
+      "correct": [
+       "844d01ab-0861-5b0b-bcdf-1b9a61484de4"
+      ],
+      "explanation": "Le chargement différé crée un fichier séparé pour la route et ne le télécharge qu'à la première visite, ce qui allège le chargement initial."
+     },
+     {
+      "id": "6468e6d9-5361-54d3-8bb6-376d4a966464",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que peut renvoyer une garde CanActivateFn pour rediriger l'utilisateur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "84d34b74-0f7e-55e6-be96-6ba28d79927b",
+        "position": 1,
+        "label": "Une chaîne de caractères"
+       },
+       {
+        "id": "85cce433-e46f-5bb8-9cae-829372704761",
+        "position": 2,
+        "label": "Un UrlTree, par exemple router.createUrlTree(['/connexion'])"
+       },
+       {
+        "id": "fb0a00ba-f07e-5d66-bd6b-b276e38ab58d",
+        "position": 3,
+        "label": "Un composant"
+       },
+       {
+        "id": "a20b5b41-7788-55b8-abd5-6f143175017e",
+        "position": 4,
+        "label": "undefined"
+       }
+      ],
+      "correct": [
+       "85cce433-e46f-5bb8-9cae-829372704761"
+      ],
+      "explanation": "Une garde renvoie true, false ou un UrlTree ; ce dernier redirige la navigation vers une autre adresse."
+     },
+     {
+      "id": "24e0faef-dbb6-5f08-9ed3-83364034671b",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "Une garde de route suffit à protéger les données d'une API d'administration.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "10e2f29e-a6d8-530d-97a6-bb9c1b0b3998",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "c159c3d5-05bd-5da6-98df-0142aa30ec1f",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "c159c3d5-05bd-5da6-98df-0142aa30ec1f"
+      ],
+      "explanation": "La garde s'exécute dans le navigateur et se contourne facilement : le serveur doit vérifier les droits à chaque requête."
+     },
+     {
+      "id": "5c6af226-d659-563a-adfe-e5871553ca75",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Pourquoi déclarer la route taches/nouvelle avant taches/:id ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a04245e6-d6c4-5c23-b932-751beab59ec9",
+        "position": 1,
+        "label": "Par simple convention de style"
+       },
+       {
+        "id": "8fca56b5-c7db-5b13-8cb3-fac136154c98",
+        "position": 2,
+        "label": "Sinon « nouvelle » serait interprétée comme la valeur du paramètre :id"
+       },
+       {
+        "id": "53c920a2-bc4e-5977-9fb7-521533314222",
+        "position": 3,
+        "label": "Parce que les paramètres sont interdits en premier"
+       },
+       {
+        "id": "bb98924d-4745-56c3-9f96-21eb094461e0",
+        "position": 4,
+        "label": "Pour accélérer la compilation"
+       }
+      ],
+      "correct": [
+       "8fca56b5-c7db-5b13-8cb3-fac136154c98"
+      ],
+      "explanation": "Le routeur retient la première route qui correspond : taches/:id acceptant n'importe quel texte, la route précise doit passer avant."
+     }
+    ]
+   }
+  },
+  {
+   "id": "7b28b998-0230-5738-821a-fa03f8009ad7",
+   "position": 4,
+   "title": "Formulaires réactifs",
+   "description": "Construire, valider et faire évoluer des formulaires avec @angular/forms.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "eafa3824-ce9d-515c-a000-ed12be0854b2",
+     "slug": "formulaires-reactifs",
+     "title": "Les formulaires réactifs",
+     "summary": "FormControl, FormGroup, FormBuilder et envoi du formulaire.",
+     "content_md": "## Deux approches pour les formulaires\n\nAngular propose deux façons de gérer un formulaire, toutes deux dans le paquet `@angular/forms` :\n\n| | Formulaires pilotés par le template | Formulaires réactifs |\n|---|---|---|\n| Module à importer | `FormsModule` | `ReactiveFormsModule` |\n| Le modèle est défini | dans le template, avec `[(ngModel)]` | dans la classe TypeScript |\n| Validation | par des attributs HTML (`required`…) | par des fonctions (`Validators.required`…) |\n| Typage | limité | complet |\n| Adapté à | petits formulaires simples | formulaires riches, dynamiques, testables |\n\nCette formation privilégie les **formulaires réactifs** : la structure du formulaire est décrite dans la classe, on peut la tester sans afficher la page, et TypeScript connaît le type de chaque champ. Angular explore aussi de nouvelles approches de formulaires fondées sur les signaux ; tant qu'elles sont présentées comme expérimentales, les formulaires réactifs restent la référence.\n\n## Les briques : `FormControl` et `FormGroup`\n\n- un **`FormControl`** représente **un champ** : sa valeur, son état (valide, modifié, touché…) ;\n- un **`FormGroup`** regroupe plusieurs contrôles sous des noms : c'est le formulaire entier, ou une partie.\n\n```angular-ts\nimport { Component } from '@angular/core';\nimport { FormControl, FormGroup, ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-nouvelle-tache',\n  imports: [ReactiveFormsModule],\n  template: `\n    <form [formGroup]=\"formulaire\" (ngSubmit)=\"enregistrer()\">\n      <label>\n        Titre\n        <input formControlName=\"titre\">\n      </label>\n      <label>\n        Priorité\n        <select formControlName=\"priorite\">\n          <option value=\"basse\">Basse</option>\n          <option value=\"normale\">Normale</option>\n          <option value=\"haute\">Haute</option>\n        </select>\n      </label>\n      <button type=\"submit\">Enregistrer</button>\n    </form>\n  `,\n})\nexport class NouvelleTache {\n  formulaire = new FormGroup({\n    titre: new FormControl('', { nonNullable: true }),\n    priorite: new FormControl('normale', { nonNullable: true }),\n  });\n\n  enregistrer(): void {\n    console.log(this.formulaire.value);\n  }\n}\n```\n\nDans le template :\n\n- `[formGroup]=\"formulaire\"` relie la balise `<form>` au groupe ;\n- `formControlName=\"titre\"` relie un champ au contrôle du même nom ;\n- `(ngSubmit)` est déclenché à l'envoi (bouton `submit` ou touche Entrée), et Angular empêche le rechargement de la page.\n\n## `nonNullable` et le typage\n\nUn formulaire réactif est **typé** : `formulaire.value.titre` est de type `string`. Pourquoi l'option `nonNullable: true` ? Parce qu'un contrôle peut être **réinitialisé** avec `reset()`. Sans l'option, il revient à `null` (son type devient `string | null`) ; avec l'option, il revient à sa **valeur initiale** (`''`), et le type reste `string`.\n\n## `FormBuilder` : la forme courte\n\nÉcrire `new FormControl(...)` pour chaque champ devient vite verbeux. Le service `FormBuilder` propose une syntaxe plus compacte :\n\n```angular-ts\nimport { Component, inject } from '@angular/core';\nimport { FormBuilder, ReactiveFormsModule } from '@angular/forms';\n\n@Component({ /* … même template … */ })\nexport class NouvelleTache {\n  private readonly fb = inject(FormBuilder);\n\n  formulaire = this.fb.nonNullable.group({\n    titre: [''],\n    priorite: ['normale'],\n    echeance: [''],\n  });\n}\n```\n\n`this.fb.nonNullable.group({...})` crée un `FormGroup` dont tous les contrôles sont non nullables. Chaque champ est décrit par un tableau `[valeurInitiale, validateurs]` ; les validateurs sont présentés dans la leçon suivante.\n\n## Lire la valeur\n\n| Expression | Contenu |\n|---|---|\n| `formulaire.value` | un objet avec les valeurs des champs **actifs** |\n| `formulaire.getRawValue()` | un objet avec **toutes** les valeurs, y compris les champs désactivés |\n| `formulaire.controls.titre.value` | la valeur d'un seul champ |\n\n```angular-ts\nenregistrer(): void {\n  const { titre, priorite } = this.formulaire.getRawValue();\n  this.tacheService.ajouter(titre, priorite);\n  this.formulaire.reset();\n}\n```\n\nLe type des propriétés de `value` comporte `| undefined` (un champ désactivé n'y figure pas), alors que `getRawValue()` renvoie des types exacts : c'est souvent le plus pratique pour enregistrer.\n\n## Modifier la valeur depuis le code\n\n```angular-ts\n// remplacer toutes les valeurs (tous les champs sont obligatoires)\nthis.formulaire.setValue({ titre: 'Réviser', priorite: 'haute', echeance: '' });\n\n// modifier seulement certains champs\nthis.formulaire.patchValue({ priorite: 'basse' });\n\n// revenir aux valeurs initiales\nthis.formulaire.reset();\n```\n\n`setValue` exige **tous** les champs et signale une erreur s'il en manque un ; `patchValue` accepte un sous-ensemble. C'est `patchValue` qu'on utilise pour pré-remplir un formulaire de modification.\n\n## Les groupes imbriqués\n\nUn groupe peut contenir d'autres groupes, pour structurer des données liées :\n\n```angular-ts\nformulaire = this.fb.nonNullable.group({\n  nom: [''],\n  adresse: this.fb.nonNullable.group({\n    rue: [''],\n    ville: [''],\n  }),\n});\n```\n\n```html\n<form [formGroup]=\"formulaire\">\n  <input formControlName=\"nom\">\n  <fieldset formGroupName=\"adresse\">\n    <input formControlName=\"rue\">\n    <input formControlName=\"ville\">\n  </fieldset>\n</form>\n```\n\n## Préparer les données avant l'envoi\n\nAvant d'enregistrer, on nettoie souvent les valeurs : espaces superflus, champs facultatifs vides. Cette transformation est une fonction pure, testable seule :\n\n```ts\ninterface ValeursFormulaire {\n  titre: string;\n  priorite: string;\n  echeance: string;\n}\n\ninterface NouvelleTache {\n  titre: string;\n  priorite: string;\n  echeance: string | null;\n}\n\nfunction preparer(v: ValeursFormulaire): NouvelleTache {\n  return {\n    titre: v.titre.trim(),\n    priorite: v.priorite,\n    echeance: v.echeance === \"\" ? null : v.echeance,\n  };\n}\n\nconsole.log(preparer({ titre: \"  Appeler le client \", priorite: \"haute\", echeance: \"\" }));\n```\n\n```text\n{ titre: 'Appeler le client', priorite: 'haute', echeance: null }\n```\n\n## À retenir\n\n- Formulaires réactifs : le modèle est dans la classe ; importez `ReactiveFormsModule`.\n- `FormControl` = un champ, `FormGroup` = un ensemble ; `FormBuilder` les crée en abrégé.\n- `[formGroup]`, `formControlName`, `formGroupName` relient le template au modèle ; `(ngSubmit)` à l'envoi.\n- `nonNullable` : `reset()` revient à la valeur initiale et le type reste exact.\n- `getRawValue()` pour lire, `setValue` (tout) ou `patchValue` (une partie) pour écrire.\n\n## Exercices\n\n### Exercice 1 — Formulaire de contact\n\nCréez avec `FormBuilder` un formulaire non nullable comportant `nom`, `email` et `message` (chaînes vides au départ), et la méthode `envoyer()` qui affiche les valeurs dans la console puis réinitialise le formulaire.\n\n```solution-angular-ts\nimport { Component, inject } from '@angular/core';\nimport { FormBuilder, ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-contact',\n  imports: [ReactiveFormsModule],\n  template: `\n    <form [formGroup]=\"formulaire\" (ngSubmit)=\"envoyer()\">\n      <input formControlName=\"nom\" placeholder=\"Nom\">\n      <input formControlName=\"email\" type=\"email\" placeholder=\"Email\">\n      <textarea formControlName=\"message\"></textarea>\n      <button type=\"submit\">Envoyer</button>\n    </form>\n  `,\n})\nexport class Contact {\n  private readonly fb = inject(FormBuilder);\n  formulaire = this.fb.nonNullable.group({ nom: [''], email: [''], message: [''] });\n\n  envoyer(): void {\n    console.log(this.formulaire.getRawValue());\n    this.formulaire.reset();\n  }\n}\n```\n\n### Exercice 2 — setValue ou patchValue ?\n\nLe formulaire comporte `titre`, `priorite` et `echeance`. Laquelle de ces instructions provoque une erreur, et pourquoi ? `setValue({ titre: 'A' })` ou `patchValue({ titre: 'A' })`.\n\n```solution-text\nsetValue({ titre: 'A' }) provoque une erreur : setValue exige une valeur pour chaque contrôle du groupe,\net priorite et echeance manquent. patchValue accepte un sous-ensemble des champs et ne modifie que titre.\n```\n\n### Exercice 3 — Nettoyer une liste d'étiquettes\n\nUn champ texte contient des étiquettes séparées par des virgules, par exemple `\" urgent, client ,, Urgent \"`. Écrivez `etiquettes(saisie)` qui renvoie les étiquettes en minuscules, sans espaces, sans vides et sans doublons.\n\n```solution-ts\nfunction etiquettes(saisie: string): string[] {\n  const nettoyees = saisie\n    .split(\",\")\n    .map((e) => e.trim().toLowerCase())\n    .filter((e) => e !== \"\");\n  return [...new Set(nettoyees)];\n}\n\nconsole.log(etiquettes(\" urgent, client ,, Urgent \"));\n```\n\n```text\n[ 'urgent', 'client' ]\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "9c7b7bda-3fa5-525c-b69e-2237a8693c4b",
+     "slug": "validation",
+     "title": "La validation",
+     "summary": "Validateurs intégrés et personnalisés, états et messages d'erreur.",
+     "content_md": "## Valider avant d'enregistrer\n\nUn formulaire doit empêcher l'envoi de données incomplètes ou incohérentes, et **expliquer** à l'utilisateur ce qui ne va pas. Avec les formulaires réactifs, les règles de validation sont des **fonctions** associées aux contrôles.\n\n## Les validateurs intégrés\n\n```angular-ts\nimport { Validators } from '@angular/forms';\n\nformulaire = this.fb.nonNullable.group({\n  titre: ['', [Validators.required, Validators.minLength(3), Validators.maxLength(80)]],\n  email: ['', [Validators.required, Validators.email]],\n  estimation: [1, [Validators.min(1), Validators.max(40)]],\n  code: ['', Validators.pattern(/^[A-Z]{3}-\\d{3}$/)],\n});\n```\n\n| Validateur | Erreur produite | Règle |\n|---|---|---|\n| `Validators.required` | `required` | le champ ne doit pas être vide |\n| `Validators.minLength(n)` / `maxLength(n)` | `minlength` / `maxlength` | longueur du texte |\n| `Validators.min(n)` / `max(n)` | `min` / `max` | valeur numérique |\n| `Validators.email` | `email` | format d'adresse électronique |\n| `Validators.pattern(regex)` | `pattern` | expression régulière |\n\nRemarquez que les **clés d'erreur** sont en minuscules (`minlength`), même si le validateur s'écrit `minLength`.\n\n## Les états d'un contrôle\n\nChaque contrôle (et chaque groupe) expose plusieurs états :\n\n| Propriété | Signification |\n|---|---|\n| `valid` / `invalid` | toutes les règles sont respectées / au moins une ne l'est pas |\n| `pristine` / `dirty` | la valeur n'a jamais été modifiée par l'utilisateur / elle l'a été |\n| `untouched` / `touched` | le champ n'a jamais perdu le focus / il l'a perdu au moins une fois |\n| `pending` | une validation asynchrone est en cours |\n| `errors` | `null` si valide, sinon un objet décrivant les erreurs |\n\nPour le champ `titre` vide, `errors` vaut `{ required: true }`. Pour `\"ab\"`, il vaut `{ minlength: { requiredLength: 3, actualLength: 2 } }` : l'objet donne de quoi écrire un message précis.\n\n## Afficher les messages au bon moment\n\nAfficher « Ce champ est obligatoire » dès l'ouverture du formulaire serait agressif. La convention : montrer les erreurs quand le champ a été **touché** (ou modifié).\n\n```html\n<form [formGroup]=\"formulaire\" (ngSubmit)=\"enregistrer()\">\n  <label for=\"titre\">Titre</label>\n  <input id=\"titre\" formControlName=\"titre\">\n\n  @let titre = formulaire.controls.titre;\n  @if (titre.invalid && titre.touched) {\n    @if (titre.hasError('required')) {\n      <p class=\"erreur\">Le titre est obligatoire.</p>\n    } @else if (titre.hasError('minlength')) {\n      <p class=\"erreur\">\n        Au moins {{ titre.getError('minlength').requiredLength }} caractères.\n      </p>\n    }\n  }\n\n  <button type=\"submit\">Enregistrer</button>\n</form>\n```\n\n- `hasError('required')` teste une erreur précise ;\n- `getError('minlength')` renvoie le détail de l'erreur ;\n- `@let` crée une variable locale de template (syntaxe récente ; dans une version plus ancienne, écrivez `formulaire.controls.titre` en entier).\n\nAngular ajoute aussi automatiquement des **classes CSS** aux champs : `ng-valid` / `ng-invalid`, `ng-pristine` / `ng-dirty`, `ng-untouched` / `ng-touched`. On s'en sert pour colorer les champs en erreur :\n\n```css\ninput.ng-invalid.ng-touched {\n  border-color: #c62828;\n}\n```\n\n## Bloquer l'envoi\n\nDeux stratégies, souvent combinées :\n\n```angular-ts\nenregistrer(): void {\n  if (this.formulaire.invalid) {\n    this.formulaire.markAllAsTouched();   // fait apparaître tous les messages\n    return;\n  }\n  // … enregistrement …\n}\n```\n\nDésactiver le bouton tant que le formulaire est invalide (`[disabled]=\"formulaire.invalid\"`) est simple, mais l'utilisateur ne comprend pas toujours pourquoi il ne peut pas cliquer. `markAllAsTouched()` lui montre directement les champs à corriger.\n\n> La validation côté client améliore le confort, mais elle se contourne facilement. Le serveur doit **toujours** revalider les données reçues.\n\n## Écrire son propre validateur\n\nUn validateur est une fonction qui reçoit un contrôle et renvoie `null` (valide) ou un objet d'erreurs (`ValidationErrors`). Par exemple, refuser une échéance dans le passé :\n\n```angular-ts\nimport { AbstractControl, ValidationErrors, ValidatorFn } from '@angular/forms';\n\nexport function dateFuture(): ValidatorFn {\n  return (control: AbstractControl): ValidationErrors | null => {\n    if (!control.value) return null;                       // champ vide : laissez required décider\n    const aujourdHui = new Date().toISOString().slice(0, 10);\n    return control.value >= aujourdHui ? null : { dateFuture: true };\n  };\n}\n\n// echeance: ['', dateFuture()]\n```\n\nLe validateur ne signale pas le champ vide : c'est le rôle de `Validators.required`. Chaque règle reste ainsi indépendante et réutilisable.\n\nLa comparaison de dates au format `AAAA-MM-JJ` (celui des champs `<input type=\"date\">`) peut se faire directement sur les chaînes, car l'ordre alphabétique coïncide avec l'ordre chronologique. Vérifions cette logique en TypeScript :\n\n```ts\nfunction erreurDate(valeur: string, aujourdHui: string): { dateFuture: true } | null {\n  if (!valeur) return null;\n  return valeur >= aujourdHui ? null : { dateFuture: true };\n}\n\nconsole.log(erreurDate(\"2026-03-01\", \"2026-02-15\"));\nconsole.log(erreurDate(\"2026-01-31\", \"2026-02-15\"));\nconsole.log(erreurDate(\"\", \"2026-02-15\"));\n```\n\n```text\nnull\n{ dateFuture: true }\nnull\n```\n\nPasser la date du jour en paramètre rend la fonction **déterministe** : le test donne toujours le même résultat, quel que soit le jour où il est exécuté.\n\n## Valider plusieurs champs ensemble\n\nCertaines règles portent sur plusieurs champs : la confirmation d'un mot de passe, une date de fin postérieure à la date de début. On place alors le validateur sur le **groupe** :\n\n```angular-ts\nexport const motsDePasseIdentiques: ValidatorFn = (groupe) => {\n  const mdp = groupe.get('motDePasse')?.value;\n  const confirmation = groupe.get('confirmation')?.value;\n  return mdp === confirmation ? null : { differents: true };\n};\n\nformulaire = this.fb.nonNullable.group(\n  {\n    motDePasse: ['', [Validators.required, Validators.minLength(12)]],\n    confirmation: ['', Validators.required],\n  },\n  { validators: motsDePasseIdentiques },\n);\n```\n\nL'erreur est alors portée par le groupe : `formulaire.hasError('differents')`.\n\n## Les validateurs asynchrones\n\nVérifier qu'un nom d'utilisateur est libre nécessite d'interroger le serveur : c'est un **validateur asynchrone**, qui renvoie une promesse ou un Observable. Pendant la vérification, le contrôle est à l'état `pending`. On les déclare en troisième position : `['', [validateursSynchrones], [validateursAsynchrones]]`. Angular ne les exécute que lorsque les validateurs synchrones sont satisfaits.\n\n## À retenir\n\n- `Validators.required`, `minLength`, `maxLength`, `min`, `max`, `email`, `pattern`.\n- États : `valid`/`invalid`, `pristine`/`dirty`, `untouched`/`touched`, `pending`, `errors`.\n- Afficher les erreurs quand le champ est touché ; `markAllAsTouched()` à l'envoi d'un formulaire invalide.\n- Un validateur personnalisé renvoie `null` ou un objet d'erreurs ; sur un groupe pour les règles multi-champs.\n- La validation côté client ne remplace jamais celle du serveur.\n\n## Exercices\n\n### Exercice 1 — Un formulaire d'inscription\n\nCréez un formulaire avec `email` (obligatoire, format email) et `age` (nombre, obligatoire, entre 16 et 120).\n\n```solution-angular-ts\nformulaire = this.fb.nonNullable.group({\n  email: ['', [Validators.required, Validators.email]],\n  age: [18, [Validators.required, Validators.min(16), Validators.max(120)]],\n});\n```\n\n### Exercice 2 — Le message d'erreur\n\nÉcrivez le template qui affiche, sous le champ `email` touché, `Adresse obligatoire.` ou `Adresse invalide.` selon l'erreur.\n\n```solution-html\n@if (formulaire.controls.email.touched) {\n  @if (formulaire.controls.email.hasError('required')) {\n    <p class=\"erreur\">Adresse obligatoire.</p>\n  } @else if (formulaire.controls.email.hasError('email')) {\n    <p class=\"erreur\">Adresse invalide.</p>\n  }\n}\n```\n\n### Exercice 3 — Un validateur de mots interdits\n\nÉcrivez la logique d'un validateur : `motInterdit(valeur, interdits)` renvoie `{ motInterdit: 'mot' }` si la valeur contient l'un des mots interdits (sans tenir compte de la casse), sinon `null`.\n\n```solution-ts\nfunction motInterdit(valeur: string, interdits: string[]): { motInterdit: string } | null {\n  const texte = valeur.toLowerCase();\n  const trouve = interdits.find((mot) => texte.includes(mot.toLowerCase()));\n  return trouve === undefined ? null : { motInterdit: trouve };\n}\n\nconsole.log(motInterdit(\"Tâche TEST à supprimer\", [\"test\", \"brouillon\"]));\nconsole.log(motInterdit(\"Préparer la démo\", [\"test\", \"brouillon\"]));\n```\n\n```text\n{ motInterdit: 'test' }\nnull\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "f4720838-5fc5-5b5f-8d0e-e382da9dcae1",
+     "slug": "formulaires-dynamiques",
+     "title": "Formulaires dynamiques",
+     "summary": "FormArray, valueChanges, édition et désactivation.",
+     "content_md": "## Des formulaires qui évoluent\n\nUn formulaire n'est pas toujours figé : on ajoute des sous-tâches une par une, on active un champ selon un choix, on pré-remplit les données à modifier. Les formulaires réactifs se prêtent bien à ces situations, puisque leur structure est un objet TypeScript que l'on peut manipuler.\n\n## Une liste de champs : `FormArray`\n\nUn **`FormArray`** contient un nombre **variable** de contrôles, repérés par leur position. Exemple : les sous-tâches d'une tâche.\n\n```angular-ts\nimport { Component, inject } from '@angular/core';\nimport { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';\n\n@Component({\n  selector: 'app-tache-detaillee',\n  imports: [ReactiveFormsModule],\n  templateUrl: './tache-detaillee.html',\n})\nexport class TacheDetaillee {\n  private readonly fb = inject(FormBuilder);\n\n  formulaire = this.fb.nonNullable.group({\n    titre: ['', Validators.required],\n    sousTaches: this.fb.nonNullable.array<string>([]),\n  });\n\n  get sousTaches() {\n    return this.formulaire.controls.sousTaches;\n  }\n\n  ajouterSousTache(): void {\n    this.sousTaches.push(this.fb.nonNullable.control('', Validators.required));\n  }\n\n  retirerSousTache(index: number): void {\n    this.sousTaches.removeAt(index);\n  }\n}\n```\n\n```html\n<form [formGroup]=\"formulaire\">\n  <input formControlName=\"titre\" placeholder=\"Titre\">\n\n  <div formArrayName=\"sousTaches\">\n    @for (controle of sousTaches.controls; track controle; let i = $index) {\n      <div>\n        <input [formControlName]=\"i\" placeholder=\"Sous-tâche {{ i + 1 }}\">\n        <button type=\"button\" (click)=\"retirerSousTache(i)\">Retirer</button>\n      </div>\n    }\n  </div>\n\n  <button type=\"button\" (click)=\"ajouterSousTache()\">Ajouter une sous-tâche</button>\n</form>\n```\n\n- `formArrayName=\"sousTaches\"` relie le bloc au tableau ;\n- chaque champ est relié par sa **position** : `[formControlName]=\"i\"` ;\n- `track controle` suit chaque contrôle (un objet stable) plutôt que sa position, qui change quand on en retire un ;\n- `push`, `removeAt`, `insert`, `clear` modifient le tableau ; `length` donne le nombre d'éléments.\n\nLa valeur du formulaire contient alors un tableau : `{ titre: 'Préparer le salon', sousTaches: ['Réserver le stand', 'Imprimer les flyers'] }`.\n\n## Réagir aux changements : `valueChanges`\n\nChaque contrôle et chaque groupe expose `valueChanges`, un **Observable** qui émet la nouvelle valeur à chaque modification (les Observables sont détaillés dans le module 5). On peut aussi le convertir en signal avec `toSignal` :\n\n```angular-ts\nimport { computed } from '@angular/core';\nimport { toSignal } from '@angular/core/rxjs-interop';\n\nexport class TacheDetaillee {\n  // …\n  titre = toSignal(this.formulaire.controls.titre.valueChanges, { initialValue: '' });\n  caracteresRestants = computed(() => 80 - this.titre().length);\n}\n```\n\n```html\n<small>{{ caracteresRestants() }} caractères restants</small>\n```\n\nPour une simple action à chaque saisie, on peut aussi s'abonner : `valueChanges.subscribe(valeur => …)`. Il faut alors penser à se désabonner à la destruction du composant (voir le module 5) ; la conversion en signal s'en charge automatiquement.\n\n## Activer et désactiver un champ\n\nUn champ **désactivé** n'est ni modifiable, ni validé, ni inclus dans `value` (mais présent dans `getRawValue()`). On l'active ou le désactive selon le contexte :\n\n```angular-ts\nformulaire = this.fb.nonNullable.group({\n  recurrente: [false],\n  frequence: [{ value: 'hebdomadaire', disabled: true }],\n});\n\nconstructor() {\n  this.formulaire.controls.recurrente.valueChanges\n    .pipe(takeUntilDestroyed())\n    .subscribe((recurrente) => {\n      const frequence = this.formulaire.controls.frequence;\n      if (recurrente) {\n        frequence.enable();\n      } else {\n        frequence.disable();\n      }\n    });\n}\n```\n\n- `{ value: …, disabled: true }` crée un contrôle désactivé dès le départ ;\n- `enable()` et `disable()` changent cet état depuis le code ;\n- `takeUntilDestroyed()` (de `@angular/core/rxjs-interop`) arrête l'abonnement quand le composant est détruit.\n\n> Avec les formulaires réactifs, ne mettez pas l'attribut `[disabled]` sur un champ relié par `formControlName` : Angular vous le signale par un avertissement. Utilisez `disable()` et `enable()` sur le contrôle.\n\n## Un formulaire de modification\n\nPour modifier une tâche existante, on réutilise le même formulaire et on le **pré-remplit** avec `patchValue` :\n\n```angular-ts\nexport class EditionTache {\n  private readonly fb = inject(FormBuilder);\n  private readonly service = inject(TacheService);\n  id = input.required<string>();      // paramètre de route, voir le module 3\n\n  formulaire = this.fb.nonNullable.group({\n    titre: ['', [Validators.required, Validators.minLength(3)]],\n    priorite: ['normale'],\n  });\n\n  constructor() {\n    effect(() => {\n      const tache = this.service.taches().find((t) => t.id === Number(this.id()));\n      if (tache) {\n        this.formulaire.patchValue({ titre: tache.titre, priorite: tache.priorite });\n      }\n    });\n  }\n\n  aDesModifications(): boolean {\n    return this.formulaire.dirty;\n  }\n}\n```\n\nLa méthode `aDesModifications()` est celle qu'attend la garde `quitterGuard` du module 3 : l'utilisateur est prévenu s'il quitte la page sans enregistrer.\n\n## Et les formulaires pilotés par le template ?\n\nPour un formulaire minuscule (un champ de recherche), `[(ngModel)]` reste pratique :\n\n```angular-ts\nimport { FormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-recherche',\n  imports: [FormsModule],\n  template: `<input [(ngModel)]=\"recherche\" placeholder=\"Rechercher\"> <p>{{ recherche }}</p>`,\n})\nexport class Recherche {\n  recherche = '';\n}\n```\n\nDès qu'il y a validation, champs dynamiques ou tests, préférez les formulaires réactifs. Évitez de mélanger les deux approches dans un même formulaire.\n\n## Calculer un récapitulatif\n\nAvant l'enregistrement, on affiche parfois un résumé calculé à partir de la valeur du formulaire. Encore une fonction pure :\n\n```ts\ninterface ValeurTache {\n  titre: string;\n  sousTaches: string[];\n}\n\nfunction recapitulatif(v: ValeurTache): string {\n  const remplies = v.sousTaches.filter((s) => s.trim() !== \"\");\n  const suffixe = remplies.length > 1 ? \"s\" : \"\";\n  return `${v.titre} : ${remplies.length} sous-tâche${suffixe}`;\n}\n\nconsole.log(recapitulatif({ titre: \"Salon\", sousTaches: [\"Stand\", \" \", \"Flyers\"] }));\nconsole.log(recapitulatif({ titre: \"Appel\", sousTaches: [\"Préparer\"] }));\n```\n\n```text\nSalon : 2 sous-tâches\nAppel : 1 sous-tâche\n```\n\n## À retenir\n\n- `FormArray` gère une liste variable de contrôles : `push`, `removeAt`, `formArrayName`, `[formControlName]=\"i\"`.\n- `valueChanges` émet chaque nouvelle valeur ; `toSignal` le transforme en signal.\n- `disable()` / `enable()` pour l'état d'un champ ; un champ désactivé est absent de `value`.\n- `patchValue` pré-remplit un formulaire de modification ; `dirty` indique des modifications.\n- `[(ngModel)]` pour les cas très simples ; ne mélangez pas les deux approches.\n\n## Exercices\n\n### Exercice 1 — Liste de participants\n\nAjoutez à un formulaire un `FormArray` `participants` (emails obligatoires et valides), avec les méthodes `ajouterParticipant()` et `retirerParticipant(index)`.\n\n```solution-angular-ts\nformulaire = this.fb.nonNullable.group({\n  participants: this.fb.nonNullable.array<string>([]),\n});\n\nget participants() {\n  return this.formulaire.controls.participants;\n}\n\najouterParticipant(): void {\n  this.participants.push(this.fb.nonNullable.control('', [Validators.required, Validators.email]));\n}\n\nretirerParticipant(index: number): void {\n  this.participants.removeAt(index);\n}\n```\n\n### Exercice 2 — Le template correspondant\n\nÉcrivez le template qui affiche un champ par participant avec un bouton « Retirer », puis un bouton « Ajouter un participant ».\n\n```solution-html\n<form [formGroup]=\"formulaire\">\n  <div formArrayName=\"participants\">\n    @for (c of participants.controls; track c; let i = $index) {\n      <input type=\"email\" [formControlName]=\"i\">\n      <button type=\"button\" (click)=\"retirerParticipant(i)\">Retirer</button>\n    }\n  </div>\n  <button type=\"button\" (click)=\"ajouterParticipant()\">Ajouter un participant</button>\n</form>\n```\n\n### Exercice 3 — Champ conditionnel\n\nExpliquez pourquoi un champ `frequence` désactivé n'apparaît pas dans `formulaire.value`, et comment lire sa valeur malgré tout.\n\n```solution-text\nUn contrôle désactivé est exclu de la valeur du groupe et de la validation : on considère qu'il ne fait\npas partie de la saisie en cours. Pour obtenir toutes les valeurs, y compris celles des champs désactivés,\non utilise formulaire.getRawValue(), ou formulaire.controls.frequence.value pour ce seul champ.\n```",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "e08f1adc-c05d-57ae-aa26-36314d727d46",
+    "title": "Quiz — Formulaires réactifs",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "90efc5d8-076b-50a8-bfd6-87898fcb8de0",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel module faut-il importer pour utiliser [formGroup] et formControlName ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "de840e9e-f11d-5c42-89d2-84db9fcaeb67",
+        "position": 1,
+        "label": "FormsModule"
+       },
+       {
+        "id": "ccd727de-37a2-5eeb-986e-c64fb3749700",
+        "position": 2,
+        "label": "ReactiveFormsModule"
+       },
+       {
+        "id": "f04d9c84-494b-599e-8099-517765f2e8fa",
+        "position": 3,
+        "label": "HttpClientModule"
+       },
+       {
+        "id": "707fd80f-9f8d-5d7b-9242-87ecf7a28e9f",
+        "position": 4,
+        "label": "RouterModule"
+       }
+      ],
+      "correct": [
+       "ccd727de-37a2-5eeb-986e-c64fb3749700"
+      ],
+      "explanation": "[formGroup], formControlName et FormBuilder relèvent des formulaires réactifs, fournis par ReactiveFormsModule. FormsModule sert à ngModel."
+     },
+     {
+      "id": "332a8dad-5e4d-504a-a09d-d32cd729a9c0",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que représente un FormGroup ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cc7d1677-2be9-5ae5-8923-5c89193aacfd",
+        "position": 1,
+        "label": "Un seul champ"
+       },
+       {
+        "id": "6720d473-67e0-5248-970b-6ef942eafe42",
+        "position": 2,
+        "label": "Un ensemble de contrôles regroupés sous des noms"
+       },
+       {
+        "id": "74cf54e4-b375-5884-9c33-25f4bfd52cfe",
+        "position": 3,
+        "label": "Une règle de validation"
+       },
+       {
+        "id": "a4ad5f98-9091-5b24-9891-f82086aebd4d",
+        "position": 4,
+        "label": "Une route"
+       }
+      ],
+      "correct": [
+       "6720d473-67e0-5248-970b-6ef942eafe42"
+      ],
+      "explanation": "Un FormGroup regroupe plusieurs FormControl (ou groupes, ou tableaux) : c'est le formulaire entier ou l'une de ses parties."
+     },
+     {
+      "id": "1be8ada7-ce5e-5dd7-81c7-eda0a5d43f18",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que fait l'option nonNullable: true sur un FormControl ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "83e45ae5-2ce4-590a-9047-bc238834cc81",
+        "position": 1,
+        "label": "Rend le champ obligatoire"
+       },
+       {
+        "id": "5cf71aa9-d913-5a6b-b2cd-8fc75310b42f",
+        "position": 2,
+        "label": "reset() revient à la valeur initiale et le type reste non nul"
+       },
+       {
+        "id": "85209523-9ae9-59f2-a697-e63d4e8aceb6",
+        "position": 3,
+        "label": "Désactive le champ"
+       },
+       {
+        "id": "e26b3984-5d80-535d-8789-c103ac05e607",
+        "position": 4,
+        "label": "Supprime la validation"
+       }
+      ],
+      "correct": [
+       "5cf71aa9-d913-5a6b-b2cd-8fc75310b42f"
+      ],
+      "explanation": "Sans l'option, reset() remet le contrôle à null et son type devient string | null ; avec elle, il revient à la valeur initiale."
+     },
+     {
+      "id": "81bcd037-a081-5e96-bf98-b4b45b756e00",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle méthode permet de ne modifier que certains champs d'un formulaire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1520ba37-8c0c-50c8-bf8b-055e8faa0001",
+        "position": 1,
+        "label": "setValue"
+       },
+       {
+        "id": "49838022-7963-5b93-af76-9e06fbec5527",
+        "position": 2,
+        "label": "patchValue"
+       },
+       {
+        "id": "bcfa0978-afbd-5039-890f-0726801d815b",
+        "position": 3,
+        "label": "reset"
+       },
+       {
+        "id": "87abe348-3d0c-52bd-8394-d18e8b724718",
+        "position": 4,
+        "label": "getRawValue"
+       }
+      ],
+      "correct": [
+       "49838022-7963-5b93-af76-9e06fbec5527"
+      ],
+      "explanation": "patchValue accepte un sous-ensemble des champs ; setValue exige une valeur pour chaque contrôle et signale une erreur s'il en manque."
+     },
+     {
+      "id": "bda42c22-58b0-525c-a50c-4942ac86955c",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Quelles clés d'erreur correspondent à des validateurs intégrés ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "23a5ae30-bd64-5b14-8a24-6a880ee19780",
+        "position": 1,
+        "label": "required (Validators.required)"
+       },
+       {
+        "id": "c5947be3-e94b-5d23-8960-a0ec76932406",
+        "position": 2,
+        "label": "minlength (Validators.minLength)"
+       },
+       {
+        "id": "ddd70c10-4db9-57c3-86e9-c7f277797941",
+        "position": 3,
+        "label": "email (Validators.email)"
+       },
+       {
+        "id": "bf05f73a-74ae-5958-9328-4ed1f4a7fb25",
+        "position": 4,
+        "label": "obligatoire (Validators.required)"
+       }
+      ],
+      "correct": [
+       "23a5ae30-bd64-5b14-8a24-6a880ee19780",
+       "c5947be3-e94b-5d23-8960-a0ec76932406",
+       "ddd70c10-4db9-57c3-86e9-c7f277797941"
+      ],
+      "explanation": "Les clés d'erreur sont required, minlength, maxlength, min, max, email et pattern, en minuscules. « obligatoire » n'existe pas."
+     },
+     {
+      "id": "12f5b864-1e39-5712-94b9-1c8068df410a",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quand est-il recommandé d'afficher un message d'erreur sous un champ ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2a57f869-4ffe-5cee-9f8b-84704a49fb27",
+        "position": 1,
+        "label": "Dès l'ouverture du formulaire"
+       },
+       {
+        "id": "44827553-a77e-5bca-9391-10cf108fb1f8",
+        "position": 2,
+        "label": "Quand le champ est invalide et a été touché (ou le formulaire soumis)"
+       },
+       {
+        "id": "51d691b2-267a-5f07-8360-942421630af0",
+        "position": 3,
+        "label": "Jamais : le navigateur s'en charge"
+       },
+       {
+        "id": "c43f1fb7-d636-5cd1-824a-5d00d8268cda",
+        "position": 4,
+        "label": "Seulement après l'envoi au serveur"
+       }
+      ],
+      "correct": [
+       "44827553-a77e-5bca-9391-10cf108fb1f8"
+      ],
+      "explanation": "Afficher les erreurs avant toute interaction est agressif ; on attend le focus perdu (touched) ou la tentative d'envoi, avec markAllAsTouched()."
+     },
+     {
+      "id": "16197a57-bd1d-5f3a-8205-878fad5ac428",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que doit renvoyer un validateur personnalisé quand la valeur est valide ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3080c4cc-3e85-5f47-926a-39bd60f1e04e",
+        "position": 1,
+        "label": "true"
+       },
+       {
+        "id": "3de171b0-7b8a-5caa-94fa-a9d1483f9584",
+        "position": 2,
+        "label": "null"
+       },
+       {
+        "id": "b28f6ff3-474c-5f7d-a8e2-88962489a162",
+        "position": 3,
+        "label": "un objet vide {}"
+       },
+       {
+        "id": "ff85178a-022a-5cf7-bafc-ee24baf3ca15",
+        "position": 4,
+        "label": "undefined seulement"
+       }
+      ],
+      "correct": [
+       "3de171b0-7b8a-5caa-94fa-a9d1483f9584"
+      ],
+      "explanation": "Un validateur renvoie null si tout va bien, ou un objet ValidationErrors décrivant l'erreur."
+     },
+     {
+      "id": "ef99a731-a642-5431-adbc-f95e29877ac8",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Où place-t-on un validateur qui compare deux champs (mot de passe et confirmation) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fc2764c1-206f-5f50-bb5b-174c3e328eee",
+        "position": 1,
+        "label": "Sur le premier champ seulement"
+       },
+       {
+        "id": "7aba4150-b5fa-5d31-a1ae-b7924b4253cf",
+        "position": 2,
+        "label": "Sur le FormGroup qui contient les deux champs"
+       },
+       {
+        "id": "804c99e3-8c58-57ea-a17a-c1c53892bc15",
+        "position": 3,
+        "label": "Dans le template"
+       },
+       {
+        "id": "039b49ee-736b-5279-889b-8baafa3a7dae",
+        "position": 4,
+        "label": "Dans app.routes.ts"
+       }
+      ],
+      "correct": [
+       "7aba4150-b5fa-5d31-a1ae-b7924b4253cf"
+      ],
+      "explanation": "Une règle portant sur plusieurs champs se place sur le groupe, qui peut lire les deux contrôles ; l'erreur est portée par le groupe."
+     },
+     {
+      "id": "e795d3da-92e5-5149-ac51-2ac7712eee44",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quelle structure gère une liste de champs de taille variable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f2b44176-7e1b-5003-9e50-d62b5fe969c2",
+        "position": 1,
+        "label": "FormControl"
+       },
+       {
+        "id": "a9e6fd97-4c34-5ff5-8af2-b59ca6704b90",
+        "position": 2,
+        "label": "FormArray"
+       },
+       {
+        "id": "5b3157f4-1379-5a3f-8336-a7fe5de9f140",
+        "position": 3,
+        "label": "FormRecord uniquement"
+       },
+       {
+        "id": "64419b01-1fb3-5c10-b6e9-128170eb1f1d",
+        "position": 4,
+        "label": "Validators"
+       }
+      ],
+      "correct": [
+       "a9e6fd97-4c34-5ff5-8af2-b59ca6704b90"
+      ],
+      "explanation": "FormArray contient un nombre variable de contrôles repérés par leur position, avec push, removeAt, insert et clear."
+     },
+     {
+      "id": "84728230-18f5-552c-bf54-e71d34353952",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Un champ désactivé avec disable() figure dans formulaire.value.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "35d65f08-b039-5e24-b41b-1f2fa653a585",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "2daec97b-3aff-53dd-8ec4-811e2da64a33",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "2daec97b-3aff-53dd-8ec4-811e2da64a33"
+      ],
+      "explanation": "Un contrôle désactivé est exclu de value et de la validation ; getRawValue() permet de récupérer toutes les valeurs, y compris les siennes."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a7d55e1d-bbc5-5345-8168-1d293c327a00",
+   "position": 5,
+   "title": "Communiquer avec une API",
+   "description": "Appeler une API REST avec HttpClient, maîtriser les Observables, puis réaliser une application de gestion de tâches.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "fe1be3c1-49e7-5425-a7ce-d5e70dff9a54",
+     "slug": "httpclient",
+     "title": "HttpClient",
+     "summary": "Configurer HttpClient, lire et écrire des données, gérer les erreurs.",
+     "content_md": "## Une application et son API\n\nJusqu'ici, nos tâches vivaient dans la mémoire du navigateur : un rechargement de la page les efface. Une vraie application les enregistre sur un **serveur**, qui expose une **API** (*Application Programming Interface*), le plus souvent de style **REST** : des adresses (URL) et des **méthodes HTTP** qui décrivent l'action.\n\n| Méthode HTTP | Action | Exemple |\n|---|---|---|\n| `GET` | lire | `GET /api/taches` : la liste |\n| `POST` | créer | `POST /api/taches` : ajouter une tâche |\n| `PUT` ou `PATCH` | modifier (entièrement ou en partie) | `PATCH /api/taches/3` |\n| `DELETE` | supprimer | `DELETE /api/taches/3` |\n\nLes données circulent en **JSON**. Dans cette leçon, l'adresse de l'API est fictive (`/api/taches`) : remplacez-la par celle de votre serveur. Pour vous entraîner sans serveur, vous pouvez utiliser une fausse API locale ou un service public de démonstration.\n\n## Activer HttpClient\n\n`HttpClient` est le service d'Angular pour envoyer des requêtes HTTP. Avec les composants autonomes, on l'active dans `app.config.ts` :\n\n```angular-ts\nimport { ApplicationConfig } from '@angular/core';\nimport { provideRouter } from '@angular/router';\nimport { provideHttpClient, withFetch } from '@angular/common/http';\nimport { routes } from './app.routes';\n\nexport const appConfig: ApplicationConfig = {\n  providers: [provideRouter(routes), provideHttpClient(withFetch())],\n};\n```\n\n`provideHttpClient()` rend `HttpClient` injectable. L'option `withFetch()` demande d'utiliser l'API `fetch` du navigateur, ce qui est notamment utile avec le rendu côté serveur ; selon la version d'Angular, ce comportement peut être déjà actif par défaut. Dans un ancien projet, on importait à la place `HttpClientModule`.\n\n## Lire des données : `get`\n\n```angular-ts\nimport { HttpClient } from '@angular/common/http';\nimport { Injectable, inject } from '@angular/core';\nimport { Observable } from 'rxjs';\n\nexport interface Tache {\n  id: number;\n  titre: string;\n  terminee: boolean;\n}\n\n@Injectable({ providedIn: 'root' })\nexport class TacheApi {\n  private readonly http = inject(HttpClient);\n  private readonly url = '/api/taches';\n\n  lister(): Observable<Tache[]> {\n    return this.http.get<Tache[]>(this.url);\n  }\n}\n```\n\n`get<Tache[]>` indique le **type attendu** de la réponse. Attention : ce type est une promesse faite au compilateur, pas une vérification. Si le serveur renvoie autre chose, TypeScript ne le détectera pas : pour des données peu fiables, validez-les (par exemple avec une bibliothèque de validation de schéma).\n\nLe résultat n'est pas un tableau, mais un **Observable** : un flux de valeurs dans le temps, présenté en détail à la leçon suivante. Retenez deux règles :\n\n1. la requête **n'est envoyée que lorsqu'on s'abonne** à l'Observable ;\n2. pour une requête HTTP, il émet **une seule** valeur (la réponse), puis se termine.\n\n## S'abonner : `subscribe`\n\n```angular-ts\nexport class ListeTaches {\n  private readonly api = inject(TacheApi);\n  taches = signal<Tache[]>([]);\n  chargement = signal(true);\n  erreur = signal<string | null>(null);\n\n  constructor() {\n    this.api.lister().subscribe({\n      next: (liste) => {\n        this.taches.set(liste);\n        this.chargement.set(false);\n      },\n      error: () => {\n        this.erreur.set('Impossible de charger les tâches.');\n        this.chargement.set(false);\n      },\n    });\n  }\n}\n```\n\nL'objet passé à `subscribe` contient trois fonctions possibles : `next` (une valeur arrive), `error` (échec) et `complete` (fin du flux). Les requêtes HTTP se terminent d'elles-mêmes : il n'y a pas besoin de se désabonner.\n\nLe template combine les trois états avec le flux de contrôle :\n\n```html\n@if (chargement()) {\n  <p>Chargement…</p>\n} @else if (erreur(); as message) {\n  <p class=\"erreur\" role=\"alert\">{{ message }}</p>\n} @else {\n  <ul>\n    @for (t of taches(); track t.id) {\n      <li>{{ t.titre }}</li>\n    } @empty {\n      <li>Aucune tâche.</li>\n    }\n  </ul>\n}\n```\n\nPensez toujours à ces **trois états** : chargement, erreur, données. Une application qui n'en gère qu'un seul semble figée ou cassée dès que le réseau ralentit.\n\n## Écrire des données : `post`, `patch`, `delete`\n\n```angular-ts\nexport type NouvelleTache = Omit<Tache, 'id'>;\n\n@Injectable({ providedIn: 'root' })\nexport class TacheApi {\n  private readonly http = inject(HttpClient);\n  private readonly url = '/api/taches';\n\n  lister(): Observable<Tache[]> {\n    return this.http.get<Tache[]>(this.url);\n  }\n\n  creer(tache: NouvelleTache): Observable<Tache> {\n    return this.http.post<Tache>(this.url, tache);\n  }\n\n  modifier(id: number, changements: Partial<Tache>): Observable<Tache> {\n    return this.http.patch<Tache>(`${this.url}/${id}`, changements);\n  }\n\n  supprimer(id: number): Observable<void> {\n    return this.http.delete<void>(`${this.url}/${id}`);\n  }\n}\n```\n\n- `Omit<Tache, 'id'>` : le type `Tache` **sans** l'identifiant, que le serveur attribue ;\n- `Partial<Tache>` : tous les champs deviennent facultatifs, ce qui convient à un `PATCH` ;\n- le second argument de `post` et `patch` est le **corps** de la requête ; Angular le convertit en JSON.\n\nLe composant utilise la réponse du serveur pour mettre à jour son état :\n\n```angular-ts\najouter(titre: string): void {\n  this.api.creer({ titre, terminee: false }).subscribe((creee) => {\n    this.taches.update((liste) => [...liste, creee]);\n  });\n}\n\nsupprimer(id: number): void {\n  this.api.supprimer(id).subscribe(() => {\n    this.taches.update((liste) => liste.filter((t) => t.id !== id));\n  });\n}\n```\n\nOn met l'affichage à jour **après** la réponse du serveur : si l'enregistrement échoue, l'écran ne ment pas.\n\n## Paramètres, en-têtes et erreurs\n\nPour des paramètres de requête (`?terminee=true&page=2`), on utilise `params`, qui encode correctement les valeurs :\n\n```angular-ts\nthis.http.get<Tache[]>(this.url, { params: { terminee: true, page: 2 } });\n```\n\nUne erreur HTTP (réponse 404, 500, serveur injoignable) fait échouer l'Observable avec un objet `HttpErrorResponse`, dont la propriété `status` donne le code. Pour 4xx et 5xx, Angular signale toujours une erreur, contrairement à `fetch` seul, qui ne rejette la promesse que sur un échec réseau.\n\n| Code | Signification | Réaction usuelle |\n|---|---|---|\n| 0 | serveur injoignable, problème réseau | « Vérifiez votre connexion » |\n| 400 | requête invalide | afficher les erreurs de validation |\n| 401 | non authentifié | rediriger vers la connexion |\n| 403 | accès refusé | message d'accès refusé |\n| 404 | introuvable | « Cette tâche n'existe pas » |\n| 500 et plus | erreur du serveur | « Réessayez plus tard » |\n\nLa fonction qui transforme un code en message est pure et testable :\n\n```ts\nfunction messageErreur(status: number): string {\n  if (status === 0) return \"Serveur injoignable : vérifiez votre connexion.\";\n  if (status === 401) return \"Veuillez vous reconnecter.\";\n  if (status === 404) return \"Élément introuvable.\";\n  if (status >= 500) return \"Erreur du serveur : réessayez plus tard.\";\n  return \"La requête a échoué.\";\n}\n\nfor (const code of [0, 404, 503, 400]) {\n  console.log(`${code} -> ${messageErreur(code)}`);\n}\n```\n\n```text\n0 -> Serveur injoignable : vérifiez votre connexion.\n404 -> Élément introuvable.\n503 -> Erreur du serveur : réessayez plus tard.\n400 -> La requête a échoué.\n```\n\n## Bonnes pratiques\n\n- Placez tous les appels dans un **service** : le composant ne connaît ni les URL ni les méthodes HTTP.\n- Ne mettez **aucun secret** dans le code Angular : tout ce qui est envoyé au navigateur est lisible par l'utilisateur.\n- Utilisez un **fichier d'environnement** ou un jeton d'injection pour l'adresse de l'API, qui diffère entre développement et production.\n- Évitez de concaténer des valeurs saisies dans une URL sans les encoder : préférez `params` ou `encodeURIComponent`.\n\n## À retenir\n\n- `provideHttpClient()` dans `app.config.ts` active `HttpClient`.\n- `get`, `post`, `patch`, `delete` renvoient un Observable ; la requête part à l'abonnement.\n- `subscribe({ next, error })` récupère la réponse ou l'échec ; une requête HTTP émet une valeur puis se termine.\n- Gérez toujours trois états : chargement, erreur, données.\n- Un appel HTTP vit dans un service ; une erreur HTTP (`HttpErrorResponse`) porte un `status`.\n\n## Exercices\n\n### Exercice 1 — Un service d'articles\n\nÉcrivez un service `ArticleApi` avec `lister()` (GET `/api/articles`) et `lire(id)` (GET `/api/articles/:id`), pour une interface `Article { id: number; titre: string }`.\n\n```solution-angular-ts\n@Injectable({ providedIn: 'root' })\nexport class ArticleApi {\n  private readonly http = inject(HttpClient);\n\n  lister(): Observable<Article[]> {\n    return this.http.get<Article[]>('/api/articles');\n  }\n\n  lire(id: number): Observable<Article> {\n    return this.http.get<Article>(`/api/articles/${id}`);\n  }\n}\n```\n\n### Exercice 2 — Pourquoi rien ne part ?\n\nUn développeur écrit `this.api.creer(tache);` sans rien d'autre : aucune requête n'est visible dans l'onglet Réseau. Pourquoi ?\n\n```solution-text\nUn Observable est « froid » : la requête HTTP n'est envoyée qu'au moment où l'on s'abonne.\nIl faut écrire this.api.creer(tache).subscribe(...) (ou convertir l'Observable en signal ou\nle consommer avec le pipe async dans un template).\n```\n\n### Exercice 3 — Classer les statuts\n\nÉcrivez `categorie(status)` qui renvoie `succes` (200 à 299), `client` (400 à 499), `serveur` (500 à 599) ou `autre`.\n\n```solution-ts\nfunction categorie(status: number): string {\n  if (status >= 200 && status < 300) return \"succes\";\n  if (status >= 400 && status < 500) return \"client\";\n  if (status >= 500 && status < 600) return \"serveur\";\n  return \"autre\";\n}\n\nconsole.log([200, 204, 301, 404, 500].map(categorie));\n```\n\n```text\n[ 'succes', 'succes', 'autre', 'client', 'serveur' ]\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "892ebe4f-bd8e-52ac-a126-8bd524ca1ace",
+     "slug": "rxjs-intercepteurs",
+     "title": "Observables, signaux et intercepteurs",
+     "summary": "Opérateurs RxJS, toSignal, intercepteurs et bonnes pratiques.",
+     "content_md": "## Qu'est-ce qu'un Observable ?\n\nUn **Observable** (bibliothèque **RxJS**, *Reactive Extensions for JavaScript*) représente un **flux de valeurs dans le temps** : zéro, une ou plusieurs valeurs, qui peuvent arriver n'importe quand. Une promesse ne livre qu'**une** valeur ; un Observable peut en livrer plusieurs : clics, frappes au clavier, messages d'une connexion temps réel.\n\n| | Promesse | Observable |\n|---|---|---|\n| Nombre de valeurs | une | zéro, une ou plusieurs |\n| Démarrage | immédiat | à l'abonnement (`subscribe`) |\n| Annulation | non | oui (désabonnement) |\n| Transformations | `then` | opérateurs (`map`, `filter`…) |\n\nAngular utilise les Observables pour `HttpClient`, `valueChanges` des formulaires, les paramètres de route… Les signaux ont pris la place des Observables pour **l'état** d'un composant ; les Observables restent utiles pour les **flux d'événements** et les opérations asynchrones.\n\n## Les opérateurs et `pipe`\n\nUn **opérateur** transforme un flux. On les enchaîne dans `pipe(...)` :\n\n```angular-ts\nimport { map, filter } from 'rxjs';\n\nthis.http.get<Tache[]>('/api/taches').pipe(\n  map((liste) => liste.filter((t) => !t.terminee)),\n  map((restantes) => restantes.length),\n).subscribe((n) => console.log(`${n} tâches restantes`));\n```\n\nLes opérateurs les plus utiles :\n\n| Opérateur | Rôle |\n|---|---|\n| `map` | transforme chaque valeur |\n| `filter` | ne garde que les valeurs qui satisfont une condition |\n| `tap` | exécute un effet de bord (journalisation) sans modifier la valeur |\n| `catchError` | intercepte une erreur et la remplace |\n| `debounceTime(ms)` | n'émet que si plus rien n'arrive pendant `ms` millisecondes |\n| `distinctUntilChanged` | ignore une valeur identique à la précédente |\n| `switchMap` | passe à un nouvel Observable en **annulant** le précédent |\n\n## Gérer une erreur : `catchError`\n\n```angular-ts\nimport { catchError, of } from 'rxjs';\n\nlister(): Observable<Tache[]> {\n  return this.http.get<Tache[]>(this.url).pipe(\n    catchError((erreur) => {\n      console.error('Échec du chargement', erreur);\n      return of([]);          // un flux qui émet un tableau vide, puis se termine\n    }),\n  );\n}\n```\n\n`of(valeur)` crée un Observable qui émet la valeur fournie. `catchError` doit **renvoyer** un Observable : soit une valeur de remplacement, comme ici, soit une nouvelle erreur avec `throwError(() => new Error('…'))` pour la transmettre au composant.\n\n## Un cas typique : la recherche à la frappe\n\nLa recherche pendant la saisie illustre la puissance des opérateurs. Sans précaution, chaque touche déclencherait une requête, et les réponses pourraient arriver dans le désordre.\n\n```angular-ts\nimport { Component, inject } from '@angular/core';\nimport { FormControl, ReactiveFormsModule } from '@angular/forms';\nimport { toSignal } from '@angular/core/rxjs-interop';\nimport { debounceTime, distinctUntilChanged, switchMap } from 'rxjs';\n\n@Component({\n  selector: 'app-recherche',\n  imports: [ReactiveFormsModule],\n  template: `\n    <input [formControl]=\"champ\" placeholder=\"Rechercher une tâche\">\n    <ul>\n      @for (t of resultats(); track t.id) {\n        <li>{{ t.titre }}</li>\n      }\n    </ul>\n  `,\n})\nexport class Recherche {\n  private readonly api = inject(TacheApi);\n  champ = new FormControl('', { nonNullable: true });\n\n  resultats = toSignal(\n    this.champ.valueChanges.pipe(\n      debounceTime(300),\n      distinctUntilChanged(),\n      switchMap((texte) => this.api.rechercher(texte)),\n    ),\n    { initialValue: [] as Tache[] },\n  );\n}\n```\n\n- `debounceTime(300)` attend 300 ms sans frappe avant de continuer ;\n- `distinctUntilChanged()` évite de relancer la même recherche ;\n- `switchMap` lance la requête et **annule** la précédente si une nouvelle valeur arrive : on ne reçoit jamais une vieille réponse après une récente.\n\nLe même principe, simulé en TypeScript pur : on ne garde que les valeurs qui restent stables, séparées d'un délai suffisant.\n\n```ts\nfunction dernieresSaisies(saisies: { t: number; texte: string }[], delai: number): string[] {\n  const gardees: string[] = [];\n  saisies.forEach((s, i) => {\n    const suivante = saisies[i + 1];\n    if (suivante === undefined || suivante.t - s.t >= delai) {\n      gardees.push(s.texte);\n    }\n  });\n  return gardees;\n}\n\nconst frappes = [\n  { t: 0, texte: \"r\" },\n  { t: 100, texte: \"re\" },\n  { t: 200, texte: \"rev\" },\n  { t: 700, texte: \"revue\" },\n];\nconsole.log(dernieresSaisies(frappes, 300));\n```\n\n```text\n[ 'rev', 'revue' ]\n```\n\nSeules les valeurs suivies d'une pause d'au moins 300 ms déclenchent une requête : deux au lieu de quatre. C'est l'idée de `debounceTime`.\n\n## Observables et signaux : `toSignal`\n\n`toSignal` (de `@angular/core/rxjs-interop`) convertit un Observable en **signal** : on l'utilise alors comme n'importe quel autre signal dans le template, sans s'abonner ni se désabonner à la main.\n\n```angular-ts\nexport class ListeTaches {\n  private readonly api = inject(TacheApi);\n  taches = toSignal(this.api.lister(), { initialValue: [] as Tache[] });\n}\n```\n\n```html\n@for (t of taches(); track t.id) { <li>{{ t.titre }}</li> }\n```\n\nLe signal vaut d'abord `initialValue`, puis la réponse. Sans `initialValue`, il vaut `undefined` tant que rien n'est arrivé. L'abonnement est arrêté automatiquement à la destruction du composant. L'opération inverse, `toObservable(signal)`, existe aussi.\n\nLes versions récentes d'Angular proposent en outre `httpResource` et `resource`, qui exposent directement l'état d'un chargement (valeur, chargement en cours, erreur) sous forme de signaux ; certaines de ces API sont encore marquées expérimentales : vérifiez la documentation de votre version avant de les adopter.\n\n## Se désabonner\n\nUne requête HTTP se termine seule, mais un flux comme `valueChanges` ou un `interval` ne se termine **jamais**. Un abonnement oublié continue à s'exécuter après la destruction du composant : fuite de mémoire et comportements fantômes. Trois solutions :\n\n| Solution | Quand |\n|---|---|\n| `toSignal(...)` | on veut une valeur à afficher |\n| `.pipe(takeUntilDestroyed())` | on s'abonne manuellement dans un contexte d'injection |\n| le pipe `async` dans le template | on affiche directement un Observable |\n\n```html\n@if (taches$ | async; as liste) {\n  <p>{{ liste.length }} tâches</p>\n}\n```\n\nLe pipe `async` (à importer : `AsyncPipe`) s'abonne et se désabonne automatiquement. Par convention, on suffixe les Observables par `$` : `taches$`.\n\n## Les intercepteurs HTTP\n\nUn **intercepteur** est une fonction qui voit **toutes** les requêtes sortantes et toutes les réponses : idéal pour ajouter un en-tête d'authentification, journaliser, ou traiter les erreurs au même endroit.\n\n```angular-ts\nimport { HttpInterceptorFn } from '@angular/common/http';\nimport { inject } from '@angular/core';\nimport { AuthService } from './auth.service';\n\nexport const authInterceptor: HttpInterceptorFn = (requete, suivant) => {\n  const jeton = inject(AuthService).jeton();\n  if (!jeton || !requete.url.startsWith('/api')) {\n    return suivant(requete);\n  }\n  const avecJeton = requete.clone({ setHeaders: { Authorization: `Bearer ${jeton}` } });\n  return suivant(avecJeton);\n};\n```\n\nPoints essentiels :\n\n- une requête est **immuable** : on en crée une copie modifiée avec `clone` ;\n- `suivant(requete)` transmet la requête au maillon suivant ; ne pas l'appeler bloque la requête ;\n- on ne joint le jeton qu'aux requêtes destinées à **votre** API (`/api`) : l'envoyer à un autre domaine divulguerait un identifiant.\n\nOn enregistre les intercepteurs à l'activation de `HttpClient` :\n\n```angular-ts\nprovideHttpClient(withFetch(), withInterceptors([authInterceptor, erreurInterceptor]))\n```\n\nUn second intercepteur, par exemple, redirige vers la connexion quand le serveur répond 401 :\n\n```angular-ts\nexport const erreurInterceptor: HttpInterceptorFn = (requete, suivant) => {\n  const router = inject(Router);\n  return suivant(requete).pipe(\n    catchError((erreur: HttpErrorResponse) => {\n      if (erreur.status === 401) {\n        router.navigate(['/connexion']);\n      }\n      return throwError(() => erreur);\n    }),\n  );\n};\n```\n\nL'erreur est ensuite **relancée** avec `throwError` : le composant qui a fait l'appel peut encore la traiter.\n\n> Où stocker un jeton d'authentification dans le navigateur est un sujet de sécurité à part entière : le stockage local est lisible par tout script de la page. Étudiez les options de votre fournisseur d'authentification (cookies `HttpOnly`, par exemple) avant de choisir.\n\n## À retenir\n\n- Un Observable est un flux de valeurs ; il ne démarre qu'à l'abonnement et s'enchaîne avec `pipe`.\n- Opérateurs : `map`, `filter`, `tap`, `catchError`, `debounceTime`, `distinctUntilChanged`, `switchMap`.\n- `switchMap` annule la requête précédente : parfait pour la recherche à la frappe.\n- `toSignal` (ou `async`, ou `takeUntilDestroyed`) évite les fuites de mémoire.\n- Un intercepteur (`HttpInterceptorFn`, `clone`, `suivant`) agit sur toutes les requêtes ; enregistré par `withInterceptors`.\n\n## Exercices\n\n### Exercice 1 — Remplacer en cas d'erreur\n\nÉcrivez une méthode `titres()` qui renvoie un `Observable<string[]>` : les titres des tâches reçues de `/api/taches` et, en cas d'erreur, un tableau vide.\n\n```solution-angular-ts\ntitres(): Observable<string[]> {\n  return this.http.get<Tache[]>('/api/taches').pipe(\n    map((liste) => liste.map((t) => t.titre)),\n    catchError(() => of([] as string[])),\n  );\n}\n```\n\n### Exercice 2 — Un intercepteur de langue\n\nÉcrivez un intercepteur qui ajoute l'en-tête `Accept-Language: fr` à toutes les requêtes.\n\n```solution-angular-ts\nexport const langueInterceptor: HttpInterceptorFn = (requete, suivant) =>\n  suivant(requete.clone({ setHeaders: { 'Accept-Language': 'fr' } }));\n```\n\n### Exercice 3 — map ou switchMap ?\n\nDans quels cas utilise-t-on `map`, et dans quels cas `switchMap` ?\n\n```solution-text\nmap transforme chaque valeur du flux en une autre valeur ordinaire (un nombre, un objet…).\nswitchMap transforme chaque valeur en un nouvel Observable (par exemple une requête HTTP), s'abonne à lui\net annule celui de la valeur précédente si une nouvelle valeur arrive. On l'utilise pour la recherche à la\nfrappe, ou quand un paramètre de route détermine la requête à envoyer.\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "0b034c8f-8583-51ee-ad95-702ab21b2c56",
+     "slug": "mini-projet",
+     "title": "Mini-projet : gestion de tâches",
+     "summary": "Une application complète : composants, signaux, service, routage, formulaire et API.",
+     "content_md": "## L'objectif\n\nVous allez assembler toute la formation en une application de **gestion de tâches** : liste filtrable, ajout et modification par formulaire réactif, page de détail, synchronisation avec une API, routes protégées par une garde. Chaque étape reprend une notion vue dans les modules précédents ; l'application sera plus durable si vous construisez et testez chaque étape avant de passer à la suivante.\n\nL'API REST est celle de votre choix : nous supposons `GET/POST /api/taches` et `GET/PATCH/DELETE /api/taches/:id`, avec des tâches `{ id, titre, priorite, terminee }`. Pour développer sans serveur, vous pouvez utiliser une fausse API locale.\n\n## Étape 1 : le projet et l'architecture\n\n```bash\nng new gestion-taches\ncd gestion-taches\nng generate service taches/tache-api\nng generate service taches/tache-store\nng generate component taches/liste-taches\nng generate component taches/element-tache\nng generate component taches/formulaire-tache\nng generate component taches/detail-tache\n```\n\nOrganisation visée :\n\n```text\nsrc/app/\n├── app.ts, app.config.ts, app.routes.ts\n└── taches/\n    ├── tache.model.ts        types\n    ├── tache-api.ts          appels HTTP\n    ├── tache-store.ts        état partagé (signaux)\n    ├── liste-taches/         page liste + filtres\n    ├── element-tache/        une ligne de la liste\n    ├── formulaire-tache/     création et modification\n    └── detail-tache/         page de détail\n```\n\nLes noms de fichiers générés varient selon la version de la CLI (suffixe `.component` ou non) ; adaptez les chemins d'import.\n\nLe principe d'architecture : l'**API** ne connaît que HTTP, le **store** gère l'état et les erreurs, les **composants** n'affichent que ce que le store expose.\n\n## Étape 2 : les types et la couche API\n\n```angular-ts\n// tache.model.ts\nexport type Priorite = 'basse' | 'normale' | 'haute';\n\nexport interface Tache {\n  id: number;\n  titre: string;\n  priorite: Priorite;\n  terminee: boolean;\n}\n\nexport type NouvelleTache = Omit<Tache, 'id'>;\n```\n\n```angular-ts\n// tache-api.ts\n@Injectable({ providedIn: 'root' })\nexport class TacheApi {\n  private readonly http = inject(HttpClient);\n  private readonly url = '/api/taches';\n\n  lister(): Observable<Tache[]> {\n    return this.http.get<Tache[]>(this.url);\n  }\n  creer(t: NouvelleTache): Observable<Tache> {\n    return this.http.post<Tache>(this.url, t);\n  }\n  modifier(id: number, changements: Partial<NouvelleTache>): Observable<Tache> {\n    return this.http.patch<Tache>(`${this.url}/${id}`, changements);\n  }\n  supprimer(id: number): Observable<void> {\n    return this.http.delete<void>(`${this.url}/${id}`);\n  }\n}\n```\n\n## Étape 3 : le store avec des signaux\n\nLe store regroupe l'état et les trois états d'une requête (chargement, erreur, données). Les filtres sont des signaux, la liste affichée est un `computed`.\n\n```angular-ts\n// tache-store.ts\nexport type Filtre = 'toutes' | 'a-faire' | 'terminees';\n\n@Injectable({ providedIn: 'root' })\nexport class TacheStore {\n  private readonly api = inject(TacheApi);\n\n  private readonly _taches = signal<Tache[]>([]);\n  readonly chargement = signal(false);\n  readonly erreur = signal<string | null>(null);\n  readonly filtre = signal<Filtre>('toutes');\n\n  readonly taches = this._taches.asReadonly();\n  readonly visibles = computed(() => {\n    switch (this.filtre()) {\n      case 'a-faire':\n        return this._taches().filter((t) => !t.terminee);\n      case 'terminees':\n        return this._taches().filter((t) => t.terminee);\n      default:\n        return this._taches();\n    }\n  });\n  readonly restantes = computed(() => this._taches().filter((t) => !t.terminee).length);\n\n  charger(): void {\n    this.chargement.set(true);\n    this.erreur.set(null);\n    this.api.lister().subscribe({\n      next: (liste) => {\n        this._taches.set(liste);\n        this.chargement.set(false);\n      },\n      error: () => {\n        this.erreur.set('Impossible de charger les tâches.');\n        this.chargement.set(false);\n      },\n    });\n  }\n\n  ajouter(nouvelle: NouvelleTache): Observable<Tache> {\n    return this.api.creer(nouvelle).pipe(\n      tap((creee) => this._taches.update((liste) => [...liste, creee])),\n    );\n  }\n\n  basculer(tache: Tache): void {\n    this.api.modifier(tache.id, { terminee: !tache.terminee }).subscribe((maj) => {\n      this._taches.update((liste) => liste.map((t) => (t.id === maj.id ? maj : t)));\n    });\n  }\n\n  supprimer(id: number): void {\n    this.api.supprimer(id).subscribe(() => {\n      this._taches.update((liste) => liste.filter((t) => t.id !== id));\n    });\n  }\n}\n```\n\nLa logique du filtre est une fonction pure : sortons-la pour la tester. C'est aussi ce que ferait un test unitaire du store.\n\n```ts\ntype Priorite = \"basse\" | \"normale\" | \"haute\";\ntype Filtre = \"toutes\" | \"a-faire\" | \"terminees\";\ninterface Tache { id: number; titre: string; priorite: Priorite; terminee: boolean }\n\nfunction appliquerFiltre(taches: Tache[], filtre: Filtre): Tache[] {\n  switch (filtre) {\n    case \"a-faire\":\n      return taches.filter((t) => !t.terminee);\n    case \"terminees\":\n      return taches.filter((t) => t.terminee);\n    default:\n      return taches;\n  }\n}\n\nconst donnees: Tache[] = [\n  { id: 1, titre: \"Maquettes\", priorite: \"haute\", terminee: true },\n  { id: 2, titre: \"Intégration\", priorite: \"normale\", terminee: false },\n  { id: 3, titre: \"Recette\", priorite: \"basse\", terminee: false },\n];\nconsole.log(appliquerFiltre(donnees, \"a-faire\").map((t) => t.titre));\nconsole.log(appliquerFiltre(donnees, \"terminees\").map((t) => t.titre));\nconsole.log(appliquerFiltre(donnees, \"toutes\").length);\n```\n\n```text\n[ 'Intégration', 'Recette' ]\n[ 'Maquettes' ]\n3\n```\n\n## Étape 4 : les composants d'affichage\n\nLa page liste charge les données à sa création et délègue la ligne à un composant enfant (entrée + sorties, module 2).\n\n```angular-ts\n// element-tache.ts\n@Component({\n  selector: 'app-element-tache',\n  imports: [RouterLink],\n  template: `\n    <li [class.terminee]=\"tache().terminee\">\n      <input type=\"checkbox\" [checked]=\"tache().terminee\"\n             [attr.aria-label]=\"'Terminer ' + tache().titre\" (change)=\"basculer.emit(tache())\">\n      <a [routerLink]=\"['/taches', tache().id]\">{{ tache().titre }}</a>\n      <span class=\"badge\" [class]=\"tache().priorite\">{{ tache().priorite }}</span>\n      <button type=\"button\" (click)=\"supprimer.emit(tache().id)\">Supprimer</button>\n    </li>\n  `,\n})\nexport class ElementTache {\n  tache = input.required<Tache>();\n  basculer = output<Tache>();\n  supprimer = output<number>();\n}\n```\n\n```angular-ts\n// liste-taches.ts\n@Component({\n  selector: 'app-liste-taches',\n  imports: [ElementTache, RouterLink],\n  template: `\n    <h1>Mes tâches ({{ store.restantes() }} à faire)</h1>\n    <a routerLink=\"/taches/nouvelle\">Nouvelle tâche</a>\n\n    <div role=\"group\" aria-label=\"Filtre\">\n      @for (f of filtres; track f.valeur) {\n        <button type=\"button\" [class.actif]=\"store.filtre() === f.valeur\"\n                (click)=\"store.filtre.set(f.valeur)\">{{ f.libelle }}</button>\n      }\n    </div>\n\n    @if (store.chargement()) {\n      <p>Chargement…</p>\n    } @else if (store.erreur(); as message) {\n      <p class=\"erreur\" role=\"alert\">{{ message }}</p>\n      <button type=\"button\" (click)=\"store.charger()\">Réessayer</button>\n    } @else {\n      <ul>\n        @for (t of store.visibles(); track t.id) {\n          <app-element-tache [tache]=\"t\" (basculer)=\"store.basculer($event)\"\n                             (supprimer)=\"store.supprimer($event)\" />\n        } @empty {\n          <li>Aucune tâche à afficher.</li>\n        }\n      </ul>\n    }\n  `,\n})\nexport class ListeTaches {\n  protected readonly store = inject(TacheStore);\n  protected readonly filtres: { valeur: Filtre; libelle: string }[] = [\n    { valeur: 'toutes', libelle: 'Toutes' },\n    { valeur: 'a-faire', libelle: 'À faire' },\n    { valeur: 'terminees', libelle: 'Terminées' },\n  ];\n\n  constructor() {\n    this.store.charger();\n  }\n}\n```\n\nLe template d'`ElementTache` place un `<li>` : il doit donc être utilisé dans un `<ul>`, ce que fait la liste. Le bouton « Réessayer » permet de se remettre d'une erreur réseau sans recharger la page.\n\n## Étape 5 : le formulaire de création et de modification\n\n```angular-ts\n// formulaire-tache.ts\n@Component({\n  selector: 'app-formulaire-tache',\n  imports: [ReactiveFormsModule],\n  template: `\n    <h1>Nouvelle tâche</h1>\n    <form [formGroup]=\"formulaire\" (ngSubmit)=\"enregistrer()\">\n      <label for=\"titre\">Titre</label>\n      <input id=\"titre\" formControlName=\"titre\">\n      @if (titre.touched && titre.invalid) {\n        <p class=\"erreur\">Le titre doit contenir au moins 3 caractères.</p>\n      }\n\n      <label for=\"priorite\">Priorité</label>\n      <select id=\"priorite\" formControlName=\"priorite\">\n        <option value=\"basse\">Basse</option>\n        <option value=\"normale\">Normale</option>\n        <option value=\"haute\">Haute</option>\n      </select>\n\n      <button type=\"submit\" [disabled]=\"envoiEnCours()\">Enregistrer</button>\n      @if (erreur()) {\n        <p class=\"erreur\" role=\"alert\">{{ erreur() }}</p>\n      }\n    </form>\n  `,\n})\nexport class FormulaireTache {\n  private readonly fb = inject(FormBuilder);\n  private readonly store = inject(TacheStore);\n  private readonly router = inject(Router);\n\n  formulaire = this.fb.nonNullable.group({\n    titre: ['', [Validators.required, Validators.minLength(3)]],\n    priorite: ['normale' as Priorite],\n  });\n  envoiEnCours = signal(false);\n  erreur = signal<string | null>(null);\n\n  get titre() {\n    return this.formulaire.controls.titre;\n  }\n\n  aDesModifications(): boolean {\n    return this.formulaire.dirty && !this.envoiEnCours();\n  }\n\n  enregistrer(): void {\n    if (this.formulaire.invalid) {\n      this.formulaire.markAllAsTouched();\n      return;\n    }\n    const { titre, priorite } = this.formulaire.getRawValue();\n    this.envoiEnCours.set(true);\n    this.store.ajouter({ titre: titre.trim(), priorite, terminee: false }).subscribe({\n      next: () => {\n        this.formulaire.markAsPristine();\n        this.router.navigate(['/taches']);\n      },\n      error: () => {\n        this.erreur.set(\"L'enregistrement a échoué. Réessayez.\");\n        this.envoiEnCours.set(false);\n      },\n    });\n  }\n}\n```\n\nPlusieurs notions se combinent ici : validation et `markAllAsTouched` (module 4), signaux pour l'état d'envoi (module 2), injection du `Router` (module 3) et appel HTTP via le store (module 5). Le formulaire est marqué « intact » (`markAsPristine`) avant la navigation, pour que la garde de sortie ne demande pas de confirmation inutile.\n\n## Étape 6 : le détail et le routage\n\n```angular-ts\n// detail-tache.ts\n@Component({\n  selector: 'app-detail-tache',\n  imports: [RouterLink],\n  template: `\n    @if (tache(); as t) {\n      <h1>{{ t.titre }}</h1>\n      <p>Priorité : {{ t.priorite }} · {{ t.terminee ? 'Terminée' : 'À faire' }}</p>\n    } @else {\n      <p>Cette tâche n'existe pas.</p>\n    }\n    <a routerLink=\"/taches\">Retour à la liste</a>\n  `,\n})\nexport class DetailTache {\n  private readonly store = inject(TacheStore);\n  id = input.required<string>();\n  tache = computed(() => this.store.taches().find((t) => t.id === Number(this.id())));\n\n  constructor() {\n    if (this.store.taches().length === 0) {\n      this.store.charger();\n    }\n  }\n}\n```\n\n```angular-ts\n// app.routes.ts\nexport const routes: Routes = [\n  { path: '', redirectTo: 'taches', pathMatch: 'full' },\n  { path: 'taches', component: ListeTaches, title: 'Mes tâches' },\n  {\n    path: 'taches/nouvelle',\n    component: FormulaireTache,\n    title: 'Nouvelle tâche',\n    canDeactivate: [quitterGuard],\n  },\n  { path: 'taches/:id', component: DetailTache, title: 'Détail' },\n  { path: '**', redirectTo: 'taches' },\n];\n```\n\n```angular-ts\n// app.config.ts\nexport const appConfig: ApplicationConfig = {\n  providers: [\n    provideRouter(routes, withComponentInputBinding()),\n    provideHttpClient(withFetch()),\n  ],\n};\n```\n\nL'ordre des routes compte : `taches/nouvelle` est déclarée **avant** `taches/:id`, sinon « nouvelle » serait interprétée comme un identifiant. Le composant racine contient une barre de navigation et un `<router-outlet>`. La garde `quitterGuard` (module 3) prévient l'utilisateur d'une perte de données.\n\n## Étape 7 : vérifier et finaliser\n\nParcourez cette liste avant de considérer le projet terminé :\n\n| Vérification | Comment |\n|---|---|\n| L'application compile en mode production | `ng build` sans erreur ni avertissement |\n| Les trois états sont visibles | chargement, erreur (coupez le serveur), liste vide |\n| Le formulaire valide | titre vide ou trop court : message et envoi bloqué |\n| Rechargement sur `/taches/2` | la page de détail se charge d'elle-même |\n| Adresse inconnue | redirection vers la liste |\n| Accessibilité au clavier | tout est atteignable avec Tab ; les cases ont un libellé |\n| Aucun secret dans le code | l'API gère l'authentification côté serveur |\n\nPour aller plus loin, vous pourriez :\n\n- ajouter la **modification** d'une tâche, en pré-remplissant le formulaire avec `patchValue` (module 4) ;\n- afficher les tâches **par priorité** avec `@switch` ;\n- ajouter une **recherche** avec `debounceTime` et `switchMap` ;\n- écrire des **tests unitaires** pour le store (`ng test`) ;\n- ajouter une **authentification** avec un intercepteur et une garde `canActivate` ;\n- **déployer** le résultat de `ng build` (dossier `dist/`) sur un hébergeur de fichiers statiques, en configurant une redirection vers `index.html` pour que les adresses du routeur fonctionnent au rechargement.\n\n## À retenir\n\n- Séparez les responsabilités : API (HTTP), store (état en signaux), composants (affichage).\n- Gérez toujours chargement, erreur et liste vide ; proposez un moyen de réessayer.\n- Un composant parent possède les données ; l'enfant reçoit des `input()` et émet des `output()`.\n- Ordre des routes : les plus précises avant les paramétrées, le joker en dernier.\n- Validez dans le formulaire pour le confort, et revalidez toujours côté serveur.",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "57c30c53-aef0-5fce-95bb-a73e36b945dd",
+    "title": "Quiz — Communiquer avec une API",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "6f971e88-c7e0-5ae7-bc0e-666e7e89b4b0",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Comment active-t-on HttpClient dans une application à composants autonomes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "898d407a-1d45-5ef8-bd85-e367a85cb5c9",
+        "position": 1,
+        "label": "Avec provideHttpClient() dans app.config.ts"
+       },
+       {
+        "id": "a72968e5-a797-5f98-aed0-593f8451d6ea",
+        "position": 2,
+        "label": "En important HttpClient dans chaque template"
+       },
+       {
+        "id": "e53d2137-81df-5cdb-8136-1264e1653591",
+        "position": 3,
+        "label": "Avec ng add http"
+       },
+       {
+        "id": "6e3c5685-b91a-5f86-a0c4-82f95b97767b",
+        "position": 4,
+        "label": "Il est toujours actif"
+       }
+      ],
+      "correct": [
+       "898d407a-1d45-5ef8-bd85-e367a85cb5c9"
+      ],
+      "explanation": "provideHttpClient() dans les fournisseurs de app.config.ts rend HttpClient injectable. Les anciens projets importaient HttpClientModule."
+     },
+     {
+      "id": "d320be7a-6f8b-5c7e-8780-f8ed911b7272",
+      "position": 2,
+      "kind": "single",
+      "prompt": "À quel moment une requête http.get() est-elle envoyée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8d0e3291-642b-5d37-9d99-9c34a1be020b",
+        "position": 1,
+        "label": "À l'appel de get()"
+       },
+       {
+        "id": "cb7f5084-494c-5eab-91b3-62bf1b45bb9a",
+        "position": 2,
+        "label": "Quand on s'abonne à l'Observable retourné"
+       },
+       {
+        "id": "2648d28e-cf04-5909-805d-2e84b052edae",
+        "position": 3,
+        "label": "À la compilation"
+       },
+       {
+        "id": "4eb93ffd-0296-51eb-9e42-a4f858e6033a",
+        "position": 4,
+        "label": "Au prochain changement de route"
+       }
+      ],
+      "correct": [
+       "cb7f5084-494c-5eab-91b3-62bf1b45bb9a"
+      ],
+      "explanation": "Un Observable HTTP est « froid » : rien ne part tant qu'on ne s'abonne pas (subscribe, toSignal, pipe async)."
+     },
+     {
+      "id": "70d107f7-278e-5609-b8b2-397e58b223ae",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quelle méthode HTTP sert habituellement à créer une ressource ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "aba6f246-449d-5e3e-9bf8-06af75eb0ae5",
+        "position": 1,
+        "label": "GET"
+       },
+       {
+        "id": "4304a63a-95a5-5d57-a591-afa7f6a4a081",
+        "position": 2,
+        "label": "POST"
+       },
+       {
+        "id": "7a4659ea-7562-548a-8a9a-79addcee9ef5",
+        "position": 3,
+        "label": "DELETE"
+       },
+       {
+        "id": "cbc8c95f-3ebc-58d4-8c12-4a38c90da745",
+        "position": 4,
+        "label": "HEAD"
+       }
+      ],
+      "correct": [
+       "4304a63a-95a5-5d57-a591-afa7f6a4a081"
+      ],
+      "explanation": "POST envoie un corps de requête pour créer une ressource ; GET lit, PATCH ou PUT modifient, DELETE supprime."
+     },
+     {
+      "id": "e5a6f82c-d243-562c-ad97-845e40bac677",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que garantit get<Tache[]>(url) sur le contenu de la réponse ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "47d1cad4-c0cf-576b-96fd-8d02f628530e",
+        "position": 1,
+        "label": "Le serveur est obligé de renvoyer des Tache"
+       },
+       {
+        "id": "ba851ce9-7faa-520b-a7ee-95fe6ccc7710",
+        "position": 2,
+        "label": "Rien : c'est une indication de type pour le compilateur, pas une vérification à l'exécution"
+       },
+       {
+        "id": "22b2bcb6-7333-5093-9721-ebf8410abb1a",
+        "position": 3,
+        "label": "Angular valide chaque champ"
+       },
+       {
+        "id": "274eb1fa-2659-5009-8d95-40a34672df2c",
+        "position": 4,
+        "label": "La réponse est convertie en classe Tache"
+       }
+      ],
+      "correct": [
+       "ba851ce9-7faa-520b-a7ee-95fe6ccc7710"
+      ],
+      "explanation": "Le type générique ne fait que guider TypeScript ; si le serveur renvoie autre chose, rien n'est détecté. Il faut valider les données peu fiables."
+     },
+     {
+      "id": "9971f5e0-34f8-557e-8157-52146a2550d2",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Quels états une page qui charge des données doit-elle gérer ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "505e116e-bdc8-5e73-95a5-9c5653c6a425",
+        "position": 1,
+        "label": "Le chargement en cours"
+       },
+       {
+        "id": "95bc921f-f072-5f89-8608-5de8a32dfe51",
+        "position": 2,
+        "label": "L'erreur"
+       },
+       {
+        "id": "69077ed4-aeb1-5f3b-b251-d01943e145e6",
+        "position": 3,
+        "label": "La liste vide"
+       },
+       {
+        "id": "cb19ad43-e2e1-5cb2-b582-2396d2ac55d4",
+        "position": 4,
+        "label": "Le mode hors ligne obligatoire"
+       }
+      ],
+      "correct": [
+       "505e116e-bdc8-5e73-95a5-9c5653c6a425",
+       "95bc921f-f072-5f89-8608-5de8a32dfe51",
+       "69077ed4-aeb1-5f3b-b251-d01943e145e6"
+      ],
+      "explanation": "Chargement, erreur et absence de données sont les cas à prévoir ; sans eux, la page semble figée ou cassée dès que le réseau ralentit."
+     },
+     {
+      "id": "14c81e78-f77b-5731-aa00-de28c86452d8",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quel opérateur annule la requête précédente quand une nouvelle valeur arrive ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0045def2-b8e5-5144-9e92-5b31e86966e6",
+        "position": 1,
+        "label": "map"
+       },
+       {
+        "id": "dc328fe5-4051-5f54-8fd2-838882cae0e2",
+        "position": 2,
+        "label": "tap"
+       },
+       {
+        "id": "87c535a4-fbc5-5e58-a7d4-52576b12ab02",
+        "position": 3,
+        "label": "switchMap"
+       },
+       {
+        "id": "310118eb-c36c-5da7-ac8c-85dadb9d0311",
+        "position": 4,
+        "label": "filter"
+       }
+      ],
+      "correct": [
+       "87c535a4-fbc5-5e58-a7d4-52576b12ab02"
+      ],
+      "explanation": "switchMap passe au nouvel Observable et annule le précédent : idéal pour la recherche à la frappe, où seule la dernière réponse compte."
+     },
+     {
+      "id": "28c2f649-d55f-5ddf-9863-04312ead34de",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que fait debounceTime(300) dans une recherche à la frappe ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c6f48300-603c-5d11-a4af-d8ee3c3650f1",
+        "position": 1,
+        "label": "Retarde toutes les valeurs de 300 ms sans rien supprimer"
+       },
+       {
+        "id": "0fc0be5b-6d13-576c-b0c9-6aa4d5bea6d0",
+        "position": 2,
+        "label": "N'émet une valeur qu'après 300 ms sans nouvelle saisie"
+       },
+       {
+        "id": "710fc0b5-888e-5bfd-96ec-cc840dc2604f",
+        "position": 3,
+        "label": "Limite à 300 résultats"
+       },
+       {
+        "id": "3ce8dd4f-d16b-572f-bd99-64392cb042b0",
+        "position": 4,
+        "label": "Annule la requête après 300 ms"
+       }
+      ],
+      "correct": [
+       "0fc0be5b-6d13-576c-b0c9-6aa4d5bea6d0"
+      ],
+      "explanation": "debounceTime attend une pause dans le flux : les saisies rapprochées sont ignorées et seule la dernière est transmise, ce qui réduit les requêtes."
+     },
+     {
+      "id": "9c4a8af4-1c81-56b9-95f8-b9cd88369461",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Comment éviter une fuite de mémoire avec un Observable qui ne se termine jamais ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d47db8c3-599a-5757-a3b9-c6ff1b4761cc",
+        "position": 1,
+        "label": "Ne rien faire, Angular nettoie tout"
+       },
+       {
+        "id": "1cae27d4-9867-52ce-b8fb-35cc0eaf4ffb",
+        "position": 2,
+        "label": "Utiliser toSignal, le pipe async ou takeUntilDestroyed"
+       },
+       {
+        "id": "f9863cc1-1b84-5c9c-affe-936fe0902f41",
+        "position": 3,
+        "label": "Appeler ngOnInit"
+       },
+       {
+        "id": "ce0949eb-4b43-540d-a6da-b3ab3fab1955",
+        "position": 4,
+        "label": "Utiliser var au lieu de const"
+       }
+      ],
+      "correct": [
+       "1cae27d4-9867-52ce-b8fb-35cc0eaf4ffb"
+      ],
+      "explanation": "Ces trois mécanismes arrêtent l'abonnement à la destruction du composant. Un abonnement oublié continue de s'exécuter inutilement."
+     },
+     {
+      "id": "30cc4266-e98a-59bf-afe5-6fed89647945",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Pourquoi utilise-t-on requete.clone({ ... }) dans un intercepteur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9b49ad1e-c62d-5ef5-bbd7-1760d703aee5",
+        "position": 1,
+        "label": "Pour accélérer la requête"
+       },
+       {
+        "id": "a21908e1-e8e2-5cf7-b879-7dd997339534",
+        "position": 2,
+        "label": "Parce qu'une requête est immuable : on en crée une copie modifiée"
+       },
+       {
+        "id": "fcd5b7c1-09ef-5524-84f4-ee2cfffc3cc2",
+        "position": 3,
+        "label": "Pour annuler la requête"
+       },
+       {
+        "id": "f5e85735-a009-5031-8b75-7cd312c4256e",
+        "position": 4,
+        "label": "Pour changer la méthode en GET"
+       }
+      ],
+      "correct": [
+       "a21908e1-e8e2-5cf7-b879-7dd997339534"
+      ],
+      "explanation": "Les requêtes HttpRequest sont immuables ; clone renvoie une copie avec les en-têtes ou le corps modifiés, transmise à suivant()."
+     },
+     {
+      "id": "517f9826-38fa-572f-9016-aeecfe6a05d4",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Un intercepteur d'authentification doit joindre le jeton à toutes les requêtes, y compris vers d'autres domaines.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ff935924-6fd4-53b9-92e1-add6bc32b966",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "20631226-ee4f-5637-8793-335fe7404495",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "20631226-ee4f-5637-8793-335fe7404495"
+      ],
+      "explanation": "Envoyer le jeton à un domaine tiers divulguerait un identifiant : on ne le joint qu'aux requêtes destinées à sa propre API."
+     }
+    ]
+   }
+  }
+ ]
+}

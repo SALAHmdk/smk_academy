@@ -1,0 +1,1921 @@
+{
+ "course": {
+  "slug": "go-debutant",
+  "title": "Go pour débutants",
+  "subtitle": "Un langage simple et rapide pour les services.",
+  "description": "Go est un langage compilé, simple et performant, très utilisé pour écrire des services web et des outils en ligne de commande. Cette formation part des bases (outils, variables, conditions, boucles), aborde les fonctions, la gestion des erreurs, les slices, maps, structures et interfaces, puis la concurrence avec les goroutines et les canaux. Elle se termine par la réalisation d'une petite API HTTP avec la bibliothèque standard ; chaque leçon propose des exemples exécutés et des exercices corrigés.",
+  "level": "intermediaire",
+  "duration_minutes": 600,
+  "objectives": [
+   "Écrire des programmes Go",
+   "Utiliser goroutines et channels",
+   "Créer une petite API HTTP"
+  ],
+  "prerequisites": [
+   "Bases d'un langage de programmation (variables, conditions, boucles, fonctions)"
+  ],
+  "is_premium": false,
+  "position": 18,
+  "status": "published",
+  "id": "e3b1e70a-0b7a-50db-81b2-46c0ba1f1834",
+  "category_slug": "programmation",
+  "topic": "Go",
+  "cover_label": "Go"
+ },
+ "modules": [
+  {
+   "id": "725dad7c-f6fe-52b5-862e-5eafec0e5556",
+   "position": 1,
+   "title": "Bases et outils",
+   "description": "Installer Go, créer un module, compiler, puis variables, types, conditions et boucles.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "d933402e-3dba-5241-8c72-fe59aa468c71",
+     "slug": "decouvrir-go",
+     "title": "Découvrir Go et ses outils",
+     "summary": "Le langage, go mod init, go run, go build et la mise en forme imposée.",
+     "content_md": "## Qu'est-ce que Go ?\n\n**Go** (souvent appelé *Golang*, du nom de son ancien site web) est un langage de programmation créé chez Google et rendu public en 2009. Il est **open source** (son code est libre) et a été conçu pour rester **simple** : peu de mots-clés, une seule façon de mettre en forme le code, une compilation rapide.\n\nSes principales caractéristiques :\n\n- **compilé** : le code source est transformé en un **exécutable** autonome, que l'on peut copier sur un serveur sans installer Go ;\n- **typé statiquement** : le type de chaque variable est connu à la compilation, ce qui détecte beaucoup d'erreurs avant l'exécution ;\n- **ramasse-miettes** (*garbage collector*) : la mémoire inutilisée est libérée automatiquement ;\n- **concurrence intégrée** : les *goroutines* et les *canaux* (module 4) permettent de mener plusieurs tâches en parallèle ;\n- **bibliothèque standard riche** : serveur HTTP, JSON, tests, cryptographie… sans dépendance externe.\n\nGo est très utilisé pour les **services web et API**, les **outils en ligne de commande** et l'**infrastructure** : Docker et Kubernetes, par exemple, sont écrits en Go.\n\n> Cette formation suppose que vous connaissez déjà les bases d'un autre langage (variables, conditions, boucles). Nous insistons donc sur ce qui est **propre à Go**.\n\n## Installer Go\n\nTéléchargez l'installateur officiel sur le site **go.dev** (rubrique *Download*), puis vérifiez l'installation dans un terminal :\n\n```bash\ngo version\n```\n\nLa commande affiche la version installée, par exemple `go version go1.24.7 linux/amd64` : le numéro et la plateforme dépendent de votre machine. Les exemples de cette formation fonctionnent avec Go 1.22 ou plus récent.\n\nPour écrire du code, un éditeur comme **Visual Studio Code** avec l'extension officielle Go suffit : elle met en forme le code et signale les erreurs pendant la frappe.\n\n## Créer un projet : `go mod init`\n\nUn projet Go est un **module** : un dossier contenant un fichier `go.mod` qui donne son nom au projet. On le crée avec `go mod init` :\n\n```bash\nmkdir bonjour\ncd bonjour\ngo mod init exemple.fr/bonjour\n```\n\nLe fichier `go.mod` généré ressemble à ceci :\n\n```text\nmodule exemple.fr/bonjour\n\ngo 1.24.7\n```\n\n- `module` indique le **chemin du module**, qui sert de préfixe pour importer ses paquets. Par convention, il ressemble à une adresse (`github.com/votre-compte/projet`), mais n'a pas besoin d'exister en ligne pour un projet local ;\n- `go` indique la version de Go attendue par le projet.\n\n## Votre premier programme\n\nCréez un fichier `main.go` dans le dossier :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(\"Bonjour, SMK Academy !\")\n}\n```\n\n```text\nBonjour, SMK Academy !\n```\n\nDécortiquons ces lignes :\n\n- `package main` : tout fichier Go appartient à un **paquet** (*package*). Le paquet `main` est spécial : il produit un programme exécutable ;\n- `import \"fmt\"` : on importe le paquet `fmt` (*format*) de la bibliothèque standard, qui sert à afficher du texte ;\n- `func main()` : la fonction `main` est le **point d'entrée** ; le programme commence ici et s'arrête quand elle se termine ;\n- `fmt.Println` affiche ses arguments suivis d'un retour à la ligne. Le `P` majuscule n'est pas un hasard : en Go, seuls les noms qui commencent par une **majuscule** sont accessibles depuis un autre paquet (module 2).\n\n`Println` accepte plusieurs valeurs et les sépare par un espace :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(\"Total :\", 12*4, \"euros\")\n}\n```\n\n```text\nTotal : 48 euros\n```\n\n## Exécuter et compiler\n\n```bash\ngo run .        # compile et exécute le module du dossier courant\ngo build        # produit un exécutable nommé « bonjour » (bonjour.exe sous Windows)\n./bonjour       # lance l'exécutable\n```\n\n`go run` est idéal pendant le développement ; `go build` produit le fichier à déployer.\n\nLa commande `go` regroupe tous les outils utiles :\n\n| Commande | Rôle |\n|---|---|\n| `go run .` | compiler et exécuter |\n| `go build` | produire un exécutable |\n| `go fmt ./...` | mettre en forme tout le code du module |\n| `go vet ./...` | détecter des erreurs probables (format de `Printf` incorrect…) |\n| `go test ./...` | lancer les tests (module 2) |\n| `go doc fmt.Println` | afficher la documentation d'une fonction |\n| `go mod tidy` | mettre à jour la liste des dépendances dans `go.mod` |\n\nLa notation `./...` signifie « ce dossier et tous ses sous-dossiers ».\n\n## Un compilateur exigeant\n\nGo refuse de compiler un programme qui contient une **variable déclarée mais jamais utilisée**, ou un **paquet importé mais inutilisé**. Par exemple, si `main` contient `x := 3` sans jamais lire `x`, la compilation échoue avec le fichier, la ligne, la colonne, puis ce message :\n\n```text\ndeclared and not used: x\n```\n\nEt pour un import inutile : `\"fmt\" imported and not used`. Cette rigueur peut surprendre au début, mais elle garde le code propre.\n\n## Une mise en forme unique : `gofmt`\n\nEn Go, la mise en forme n'est pas une affaire de goût : l'outil `gofmt` (appelé par `go fmt` et par votre éditeur) l'impose à tout le monde. Indentation par **tabulations**, espaces autour des opérateurs, alignement des commentaires : tout est automatique.\n\nUne règle ne se discute pas : l'**accolade ouvrante reste sur la même ligne** que `func`, `if` ou `for`. Go ajoute automatiquement des points-virgules en fin de ligne ; une accolade placée seule sur la ligne suivante provoque une erreur de syntaxe.\n\nLes commentaires s'écrivent avec `//` (une ligne) ou `/* … */` (plusieurs lignes) :\n\n```go\npackage main\n\nimport \"fmt\"\n\n// main affiche le résultat d'une addition.\nfunc main() {\n\t/* Les commentaires ne sont\n\t   pas exécutés. */\n\tfmt.Println(2 + 3) // affiche 5\n}\n```\n\n```text\n5\n```\n\n> Par convention, un commentaire placé juste avant une fonction commence par son nom (`// main affiche…`). C'est lui qu'affiche `go doc`.\n\n## À retenir\n\n- Go est compilé, typé statiquement, doté d'un ramasse-miettes et d'outils intégrés.\n- `go mod init <chemin>` crée un module (fichier `go.mod`).\n- Un programme exécutable : `package main` + `func main()`.\n- `go run .` pour tester, `go build` pour produire un exécutable, `go fmt` et `go vet` pour la qualité.\n- Variables et imports inutilisés sont des **erreurs de compilation**.\n\n## Exercices\n\n### Exercice 1 — Présentation\n\nÉcrivez un programme qui affiche `Je m'appelle Amina` puis `J'apprends Go` sur deux lignes.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(\"Je m'appelle Amina\")\n\tfmt.Println(\"J'apprends Go\")\n}\n```\n\n```text\nJe m'appelle Amina\nJ'apprends Go\n```\n\n### Exercice 2 — Plusieurs valeurs\n\nAffichez en une seule instruction `Println` le texte `Minutes dans une journée :` suivi du calcul `24 * 60`.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(\"Minutes dans une journée :\", 24*60)\n}\n```\n\n```text\nMinutes dans une journée : 1440\n```\n\n### Exercice 3 — Les bonnes commandes\n\nVous démarrez un projet `meteo`. Donnez, dans l'ordre, les commandes pour créer le dossier, initialiser le module `exemple.fr/meteo`, exécuter le programme, puis produire l'exécutable.\n\n```solution-text\nmkdir meteo\ncd meteo\ngo mod init exemple.fr/meteo\n(écrire main.go avec package main et func main)\ngo run .\ngo build\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "964b596f-f781-5e15-8223-4f090c478bca",
+     "slug": "variables-types",
+     "title": "Variables, types et affichage",
+     "summary": ":=, valeurs zéro, conversions explicites, Printf et chaînes UTF-8.",
+     "content_md": "## Déclarer des variables\n\nGo propose deux façons de déclarer une variable :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tvar prenom string = \"Sofia\" // forme complète : var nom type = valeur\n\tvar age = 25                // le type est déduit de la valeur (int)\n\tville := \"Lyon\"             // forme courte, la plus utilisée dans les fonctions\n\tfmt.Println(prenom, age, ville)\n}\n```\n\n```text\nSofia 25 Lyon\n```\n\n- `var` fonctionne partout, y compris en dehors des fonctions ;\n- `:=` (**déclaration courte**) déclare **et** initialise ; elle n'est autorisée qu'à l'intérieur d'une fonction ;\n- `=` seul **réaffecte** une variable déjà déclarée.\n\nUne fois déclarée, une variable garde son type : `age = \"vingt\"` provoque une erreur de compilation, car `age` est un `int`.\n\nOn peut déclarer et échanger plusieurs variables d'un coup :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 1, 2\n\ta, b = b, a // échange sans variable intermédiaire\n\tfmt.Println(a, b)\n}\n```\n\n```text\n2 1\n```\n\n## Les valeurs zéro\n\nEn Go, une variable déclarée sans valeur n'est **jamais indéfinie** : elle reçoit la **valeur zéro** de son type.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tvar n int\n\tvar f float64\n\tvar b bool\n\tvar s string\n\tfmt.Println(n, f, b)\n\tfmt.Printf(\"%q\\n\", s)\n}\n```\n\n```text\n0 0 false\n\"\"\n```\n\n| Type | Exemples | Valeur zéro |\n|---|---|---|\n| `int` | `42`, `-7` | `0` |\n| `float64` | `3.14`, `0.5` | `0` |\n| `bool` | `true`, `false` | `false` |\n| `string` | `\"Bonjour\"` | `\"\"` (chaîne vide) |\n| `byte` | un octet (alias de `uint8`) | `0` |\n| `rune` | un caractère Unicode (alias de `int32`), `'é'` | `0` |\n\nIl existe aussi des entiers de taille fixe (`int8`, `int32`, `int64`, `uint`…), utiles dans des cas précis ; pour débuter, `int` et `float64` suffisent.\n\n## Les constantes\n\n```go\npackage main\n\nimport \"fmt\"\n\nconst TauxTVA = 0.2\n\nfunc main() {\n\tconst prixHT = 50.0\n\tfmt.Println(prixHT * (1 + TauxTVA))\n}\n```\n\n```text\n60\n```\n\nUne constante est calculée à la compilation et ne peut pas être modifiée. `fmt.Println` affiche `60` et non `60.0` : il n'écrit pas de décimales inutiles.\n\n## Opérateurs et division entière\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(7+2, 7-2, 7*2)\n\tfmt.Println(7 / 2)   // division entière\n\tfmt.Println(7 % 2)   // reste\n\tfmt.Println(7.0 / 2) // division décimale\n}\n```\n\n```text\n9 5 14\n3\n1\n3.5\n```\n\n> Piège classique : entre deux entiers, `/` donne une **division entière** (la partie décimale est perdue). Pour obtenir `3.5`, au moins un des opérandes doit être un nombre décimal.\n\n## Conversions explicites\n\nGo ne convertit **jamais** un type en un autre automatiquement. Multiplier un `int` par un `float64` est une erreur de compilation (`mismatched types int and float64`) : il faut convertir avec `T(valeur)`.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tquantite := 3\n\tprix := 49.9\n\ttotal := float64(quantite) * prix\n\tfmt.Println(total)\n\n\tnote := 15.8\n\tfmt.Println(int(note)) // la conversion en int tronque\n}\n```\n\n```text\n149.7\n15\n```\n\nDeux remarques :\n\n- les nombres décimaux sont stockés de façon approchée (comme dans la plupart des langages) : on arrondit donc à l'affichage, avec `Printf` (voir ci-dessous) ;\n- `int(15.8)` vaut `15` : la conversion **tronque**, elle n'arrondit pas.\n\n## Afficher avec `Printf`\n\n`fmt.Printf` affiche un texte contenant des **verbes de format** (`%d`, `%s`…) remplacés par les valeurs suivantes. Contrairement à `Println`, il n'ajoute pas de retour à la ligne : on termine par `\\n`.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tnom := \"Clavier\"\n\tqte := 3\n\tprix := 49.9\n\tfmt.Printf(\"%s : %d x %.2f € = %.2f €\\n\", nom, qte, prix, float64(qte)*prix)\n\tfmt.Printf(\"%v | %T | %T | %T\\n\", qte, nom, qte, prix)\n\tfmt.Printf(\"[%5d] [%-6s] %t\\n\", 42, \"Go\", true)\n}\n```\n\n```text\nClavier : 3 x 49.90 € = 149.70 €\n3 | string | int | float64\n[   42] [Go    ] true\n```\n\n| Verbe | Usage |\n|---|---|\n| `%v` | valeur dans un format par défaut (fonctionne avec tout) |\n| `%d` | entier |\n| `%.2f` | décimal avec 2 chiffres après la virgule |\n| `%s` / `%q` | chaîne / chaîne entre guillemets |\n| `%t` | booléen |\n| `%T` | type de la valeur |\n| `%5d`, `%-6s` | largeur minimale (alignée à droite, ou à gauche avec `-`) |\n\n`fmt.Sprintf` fonctionne comme `Printf` mais **renvoie** la chaîne au lieu de l'afficher.\n\n> `go vet` signale les incohérences entre verbes et valeurs, par exemple `%d` utilisé avec une chaîne.\n\n## Les chaînes de caractères\n\nUne chaîne Go est une suite d'**octets** encodés en UTF-8. Conséquence importante : `len` compte les octets, pas les caractères.\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"strings\"\n\t\"unicode/utf8\"\n)\n\nfunc main() {\n\tmot := \"été\"\n\tfmt.Println(len(mot), utf8.RuneCountInString(mot))\n\tfmt.Println(strings.ToUpper(mot))\n\tfmt.Println(strings.Contains(\"Bonjour Go\", \"Go\"))\n\tfmt.Println(strings.Repeat(\"=-\", 5))\n\tfmt.Println(strings.TrimSpace(\"   espaces   \") + \"|\")\n}\n```\n\n```text\n5 3\nÉTÉ\ntrue\n=-=-=-=-=-\nespaces|\n```\n\n`é` occupe 2 octets en UTF-8 : `\"été\"` fait 5 octets pour 3 caractères. Le paquet `strings` regroupe les opérations courantes ; `+` concatène deux chaînes.\n\nPour transformer un nombre en texte, utilisez le paquet `strconv` (`strconv.Itoa(42)` donne `\"42\"`) ou `fmt.Sprint`. N'écrivez pas `string(42)` : cela produit le **caractère** de code 42 (`*`), pas le texte `\"42\"`.\n\n## À retenir\n\n- `:=` dans les fonctions, `var` ailleurs ou pour une valeur zéro ; `=` réaffecte.\n- Toute variable a une **valeur zéro** : `0`, `false`, `\"\"`.\n- Aucune conversion implicite : `float64(n)`, `int(x)` (qui tronque).\n- Entre entiers, `/` est une division entière.\n- `Printf` avec `%d`, `%s`, `%.2f`, `%v`, `%T` ; `len` compte des **octets**.\n\n## Exercices\n\n### Exercice 1 — Prix TTC\n\nAvec `prixHT := 19.99` et la constante `tva = 0.2`, affichez `Prix TTC : 23.99 €` (deux décimales).\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\nconst tva = 0.2\n\nfunc main() {\n\tprixHT := 19.99\n\tfmt.Printf(\"Prix TTC : %.2f €\\n\", prixHT*(1+tva))\n}\n```\n\n```text\nPrix TTC : 23.99 €\n```\n\n### Exercice 2 — Heures et minutes\n\nUne vidéo dure `135` minutes. Affichez `2 h 15 min` en utilisant la division entière et le reste.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tduree := 135\n\tfmt.Printf(\"%d h %d min\\n\", duree/60, duree%60)\n}\n```\n\n```text\n2 h 15 min\n```\n\n### Exercice 3 — Octets et caractères\n\nAffichez le nombre d'octets puis le nombre de caractères du mot `\"Noël\"`. Expliquez la différence.\n\n```solution-go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"unicode/utf8\"\n)\n\nfunc main() {\n\tmot := \"Noël\"\n\tfmt.Println(len(mot), utf8.RuneCountInString(mot))\n}\n```\n\n```text\n5 4\n```",
+     "duration_minutes": 40,
+     "position": 2
+    },
+    {
+     "id": "6bd24ed1-8391-565b-9f1a-7c732486f5fd",
+     "slug": "conditions-boucles",
+     "title": "Conditions et boucles",
+     "summary": "if avec initialisation, la boucle for sous toutes ses formes, range et switch.",
+     "content_md": "## Les conditions : `if`\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tnote := 14\n\tif note >= 16 {\n\t\tfmt.Println(\"Très bien\")\n\t} else if note >= 10 {\n\t\tfmt.Println(\"Validé\")\n\t} else {\n\t\tfmt.Println(\"À retravailler\")\n\t}\n}\n```\n\n```text\nValidé\n```\n\nDifférences avec d'autres langages :\n\n- **pas de parenthèses** autour de la condition ;\n- les **accolades sont obligatoires**, même pour une seule instruction ;\n- la condition doit être un **booléen** : `if n { … }` avec un entier ne compile pas. Écrivez `if n != 0`.\n\nLes opérateurs sont classiques : `==`, `!=`, `<`, `<=`, `>`, `>=`, et pour combiner `&&` (et), `||` (ou), `!` (non).\n\n## `if` avec une instruction d'initialisation\n\nUn `if` peut commencer par une courte instruction, séparée de la condition par `;`. La variable ainsi créée n'existe **que dans le `if`** (et ses `else`) :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tpanier := 87\n\tif reste := 100 - panier; reste > 0 {\n\t\tfmt.Println(\"Encore\", reste, \"€ pour la livraison gratuite\")\n\t} else {\n\t\tfmt.Println(\"Livraison gratuite\")\n\t}\n}\n```\n\n```text\nEncore 13 € pour la livraison gratuite\n```\n\nCette forme est omniprésente avec la gestion des erreurs (module 2) : `if err := faire(); err != nil { … }`.\n\n## Une seule boucle : `for`\n\nGo n'a **qu'un seul mot-clé de boucle**, `for`, qui couvre tous les cas.\n\n**Forme classique** (initialisation ; condition ; incrément) :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\ttotal := 0\n\tfor i := 1; i <= 10; i++ {\n\t\ttotal += i\n\t}\n\tfmt.Println(total)\n}\n```\n\n```text\n55\n```\n\n**Forme « tant que »** (comme `while` ailleurs) :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tcapital := 1000.0\n\tannees := 0\n\tfor capital < 1500 {\n\t\tcapital *= 1.1\n\t\tannees++\n\t}\n\tfmt.Printf(\"%d ans, capital : %.2f\\n\", annees, capital)\n}\n```\n\n```text\n5 ans, capital : 1610.51\n```\n\n**Boucle infinie**, interrompue par `break` :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tn := 27\n\tetapes := 0\n\tfor {\n\t\tif n == 1 {\n\t\t\tbreak\n\t\t}\n\t\tif n%2 == 0 {\n\t\t\tn /= 2\n\t\t} else {\n\t\t\tn = 3*n + 1\n\t\t}\n\t\tetapes++\n\t}\n\tfmt.Println(\"Étapes :\", etapes)\n}\n```\n\n```text\nÉtapes : 111\n```\n\n`continue` passe directement au tour suivant. `i++` est une **instruction** en Go, pas une expression : `x := i++` ne compile pas.\n\n## Parcourir avec `range`\n\nDepuis Go 1.22, `range` accepte un entier : `for i := range 3` parcourt `0`, `1`, `2`. Sur une chaîne, `range` donne la **position en octets** et le **caractère** (`rune`) :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tfor i := range 3 {\n\t\tfmt.Print(i, \" \")\n\t}\n\tfmt.Println()\n\n\tfor pos, car := range \"Noël\" {\n\t\tfmt.Printf(\"%d:%c \", pos, car)\n\t}\n\tfmt.Println()\n}\n```\n\n```text\n0 1 2\n0:N 1:o 2:ë 4:l\n```\n\nLa position saute de 2 à 4 car `ë` occupe deux octets. `range` sera aussi l'outil de base pour parcourir les slices et les maps (module 3). Si vous n'avez pas besoin de la position, remplacez-la par `_` (l'**identifiant vide**) : `for _, car := range texte`.\n\n## `switch`\n\n`switch` compare une valeur à plusieurs cas. Contrairement au C ou à JavaScript, **chaque cas s'arrête tout seul** : pas besoin de `break`.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tjour := \"samedi\"\n\tswitch jour {\n\tcase \"samedi\", \"dimanche\":\n\t\tfmt.Println(\"Week-end\")\n\tcase \"mercredi\":\n\t\tfmt.Println(\"Milieu de semaine\")\n\tdefault:\n\t\tfmt.Println(\"Jour ouvré\")\n\t}\n}\n```\n\n```text\nWeek-end\n```\n\nUn `case` peut lister plusieurs valeurs séparées par des virgules. Le mot-clé `fallthrough` force le passage au cas suivant, mais il est rarement utile.\n\nSans expression après `switch`, chaque `case` contient une condition : c'est une alternative lisible à une longue suite de `else if`.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\ttemperature := 31\n\tswitch {\n\tcase temperature >= 30:\n\t\tfmt.Println(\"Canicule\")\n\tcase temperature >= 20:\n\t\tfmt.Println(\"Doux\")\n\tdefault:\n\t\tfmt.Println(\"Frais\")\n\t}\n}\n```\n\n```text\nCanicule\n```\n\nLe premier cas vrai l'emporte : 31 est aussi supérieur à 20, mais seul « Canicule » s'affiche.\n\n## À retenir\n\n- `if` sans parenthèses, accolades obligatoires, condition booléenne.\n- `if x := …; condition` limite la portée de `x` au `if`.\n- `for` est la seule boucle : classique, « tant que », infinie avec `break`.\n- `range` parcourt un entier, une chaîne (positions en octets + runes), puis slices et maps.\n- `switch` : pas de `break`, plusieurs valeurs par `case`, forme sans expression.\n\n## Exercices\n\n### Exercice 1 — Table de multiplication\n\nAffichez la table de 7 de `7 x 1 = 7` à `7 x 5 = 35`.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tfor i := 1; i <= 5; i++ {\n\t\tfmt.Printf(\"7 x %d = %d\\n\", i, 7*i)\n\t}\n}\n```\n\n```text\n7 x 1 = 7\n7 x 2 = 14\n7 x 3 = 21\n7 x 4 = 28\n7 x 5 = 35\n```\n\n### Exercice 2 — FizzBuzz\n\nPour les nombres de 1 à 15, affichez `Fizz` pour les multiples de 3, `Buzz` pour les multiples de 5, `FizzBuzz` pour les multiples des deux, sinon le nombre. Utilisez un `switch` sans expression et affichez tout sur une ligne.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tfor i := 1; i <= 15; i++ {\n\t\tswitch {\n\t\tcase i%15 == 0:\n\t\t\tfmt.Print(\"FizzBuzz \")\n\t\tcase i%3 == 0:\n\t\t\tfmt.Print(\"Fizz \")\n\t\tcase i%5 == 0:\n\t\t\tfmt.Print(\"Buzz \")\n\t\tdefault:\n\t\t\tfmt.Print(i, \" \")\n\t\t}\n\t}\n\tfmt.Println()\n}\n```\n\n```text\n1 2 Fizz 4 Buzz Fizz 7 8 Fizz Buzz 11 Fizz 13 14 FizzBuzz\n```\n\nLe cas `i%15 == 0` doit venir **en premier** : sinon 15 serait capturé par le cas « multiple de 3 ».\n\n### Exercice 3 — Compter les voyelles\n\nComptez les voyelles (`a`, `e`, `i`, `o`, `u`, `y`) du mot `\"programmation\"` avec `range` et `strings.ContainsRune`.\n\n```solution-go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfunc main() {\n\tvoyelles := 0\n\tfor _, c := range \"programmation\" {\n\t\tif strings.ContainsRune(\"aeiouy\", c) {\n\t\t\tvoyelles++\n\t\t}\n\t}\n\tfmt.Println(voyelles)\n}\n```\n\n```text\n5\n```",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "0c226da0-1c09-5bd9-abe4-d7edc11b8ec6",
+    "title": "Quiz — Bases et outils",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "89271605-7b08-5a8b-9a36-10cd5ad1b695",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle combinaison est indispensable pour produire un programme exécutable en Go ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d97b331e-4251-5233-b9c9-9016afeda6a4",
+        "position": 1,
+        "label": "package app et func start()"
+       },
+       {
+        "id": "f25792d4-3b27-5274-af19-0086ab8a339b",
+        "position": 2,
+        "label": "package main et func main()"
+       },
+       {
+        "id": "a75e30e6-247f-5fc5-affd-21c2873a8a65",
+        "position": 3,
+        "label": "import \"fmt\" et func main()"
+       },
+       {
+        "id": "9c47cf57-6b9b-5d7c-84f2-72c05897c995",
+        "position": 4,
+        "label": "Un fichier go.sum"
+       }
+      ],
+      "correct": [
+       "f25792d4-3b27-5274-af19-0086ab8a339b"
+      ],
+      "explanation": "Le paquet main produit un exécutable et sa fonction main est le point d'entrée. L'import de fmt n'est nécessaire que pour afficher."
+     },
+     {
+      "id": "61f28533-c92f-50e1-867e-5c54e9551fb3",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que fait la commande go mod init exemple.fr/meteo ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0b6d633e-5f2d-56d1-a64b-e8e823813ef8",
+        "position": 1,
+        "label": "Elle télécharge Go"
+       },
+       {
+        "id": "066d9c50-0922-5861-8c09-9988211a9faa",
+        "position": 2,
+        "label": "Elle crée le fichier go.mod qui définit le module exemple.fr/meteo"
+       },
+       {
+        "id": "92645182-b836-587b-9afc-1ad4065a8b12",
+        "position": 3,
+        "label": "Elle compile le programme"
+       },
+       {
+        "id": "7e4984d6-9860-5c3c-a5cb-507ce280bcca",
+        "position": 4,
+        "label": "Elle publie le projet sur Internet"
+       }
+      ],
+      "correct": [
+       "066d9c50-0922-5861-8c09-9988211a9faa"
+      ],
+      "explanation": "go mod init crée go.mod ; le chemin du module sert de préfixe d'import et n'a pas besoin d'exister en ligne."
+     },
+     {
+      "id": "30af72b3-0da1-5294-973a-8b1666b9771f",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que se passe-t-il si une fonction déclare x := 3 sans jamais utiliser x ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "56580a44-a63a-59dc-b8f3-1eb209445c38",
+        "position": 1,
+        "label": "Rien, x est ignorée"
+       },
+       {
+        "id": "d3cb40a0-be37-5235-b139-1f556a3e304a",
+        "position": 2,
+        "label": "Un avertissement s'affiche mais le programme s'exécute"
+       },
+       {
+        "id": "b4789822-2f21-5e77-b190-82db6bd4f9d3",
+        "position": 3,
+        "label": "La compilation échoue (declared and not used)"
+       },
+       {
+        "id": "5d3b57c9-09b5-556f-8ba7-c5aa9b461d7b",
+        "position": 4,
+        "label": "x vaut 0"
+       }
+      ],
+      "correct": [
+       "b4789822-2f21-5e77-b190-82db6bd4f9d3"
+      ],
+      "explanation": "Go considère une variable locale inutilisée comme une erreur de compilation, tout comme un import inutilisé."
+     },
+     {
+      "id": "3fab6500-ccc2-5ec1-a037-d8466d66c91f",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que vaut 7 / 2 lorsque les deux opérandes sont des int ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c2016009-41aa-5d24-8108-7935059d4e99",
+        "position": 1,
+        "label": "3.5"
+       },
+       {
+        "id": "e371f409-ce09-5191-8450-9f1bafab5cb5",
+        "position": 2,
+        "label": "3"
+       },
+       {
+        "id": "5fa8980e-ed91-54f1-91a6-809f423fd801",
+        "position": 3,
+        "label": "4"
+       },
+       {
+        "id": "3f2b99e0-bc32-57e5-a86b-004f44dc9b5a",
+        "position": 4,
+        "label": "Une erreur de compilation"
+       }
+      ],
+      "correct": [
+       "e371f409-ce09-5191-8450-9f1bafab5cb5"
+      ],
+      "explanation": "Entre deux entiers, / est une division entière : la partie décimale est perdue. Il faut un float64 pour obtenir 3.5."
+     },
+     {
+      "id": "83535e5d-2375-5e26-bbb8-428af1a29d49",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quelle est la valeur d'une variable déclarée par var s string ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9c173905-5902-56e7-b60e-455f28495ad4",
+        "position": 1,
+        "label": "nil"
+       },
+       {
+        "id": "9bd268b3-3db4-513e-97d7-526fc04fa413",
+        "position": 2,
+        "label": "undefined"
+       },
+       {
+        "id": "54c1a714-548b-5a35-8a2f-b78decfb3673",
+        "position": 3,
+        "label": "\"\" (chaîne vide)"
+       },
+       {
+        "id": "1429cdcd-e8c2-57d5-9144-419d506324ed",
+        "position": 4,
+        "label": "\" \" (un espace)"
+       }
+      ],
+      "correct": [
+       "54c1a714-548b-5a35-8a2f-b78decfb3673"
+      ],
+      "explanation": "Toute variable reçoit la valeur zéro de son type : \"\" pour une chaîne, 0 pour un nombre, false pour un booléen."
+     },
+     {
+      "id": "5e3e6216-9e3d-57ce-927b-7dc57ad924bf",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que vaut len(\"été\") ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bcd7d99a-f5ca-5f8d-90d7-0c55d2e22034",
+        "position": 1,
+        "label": "3"
+       },
+       {
+        "id": "324e1486-0286-570f-b4ac-903596ea4448",
+        "position": 2,
+        "label": "5"
+       },
+       {
+        "id": "c0692a07-1153-525c-89f2-737d97156bc6",
+        "position": 3,
+        "label": "6"
+       },
+       {
+        "id": "3ba641dd-1413-50cc-b87f-3a58084645de",
+        "position": 4,
+        "label": "2"
+       }
+      ],
+      "correct": [
+       "324e1486-0286-570f-b4ac-903596ea4448"
+      ],
+      "explanation": "len compte les octets : chaque é occupe 2 octets en UTF-8, donc 2 + 1 + 2 = 5. utf8.RuneCountInString renverrait 3."
+     },
+     {
+      "id": "93113835-abba-551a-b5b3-8415670ff291",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Parmi ces affirmations sur les boucles et conditions en Go, lesquelles sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b2d48d03-b24b-562f-ad62-51515592ad4c",
+        "position": 1,
+        "label": "for est le seul mot-clé de boucle."
+       },
+       {
+        "id": "3009ac6d-d66b-5e1c-872d-33887dabcec9",
+        "position": 2,
+        "label": "Les accolades d'un if sont obligatoires."
+       },
+       {
+        "id": "554c3b2f-7c7c-542e-8c6f-99f618404ecf",
+        "position": 3,
+        "label": "Un case de switch doit se terminer par break."
+       },
+       {
+        "id": "7bacf94c-8646-5249-8fb9-7e22a0599c10",
+        "position": 4,
+        "label": "if n { … } est valide si n est un int non nul."
+       }
+      ],
+      "correct": [
+       "b2d48d03-b24b-562f-ad62-51515592ad4c",
+       "3009ac6d-d66b-5e1c-872d-33887dabcec9"
+      ],
+      "explanation": "Go n'a que for, et les accolades sont obligatoires. Chaque case de switch s'arrête seul, sans break, et la condition d'un if doit être un booléen."
+     },
+     {
+      "id": "05b403c7-5613-565c-96af-0acb4732f25a",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quel verbe de Printf affiche un décimal avec deux chiffres après la virgule ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "10bdcba2-2834-55cb-8a12-e780fce9a7b5",
+        "position": 1,
+        "label": "%d"
+       },
+       {
+        "id": "6887f0e4-6ec1-5611-a6f2-d00d3ccf12bf",
+        "position": 2,
+        "label": "%v"
+       },
+       {
+        "id": "9d94fbdb-dd4b-5d72-81b0-359982332526",
+        "position": 3,
+        "label": "%.2f"
+       },
+       {
+        "id": "53fbd71c-36b9-52a1-9c02-86cb665787d6",
+        "position": 4,
+        "label": "%2d"
+       }
+      ],
+      "correct": [
+       "9d94fbdb-dd4b-5d72-81b0-359982332526"
+      ],
+      "explanation": "%.2f formate un nombre décimal avec 2 décimales ; %d est réservé aux entiers et %v utilise le format par défaut."
+     },
+     {
+      "id": "3ab13c50-ca3b-5ab7-b7b0-62fc683d78b5",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Avec quantite := 3 (int) et prix := 9.5 (float64), quelle expression compile ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0af2f6a5-35d5-57ba-9a0d-153407284174",
+        "position": 1,
+        "label": "quantite * prix"
+       },
+       {
+        "id": "a9faf113-b7f6-53ca-b1a2-4e4f039b4c03",
+        "position": 2,
+        "label": "float64(quantite) * prix"
+       },
+       {
+        "id": "3440c157-f2ff-59f1-9943-3cc7042d77ad",
+        "position": 3,
+        "label": "quantite * int(prix) * 1.0 + prix"
+       },
+       {
+        "id": "10e61f03-d817-50db-aeb9-8eddb09d987e",
+        "position": 4,
+        "label": "(quantite * prix).(float64)"
+       }
+      ],
+      "correct": [
+       "a9faf113-b7f6-53ca-b1a2-4e4f039b4c03"
+      ],
+      "explanation": "Go ne mélange jamais deux types automatiquement : il faut convertir explicitement l'int en float64 avec float64(quantite)."
+     },
+     {
+      "id": "92bb6430-d86f-506a-b612-e4b858165bf7",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Dans if total := calculer(); total > 100 { … }, la variable total reste utilisable après le if.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3e785e6b-0eb0-5d5c-a010-ad59749f1b22",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "a022e5df-eb4a-53d4-9e64-dc7f0802943a",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "a022e5df-eb4a-53d4-9e64-dc7f0802943a"
+      ],
+      "explanation": "Une variable déclarée dans l'instruction d'initialisation d'un if n'existe que dans ce if et ses branches else."
+     }
+    ]
+   }
+  },
+  {
+   "id": "1ac06b31-49de-56a2-8743-5317186be1db",
+   "position": 2,
+   "title": "Fonctions, erreurs et paquets",
+   "description": "Écrire des fonctions, gérer les erreurs à la manière de Go, organiser et tester son code.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "5b647439-22e3-53b4-9da0-0603df8a0529",
+     "slug": "fonctions",
+     "title": "Les fonctions",
+     "summary": "Retours multiples, fonctions variadiques, fonctions comme valeurs et fermetures.",
+     "content_md": "## Déclarer une fonction\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc prixTTC(prixHT float64, taux float64) float64 {\n\treturn prixHT * (1 + taux)\n}\n\nfunc main() {\n\tfmt.Println(prixTTC(100, 0.2))\n\tfmt.Printf(\"%.2f\\n\", prixTTC(19.99, 0.055))\n}\n```\n\n```text\n120\n21.09\n```\n\n- `func` introduit la fonction, suivie de son nom et de ses **paramètres** (nom puis type) ;\n- le **type de retour** s'écrit après les parenthèses ;\n- `return` renvoie la valeur.\n\nQuand plusieurs paramètres consécutifs ont le même type, on peut ne l'écrire qu'une fois : `func prixTTC(prixHT, taux float64) float64`.\n\n## Plusieurs valeurs de retour\n\nUne fonction Go peut renvoyer **plusieurs valeurs**. C'est une caractéristique centrale du langage, utilisée notamment pour renvoyer un résultat **et** une erreur.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc division(a, b int) (int, int) {\n\treturn a / b, a % b\n}\n\nfunc main() {\n\tq, r := division(17, 5)\n\tfmt.Println(\"quotient :\", q, \"reste :\", r)\n\n\tq2, _ := division(20, 6) // _ ignore la seconde valeur\n\tfmt.Println(q2)\n}\n```\n\n```text\nquotient : 3 reste : 2\n3\n```\n\nL'**identifiant vide** `_` permet d'ignorer une valeur qui ne vous intéresse pas (rappel : une variable déclarée mais inutilisée est une erreur de compilation).\n\nLes valeurs de retour peuvent aussi être **nommées** : elles sont alors déclarées avec leur valeur zéro, et un `return` seul les renvoie.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc minMax(a, b, c int) (min, max int) {\n\tmin, max = a, a\n\tfor _, v := range []int{b, c} {\n\t\tif v < min {\n\t\t\tmin = v\n\t\t}\n\t\tif v > max {\n\t\t\tmax = v\n\t\t}\n\t}\n\treturn\n}\n\nfunc main() {\n\tfmt.Println(minMax(8, 3, 12))\n}\n```\n\n```text\n3 12\n```\n\n> Les retours nommés documentent bien la signature, mais le `return` « nu » nuit à la lisibilité dans une longue fonction. Réservez-le aux fonctions courtes.\n\n`[]int{b, c}` est une *slice* (liste) que nous étudierons au module 3.\n\n## Fonctions variadiques\n\nUn paramètre précédé de `...` accepte **un nombre variable d'arguments** ; dans la fonction, il se comporte comme une slice.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc somme(nombres ...int) int {\n\ttotal := 0\n\tfor _, n := range nombres {\n\t\ttotal += n\n\t}\n\treturn total\n}\n\nfunc main() {\n\tfmt.Println(somme())\n\tfmt.Println(somme(4, 8, 15))\n\tnotes := []int{12, 16, 9}\n\tfmt.Println(somme(notes...)) // « déplie » une slice existante\n}\n```\n\n```text\n0\n27\n37\n```\n\n`fmt.Println` lui-même est variadique : c'est pourquoi il accepte autant d'arguments que vous voulez.\n\n## Les fonctions sont des valeurs\n\nUne fonction peut être rangée dans une variable, passée en argument ou renvoyée par une autre fonction. Son type s'écrit `func(paramètres) retour`.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc appliquer(f func(int) int, valeurs ...int) {\n\tfor _, v := range valeurs {\n\t\tfmt.Print(f(v), \" \")\n\t}\n\tfmt.Println()\n}\n\nfunc main() {\n\tdouble := func(n int) int { return n * 2 } // fonction anonyme\n\tappliquer(double, 1, 2, 3)\n\tappliquer(func(n int) int { return n * n }, 1, 2, 3)\n}\n```\n\n```text\n2 4 6\n1 4 9\n```\n\n## Les fermetures (*closures*)\n\nUne fonction anonyme peut **capturer** les variables qui l'entourent et les conserver d'un appel à l'autre : c'est une **fermeture**.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc nouveauCompteur() func() int {\n\tn := 0\n\treturn func() int {\n\t\tn++\n\t\treturn n\n\t}\n}\n\nfunc main() {\n\ttickets := nouveauCompteur()\n\tfmt.Println(tickets(), tickets(), tickets())\n\n\tautre := nouveauCompteur() // un compteur indépendant\n\tfmt.Println(autre())\n}\n```\n\n```text\n1 2 3\n1\n```\n\nChaque appel à `nouveauCompteur` crée une nouvelle variable `n`, propre à la fonction renvoyée.\n\n## Passage par valeur\n\nEn Go, les arguments sont **copiés** : modifier un paramètre ne change pas la variable de l'appelant.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc augmenter(n int) {\n\tn += 10\n}\n\nfunc main() {\n\tx := 5\n\taugmenter(x)\n\tfmt.Println(x)\n}\n```\n\n```text\n5\n```\n\nPour qu'une fonction modifie une variable de l'appelant, on lui passe un **pointeur** (module 3) ou, plus simplement, on **renvoie** la nouvelle valeur.\n\n## À retenir\n\n- `func nom(a, b int) (int, error)` : paramètres typés, retours après les parenthèses.\n- Plusieurs valeurs de retour ; `_` pour en ignorer une.\n- `...T` pour un nombre variable d'arguments ; `liste...` pour déplier une slice.\n- Les fonctions sont des valeurs ; une fermeture capture ses variables.\n- Les arguments sont passés **par copie**.\n\n## Exercices\n\n### Exercice 1 — Pair ou impair\n\nÉcrivez `estPair(n int) bool` et affichez le résultat pour 4 et 7.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\nfunc estPair(n int) bool {\n\treturn n%2 == 0\n}\n\nfunc main() {\n\tfmt.Println(estPair(4), estPair(7))\n}\n```\n\n```text\ntrue false\n```\n\n### Exercice 2 — Moyenne variadique\n\nÉcrivez `moyenne(notes ...float64) float64` qui renvoie `0` si aucune note n'est fournie. Affichez la moyenne de 12, 15 et 9 avec deux décimales, puis la moyenne sans argument.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\nfunc moyenne(notes ...float64) float64 {\n\tif len(notes) == 0 {\n\t\treturn 0\n\t}\n\ttotal := 0.0\n\tfor _, n := range notes {\n\t\ttotal += n\n\t}\n\treturn total / float64(len(notes))\n}\n\nfunc main() {\n\tfmt.Printf(\"%.2f\\n\", moyenne(12, 15, 9))\n\tfmt.Println(moyenne())\n}\n```\n\n```text\n12.00\n0\n```\n\n`len(notes)` est un `int` : il faut le convertir en `float64` pour diviser.\n\n### Exercice 3 — Générateur de remises\n\nÉcrivez `remise(pourcentage float64) func(float64) float64` qui renvoie une fonction appliquant la remise. Créez `soldes := remise(30)` et affichez `soldes(80)`.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\nfunc remise(pourcentage float64) func(float64) float64 {\n\treturn func(prix float64) float64 {\n\t\treturn prix * (1 - pourcentage/100)\n\t}\n}\n\nfunc main() {\n\tsoldes := remise(30)\n\tfmt.Println(soldes(80))\n}\n```\n\n```text\n56\n```",
+     "duration_minutes": 40,
+     "position": 1
+    },
+    {
+     "id": "eeee3508-271a-5ff0-970f-311503e72db8",
+     "slug": "erreurs",
+     "title": "Gérer les erreurs",
+     "summary": "Le type error, l'enveloppement avec %w, errors.Is et errors.As, defer et panic.",
+     "content_md": "## Pas d'exceptions : des erreurs comme valeurs\n\nGo n'a pas de mécanisme `try / catch`. Une fonction qui peut échouer renvoie **une erreur comme dernière valeur de retour**. L'appelant la teste immédiatement.\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\tfor _, saisie := range []string{\"42\", \"abc\"} {\n\t\tn, err := strconv.Atoi(saisie) // convertit un texte en int\n\t\tif err != nil {\n\t\t\tfmt.Println(\"Erreur :\", err)\n\t\t\tcontinue\n\t\t}\n\t\tfmt.Println(\"Nombre :\", n)\n\t}\n}\n```\n\n```text\nNombre : 42\nErreur : strconv.Atoi: parsing \"abc\": invalid syntax\n```\n\n- `error` est un type de la bibliothèque standard : une valeur qui sait se décrire sous forme de texte ;\n- `nil` signifie « pas de valeur » : `err == nil` veut dire « aucune erreur » ;\n- le motif `if err != nil { … }` est **le** réflexe en Go. On traite l'erreur tout de suite, puis le code « normal » continue sans indentation supplémentaire.\n\n> Ne jamais ignorer une erreur avec `_` sans raison : c'est la source la plus fréquente de bugs silencieux.\n\n## Créer ses propres erreurs\n\n`errors.New` crée une erreur à partir d'un message ; `fmt.Errorf` permet d'y insérer des valeurs.\n\n```go\npackage main\n\nimport (\n\t\"errors\"\n\t\"fmt\"\n)\n\nfunc diviser(a, b float64) (float64, error) {\n\tif b == 0 {\n\t\treturn 0, errors.New(\"division par zéro\")\n\t}\n\treturn a / b, nil\n}\n\nfunc verifierAge(age int) error {\n\tif age < 0 || age > 130 {\n\t\treturn fmt.Errorf(\"âge invalide : %d\", age)\n\t}\n\treturn nil\n}\n\nfunc main() {\n\tif r, err := diviser(10, 4); err == nil {\n\t\tfmt.Println(r)\n\t}\n\tif _, err := diviser(1, 0); err != nil {\n\t\tfmt.Println(err)\n\t}\n\tfmt.Println(verifierAge(200))\n\tfmt.Println(verifierAge(30))\n}\n```\n\n```text\n2.5\ndivision par zéro\nâge invalide : 200\n<nil>\n```\n\nConventions : les messages d'erreur commencent par une **minuscule** et ne finissent pas par un point, car ils sont souvent intégrés dans d'autres messages. En cas d'erreur, les autres valeurs renvoyées sont des valeurs zéro (`0`, `\"\"`…), que l'appelant ne doit pas utiliser.\n\n## Propager en ajoutant du contexte\n\nUne fonction qui reçoit une erreur la renvoie généralement à son propre appelant, en **ajoutant du contexte** avec le verbe `%w` (*wrap*, « envelopper ») :\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc lireQuantite(texte string) (int, error) {\n\tq, err := strconv.Atoi(texte)\n\tif err != nil {\n\t\treturn 0, fmt.Errorf(\"quantité %q : %w\", texte, err)\n\t}\n\treturn q, nil\n}\n\nfunc main() {\n\t_, err := lireQuantite(\"dix\")\n\tfmt.Println(err)\n}\n```\n\n```text\nquantité \"dix\" : strconv.Atoi: parsing \"dix\": invalid syntax\n```\n\nLe message se lit comme une chaîne de causes, de la plus générale à la plus précise.\n\n## Reconnaître une erreur : `errors.Is` et `errors.As`\n\nPour réagir à une erreur **précise**, on déclare une **erreur sentinelle** (une variable d'erreur exportée) et on la teste avec `errors.Is`, qui fonctionne même si l'erreur a été enveloppée avec `%w` :\n\n```go\npackage main\n\nimport (\n\t\"errors\"\n\t\"fmt\"\n)\n\nvar ErrStockInsuffisant = errors.New(\"stock insuffisant\")\n\nfunc commander(stock, quantite int) error {\n\tif quantite > stock {\n\t\treturn fmt.Errorf(\"commande de %d articles : %w\", quantite, ErrStockInsuffisant)\n\t}\n\treturn nil\n}\n\nfunc main() {\n\terr := commander(3, 5)\n\tfmt.Println(err)\n\tif errors.Is(err, ErrStockInsuffisant) {\n\t\tfmt.Println(\"→ proposer un réapprovisionnement\")\n\t}\n}\n```\n\n```text\ncommande de 5 articles : stock insuffisant\n→ proposer un réapprovisionnement\n```\n\n> Ne comparez pas les messages (`err.Error() == \"stock insuffisant\"`) : ils peuvent changer. Comparez avec `errors.Is`.\n\nUne erreur peut aussi être un **type personnalisé** portant des informations. Il suffit qu'il possède une méthode `Error() string` (les méthodes sont détaillées au module 3). `errors.As` retrouve alors l'erreur de ce type dans la chaîne :\n\n```go\npackage main\n\nimport (\n\t\"errors\"\n\t\"fmt\"\n)\n\ntype ErreurChamp struct {\n\tChamp   string\n\tMessage string\n}\n\nfunc (e *ErreurChamp) Error() string {\n\treturn e.Champ + \" : \" + e.Message\n}\n\nfunc valider(email string) error {\n\tif email == \"\" {\n\t\treturn &ErreurChamp{Champ: \"email\", Message: \"obligatoire\"}\n\t}\n\treturn nil\n}\n\nfunc main() {\n\terr := fmt.Errorf(\"inscription refusée : %w\", valider(\"\"))\n\tvar ec *ErreurChamp\n\tif errors.As(err, &ec) {\n\t\tfmt.Println(\"Champ en erreur :\", ec.Champ)\n\t}\n\tfmt.Println(err)\n}\n```\n\n```text\nChamp en erreur : email\ninscription refusée : email : obligatoire\n```\n\n## `defer` : exécuter à la fin\n\n`defer` programme un appel qui s'exécutera **à la sortie de la fonction**, quelle que soit la façon dont elle se termine. Les appels différés s'exécutent dans l'**ordre inverse** de leur déclaration.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(\"début\")\n\tdefer fmt.Println(\"nettoyage 1\")\n\tdefer fmt.Println(\"nettoyage 2\")\n\tfmt.Println(\"fin du travail\")\n}\n```\n\n```text\ndébut\nfin du travail\nnettoyage 2\nnettoyage 1\n```\n\nL'usage typique : libérer une ressource juste après l'avoir obtenue, pour ne pas l'oublier. Par exemple `f, err := os.Open(nom)`, on teste `err`, puis `defer f.Close()`.\n\n## `panic` : les erreurs de programmation\n\nCertaines erreurs ne sont pas prévues par le programme : accès hors d'une liste, division entière par zéro… Go déclenche alors une **panique** (`panic`) qui arrête le programme avec un message et la pile d'appels :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tnotes := []int{12, 15, 9}\n\ti := 5\n\tfmt.Println(notes[i])\n}\n```\n\n```text\npanic: runtime error: index out of range [5] with length 3\n```\n\n`panic` signale un **bug**, pas une situation normale. Pour les erreurs attendues (saisie invalide, fichier absent, réseau indisponible), renvoyez une `error`. La fonction `recover`, appelée dans un `defer`, permet d'intercepter une panique ; on la réserve à des cas particuliers, comme empêcher un serveur de s'arrêter à cause d'une seule requête (le serveur HTTP standard le fait déjà).\n\n## À retenir\n\n- Une fonction qui peut échouer renvoie `(résultat, error)` ; `nil` = pas d'erreur.\n- Réflexe : `if err != nil { return …, err }` ou traiter l'erreur immédiatement.\n- `errors.New`, `fmt.Errorf(\"contexte : %w\", err)` pour envelopper.\n- `errors.Is` (erreur sentinelle) et `errors.As` (type d'erreur) plutôt que comparer des textes.\n- `defer` pour le nettoyage (ordre inverse) ; `panic` pour les bugs seulement.\n\n## Exercices\n\n### Exercice 1 — Lire un âge\n\nÉcrivez `lireAge(texte string) (int, error)` qui convertit le texte et renvoie une erreur si la conversion échoue ou si l'âge n'est pas entre 0 et 130. Testez avec `\"34\"`, `\"-2\"` et `\"trente\"`.\n\n```solution-go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc lireAge(texte string) (int, error) {\n\tage, err := strconv.Atoi(texte)\n\tif err != nil {\n\t\treturn 0, fmt.Errorf(\"âge %q : %w\", texte, err)\n\t}\n\tif age < 0 || age > 130 {\n\t\treturn 0, fmt.Errorf(\"âge hors limites : %d\", age)\n\t}\n\treturn age, nil\n}\n\nfunc main() {\n\tfor _, t := range []string{\"34\", \"-2\", \"trente\"} {\n\t\tage, err := lireAge(t)\n\t\tif err != nil {\n\t\t\tfmt.Println(\"Erreur :\", err)\n\t\t\tcontinue\n\t\t}\n\t\tfmt.Println(\"Âge :\", age)\n\t}\n}\n```\n\n```text\nÂge : 34\nErreur : âge hors limites : -2\nErreur : âge \"trente\" : strconv.Atoi: parsing \"trente\": invalid syntax\n```\n\n### Exercice 2 — Retrait bancaire\n\nDéclarez `ErrSoldeInsuffisant`, puis `retirer(solde, montant float64) (float64, error)` qui renvoie le nouveau solde, ou une erreur enveloppée si le montant dépasse le solde. Dans `main`, testez un retrait de 50 puis de 500 sur un solde de 120, et affichez `Refusé : solde insuffisant` grâce à `errors.Is`.\n\n```solution-go\npackage main\n\nimport (\n\t\"errors\"\n\t\"fmt\"\n)\n\nvar ErrSoldeInsuffisant = errors.New(\"solde insuffisant\")\n\nfunc retirer(solde, montant float64) (float64, error) {\n\tif montant > solde {\n\t\treturn solde, fmt.Errorf(\"retrait de %.2f : %w\", montant, ErrSoldeInsuffisant)\n\t}\n\treturn solde - montant, nil\n}\n\nfunc main() {\n\tsolde := 120.0\n\tfor _, m := range []float64{50, 500} {\n\t\tnouveau, err := retirer(solde, m)\n\t\tif errors.Is(err, ErrSoldeInsuffisant) {\n\t\t\tfmt.Println(\"Refusé : solde insuffisant\")\n\t\t\tcontinue\n\t\t}\n\t\tsolde = nouveau\n\t\tfmt.Printf(\"Nouveau solde : %.2f\\n\", solde)\n\t}\n}\n```\n\n```text\nNouveau solde : 70.00\nRefusé : solde insuffisant\n```\n\n### Exercice 3 — Ordre des `defer`\n\nSans l'exécuter, prédisez l'affichage d'une fonction qui fait `defer fmt.Println(\"A\")`, puis `fmt.Println(\"B\")`, puis `defer fmt.Println(\"C\")`, puis `fmt.Println(\"D\")`.\n\n```solution-text\nB\nD\nC\nA\nLes instructions normales s'exécutent dans l'ordre (B puis D) ; les appels différés s'exécutent à la sortie de la fonction, dans l'ordre inverse de leur déclaration (C puis A).\n```",
+     "duration_minutes": 40,
+     "position": 2
+    },
+    {
+     "id": "f678f7a5-0e3f-587a-a123-6d627212c58f",
+     "slug": "paquets-tests",
+     "title": "Paquets, modules et tests",
+     "summary": "Découper un projet, visibilité, dépendances et tests pilotés par une table.",
+     "content_md": "## Paquets et modules\n\nJusqu'ici, tout tenait dans un seul fichier. Un vrai projet se découpe en **paquets** (*packages*) :\n\n- un **paquet** est un dossier de fichiers `.go` qui commencent tous par la même ligne `package nom` ;\n- un **module** (le fichier `go.mod`) regroupe les paquets d'un projet et lui donne un chemin d'import.\n\nExemple de projet `boutique` :\n\n```text\nboutique/\n├── go.mod            (module exemple.fr/boutique)\n├── main.go           (package main)\n└── calcul/\n    ├── calcul.go     (package calcul)\n    └── calcul_test.go\n```\n\nLe paquet `calcul` s'importe avec le chemin du module suivi du dossier : `exemple.fr/boutique/calcul`.\n\n## Écrire un paquet\n\n```go\npackage calcul\n\nimport \"math\"\n\n// TauxNormal est le taux de TVA appliqué par défaut.\nconst TauxNormal = 0.2\n\n// PrixTTC renvoie le prix toutes taxes comprises, arrondi au centime.\nfunc PrixTTC(prixHT, taux float64) float64 {\n\treturn arrondir(prixHT * (1 + taux))\n}\n\n// arrondir n'est pas exportée : elle n'est utilisable que dans le paquet calcul.\nfunc arrondir(x float64) float64 {\n\treturn math.Round(x*100) / 100\n}\n```\n\nLa règle de **visibilité** de Go est simple :\n\n| Nom | Visibilité |\n|---|---|\n| commence par une majuscule (`PrixTTC`, `TauxNormal`) | **exporté** : utilisable depuis les autres paquets |\n| commence par une minuscule (`arrondir`) | **privé** au paquet |\n\nLa même règle s'applique aux types, aux constantes, aux variables et aux champs des structures (module 3). Il n'existe pas de mot-clé `public` ou `private`.\n\n## Utiliser le paquet\n\nLe fichier `main.go`, à la racine du module :\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\n\t\"exemple.fr/boutique/calcul\"\n)\n\nfunc main() {\n\tfmt.Println(calcul.PrixTTC(19.99, calcul.TauxNormal))\n\tfmt.Println(calcul.PrixTTC(10, 0.055))\n}\n```\n\n```bash\ngo run .\n```\n\n```text\n23.99\n10.55\n```\n\nOn appelle une fonction d'un autre paquet en la préfixant du **nom du paquet** (`calcul.PrixTTC`). Les imports de la bibliothèque standard et ceux du projet sont séparés par une ligne vide, une convention que `gofmt` respecte.\n\n> Un dossier nommé `internal` a un rôle particulier : les paquets qu'il contient ne peuvent être importés que par le module (ou le dossier parent) qui le contient. Pratique pour garder du code privé à votre projet.\n\n## Les dépendances externes\n\nPour utiliser un paquet publié par quelqu'un d'autre, on l'ajoute avec `go get` :\n\n```bash\ngo get <chemin-du-module>@latest   # ajoute la dépendance (ou @v1.2.3 pour une version précise)\ngo mod tidy                        # ajoute ce qui manque, retire ce qui ne sert plus\n```\n\n`go.mod` liste alors la dépendance et sa version ; le fichier `go.sum` contient les **sommes de contrôle** qui garantissent que le code téléchargé n'a pas été modifié. Ces deux fichiers sont versionnés avec le projet (dans Git).\n\n> La bibliothèque standard couvre déjà beaucoup de besoins (HTTP, JSON, tests…). Avant d'ajouter une dépendance, vérifiez qu'elle est vraiment nécessaire et maintenue.\n\n## Écrire des tests\n\nGo intègre un outil de test. Les tests se placent dans des fichiers terminés par `_test.go`, à côté du code testé, et chaque fonction de test s'appelle `TestXxx(t *testing.T)`.\n\nLe style idiomatique est le **test piloté par une table** (*table-driven test*) : une liste de cas, parcourue par une boucle.\n\n```go\npackage calcul\n\nimport \"testing\"\n\nfunc TestPrixTTC(t *testing.T) {\n\tcas := []struct {\n\t\tnom      string\n\t\tht, taux float64\n\t\tattendu  float64\n\t}{\n\t\t{\"taux normal\", 100, 0.2, 120},\n\t\t{\"taux réduit\", 10, 0.055, 10.55},\n\t\t{\"arrondi\", 19.99, 0.2, 23.99},\n\t}\n\tfor _, c := range cas {\n\t\tobtenu := PrixTTC(c.ht, c.taux)\n\t\tif obtenu != c.attendu {\n\t\t\tt.Errorf(\"%s : PrixTTC(%v, %v) = %v, attendu %v\", c.nom, c.ht, c.taux, obtenu, c.attendu)\n\t\t}\n\t}\n}\n```\n\nComme le fichier de test appartient au paquet `calcul`, il peut aussi tester la fonction privée `arrondir`. On lance les tests de tout le module :\n\n```bash\ngo test ./...\n```\n\n```text\n?   \texemple.fr/boutique\t[no test files]\nok  \texemple.fr/boutique/calcul\t0.002s\n```\n\nLa durée affichée varie d'une exécution à l'autre. En cas d'échec, Go affiche `--- FAIL: TestPrixTTC` suivi des messages de `t.Errorf`, et la commande se termine en erreur. Options utiles : `go test -v` (détail de chaque test), `go test -run PrixTTC` (seulement les tests dont le nom correspond), `go test -cover` (taux de couverture du code).\n\n`t.Errorf` signale l'échec et continue ; `t.Fatalf` signale l'échec et arrête le test immédiatement.\n\n> Comparer des décimaux avec `!=` est risqué en général à cause des arrondis. Ici, c'est sûr parce que `PrixTTC` arrondit au centime et que les valeurs attendues sont écrites de la même façon ; sinon, on compare avec une tolérance (`math.Abs(a-b) < 1e-9`).\n\n## Organiser un petit projet\n\nQuelques conventions simples :\n\n- noms de paquets **courts, en minuscules, sans tiret ni majuscule** (`calcul`, `stockage`) ;\n- un paquet = une responsabilité ; évitez les paquets fourre-tout comme `utils` ;\n- la fonction `main` reste courte : elle lit la configuration et appelle le reste ;\n- documentez chaque nom exporté par un commentaire qui commence par ce nom.\n\n## À retenir\n\n- Un paquet = un dossier ; un module = `go.mod` + un chemin d'import.\n- Majuscule = exporté, minuscule = privé au paquet.\n- `go get` et `go mod tidy` gèrent les dépendances ; `go.sum` garantit leur intégrité.\n- Tests dans `*_test.go`, fonctions `TestXxx(t *testing.T)`, style « table de cas ».\n- `go test ./...` lance tous les tests du module.\n\n## Exercices\n\n### Exercice 1 — Exporté ou non ?\n\nDans un paquet `stock`, on trouve : `func Ajouter`, `func calculerRemise`, `const SeuilAlerte`, `var compteur`. Lesquels sont utilisables depuis `main` ?\n\n```solution-text\nAjouter et SeuilAlerte, car leur nom commence par une majuscule.\ncalculerRemise et compteur commencent par une minuscule : ils sont privés au paquet stock.\n```\n\n### Exercice 2 — Un paquet de conversion\n\nÉcrivez un paquet `conversion` contenant une fonction exportée `CelsiusVersFahrenheit(c float64) float64` (formule : `c*9/5 + 32`).\n\n```solution-go\npackage conversion\n\n// CelsiusVersFahrenheit convertit une température de degrés Celsius en degrés Fahrenheit.\nfunc CelsiusVersFahrenheit(c float64) float64 {\n\treturn c*9/5 + 32\n}\n```\n\n### Exercice 3 — Le test associé\n\nÉcrivez `conversion_test.go` avec un test piloté par une table vérifiant 0 → 32, 100 → 212 et -40 → -40.\n\n```solution-go\npackage conversion\n\nimport \"testing\"\n\nfunc TestCelsiusVersFahrenheit(t *testing.T) {\n\tcas := []struct {\n\t\tc, attendu float64\n\t}{\n\t\t{0, 32},\n\t\t{100, 212},\n\t\t{-40, -40},\n\t}\n\tfor _, x := range cas {\n\t\tif obtenu := CelsiusVersFahrenheit(x.c); obtenu != x.attendu {\n\t\t\tt.Errorf(\"CelsiusVersFahrenheit(%v) = %v, attendu %v\", x.c, obtenu, x.attendu)\n\t\t}\n\t}\n}\n```\n\n`go test ./...` affiche alors `ok` pour le paquet `conversion`.",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "d415b9b2-adcb-5b5a-9821-1baa1b0a4ce7",
+    "title": "Quiz — Fonctions, erreurs et paquets",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "689ff848-bf85-5a42-a127-6255e9786223",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle signature suit la convention Go pour une fonction qui peut échouer ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ff55767f-a18f-510b-9249-218839ac9ea3",
+        "position": 1,
+        "label": "func lire() error, int"
+       },
+       {
+        "id": "a1ede4c2-659f-56ee-82be-9e9f3ba2c67d",
+        "position": 2,
+        "label": "func lire() (int, error)"
+       },
+       {
+        "id": "0ee83cc6-942f-5d31-8d52-a4db451ca0ad",
+        "position": 3,
+        "label": "func lire() throws error"
+       },
+       {
+        "id": "74ab081f-12b3-56bf-b209-d42231d3cff1",
+        "position": 4,
+        "label": "func lire() int ? error"
+       }
+      ],
+      "correct": [
+       "a1ede4c2-659f-56ee-82be-9e9f3ba2c67d"
+      ],
+      "explanation": "Par convention, l'erreur est la dernière valeur de retour : (résultat, error)."
+     },
+     {
+      "id": "d6fa1066-4268-55a0-8b20-eb4965d761ff",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que signifie err == nil après un appel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "465f033c-1258-5957-a33e-6a5058f2d2e4",
+        "position": 1,
+        "label": "Une erreur inconnue s'est produite"
+       },
+       {
+        "id": "88be7cfa-822d-5583-921f-c4797a741d01",
+        "position": 2,
+        "label": "L'appel a réussi : il n'y a pas d'erreur"
+       },
+       {
+        "id": "0d276448-8a83-52a1-8de3-8d0c402993bc",
+        "position": 3,
+        "label": "Le résultat est vide"
+       },
+       {
+        "id": "68e9377c-d3ab-5f83-86f0-f70693af9a6a",
+        "position": 4,
+        "label": "Le programme va s'arrêter"
+       }
+      ],
+      "correct": [
+       "88be7cfa-822d-5583-921f-c4797a741d01"
+      ],
+      "explanation": "nil représente l'absence de valeur : une erreur nil signifie que tout s'est bien passé."
+     },
+     {
+      "id": "56d14dfd-eeb9-52a2-9b7b-badb11fe97d5",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Qu'affiche ce programme ?",
+      "code": "q, r := division(17, 5) // renvoie a / b, a % b\nfmt.Println(q, r)",
+      "points": 2,
+      "options": [
+       {
+        "id": "3570425d-4011-5c30-8717-c2379d5c7043",
+        "position": 1,
+        "label": "3.4 0"
+       },
+       {
+        "id": "a15f2ec4-ca27-5a4e-8f97-777ab21d0a53",
+        "position": 2,
+        "label": "3 2"
+       },
+       {
+        "id": "28dea4e1-935c-5396-a133-71f220cc431d",
+        "position": 3,
+        "label": "2 3"
+       },
+       {
+        "id": "a7dde955-ed55-5e70-8459-93556c7f38a1",
+        "position": 4,
+        "label": "17 5"
+       }
+      ],
+      "correct": [
+       "a15f2ec4-ca27-5a4e-8f97-777ab21d0a53"
+      ],
+      "explanation": "17 = 5 × 3 + 2 : la fonction renvoie le quotient entier 3 et le reste 2."
+     },
+     {
+      "id": "f5bab23e-48bf-5f06-a4ba-10c2d09dc9ff",
+      "position": 4,
+      "kind": "single",
+      "prompt": "À quoi sert le verbe %w dans fmt.Errorf(\"lecture : %w\", err) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3cfb51d1-f0f8-5a02-add7-e8f7a42001d9",
+        "position": 1,
+        "label": "À afficher l'erreur en gras"
+       },
+       {
+        "id": "e514936e-775c-550f-b0da-040277d21527",
+        "position": 2,
+        "label": "À envelopper err pour que errors.Is et errors.As puissent la retrouver"
+       },
+       {
+        "id": "16827e7c-1986-5d30-8214-cbf2abcbc96b",
+        "position": 3,
+        "label": "À ignorer l'erreur"
+       },
+       {
+        "id": "d19fcb09-8094-5095-bede-546a503fe221",
+        "position": 4,
+        "label": "À convertir l'erreur en entier"
+       }
+      ],
+      "correct": [
+       "e514936e-775c-550f-b0da-040277d21527"
+      ],
+      "explanation": "%w enveloppe l'erreur d'origine tout en ajoutant du contexte ; errors.Is et errors.As savent la retrouver dans la chaîne."
+     },
+     {
+      "id": "be6b5806-591c-57ab-8dba-57dfed51f3ae",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Comment tester si une erreur (éventuellement enveloppée) est ErrStockInsuffisant ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8d4af527-4109-5fa4-9627-7b0d75ad305b",
+        "position": 1,
+        "label": "err == \"stock insuffisant\""
+       },
+       {
+        "id": "7dd5fb8c-cc79-531c-8c45-c388cc3f161b",
+        "position": 2,
+        "label": "errors.Is(err, ErrStockInsuffisant)"
+       },
+       {
+        "id": "888c473f-28aa-5c94-9748-da0aa134f7e3",
+        "position": 3,
+        "label": "err.Error() == ErrStockInsuffisant"
+       },
+       {
+        "id": "0cf23b78-3ceb-58df-93c1-4b48d970afc0",
+        "position": 4,
+        "label": "strings.Contains(err, \"stock\")"
+       }
+      ],
+      "correct": [
+       "7dd5fb8c-cc79-531c-8c45-c388cc3f161b"
+      ],
+      "explanation": "errors.Is parcourt la chaîne des erreurs enveloppées ; comparer des textes est fragile."
+     },
+     {
+      "id": "a2b869fe-6e28-56c4-9487-bb107d05945f",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Dans quel ordre s'exécutent defer fmt.Println(1) puis defer fmt.Println(2) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f4e7cb70-aaf6-5444-a220-33ef414463a1",
+        "position": 1,
+        "label": "1 puis 2"
+       },
+       {
+        "id": "20423639-7b0d-55e0-9bf4-7c1a61d31ee0",
+        "position": 2,
+        "label": "2 puis 1"
+       },
+       {
+        "id": "7b89236e-4fe5-5498-884a-23a05b1abaa2",
+        "position": 3,
+        "label": "Dans un ordre aléatoire"
+       },
+       {
+        "id": "3d61fc58-4955-5770-80ba-4524d151addc",
+        "position": 4,
+        "label": "Seul le dernier s'exécute"
+       }
+      ],
+      "correct": [
+       "20423639-7b0d-55e0-9bf4-7c1a61d31ee0"
+      ],
+      "explanation": "Les appels différés s'exécutent à la sortie de la fonction, dans l'ordre inverse de leur déclaration (pile)."
+     },
+     {
+      "id": "5b52a966-c5f1-5aac-a21b-0efb59ff84b0",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur les fonctions Go sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "61e9df99-dae0-5b39-a568-d098a220f121",
+        "position": 1,
+        "label": "Une fonction peut renvoyer plusieurs valeurs."
+       },
+       {
+        "id": "48abfc37-942d-5a30-9851-e4483fb7068e",
+        "position": 2,
+        "label": "Les arguments sont passés par copie."
+       },
+       {
+        "id": "8a0d2900-eee6-5732-99d5-71be77957759",
+        "position": 3,
+        "label": "Une fonction peut être stockée dans une variable."
+       },
+       {
+        "id": "c98bd8c4-7aed-5bc5-a176-61bf1a61f01d",
+        "position": 4,
+        "label": "Un paramètre int modifié dans la fonction change la variable de l'appelant."
+       }
+      ],
+      "correct": [
+       "61e9df99-dae0-5b39-a568-d098a220f121",
+       "48abfc37-942d-5a30-9851-e4483fb7068e",
+       "8a0d2900-eee6-5732-99d5-71be77957759"
+      ],
+      "explanation": "Les arguments sont copiés : modifier un paramètre int ne change pas la variable de l'appelant. Les trois autres affirmations sont exactes."
+     },
+     {
+      "id": "7cee2761-1517-5548-bdac-f6fc08318604",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que renvoie un appel à une fonction variadique somme(nombres ...int) sans argument, si elle additionne les éléments de nombres ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fb5d2800-12f7-54d6-b765-35a8c15aaa67",
+        "position": 1,
+        "label": "Une erreur"
+       },
+       {
+        "id": "862b1692-f043-5431-844a-d6a0c531b770",
+        "position": 2,
+        "label": "nil"
+       },
+       {
+        "id": "796ab9af-c399-521a-9185-d13c2952c99c",
+        "position": 3,
+        "label": "0"
+       },
+       {
+        "id": "de92ef33-93e7-5367-a865-470b17ab9854",
+        "position": 4,
+        "label": "Une panique"
+       }
+      ],
+      "correct": [
+       "796ab9af-c399-521a-9185-d13c2952c99c"
+      ],
+      "explanation": "Sans argument, nombres est une slice vide : la boucle ne s'exécute pas et le total reste à 0."
+     },
+     {
+      "id": "f927b6b6-2558-582a-a916-5a27f18c233c",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Dans un paquet, quelle fonction est utilisable depuis un autre paquet ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7c54612b-0105-5c67-b0b5-28cdc42fb16e",
+        "position": 1,
+        "label": "calculerTotal"
+       },
+       {
+        "id": "792779de-ba0e-5a4f-b632-d4a27265c345",
+        "position": 2,
+        "label": "_CalculerTotal"
+       },
+       {
+        "id": "14075fdf-21a6-51f2-9415-804d095c99d7",
+        "position": 3,
+        "label": "CalculerTotal"
+       },
+       {
+        "id": "de7cbe07-82f7-5f40-a76d-86df265619af",
+        "position": 4,
+        "label": "calculer_total"
+       }
+      ],
+      "correct": [
+       "14075fdf-21a6-51f2-9415-804d095c99d7"
+      ],
+      "explanation": "Seuls les noms commençant par une majuscule sont exportés."
+     },
+     {
+      "id": "d222d1dc-f1cc-5554-bd7c-b1c9b17afb47",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Comment doit s'appeler une fonction de test exécutée par go test ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2695babd-3609-5b5f-ab6b-bad4391156cc",
+        "position": 1,
+        "label": "testPrix(t *testing.T) dans prix.go"
+       },
+       {
+        "id": "9ec95584-dbf1-5bac-a38e-b3312c3e206d",
+        "position": 2,
+        "label": "TestPrix(t *testing.T) dans un fichier se terminant par _test.go"
+       },
+       {
+        "id": "3d164013-53c7-575f-b34b-9f35fe2569e8",
+        "position": 3,
+        "label": "Prix_test() dans test.go"
+       },
+       {
+        "id": "6284f4bf-ce63-5bb4-b776-d0b73a8ac947",
+        "position": 4,
+        "label": "TestPrix() sans paramètre dans main.go"
+       }
+      ],
+      "correct": [
+       "9ec95584-dbf1-5bac-a38e-b3312c3e206d"
+      ],
+      "explanation": "go test cherche les fonctions TestXxx(t *testing.T) dans les fichiers *_test.go."
+     }
+    ]
+   }
+  },
+  {
+   "id": "dee7c781-bb33-5fbe-b5ce-f65a31c77795",
+   "position": 3,
+   "title": "Slices, maps, structures et interfaces",
+   "description": "Organiser les données avec les slices, les maps et les structures, puis les méthodes et les interfaces.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "00164477-4e12-5734-becb-ef3d2253a454",
+     "slug": "tableaux-slices",
+     "title": "Tableaux et slices",
+     "summary": "Tableaux de taille fixe, slices, append, découpage, copy et paquet slices.",
+     "content_md": "## Les tableaux : une taille fixe\n\nUn **tableau** (*array*) contient un nombre **fixe** d'éléments du même type. La taille fait partie du type : `[3]int` et `[4]int` sont deux types différents.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tvar jours [3]string\n\tjours[0] = \"lundi\"\n\tnotes := [4]int{12, 15, 9, 18}\n\tfmt.Println(len(notes), notes[1])\n\tfmt.Println(jours)\n\n\tcopie := notes // un tableau est copié en entier\n\tcopie[0] = 0\n\tfmt.Println(notes[0], copie[0])\n}\n```\n\n```text\n4 15\n[lundi  ]\n12 0\n```\n\nLes cases non remplies reçoivent la valeur zéro (ici des chaînes vides). Les positions commencent à **0**, et un accès hors limites provoque une panique.\n\nEn pratique, on utilise rarement les tableaux directement : on leur préfère les **slices**.\n\n## Les slices : des listes dynamiques\n\nUne **slice** (*tranche*) est une vue sur un tableau, dont la longueur peut varier. Son type s'écrit `[]T`, sans taille.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tvilles := []string{\"Paris\", \"Lyon\"}\n\tvilles = append(villes, \"Lille\", \"Nantes\")\n\tfmt.Println(villes, len(villes))\n\tfmt.Println(villes[0], villes[len(villes)-1])\n\n\tvar vide []int // valeur zéro d'une slice : nil, de longueur 0\n\tfmt.Println(vide == nil, len(vide))\n\tvide = append(vide, 7)\n\tfmt.Println(vide)\n}\n```\n\n```text\n[Paris Lyon Lille Nantes] 4\nParis Nantes\ntrue 0\n[7]\n```\n\n- `append` ajoute un ou plusieurs éléments et **renvoie** la nouvelle slice : il faut toujours réaffecter le résultat (`s = append(s, x)`) ;\n- `len(s)` donne la longueur ;\n- une slice `nil` se comporte comme une slice vide : on peut la parcourir et y ajouter des éléments.\n\n## Créer une slice avec `make`\n\n`make([]T, longueur, capacité)` crée une slice d'une longueur donnée, remplie de valeurs zéro. La **capacité** (`cap`) est la taille du tableau sous-jacent : tant qu'elle suffit, `append` n'a pas besoin de réallouer de la mémoire.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tscores := make([]int, 3)\n\tscores[1] = 42\n\tfmt.Println(scores, len(scores), cap(scores))\n\n\tresultats := make([]string, 0, 10) // vide, mais place réservée pour 10 éléments\n\tresultats = append(resultats, \"ok\")\n\tfmt.Println(len(resultats), cap(resultats))\n}\n```\n\n```text\n[0 42 0] 3 3\n1 10\n```\n\nRéserver la capacité est une optimisation utile quand on connaît le nombre d'éléments à l'avance ; ce n'est jamais obligatoire.\n\n## Découper une slice\n\nL'expression `s[début:fin]` donne les éléments de `début` (inclus) à `fin` (exclu). Chaque borne peut être omise.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tlettres := []string{\"a\", \"b\", \"c\", \"d\", \"e\"}\n\tfmt.Println(lettres[1:3], lettres[:2], lettres[3:])\n\n\tdebut := lettres[:2]\n\tdebut[0] = \"Z\" // modifie aussi lettres !\n\tfmt.Println(lettres)\n}\n```\n\n```text\n[b c] [a b] [d e]\n[Z b c d e]\n```\n\n> Piège important : une sous-slice **partage** le tableau de l'originale. Modifier l'une modifie l'autre. Pour obtenir une copie indépendante, utilisez `copy` ou `slices.Clone`.\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"slices\"\n)\n\nfunc main() {\n\toriginal := []int{1, 2, 3}\n\n\tcopie1 := make([]int, len(original))\n\tcopy(copie1, original) // copy(destination, source)\n\tcopie2 := slices.Clone(original)\n\n\tcopie1[0] = 100\n\tcopie2[0] = 200\n\tfmt.Println(original, copie1, copie2)\n}\n```\n\n```text\n[1 2 3] [100 2 3] [200 2 3]\n```\n\n## Parcourir une slice\n\n`range` donne l'**indice** et une **copie** de chaque élément :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tnotes := []float64{12, 15.5, 9}\n\ttotal := 0.0\n\tfor i, n := range notes {\n\t\tfmt.Printf(\"note %d : %.1f\\n\", i+1, n)\n\t\ttotal += n\n\t}\n\tfmt.Printf(\"moyenne : %.2f\\n\", total/float64(len(notes)))\n}\n```\n\n```text\nnote 1 : 12.0\nnote 2 : 15.5\nnote 3 : 9.0\nmoyenne : 12.17\n```\n\nComme `n` est une copie, écrire `n = 0` dans la boucle ne modifie pas la slice. Pour modifier les éléments, passez par l'indice : `notes[i] = 0`.\n\nPour **filtrer**, la méthode idiomatique est de construire une nouvelle slice :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\ttemperatures := []int{18, 26, 31, 22, 27}\n\tvar chaudes []int\n\tfor _, t := range temperatures {\n\t\tif t >= 25 {\n\t\t\tchaudes = append(chaudes, t)\n\t\t}\n\t}\n\tfmt.Println(chaudes)\n}\n```\n\n```text\n[26 31 27]\n```\n\n## Le paquet `slices`\n\nDepuis Go 1.21, le paquet `slices` de la bibliothèque standard fournit les opérations courantes :\n\n```go\npackage main\n\nimport (\n\t\"cmp\"\n\t\"fmt\"\n\t\"slices\"\n)\n\nfunc main() {\n\tnombres := []int{42, 7, 19, 3}\n\tslices.Sort(nombres) // trie sur place\n\tfmt.Println(nombres)\n\tfmt.Println(slices.Contains(nombres, 19), slices.Index(nombres, 42))\n\tfmt.Println(slices.Max(nombres), slices.Min(nombres))\n\n\tmots := []string{\"programmation\", \"go\", \"slice\"}\n\tslices.SortFunc(mots, func(a, b string) int {\n\t\treturn cmp.Compare(len(a), len(b)) // tri par longueur\n\t})\n\tfmt.Println(mots)\n}\n```\n\n```text\n[3 7 19 42]\ntrue 3\n42 3\n[go slice programmation]\n```\n\n`slices.SortFunc` reçoit une fonction de comparaison qui renvoie un nombre négatif, zéro ou positif ; `cmp.Compare` l'écrit pour vous.\n\n## Slices et chaînes\n\nLe paquet `strings` convertit facilement entre chaînes et slices :\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfunc main() {\n\tcsv := \"Paris;Lyon;Lille\"\n\tvilles := strings.Split(csv, \";\")\n\tfmt.Println(len(villes), villes[2])\n\tfmt.Println(strings.Join(villes, \" - \"))\n\tfmt.Println(strings.Fields(\"  trois   mots  ici \"))\n}\n```\n\n```text\n3 Lille\nParis - Lyon - Lille\n[trois mots ici]\n```\n\n`strings.Fields` découpe selon les espaces, quel que soit leur nombre.\n\n## À retenir\n\n- Tableau `[n]T` : taille fixe, copié en entier. Slice `[]T` : taille variable, la plus utilisée.\n- `s = append(s, x)` : toujours réaffecter le résultat.\n- `s[a:b]` partage la mémoire de `s` ; `copy` ou `slices.Clone` pour une copie indépendante.\n- `range` donne l'indice et une copie de l'élément.\n- Paquet `slices` : `Sort`, `SortFunc`, `Contains`, `Index`, `Max`, `Min`.\n\n## Exercices\n\n### Exercice 1 — Statistiques\n\nAvec `ventes := []int{120, 45, 300, 80}`, affichez le total et la meilleure vente (sans utiliser `slices.Max`).\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tventes := []int{120, 45, 300, 80}\n\ttotal, meilleure := 0, ventes[0]\n\tfor _, v := range ventes {\n\t\ttotal += v\n\t\tif v > meilleure {\n\t\t\tmeilleure = v\n\t\t}\n\t}\n\tfmt.Println(\"Total :\", total, \"Meilleure :\", meilleure)\n}\n```\n\n```text\nTotal : 545 Meilleure : 300\n```\n\n### Exercice 2 — Filtrer les pairs\n\nÉcrivez `pairs(nombres []int) []int` qui renvoie une nouvelle slice ne contenant que les nombres pairs. Testez avec `1` à `10`.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\nfunc pairs(nombres []int) []int {\n\tvar res []int\n\tfor _, n := range nombres {\n\t\tif n%2 == 0 {\n\t\t\tres = append(res, n)\n\t\t}\n\t}\n\treturn res\n}\n\nfunc main() {\n\tfmt.Println(pairs([]int{1, 2, 3, 4, 5, 6, 7, 8, 9, 10}))\n}\n```\n\n```text\n[2 4 6 8 10]\n```\n\n### Exercice 3 — Inverser les mots\n\nAffichez les mots de la phrase `\"Go est simple et rapide\"` dans l'ordre inverse, séparés par un espace (`strings.Fields`, `slices.Reverse`, `strings.Join`).\n\n```solution-go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"slices\"\n\t\"strings\"\n)\n\nfunc main() {\n\tmots := strings.Fields(\"Go est simple et rapide\")\n\tslices.Reverse(mots)\n\tfmt.Println(strings.Join(mots, \" \"))\n}\n```\n\n```text\nrapide et simple est Go\n```",
+     "duration_minutes": 40,
+     "position": 1
+    },
+    {
+     "id": "0fa7a2ae-e8e3-516f-b50c-1c3b20cf82d1",
+     "slug": "maps-structures",
+     "title": "Maps, structures et pointeurs",
+     "summary": "Dictionnaires clé-valeur, ordre de parcours, structures et pointeurs.",
+     "content_md": "## Les maps : associer des clés à des valeurs\n\nUne **map** associe des **clés** uniques à des **valeurs**, comme un dictionnaire. Son type s'écrit `map[TypeClé]TypeValeur`.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tstock := map[string]int{\n\t\t\"pommes\": 12,\n\t\t\"poires\": 0,\n\t}\n\tstock[\"kiwis\"] = 30 // ajout (ou modification si la clé existe)\n\tfmt.Println(stock[\"pommes\"], stock[\"bananes\"])\n\n\tq, ok := stock[\"poires\"]\n\tfmt.Println(q, ok)\n\t_, ok = stock[\"bananes\"]\n\tfmt.Println(ok)\n\n\tdelete(stock, \"poires\")\n\tfmt.Println(len(stock))\n}\n```\n\n```text\n12 0\n0 true\nfalse\n2\n```\n\n- lire une clé absente renvoie la **valeur zéro** (`0` pour `bananes`), sans erreur ;\n- la forme `valeur, ok := m[clé]` (*comma ok*) distingue « absent » de « présent avec la valeur zéro » : `poires` vaut 0 mais existe ;\n- `delete(m, clé)` supprime une entrée ; `len(m)` donne le nombre d'entrées.\n\n> Une map déclarée par `var m map[string]int` vaut `nil` : on peut la lire, mais **écrire dedans provoque une panique**. Créez-la toujours avec un littéral `map[string]int{}` ou avec `make(map[string]int)`.\n\n```go\npackage main\n\nfunc main() {\n\tvar m map[string]int\n\tm[\"a\"] = 1\n}\n```\n\n```text\npanic: assignment to entry in nil map\n```\n\n## L'ordre de parcours n'est pas garanti\n\n`range` parcourt une map dans un **ordre non spécifié**, qui peut changer d'une exécution à l'autre. Pour un affichage stable, on **trie les clés** :\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"slices\"\n)\n\nfunc main() {\n\tcapitales := map[string]string{\"Italie\": \"Rome\", \"Espagne\": \"Madrid\", \"Belgique\": \"Bruxelles\"}\n\n\tcles := make([]string, 0, len(capitales))\n\tfor pays := range capitales {\n\t\tcles = append(cles, pays)\n\t}\n\tslices.Sort(cles)\n\tfor _, pays := range cles {\n\t\tfmt.Printf(\"%s → %s\\n\", pays, capitales[pays])\n\t}\n}\n```\n\n```text\nBelgique → Bruxelles\nEspagne → Madrid\nItalie → Rome\n```\n\nDepuis Go 1.23, la même chose s'écrit en une ligne : `cles := slices.Sorted(maps.Keys(capitales))` (paquets `slices` et `maps`). Notez aussi que `fmt.Println(m)` affiche toujours une map avec ses clés triées : pratique pour déboguer.\n\n## Exemple : compter des mots\n\nLe schéma « map de compteurs » est très courant :\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"maps\"\n\t\"slices\"\n\t\"strings\"\n)\n\nfunc main() {\n\ttexte := \"le chat voit le chien et le chat fuit\"\n\tcompte := map[string]int{}\n\tfor _, mot := range strings.Fields(texte) {\n\t\tcompte[mot]++ // une clé absente vaut 0 : pas besoin de l'initialiser\n\t}\n\tfor _, mot := range slices.Sorted(maps.Keys(compte)) {\n\t\tfmt.Println(mot, compte[mot])\n\t}\n}\n```\n\n```text\nchat 2\nchien 1\net 1\nfuit 1\nle 3\nvoit 1\n```\n\n## Les structures\n\nUne **structure** (*struct*) regroupe plusieurs champs nommés, de types éventuellement différents. On définit un nouveau type avec `type` :\n\n```go\npackage main\n\nimport \"fmt\"\n\ntype Etudiant struct {\n\tNom   string\n\tAge   int\n\tNotes []float64\n}\n\nfunc main() {\n\te := Etudiant{Nom: \"Amina\", Age: 22}\n\te.Notes = append(e.Notes, 15, 17)\n\tfmt.Println(e.Nom, len(e.Notes))\n\tfmt.Printf(\"%v\\n%+v\\n\", e, e)\n\n\tvar vide Etudiant // tous les champs à leur valeur zéro\n\tfmt.Printf(\"%+v\\n\", vide)\n}\n```\n\n```text\nAmina 2\n{Amina 22 [15 17]}\n{Nom:Amina Age:22 Notes:[15 17]}\n{Nom: Age:0 Notes:[]}\n```\n\n- on crée une valeur avec un **littéral** `Type{Champ: valeur}` ; les champs omis prennent leur valeur zéro ;\n- on accède aux champs avec le point : `e.Nom` ;\n- `%+v` affiche le nom des champs, très utile pour déboguer.\n\nComme pour les fonctions, un champ dont le nom commence par une majuscule est exporté.\n\n## Slices de structures\n\n```go\npackage main\n\nimport \"fmt\"\n\ntype Produit struct {\n\tNom  string\n\tPrix float64\n\tQte  int\n}\n\nfunc main() {\n\tpanier := []Produit{\n\t\t{Nom: \"Clavier\", Prix: 49.9, Qte: 1},\n\t\t{Nom: \"Câble\", Prix: 7.5, Qte: 3},\n\t}\n\ttotal := 0.0\n\tfor _, p := range panier {\n\t\ttotal += p.Prix * float64(p.Qte)\n\t}\n\tfmt.Printf(\"Total : %.2f €\\n\", total)\n\n\tfor i := range panier {\n\t\tpanier[i].Prix *= 0.9 // modification via l'indice\n\t}\n\tfmt.Printf(\"%.2f %.2f\\n\", panier[0].Prix, panier[1].Prix)\n}\n```\n\n```text\nTotal : 72.40 €\n44.91 6.75\n```\n\nDans un littéral de slice, le nom du type peut être omis pour chaque élément (`{Nom: …}` au lieu de `Produit{Nom: …}`).\n\n## Les pointeurs\n\nUne structure, comme un entier, est **copiée** quand on l'affecte ou qu'on la passe à une fonction. Pour qu'une fonction modifie l'original, on lui transmet son **adresse** : un **pointeur**.\n\n- `&x` donne l'adresse de `x` (un pointeur de type `*T`) ;\n- `*p` désigne la valeur pointée par `p`.\n\n```go\npackage main\n\nimport \"fmt\"\n\ntype Compte struct {\n\tTitulaire string\n\tSolde     float64\n}\n\nfunc crediterCopie(c Compte, montant float64) {\n\tc.Solde += montant // modifie une copie\n}\n\nfunc crediter(c *Compte, montant float64) {\n\tc.Solde += montant // modifie l'original\n}\n\nfunc main() {\n\tx := 10\n\tp := &x\n\t*p = 20\n\tfmt.Println(x)\n\n\tcompte := Compte{Titulaire: \"Lucas\", Solde: 100}\n\tcrediterCopie(compte, 50)\n\tfmt.Println(compte.Solde)\n\tcrediter(&compte, 50)\n\tfmt.Println(compte.Solde)\n}\n```\n\n```text\n20\n100\n150\n```\n\nAvec un pointeur vers une structure, Go permet d'écrire `c.Solde` au lieu de `(*c).Solde`. La valeur zéro d'un pointeur est `nil` ; accéder à un champ à travers un pointeur `nil` provoque une panique.\n\n| Situation | Choix |\n|---|---|\n| petite valeur que la fonction ne modifie pas | passer la valeur |\n| la fonction doit modifier l'original | passer un pointeur `*T` |\n| grosse structure copiée souvent | un pointeur évite la copie |\n\nLes slices et les maps contiennent déjà une référence vers leurs données : une fonction qui reçoit une map peut la modifier sans pointeur.\n\n## À retenir\n\n- `map[K]V` : créer avec `{}` ou `make`, lire avec `v, ok := m[k]`, `delete`, `len`.\n- L'ordre de parcours d'une map n'est pas garanti : triez les clés pour un affichage stable.\n- `type Nom struct { … }`, littéral `Nom{Champ: v}`, `%+v` pour afficher.\n- Structures et tableaux sont copiés ; `&x` et `*T` pour modifier l'original.\n- Les champs en majuscule sont exportés.\n\n## Exercices\n\n### Exercice 1 — Inventaire\n\nAvec `inventaire := map[string]int{\"vis\": 120, \"clous\": 300, \"écrous\": 80}`, affichez chaque article par ordre alphabétique, puis le total des pièces.\n\n```solution-go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"maps\"\n\t\"slices\"\n)\n\nfunc main() {\n\tinventaire := map[string]int{\"vis\": 120, \"clous\": 300, \"écrous\": 80}\n\ttotal := 0\n\tfor _, article := range slices.Sorted(maps.Keys(inventaire)) {\n\t\tfmt.Println(article, inventaire[article])\n\t\ttotal += inventaire[article]\n\t}\n\tfmt.Println(\"Total :\", total)\n}\n```\n\n```text\nclous 300\nvis 120\nécrous 80\nTotal : 500\n```\n\nRemarquez que `écrous` arrive après `vis` : le tri compare les octets UTF-8, et `é` est codé après toutes les lettres non accentuées. Pour un tri alphabétique tenant compte des accents, il faut une bibliothèque de collation spécialisée.\n\n### Exercice 2 — Livres empruntés\n\nDéfinissez `type Livre struct { Titre string; Emprunte bool }`. Avec une slice de trois livres dont un emprunté, affichez les titres disponibles.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\ntype Livre struct {\n\tTitre    string\n\tEmprunte bool\n}\n\nfunc main() {\n\tlivres := []Livre{\n\t\t{Titre: \"Le Petit Prince\"},\n\t\t{Titre: \"Germinal\", Emprunte: true},\n\t\t{Titre: \"Candide\"},\n\t}\n\tfor _, l := range livres {\n\t\tif !l.Emprunte {\n\t\t\tfmt.Println(l.Titre)\n\t\t}\n\t}\n}\n```\n\n```text\nLe Petit Prince\nCandide\n```\n\n### Exercice 3 — Anniversaire\n\nÉcrivez `anniversaire(e *Etudiant)` qui augmente l'âge d'un an. Vérifiez sur `Etudiant{Nom: \"Sofia\", Age: 20}`.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\ntype Etudiant struct {\n\tNom string\n\tAge int\n}\n\nfunc anniversaire(e *Etudiant) {\n\te.Age++\n}\n\nfunc main() {\n\ts := Etudiant{Nom: \"Sofia\", Age: 20}\n\tanniversaire(&s)\n\tfmt.Println(s.Nom, s.Age)\n}\n```\n\n```text\nSofia 21\n```",
+     "duration_minutes": 40,
+     "position": 2
+    },
+    {
+     "id": "d4ca12c8-5810-5773-86c4-cbc370f50158",
+     "slug": "methodes-interfaces",
+     "title": "Méthodes et interfaces",
+     "summary": "Récepteurs valeur et pointeur, interfaces implicites, Stringer et switch de types.",
+     "content_md": "## Les méthodes\n\nUne **méthode** est une fonction attachée à un type. Le type concerné, appelé **récepteur** (*receiver*), s'écrit entre parenthèses avant le nom :\n\n```go\npackage main\n\nimport \"fmt\"\n\ntype Rectangle struct {\n\tLargeur, Hauteur float64\n}\n\nfunc (r Rectangle) Aire() float64 {\n\treturn r.Largeur * r.Hauteur\n}\n\nfunc (r Rectangle) Perimetre() float64 {\n\treturn 2 * (r.Largeur + r.Hauteur)\n}\n\nfunc main() {\n\tr := Rectangle{Largeur: 4, Hauteur: 2.5}\n\tfmt.Println(r.Aire(), r.Perimetre())\n}\n```\n\n```text\n10 13\n```\n\nGo n'a pas de classes : on regroupe données (la structure) et comportements (les méthodes) autour d'un type.\n\nOn peut définir des méthodes sur **n'importe quel type nommé** déclaré dans le paquet, pas seulement sur les structures :\n\n```go\npackage main\n\nimport \"fmt\"\n\ntype Celsius float64\n\nfunc (c Celsius) Fahrenheit() float64 {\n\treturn float64(c)*9/5 + 32\n}\n\nfunc main() {\n\tt := Celsius(21.5)\n\tfmt.Println(t.Fahrenheit())\n}\n```\n\n```text\n70.7\n```\n\n## Récepteur valeur ou pointeur\n\nAvec un récepteur **valeur** `(r Rectangle)`, la méthode travaille sur une **copie**. Pour modifier l'objet, il faut un récepteur **pointeur** `(c *Compte)` :\n\n```go\npackage main\n\nimport (\n\t\"errors\"\n\t\"fmt\"\n)\n\nvar ErrSoldeInsuffisant = errors.New(\"solde insuffisant\")\n\ntype Compte struct {\n\tTitulaire string\n\tsolde     float64 // non exporté : modifiable uniquement par les méthodes du paquet\n}\n\n// NouveauCompte crée un compte avec un solde initial.\nfunc NouveauCompte(titulaire string, depot float64) *Compte {\n\treturn &Compte{Titulaire: titulaire, solde: depot}\n}\n\nfunc (c *Compte) Deposer(montant float64) {\n\tc.solde += montant\n}\n\nfunc (c *Compte) Retirer(montant float64) error {\n\tif montant > c.solde {\n\t\treturn ErrSoldeInsuffisant\n\t}\n\tc.solde -= montant\n\treturn nil\n}\n\nfunc (c *Compte) Solde() float64 {\n\treturn c.solde\n}\n\nfunc main() {\n\tc := NouveauCompte(\"Emma\", 100)\n\tc.Deposer(50)\n\tif err := c.Retirer(500); err != nil {\n\t\tfmt.Println(\"Retrait refusé :\", err)\n\t}\n\tfmt.Println(c.Titulaire, c.Solde())\n}\n```\n\n```text\nRetrait refusé : solde insuffisant\nEmma 150\n```\n\nPlusieurs conventions apparaissent ici :\n\n- une fonction `NouveauXxx` (ou `NewXxx`) joue le rôle de **constructeur** ;\n- le champ `solde` est **privé** : le reste du programme doit passer par les méthodes, qui garantissent les règles (pas de solde négatif) ;\n- si **une** méthode du type a besoin d'un récepteur pointeur, on utilise un pointeur pour **toutes**, par cohérence.\n\nGo convertit automatiquement : sur une variable `c` de type `Compte`, l'appel `c.Deposer(10)` est compris comme `(&c).Deposer(10)`.\n\n## Les interfaces\n\nUne **interface** décrit un **comportement** : une liste de méthodes. Tout type qui possède ces méthodes **satisfait** l'interface, **sans le déclarer** : il n'y a pas de mot-clé `implements`.\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"math\"\n)\n\ntype Forme interface {\n\tAire() float64\n\tPerimetre() float64\n}\n\ntype Rectangle struct{ Largeur, Hauteur float64 }\ntype Cercle struct{ Rayon float64 }\n\nfunc (r Rectangle) Aire() float64      { return r.Largeur * r.Hauteur }\nfunc (r Rectangle) Perimetre() float64 { return 2 * (r.Largeur + r.Hauteur) }\nfunc (c Cercle) Aire() float64         { return math.Pi * c.Rayon * c.Rayon }\nfunc (c Cercle) Perimetre() float64    { return 2 * math.Pi * c.Rayon }\n\nfunc decrire(f Forme) {\n\tfmt.Printf(\"%T : aire %.2f, périmètre %.2f\\n\", f, f.Aire(), f.Perimetre())\n}\n\nfunc main() {\n\tformes := []Forme{Rectangle{3, 4}, Cercle{1}}\n\ttotal := 0.0\n\tfor _, f := range formes {\n\t\tdecrire(f)\n\t\ttotal += f.Aire()\n\t}\n\tfmt.Printf(\"Aire totale : %.2f\\n\", total)\n}\n```\n\n```text\nmain.Rectangle : aire 12.00, périmètre 14.00\nmain.Cercle : aire 3.14, périmètre 6.28\nAire totale : 15.14\n```\n\nLa fonction `decrire` accepte **n'importe quelle** forme : on pourra ajouter un `Triangle` plus tard sans la modifier. C'est le **polymorphisme** à la manière de Go.\n\n> Bonne pratique : des interfaces **petites** (une ou deux méthodes), définies là où elles sont **utilisées**. La bibliothèque standard en est pleine : `error` (méthode `Error() string`), `io.Writer` (méthode `Write`), `fmt.Stringer` (méthode `String() string`).\n\nAttention : si les méthodes ont un récepteur pointeur, c'est le **pointeur** qui satisfait l'interface. Avec `func (c *Compte) …`, il faut placer `&compte` (et non `compte`) dans une variable de type interface.\n\n## `fmt.Stringer` : contrôler l'affichage\n\nSi un type possède une méthode `String() string`, les fonctions de `fmt` l'utilisent pour l'afficher :\n\n```go\npackage main\n\nimport \"fmt\"\n\ntype Duree int // en minutes\n\nfunc (d Duree) String() string {\n\treturn fmt.Sprintf(\"%d h %02d\", d/60, d%60)\n}\n\nfunc main() {\n\tfilm := Duree(135)\n\tfmt.Println(\"Durée :\", film)\n\tfmt.Printf(\"%v | %d\\n\", film, film)\n}\n```\n\n```text\nDurée : 2 h 15\n2 h 15 | 135\n```\n\n`%d` affiche la valeur brute, `%v` et `Println` utilisent `String()`.\n\n## Une interface standard : `io.Writer`\n\n`io.Writer` représente « quelque chose où l'on peut écrire » : la sortie standard, un fichier, une connexion réseau, une réponse HTTP (module 5), un tampon en mémoire… Une fonction qui reçoit un `io.Writer` fonctionne avec tous :\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"io\"\n\t\"os\"\n\t\"strings\"\n)\n\nfunc ecrireRapport(w io.Writer, ventes int) {\n\tfmt.Fprintf(w, \"Ventes du jour : %d\\n\", ventes)\n}\n\nfunc main() {\n\tecrireRapport(os.Stdout, 42) // vers le terminal\n\n\tvar tampon strings.Builder // vers la mémoire\n\tecrireRapport(&tampon, 7)\n\tfmt.Print(\"Contenu du tampon : \", tampon.String())\n}\n```\n\n```text\nVentes du jour : 42\nContenu du tampon : Ventes du jour : 7\n```\n\n## L'interface vide, les assertions de type et le `switch` de types\n\nL'interface sans méthode, `interface{}`, s'écrit aussi `any` : **toute** valeur la satisfait. Pour retrouver le type concret, on utilise une **assertion de type** `v.(T)` (forme sûre avec `ok`) ou un **switch de types** :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc decrire(v any) string {\n\tswitch x := v.(type) {\n\tcase int:\n\t\treturn fmt.Sprintf(\"entier %d\", x)\n\tcase string:\n\t\treturn fmt.Sprintf(\"texte de %d octets\", len(x))\n\tcase []int:\n\t\treturn fmt.Sprintf(\"slice de %d entiers\", len(x))\n\tdefault:\n\t\treturn fmt.Sprintf(\"type %T non géré\", x)\n\t}\n}\n\nfunc main() {\n\tfor _, v := range []any{42, \"Go\", []int{1, 2}, 3.5} {\n\t\tfmt.Println(decrire(v))\n\t}\n\n\tvar v any = \"bonjour\"\n\ts, ok := v.(string)\n\tfmt.Println(s, ok)\n\tn, ok := v.(int) // pas de panique grâce à ok\n\tfmt.Println(n, ok)\n}\n```\n\n```text\nentier 42\ntexte de 2 octets\nslice de 2 entiers\ntype float64 non géré\nbonjour true\n0 false\n```\n\n> Utilisez `any` avec parcimonie : on perd les vérifications du compilateur. Une interface avec des méthodes précises est presque toujours préférable.\n\n## La composition par intégration\n\nGo n'a pas d'héritage. On **intègre** (*embed*) un type dans une structure en l'écrivant sans nom de champ ; ses champs et méthodes deviennent accessibles directement :\n\n```go\npackage main\n\nimport \"fmt\"\n\ntype Personne struct {\n\tPrenom, Nom string\n}\n\nfunc (p Personne) NomComplet() string {\n\treturn p.Prenom + \" \" + p.Nom\n}\n\ntype Employe struct {\n\tPersonne // intégration\n\tPoste    string\n}\n\nfunc main() {\n\te := Employe{Personne: Personne{\"Karim\", \"Benali\"}, Poste: \"développeur\"}\n\tfmt.Println(e.NomComplet(), \"-\", e.Poste, \"-\", e.Prenom)\n}\n```\n\n```text\nKarim Benali - développeur - Karim\n```\n\n## À retenir\n\n- Méthode : `func (r Type) Nom()` ; récepteur pointeur `(r *Type)` pour modifier.\n- Interface = ensemble de méthodes, satisfaite **implicitement**.\n- Petites interfaces : `error`, `fmt.Stringer`, `io.Writer`.\n- `any` + switch de types ou assertion `v, ok := x.(T)` pour retrouver le type concret.\n- Composition par intégration plutôt qu'héritage.\n\n## Exercices\n\n### Exercice 1 — Afficher une température\n\nAjoutez au type `Celsius` une méthode `String()` qui affiche la valeur avec une décimale suivie de ` °C`. Affichez `Celsius(19.25)` avec `Println`.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\ntype Celsius float64\n\nfunc (c Celsius) String() string {\n\treturn fmt.Sprintf(\"%.1f °C\", float64(c))\n}\n\nfunc main() {\n\tfmt.Println(Celsius(19.25))\n}\n```\n\n```text\n19.2 °C\n```\n\n19.25 n'est pas représentable exactement en binaire ; l'arrondi à une décimale donne ici `19.2`. Pour des montants, on travaille souvent en centimes entiers.\n\n### Exercice 2 — Des animaux\n\nDéfinissez l'interface `Animal` avec la méthode `Cri() string`, puis les types `Chien` et `Chat`. Parcourez une slice d'animaux et affichez leurs cris.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\ntype Animal interface {\n\tCri() string\n}\n\ntype Chien struct{}\ntype Chat struct{}\n\nfunc (Chien) Cri() string { return \"Ouaf\" }\nfunc (Chat) Cri() string  { return \"Miaou\" }\n\nfunc main() {\n\tfor _, a := range []Animal{Chien{}, Chat{}, Chien{}} {\n\t\tfmt.Println(a.Cri())\n\t}\n}\n```\n\n```text\nOuaf\nMiaou\nOuaf\n```\n\nQuand la méthode n'utilise pas le récepteur, on peut omettre son nom : `func (Chien) Cri()`.\n\n### Exercice 3 — Compteur de types\n\nAvec `valeurs := []any{1, \"a\", 2.5, 3, \"b\", true}`, comptez les entiers et les chaînes grâce à un switch de types.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tvaleurs := []any{1, \"a\", 2.5, 3, \"b\", true}\n\tentiers, chaines := 0, 0\n\tfor _, v := range valeurs {\n\t\tswitch v.(type) {\n\t\tcase int:\n\t\t\tentiers++\n\t\tcase string:\n\t\t\tchaines++\n\t\t}\n\t}\n\tfmt.Println(\"entiers :\", entiers, \"chaînes :\", chaines)\n}\n```\n\n```text\nentiers : 2 chaînes : 2\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "f87e938b-035f-5f3f-b002-3f7caccd67bd",
+    "title": "Quiz — Slices, maps, structures et interfaces",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "17d8b7d2-64bd-5811-ba15-6da56b68f061",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Pourquoi faut-il écrire s = append(s, x) et non simplement append(s, x) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8348ced9-5d0d-5f75-be0f-60a690083ac7",
+        "position": 1,
+        "label": "Pour des raisons de style uniquement"
+       },
+       {
+        "id": "62a3d445-942b-5c20-9b8f-388a9075583c",
+        "position": 2,
+        "label": "append renvoie la nouvelle slice, qui peut utiliser un autre tableau sous-jacent"
+       },
+       {
+        "id": "0934c029-fb58-5111-96ae-be11da430f00",
+        "position": 3,
+        "label": "append modifie toujours s sur place"
+       },
+       {
+        "id": "09783f8a-8db1-5cfb-b941-432936cf88e8",
+        "position": 4,
+        "label": "Pour éviter une panique"
+       }
+      ],
+      "correct": [
+       "62a3d445-942b-5c20-9b8f-388a9075583c"
+      ],
+      "explanation": "Quand la capacité est insuffisante, append alloue un nouveau tableau et renvoie une slice qui le désigne : il faut récupérer cette valeur."
+     },
+     {
+      "id": "c313cd1b-94ec-5b47-b322-8b837af66d75",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Qu'affiche ce programme ?",
+      "code": "a := []int{1, 2, 3, 4}\nb := a[:2]\nb[0] = 9\nfmt.Println(a)",
+      "points": 2,
+      "options": [
+       {
+        "id": "825c3517-3fc3-525f-affc-eb162ca82bd8",
+        "position": 1,
+        "label": "[1 2 3 4]"
+       },
+       {
+        "id": "7b258cd5-fdcc-5ba5-9aee-88bf75f55cb5",
+        "position": 2,
+        "label": "[9 2]"
+       },
+       {
+        "id": "99072ce6-ab00-5c43-84c2-9ef2b8cfd0ba",
+        "position": 3,
+        "label": "[9 2 3 4]"
+       },
+       {
+        "id": "fa3fe3c6-3998-503e-9082-bec79527f19b",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "99072ce6-ab00-5c43-84c2-9ef2b8cfd0ba"
+      ],
+      "explanation": "Une sous-slice partage le tableau de l'originale : modifier b[0] modifie a[0]."
+     },
+     {
+      "id": "1f9b7e27-3007-52d4-9c8b-f5ed31ea0ce5",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que renvoie stock[\"bananes\"] si la clé est absente d'une map[string]int ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1aae6343-c5eb-5386-b089-ec24a6738b92",
+        "position": 1,
+        "label": "Une erreur"
+       },
+       {
+        "id": "2e4987c6-263f-52fe-a711-58e37fd93d8f",
+        "position": 2,
+        "label": "nil"
+       },
+       {
+        "id": "fbb7f775-8266-541d-8bc6-fc90ee63f150",
+        "position": 3,
+        "label": "La valeur zéro, 0"
+       },
+       {
+        "id": "e28a3487-5297-52f0-8968-25e1d338cb69",
+        "position": 4,
+        "label": "Une panique"
+       }
+      ],
+      "correct": [
+       "fbb7f775-8266-541d-8bc6-fc90ee63f150"
+      ],
+      "explanation": "Lire une clé absente renvoie la valeur zéro du type ; la forme v, ok := m[k] permet de distinguer l'absence."
+     },
+     {
+      "id": "2362e741-14f8-5bbf-b5b3-70e2f1b74ae3",
+      "position": 4,
+      "kind": "true_false",
+      "prompt": "Le parcours d'une map avec range se fait toujours dans l'ordre d'insertion des clés.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "620e8046-78c4-5160-881b-7c6496e5a513",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "4618db6a-3dff-50c7-85c4-222c5eb7f4f4",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "4618db6a-3dff-50c7-85c4-222c5eb7f4f4"
+      ],
+      "explanation": "L'ordre de parcours d'une map n'est pas spécifié et peut varier : il faut trier les clés pour un ordre stable."
+     },
+     {
+      "id": "0de9dd53-b7af-5d05-b5c6-29af718cadca",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que se passe-t-il en écrivant dans une map déclarée par var m map[string]int ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "153a6ba8-b0f0-5e29-b79c-fe993fe64912",
+        "position": 1,
+        "label": "La map est créée automatiquement"
+       },
+       {
+        "id": "8ef4b750-de65-539f-969f-91caa564aab6",
+        "position": 2,
+        "label": "Une panique : assignment to entry in nil map"
+       },
+       {
+        "id": "8f3faffe-df9f-5def-9de6-5bd61f3832d5",
+        "position": 3,
+        "label": "Une erreur de compilation"
+       },
+       {
+        "id": "8ffd20f1-a15c-56ca-9e66-47ceaa587c8f",
+        "position": 4,
+        "label": "L'écriture est ignorée"
+       }
+      ],
+      "correct": [
+       "8ef4b750-de65-539f-969f-91caa564aab6"
+      ],
+      "explanation": "Une map nil peut être lue mais pas modifiée ; il faut la créer avec make ou un littéral."
+     },
+     {
+      "id": "16fd650e-9f6a-5193-b266-25a6dd2ef1c3",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quel récepteur choisir pour une méthode Deposer qui modifie le solde d'un Compte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a1429957-fc55-56ff-9770-c01a9e27bbe0",
+        "position": 1,
+        "label": "(c Compte)"
+       },
+       {
+        "id": "0e3e8012-3db8-5be8-9cb4-cf1f345b543d",
+        "position": 2,
+        "label": "(c *Compte)"
+       },
+       {
+        "id": "aa5adaeb-9ea0-5823-90c4-530637292748",
+        "position": 3,
+        "label": "(c any)"
+       },
+       {
+        "id": "ac699153-91dd-5273-af54-aa4edd369b53",
+        "position": 4,
+        "label": "Aucun, il faut une fonction"
+       }
+      ],
+      "correct": [
+       "0e3e8012-3db8-5be8-9cb4-cf1f345b543d"
+      ],
+      "explanation": "Avec un récepteur valeur, la méthode modifie une copie ; un récepteur pointeur modifie l'original."
+     },
+     {
+      "id": "94ea1c03-75c8-5c0a-8d6c-748b5b45d255",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment un type indique-t-il qu'il satisfait une interface Forme ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "586794a7-154b-5d80-9351-7ac004881c00",
+        "position": 1,
+        "label": "Avec le mot-clé implements"
+       },
+       {
+        "id": "e46b3a37-266d-5c2d-957b-8479f63de3ce",
+        "position": 2,
+        "label": "En héritant de Forme"
+       },
+       {
+        "id": "bc6eb251-926f-54d4-8b8e-ed5b0664bb46",
+        "position": 3,
+        "label": "Il lui suffit de posséder toutes les méthodes de Forme"
+       },
+       {
+        "id": "0d6970fd-3fb2-5927-b2a0-27fbb38eb1ce",
+        "position": 4,
+        "label": "En s'enregistrant avec interface.Register"
+       }
+      ],
+      "correct": [
+       "bc6eb251-926f-54d4-8b8e-ed5b0664bb46"
+      ],
+      "explanation": "Les interfaces Go sont satisfaites implicitement : posséder les méthodes requises suffit."
+     },
+     {
+      "id": "4a50d75d-3d63-5ba9-8898-3034a9c649a0",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "71d2231a-c412-5047-af38-757da81e357b",
+        "position": 1,
+        "label": "Une méthode String() string est utilisée par fmt.Println."
+       },
+       {
+        "id": "30b60742-2656-54f8-9301-38d4686d44f3",
+        "position": 2,
+        "label": "Une structure passée à une fonction est copiée."
+       },
+       {
+        "id": "7aa82496-14c9-510a-8e35-218d07eb6f6c",
+        "position": 3,
+        "label": "Un champ en minuscule est accessible depuis tous les paquets."
+       },
+       {
+        "id": "b1ba47c2-f56e-5b9b-a938-9215d15482cb",
+        "position": 4,
+        "label": "any accepte n'importe quelle valeur."
+       }
+      ],
+      "correct": [
+       "71d2231a-c412-5047-af38-757da81e357b",
+       "30b60742-2656-54f8-9301-38d4686d44f3",
+       "b1ba47c2-f56e-5b9b-a938-9215d15482cb"
+      ],
+      "explanation": "Un champ en minuscule est privé à son paquet. Les trois autres affirmations sont exactes."
+     },
+     {
+      "id": "cbe52ede-b3e9-50f0-8922-cc2e54c149f9",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que vaut ok dans n, ok := v.(int) si v contient la chaîne \"bonjour\" ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2152a073-d284-556e-a0dd-b32eea38b66e",
+        "position": 1,
+        "label": "true"
+       },
+       {
+        "id": "9a6986ca-a45f-54aa-b20b-38dc36a1e611",
+        "position": 2,
+        "label": "false"
+       },
+       {
+        "id": "2f565d57-728d-5ed4-8232-834328fe6804",
+        "position": 3,
+        "label": "Le programme panique"
+       },
+       {
+        "id": "bb122421-c455-5357-aec9-bd839ee7b6a1",
+        "position": 4,
+        "label": "nil"
+       }
+      ],
+      "correct": [
+       "9a6986ca-a45f-54aa-b20b-38dc36a1e611"
+      ],
+      "explanation": "La forme avec ok ne panique pas : ok vaut false et n reçoit la valeur zéro, 0."
+     },
+     {
+      "id": "4abe5378-ad29-59cf-968d-e7e665d56aa2",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Comment Go remplace-t-il l'héritage ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "15fd93bc-a418-5bdb-ac3a-a254bf652d39",
+        "position": 1,
+        "label": "Par les classes abstraites"
+       },
+       {
+        "id": "231bb134-6f89-54b0-990f-0c61173b0f52",
+        "position": 2,
+        "label": "Par la composition : intégrer un type dans une structure"
+       },
+       {
+        "id": "b734c977-4ce2-52fa-b552-f8746129b541",
+        "position": 3,
+        "label": "Par les macros"
+       },
+       {
+        "id": "97c94363-1417-51ab-a21a-773e86082162",
+        "position": 4,
+        "label": "Go n'a aucun moyen de réutiliser du code"
+       }
+      ],
+      "correct": [
+       "231bb134-6f89-54b0-990f-0c61173b0f52"
+      ],
+      "explanation": "On intègre (embed) un type dans une structure : ses champs et méthodes sont promus. Les interfaces apportent le polymorphisme."
+     }
+    ]
+   }
+  },
+  {
+   "id": "4e1c268c-f544-54c4-93a1-de80c2a33512",
+   "position": 4,
+   "title": "La concurrence",
+   "description": "Lancer des goroutines, les synchroniser, communiquer par canaux et éviter les accès concurrents.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "83cc5a0e-1b59-5e96-9803-e88afac85b42",
+     "slug": "goroutines",
+     "title": "Goroutines et synchronisation",
+     "summary": "Le mot-clé go, sync.WaitGroup, accès concurrents et sync.Mutex.",
+     "content_md": "## Concurrence et parallélisme\n\nUn serveur web reçoit de nombreuses requêtes en même temps ; un outil peut télécharger plusieurs fichiers à la fois. On parle de **concurrence** quand un programme gère plusieurs tâches dont les exécutions se chevauchent, et de **parallélisme** quand elles s'exécutent réellement au même instant sur plusieurs cœurs du processeur. Go facilite la première et profite automatiquement du second.\n\n## Les goroutines\n\nUne **goroutine** est une fonction qui s'exécute de façon concurrente avec le reste du programme. On la lance en plaçant le mot-clé `go` devant un appel :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tgo fmt.Println(\"dans une goroutine\")\n\tfmt.Println(\"fin de main\")\n}\n```\n\nCe programme affiche toujours `fin de main`, mais **pas forcément** l'autre message : quand `main` se termine, le programme s'arrête, **sans attendre** les goroutines encore en cours. Il faut donc un moyen d'attendre.\n\nLes goroutines sont très légères (quelques kilo-octets de mémoire au départ) : un programme peut en lancer des milliers. C'est le moteur d'exécution de Go (*runtime*) qui les répartit sur les cœurs disponibles.\n\n## Attendre avec `sync.WaitGroup`\n\nUn `sync.WaitGroup` est un compteur de tâches en cours :\n\n- `wg.Add(1)` avant de lancer une goroutine ;\n- `wg.Done()` à la fin de la goroutine (souvent avec `defer`) ;\n- `wg.Wait()` bloque jusqu'à ce que le compteur revienne à zéro.\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc carre(n int) int {\n\treturn n * n\n}\n\nfunc main() {\n\tvar wg sync.WaitGroup\n\tresultats := make([]int, 5)\n\n\tfor i := range 5 {\n\t\twg.Add(1)\n\t\tgo func() {\n\t\t\tdefer wg.Done()\n\t\t\tresultats[i] = carre(i + 1) // chaque goroutine écrit dans SA case\n\t\t}()\n\t}\n\n\twg.Wait()\n\tfmt.Println(resultats)\n}\n```\n\n```text\n[1 4 9 16 25]\n```\n\nLes goroutines se terminent dans un **ordre imprévisible**. Pourtant, le résultat est toujours le même : chacune écrit à un **indice différent** de la slice, puis on n'affiche qu'après `wg.Wait()`. C'est une technique simple pour obtenir un résultat **déterministe**.\n\n> Depuis Go 1.22, chaque tour de boucle a sa propre variable `i` : la fonction anonyme capture donc la bonne valeur. Dans du code plus ancien, vous verrez souvent `go func(i int) { … }(i)` pour la même raison.\n\n## Le gain de temps\n\nLançons cinq tâches qui attendent chacune 100 millisecondes (pour simuler un appel réseau) :\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n\t\"time\"\n)\n\nfunc tacheLente() {\n\ttime.Sleep(100 * time.Millisecond)\n}\n\nfunc main() {\n\tdebut := time.Now()\n\tvar wg sync.WaitGroup\n\tfor range 5 {\n\t\twg.Add(1)\n\t\tgo func() {\n\t\t\tdefer wg.Done()\n\t\t\ttacheLente()\n\t\t}()\n\t}\n\twg.Wait()\n\tduree := time.Since(debut)\n\tfmt.Println(\"Moins de 200 ms :\", duree < 200*time.Millisecond)\n}\n```\n\n```text\nMoins de 200 ms : true\n```\n\nExécutées l'une après l'autre, les cinq tâches prendraient au moins 500 ms ; en parallèle, un peu plus de 100 ms. (Nous affichons une comparaison plutôt que la durée exacte, qui varie d'une exécution à l'autre.)\n\n## Le danger : les accès concurrents\n\nQue se passe-t-il si plusieurs goroutines modifient **la même variable** ?\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tcompteur := 0\n\tvar wg sync.WaitGroup\n\tfor range 1000 {\n\t\twg.Add(1)\n\t\tgo func() {\n\t\t\tdefer wg.Done()\n\t\t\tcompteur++ // lecture + modification + écriture : pas atomique !\n\t\t}()\n\t}\n\twg.Wait()\n\tfmt.Println(compteur) // souvent moins de 1000, et différent à chaque exécution\n}\n```\n\n`compteur++` se décompose en trois étapes (lire, ajouter 1, écrire). Si deux goroutines lisent la même valeur en même temps, une incrémentation est perdue. C'est une **situation de compétition** (*data race*) : le résultat est imprévisible, et le bug peut rester invisible pendant des mois.\n\nGo fournit un **détecteur** : lancez le programme avec `go run -race .` (ou `go test -race ./...`). En présence d'accès concurrents, il affiche un rapport commençant par `WARNING: DATA RACE`, avec les lignes en cause.\n\n## Protéger une donnée avec `sync.Mutex`\n\nUn **mutex** (*mutual exclusion*) garantit qu'une seule goroutine à la fois exécute la section protégée :\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tvar (\n\t\tmu       sync.Mutex\n\t\twg       sync.WaitGroup\n\t\tcompteur int\n\t)\n\tfor range 1000 {\n\t\twg.Add(1)\n\t\tgo func() {\n\t\t\tdefer wg.Done()\n\t\t\tmu.Lock()\n\t\t\tcompteur++\n\t\t\tmu.Unlock()\n\t\t}()\n\t}\n\twg.Wait()\n\tfmt.Println(compteur)\n}\n```\n\n```text\n1000\n```\n\nOn regroupe souvent le mutex et la donnée qu'il protège dans une structure, avec des méthodes qui verrouillent :\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\ntype Compteur struct {\n\tmu     sync.Mutex\n\tvaleur map[string]int\n}\n\nfunc (c *Compteur) Incrementer(cle string) {\n\tc.mu.Lock()\n\tdefer c.mu.Unlock() // déverrouillé même en cas de retour anticipé\n\tc.valeur[cle]++\n}\n\nfunc main() {\n\tc := Compteur{valeur: map[string]int{}}\n\tvar wg sync.WaitGroup\n\tfor i := range 300 {\n\t\twg.Add(1)\n\t\tgo func() {\n\t\t\tdefer wg.Done()\n\t\t\tif i%3 == 0 {\n\t\t\t\tc.Incrementer(\"oui\")\n\t\t\t} else {\n\t\t\t\tc.Incrementer(\"non\")\n\t\t\t}\n\t\t}()\n\t}\n\twg.Wait()\n\tfmt.Println(c.valeur) // fmt affiche les clés d'une map triées\n}\n```\n\n```text\nmap[non:200 oui:100]\n```\n\n> Une map n'est **pas** protégée contre les accès concurrents : des écritures simultanées sans verrou peuvent faire planter le programme (`fatal error: concurrent map writes`).\n\nUn `sync.Mutex` ne doit pas être copié après sa première utilisation : c'est pourquoi les méthodes ci-dessus ont un récepteur pointeur. Pour un simple compteur numérique, le paquet `sync/atomic` (`atomic.Int64`, méthodes `Add` et `Load`) est une alternative plus légère.\n\n## À retenir\n\n- `go f()` lance une goroutine ; `main` n'attend pas les goroutines.\n- `sync.WaitGroup` : `Add` avant, `Done` à la fin, `Wait` pour attendre.\n- L'ordre d'exécution des goroutines est imprévisible : écrire à des indices distincts, ou trier les résultats.\n- Plusieurs goroutines qui modifient une même donnée : `sync.Mutex` (ou `sync/atomic`).\n- `go run -race` / `go test -race` détectent les accès concurrents.\n\n## Exercices\n\n### Exercice 1 — Longueurs en parallèle\n\nAvec `mots := []string{\"go\", \"goroutine\", \"canal\", \"mutex\"}`, calculez la longueur de chaque mot dans une goroutine distincte et affichez la slice des longueurs dans l'ordre des mots.\n\n```solution-go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tmots := []string{\"go\", \"goroutine\", \"canal\", \"mutex\"}\n\tlongueurs := make([]int, len(mots))\n\tvar wg sync.WaitGroup\n\tfor i, m := range mots {\n\t\twg.Add(1)\n\t\tgo func() {\n\t\t\tdefer wg.Done()\n\t\t\tlongueurs[i] = len(m)\n\t\t}()\n\t}\n\twg.Wait()\n\tfmt.Println(longueurs)\n}\n```\n\n```text\n[2 9 5 5]\n```\n\n### Exercice 2 — Somme partagée\n\nLancez 100 goroutines qui ajoutent chacune leur numéro (0 à 99) à un total commun protégé par un mutex. Affichez le total.\n\n```solution-go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tvar mu sync.Mutex\n\tvar wg sync.WaitGroup\n\ttotal := 0\n\tfor i := range 100 {\n\t\twg.Add(1)\n\t\tgo func() {\n\t\t\tdefer wg.Done()\n\t\t\tmu.Lock()\n\t\t\ttotal += i\n\t\t\tmu.Unlock()\n\t\t}()\n\t}\n\twg.Wait()\n\tfmt.Println(total)\n}\n```\n\n```text\n4950\n```\n\n### Exercice 3 — Diagnostic\n\nUn collègue dit : « Mon programme de comptage concurrent affiche toujours le bon résultat sur mon ordinateur, donc il n'a pas de bug. » Que lui répondez-vous ?\n\n```solution-text\nUne situation de compétition peut ne jamais se manifester sur une machine et apparaître ailleurs (autre nombre de cœurs, charge différente, nouvelle version de Go). Un résultat correct ne prouve rien : il faut lancer le programme ou ses tests avec -race, et protéger toute donnée partagée modifiée par plusieurs goroutines (mutex, atomic ou canaux).\n```",
+     "duration_minutes": 40,
+     "position": 1
+    },
+    {
+     "id": "1ae77c4b-ecd2-51b1-8697-714292b32928",
+     "slug": "canaux",
+     "title": "Les canaux",
+     "summary": "Envoyer et recevoir, canaux tamponnés, close, range, select et pipelines.",
+     "content_md": "## Communiquer par canaux\n\nUn **canal** (*channel*) est un tuyau typé qui permet à des goroutines d'échanger des valeurs. On le crée avec `make(chan T)` ; la flèche `<-` indique le sens :\n\n- `ch <- v` **envoie** `v` dans le canal ;\n- `v := <-ch` **reçoit** une valeur.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan string)\n\tgo func() {\n\t\tch <- \"message de la goroutine\"\n\t}()\n\tmsg := <-ch // attend qu'une valeur arrive\n\tfmt.Println(msg)\n}\n```\n\n```text\nmessage de la goroutine\n```\n\nSur un canal **non tamponné** (créé sans capacité), l'envoi **bloque** jusqu'à ce qu'une autre goroutine reçoive, et inversement. L'échange sert donc aussi de **point de rendez-vous** : ici, `main` attend la goroutine sans `WaitGroup`.\n\n> La devise de Go : « Ne communiquez pas en partageant la mémoire ; partagez la mémoire en communiquant. » Plutôt que de protéger une variable commune par un verrou, on peut faire circuler les données dans des canaux.\n\n## L'interblocage (*deadlock*)\n\nSi une goroutine attend un échange qui n'arrivera jamais, elle reste bloquée. Quand **toutes** les goroutines sont bloquées, le programme s'arrête :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int)\n\tch <- 1 // personne pour recevoir : main bloque pour toujours\n\tfmt.Println(<-ch)\n}\n```\n\n```text\nfatal error: all goroutines are asleep - deadlock!\n```\n\n## Les canaux tamponnés\n\n`make(chan T, n)` crée un canal **tamponné** (*buffered*) de capacité `n` : les envois ne bloquent que lorsque le tampon est plein, les réceptions que lorsqu'il est vide.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan string, 2)\n\tch <- \"a\"\n\tch <- \"b\" // ne bloque pas : il reste de la place\n\tfmt.Println(len(ch), cap(ch))\n\tfmt.Println(<-ch, <-ch) // ordre d'arrivée : premier entré, premier sorti\n}\n```\n\n```text\n2 2\na b\n```\n\nUn tampon sert à absorber des écarts de rythme entre producteur et consommateur. Il ne remplace pas la synchronisation : si personne ne lit, le tampon finit par se remplir.\n\n## Fermer un canal et le parcourir\n\nL'émetteur peut **fermer** un canal avec `close(ch)` pour signaler qu'aucune valeur ne suivra. Le récepteur peut alors parcourir le canal avec `range`, qui s'arrête à la fermeture :\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc produire(n int, sortie chan<- int) {\n\tfor i := 1; i <= n; i++ {\n\t\tsortie <- i * i\n\t}\n\tclose(sortie)\n}\n\nfunc main() {\n\tch := make(chan int)\n\tgo produire(4, ch)\n\tfor v := range ch {\n\t\tfmt.Print(v, \" \")\n\t}\n\tfmt.Println()\n\n\tv, ok := <-ch // réception sur un canal fermé\n\tfmt.Println(v, ok)\n}\n```\n\n```text\n1 4 9 16\n0 false\n```\n\nRègles à connaître :\n\n- c'est **l'émetteur** qui ferme, jamais le récepteur ;\n- recevoir sur un canal fermé renvoie immédiatement la valeur zéro, et `ok` vaut `false` ;\n- envoyer sur un canal fermé provoque une panique ;\n- fermer n'est nécessaire que si le récepteur doit savoir que c'est fini (par exemple pour `range`).\n\nLe type `chan<- int` signifie « canal où l'on peut **seulement envoyer** » et `<-chan int` « canal où l'on peut **seulement recevoir** ». Préciser la direction dans les paramètres documente le rôle de chaque fonction, et le compilateur vérifie qu'il est respecté.\n\n## Un pipeline\n\nEn chaînant des goroutines par des canaux, on construit un **pipeline** : chaque étape reçoit des valeurs, les transforme et les transmet.\n\n```go\npackage main\n\nimport \"fmt\"\n\nfunc generer(nombres ...int) <-chan int {\n\tsortie := make(chan int)\n\tgo func() {\n\t\tfor _, n := range nombres {\n\t\t\tsortie <- n\n\t\t}\n\t\tclose(sortie)\n\t}()\n\treturn sortie\n}\n\nfunc carres(entree <-chan int) <-chan int {\n\tsortie := make(chan int)\n\tgo func() {\n\t\tfor n := range entree {\n\t\t\tsortie <- n * n\n\t\t}\n\t\tclose(sortie)\n\t}()\n\treturn sortie\n}\n\nfunc main() {\n\ttotal := 0\n\tfor c := range carres(generer(1, 2, 3, 4)) {\n\t\tfmt.Print(c, \" \")\n\t\ttotal += c\n\t}\n\tfmt.Println(\"→ total :\", total)\n}\n```\n\n```text\n1 4 9 16 → total : 30\n```\n\nChaque fonction lance sa goroutine et **renvoie** un canal en lecture seule : un motif très courant. Avec une seule chaîne de canaux, l'ordre des valeurs est conservé.\n\n## Attendre plusieurs canaux : `select`\n\n`select` attend sur **plusieurs** opérations de canal et exécute la première qui est prête. Combiné à `time.After` (un canal qui reçoit une valeur après un délai), il permet d'imposer une **limite de temps** :\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"time\"\n)\n\nfunc main() {\n\treponse := make(chan string, 1)\n\tgo func() {\n\t\ttime.Sleep(200 * time.Millisecond) // un service lent\n\t\treponse <- \"données\"\n\t}()\n\n\tselect {\n\tcase r := <-reponse:\n\t\tfmt.Println(\"reçu :\", r)\n\tcase <-time.After(50 * time.Millisecond):\n\t\tfmt.Println(\"délai dépassé, on continue sans attendre\")\n\t}\n\n\tselect {\n\tcase r := <-reponse:\n\t\tfmt.Println(\"reçu plus tard :\", r)\n\tcase <-time.After(time.Second):\n\t\tfmt.Println(\"toujours rien\")\n\t}\n}\n```\n\n```text\ndélai dépassé, on continue sans attendre\nreçu plus tard : données\n```\n\nLe canal `reponse` a une capacité de 1 : ainsi, même si plus personne ne l'attendait, la goroutine pourrait déposer sa valeur et se terminer au lieu de rester bloquée.\n\nUn `select` avec une branche `default` ne bloque jamais : si aucun canal n'est prêt, `default` s'exécute immédiatement.\n\n## Canal ou mutex ?\n\n| Besoin | Outil conseillé |\n|---|---|\n| transmettre des données ou des résultats entre goroutines | canal |\n| signaler une fin ou une annulation | fermeture d'un canal, `context` (leçon suivante) |\n| protéger un état partagé (compteur, cache, map) | `sync.Mutex` |\n| attendre la fin d'un groupe de goroutines | `sync.WaitGroup` |\n\n## À retenir\n\n- `make(chan T)` : envoi `ch <- v`, réception `v := <-ch` ; un canal non tamponné synchronise.\n- `make(chan T, n)` : canal tamponné de capacité `n`.\n- L'émetteur ferme avec `close` ; le récepteur parcourt avec `range` ou teste `v, ok := <-ch`.\n- `chan<- T` (envoi seul), `<-chan T` (réception seule).\n- `select` attend plusieurs canaux ; `time.After` impose un délai.\n\n## Exercices\n\n### Exercice 1 — Somme reçue\n\nUne goroutine envoie les nombres de 1 à 5 sur un canal puis le ferme ; `main` les additionne avec `range` et affiche le total.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int)\n\tgo func() {\n\t\tfor i := 1; i <= 5; i++ {\n\t\t\tch <- i\n\t\t}\n\t\tclose(ch)\n\t}()\n\ttotal := 0\n\tfor n := range ch {\n\t\ttotal += n\n\t}\n\tfmt.Println(total)\n}\n```\n\n```text\n15\n```\n\n### Exercice 2 — Réception non bloquante\n\nCréez un canal tamponné vide de type `chan string`. Avec un `select` muni d'une branche `default`, affichez `aucun message`. Envoyez ensuite `\"bonjour\"` et refaites le même `select`.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\nfunc lire(ch chan string) {\n\tselect {\n\tcase m := <-ch:\n\t\tfmt.Println(\"message :\", m)\n\tdefault:\n\t\tfmt.Println(\"aucun message\")\n\t}\n}\n\nfunc main() {\n\tch := make(chan string, 1)\n\tlire(ch)\n\tch <- \"bonjour\"\n\tlire(ch)\n}\n```\n\n```text\naucun message\nmessage : bonjour\n```\n\n### Exercice 3 — Étape de filtrage\n\nAjoutez au pipeline une étape `pairs(entree <-chan int) <-chan int` qui ne transmet que les nombres pairs. Affichez les carrés pairs de 1 à 6.\n\n```solution-go\npackage main\n\nimport \"fmt\"\n\nfunc generer(max int) <-chan int {\n\tsortie := make(chan int)\n\tgo func() {\n\t\tfor i := 1; i <= max; i++ {\n\t\t\tsortie <- i\n\t\t}\n\t\tclose(sortie)\n\t}()\n\treturn sortie\n}\n\nfunc carres(entree <-chan int) <-chan int {\n\tsortie := make(chan int)\n\tgo func() {\n\t\tfor n := range entree {\n\t\t\tsortie <- n * n\n\t\t}\n\t\tclose(sortie)\n\t}()\n\treturn sortie\n}\n\nfunc pairs(entree <-chan int) <-chan int {\n\tsortie := make(chan int)\n\tgo func() {\n\t\tfor n := range entree {\n\t\t\tif n%2 == 0 {\n\t\t\t\tsortie <- n\n\t\t\t}\n\t\t}\n\t\tclose(sortie)\n\t}()\n\treturn sortie\n}\n\nfunc main() {\n\tfor v := range pairs(carres(generer(6))) {\n\t\tfmt.Print(v, \" \")\n\t}\n\tfmt.Println()\n}\n```\n\n```text\n4 16 36\n```",
+     "duration_minutes": 40,
+     "position": 2
+    },
+    {
+     "id": "92e9a389-7cf8-5afc-973e-3c7bb2c8b554",
+     "slug": "concurrence-pratique",
+     "title": "La concurrence en pratique",
+     "summary": "Groupe de travailleurs, délais avec context, collecte des erreurs.",
+     "content_md": "## Un groupe de travailleurs (*worker pool*)\n\nLancer une goroutine par tâche convient pour quelques dizaines de tâches. Pour des milliers (fichiers à traiter, requêtes à envoyer), on limite le nombre de goroutines actives avec un **groupe de travailleurs** : un nombre fixe de goroutines lisent les tâches dans un canal commun.\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"slices\"\n\t\"sync\"\n\t\"time\"\n)\n\ntype Resultat struct {\n\tTache  int\n\tValeur int\n}\n\nfunc travailleur(taches <-chan int, resultats chan<- Resultat, wg *sync.WaitGroup) {\n\tdefer wg.Done()\n\tfor t := range taches { // s'arrête quand le canal taches est fermé\n\t\ttime.Sleep(10 * time.Millisecond) // travail simulé\n\t\tresultats <- Resultat{Tache: t, Valeur: t * t}\n\t}\n}\n\nfunc main() {\n\ttaches := make(chan int)\n\tresultats := make(chan Resultat)\n\tvar wg sync.WaitGroup\n\n\tfor range 3 { // 3 travailleurs\n\t\twg.Add(1)\n\t\tgo travailleur(taches, resultats, &wg)\n\t}\n\n\tgo func() { // distribue 9 tâches puis ferme le canal\n\t\tfor t := 1; t <= 9; t++ {\n\t\t\ttaches <- t\n\t\t}\n\t\tclose(taches)\n\t}()\n\n\tgo func() { // ferme resultats quand tous les travailleurs ont fini\n\t\twg.Wait()\n\t\tclose(resultats)\n\t}()\n\n\tvar tous []Resultat\n\tfor r := range resultats {\n\t\ttous = append(tous, r)\n\t}\n\tslices.SortFunc(tous, func(a, b Resultat) int { return a.Tache - b.Tache })\n\tfor _, r := range tous {\n\t\tfmt.Print(r.Tache, \"→\", r.Valeur, \" \")\n\t}\n\tfmt.Println()\n}\n```\n\n```text\n1→1 2→4 3→9 4→16 5→25 6→36 7→49 8→64 9→81\n```\n\nTrois points méritent l'attention :\n\n1. le canal `taches` est fermé par **celui qui envoie** ; les travailleurs sortent alors de leur `range` ;\n2. une goroutine dédiée attend tous les travailleurs (`wg.Wait()`) puis ferme `resultats`, ce qui termine la boucle de `main` ;\n3. les résultats arrivent dans un ordre imprévisible : on les **trie** avant de les afficher.\n\nLe `WaitGroup` est passé par **pointeur** (`*sync.WaitGroup`) : une copie ne servirait à rien.\n\n## Collecter les erreurs\n\nUne goroutine ne peut pas « renvoyer » une erreur à celle qui l'a lancée. On fait donc remonter les erreurs **par un canal**, ou dans une slice protégée. `errors.Join` (Go 1.20) regroupe plusieurs erreurs en une seule :\n\n```go\npackage main\n\nimport (\n\t\"errors\"\n\t\"fmt\"\n\t\"slices\"\n\t\"strings\"\n\t\"sync\"\n)\n\nfunc verifier(service string) error {\n\tif strings.HasPrefix(service, \"panne\") {\n\t\treturn fmt.Errorf(\"%s : indisponible\", service)\n\t}\n\treturn nil\n}\n\nfunc main() {\n\tservices := []string{\"api\", \"panne-paiement\", \"base\", \"panne-mail\"}\n\terreurs := make(chan error, len(services)) // assez de place pour toutes les erreurs\n\tvar wg sync.WaitGroup\n\tfor _, s := range services {\n\t\twg.Add(1)\n\t\tgo func() {\n\t\t\tdefer wg.Done()\n\t\t\tif err := verifier(s); err != nil {\n\t\t\t\terreurs <- err\n\t\t\t}\n\t\t}()\n\t}\n\twg.Wait()\n\tclose(erreurs)\n\n\tvar messages []string\n\tfor err := range erreurs {\n\t\tmessages = append(messages, err.Error())\n\t}\n\tslices.Sort(messages) // ordre stable pour l'affichage\n\tfmt.Printf(\"%d service(s) en erreur\\n\", len(messages))\n\n\tvar liste []error\n\tfor _, m := range messages {\n\t\tliste = append(liste, errors.New(m))\n\t}\n\tfmt.Println(errors.Join(liste...))\n}\n```\n\n```text\n2 service(s) en erreur\npanne-mail : indisponible\npanne-paiement : indisponible\n```\n\nLe canal `erreurs` est tamponné avec une place par service : aucune goroutine ne risque de rester bloquée sur son envoi, même si `main` ne lit qu'après `wg.Wait()`.\n\n## Délais et annulation avec `context`\n\nLe paquet `context` transmet à des fonctions un **signal d'annulation** et une éventuelle **échéance**. Tous les serveurs Go l'utilisent : quand un client ferme sa connexion, le contexte de sa requête est annulé et le travail en cours peut s'arrêter.\n\n```go\npackage main\n\nimport (\n\t\"context\"\n\t\"errors\"\n\t\"fmt\"\n\t\"time\"\n)\n\n// calculLong simule un traitement de 300 ms qui respecte l'annulation.\nfunc calculLong(ctx context.Context) (int, error) {\n\tselect {\n\tcase <-time.After(300 * time.Millisecond):\n\t\treturn 42, nil\n\tcase <-ctx.Done():\n\t\treturn 0, ctx.Err()\n\t}\n}\n\nfunc main() {\n\tctx, annuler := context.WithTimeout(context.Background(), 100*time.Millisecond)\n\tdefer annuler() // libère les ressources du contexte\n\n\t_, err := calculLong(ctx)\n\tfmt.Println(\"erreur :\", err)\n\tfmt.Println(errors.Is(err, context.DeadlineExceeded))\n\n\tctx2, annuler2 := context.WithTimeout(context.Background(), time.Second)\n\tdefer annuler2()\n\tv, err := calculLong(ctx2)\n\tfmt.Println(v, err)\n}\n```\n\n```text\nerreur : context deadline exceeded\ntrue\n42 <nil>\n```\n\n- `context.Background()` est le contexte racine, vide ;\n- `WithTimeout` (ou `WithCancel`, `WithDeadline`) crée un contexte dérivé et une fonction d'annulation qu'il faut **toujours** appeler (`defer annuler()`) ;\n- `ctx.Done()` est un canal fermé lors de l'annulation ; `ctx.Err()` en donne la raison.\n\nPar convention, le contexte est le **premier paramètre** d'une fonction et s'appelle `ctx`. On ne le range pas dans une structure.\n\n## Bonnes pratiques\n\n- Sachez toujours **comment chaque goroutine se termine** : une goroutine bloquée pour toujours est une **fuite** (*goroutine leak*) qui consomme de la mémoire.\n- Limitez le nombre de goroutines quand le volume de tâches est grand (groupe de travailleurs).\n- Ne partagez pas de données sans protection ; testez avec `-race`.\n- Commencez simple : un programme séquentiel correct vaut mieux qu'un programme concurrent faux. Ajoutez la concurrence quand elle apporte un gain mesurable (attentes réseau, calculs indépendants).\n\n## À retenir\n\n- Groupe de travailleurs : un canal de tâches, N goroutines, un canal de résultats fermé après `wg.Wait()`.\n- Les erreurs des goroutines remontent par un canal (ou une slice protégée) ; `errors.Join` les regroupe.\n- `context.WithTimeout` / `WithCancel` + `defer annuler()` ; écouter `ctx.Done()`.\n- Toute goroutine doit avoir une fin prévue.\n\n## Exercices\n\n### Exercice 1 — Annulation manuelle\n\nCréez un contexte avec `context.WithCancel`, appelez immédiatement la fonction d'annulation, puis affichez `ctx.Err()`.\n\n```solution-go\npackage main\n\nimport (\n\t\"context\"\n\t\"fmt\"\n)\n\nfunc main() {\n\tctx, annuler := context.WithCancel(context.Background())\n\tannuler()\n\t<-ctx.Done() // déjà fermé : ne bloque pas\n\tfmt.Println(ctx.Err())\n}\n```\n\n```text\ncontext canceled\n```\n\n### Exercice 2 — Travailleurs de mots\n\nAvec deux travailleurs, calculez la longueur des mots `\"alpha\"`, `\"go\"`, `\"canal\"`, `\"select\"` et affichez les résultats triés par mot, au format `mot=longueur`.\n\n```solution-go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"slices\"\n\t\"sync\"\n)\n\nfunc main() {\n\tmots := []string{\"alpha\", \"go\", \"canal\", \"select\"}\n\ttaches := make(chan string)\n\tresultats := make(chan string)\n\tvar wg sync.WaitGroup\n\n\tfor range 2 {\n\t\twg.Add(1)\n\t\tgo func() {\n\t\t\tdefer wg.Done()\n\t\t\tfor m := range taches {\n\t\t\t\tresultats <- fmt.Sprintf(\"%s=%d\", m, len(m))\n\t\t\t}\n\t\t}()\n\t}\n\tgo func() {\n\t\tfor _, m := range mots {\n\t\t\ttaches <- m\n\t\t}\n\t\tclose(taches)\n\t}()\n\tgo func() {\n\t\twg.Wait()\n\t\tclose(resultats)\n\t}()\n\n\tvar lignes []string\n\tfor r := range resultats {\n\t\tlignes = append(lignes, r)\n\t}\n\tslices.Sort(lignes)\n\tfmt.Println(lignes)\n}\n```\n\n```text\n[alpha=5 canal=5 go=2 select=6]\n```\n\n### Exercice 3 — Trouver la fuite\n\nUne fonction lance `go func() { resultat <- calculer() }()` avec un canal non tamponné, puis fait un `select` entre `resultat` et `time.After(time.Second)`. En cas de délai dépassé, que devient la goroutine ? Comment corriger ?\n\n```solution-text\nSi le délai est dépassé, plus personne ne lit le canal : la goroutine reste bloquée pour toujours sur son envoi (fuite de goroutine).\nCorrection simple : créer le canal avec une capacité de 1 (make(chan T, 1)) pour que l'envoi réussisse même sans lecteur. Mieux encore : passer un context à calculer() pour qu'il s'arrête lui-même en cas d'annulation.\n```",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "5d3d93ea-6df8-5ef5-a602-949ac1aed478",
+    "title": "Quiz — La concurrence",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "08e83173-8486-59ed-a2a3-58bc3bbc94ad",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que se passe-t-il quand main se termine alors que des goroutines tournent encore ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8b686b9d-c429-5138-81c1-731cdc448241",
+        "position": 1,
+        "label": "main attend automatiquement leur fin"
+       },
+       {
+        "id": "2028bd45-75ce-5084-9add-90468ab35a67",
+        "position": 2,
+        "label": "Le programme s'arrête et les goroutines sont interrompues"
+       },
+       {
+        "id": "84c79b92-870b-5bc6-af99-a40e8767122e",
+        "position": 3,
+        "label": "Les goroutines continuent en arrière-plan"
+       },
+       {
+        "id": "c2b42695-65b6-532a-bc84-5b892ce1f5e4",
+        "position": 4,
+        "label": "Une erreur est affichée"
+       }
+      ],
+      "correct": [
+       "2028bd45-75ce-5084-9add-90468ab35a67"
+      ],
+      "explanation": "Le programme se termine avec main, sans attendre : il faut synchroniser (WaitGroup, canaux)."
+     },
+     {
+      "id": "f4eb796a-d68a-53b4-88e5-89ed1cb58cce",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Dans quel ordre appeler les méthodes d'un sync.WaitGroup ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8d7f054d-f2e6-5dd7-9fc2-639ea0c80029",
+        "position": 1,
+        "label": "Wait, puis Add, puis Done"
+       },
+       {
+        "id": "e9d66fa2-1026-5f59-908a-77c68ca998b6",
+        "position": 2,
+        "label": "Add avant de lancer la goroutine, Done à sa fin, Wait pour attendre"
+       },
+       {
+        "id": "32b84ff5-bc0c-57f1-914d-c1cd54e82c81",
+        "position": 3,
+        "label": "Done au début de la goroutine"
+       },
+       {
+        "id": "0a9ede38-d109-5439-9449-a46211cad6a7",
+        "position": 4,
+        "label": "Seulement Wait"
+       }
+      ],
+      "correct": [
+       "e9d66fa2-1026-5f59-908a-77c68ca998b6"
+      ],
+      "explanation": "Add incrémente le compteur avant le lancement, Done le décrémente à la fin de la goroutine, Wait bloque jusqu'à zéro."
+     },
+     {
+      "id": "b000e046-aa36-5d67-9be8-865dba6cc7df",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Pourquoi 1000 goroutines exécutant compteur++ sans protection peuvent-elles donner moins de 1000 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5e8d324d-95b9-51c7-9018-c00dfeb46f46",
+        "position": 1,
+        "label": "Parce que certaines goroutines ne démarrent pas"
+       },
+       {
+        "id": "d832c215-1754-5df9-b491-669fa7305773",
+        "position": 2,
+        "label": "Parce que compteur++ n'est pas atomique : des incrémentations simultanées se perdent"
+       },
+       {
+        "id": "63e6763d-b41b-5ff7-8040-5ba1d72b92ff",
+        "position": 3,
+        "label": "Parce que Go limite à 100 goroutines"
+       },
+       {
+        "id": "3f553e28-3ed8-597d-9951-c04234b577c0",
+        "position": 4,
+        "label": "Parce que int déborde"
+       }
+      ],
+      "correct": [
+       "d832c215-1754-5df9-b491-669fa7305773"
+      ],
+      "explanation": "compteur++ lit, ajoute et écrit : deux goroutines peuvent lire la même valeur, et une incrémentation est perdue (data race)."
+     },
+     {
+      "id": "920cb327-4fd8-56f5-957c-295e93f08947",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle commande détecte les accès concurrents non protégés ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "901f575c-f021-5ae8-9abb-a174d99208c0",
+        "position": 1,
+        "label": "go vet -threads"
+       },
+       {
+        "id": "2366cd88-f839-5e7f-9174-82437cb57bb0",
+        "position": 2,
+        "label": "go run -race ."
+       },
+       {
+        "id": "b8c14b3d-9277-50f3-9a91-f4131fc77b30",
+        "position": 3,
+        "label": "go build -safe"
+       },
+       {
+        "id": "5082161c-4acc-5b19-bc69-e1197adfcae9",
+        "position": 4,
+        "label": "go fmt -race"
+       }
+      ],
+      "correct": [
+       "2366cd88-f839-5e7f-9174-82437cb57bb0"
+      ],
+      "explanation": "Le détecteur de compétition s'active avec -race (go run, go test, go build)."
+     },
+     {
+      "id": "1a2c746a-1404-52b6-8481-9459477b9fd3",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que fait l'instruction ch <- 5 sur un canal non tamponné ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "851a9f99-58f5-5e0f-a38f-38e93a270535",
+        "position": 1,
+        "label": "Elle dépose 5 et continue immédiatement"
+       },
+       {
+        "id": "6688cf7b-7037-542b-9692-d39703b78390",
+        "position": 2,
+        "label": "Elle bloque jusqu'à ce qu'une autre goroutine reçoive la valeur"
+       },
+       {
+        "id": "4c545e91-9d39-57e2-b335-953694ca10ac",
+        "position": 3,
+        "label": "Elle ferme le canal"
+       },
+       {
+        "id": "04daa360-4b88-5230-8218-ade65d7fbaab",
+        "position": 4,
+        "label": "Elle lit une valeur"
+       }
+      ],
+      "correct": [
+       "6688cf7b-7037-542b-9692-d39703b78390"
+      ],
+      "explanation": "Sur un canal non tamponné, l'envoi attend un récepteur : l'échange est un rendez-vous."
+     },
+     {
+      "id": "eddf26e8-326e-5084-86aa-898a1017f495",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur close(ch) sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "13d84a18-58fa-5abe-84c9-ead6295ea86a",
+        "position": 1,
+        "label": "C'est normalement l'émetteur qui ferme le canal."
+       },
+       {
+        "id": "c70586fd-b6ca-5c22-ae05-8817eba79137",
+        "position": 2,
+        "label": "Une boucle for v := range ch s'arrête à la fermeture."
+       },
+       {
+        "id": "fb415c20-fea4-501e-87ce-9b85e5181bfc",
+        "position": 3,
+        "label": "Envoyer sur un canal fermé provoque une panique."
+       },
+       {
+        "id": "a2be2f83-3324-5ac4-b036-3c204ad504d9",
+        "position": 4,
+        "label": "Recevoir sur un canal fermé bloque pour toujours."
+       }
+      ],
+      "correct": [
+       "13d84a18-58fa-5abe-84c9-ead6295ea86a",
+       "c70586fd-b6ca-5c22-ae05-8817eba79137",
+       "fb415c20-fea4-501e-87ce-9b85e5181bfc"
+      ],
+      "explanation": "Recevoir sur un canal fermé renvoie immédiatement la valeur zéro avec ok == false. Les trois autres affirmations sont exactes."
+     },
+     {
+      "id": "68ea2bf2-b4ad-5ad9-89b6-0da70a7d20e3",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que signifie le type <-chan int dans un paramètre ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ec495ed1-6340-588e-b29e-a30e3e6c0701",
+        "position": 1,
+        "label": "Un canal sur lequel on peut seulement recevoir"
+       },
+       {
+        "id": "67bcea2d-b0a4-5ce5-a789-8377c7e75167",
+        "position": 2,
+        "label": "Un canal sur lequel on peut seulement envoyer"
+       },
+       {
+        "id": "a658d4d8-f3ce-5da3-b1df-91fe462091f4",
+        "position": 3,
+        "label": "Un canal fermé"
+       },
+       {
+        "id": "2ae94768-52de-5c5e-bf22-c29db72959da",
+        "position": 4,
+        "label": "Un pointeur vers un int"
+       }
+      ],
+      "correct": [
+       "ec495ed1-6340-588e-b29e-a30e3e6c0701"
+      ],
+      "explanation": "<-chan T : réception seule ; chan<- T : envoi seul. Le compilateur vérifie le respect de la direction."
+     },
+     {
+      "id": "278c2605-465e-5b72-a9f2-d7876050a424",
+      "position": 8,
+      "kind": "single",
+      "prompt": "À quoi sert select avec une branche case <-time.After(2 * time.Second) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "53cbd9cb-24d2-5e83-978a-e5faff112ec9",
+        "position": 1,
+        "label": "À mettre le programme en pause 2 secondes"
+       },
+       {
+        "id": "69e68010-e2df-57f9-bf70-b67e24ae7913",
+        "position": 2,
+        "label": "À abandonner l'attente si aucun autre canal n'est prêt en 2 secondes"
+       },
+       {
+        "id": "8c2210b4-6df3-59c5-907a-735b879dca34",
+        "position": 3,
+        "label": "À répéter l'opération toutes les 2 secondes"
+       },
+       {
+        "id": "a1619da7-a5b8-573d-83ca-f480968de0de",
+        "position": 4,
+        "label": "À fermer le canal après 2 secondes"
+       }
+      ],
+      "correct": [
+       "69e68010-e2df-57f9-bf70-b67e24ae7913"
+      ],
+      "explanation": "select exécute la première opération prête : si rien n'arrive avant le délai, la branche time.After est choisie."
+     },
+     {
+      "id": "132aa0b7-adcb-5d07-8e0d-27a3ef187cbc",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que faut-il toujours faire avec la fonction renvoyée par context.WithTimeout ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fb2a7566-2cd0-56c1-bc45-c1a7ac351942",
+        "position": 1,
+        "label": "L'ignorer"
+       },
+       {
+        "id": "0f5bdbd8-663f-5eff-ab28-1911946b6e42",
+        "position": 2,
+        "label": "L'appeler, généralement avec defer, pour libérer les ressources du contexte"
+       },
+       {
+        "id": "7698d24a-df91-5bd2-bb87-c25128109fa0",
+        "position": 3,
+        "label": "La passer à time.Sleep"
+       },
+       {
+        "id": "183a652a-4184-5888-b9d8-4077ff830869",
+        "position": 4,
+        "label": "La convertir en canal"
+       }
+      ],
+      "correct": [
+       "0f5bdbd8-663f-5eff-ab28-1911946b6e42"
+      ],
+      "explanation": "La fonction d'annulation doit toujours être appelée (defer annuler()), même si le délai expire de lui-même."
+     },
+     {
+      "id": "c9345529-0bb9-5b22-917b-4a1aa255a4e4",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Dans un groupe de travailleurs, quand fermer le canal des résultats ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "aebc6614-4bc0-552e-8e85-9cb42bd3835d",
+        "position": 1,
+        "label": "Dès que la première tâche est envoyée"
+       },
+       {
+        "id": "3b024cf8-f13d-5c65-9ddb-cc5dfd97f1b1",
+        "position": 2,
+        "label": "Dans chaque travailleur, à la fin de sa boucle"
+       },
+       {
+        "id": "c0699513-bef7-5788-b859-1c6b3a7e50cd",
+        "position": 3,
+        "label": "Une fois que tous les travailleurs ont terminé (après wg.Wait())"
+       },
+       {
+        "id": "d6eed451-dbfe-5599-821c-6081aa464aa9",
+        "position": 4,
+        "label": "Jamais"
+       }
+      ],
+      "correct": [
+       "c0699513-bef7-5788-b859-1c6b3a7e50cd"
+      ],
+      "explanation": "Fermer dans un travailleur provoquerait une panique pour les autres ; on ferme après wg.Wait(), souvent dans une goroutine dédiée."
+     }
+    ]
+   }
+  },
+  {
+   "id": "3320ae1f-f5f7-5ae8-92c5-00328513aca6",
+   "position": 5,
+   "title": "Construire une API HTTP",
+   "description": "Manipuler du JSON, écrire un serveur HTTP avec net/http et réaliser une petite API complète.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "8d8e2b53-0ffa-5819-ae9d-aedd8636f469",
+     "slug": "json",
+     "title": "Le format JSON",
+     "summary": "encoding/json, étiquettes de champs, encodage et décodage, erreurs.",
+     "content_md": "## Le format JSON\n\n**JSON** (*JavaScript Object Notation*) est le format d'échange le plus courant entre un client (navigateur, application mobile) et une API. Il représente des objets `{\"cle\": valeur}`, des listes `[…]`, des textes, des nombres, des booléens et `null`.\n\nLe paquet standard `encoding/json` convertit des valeurs Go en JSON (**encodage**, *marshal*) et inversement (**décodage**, *unmarshal*).\n\n## Encoder une structure\n\n```go\npackage main\n\nimport (\n\t\"encoding/json\"\n\t\"fmt\"\n)\n\ntype Produit struct {\n\tID    int      `json:\"id\"`\n\tNom   string   `json:\"nom\"`\n\tPrix  float64  `json:\"prix\"`\n\tTags  []string `json:\"tags,omitempty\"`\n\tStock int      `json:\"-\"`\n\tnote  string   // non exporté : ignoré par encoding/json\n}\n\nfunc main() {\n\tp := Produit{ID: 1, Nom: \"Clavier\", Prix: 49.9, Stock: 12, note: \"interne\"}\n\tdata, err := json.Marshal(p)\n\tif err != nil {\n\t\tfmt.Println(\"erreur :\", err)\n\t\treturn\n\t}\n\tfmt.Println(string(data))\n\t_ = p.note\n}\n```\n\n```text\n{\"id\":1,\"nom\":\"Clavier\",\"prix\":49.9}\n```\n\nLes textes entre accents graves après chaque champ sont des **étiquettes** (*struct tags*) lues par `encoding/json` :\n\n| Étiquette | Effet |\n|---|---|\n| `json:\"nom\"` | nom de la clé dans le JSON |\n| `json:\"tags,omitempty\"` | clé omise si la valeur est vide (`0`, `\"\"`, slice vide, `nil`…) |\n| `json:\"-\"` | champ jamais encodé ni décodé |\n\nSeuls les champs **exportés** (majuscule) sont pris en compte. `json.Marshal` renvoie une slice d'octets (`[]byte`), convertie en texte avec `string(data)`.\n\n`json.MarshalIndent` produit un JSON indenté, plus lisible :\n\n```go\npackage main\n\nimport (\n\t\"encoding/json\"\n\t\"fmt\"\n)\n\ntype Tache struct {\n\tID    int    `json:\"id\"`\n\tTitre string `json:\"titre\"`\n\tFaite bool   `json:\"faite\"`\n}\n\nfunc main() {\n\tliste := []Tache{{1, \"Installer Go\", true}, {2, \"Écrire une API\", false}}\n\tdata, _ := json.MarshalIndent(liste, \"\", \"  \")\n\tfmt.Println(string(data))\n\n\tm := map[string]int{\"zoe\": 3, \"adam\": 1}\n\tdata, _ = json.Marshal(m)\n\tfmt.Println(string(data))\n}\n```\n\n```text\n[\n  {\n    \"id\": 1,\n    \"titre\": \"Installer Go\",\n    \"faite\": true\n  },\n  {\n    \"id\": 2,\n    \"titre\": \"Écrire une API\",\n    \"faite\": false\n  }\n]\n{\"adam\":1,\"zoe\":3}\n```\n\nUne map est encodée en objet JSON, avec ses clés **triées** : la sortie est stable. (Ici l'erreur est ignorée avec `_` car l'encodage de ces types ne peut pas échouer ; dans un vrai programme, testez-la.)\n\n## Décoder du JSON\n\n```go\npackage main\n\nimport (\n\t\"encoding/json\"\n\t\"fmt\"\n)\n\ntype Produit struct {\n\tID   int     `json:\"id\"`\n\tNom  string  `json:\"nom\"`\n\tPrix float64 `json:\"prix\"`\n}\n\nfunc main() {\n\ttexte := `{\"id\": 2, \"nom\": \"Souris\", \"prix\": 19.5, \"couleur\": \"noire\"}`\n\tvar p Produit\n\tif err := json.Unmarshal([]byte(texte), &p); err != nil {\n\t\tfmt.Println(\"erreur :\", err)\n\t\treturn\n\t}\n\tfmt.Printf(\"%+v\\n\", p)\n\n\terr := json.Unmarshal([]byte(`{\"id\": \"deux\"}`), &p)\n\tfmt.Println(\"erreur :\", err)\n\n\terr = json.Unmarshal([]byte(`{\"id\": 3,`), &p)\n\tfmt.Println(\"erreur :\", err)\n}\n```\n\n```text\n{ID:2 Nom:Souris Prix:19.5}\nerreur : json: cannot unmarshal string into Go struct field Produit.id of type int\nerreur : unexpected end of JSON input\n```\n\n- on passe un **pointeur** (`&p`) pour que `Unmarshal` puisse remplir la structure ;\n- les clés inconnues (`couleur`) sont **ignorées** par défaut ;\n- les clés absentes laissent le champ à sa valeur zéro ;\n- un type incompatible ou un JSON mal formé renvoie une erreur.\n\n> Les données reçues d'un client ne sont **jamais** fiables : après le décodage, validez toujours les valeurs (champ obligatoire vide, prix négatif…).\n\n## Lire et écrire en flux : `Decoder` et `Encoder`\n\nDans un serveur HTTP, le corps d'une requête est un **flux** (`io.Reader`) et la réponse un `io.Writer`. On utilise alors `json.NewDecoder` et `json.NewEncoder`, qui travaillent directement sur ces flux :\n\n```go\npackage main\n\nimport (\n\t\"encoding/json\"\n\t\"fmt\"\n\t\"os\"\n\t\"strings\"\n)\n\ntype Inscription struct {\n\tEmail string `json:\"email\"`\n\tAge   int    `json:\"age\"`\n}\n\nfunc main() {\n\tcorps := strings.NewReader(`{\"email\": \"lea@exemple.fr\", \"age\": 31, \"admin\": true}`)\n\tdec := json.NewDecoder(corps)\n\tdec.DisallowUnknownFields() // refuse les champs inattendus\n\n\tvar ins Inscription\n\tif err := dec.Decode(&ins); err != nil {\n\t\tfmt.Println(\"requête refusée :\", err)\n\t}\n\n\tins = Inscription{Email: \"lea@exemple.fr\", Age: 31}\n\tjson.NewEncoder(os.Stdout).Encode(ins) // Encode ajoute un retour à la ligne\n}\n```\n\n```text\nrequête refusée : json: unknown field \"admin\"\n{\"email\":\"lea@exemple.fr\",\"age\":31}\n```\n\n`DisallowUnknownFields` est une protection utile : un client ne peut pas glisser un champ comme `admin` en espérant qu'il soit pris en compte.\n\n## Rappels sur HTTP\n\nUne API web répond à des **requêtes HTTP**. Chaque requête comporte une **méthode**, un **chemin**, des **en-têtes** (*headers*) et parfois un **corps** (*body*) ; la réponse comporte un **code de statut**, des en-têtes et un corps.\n\n| Méthode | Usage habituel | Exemple |\n|---|---|---|\n| `GET` | lire | `GET /taches`, `GET /taches/3` |\n| `POST` | créer | `POST /taches` avec un corps JSON |\n| `PUT` / `PATCH` | remplacer / modifier | `PATCH /taches/3` |\n| `DELETE` | supprimer | `DELETE /taches/3` |\n\n| Code | Signification |\n|---|---|\n| `200 OK` | succès |\n| `201 Created` | ressource créée |\n| `204 No Content` | succès, sans corps de réponse |\n| `400 Bad Request` | requête invalide (JSON incorrect, champ manquant) |\n| `404 Not Found` | ressource inexistante |\n| `405 Method Not Allowed` | méthode non prise en charge pour ce chemin |\n| `500 Internal Server Error` | erreur côté serveur |\n\nUne API dite **REST** organise ses chemins autour de **ressources** (`/taches`, `/taches/{id}`) et utilise les méthodes pour exprimer l'action. C'est ce que nous construirons dans les deux leçons suivantes.\n\n## À retenir\n\n- `json.Marshal` / `json.Unmarshal(data, &v)` ; seuls les champs exportés sont traités.\n- Étiquettes : `json:\"nom\"`, `omitempty`, `-`.\n- Les clés inconnues sont ignorées, sauf avec `Decoder.DisallowUnknownFields()`.\n- `json.NewDecoder(r).Decode(&v)` et `json.NewEncoder(w).Encode(v)` pour les flux.\n- Valider toute donnée reçue ; connaître les méthodes et codes HTTP courants.\n\n## Exercices\n\n### Exercice 1 — Encoder un utilisateur\n\nDéfinissez `Utilisateur` avec `Nom`, `Email` et `MotDePasse`, de sorte que le mot de passe ne soit **jamais** encodé et que les clés soient en minuscules. Encodez `Utilisateur{\"Lina\", \"lina@exemple.fr\", \"secret\"}`.\n\n```solution-go\npackage main\n\nimport (\n\t\"encoding/json\"\n\t\"fmt\"\n)\n\ntype Utilisateur struct {\n\tNom        string `json:\"nom\"`\n\tEmail      string `json:\"email\"`\n\tMotDePasse string `json:\"-\"`\n}\n\nfunc main() {\n\tu := Utilisateur{\"Lina\", \"lina@exemple.fr\", \"secret\"}\n\tdata, err := json.Marshal(u)\n\tif err != nil {\n\t\tfmt.Println(err)\n\t\treturn\n\t}\n\tfmt.Println(string(data))\n}\n```\n\n```text\n{\"nom\":\"Lina\",\"email\":\"lina@exemple.fr\"}\n```\n\n### Exercice 2 — Total d'une commande\n\nDécodez `[{\"article\":\"stylo\",\"prix\":1.5,\"qte\":4},{\"article\":\"cahier\",\"prix\":3.2,\"qte\":2}]` dans une slice de structures et affichez le total avec deux décimales.\n\n```solution-go\npackage main\n\nimport (\n\t\"encoding/json\"\n\t\"fmt\"\n)\n\ntype Ligne struct {\n\tArticle string  `json:\"article\"`\n\tPrix    float64 `json:\"prix\"`\n\tQte     int     `json:\"qte\"`\n}\n\nfunc main() {\n\ttexte := `[{\"article\":\"stylo\",\"prix\":1.5,\"qte\":4},{\"article\":\"cahier\",\"prix\":3.2,\"qte\":2}]`\n\tvar lignes []Ligne\n\tif err := json.Unmarshal([]byte(texte), &lignes); err != nil {\n\t\tfmt.Println(\"erreur :\", err)\n\t\treturn\n\t}\n\ttotal := 0.0\n\tfor _, l := range lignes {\n\t\ttotal += l.Prix * float64(l.Qte)\n\t}\n\tfmt.Printf(\"Total : %.2f €\\n\", total)\n}\n```\n\n```text\nTotal : 12.40 €\n```\n\n### Exercice 3 — Quel code HTTP ?\n\nIndiquez le code de statut adapté : (a) création réussie d'une tâche ; (b) `GET /taches/99` alors que la tâche 99 n'existe pas ; (c) un `POST` avec un JSON mal formé ; (d) une suppression réussie sans corps de réponse.\n\n```solution-text\n(a) 201 Created\n(b) 404 Not Found\n(c) 400 Bad Request\n(d) 204 No Content\n```",
+     "duration_minutes": 40,
+     "position": 1
+    },
+    {
+     "id": "78cdfe9c-deab-58c9-8f16-42b73d64e7c4",
+     "slug": "serveur-http",
+     "title": "Un serveur HTTP avec net/http",
+     "summary": "Gestionnaires, routage par méthode et chemin, codes de statut et tests avec httptest.",
+     "content_md": "## Le serveur HTTP de la bibliothèque standard\n\nLe paquet `net/http` contient un serveur HTTP complet, utilisé en production sans framework. Deux notions suffisent pour commencer :\n\n- un **gestionnaire** (*handler*) : une fonction `func(w http.ResponseWriter, r *http.Request)` qui lit la requête `r` et écrit la réponse dans `w` ;\n- un **routeur** (`http.ServeMux`) : il associe des chemins à des gestionnaires.\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"log\"\n\t\"net/http\"\n)\n\nfunc bonjour(w http.ResponseWriter, r *http.Request) {\n\tfmt.Fprintln(w, \"Bonjour depuis Go !\")\n}\n\nfunc main() {\n\tmux := http.NewServeMux()\n\tmux.HandleFunc(\"GET /bonjour\", bonjour)\n\n\tlog.Println(\"Serveur sur http://localhost:8080\")\n\tlog.Fatal(http.ListenAndServe(\":8080\", mux))\n}\n```\n\nLancez-le avec `go run .`, puis interrogez-le depuis un autre terminal avec `curl` (ou ouvrez l'adresse dans un navigateur) :\n\n```bash\ncurl http://localhost:8080/bonjour\n```\n\n```text\nBonjour depuis Go !\n```\n\n`http.ListenAndServe` ne rend la main qu'en cas d'erreur (port déjà utilisé, par exemple) : le programme tourne jusqu'à ce que vous l'arrêtiez avec `Ctrl+C`. `log.Fatal` affiche alors l'erreur et quitte. `http.ResponseWriter` est un `io.Writer` : `fmt.Fprintln` peut écrire dedans.\n\n> Chaque requête est traitée dans **sa propre goroutine**. Si vos gestionnaires partagent des données (une map, un compteur), protégez-les avec un mutex : c'est exactement ce que fera le mini-projet.\n\n## Le routage par méthode et par chemin\n\nDepuis Go 1.22, les motifs de `ServeMux` peuvent préciser la **méthode** et contenir des **paramètres** entre accolades :\n\n| Motif | Correspond à |\n|---|---|\n| `\"GET /taches\"` | `GET /taches` uniquement (et `HEAD`) |\n| `\"POST /taches\"` | `POST /taches` |\n| `\"GET /taches/{id}\"` | `GET /taches/3`, `GET /taches/abc`… ; `r.PathValue(\"id\")` donne la valeur |\n| `\"GET /{$}\"` | la racine `/` exactement |\n| `\"/\"` | tout chemin non pris par un motif plus précis |\n\nQuand le chemin existe mais pas pour cette méthode, le routeur répond automatiquement `405 Method Not Allowed` ; quand aucun motif ne correspond, `404 Not Found`.\n\n## Tester un serveur sans réseau : `httptest`\n\nLe paquet `net/http/httptest` permet d'envoyer des requêtes **fictives** à un routeur et d'enregistrer la réponse, sans ouvrir de port. C'est la base des tests de toute API Go, et cela nous permet d'exécuter les exemples de cette leçon :\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"net/http\"\n\t\"net/http/httptest\"\n\t\"strings\"\n)\n\nfunc saluer(w http.ResponseWriter, r *http.Request) {\n\tnom := r.PathValue(\"nom\")\n\tfmt.Fprintf(w, \"Bonjour %s !\", nom)\n}\n\nfunc appeler(h http.Handler, methode, chemin string) {\n\treq := httptest.NewRequest(methode, chemin, nil)\n\trec := httptest.NewRecorder()\n\th.ServeHTTP(rec, req)\n\tfmt.Printf(\"%s %s → %d %s\\n\", methode, chemin, rec.Code, strings.TrimSpace(rec.Body.String()))\n}\n\nfunc main() {\n\tmux := http.NewServeMux()\n\tmux.HandleFunc(\"GET /bonjour/{nom}\", saluer)\n\n\tappeler(mux, \"GET\", \"/bonjour/Amina\")\n\tappeler(mux, \"POST\", \"/bonjour/Amina\")\n\tappeler(mux, \"GET\", \"/inconnu\")\n}\n```\n\n```text\nGET /bonjour/Amina → 200 Bonjour Amina !\nPOST /bonjour/Amina → 405 Method Not Allowed\nGET /inconnu → 404 404 page not found\n```\n\n`httptest.NewRecorder()` fournit un `ResponseWriter` qui mémorise le code (`rec.Code`), les en-têtes et le corps (`rec.Body`). Un `*http.ServeMux` est lui-même un `http.Handler` : il possède la méthode `ServeHTTP`.\n\n## Écrire une réponse JSON avec le bon code\n\nL'ordre des opérations sur `ResponseWriter` compte :\n\n1. définir les **en-têtes** avec `w.Header().Set(…)` ;\n2. écrire le **code de statut** avec `w.WriteHeader(code)` (facultatif : 200 par défaut) ;\n3. écrire le **corps**.\n\nUne fois le corps commencé, il est trop tard pour changer les en-têtes ou le code. Une petite fonction utilitaire évite les oublis :\n\n```go\npackage main\n\nimport (\n\t\"encoding/json\"\n\t\"fmt\"\n\t\"net/http\"\n\t\"net/http/httptest\"\n\t\"strconv\"\n)\n\nfunc ecrireJSON(w http.ResponseWriter, statut int, v any) {\n\tw.Header().Set(\"Content-Type\", \"application/json\")\n\tw.WriteHeader(statut)\n\tjson.NewEncoder(w).Encode(v)\n}\n\nvar villes = map[int]string{1: \"Paris\", 2: \"Lyon\"}\n\nfunc obtenirVille(w http.ResponseWriter, r *http.Request) {\n\tid, err := strconv.Atoi(r.PathValue(\"id\"))\n\tif err != nil {\n\t\tecrireJSON(w, http.StatusBadRequest, map[string]string{\"erreur\": \"identifiant invalide\"})\n\t\treturn\n\t}\n\tnom, ok := villes[id]\n\tif !ok {\n\t\tecrireJSON(w, http.StatusNotFound, map[string]string{\"erreur\": \"ville introuvable\"})\n\t\treturn\n\t}\n\tecrireJSON(w, http.StatusOK, map[string]any{\"id\": id, \"nom\": nom})\n}\n\nfunc main() {\n\tmux := http.NewServeMux()\n\tmux.HandleFunc(\"GET /villes/{id}\", obtenirVille)\n\n\tfor _, chemin := range []string{\"/villes/2\", \"/villes/9\", \"/villes/abc\"} {\n\t\trec := httptest.NewRecorder()\n\t\tmux.ServeHTTP(rec, httptest.NewRequest(\"GET\", chemin, nil))\n\t\tfmt.Print(rec.Code, \" \", rec.Header().Get(\"Content-Type\"), \" \", rec.Body.String())\n\t}\n}\n```\n\n```text\n200 application/json {\"id\":2,\"nom\":\"Lyon\"}\n404 application/json {\"erreur\":\"ville introuvable\"}\n400 application/json {\"erreur\":\"identifiant invalide\"}\n```\n\nLes constantes `http.StatusOK`, `http.StatusNotFound`… sont plus lisibles que les nombres. Remarquez le `return` après chaque réponse d'erreur : sans lui, le gestionnaire continuerait et écrirait une seconde réponse.\n\n## Lire les paramètres et le corps de la requête\n\n- **Paramètres d'URL** (*query string*, après `?`) : `r.URL.Query().Get(\"q\")` renvoie la valeur, ou `\"\"` si elle est absente.\n- **Corps JSON** : `json.NewDecoder(r.Body).Decode(&v)`. Limitez sa taille avec `r.Body = http.MaxBytesReader(w, r.Body, 1<<20)` (1 Mo) pour qu'un client ne puisse pas envoyer un corps énorme.\n\n```go\npackage main\n\nimport (\n\t\"encoding/json\"\n\t\"fmt\"\n\t\"net/http\"\n\t\"net/http/httptest\"\n\t\"strings\"\n)\n\ntype Message struct {\n\tTexte string `json:\"texte\"`\n}\n\nfunc rechercher(w http.ResponseWriter, r *http.Request) {\n\tq := r.URL.Query().Get(\"q\")\n\tfmt.Fprintf(w, \"recherche de %q\\n\", q)\n}\n\nfunc publier(w http.ResponseWriter, r *http.Request) {\n\tr.Body = http.MaxBytesReader(w, r.Body, 1<<20)\n\tvar m Message\n\tif err := json.NewDecoder(r.Body).Decode(&m); err != nil || strings.TrimSpace(m.Texte) == \"\" {\n\t\thttp.Error(w, \"message invalide\", http.StatusBadRequest)\n\t\treturn\n\t}\n\tw.WriteHeader(http.StatusCreated)\n\tfmt.Fprintf(w, \"publié : %s\\n\", m.Texte)\n}\n\nfunc main() {\n\tmux := http.NewServeMux()\n\tmux.HandleFunc(\"GET /recherche\", rechercher)\n\tmux.HandleFunc(\"POST /messages\", publier)\n\n\trequetes := []*http.Request{\n\t\thttptest.NewRequest(\"GET\", \"/recherche?q=goroutine\", nil),\n\t\thttptest.NewRequest(\"POST\", \"/messages\", strings.NewReader(`{\"texte\":\"Bonjour\"}`)),\n\t\thttptest.NewRequest(\"POST\", \"/messages\", strings.NewReader(`{\"texte\":`)),\n\t}\n\tfor _, req := range requetes {\n\t\trec := httptest.NewRecorder()\n\t\tmux.ServeHTTP(rec, req)\n\t\tfmt.Print(rec.Code, \" \", rec.Body.String())\n\t}\n}\n```\n\n```text\n200 recherche de \"goroutine\"\n201 publié : Bonjour\n400 message invalide\n```\n\n`http.Error` écrit un message texte avec le code donné : pratique pour les erreurs simples.\n\n## Les intergiciels (*middleware*)\n\nUn **intergiciel** enveloppe un gestionnaire pour ajouter un comportement commun à toutes les routes : journalisation, authentification, en-têtes de sécurité… C'est une fonction qui prend un `http.Handler` et en renvoie un autre :\n\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"net/http\"\n\t\"net/http/httptest\"\n)\n\nfunc journal(suivant http.Handler) http.Handler {\n\treturn http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {\n\t\tfmt.Println(\"→\", r.Method, r.URL.Path)\n\t\tw.Header().Set(\"X-Content-Type-Options\", \"nosniff\")\n\t\tsuivant.ServeHTTP(w, r)\n\t})\n}\n\nfunc main() {\n\tmux := http.NewServeMux()\n\tmux.HandleFunc(\"GET /ping\", func(w http.ResponseWriter, r *http.Request) {\n\t\tfmt.Fprint(w, \"pong\")\n\t})\n\th := journal(mux)\n\n\trec := httptest.NewRecorder()\n\th.ServeHTTP(rec, httptest.NewRequest(\"GET\", \"/ping\", nil))\n\tfmt.Println(rec.Code, rec.Body.String(), rec.Header().Get(\"X-Content-Type-Options\"))\n}\n```\n\n```text\n→ GET /ping\n200 pong nosniff\n```\n\n`http.HandlerFunc` convertit une simple fonction en `http.Handler`. Dans un vrai serveur, on journaliserait avec le paquet `log` (ou `log/slog`), qui ajoute la date et l'heure.\n\n## À retenir\n\n- Gestionnaire : `func(w http.ResponseWriter, r *http.Request)` ; routeur : `http.NewServeMux()`.\n- Motifs Go 1.22+ : `\"GET /taches/{id}\"` et `r.PathValue(\"id\")` ; 404 et 405 automatiques.\n- Ordre : en-têtes → `WriteHeader` → corps ; `return` après une réponse d'erreur.\n- `r.URL.Query().Get`, `json.NewDecoder(r.Body)`, `http.MaxBytesReader`.\n- `httptest.NewRequest` + `httptest.NewRecorder` pour tester sans réseau.\n\n## Exercices\n\n### Exercice 1 — Addition par URL\n\nÉcrivez un gestionnaire `GET /addition` qui lit les paramètres `a` et `b`, répond `400` si l'un n'est pas un entier, et sinon la somme. Testez `/addition?a=2&b=40` et `/addition?a=2&b=x` avec `httptest`.\n\n```solution-go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"net/http\"\n\t\"net/http/httptest\"\n\t\"strconv\"\n)\n\nfunc addition(w http.ResponseWriter, r *http.Request) {\n\ta, errA := strconv.Atoi(r.URL.Query().Get(\"a\"))\n\tb, errB := strconv.Atoi(r.URL.Query().Get(\"b\"))\n\tif errA != nil || errB != nil {\n\t\thttp.Error(w, \"a et b doivent être des entiers\", http.StatusBadRequest)\n\t\treturn\n\t}\n\tfmt.Fprintln(w, a+b)\n}\n\nfunc main() {\n\tmux := http.NewServeMux()\n\tmux.HandleFunc(\"GET /addition\", addition)\n\tfor _, url := range []string{\"/addition?a=2&b=40\", \"/addition?a=2&b=x\"} {\n\t\trec := httptest.NewRecorder()\n\t\tmux.ServeHTTP(rec, httptest.NewRequest(\"GET\", url, nil))\n\t\tfmt.Print(rec.Code, \" \", rec.Body.String())\n\t}\n}\n```\n\n```text\n200 42\n400 a et b doivent être des entiers\n```\n\n### Exercice 2 — Majuscules\n\nAjoutez une route `GET /majuscules/{mot}` qui renvoie le JSON `{\"resultat\": \"<MOT EN MAJUSCULES>\"}`. Testez avec `/majuscules/gopher`.\n\n```solution-go\npackage main\n\nimport (\n\t\"encoding/json\"\n\t\"fmt\"\n\t\"net/http\"\n\t\"net/http/httptest\"\n\t\"strings\"\n)\n\nfunc majuscules(w http.ResponseWriter, r *http.Request) {\n\tw.Header().Set(\"Content-Type\", \"application/json\")\n\tjson.NewEncoder(w).Encode(map[string]string{\"resultat\": strings.ToUpper(r.PathValue(\"mot\"))})\n}\n\nfunc main() {\n\tmux := http.NewServeMux()\n\tmux.HandleFunc(\"GET /majuscules/{mot}\", majuscules)\n\trec := httptest.NewRecorder()\n\tmux.ServeHTTP(rec, httptest.NewRequest(\"GET\", \"/majuscules/gopher\", nil))\n\tfmt.Print(rec.Code, \" \", rec.Body.String())\n}\n```\n\n```text\n200 {\"resultat\":\"GOPHER\"}\n```\n\n### Exercice 3 — Trouvez le bug\n\nUn gestionnaire appelle `fmt.Fprint(w, \"Créé\")` puis `w.WriteHeader(http.StatusCreated)`. Le client reçoit le code 200. Pourquoi ?\n\n```solution-text\nLe premier appel qui écrit dans le corps envoie implicitement le code 200 et les en-têtes. Ensuite, il est trop tard : WriteHeader(201) est ignoré (le serveur journalise un avertissement « superfluous response.WriteHeader call »). Il faut appeler w.WriteHeader(http.StatusCreated) AVANT d'écrire le corps.\n```",
+     "duration_minutes": 40,
+     "position": 2
+    },
+    {
+     "id": "0ffb4f38-2309-5129-b496-5a25aac50d56",
+     "slug": "mini-projet-api",
+     "title": "Mini-projet : une API de tâches",
+     "summary": "Une API complète : structures, maps, mutex, JSON, erreurs HTTP et tests.",
+     "content_md": "## Le projet\n\nVous allez réaliser une **API de gestion de tâches** qui mobilise toute la formation : structures et méthodes, maps et slices, erreurs, mutex, JSON et serveur HTTP. Les données sont gardées **en mémoire** (elles disparaissent à l'arrêt du serveur) ; brancher une base de données serait l'étape suivante.\n\n| Méthode et chemin | Action | Réponse en cas de succès |\n|---|---|---|\n| `GET /taches` | lister les tâches, triées par identifiant | `200` + liste JSON |\n| `POST /taches` | créer une tâche à partir de `{\"titre\": \"…\"}` | `201` + la tâche créée |\n| `GET /taches/{id}` | obtenir une tâche | `200` + la tâche |\n| `POST /taches/{id}/terminer` | marquer la tâche comme faite | `200` + la tâche |\n| `DELETE /taches/{id}` | supprimer la tâche | `204` sans corps |\n\nErreurs : `400` (JSON invalide, titre vide ou trop long, identifiant non numérique), `404` (tâche inexistante), toujours au format `{\"erreur\": \"message\"}`.\n\n## Étape 1 — Préparer le module\n\n```bash\nmkdir api-taches\ncd api-taches\ngo mod init exemple.fr/api-taches\n```\n\nTout le code tient dans un fichier `main.go`, découpé en trois parties : le **magasin** de données, les **gestionnaires** HTTP et la fonction **main**.\n\n## Étape 2 — Le code complet\n\n```go\npackage main\n\nimport (\n\t\"encoding/json\"\n\t\"errors\"\n\t\"log\"\n\t\"net/http\"\n\t\"slices\"\n\t\"strconv\"\n\t\"strings\"\n\t\"sync\"\n\t\"time\"\n\t\"unicode/utf8\"\n)\n\n// ---------- Le magasin de données ----------\n\n// Tache est la ressource exposée par l'API.\ntype Tache struct {\n\tID    int    `json:\"id\"`\n\tTitre string `json:\"titre\"`\n\tFaite bool   `json:\"faite\"`\n}\n\n// ErrIntrouvable est renvoyée quand l'identifiant ne correspond à aucune tâche.\nvar ErrIntrouvable = errors.New(\"tâche introuvable\")\n\n// Magasin conserve les tâches en mémoire. Le mutex le protège\n// car le serveur traite chaque requête dans sa propre goroutine.\ntype Magasin struct {\n\tmu      sync.Mutex\n\ttaches  map[int]Tache\n\tsuivant int\n}\n\nfunc NouveauMagasin() *Magasin {\n\treturn &Magasin{taches: make(map[int]Tache), suivant: 1}\n}\n\nfunc (m *Magasin) Lister() []Tache {\n\tm.mu.Lock()\n\tdefer m.mu.Unlock()\n\tliste := make([]Tache, 0, len(m.taches))\n\tfor _, t := range m.taches {\n\t\tliste = append(liste, t)\n\t}\n\tslices.SortFunc(liste, func(a, b Tache) int { return a.ID - b.ID })\n\treturn liste\n}\n\nfunc (m *Magasin) Creer(titre string) Tache {\n\tm.mu.Lock()\n\tdefer m.mu.Unlock()\n\tt := Tache{ID: m.suivant, Titre: titre}\n\tm.taches[t.ID] = t\n\tm.suivant++\n\treturn t\n}\n\nfunc (m *Magasin) Obtenir(id int) (Tache, error) {\n\tm.mu.Lock()\n\tdefer m.mu.Unlock()\n\tt, ok := m.taches[id]\n\tif !ok {\n\t\treturn Tache{}, ErrIntrouvable\n\t}\n\treturn t, nil\n}\n\nfunc (m *Magasin) Terminer(id int) (Tache, error) {\n\tm.mu.Lock()\n\tdefer m.mu.Unlock()\n\tt, ok := m.taches[id]\n\tif !ok {\n\t\treturn Tache{}, ErrIntrouvable\n\t}\n\tt.Faite = true\n\tm.taches[id] = t // t est une copie : on la réenregistre\n\treturn t, nil\n}\n\nfunc (m *Magasin) Supprimer(id int) error {\n\tm.mu.Lock()\n\tdefer m.mu.Unlock()\n\tif _, ok := m.taches[id]; !ok {\n\t\treturn ErrIntrouvable\n\t}\n\tdelete(m.taches, id)\n\treturn nil\n}\n\n// ---------- Les gestionnaires HTTP ----------\n\ntype API struct {\n\tmagasin *Magasin\n}\n\nfunc (a *API) Routes() *http.ServeMux {\n\tmux := http.NewServeMux()\n\tmux.HandleFunc(\"GET /taches\", a.lister)\n\tmux.HandleFunc(\"POST /taches\", a.creer)\n\tmux.HandleFunc(\"GET /taches/{id}\", a.obtenir)\n\tmux.HandleFunc(\"POST /taches/{id}/terminer\", a.terminer)\n\tmux.HandleFunc(\"DELETE /taches/{id}\", a.supprimer)\n\treturn mux\n}\n\nfunc ecrireJSON(w http.ResponseWriter, statut int, v any) {\n\tw.Header().Set(\"Content-Type\", \"application/json\")\n\tw.WriteHeader(statut)\n\tif err := json.NewEncoder(w).Encode(v); err != nil {\n\t\tlog.Println(\"encodage de la réponse :\", err)\n\t}\n}\n\nfunc ecrireErreur(w http.ResponseWriter, statut int, message string) {\n\tecrireJSON(w, statut, map[string]string{\"erreur\": message})\n}\n\n// lireID extrait l'identifiant du chemin ; il écrit lui-même la réponse 400 en cas d'échec.\nfunc lireID(w http.ResponseWriter, r *http.Request) (int, bool) {\n\tid, err := strconv.Atoi(r.PathValue(\"id\"))\n\tif err != nil || id < 1 {\n\t\tecrireErreur(w, http.StatusBadRequest, \"identifiant invalide\")\n\t\treturn 0, false\n\t}\n\treturn id, true\n}\n\n// repondreTache traite le résultat commun à obtenir et terminer.\nfunc repondreTache(w http.ResponseWriter, t Tache, err error) {\n\tif errors.Is(err, ErrIntrouvable) {\n\t\tecrireErreur(w, http.StatusNotFound, err.Error())\n\t\treturn\n\t}\n\tecrireJSON(w, http.StatusOK, t)\n}\n\nfunc (a *API) lister(w http.ResponseWriter, r *http.Request) {\n\tecrireJSON(w, http.StatusOK, a.magasin.Lister())\n}\n\nfunc (a *API) creer(w http.ResponseWriter, r *http.Request) {\n\tr.Body = http.MaxBytesReader(w, r.Body, 1<<20)\n\tdec := json.NewDecoder(r.Body)\n\tdec.DisallowUnknownFields()\n\tvar entree struct {\n\t\tTitre string `json:\"titre\"`\n\t}\n\tif err := dec.Decode(&entree); err != nil {\n\t\tecrireErreur(w, http.StatusBadRequest, \"JSON invalide\")\n\t\treturn\n\t}\n\ttitre := strings.TrimSpace(entree.Titre)\n\tif titre == \"\" {\n\t\tecrireErreur(w, http.StatusBadRequest, \"le titre est obligatoire\")\n\t\treturn\n\t}\n\tif utf8.RuneCountInString(titre) > 100 {\n\t\tecrireErreur(w, http.StatusBadRequest, \"le titre dépasse 100 caractères\")\n\t\treturn\n\t}\n\tt := a.magasin.Creer(titre)\n\tw.Header().Set(\"Location\", \"/taches/\"+strconv.Itoa(t.ID))\n\tecrireJSON(w, http.StatusCreated, t)\n}\n\nfunc (a *API) obtenir(w http.ResponseWriter, r *http.Request) {\n\tid, ok := lireID(w, r)\n\tif !ok {\n\t\treturn\n\t}\n\tt, err := a.magasin.Obtenir(id)\n\trepondreTache(w, t, err)\n}\n\nfunc (a *API) terminer(w http.ResponseWriter, r *http.Request) {\n\tid, ok := lireID(w, r)\n\tif !ok {\n\t\treturn\n\t}\n\tt, err := a.magasin.Terminer(id)\n\trepondreTache(w, t, err)\n}\n\nfunc (a *API) supprimer(w http.ResponseWriter, r *http.Request) {\n\tid, ok := lireID(w, r)\n\tif !ok {\n\t\treturn\n\t}\n\tif err := a.magasin.Supprimer(id); err != nil {\n\t\tecrireErreur(w, http.StatusNotFound, err.Error())\n\t\treturn\n\t}\n\tw.WriteHeader(http.StatusNoContent)\n}\n\n// journal affiche chaque requête et sa durée de traitement.\nfunc journal(suivant http.Handler) http.Handler {\n\treturn http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {\n\t\tdebut := time.Now()\n\t\tsuivant.ServeHTTP(w, r)\n\t\tlog.Printf(\"%s %s (%v)\", r.Method, r.URL.Path, time.Since(debut))\n\t})\n}\n\n// ---------- Le point d'entrée ----------\n\nfunc main() {\n\tapi := &API{magasin: NouveauMagasin()}\n\tsrv := &http.Server{\n\t\tAddr:              \":8080\",\n\t\tHandler:           journal(api.Routes()),\n\t\tReadHeaderTimeout: 5 * time.Second,\n\t\tReadTimeout:       10 * time.Second,\n\t\tWriteTimeout:      10 * time.Second,\n\t}\n\tlog.Println(\"API des tâches sur http://localhost:8080\")\n\tlog.Fatal(srv.ListenAndServe())\n}\n```\n\nQuelques choix à remarquer :\n\n- **séparation des responsabilités** : le `Magasin` ne connaît rien de HTTP ; les gestionnaires traduisent ses résultats et ses erreurs (`ErrIntrouvable`) en codes HTTP. On pourrait remplacer la map par une base de données sans toucher aux gestionnaires ;\n- **mutex dans chaque méthode** du magasin, déverrouillé par `defer` : les requêtes concurrentes ne peuvent pas corrompre la map ;\n- `Lister` **copie** les tâches dans une slice **triée** : l'ordre de parcours d'une map n'étant pas garanti, le client reçoit toujours la même liste dans le même ordre ;\n- **validation** systématique des entrées : taille du corps limitée, champs inconnus refusés, titre nettoyé et contrôlé (en caractères, pas en octets) ;\n- `http.Server` avec des **délais** (`ReadHeaderTimeout`…) plutôt que `http.ListenAndServe` seul : un client lent ou malveillant ne peut pas monopoliser une connexion indéfiniment ;\n- `Lister` renvoie une slice créée avec `make` : sans tâche, le JSON est `[]` et non `null`, ce qui simplifie la vie des clients.\n\n## Étape 3 — Essayer l'API\n\nLancez le serveur avec `go run .`, puis, dans un second terminal :\n\n```bash\ncurl -i -X POST localhost:8080/taches -d '{\"titre\": \"Apprendre les goroutines\"}'\n```\n\n```text\nHTTP/1.1 201 Created\nContent-Type: application/json\nLocation: /taches/1\nDate: (date du jour)\nContent-Length: 58\n\n{\"id\":1,\"titre\":\"Apprendre les goroutines\",\"faite\":false}\n```\n\nL'option `-i` affiche le code et les en-têtes. Enchaînons quelques requêtes (sans `-i`) :\n\n```bash\ncurl -X POST localhost:8080/taches -d '{\"titre\": \"Écrire une API\"}'\ncurl -X POST localhost:8080/taches/1/terminer\ncurl localhost:8080/taches\ncurl -X POST localhost:8080/taches -d '{\"titre\": \"   \"}'\ncurl localhost:8080/taches/42\ncurl -X DELETE localhost:8080/taches/2 -w '%{http_code}\\n'\n```\n\n```text\n{\"id\":2,\"titre\":\"Écrire une API\",\"faite\":false}\n{\"id\":1,\"titre\":\"Apprendre les goroutines\",\"faite\":true}\n[{\"id\":1,\"titre\":\"Apprendre les goroutines\",\"faite\":true},{\"id\":2,\"titre\":\"Écrire une API\",\"faite\":false}]\n{\"erreur\":\"le titre est obligatoire\"}\n{\"erreur\":\"tâche introuvable\"}\n204\n```\n\nDans le terminal du serveur, l'intergiciel `journal` affiche une ligne par requête, avec la date, la méthode, le chemin et la durée.\n\n## Étape 4 — Tester automatiquement\n\nCréez `main_test.go` dans le même dossier. Le test pilote l'API avec `httptest`, sans ouvrir de port :\n\n```go\npackage main\n\nimport (\n\t\"net/http\"\n\t\"net/http/httptest\"\n\t\"strings\"\n\t\"testing\"\n)\n\nfunc requete(t *testing.T, h http.Handler, methode, chemin, corps string) *httptest.ResponseRecorder {\n\tt.Helper()\n\trec := httptest.NewRecorder()\n\th.ServeHTTP(rec, httptest.NewRequest(methode, chemin, strings.NewReader(corps)))\n\treturn rec\n}\n\nfunc TestCycleDeVie(t *testing.T) {\n\th := (&API{magasin: NouveauMagasin()}).Routes()\n\n\tcas := []struct {\n\t\tmethode, chemin, corps string\n\t\tcode                   int\n\t\tcontient               string\n\t}{\n\t\t{\"POST\", \"/taches\", `{\"titre\":\"Réviser\"}`, 201, `\"id\":1`},\n\t\t{\"POST\", \"/taches\", `{\"titre\":\"\"}`, 400, \"obligatoire\"},\n\t\t{\"POST\", \"/taches\", `{\"titre\":\"x\",\"admin\":true}`, 400, \"JSON invalide\"},\n\t\t{\"GET\", \"/taches/1\", \"\", 200, `\"faite\":false`},\n\t\t{\"POST\", \"/taches/1/terminer\", \"\", 200, `\"faite\":true`},\n\t\t{\"GET\", \"/taches/abc\", \"\", 400, \"identifiant invalide\"},\n\t\t{\"DELETE\", \"/taches/1\", \"\", 204, \"\"},\n\t\t{\"GET\", \"/taches/1\", \"\", 404, \"introuvable\"},\n\t\t{\"GET\", \"/taches\", \"\", 200, \"[]\"},\n\t}\n\tfor _, c := range cas {\n\t\trec := requete(t, h, c.methode, c.chemin, c.corps)\n\t\tif rec.Code != c.code || !strings.Contains(rec.Body.String(), c.contient) {\n\t\t\tt.Errorf(\"%s %s : obtenu %d %q, attendu %d contenant %q\",\n\t\t\t\tc.methode, c.chemin, rec.Code, rec.Body.String(), c.code, c.contient)\n\t\t}\n\t}\n}\n```\n\n```bash\ngo test -race ./...\n```\n\n```text\nok  \texemple.fr/api-taches\t1.021s\n```\n\nLa durée varie selon la machine (l'option `-race` ralentit l'exécution). Les cas s'enchaînent sur le **même** magasin : ils testent un vrai scénario (créer, lire, terminer, supprimer, vérifier la disparition). `t.Helper()` indique que `requete` est une fonction d'aide : en cas d'échec, Go signale la ligne du test appelant.\n\n## Étape 5 — Pour aller plus loin\n\nCes améliorations réutilisent ce que vous avez appris ; essayez-les une par une, en ajoutant un cas au test à chaque fois :\n\n1. **Filtrer** : `GET /taches?faite=true` ne renvoie que les tâches terminées (`r.URL.Query().Get`, `strconv.ParseBool`).\n2. **Modifier le titre** : `PATCH /taches/{id}` avec `{\"titre\": \"…\"}`, en réutilisant la validation de `creer` (extrayez-la dans une fonction `validerTitre(string) (string, error)`).\n3. **Persister** les tâches dans un fichier JSON à chaque modification (`os.WriteFile`, `json.MarshalIndent`) et les recharger au démarrage.\n4. **Arrêt propre** : intercepter `Ctrl+C` avec `signal.NotifyContext` et appeler `srv.Shutdown(ctx)` pour laisser les requêtes en cours se terminer.\n5. **Configuration** : lire le port dans une variable d'environnement (`os.Getenv(\"PORT\")`), avec `8080` par défaut.\n\n> Avant de déployer une API réelle : authentification des utilisateurs, HTTPS, journalisation structurée (`log/slog`) et base de données. Ne stockez jamais de secret (mot de passe, clé d'API) dans le code source : lisez-les depuis l'environnement.\n\n## À retenir\n\n- Séparer le stockage (magasin) de la couche HTTP ; traduire les erreurs métier en codes HTTP avec `errors.Is`.\n- Protéger les données partagées par un mutex : chaque requête s'exécute dans sa goroutine.\n- Trier les données issues d'une map avant de les renvoyer.\n- Valider chaque entrée : taille, champs inconnus, contenu.\n- `http.Server` avec délais en production ; `httptest` + `go test -race` pour vérifier le tout.",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "df12ef08-4aae-5801-9040-3f66e6344f9b",
+    "title": "Quiz — Construire une API HTTP",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "88ee10c1-7113-585a-8ce9-4cc415f4e49c",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que produit json.Marshal sur un champ déclaré Stock int `json:\"-\"` ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e9370883-3d98-578f-ac4d-c8cf2eb3afe1",
+        "position": 1,
+        "label": "Une clé \"-\""
+       },
+       {
+        "id": "0f70c633-1589-5ba1-b74d-910928e3214e",
+        "position": 2,
+        "label": "Une clé \"Stock\""
+       },
+       {
+        "id": "d12a4b6d-09d8-5161-8ae5-eedda83cb5c6",
+        "position": 3,
+        "label": "Rien : le champ est ignoré"
+       },
+       {
+        "id": "ba2a275a-65b0-5fc6-b427-453f7569a19c",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "d12a4b6d-09d8-5161-8ae5-eedda83cb5c6"
+      ],
+      "explanation": "L'étiquette json:\"-\" exclut le champ de l'encodage et du décodage."
+     },
+     {
+      "id": "2d90a569-21ca-5b22-a448-a408dea6dbf8",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Pourquoi passe-t-on &p à json.Unmarshal(data, &p) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "88aa7c22-5920-5b67-9a0f-715886f14f4c",
+        "position": 1,
+        "label": "Pour accélérer le décodage"
+       },
+       {
+        "id": "c7525a5a-e462-5bf9-9db0-67fb8a0eebf9",
+        "position": 2,
+        "label": "Pour que Unmarshal puisse remplir la variable p elle-même"
+       },
+       {
+        "id": "ad0155a0-5f18-5558-8632-d51522a19c84",
+        "position": 3,
+        "label": "Parce que p est une interface"
+       },
+       {
+        "id": "e0a12cdb-b3d8-5a20-89d0-946ba6696f96",
+        "position": 4,
+        "label": "Ce n'est pas nécessaire"
+       }
+      ],
+      "correct": [
+       "c7525a5a-e462-5bf9-9db0-67fb8a0eebf9"
+      ],
+      "explanation": "Les arguments sont copiés : seul un pointeur permet à Unmarshal de modifier la variable de l'appelant."
+     },
+     {
+      "id": "e8ee96e2-f0ce-5ccb-9546-7263311edd37",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur encoding/json sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "78fb85f6-ae7f-563d-a1f5-9e9d31f54f17",
+        "position": 1,
+        "label": "Les champs non exportés sont ignorés."
+       },
+       {
+        "id": "16a063f3-1b3f-55c4-8d01-58791368a325",
+        "position": 2,
+        "label": "Les clés inconnues sont ignorées par défaut."
+       },
+       {
+        "id": "ce62f338-bfea-53e4-85a9-97d6a18bf4c3",
+        "position": 3,
+        "label": "DisallowUnknownFields fait échouer le décodage si un champ inattendu est présent."
+       },
+       {
+        "id": "b6e0eaec-4ca1-55c9-a525-e713f3a0912e",
+        "position": 4,
+        "label": "Les clés d'une map sont encodées dans un ordre aléatoire."
+       }
+      ],
+      "correct": [
+       "78fb85f6-ae7f-563d-a1f5-9e9d31f54f17",
+       "16a063f3-1b3f-55c4-8d01-58791368a325",
+       "ce62f338-bfea-53e4-85a9-97d6a18bf4c3"
+      ],
+      "explanation": "encoding/json trie les clés des maps : la sortie est stable. Les trois autres affirmations sont exactes."
+     },
+     {
+      "id": "41a00138-f20b-5e30-b797-5ead71860a46",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle est la signature d'un gestionnaire HTTP passé à mux.HandleFunc ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8e826102-6d53-5e03-afd4-e6d4a4f1d87c",
+        "position": 1,
+        "label": "func(r *http.Request) string"
+       },
+       {
+        "id": "3aa35a96-79eb-5407-90c5-9655fb09adcf",
+        "position": 2,
+        "label": "func(w http.ResponseWriter, r *http.Request)"
+       },
+       {
+        "id": "b3b251c3-3e5c-5479-b624-b6a65cbd3574",
+        "position": 3,
+        "label": "func(w io.Writer)"
+       },
+       {
+        "id": "9d825bf0-defc-5d04-b71d-9fba7dfb8e57",
+        "position": 4,
+        "label": "func() error"
+       }
+      ],
+      "correct": [
+       "3aa35a96-79eb-5407-90c5-9655fb09adcf"
+      ],
+      "explanation": "Un gestionnaire reçoit le ResponseWriter pour écrire la réponse et la requête à lire."
+     },
+     {
+      "id": "997e7f5b-89bb-554a-a668-fdadd1fdf570",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Avec le motif \"GET /taches/{id}\", comment lire l'identifiant ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "52dcdfc2-4ac3-51aa-bbfb-95f152273731",
+        "position": 1,
+        "label": "r.URL.Query().Get(\"id\")"
+       },
+       {
+        "id": "960f00c2-d5d0-5ca7-83f9-287a45b39a2e",
+        "position": 2,
+        "label": "r.PathValue(\"id\")"
+       },
+       {
+        "id": "d0d7f29c-9584-5361-8632-c34ea243b534",
+        "position": 3,
+        "label": "r.Header.Get(\"id\")"
+       },
+       {
+        "id": "33be5faf-c261-509e-a3f6-a82b08eb8850",
+        "position": 4,
+        "label": "mux.Param(\"id\")"
+       }
+      ],
+      "correct": [
+       "960f00c2-d5d0-5ca7-83f9-287a45b39a2e"
+      ],
+      "explanation": "Depuis Go 1.22, r.PathValue renvoie la valeur d'un paramètre de chemin ; Query lit les paramètres après ?."
+     },
+     {
+      "id": "97733622-ba6e-56da-83d2-0d85affbd852",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Le motif \"GET /taches\" est le seul déclaré pour ce chemin. Que répond le routeur à DELETE /taches ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c7550118-a291-520a-a0c5-2dcbcb34260b",
+        "position": 1,
+        "label": "200 OK"
+       },
+       {
+        "id": "185ced37-d5fa-5f5b-9572-f4fa8ec53058",
+        "position": 2,
+        "label": "404 Not Found"
+       },
+       {
+        "id": "934e87db-a7d5-57f7-8f75-52e0322fdbc4",
+        "position": 3,
+        "label": "405 Method Not Allowed"
+       },
+       {
+        "id": "4aaaec6d-6dd2-5ab1-9c89-48254405a27f",
+        "position": 4,
+        "label": "500 Internal Server Error"
+       }
+      ],
+      "correct": [
+       "934e87db-a7d5-57f7-8f75-52e0322fdbc4"
+      ],
+      "explanation": "Le chemin existe mais pas pour cette méthode : ServeMux répond automatiquement 405."
+     },
+     {
+      "id": "602f4f25-a95b-527e-8bfc-efa469a4cb1b",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Dans quel ordre écrire une réponse ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1657afd8-ac6f-57ef-a9ef-27801c53dd36",
+        "position": 1,
+        "label": "Corps, puis en-têtes, puis code"
+       },
+       {
+        "id": "09f60a26-abb3-5da6-bc00-9b82c28639b4",
+        "position": 2,
+        "label": "En-têtes, puis WriteHeader(code), puis corps"
+       },
+       {
+        "id": "86b42347-fdc4-51e5-a2c2-2742c8f5e7ad",
+        "position": 3,
+        "label": "Code, puis corps, puis en-têtes"
+       },
+       {
+        "id": "e66a7201-86e1-5b8e-9b69-a8c996515cd9",
+        "position": 4,
+        "label": "L'ordre n'a pas d'importance"
+       }
+      ],
+      "correct": [
+       "09f60a26-abb3-5da6-bc00-9b82c28639b4"
+      ],
+      "explanation": "Dès que le corps commence, les en-têtes et le code sont envoyés : il faut les définir avant."
+     },
+     {
+      "id": "f7f10537-57fc-5ffe-95a2-91dbad8d4dc4",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quel code renvoyer après la création réussie d'une ressource ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "40b28e74-66b8-5fdc-8ae0-4523e02cbee0",
+        "position": 1,
+        "label": "200 OK"
+       },
+       {
+        "id": "bb339f2f-48f0-57ac-8e75-edf5dd1f3b58",
+        "position": 2,
+        "label": "201 Created"
+       },
+       {
+        "id": "74e7c15e-bb23-54f1-9882-302dcfde9017",
+        "position": 3,
+        "label": "204 No Content"
+       },
+       {
+        "id": "d7b4ef94-f728-54c5-b479-56dc6f48b23b",
+        "position": 4,
+        "label": "302 Found"
+       }
+      ],
+      "correct": [
+       "bb339f2f-48f0-57ac-8e75-edf5dd1f3b58"
+      ],
+      "explanation": "201 Created indique qu'une ressource a été créée ; on ajoute souvent l'en-tête Location."
+     },
+     {
+      "id": "23098da7-4554-5ceb-a658-26e856d7126f",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Pourquoi le magasin de tâches du mini-projet utilise-t-il un sync.Mutex ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "83be699a-5034-5d46-b409-98d1c02cf8ff",
+        "position": 1,
+        "label": "Pour trier les tâches"
+       },
+       {
+        "id": "7add2715-6588-5c5e-bf49-e1572113f543",
+        "position": 2,
+        "label": "Parce que le serveur traite chaque requête dans sa propre goroutine et que la map est partagée"
+       },
+       {
+        "id": "fbb8ed44-a25e-5852-8395-3d60e69bac20",
+        "position": 3,
+        "label": "Pour encoder le JSON"
+       },
+       {
+        "id": "ca0ba3b3-e19a-51d5-89c6-9739eaad5311",
+        "position": 4,
+        "label": "Parce que les maps sont en lecture seule"
+       }
+      ],
+      "correct": [
+       "7add2715-6588-5c5e-bf49-e1572113f543"
+      ],
+      "explanation": "Des requêtes simultanées modifieraient la même map sans protection : le mutex sérialise les accès."
+     },
+     {
+      "id": "19eff7f7-fd6c-56f3-9a90-10479929be4d",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "httptest.NewRecorder permet de tester un gestionnaire HTTP sans démarrer de serveur ni ouvrir de port.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cd87b47f-bf72-51ba-a264-0844d2c624d7",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "b55178ee-980d-5fae-b596-6ca7c557d5df",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "cd87b47f-bf72-51ba-a264-0844d2c624d7"
+      ],
+      "explanation": "NewRecorder fournit un ResponseWriter en mémoire : on appelle directement ServeHTTP et on inspecte le code, les en-têtes et le corps."
+     }
+    ]
+   }
+  }
+ ]
+}

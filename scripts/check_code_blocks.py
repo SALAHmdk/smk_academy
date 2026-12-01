@@ -4,7 +4,7 @@ Règle : un bloc de code (```<langage> ou ```solution-<langage>) immédiatement 
 est EXÉCUTÉ et sa sortie doit être identique au bloc ```text. Les autres blocs exécutables sont
 compilés ou exécutés à titre indicatif : un échec est signalé en avertissement (fragments, entrées clavier…).
 
-Langages exécutés : python, js, ts, java, c, cpp, go, rust, php.
+Langages exécutés : python, js, ts, java, c, cpp, go, rust, php, csharp (.NET SDK), r (Rscript).
 Usage : python3 scripts/check_code_blocks.py content/build/java-debutant.json [--strict]
   --strict : les avertissements comptent comme des échecs.
 """
@@ -18,15 +18,16 @@ import tempfile
 from pathlib import Path
 
 TIMEOUT = 20
+SLOW = {"csharp": 120}  # dotnet run compile à chaque bloc
 BLOCK = re.compile(r"```(solution-)?([a-z+#]+)\n(.*?)```(?:\s*```text\n(.*?)```)?", re.S)
 ALIASES = {"python": "python", "py": "python", "solution": "python", "js": "js", "javascript": "js", "ts": "ts",
            "typescript": "ts", "java": "java", "c": "c", "cpp": "cpp", "c++": "cpp", "go": "go", "rust": "rust",
-           "rs": "rust", "php": "php"}
+           "rs": "rust", "php": "php", "csharp": "csharp", "cs": "csharp", "r": "r"}
 
 
 def run(lang: str, code: str, tmp: Path) -> tuple[bool, str]:
     def sh(cmd, cwd=tmp):
-        p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=TIMEOUT)
+        p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=SLOW.get(lang, TIMEOUT), env={**__import__("os").environ, "DOTNET_CLI_TELEMETRY_OPTOUT": "1", "DOTNET_NOLOGO": "1"})
         return p.returncode == 0, p.stdout if p.returncode == 0 else (p.stdout + p.stderr)
 
     if lang == "python":
@@ -72,6 +73,20 @@ def run(lang: str, code: str, tmp: Path) -> tuple[bool, str]:
     if lang == "php":
         (tmp / "m.php").write_text(code)
         return sh(["php", "m.php"])
+    if lang == "csharp":
+        # Projet classique hors ligne (aucun paquet NuGet) ; les `using` usuels sont implicites.
+        (tmp / "m.csproj").write_text(
+            '<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType>'
+            "<TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings>"
+            "<Nullable>enable</Nullable><NuGetAudit>false</NuGetAudit></PropertyGroup></Project>"
+        )
+        (tmp / "Program.cs").write_text(code)
+        empty = tmp / "nosrc"
+        empty.mkdir()
+        return sh(["dotnet", "run", f"-p:RestoreSources={empty}", "--nologo", "-v", "q"])
+    if lang == "r":
+        (tmp / "m.R").write_text(code)
+        return sh(["Rscript", "m.R"])
     raise ValueError(lang)
 
 
