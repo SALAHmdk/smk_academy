@@ -1,0 +1,1899 @@
+{
+ "course": {
+  "slug": "r-debutant",
+  "title": "R pour débutants",
+  "subtitle": "Analyser et visualiser des données.",
+  "description": "R est un langage libre et gratuit conçu pour l'analyse de données et les statistiques. Cette formation part de zéro : prise en main de RStudio, calculs, vecteurs et data frames, puis manipulation de tableaux avec dplyr et création de graphiques avec ggplot2. Elle se termine par des statistiques descriptives et un mini-projet d'analyse complet ; chaque module propose des exercices corrigés et un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 600,
+  "objectives": [
+   "Manipuler vecteurs et data frames",
+   "Produire des graphiques",
+   "Réaliser des analyses statistiques simples"
+  ],
+  "prerequisites": [
+   "Aucun prérequis"
+  ],
+  "is_premium": false,
+  "position": 20,
+  "status": "published",
+  "id": "81d316af-0c45-50de-adfb-7d87d63f884a",
+  "category_slug": "programmation",
+  "topic": "R",
+  "cover_label": "R"
+ },
+ "modules": [
+  {
+   "id": "8e0bf5f2-d722-56d3-b0a1-03ce63cb25e6",
+   "position": 1,
+   "title": "Premiers pas avec R",
+   "description": "Installer R et RStudio, calculer, créer des objets, utiliser fonctions et packages.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "731f975b-7e6b-5132-9804-33433c624e85",
+     "slug": "decouvrir-r-rstudio",
+     "title": "Découvrir R et RStudio",
+     "summary": "Le rôle de R, l'interface de RStudio, la console, les scripts et l'aide.",
+     "content_md": "## Qu'est-ce que R ?\n\n**R** est un langage de programmation spécialisé dans l'**analyse de données** et les **statistiques**. Il est utilisé par des chercheurs, des analystes, des data scientists, des épidémiologistes ou des économistes pour :\n\n- importer et nettoyer des données (fichiers CSV, Excel, bases de données) ;\n- calculer des statistiques (moyennes, écarts-types, tests, modèles) ;\n- produire des **graphiques** de qualité publication ;\n- rédiger des rapports reproductibles qui mêlent texte, code et résultats.\n\nR est **libre et gratuit**. Sa grande force est son écosystème de **packages** (*paquets*, des extensions écrites par la communauté), distribués par le **CRAN** (*Comprehensive R Archive Network*), le dépôt officiel. Vous en utiliserez deux très connus dans cette formation : **dplyr** pour manipuler des tableaux et **ggplot2** pour les graphiques.\n\n> R et Python sont souvent comparés. Les deux conviennent à l'analyse de données ; R est particulièrement apprécié pour les statistiques et les graphiques, avec une syntaxe pensée pour travailler sur des colonnes de données.\n\n## Installer R et RStudio\n\nIl faut installer **deux logiciels**, dans cet ordre :\n\n1. **R**, le langage lui-même, téléchargeable gratuitement sur le site du CRAN (`cran.r-project.org`), pour Windows, macOS et Linux ;\n2. **RStudio Desktop**, un **IDE** (*environnement de développement intégré*) gratuit édité par la société Posit, qui rend le travail avec R beaucoup plus confortable.\n\nR peut fonctionner seul, mais RStudio regroupe dans une même fenêtre tout ce dont vous avez besoin. Si vous ne pouvez rien installer, des services en ligne permettent d'utiliser R dans le navigateur (par exemple Posit Cloud) ; leurs offres et leur interface peuvent évoluer.\n\n## Les quatre panneaux de RStudio\n\n| Panneau | Position habituelle | Rôle |\n|---|---|---|\n| **Éditeur** (*Source*) | en haut à gauche | écrire et enregistrer vos scripts `.R` |\n| **Console** | en bas à gauche | exécuter des instructions et voir les résultats |\n| **Environnement** (*Environment*) | en haut à droite | liste des objets créés (variables, tableaux) |\n| **Fichiers / Graphiques / Aide** | en bas à droite | explorer les fichiers, afficher les graphiques et la documentation |\n\nLa disposition peut être modifiée dans les options ; les noms des menus peuvent varier légèrement selon la version.\n\n## Votre premier calcul dans la console\n\nCliquez dans la console, après le symbole `>` (l'**invite**, *prompt*), tapez une instruction puis appuyez sur Entrée :\n\n```r\n2 + 3\n```\n\n```text\n[1] 5\n```\n\nLe `[1]` n'est pas une erreur : R indique que la ligne commence par le **premier élément** du résultat. En R, même un nombre seul est un **vecteur** de longueur 1 (vous découvrirez les vecteurs au module 2). Quand un résultat contient beaucoup de valeurs et s'étale sur plusieurs lignes, chaque ligne commence par la position de son premier élément, par exemple `[18]`.\n\nSi vous appuyez sur Entrée alors que l'instruction est incomplète (une parenthèse non fermée, par exemple), l'invite devient `+` : R attend la suite. Terminez l'instruction ou appuyez sur Échap pour l'annuler.\n\n## Écrire un script\n\nLa console convient pour des essais rapides, mais votre travail doit être conservé dans un **script** : un fichier texte d'extension `.R` (menu *File > New File > R Script*).\n\n```r\n# Mon premier script R\n# Les lignes qui commencent par # sont des commentaires : R les ignore.\n\nprint(\"Bonjour, SMK Academy !\")\n10 * 4   # un calcul suivi d'un commentaire\n```\n\n```text\n[1] \"Bonjour, SMK Academy !\"\n[1] 40\n```\n\nPour exécuter le script depuis l'éditeur :\n\n- **Ctrl + Entrée** (Cmd + Entrée sur macOS) exécute la ligne où se trouve le curseur, ou la sélection ;\n- le bouton **Source** exécute tout le fichier.\n\n`print()` affiche une valeur. Les guillemets autour du texte montrent qu'il s'agit d'une **chaîne de caractères**. La fonction `cat()` affiche le texte brut, sans guillemets ni `[1]` :\n\n```r\ncat(\"Bonjour, SMK Academy !\\n\")\n```\n\n```text\nBonjour, SMK Academy !\n```\n\nLe `\\n` représente un retour à la ligne.\n\n> Prenez l'habitude d'écrire tout votre code dans un script commenté et enregistré. Vous pourrez le relancer demain, le corriger et le partager : c'est la base d'une analyse **reproductible**.\n\n## Obtenir de l'aide\n\nChaque fonction de R possède une page de documentation, affichée dans le panneau *Help* :\n\n```r\n?mean          # aide de la fonction mean\nhelp(round)    # même chose, écrit autrement\n??regression   # recherche le mot dans toute la documentation installée\n```\n\nUne page d'aide comprend une description, la liste des **arguments**, la valeur renvoyée et, tout en bas, des **exemples** que vous pouvez copier dans la console : c'est souvent la partie la plus utile.\n\n## Lire un message d'erreur\n\n```r\nprnt(\"test\")\n```\n\n```text\nError in prnt(\"test\") : could not find function \"prnt\"\n```\n\nR répond par un message qui commence par `Error` : il ne trouve pas la fonction `prnt` (*could not find function*). Si R est configuré en français, le message est traduit (« impossible de trouver la fonction »). Lisez toujours le message en entier : ici, il s'agit simplement d'une faute de frappe dans `print`.\n\nR distingue aussi les **avertissements** (*Warning message*) : le code a été exécuté, mais R signale un résultat suspect qu'il faut vérifier.\n\n## À retenir\n\n- R est un langage libre dédié aux données et aux statistiques ; ses packages viennent du CRAN.\n- On installe d'abord R, puis RStudio, qui offre éditeur, console, environnement et aide.\n- `[1]` indique la position du premier élément affiché sur la ligne.\n- Travaillez dans un script `.R` commenté (`#`) ; Ctrl + Entrée exécute la ligne courante.\n- `?nom_de_fonction` ouvre l'aide ; un message `Error` arrête l'exécution, un `Warning` la signale seulement.\n\n## Exercices\n\n### Exercice 1 — Premier script\n\nCréez un script qui affiche votre prénom avec `print()`, puis le résultat de `125 / 5`. Qu'obtenez-vous dans la console ?\n\n```solution-r\nprint(\"Amina\")\n125 / 5\n```\n\n```text\n[1] \"Amina\"\n[1] 25\n```\n\n### Exercice 2 — L'invite « + »\n\nVous tapez `print(\"Bonjour\"` dans la console et appuyez sur Entrée. La console affiche `+` et rien ne se passe. Que s'est-il passé et comment réagir ?\n\n```solution-text\nLa parenthèse de print( n'est pas fermée : l'instruction est incomplète et R attend la suite (invite « + »).\nTapez la parenthèse manquante « ) » puis Entrée, ou appuyez sur Échap pour annuler et retaper l'instruction.\n```\n\n### Exercice 3 — Trouver de l'aide\n\nQuelle instruction ouvre la documentation de la fonction `sqrt` ? Dans quelle partie de la page trouvez-vous du code prêt à essayer ?\n\n```solution-text\n?sqrt (ou help(sqrt)) ouvre la page d'aide dans le panneau Help.\nLa section « Examples », en bas de la page, contient du code que l'on peut copier dans la console.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "48e86218-7546-55a2-a445-5af8a87a9649",
+     "slug": "calculs-variables-types",
+     "title": "Calculs, objets et types",
+     "summary": "Opérateurs, affectation avec <-, types de base, comparaisons et texte.",
+     "content_md": "## R comme calculatrice\n\nR connaît tous les opérateurs arithmétiques usuels :\n\n```r\n7 + 2\n7 - 2\n7 * 2\n7 / 2\n7 ^ 2\n7 %/% 2\n7 %% 2\n```\n\n```text\n[1] 9\n[1] 5\n[1] 14\n[1] 3.5\n[1] 49\n[1] 3\n[1] 1\n```\n\n| Opérateur | Signification | Exemple |\n|---|---|---|\n| `+`, `-`, `*`, `/` | addition, soustraction, multiplication, division | `7 / 2` donne 3.5 |\n| `^` | puissance | `7 ^ 2` donne 49 |\n| `%/%` | division entière | `7 %/% 2` donne 3 |\n| `%%` | reste de la division (*modulo*) | `7 %% 2` donne 1 |\n\nLes priorités sont celles des mathématiques : la puissance d'abord, puis la multiplication et la division, puis l'addition et la soustraction. Les parenthèses forcent l'ordre :\n\n```r\n2 + 3 * 4\n(2 + 3) * 4\n```\n\n```text\n[1] 14\n[1] 20\n```\n\n> En R, le séparateur décimal est le **point** : on écrit `3.5`, jamais `3,5`. La virgule sépare les arguments d'une fonction.\n\n## Quelques fonctions mathématiques\n\n```r\nsqrt(16)             # racine carrée\nabs(-5)              # valeur absolue\nround(3.14159, 2)    # arrondi à 2 décimales\nlog10(1000)          # logarithme décimal\n```\n\n```text\n[1] 4\n[1] 5\n[1] 3.14\n[1] 3\n```\n\nPar défaut, R affiche au plus **7 chiffres significatifs** : `10 / 3` s'affiche `3.333333`, même si la valeur stockée est plus précise.\n\n## Stocker une valeur : les variables\n\nUne **variable** (R parle plutôt d'**objet**) est un nom associé à une valeur. On l'affecte avec la flèche `<-` :\n\n```r\nprix <- 20\nquantite <- 3\ntotal <- prix * quantite\ntotal\n```\n\n```text\n[1] 60\n```\n\n- L'affectation `prix <- 20` n'affiche rien ; pour voir la valeur, on tape le nom de l'objet.\n- Les objets créés apparaissent dans le panneau **Environnement** de RStudio.\n- Le raccourci **Alt + -** (Option + - sur macOS) insère la flèche ` <- ` dans RStudio.\n\nLe signe `=` fonctionne aussi pour affecter une valeur, mais la convention majoritaire en R est d'utiliser `<-` et de réserver `=` aux arguments des fonctions. Nous suivrons cette convention.\n\nRéaffecter un objet remplace son ancienne valeur :\n\n```r\nscore <- 10\nscore <- score + 5\nscore\n```\n\n```text\n[1] 15\n```\n\n## Nommer ses objets\n\n- Un nom contient des lettres, des chiffres, des points `.` et des tirets bas `_`, et commence par une lettre ;\n- R **distingue les majuscules et les minuscules** : `Total` et `total` sont deux objets différents ;\n- choisissez des noms **explicites**, en minuscules, avec des tirets bas (style *snake_case*) : `prix_ttc`, `nb_clients` ;\n- évitez les noms de fonctions existantes (`c`, `mean`, `data`…) et les mots réservés (`if`, `for`, `TRUE`…).\n\n## Les types de base\n\n| Type (`class`) | Exemples | Rôle |\n|---|---|---|\n| `numeric` | `42`, `3.5`, `-7` | nombres décimaux (le cas par défaut) |\n| `integer` | `42L` | nombres entiers (suffixe `L`) |\n| `character` | `\"Lyon\"`, `'R'` | texte, entre guillemets |\n| `logical` | `TRUE`, `FALSE` | vrai ou faux |\n\nLa fonction `class()` indique le type d'un objet :\n\n```r\nclass(42)\nclass(42L)\nclass(\"bonjour\")\nclass(TRUE)\n```\n\n```text\n[1] \"numeric\"\n[1] \"integer\"\n[1] \"character\"\n[1] \"logical\"\n```\n\nAttention : `42` (un nombre) et `\"42\"` (un texte) sont différents. On convertit avec les fonctions `as.numeric()`, `as.character()`, `as.integer()` :\n\n```r\nas.numeric(\"12.5\") + 1\nas.character(2024)\n```\n\n```text\n[1] 13.5\n[1] \"2024\"\n```\n\nSi la conversion est impossible, par exemple `as.numeric(\"abc\")`, R renvoie `NA` (valeur manquante, voir module 2) accompagné d'un avertissement signalant que des `NA` ont été introduits.\n\n## Comparaisons et valeurs logiques\n\n```r\n5 > 3\n5 == 3\n5 != 3\n\"pomme\" == \"Pomme\"\n```\n\n```text\n[1] TRUE\n[1] FALSE\n[1] TRUE\n[1] FALSE\n```\n\n- `==` **compare** (deux signes égal), `!=` signifie « différent de » ; `<`, `<=`, `>`, `>=` comme en mathématiques ;\n- `&` (ET), `|` (OU) et `!` (NON) combinent des conditions : `5 > 3 & 2 > 4` vaut `FALSE`.\n\n> Piège classique : les nombres décimaux sont stockés de façon approchée. `0.1 + 0.2 == 0.3` vaut `FALSE` ! Pour comparer deux décimaux, utilisez `isTRUE(all.equal(0.1 + 0.2, 0.3))`, qui vaut `TRUE`.\n\n## Un peu de texte\n\n```r\nprenom <- \"Emma\"\npaste(\"Bonjour\", prenom)\npaste0(\"R\", \"Studio\")\nnchar(\"analyse\")\ntoupper(\"smk\")\n```\n\n```text\n[1] \"Bonjour Emma\"\n[1] \"RStudio\"\n[1] 7\n[1] \"SMK\"\n```\n\n`paste()` assemble des textes en les séparant par un espace ; `paste0()` les colle sans séparateur ; `nchar()` compte les caractères ; `toupper()` et `tolower()` changent la casse.\n\n## À retenir\n\n- Opérateurs : `+ - * / ^`, `%/%` (division entière), `%%` (reste) ; le décimal s'écrit avec un point.\n- On affecte avec `<-` ; taper le nom d'un objet affiche sa valeur.\n- Types de base : `numeric`, `integer`, `character`, `logical` ; `class()` donne le type.\n- `==` compare, `<-` affecte ; `&`, `|`, `!` combinent des conditions.\n- `paste()` et `paste0()` assemblent du texte.\n\n## Exercices\n\n### Exercice 1 — Prix TTC\n\nCréez un objet `prix_ht` valant 50 et un objet `tva` valant 0.2, puis calculez et affichez le prix TTC.\n\n```solution-r\nprix_ht <- 50\ntva <- 0.2\nprix_ttc <- prix_ht * (1 + tva)\nprix_ttc\n```\n\n```text\n[1] 60\n```\n\n### Exercice 2 — Indice de masse corporelle\n\nL'IMC se calcule par `poids / taille^2` (poids en kg, taille en m). Calculez-le pour 70 kg et 1,75 m, puis arrondissez-le à une décimale.\n\n```solution-r\npoids <- 70\ntaille <- 1.75\nimc <- poids / taille^2\nimc\nround(imc, 1)\n```\n\n```text\n[1] 22.85714\n[1] 22.9\n```\n\n### Exercice 3 — Prédisez le type\n\nQuel est le résultat de `class(\"3.5\")`, de `class(3.5)` et de `class(3.5 > 2)` ?\n\n```solution-text\nclass(\"3.5\") donne \"character\" : les guillemets en font un texte.\nclass(3.5) donne \"numeric\" : c'est un nombre décimal.\nclass(3.5 > 2) donne \"logical\" : une comparaison renvoie TRUE ou FALSE.\n```",
+     "duration_minutes": 40,
+     "position": 2
+    },
+    {
+     "id": "9735a428-ee95-5eb4-a7a9-0e4957811450",
+     "slug": "fonctions-packages",
+     "title": "Fonctions et packages",
+     "summary": "Arguments, valeurs par défaut, écrire une fonction, installer et charger un package.",
+     "content_md": "## Appeler une fonction\n\nUne **fonction** est une instruction nommée qui reçoit des **arguments** entre parenthèses et renvoie un résultat. Vous en avez déjà utilisé : `sqrt()`, `round()`, `paste()`, `class()`.\n\nLes arguments peuvent être donnés **par position** ou **par nom** :\n\n```r\nround(3.14159, 2)\nround(x = 3.14159, digits = 2)\nround(digits = 2, x = 3.14159)\n```\n\n```text\n[1] 3.14\n[1] 3.14\n[1] 3.14\n```\n\nLes trois appels sont équivalents. Nommer les arguments rend le code plus lisible, surtout quand une fonction en accepte beaucoup. La page d'aide (`?round`) donne la liste des arguments et leur ordre.\n\n## Les valeurs par défaut\n\nBeaucoup d'arguments ont une **valeur par défaut**, utilisée si vous ne les précisez pas. Par exemple, `round()` arrondit à l'unité si l'on ne donne pas `digits` :\n\n```r\nround(3.7)\nround(3.14159, digits = 3)\n```\n\n```text\n[1] 4\n[1] 3.142\n```\n\nLa fonction `seq()` produit une suite de nombres ; son argument `by` fixe le pas :\n\n```r\nseq(1, 10, by = 3)\n```\n\n```text\n[1]  1  4  7 10\n```\n\nRemarquez les espaces devant `1` et `4` : R **aligne** les nombres d'un même résultat sur la largeur du plus long.\n\n## Écrire ses propres fonctions\n\nQuand vous répétez plusieurs fois le même calcul, créez une fonction avec le mot-clé `function` :\n\n```r\ncarre <- function(x) {\n  x^2\n}\n\ncarre(4)\ncarre(1.5)\n```\n\n```text\n[1] 16\n[1] 2.25\n```\n\n- `carre` est le nom de la fonction (c'est un objet comme un autre) ;\n- `x` est son **paramètre** ;\n- le **corps**, entre accolades, est exécuté à chaque appel ;\n- la fonction **renvoie la valeur de la dernière expression** évaluée. On peut aussi écrire `return(x^2)` explicitement.\n\nUne fonction peut avoir plusieurs paramètres, dont certains avec une valeur par défaut :\n\n```r\nprix_ttc <- function(prix_ht, taux = 0.2) {\n  prix_ht * (1 + taux)\n}\n\nprix_ttc(100)\nprix_ttc(100, taux = 0.055)\n```\n\n```text\n[1] 120\n[1] 105.5\n```\n\n> Une fonction qui **renvoie** une valeur (au lieu de seulement l'afficher avec `print()`) peut être réutilisée dans d'autres calculs : `prix_ttc(100) * 3` donne 360.\n\nLes objets créés **à l'intérieur** d'une fonction n'existent que pendant son exécution : ils n'apparaissent pas dans l'environnement global.\n\n## Les packages\n\nR de base contient déjà des centaines de fonctions. Les **packages** en ajoutent d'autres. Leur utilisation se fait en deux temps :\n\n| Étape | Instruction | Fréquence |\n|---|---|---|\n| Installer (télécharger depuis le CRAN) | `install.packages(\"dplyr\")` | **une seule fois** par ordinateur |\n| Charger dans la session | `library(dplyr)` | **à chaque** nouvelle session R |\n\n```r\n# install.packages(\"ggplot2\")   # à faire une fois (nécessite Internet) : retirez le # pour l'exécuter\nlibrary(ggplot2)                # en haut de chaque script qui l'utilise\n```\n\nDans un script, on laisse souvent la ligne d'installation **en commentaire** (précédée de `#`) : elle rappelle le package nécessaire sans être relancée à chaque exécution. Notez les guillemets dans `install.packages(\"ggplot2\")` et leur absence, habituelle, dans `library(ggplot2)`.\n\nLe **tidyverse** est une collection cohérente de packages pour l'analyse de données (dont dplyr, ggplot2, readr, tidyr). `install.packages(\"tidyverse\")` les installe tous ; `library(tidyverse)` charge les principaux d'un coup et affiche un message récapitulatif.\n\n### Conflits de noms\n\nDeux packages peuvent proposer une fonction du même nom. Au chargement de dplyr, R signale par exemple que sa fonction `filter()` **masque** la fonction `filter()` du package `stats`. Ce message est normal. Pour désigner sans ambiguïté la fonction d'un package précis, on utilise la notation `package::fonction` :\n\n```r\n# dplyr::filter(tableau, condition)    -> la fonction filter du package dplyr (garde des lignes)\n# stats::filter(serie, coefficients)   -> celle du package stats (filtre une série numérique)\n```\n\nCette notation permet aussi d'utiliser une fonction sans charger tout le package avec `library()`.\n\n## Bien organiser un script\n\nUn script lisible suit généralement cet ordre :\n\n```r\n# Analyse des ventes du premier trimestre\n# Auteur : Équipe SMK — janvier 2026\n\n# 1. Packages\nlibrary(dplyr)\n\n# 2. Paramètres\ntaux_tva <- 0.2\n\n# 3. Fonctions\nprix_ttc <- function(prix_ht, taux = taux_tva) {\n  prix_ht * (1 + taux)\n}\n\n# 4. Calculs\nprix_ttc(80)\n```\n\nÉvitez de mettre `install.packages()` dans un script partagé : l'installation est une démarche ponctuelle, alors que le script peut être exécuté de nombreuses fois.\n\n## À retenir\n\n- Les arguments se passent par position ou par nom (`round(x, digits = 2)`).\n- Les arguments ont souvent une valeur par défaut, décrite dans l'aide.\n- `nom <- function(parametres) { ... }` crée une fonction ; la dernière expression est renvoyée.\n- `install.packages(\"nom\")` une fois, `library(nom)` à chaque session.\n- `package::fonction()` désigne une fonction précise et résout les conflits de noms.\n\n## Exercices\n\n### Exercice 1 — Conversion de températures\n\nÉcrivez une fonction `vers_fahrenheit(celsius)` qui renvoie `celsius * 9 / 5 + 32`, puis testez-la avec 20 et 37.5.\n\n```solution-r\nvers_fahrenheit <- function(celsius) {\n  celsius * 9 / 5 + 32\n}\nvers_fahrenheit(20)\nvers_fahrenheit(37.5)\n```\n\n```text\n[1] 68\n[1] 99.5\n```\n\n### Exercice 2 — Remise par défaut\n\nÉcrivez `prix_remise(prix, remise = 10)` qui renvoie le prix après une remise en pourcentage (10 % par défaut). Testez avec 80, puis avec 80 et une remise de 25 %.\n\n```solution-r\nprix_remise <- function(prix, remise = 10) {\n  prix * (1 - remise / 100)\n}\nprix_remise(80)\nprix_remise(80, remise = 25)\n```\n\n```text\n[1] 72\n[1] 60\n```\n\n### Exercice 3 — Installer ou charger ?\n\nUn collègue écrit `library(ggplot2)` et obtient une erreur indiquant qu'il n'existe pas de package nommé ggplot2. Que doit-il faire ?\n\n```solution-text\nLe package n'est pas installé sur son ordinateur. Il doit l'installer une fois avec\ninstall.packages(\"ggplot2\") (avec les guillemets), puis le charger avec library(ggplot2).\nEnsuite, seul library(ggplot2) sera nécessaire dans chaque nouvelle session.\n```",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "4c6c1c0a-5fe6-5628-a30e-d58fed0c22a2",
+    "title": "Quiz — Premiers pas avec R",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "58e52aa0-111b-55dc-b406-a7258cd7cbec",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Dans quel ordre installe-t-on les logiciels pour travailler avec RStudio ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "17989fd5-b725-5a4d-a4ff-12c242709bf6",
+        "position": 1,
+        "label": "RStudio puis R"
+       },
+       {
+        "id": "da9c98b8-8bc5-50a2-af0d-8661a571a8a9",
+        "position": 2,
+        "label": "R puis RStudio"
+       },
+       {
+        "id": "4f7ba490-9219-5e66-a270-c8c2b21f445f",
+        "position": 3,
+        "label": "Uniquement RStudio, qui contient R"
+       },
+       {
+        "id": "1e809f4c-5d5c-5ae6-8989-75d9491acca2",
+        "position": 4,
+        "label": "Uniquement le package tidyverse"
+       }
+      ],
+      "correct": [
+       "da9c98b8-8bc5-50a2-af0d-8661a571a8a9"
+      ],
+      "explanation": "RStudio est un environnement de travail qui utilise R : il faut d'abord installer R (depuis le CRAN), puis RStudio."
+     },
+     {
+      "id": "1b478261-d742-5c2f-9cee-235be930a314",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que signifie le [1] affiché devant un résultat dans la console ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "06483553-8fd8-538a-95bd-4f5443d89006",
+        "position": 1,
+        "label": "Le résultat est une erreur de niveau 1"
+       },
+       {
+        "id": "8a087127-d3b8-5088-894f-4b777ed1f3b7",
+        "position": 2,
+        "label": "La ligne commence par le premier élément du résultat"
+       },
+       {
+        "id": "d3f86651-25bd-5f74-9c4e-6412a507c852",
+        "position": 3,
+        "label": "La commande a été exécutée une fois"
+       },
+       {
+        "id": "6598409d-e05d-533c-911d-5be091ede0dd",
+        "position": 4,
+        "label": "Le résultat vaut 1"
+       }
+      ],
+      "correct": [
+       "8a087127-d3b8-5088-894f-4b777ed1f3b7"
+      ],
+      "explanation": "R affiche la position du premier élément de chaque ligne ; un nombre seul est un vecteur de longueur 1."
+     },
+     {
+      "id": "6585933d-9a79-5db3-aaa8-53f1a21a20c5",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que vaut 17 %% 5 en R ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c6e55299-cecd-5f02-b14f-cd58a543ebc1",
+        "position": 1,
+        "label": "3.4"
+       },
+       {
+        "id": "c089a448-d927-515d-8daf-53e8917e6c28",
+        "position": 2,
+        "label": "3"
+       },
+       {
+        "id": "edaa4ee0-e41b-539f-b4b3-2afa662dfe9d",
+        "position": 3,
+        "label": "2"
+       },
+       {
+        "id": "69bb76eb-d7ad-5367-8933-3f31beea204c",
+        "position": 4,
+        "label": "85"
+       }
+      ],
+      "correct": [
+       "edaa4ee0-e41b-539f-b4b3-2afa662dfe9d"
+      ],
+      "explanation": "%% donne le reste de la division entière : 17 = 5 × 3 + 2. La division entière 17 %/% 5 vaut 3."
+     },
+     {
+      "id": "d1ff4fa4-948f-5d7c-a5bd-15e3de3c85ad",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle instruction affecte la valeur 10 à l'objet total selon la convention habituelle de R ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a97e5994-939b-5d9a-90a2-970c610116e8",
+        "position": 1,
+        "label": "total == 10"
+       },
+       {
+        "id": "12062ac6-0066-52db-9cba-efca3e344a3a",
+        "position": 2,
+        "label": "10 -> total <-"
+       },
+       {
+        "id": "54764d33-eb28-570a-a6ec-01647e00df9c",
+        "position": 3,
+        "label": "total <- 10"
+       },
+       {
+        "id": "3d223b20-bb4c-51f6-ac29-cba6b12b3485",
+        "position": 4,
+        "label": "total : 10"
+       }
+      ],
+      "correct": [
+       "54764d33-eb28-570a-a6ec-01647e00df9c"
+      ],
+      "explanation": "La flèche <- est l'opérateur d'affectation conventionnel ; == sert à comparer."
+     },
+     {
+      "id": "cfca7182-37ea-5cd7-ac07-147a3aa74469",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que renvoie class(\"42\") ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fe2c1b64-3fec-544f-88f8-1e2bec9f95ef",
+        "position": 1,
+        "label": "\"character\""
+       },
+       {
+        "id": "cee9606d-9528-5b93-82db-19f1d80a9cd0",
+        "position": 2,
+        "label": "\"numeric\""
+       },
+       {
+        "id": "1fc72df1-cd70-5acd-b478-7ba9d430e6e6",
+        "position": 3,
+        "label": "\"integer\""
+       },
+       {
+        "id": "7a0e0d46-21de-5c32-8248-0ec000a87e99",
+        "position": 4,
+        "label": "\"logical\""
+       }
+      ],
+      "correct": [
+       "fe2c1b64-3fec-544f-88f8-1e2bec9f95ef"
+      ],
+      "explanation": "Les guillemets font de 42 un texte : son type est character."
+     },
+     {
+      "id": "19fce9be-d6ff-587d-92d6-bb6cca5dc7ce",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur R sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bb9499cc-fae1-5fc2-863c-a89763bfb18c",
+        "position": 1,
+        "label": "R distingue les majuscules et les minuscules dans les noms d'objets."
+       },
+       {
+        "id": "3864d142-5b7b-52ad-ae77-30fa0012272a",
+        "position": 2,
+        "label": "Le séparateur décimal est le point."
+       },
+       {
+        "id": "a4ef22ca-88f6-556a-b99f-3697c0d1ebf2",
+        "position": 3,
+        "label": "Les lignes commençant par # sont exécutées."
+       },
+       {
+        "id": "ee12077d-2a79-566c-8e6c-e1de16d831d4",
+        "position": 4,
+        "label": "TRUE et FALSE sont des valeurs logiques."
+       }
+      ],
+      "correct": [
+       "bb9499cc-fae1-5fc2-863c-a89763bfb18c",
+       "3864d142-5b7b-52ad-ae77-30fa0012272a",
+       "ee12077d-2a79-566c-8e6c-e1de16d831d4"
+      ],
+      "explanation": "# introduit un commentaire, ignoré par R. Les trois autres affirmations sont exactes."
+     },
+     {
+      "id": "313c5d03-3dd8-5982-95e7-2018614d6cb4",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Qu'affiche ce code ?",
+      "code": "prix_ttc <- function(prix_ht, taux = 0.2) {\n  prix_ht * (1 + taux)\n}\nprix_ttc(50)",
+      "points": 2,
+      "options": [
+       {
+        "id": "29de58a8-31f0-5417-86c2-82bbce4cd782",
+        "position": 1,
+        "label": "[1] 50"
+       },
+       {
+        "id": "c6516cde-44a7-5004-b756-8181069a6f8a",
+        "position": 2,
+        "label": "[1] 60"
+       },
+       {
+        "id": "8da3b823-186a-5a68-8e25-fb66f43111ee",
+        "position": 3,
+        "label": "[1] 10"
+       },
+       {
+        "id": "51ff1b46-b26a-5f16-b813-1745d6b1e723",
+        "position": 4,
+        "label": "Une erreur, car taux n'est pas donné"
+       }
+      ],
+      "correct": [
+       "c6516cde-44a7-5004-b756-8181069a6f8a"
+      ],
+      "explanation": "taux prend sa valeur par défaut 0.2 : 50 × 1.2 = 60. La fonction renvoie la valeur de sa dernière expression."
+     },
+     {
+      "id": "1c1a3ce0-bd23-55a1-b908-fcec0041545f",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle est la bonne démarche pour utiliser le package dplyr pour la première fois ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "90c13a5c-a875-5087-9e8d-c5d071f82594",
+        "position": 1,
+        "label": "library(dplyr) puis install.packages(\"dplyr\")"
+       },
+       {
+        "id": "9e5c3757-2453-5113-aec6-8f36cf99a221",
+        "position": 2,
+        "label": "install.packages(\"dplyr\") une fois, puis library(dplyr) à chaque session"
+       },
+       {
+        "id": "6bc8fe0d-fdfe-5a51-ba29-812373235217",
+        "position": 3,
+        "label": "install.packages(\"dplyr\") à chaque session"
+       },
+       {
+        "id": "ae907d1d-7c99-5883-baea-52c61159b1dd",
+        "position": 4,
+        "label": "Aucune : dplyr fait partie de R de base"
+       }
+      ],
+      "correct": [
+       "9e5c3757-2453-5113-aec6-8f36cf99a221"
+      ],
+      "explanation": "On installe un package une seule fois par ordinateur ; on le charge avec library() dans chaque nouvelle session."
+     },
+     {
+      "id": "cd7ef129-cdec-5bec-99b9-15a790408cd6",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "En R, 0.1 + 0.2 == 0.3 vaut TRUE.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8f85735b-c300-5196-97b7-8564bab5889d",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "59818adb-50ec-5d35-853c-519f6391d6f8",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "59818adb-50ec-5d35-853c-519f6391d6f8"
+      ],
+      "explanation": "Les décimaux sont stockés de façon approchée : la comparaison vaut FALSE. On utilise all.equal() pour comparer des décimaux."
+     },
+     {
+      "id": "2b8c6314-600b-5bec-8fe8-ddb49356167d",
+      "position": 10,
+      "kind": "single",
+      "prompt": "À quoi sert la notation dplyr::filter() ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7ca596b3-c574-59ea-bc1f-5c99d2c4432e",
+        "position": 1,
+        "label": "À installer dplyr"
+       },
+       {
+        "id": "c72bf424-d6c1-5d06-94b2-69a9d3d9c5c2",
+        "position": 2,
+        "label": "À désigner la fonction filter du package dplyr sans ambiguïté"
+       },
+       {
+        "id": "fb028d98-dee6-5ba4-bdb1-8cc573a1b3a5",
+        "position": 3,
+        "label": "À filtrer deux fois"
+       },
+       {
+        "id": "d7cafc2f-80e0-5455-9279-627520d17f64",
+        "position": 4,
+        "label": "À créer un commentaire"
+       }
+      ],
+      "correct": [
+       "c72bf424-d6c1-5d06-94b2-69a9d3d9c5c2"
+      ],
+      "explanation": "package::fonction désigne précisément une fonction, utile quand plusieurs packages ont une fonction du même nom."
+     }
+    ]
+   }
+  },
+  {
+   "id": "32c1a25d-2bb6-5479-96c0-bc4b41a1d18e",
+   "position": 2,
+   "title": "Les vecteurs",
+   "description": "Créer et calculer avec des vecteurs, les filtrer, gérer les valeurs manquantes et les catégories.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "e1bd0804-758f-5fc0-ae34-f955ab901123",
+     "slug": "creer-vecteurs",
+     "title": "Créer et calculer avec des vecteurs",
+     "summary": "c(), suites, calculs vectorisés, résumés et recyclage.",
+     "content_md": "## Le vecteur, brique de base de R\n\nUn **vecteur** est une suite ordonnée de valeurs **du même type**. C'est la structure fondamentale de R : un nombre seul est déjà un vecteur de longueur 1. On crée un vecteur avec la fonction `c()` (*combine*) :\n\n```r\nnotes <- c(12, 15, 9, 14)\nnotes\nlength(notes)\n```\n\n```text\n[1] 12 15  9 14\n[1] 4\n```\n\n`length()` donne le nombre d'éléments. Les nombres sont alignés à droite sur la largeur du plus long, d'où les deux espaces devant `9`.\n\nOn crée de la même façon des vecteurs de texte ou de valeurs logiques :\n\n```r\nvilles <- c(\"Lyon\", \"Lille\", \"Nice\")\npresents <- c(TRUE, FALSE, TRUE)\nvilles\npresents\n```\n\n```text\n[1] \"Lyon\"  \"Lille\" \"Nice\"\n[1]  TRUE FALSE  TRUE\n```\n\n## Les calculs vectorisés\n\nEn R, les opérations s'appliquent **à chaque élément** du vecteur, sans écrire de boucle. On dit que les opérations sont **vectorisées** :\n\n```r\nnotes <- c(12, 15, 9, 14)\nnotes + 1\nnotes * 2\nnotes / 20 * 100\n```\n\n```text\n[1] 13 16 10 15\n[1] 24 30 18 28\n[1] 60 75 45 70\n```\n\nDeux vecteurs de même longueur se combinent **élément par élément** :\n\n```r\nprix <- c(10, 20, 5)\nquantites <- c(3, 1, 4)\nprix * quantites\nsum(prix * quantites)\n```\n\n```text\n[1] 30 20 20\n[1] 70\n```\n\nLe premier prix est multiplié par la première quantité, le deuxième par la deuxième, etc. C'est la façon naturelle de calculer en R : retenez ce réflexe, vous l'utiliserez sur les colonnes des tableaux de données.\n\n## Créer des suites\n\n| Instruction | Résultat | Usage |\n|---|---|---|\n| `1:5` | 1 2 3 4 5 | entiers consécutifs |\n| `seq(0, 100, by = 25)` | 0 25 50 75 100 | pas fixé |\n| `seq(1, 2, length.out = 5)` | 1.00 1.25 1.50 1.75 2.00 | nombre de valeurs fixé |\n| `rep(\"A\", 3)` | \"A\" \"A\" \"A\" | répétition |\n\n```r\n1:5\n10:7\nseq(0, 100, by = 25)\nrep(c(1, 2), times = 3)\nrep(c(1, 2), each = 2)\n```\n\n```text\n[1] 1 2 3 4 5\n[1] 10  9  8  7\n[1]   0  25  50  75 100\n[1] 1 2 1 2 1 2\n[1] 1 1 2 2\n```\n\n`times` répète le vecteur entier, `each` répète chaque élément.\n\n## Résumer un vecteur\n\nDe nombreuses fonctions renvoient **une seule valeur** à partir d'un vecteur :\n\n```r\nnotes <- c(12, 15, 9, 14)\nsum(notes)\nmean(notes)\nmin(notes)\nmax(notes)\n```\n\n```text\n[1] 50\n[1] 12.5\n[1] 9\n[1] 15\n```\n\nD'autres renvoient un vecteur transformé :\n\n```r\nnotes <- c(12, 15, 9, 14)\nsort(notes)\nsort(notes, decreasing = TRUE)\nrev(notes)\ncumsum(c(1, 2, 3, 4))\n```\n\n```text\n[1]  9 12 14 15\n[1] 15 14 12  9\n[1] 14  9 15 12\n[1]  1  3  6 10\n```\n\n`sort()` trie, `rev()` inverse l'ordre, `cumsum()` calcule la **somme cumulée** (1, puis 1 + 2, puis 1 + 2 + 3…).\n\n## Un seul type par vecteur\n\nSi vous mélangez des types, R **convertit** tout vers le type le plus général (logique, puis nombre, puis texte) :\n\n```r\nc(1, TRUE, FALSE)\nc(1, \"deux\")\n```\n\n```text\n[1] 1 1 0\n[1] \"1\"    \"deux\"\n```\n\n`TRUE` devient 1 et `FALSE` devient 0 ; dès qu'un texte est présent, tout devient texte. Cette conversion silencieuse est une source d'erreurs fréquente : si une colonne de nombres contient un seul texte, elle devient entièrement du texte et les calculs échouent.\n\nCette conversion a un avantage : `sum(c(TRUE, FALSE, TRUE))` vaut 2, ce qui permet de **compter** des valeurs vraies (vous l'utiliserez dans la leçon suivante).\n\n## Le recyclage\n\nQuand deux vecteurs n'ont pas la même longueur, R **recycle** (répète) le plus court :\n\n```r\nc(1, 2, 3, 4) + c(10, 100)\n```\n\n```text\n[1]  11 102  13 104\n```\n\nC'est ce qui se passe avec `notes + 1` : le nombre 1 est recyclé pour chaque élément. Si la longueur du plus long n'est pas un multiple de celle du plus court, R calcule quand même mais affiche un avertissement : vérifiez alors vos données.\n\n## Nommer les éléments\n\nOn peut donner un nom à chaque élément d'un vecteur :\n\n```r\ntemperatures <- c(lundi = 18, mardi = 21, mercredi = 17)\ntemperatures[\"mardi\"]\nnames(temperatures)\n```\n\nLe premier résultat affiche le nom `mardi` au-dessus de la valeur 21 ; `names()` renvoie le vecteur de texte `\"lundi\"`, `\"mardi\"`, `\"mercredi\"`. Les noms rendent le code plus lisible et facilitent l'accès aux valeurs.\n\n## À retenir\n\n- `c()` crée un vecteur ; tous ses éléments ont le même type.\n- Les opérations sont **vectorisées** : elles s'appliquent à chaque élément.\n- Suites : `1:n`, `seq(debut, fin, by = pas)`, `rep(x, times = n)`.\n- Résumés : `length`, `sum`, `mean`, `min`, `max` ; transformations : `sort`, `rev`, `cumsum`.\n- Le mélange de types convertit tout (logique < nombre < texte) ; le plus court des deux vecteurs est recyclé.\n\n## Exercices\n\n### Exercice 1 — Nombres pairs\n\nCréez le vecteur des nombres pairs de 2 à 20, puis affichez sa longueur et sa somme.\n\n```solution-r\npairs <- seq(2, 20, by = 2)\npairs\nlength(pairs)\nsum(pairs)\n```\n\n```text\n [1]  2  4  6  8 10 12 14 16 18 20\n[1] 10\n[1] 110\n```\n\nRemarquez ` [1]` : quand un vecteur a 10 éléments ou plus, R réserve la place d'un indice à deux chiffres comme `[10]`.\n\n### Exercice 2 — Budget de la semaine\n\nVos dépenses quotidiennes sont 12, 8, 25, 0, 14, 30 et 11 euros. Calculez le total, la moyenne arrondie à 2 décimales et la dépense maximale.\n\n```solution-r\ndepenses <- c(12, 8, 25, 0, 14, 30, 11)\nsum(depenses)\nround(mean(depenses), 2)\nmax(depenses)\n```\n\n```text\n[1] 100\n[1] 14.29\n[1] 30\n```\n\n### Exercice 3 — Conversion de prix\n\nLes prix HT de trois articles sont 15, 40 et 7.5 euros. En une seule instruction, calculez leurs prix TTC avec une TVA de 20 %.\n\n```solution-r\nprix_ht <- c(15, 40, 7.5)\nprix_ht * 1.2\n```\n\n```text\n[1] 18 48  9\n```\n\nLe calcul est appliqué à chaque élément : c'est la vectorisation.",
+     "duration_minutes": 40,
+     "position": 1
+    },
+    {
+     "id": "5a4a2313-d4fa-55fd-9650-749fa56183ab",
+     "slug": "indexer-filtrer",
+     "title": "Sélectionner et filtrer",
+     "summary": "Crochets, positions, conditions, which() et %in%.",
+     "content_md": "## Accéder à un élément : les crochets\n\nOn accède aux éléments d'un vecteur avec des **crochets** `[ ]` et leur **position**. En R, les positions commencent à **1** (et non à 0 comme dans beaucoup d'autres langages).\n\n```r\nnotes <- c(12, 15, 9, 14, 7, 18)\nnotes[1]\nnotes[6]\nnotes[length(notes)]\n```\n\n```text\n[1] 12\n[1] 18\n[1] 18\n```\n\n`notes[length(notes)]` donne toujours le dernier élément, quelle que soit la longueur du vecteur.\n\nUne position qui n'existe pas renvoie `NA` (valeur manquante) : `notes[10]` vaut `NA`, sans message d'erreur. Soyez donc attentif aux positions que vous utilisez.\n\n## Sélectionner plusieurs éléments\n\nEntre les crochets, on peut placer un **vecteur de positions** :\n\n```r\nnotes <- c(12, 15, 9, 14, 7, 18)\nnotes[c(2, 4)]\nnotes[2:4]\n```\n\n```text\n[1] 15 14\n[1] 15  9 14\n```\n\nUne position **négative** **exclut** l'élément correspondant :\n\n```r\nnotes <- c(12, 15, 9, 14, 7, 18)\nnotes[-1]\nnotes[-c(1, 2)]\n```\n\n```text\n[1] 15  9 14  7 18\n[1]  9 14  7 18\n```\n\n## Filtrer avec une condition\n\nC'est l'une des fonctionnalités les plus puissantes de R. Une comparaison appliquée à un vecteur renvoie un **vecteur logique** :\n\n```r\nnotes <- c(12, 15, 9, 14, 7, 18)\nnotes >= 10\n```\n\n```text\n[1]  TRUE  TRUE FALSE  TRUE FALSE  TRUE\n```\n\nPlacé entre crochets, ce vecteur logique **garde les éléments correspondant à `TRUE`** :\n\n```r\nnotes <- c(12, 15, 9, 14, 7, 18)\nnotes[notes >= 10]\n```\n\n```text\n[1] 12 15 14 18\n```\n\nLisez cette instruction ainsi : « les notes, là où la note est supérieure ou égale à 10 ».\n\nComme `TRUE` vaut 1 et `FALSE` vaut 0, `sum()` **compte** les éléments qui vérifient la condition, et `mean()` donne leur **proportion** :\n\n```r\nnotes <- c(12, 15, 9, 14, 7, 18)\nsum(notes >= 10)\nmean(notes >= 10)\n```\n\n```text\n[1] 4\n[1] 0.6666667\n```\n\nQuatre notes sur six sont supérieures ou égales à 10, soit environ 67 %.\n\n## Combiner des conditions\n\n| Opérateur | Sens | Exemple |\n|---|---|---|\n| `&` | ET : les deux conditions | `notes >= 10 & notes < 15` |\n| `\\|` | OU : au moins une condition | `notes < 8 \\| notes > 16` |\n| `!` | NON : inverse | `!(notes >= 10)` |\n\n```r\nnotes <- c(12, 15, 9, 14, 7, 18)\nnotes[notes >= 10 & notes < 15]\nnotes[notes < 8 | notes > 16]\n```\n\n```text\n[1] 12 14\n[1]  7 18\n```\n\n> Pour filtrer des vecteurs, utilisez `&` et `|` (un seul caractère), qui travaillent élément par élément. Les formes doubles `&&` et `||` comparent une seule valeur et servent dans les instructions `if` (leçon suivante).\n\n## Trouver des positions : `which()`\n\n`which()` renvoie les **positions** des éléments vrais ; `which.max()` et `which.min()` la position du maximum et du minimum :\n\n```r\nnotes <- c(12, 15, 9, 14, 7, 18)\nwhich(notes >= 10)\nwhich.max(notes)\n```\n\n```text\n[1] 1 2 4 6\n[1] 6\n```\n\n## Tester l'appartenance : `%in%`\n\nL'opérateur `%in%` teste si chaque élément appartient à un ensemble de valeurs :\n\n```r\nfruits <- c(\"pomme\", \"kiwi\", \"poire\", \"kiwi\")\nfruits %in% c(\"kiwi\", \"poire\")\nfruits[fruits == \"kiwi\"]\n```\n\n```text\n[1] FALSE  TRUE  TRUE  TRUE\n[1] \"kiwi\" \"kiwi\"\n```\n\n`%in%` évite d'enchaîner `fruits == \"kiwi\" | fruits == \"poire\"`, surtout quand la liste de valeurs est longue.\n\n## Modifier des éléments\n\nOn peut **affecter** une nouvelle valeur à une position ou à tous les éléments qui vérifient une condition :\n\n```r\nnotes <- c(12, 15, 9, 14, 7, 18)\nnotes[3] <- 10\nnotes\nnotes[notes < 10] <- 10\nnotes\n```\n\n```text\n[1] 12 15 10 14  7 18\n[1] 12 15 10 14 10 18\n```\n\nLa deuxième affectation remplace toutes les notes inférieures à 10 par 10 (un « plancher »). Pour ajouter un élément à la fin, on recrée le vecteur : `notes <- c(notes, 16)`.\n\n## À retenir\n\n- Les positions commencent à **1** : `x[1]` est le premier élément.\n- `x[c(1, 3)]` sélectionne plusieurs éléments, `x[-1]` exclut le premier.\n- `x[condition]` filtre ; `sum(condition)` compte ; `mean(condition)` donne une proportion.\n- `&` (et), `|` (ou), `!` (non) pour combiner les conditions sur des vecteurs.\n- `which()` donne les positions ; `%in%` teste l'appartenance à un ensemble.\n\n## Exercices\n\n### Exercice 1 — Ventes de la semaine\n\nLes ventes quotidiennes d'une boutique sont 120, 85, 240, 60, 175, 90 et 300 euros. Affichez les ventes supérieures à 100 euros, leur nombre, et les jours (positions) correspondants.\n\n```solution-r\nventes <- c(120, 85, 240, 60, 175, 90, 300)\nventes[ventes > 100]\nsum(ventes > 100)\nwhich(ventes > 100)\n```\n\n```text\n[1] 120 240 175 300\n[1] 4\n[1] 1 3 5 7\n```\n\n### Exercice 2 — Mesures négatives\n\nUn capteur a enregistré `c(3, -1, 4, -2, 5)`. Les valeurs négatives sont des erreurs : remplacez-les par 0 et affichez le vecteur corrigé.\n\n```solution-r\nmesures <- c(3, -1, 4, -2, 5)\nmesures[mesures < 0] <- 0\nmesures\n```\n\n```text\n[1] 3 0 4 0 5\n```\n\n### Exercice 3 — Prédisez\n\nAvec `x <- c(5, 10, 15, 20)`, que valent `x[-2]`, `x[x > 8 & x < 18]` et `mean(x > 8)` ?\n\n```solution-r\nx <- c(5, 10, 15, 20)\nx[-2]\nx[x > 8 & x < 18]\nmean(x > 8)\n```\n\n```text\n[1]  5 15 20\n[1] 10 15\n[1] 0.75\n```\n\nTrois valeurs sur quatre sont supérieures à 8, d'où la proportion 0.75.",
+     "duration_minutes": 40,
+     "position": 2
+    },
+    {
+     "id": "15f7f90e-78b3-5c46-9c65-6fb4dc519970",
+     "slug": "na-facteurs-controle",
+     "title": "Valeurs manquantes, facteurs et contrôle",
+     "summary": "NA et na.rm, facteurs et table(), if, ifelse() et for.",
+     "content_md": "## Les valeurs manquantes : `NA`\n\nDans les données réelles, il manque souvent des valeurs : une réponse non renseignée, un capteur en panne. R les représente par `NA` (*Not Available*).\n\n```r\ntemperatures <- c(18, NA, 21, 17)\nmean(temperatures)\n```\n\n```text\n[1] NA\n```\n\nLe résultat est `NA` : R ne peut pas calculer une moyenne exacte sans connaître toutes les valeurs. Ce comportement est volontaire, il vous oblige à décider quoi faire des données manquantes. L'argument `na.rm = TRUE` (*NA remove*) demande d'ignorer les `NA` :\n\n```r\ntemperatures <- c(18, NA, 21, 17)\nmean(temperatures, na.rm = TRUE)\n```\n\n```text\n[1] 18.66667\n```\n\n`sum()`, `min()`, `max()`, `median()` ou `sd()` acceptent aussi `na.rm = TRUE`.\n\n## Repérer les `NA`\n\nOn ne teste **pas** une valeur manquante avec `==` : `NA == NA` vaut `NA`, car on ne peut pas savoir si deux valeurs inconnues sont égales. On utilise `is.na()` :\n\n```r\ntemperatures <- c(18, NA, 21, 17)\nis.na(temperatures)\nsum(is.na(temperatures))\ntemperatures[!is.na(temperatures)]\n```\n\n```text\n[1] FALSE  TRUE FALSE FALSE\n[1] 1\n[1] 18 21 17\n```\n\n- `is.na()` renvoie `TRUE` pour chaque valeur manquante ;\n- `sum(is.na(x))` **compte** les valeurs manquantes ;\n- `x[!is.na(x)]` garde les valeurs **présentes**.\n\n### Autres valeurs spéciales\n\n| Valeur | Signification | Exemple |\n|---|---|---|\n| `NA` | donnée manquante | une case vide dans un fichier |\n| `NaN` | résultat mathématiquement indéfini (*Not a Number*) | `0 / 0` |\n| `Inf`, `-Inf` | infini | `1 / 0` |\n| `NULL` | absence d'objet (vide) | `c()` |\n\n> Ne remplacez jamais les `NA` par 0 sans réfléchir : une température inconnue n'est pas une température nulle. Selon le cas, on ignore les `NA`, on supprime les lignes concernées ou on les remplace par une valeur justifiée.\n\n## Les facteurs : des catégories\n\nUne variable **qualitative** (sexe, région, niveau de satisfaction…) prend un nombre limité de valeurs. R la représente par un **facteur** (*factor*), qui mémorise la liste des catégories possibles, appelées **niveaux** (*levels*) :\n\n```r\navis <- factor(c(\"oui\", \"non\", \"oui\", \"oui\"))\navis\nlevels(avis)\n```\n\n```text\n[1] oui non oui oui\nLevels: non oui\n[1] \"non\" \"oui\"\n```\n\nPar défaut, les niveaux sont classés par ordre alphabétique. La fonction `table()` compte les effectifs de chaque catégorie :\n\n```r\navis <- factor(c(\"oui\", \"non\", \"oui\", \"oui\"))\ntable(avis)\n```\n\n```text\navis\nnon oui\n  1   3\n```\n\nPour imposer un ordre logique (utile pour les tableaux et les graphiques), on précise les niveaux :\n\n```r\ntaille <- factor(c(\"M\", \"S\", \"L\", \"M\"), levels = c(\"S\", \"M\", \"L\"))\nlevels(taille)\n```\n\n```text\n[1] \"S\" \"M\" \"L\"\n```\n\nLes facteurs sont très utilisés en statistique et par ggplot2 pour ordonner les catégories des graphiques (module 5).\n\n## Prendre une décision : `if` et `else`\n\nL'instruction `if` exécute un bloc de code seulement si une condition est vraie :\n\n```r\nnote <- 13\nif (note >= 10) {\n  print(\"Module validé\")\n} else {\n  print(\"Module à repasser\")\n}\n```\n\n```text\n[1] \"Module validé\"\n```\n\nLa condition est écrite **entre parenthèses** et doit valoir **un seul** `TRUE` ou `FALSE`. Plusieurs cas s'enchaînent avec `else if` :\n\n```r\nnote <- 17\nif (note >= 16) {\n  mention <- \"Très bien\"\n} else if (note >= 10) {\n  mention <- \"Validé\"\n} else {\n  mention <- \"À retravailler\"\n}\nmention\n```\n\n```text\n[1] \"Très bien\"\n```\n\n## Décider pour tout un vecteur : `ifelse()`\n\n`if` ne traite qu'une valeur. Pour classer **chaque élément** d'un vecteur, on utilise la fonction vectorisée `ifelse(condition, valeur_si_vrai, valeur_si_faux)` :\n\n```r\nnotes <- c(12, 8, 15)\nifelse(notes >= 10, \"admis\", \"échec\")\n```\n\n```text\n[1] \"admis\" \"échec\" \"admis\"\n```\n\n## Répéter : la boucle `for`\n\nUne boucle `for` répète un bloc pour chaque élément d'un vecteur :\n\n```r\nfor (i in 1:3) {\n  print(i * 10)\n}\n```\n\n```text\n[1] 10\n[1] 20\n[1] 30\n```\n\n```r\nfor (ville in c(\"Lyon\", \"Nice\")) {\n  print(paste(\"Agence de\", ville))\n}\n```\n\n```text\n[1] \"Agence de Lyon\"\n[1] \"Agence de Nice\"\n```\n\n> En R, les boucles sont moins utilisées que dans d'autres langages : grâce à la vectorisation, `notes * 2` remplace une boucle entière. Réservez `for` aux traitements qui ne se vectorisent pas simplement (lire plusieurs fichiers, produire plusieurs graphiques…).\n\n## À retenir\n\n- `NA` = valeur manquante ; la plupart des calculs renvoient `NA` sauf avec `na.rm = TRUE`.\n- On teste les manquants avec `is.na()`, jamais avec `== NA`.\n- Un facteur représente une variable qualitative ; `levels()` donne ses niveaux, `table()` compte les effectifs.\n- `if (...) { } else { }` pour une seule valeur ; `ifelse()` pour tout un vecteur.\n- `for (x in vecteur) { }` répète un bloc, mais la vectorisation est souvent plus simple.\n\n## Exercices\n\n### Exercice 1 — Relevés incomplets\n\nLes relevés de pluie (en mm) d'une semaine sont `c(0, 12, NA, 5, NA, 3, 8)`. Combien de valeurs manquent ? Quel est le total de pluie connu ?\n\n```solution-r\npluie <- c(0, 12, NA, 5, NA, 3, 8)\nsum(is.na(pluie))\nsum(pluie, na.rm = TRUE)\n```\n\n```text\n[1] 2\n[1] 28\n```\n\n### Exercice 2 — Satisfaction\n\nLes réponses à une enquête sont `\"bon\"`, `\"bof\"`, `\"bon\"`, `\"top\"`, `\"bon\"`. Créez un facteur avec les niveaux dans l'ordre `\"bof\"`, `\"bon\"`, `\"top\"`, puis comptez les effectifs.\n\n```solution-r\nreponses <- factor(c(\"bon\", \"bof\", \"bon\", \"top\", \"bon\"),\n                   levels = c(\"bof\", \"bon\", \"top\"))\ntable(reponses)\n```\n\n```text\nreponses\nbof bon top\n  1   3   1\n```\n\n### Exercice 3 — Classer des températures\n\nAvec `t <- c(12, 25, 31, 18)`, produisez un vecteur qui vaut `\"chaud\"` quand la température dépasse 24 et `\"doux\"` sinon.\n\n```solution-r\nt <- c(12, 25, 31, 18)\nifelse(t > 24, \"chaud\", \"doux\")\n```\n\n```text\n[1] \"doux\"  \"chaud\" \"chaud\" \"doux\"\n```\n\nLes textes sont alignés sur le plus long (`\"chaud\"`), d'où les espaces supplémentaires après `\"doux\"`.",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "90475e2d-b906-5e56-9a6e-8966fb6148fb",
+    "title": "Quiz — Les vecteurs",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "1e195030-7e22-5e3e-b469-868b05ea66e4",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que renvoie length(c(4, 8, 15, 16))?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "65d365f2-b565-5274-9e09-5fbe83560f28",
+        "position": 1,
+        "label": "4"
+       },
+       {
+        "id": "4b712553-5087-5fc0-956d-3ac8fad67c64",
+        "position": 2,
+        "label": "16"
+       },
+       {
+        "id": "bdbb44ee-0f71-5bee-ac23-49773b9ca593",
+        "position": 3,
+        "label": "43"
+       },
+       {
+        "id": "74f83e38-f445-5dfb-b029-a350a29acce7",
+        "position": 4,
+        "label": "1"
+       }
+      ],
+      "correct": [
+       "65d365f2-b565-5274-9e09-5fbe83560f28"
+      ],
+      "explanation": "length() compte les éléments du vecteur : il y en a quatre."
+     },
+     {
+      "id": "809370ac-7f43-5751-a44f-a1c62bb8f56e",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Qu'affiche ce code ?",
+      "code": "x <- c(2, 4, 6)\nx * 10",
+      "points": 2,
+      "options": [
+       {
+        "id": "c38c9ce9-1df8-5e0d-82fd-79adec075bc4",
+        "position": 1,
+        "label": "[1] 120"
+       },
+       {
+        "id": "a06012b8-d727-55c4-b272-273f6b441f82",
+        "position": 2,
+        "label": "[1] 20 40 60"
+       },
+       {
+        "id": "d1155611-f658-5cfc-ba7e-c6c730c81644",
+        "position": 3,
+        "label": "[1] 2 4 6 10"
+       },
+       {
+        "id": "d9fe3ba9-d14b-59b5-ad99-26500b66e5a5",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "a06012b8-d727-55c4-b272-273f6b441f82"
+      ],
+      "explanation": "Les opérations sont vectorisées : chaque élément est multiplié par 10."
+     },
+     {
+      "id": "c4fa82ee-ebb0-5417-9d3d-7eb2731c1c7b",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que vaut c(8, 3, 5)[2] ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "193e9e0e-7fce-5f6c-a94e-cd42eebd001d",
+        "position": 1,
+        "label": "8"
+       },
+       {
+        "id": "fbdbaa7f-d4b5-5088-a8e2-ac7e8016dcbb",
+        "position": 2,
+        "label": "5"
+       },
+       {
+        "id": "5c2867a9-88a8-5393-8b68-acf5552b3a89",
+        "position": 3,
+        "label": "3"
+       },
+       {
+        "id": "bf2b7e01-8b25-50dc-9ff3-8e7163b8d168",
+        "position": 4,
+        "label": "Une erreur, les positions commencent à 0"
+       }
+      ],
+      "correct": [
+       "5c2867a9-88a8-5393-8b68-acf5552b3a89"
+      ],
+      "explanation": "En R, les positions commencent à 1 : la deuxième valeur est 3."
+     },
+     {
+      "id": "d745e649-d22e-5682-b646-5be6f09126bb",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que renvoie c(1, \"a\", TRUE) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cdf9a0db-0648-5648-ad5f-6d50f604415b",
+        "position": 1,
+        "label": "Un vecteur numérique"
+       },
+       {
+        "id": "9e148191-cd56-5974-8e37-897b5c749f69",
+        "position": 2,
+        "label": "Une erreur"
+       },
+       {
+        "id": "7785c06f-81f9-573d-94d6-c4f753a77d38",
+        "position": 3,
+        "label": "Un vecteur de texte : \"1\" \"a\" \"TRUE\""
+       },
+       {
+        "id": "a6e06c32-a81e-5dd3-9aef-f76ba146f828",
+        "position": 4,
+        "label": "Un vecteur logique"
+       }
+      ],
+      "correct": [
+       "7785c06f-81f9-573d-94d6-c4f753a77d38"
+      ],
+      "explanation": "Un vecteur n'a qu'un type : dès qu'un texte est présent, tous les éléments sont convertis en texte."
+     },
+     {
+      "id": "ddb56c4b-17a5-5e6f-8d5e-37cad3aa586b",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Avec notes <- c(12, 7, 15, 9), que donne notes[notes >= 10] ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ed158b6c-71c2-5692-8262-9efcda59dac3",
+        "position": 1,
+        "label": "[1] 12 15"
+       },
+       {
+        "id": "fab876b8-4737-5940-84a1-9ad53ae8f77a",
+        "position": 2,
+        "label": "[1] TRUE FALSE TRUE FALSE"
+       },
+       {
+        "id": "f4be7cc0-74a8-5ad2-9168-da0cdcd0dd93",
+        "position": 3,
+        "label": "[1] 1 3"
+       },
+       {
+        "id": "897baea5-0c7d-51c4-bac5-cc1e885169b3",
+        "position": 4,
+        "label": "[1] 2"
+       }
+      ],
+      "correct": [
+       "ed158b6c-71c2-5692-8262-9efcda59dac3"
+      ],
+      "explanation": "La condition entre crochets garde les éléments pour lesquels elle vaut TRUE : 12 et 15."
+     },
+     {
+      "id": "ee8615bd-4314-5ce6-b2d1-b237875d4744",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Avec notes <- c(12, 7, 15, 9), quelles instructions renvoient 2 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "01daae22-d004-5a99-b5ce-fff76ae56486",
+        "position": 1,
+        "label": "sum(notes >= 10)"
+       },
+       {
+        "id": "196174e8-7eea-5446-880a-178b54c2b3ac",
+        "position": 2,
+        "label": "length(notes[notes >= 10])"
+       },
+       {
+        "id": "43bbee57-8059-59f6-9ae8-5fc875802b1e",
+        "position": 3,
+        "label": "which(notes >= 10)"
+       },
+       {
+        "id": "25b6f140-8179-565d-8850-df5a34b16bf4",
+        "position": 4,
+        "label": "mean(notes >= 10)"
+       }
+      ],
+      "correct": [
+       "01daae22-d004-5a99-b5ce-fff76ae56486",
+       "196174e8-7eea-5446-880a-178b54c2b3ac"
+      ],
+      "explanation": "sum compte les TRUE (2) et la longueur du vecteur filtré vaut 2. which renvoie les positions 1 et 3 ; mean donne la proportion 0.5."
+     },
+     {
+      "id": "f29bb2a3-c999-5fc5-bcd8-0f58bc06a989",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que renvoie mean(c(10, NA, 20)) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c7fbeb47-e325-552d-b058-81b18108f4a8",
+        "position": 1,
+        "label": "15"
+       },
+       {
+        "id": "e3d41688-2d60-5bdb-a855-6b0c3b652d0f",
+        "position": 2,
+        "label": "10"
+       },
+       {
+        "id": "ba0c0d0b-cefb-5afb-8e1f-486ac4b7b869",
+        "position": 3,
+        "label": "NA"
+       },
+       {
+        "id": "336042f0-1367-5782-8bfc-ac17c6a4df76",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "ba0c0d0b-cefb-5afb-8e1f-486ac4b7b869"
+      ],
+      "explanation": "Une valeur manquante rend la moyenne inconnue : il faut ajouter na.rm = TRUE pour obtenir 15."
+     },
+     {
+      "id": "aaf3384d-6bc0-55ca-91ec-8ae295231c82",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Comment tester quelles valeurs du vecteur x sont manquantes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "870d2126-3142-5f77-85d0-7856bd9eeaf7",
+        "position": 1,
+        "label": "x == NA"
+       },
+       {
+        "id": "d2a464e7-da13-5436-b62e-6a621584f203",
+        "position": 2,
+        "label": "is.na(x)"
+       },
+       {
+        "id": "c8859f40-894c-51bb-bcdb-c441f0082389",
+        "position": 3,
+        "label": "x = NA"
+       },
+       {
+        "id": "30696f93-c423-5047-855d-ccf3bba0b639",
+        "position": 4,
+        "label": "na.rm(x)"
+       }
+      ],
+      "correct": [
+       "d2a464e7-da13-5436-b62e-6a621584f203"
+      ],
+      "explanation": "x == NA renvoie toujours NA ; la fonction is.na() renvoie TRUE pour chaque valeur manquante."
+     },
+     {
+      "id": "7a0bab12-bfb3-5e7c-beaf-ccc1d2c20b10",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quelle fonction classe chaque élément d'un vecteur selon une condition ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "126c04d5-db31-5850-848d-0a4da90da387",
+        "position": 1,
+        "label": "if"
+       },
+       {
+        "id": "49409afb-6e63-50dd-b629-21d4ac819a77",
+        "position": 2,
+        "label": "for"
+       },
+       {
+        "id": "e6665d17-8fa3-5f96-91c3-461dbabc4258",
+        "position": 3,
+        "label": "which"
+       },
+       {
+        "id": "50ba822d-6dfd-5045-a482-bce04bac3d21",
+        "position": 4,
+        "label": "ifelse"
+       }
+      ],
+      "correct": [
+       "50ba822d-6dfd-5045-a482-bce04bac3d21"
+      ],
+      "explanation": "ifelse(condition, si_vrai, si_faux) est vectorisée ; if n'accepte qu'une seule valeur logique."
+     },
+     {
+      "id": "ca32982e-126c-53a2-85ed-fea1ff209f46",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Par défaut, les niveaux d'un facteur sont classés par ordre alphabétique.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "edb8c4ac-ff43-5f65-be99-b5a8e863f1d7",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "55fdedc0-4f0a-5f90-bc7a-833f753743cf",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "edb8c4ac-ff43-5f65-be99-b5a8e863f1d7"
+      ],
+      "explanation": "factor() trie les niveaux par ordre alphabétique, sauf si on fixe l'ordre avec l'argument levels."
+     }
+    ]
+   }
+  },
+  {
+   "id": "71fe705b-32ff-506a-8910-e3b0f0f2c73c",
+   "position": 3,
+   "title": "Les data frames",
+   "description": "Créer, explorer, filtrer et trier des tableaux de données, importer et exporter des fichiers.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "a8cf6c6e-3d3d-5d5e-868d-021fabf82806",
+     "slug": "creer-explorer-data-frame",
+     "title": "Créer et explorer un data frame",
+     "summary": "data.frame(), colonnes, dimensions, str(), summary() et head().",
+     "content_md": "## Le data frame : un tableau de données\n\nLes données réelles ressemblent à un tableau : **une ligne par individu** (un étudiant, une commande) et **une colonne par variable** (l'âge, la note, la filière). R représente ce tableau par un **data frame** (*tableau de données*). Chaque colonne est un vecteur, et toutes les colonnes ont la **même longueur** ; en revanche, chaque colonne peut avoir son propre type.\n\nOn crée un data frame avec `data.frame()` :\n\n```r\netudiants <- data.frame(\n  prenom  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\"),\n  age     = c(21, 24, 22, 30, 19, 26),\n  note    = c(14.5, 9, 16, 11.5, 18, 7.5),\n  filiere = c(\"Info\", \"Gestion\", \"Info\", \"Gestion\", \"Info\", \"Gestion\")\n)\netudiants\n```\n\n```text\n  prenom age note filiere\n1  Amina  21 14.5    Info\n2  Lucas  24  9.0 Gestion\n3  Sofia  22 16.0    Info\n4  Karim  30 11.5 Gestion\n5   Emma  19 18.0    Info\n6   Hugo  26  7.5 Gestion\n```\n\nR affiche les noms de colonnes en en-tête et, à gauche, les **numéros de ligne** (*row names*). Les décimales sont alignées : la colonne `note` affiche `9.0` pour rester cohérente avec `14.5`.\n\n> Depuis R 4.0, les colonnes de texte restent du texte par défaut. Dans d'anciennes versions, `data.frame()` les convertissait en facteurs : si vous rencontrez ce comportement, ajoutez l'argument `stringsAsFactors = FALSE`.\n\n## Connaître la forme d'un tableau\n\n```r\netudiants <- data.frame(\n  prenom  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\"),\n  age     = c(21, 24, 22, 30, 19, 26),\n  note    = c(14.5, 9, 16, 11.5, 18, 7.5),\n  filiere = c(\"Info\", \"Gestion\", \"Info\", \"Gestion\", \"Info\", \"Gestion\")\n)\nnrow(etudiants)\nncol(etudiants)\ndim(etudiants)\nnames(etudiants)\nclass(etudiants)\n```\n\n```text\n[1] 6\n[1] 4\n[1] 6 4\n[1] \"prenom\"  \"age\"     \"note\"    \"filiere\"\n[1] \"data.frame\"\n```\n\n- `nrow()` donne le nombre de lignes, `ncol()` le nombre de colonnes, `dim()` les deux ;\n- `names()` (ou `colnames()`) donne les noms des colonnes.\n\n## Explorer un tableau inconnu\n\nQuand on reçoit un jeu de données, on commence **toujours** par l'inspecter. Trois fonctions sont à connaître :\n\n- `head(etudiants)` affiche les **6 premières lignes** (`head(etudiants, 3)` en affiche 3) ; `tail()` affiche les dernières ;\n- `str(etudiants)` (*structure*) affiche, pour chaque colonne, son nom, son **type** et ses premières valeurs. Ici : `prenom` et `filiere` sont de type `chr` (texte), `age` et `note` de type `num` (nombres) ;\n- `summary(etudiants)` résume chaque colonne : pour une colonne numérique, le minimum, les quartiles, la médiane, la moyenne et le maximum ; pour une colonne de texte, seulement sa longueur et son type.\n\nR fournit aussi des jeux de données d'entraînement, déjà installés, comme `iris` (mesures de fleurs) ou `mtcars` (caractéristiques de voitures). Leur début s'affiche avec `head(iris)` :\n\n```r\nhead(iris)\n```\n\n```text\n  Sepal.Length Sepal.Width Petal.Length Petal.Width Species\n1          5.1         3.5          1.4         0.2  setosa\n2          4.9         3.0          1.4         0.2  setosa\n3          4.7         3.2          1.3         0.2  setosa\n4          4.6         3.1          1.5         0.2  setosa\n5          5.0         3.6          1.4         0.2  setosa\n6          5.4         3.9          1.7         0.4  setosa\n```\n\n`View(etudiants)` (avec un V majuscule) ouvre le tableau dans un onglet de RStudio, pratique pour le parcourir ; n'utilisez pas cette fonction dans un script destiné à être exécuté automatiquement.\n\n## Accéder à une colonne\n\nLe symbole `$` extrait une colonne sous forme de **vecteur**. Vous pouvez alors utiliser tout ce que vous savez sur les vecteurs :\n\n```r\netudiants <- data.frame(\n  prenom  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\"),\n  age     = c(21, 24, 22, 30, 19, 26),\n  note    = c(14.5, 9, 16, 11.5, 18, 7.5),\n  filiere = c(\"Info\", \"Gestion\", \"Info\", \"Gestion\", \"Info\", \"Gestion\")\n)\netudiants$note\nmean(etudiants$note)\nmax(etudiants$age)\n```\n\n```text\n[1] 14.5  9.0 16.0 11.5 18.0  7.5\n[1] 12.75\n[1] 30\n```\n\nOn peut aussi écrire `etudiants[[\"note\"]]` (utile quand le nom de la colonne est stocké dans une variable). Dans RStudio, taper `etudiants$` puis la touche Tab propose la liste des colonnes.\n\n## Ajouter ou modifier une colonne\n\nAffecter à `tableau$nouvelle_colonne` crée la colonne, calculée à partir des autres, **ligne par ligne** grâce à la vectorisation :\n\n```r\netudiants <- data.frame(\n  prenom  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\"),\n  age     = c(21, 24, 22, 30, 19, 26),\n  note    = c(14.5, 9, 16, 11.5, 18, 7.5),\n  filiere = c(\"Info\", \"Gestion\", \"Info\", \"Gestion\", \"Info\", \"Gestion\")\n)\netudiants$admis <- etudiants$note >= 10\netudiants\n```\n\n```text\n  prenom age note filiere admis\n1  Amina  21 14.5    Info  TRUE\n2  Lucas  24  9.0 Gestion FALSE\n3  Sofia  22 16.0    Info  TRUE\n4  Karim  30 11.5 Gestion  TRUE\n5   Emma  19 18.0    Info  TRUE\n6   Hugo  26  7.5 Gestion FALSE\n```\n\nComme `TRUE` vaut 1, `sum(etudiants$admis)` donne le nombre d'admis, soit 4. Pour supprimer une colonne, on lui affecte `NULL` : `etudiants$admis <- NULL`.\n\n## Ajouter une ligne\n\n`rbind()` (*row bind*) empile deux data frames qui ont **les mêmes colonnes** :\n\n```r\netudiants <- data.frame(\n  prenom  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\"),\n  age     = c(21, 24, 22, 30, 19, 26),\n  note    = c(14.5, 9, 16, 11.5, 18, 7.5),\n  filiere = c(\"Info\", \"Gestion\", \"Info\", \"Gestion\", \"Info\", \"Gestion\")\n)\nnouvelle <- data.frame(prenom = \"Zoé\", age = 23, note = 13, filiere = \"Info\")\netudiants <- rbind(etudiants, nouvelle)\nnrow(etudiants)\n```\n\n```text\n[1] 7\n```\n\nSi l'un des tableaux avait une colonne de plus (par exemple `admis`), `rbind()` renverrait une erreur : il faudrait d'abord la retirer. Ajouter des lignes une par une dans une boucle est lent : si possible, préparez toutes les données puis assemblez-les en une fois.\n\n## À retenir\n\n- Un data frame est un tableau : une ligne par individu, une colonne par variable, une colonne = un vecteur.\n- `nrow()`, `ncol()`, `dim()`, `names()` décrivent sa forme ; `head()`, `str()`, `summary()` l'inspectent.\n- `tableau$colonne` extrait une colonne ; `tableau$nouvelle <- ...` en crée une.\n- `rbind()` ajoute des lignes, à condition d'avoir les mêmes colonnes.\n- `iris` et `mtcars` sont des jeux de données intégrés, idéaux pour s'entraîner.\n\n## Exercices\n\n### Exercice 1 — Créer un tableau de produits\n\nCréez un data frame `produits` de trois lignes : Stylo à 1.5 euro (stock 120), Cahier à 3.2 euros (stock 80), Sac à 24.9 euros (stock 15). Affichez-le puis son nombre de lignes.\n\n```solution-r\nproduits <- data.frame(\n  produit = c(\"Stylo\", \"Cahier\", \"Sac\"),\n  prix    = c(1.5, 3.2, 24.9),\n  stock   = c(120, 80, 15)\n)\nproduits\nnrow(produits)\n```\n\n```text\n  produit prix stock\n1   Stylo  1.5   120\n2  Cahier  3.2    80\n3     Sac 24.9    15\n[1] 3\n```\n\n### Exercice 2 — Statistiques sur une colonne\n\nAvec le tableau `produits` de l'exercice 1, calculez le prix moyen, le stock total et le prix maximal.\n\n```solution-r\nproduits <- data.frame(\n  produit = c(\"Stylo\", \"Cahier\", \"Sac\"),\n  prix    = c(1.5, 3.2, 24.9),\n  stock   = c(120, 80, 15)\n)\nmean(produits$prix)\nsum(produits$stock)\nmax(produits$prix)\n```\n\n```text\n[1] 9.866667\n[1] 215\n[1] 24.9\n```\n\nLa moyenne vaut (1.5 + 3.2 + 24.9) / 3, soit environ 9.866667 : R affiche 7 chiffres significatifs.\n\n### Exercice 3 — Une colonne calculée\n\nAjoutez à `produits` une colonne `valeur_stock` égale au prix multiplié par le stock, puis affichez la colonne `valeur_stock` seule.\n\n```solution-r\nproduits <- data.frame(\n  produit = c(\"Stylo\", \"Cahier\", \"Sac\"),\n  prix    = c(1.5, 3.2, 24.9),\n  stock   = c(120, 80, 15)\n)\nproduits$valeur_stock <- produits$prix * produits$stock\nproduits$valeur_stock\n```\n\n```text\n[1] 180.0 256.0 373.5\n```",
+     "duration_minutes": 40,
+     "position": 1
+    },
+    {
+     "id": "191f08df-2fa7-56cd-9764-90c0a64f8f3c",
+     "slug": "selectionner-filtrer-trier",
+     "title": "Sélectionner, filtrer et trier",
+     "summary": "Crochets [lignes, colonnes], subset(), order() et nouvelles colonnes.",
+     "content_md": "## Les crochets à deux dimensions\n\nUn data frame a deux dimensions. Pour en extraire une partie, on utilise les crochets avec **deux indices séparés par une virgule** : `tableau[lignes, colonnes]`. Laisser un indice vide signifie « tous ».\n\nNous utiliserons le tableau suivant dans toute la leçon :\n\n```r\netudiants <- data.frame(\n  prenom  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\"),\n  age     = c(21, 24, 22, 30, 19, 26),\n  note    = c(14.5, 9, 16, 11.5, 18, 7.5),\n  filiere = c(\"Info\", \"Gestion\", \"Info\", \"Gestion\", \"Info\", \"Gestion\")\n)\n```\n\n```r\netudiants <- data.frame(\n  prenom  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\"),\n  age     = c(21, 24, 22, 30, 19, 26),\n  note    = c(14.5, 9, 16, 11.5, 18, 7.5),\n  filiere = c(\"Info\", \"Gestion\", \"Info\", \"Gestion\", \"Info\", \"Gestion\")\n)\netudiants[2, ]\netudiants[, \"note\"]\netudiants[1:3, c(\"prenom\", \"note\")]\n```\n\n```text\n  prenom age note filiere\n2  Lucas  24    9 Gestion\n[1] 14.5  9.0 16.0 11.5 18.0  7.5\n  prenom note\n1  Amina 14.5\n2  Lucas  9.0\n3  Sofia 16.0\n```\n\n- `etudiants[2, ]` : la ligne 2, toutes les colonnes (notez la virgule, suivie d'un espace vide) ;\n- `etudiants[, \"note\"]` : toute la colonne `note`, sous forme de vecteur ;\n- `etudiants[1:3, c(\"prenom\", \"note\")]` : les lignes 1 à 3 et deux colonnes choisies par leur nom.\n\n> Oublier la virgule change le sens : `etudiants[\"note\"]` (sans virgule) renvoie un data frame d'une colonne, alors que `etudiants[, \"note\"]` renvoie un vecteur. Quand une sélection ne contient qu'une colonne, R simplifie le résultat en vecteur.\n\n## Filtrer les lignes avec une condition\n\nVous avez appris à filtrer un vecteur avec une condition ; c'est exactement la même idée, appliquée aux **lignes** :\n\n```r\netudiants <- data.frame(\n  prenom  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\"),\n  age     = c(21, 24, 22, 30, 19, 26),\n  note    = c(14.5, 9, 16, 11.5, 18, 7.5),\n  filiere = c(\"Info\", \"Gestion\", \"Info\", \"Gestion\", \"Info\", \"Gestion\")\n)\netudiants[etudiants$note >= 10, c(\"prenom\", \"note\")]\n```\n\n```text\n  prenom note\n1  Amina 14.5\n3  Sofia 16.0\n4  Karim 11.5\n5   Emma 18.0\n```\n\nLa condition `etudiants$note >= 10` produit un vecteur de `TRUE` et `FALSE` (un par ligne) ; placé avant la virgule, il garde les lignes `TRUE`. Remarquez que les numéros de ligne d'origine sont **conservés** (1, 3, 4, 5).\n\nOn combine les conditions avec `&` (et) et `|` (ou) :\n\n```r\netudiants <- data.frame(\n  prenom  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\"),\n  age     = c(21, 24, 22, 30, 19, 26),\n  note    = c(14.5, 9, 16, 11.5, 18, 7.5),\n  filiere = c(\"Info\", \"Gestion\", \"Info\", \"Gestion\", \"Info\", \"Gestion\")\n)\netudiants[etudiants$filiere == \"Info\" & etudiants$age >= 21, ]\n```\n\n```text\n  prenom age note filiere\n1  Amina  21 14.5    Info\n3  Sofia  22 16.0    Info\n```\n\nLa répétition de `etudiants$` alourdit l'écriture. La fonction `subset()` permet de désigner les colonnes directement par leur nom :\n\n```r\netudiants <- data.frame(\n  prenom  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\"),\n  age     = c(21, 24, 22, 30, 19, 26),\n  note    = c(14.5, 9, 16, 11.5, 18, 7.5),\n  filiere = c(\"Info\", \"Gestion\", \"Info\", \"Gestion\", \"Info\", \"Gestion\")\n)\nsubset(etudiants, note >= 10, select = c(prenom, note))\n```\n\n```text\n  prenom note\n1  Amina 14.5\n3  Sofia 16.0\n4  Karim 11.5\n5   Emma 18.0\n```\n\n`subset()` convient aux manipulations simples ; le module 4 présente `filter()` et `select()` du package dplyr, plus puissants et plus lisibles.\n\n## Trier avec `order()`\n\nLa fonction `order()` renvoie les **positions** qui mettraient un vecteur en ordre. Utilisée comme indice de ligne, elle trie le tableau :\n\n```r\netudiants <- data.frame(\n  prenom  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\"),\n  age     = c(21, 24, 22, 30, 19, 26),\n  note    = c(14.5, 9, 16, 11.5, 18, 7.5),\n  filiere = c(\"Info\", \"Gestion\", \"Info\", \"Gestion\", \"Info\", \"Gestion\")\n)\norder(c(30, 10, 20))\netudiants[order(etudiants$note, decreasing = TRUE), c(\"prenom\", \"note\")]\n```\n\n```text\n[1] 2 3 1\n  prenom note\n5   Emma 18.0\n3  Sofia 16.0\n1  Amina 14.5\n4  Karim 11.5\n2  Lucas  9.0\n6   Hugo  7.5\n```\n\n`order(c(30, 10, 20))` renvoie `2 3 1` : le plus petit (10) est en position 2, puis 20 en position 3, puis 30 en position 1. Avec `decreasing = TRUE`, on trie du plus grand au plus petit. Pour un tri croissant, on omet l'argument ; pour un tri sur du texte, l'ordre est alphabétique.\n\n## Créer une colonne conditionnelle\n\n`ifelse()` (leçon 2.3) produit une colonne à partir d'une condition :\n\n```r\netudiants <- data.frame(\n  prenom  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\"),\n  age     = c(21, 24, 22, 30, 19, 26),\n  note    = c(14.5, 9, 16, 11.5, 18, 7.5),\n  filiere = c(\"Info\", \"Gestion\", \"Info\", \"Gestion\", \"Info\", \"Gestion\")\n)\netudiants$mention <- ifelse(etudiants$note >= 10, \"admis\", \"ajourné\")\netudiants[, c(\"prenom\", \"note\", \"mention\")]\n```\n\n```text\n  prenom note mention\n1  Amina 14.5   admis\n2  Lucas  9.0 ajourné\n3  Sofia 16.0   admis\n4  Karim 11.5   admis\n5   Emma 18.0   admis\n6   Hugo  7.5 ajourné\n```\n\n## Résumer par groupe\n\nComment calculer la note moyenne **par filière** ? La fonction `tapply()` applique une fonction à un vecteur, séparément pour chaque modalité d'un second vecteur :\n\n```r\netudiants <- data.frame(\n  prenom  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\"),\n  age     = c(21, 24, 22, 30, 19, 26),\n  note    = c(14.5, 9, 16, 11.5, 18, 7.5),\n  filiere = c(\"Info\", \"Gestion\", \"Info\", \"Gestion\", \"Info\", \"Gestion\")\n)\nround(tapply(etudiants$note, etudiants$filiere, mean), 1)\n```\n\n```text\nGestion    Info \n    9.3    16.2 \n```\n\nLa filière Gestion a une moyenne de 9.3 et la filière Info de 16.2 (les moyennes exactes sont 9.333… et 16.166…, arrondies à une décimale). Le module 4 présente une méthode plus lisible avec `group_by()` et `summarise()`.\n\n## Valeurs manquantes dans un tableau\n\nLes `NA` se repèrent colonne par colonne. Pour compter les manquants dans chaque colonne, on utilise `colSums(is.na(tableau))` ; pour supprimer les lignes incomplètes, `na.omit(tableau)`. Vérifiez toujours combien de lignes vous perdez avant de supprimer quoi que ce soit.\n\n## À retenir\n\n- `tableau[lignes, colonnes]` : un indice vide signifie « tout » ; la virgule est indispensable.\n- Filtrer : `tableau[condition, ]` ; la condition porte sur une colonne et produit un `TRUE` ou `FALSE` par ligne.\n- `subset(tableau, condition, select = colonnes)` évite de répéter le nom du tableau.\n- Trier : `tableau[order(tableau$colonne, decreasing = TRUE), ]`.\n- `ifelse()` crée une colonne conditionnelle ; `tapply()` résume une colonne par groupe.\n\n## Exercices\n\n### Exercice 1 — Produits en stock\n\nAvec le tableau ci-dessous, affichez les produits dont le stock est supérieur à 0.\n\n```r\nproduits <- data.frame(\n  produit = c(\"Stylo\", \"Cahier\", \"Sac\", \"Agenda\", \"Règle\"),\n  prix    = c(1.5, 3.2, 24.9, 8, 0.9),\n  stock   = c(120, 80, 15, 0, 200)\n)\n```\n\n```solution-r\nproduits <- data.frame(\n  produit = c(\"Stylo\", \"Cahier\", \"Sac\", \"Agenda\", \"Règle\"),\n  prix    = c(1.5, 3.2, 24.9, 8, 0.9),\n  stock   = c(120, 80, 15, 0, 200)\n)\nproduits[produits$stock > 0, ]\n```\n\n```text\n  produit prix stock\n1   Stylo  1.5   120\n2  Cahier  3.2    80\n3     Sac 24.9    15\n5   Règle  0.9   200\n```\n\n### Exercice 2 — Classement par prix\n\nAvec le même tableau `produits`, affichez les colonnes `produit` et `prix`, triées du produit le plus cher au moins cher.\n\n```solution-r\nproduits <- data.frame(\n  produit = c(\"Stylo\", \"Cahier\", \"Sac\", \"Agenda\", \"Règle\"),\n  prix    = c(1.5, 3.2, 24.9, 8, 0.9),\n  stock   = c(120, 80, 15, 0, 200)\n)\nproduits[order(produits$prix, decreasing = TRUE), c(\"produit\", \"prix\")]\n```\n\n```text\n  produit prix\n3     Sac 24.9\n4  Agenda  8.0\n2  Cahier  3.2\n1   Stylo  1.5\n5   Règle  0.9\n```\n\n### Exercice 3 — Produits chers et en stock\n\nAffichez les produits dont le prix dépasse 2 euros **et** dont le stock est positif, avec `subset()`. Combien de produits sont concernés ?\n\n```solution-r\nproduits <- data.frame(\n  produit = c(\"Stylo\", \"Cahier\", \"Sac\", \"Agenda\", \"Règle\"),\n  prix    = c(1.5, 3.2, 24.9, 8, 0.9),\n  stock   = c(120, 80, 15, 0, 200)\n)\nresultat <- subset(produits, prix > 2 & stock > 0)\nresultat\nnrow(resultat)\n```\n\n```text\n  produit prix stock\n2  Cahier  3.2    80\n3     Sac 24.9    15\n[1] 2\n```\n\nL'agenda coûte plus de 2 euros mais son stock est nul : il est exclu.",
+     "duration_minutes": 40,
+     "position": 2
+    },
+    {
+     "id": "f9255d92-3ecf-5f8d-b44e-7ea4b6656c55",
+     "slug": "importer-exporter",
+     "title": "Importer et exporter des données",
+     "summary": "Répertoire de travail, projets RStudio, read.csv(), read.csv2() et write.csv().",
+     "content_md": "## D'où viennent les données ?\n\nDans la pratique, on charge rarement ses données à la main : elles se trouvent dans un fichier, le plus souvent au format **CSV** (*Comma-Separated Values*), un fichier texte où chaque ligne est un individu et où les valeurs sont séparées par un caractère. Cette leçon explique comment lire et écrire ces fichiers.\n\n## Où R cherche-t-il vos fichiers ?\n\nR travaille dans un **répertoire de travail** (*working directory*). Quand vous donnez un nom de fichier sans chemin complet, R le cherche dans ce répertoire.\n\n```r\ngetwd()\n```\n\nLa fonction `getwd()` affiche le répertoire courant. Sa valeur dépend de votre ordinateur, nous ne pouvons donc pas montrer de résultat.\n\nDeux bonnes pratiques :\n\n1. **Travaillez dans un projet RStudio** (menu *File > New Project*). Le répertoire de travail devient automatiquement le dossier du projet : vos scripts et vos fichiers de données sont rangés ensemble, et le projet s'ouvre toujours au bon endroit.\n2. **Utilisez des chemins relatifs** au projet, par exemple `\"donnees/ventes.csv\"`, plutôt que des chemins absolus comme `\"C:/Users/Amina/Documents/...\"`, qui ne fonctionnent que sur votre machine.\n\n> Dans les chemins, utilisez toujours des barres obliques normales `/`, même sous Windows. La barre oblique inverse `\\` a un rôle spécial dans les textes R et provoque des erreurs.\n\nÉvitez `setwd()` dans vos scripts : un chemin figé dans le script casse dès qu'il est copié sur un autre ordinateur.\n\n## Lire un fichier CSV\n\nLa fonction de base est `read.csv()`. Pour que les exemples de cette leçon fonctionnent sans fichier, nous utilisons l'argument `text =`, qui lit du texte comme s'il s'agissait d'un fichier :\n\n```r\ntexte <- \"produit,prix,stock\nStylo,1.5,120\nCahier,3.2,80\nSac,24.9,15\"\n\nproduits <- read.csv(text = texte)\nproduits\n```\n\n```text\n  produit prix stock\n1   Stylo  1.5   120\n2  Cahier  3.2    80\n3     Sac 24.9    15\n```\n\nAvec un vrai fichier, on écrirait `produits <- read.csv(\"donnees/produits.csv\")`. Par défaut, `read.csv()` suppose que :\n\n- la première ligne contient les **noms de colonnes** (`header = TRUE`) ;\n- le séparateur est la **virgule** ;\n- le séparateur décimal est le **point**.\n\n## Les fichiers « à la française »\n\nLes tableurs configurés en français (Excel, notamment) enregistrent souvent les CSV avec un **point-virgule** comme séparateur et une **virgule** comme séparateur décimal. La fonction `read.csv2()` est faite pour ce cas :\n\n```r\ntexte_fr <- \"produit;prix;stock\nStylo;1,5;120\nCahier;3,2;80\nSac;24,9;15\"\n\nproduits <- read.csv2(text = texte_fr)\nproduits\n```\n\n```text\n  produit prix stock\n1   Stylo  1.5   120\n2  Cahier  3.2    80\n3     Sac 24.9    15\n```\n\nPour tout autre format, la fonction générale `read.table()` accepte les arguments `sep` (séparateur) et `dec` (séparateur décimal), comme `read.csv(fichier, sep = \";\", dec = \",\")`.\n\n> Symptôme classique : après `read.csv()`, le tableau n'a **qu'une seule colonne**, dont le nom contient des points-virgules. C'est le signe que le fichier utilise `;` : relisez-le avec `read.csv2()`.\n\n## Valeurs manquantes à l'import\n\nUne case vide devient `NA` pour les colonnes numériques :\n\n```r\ntexte <- \"nom,age\nAmina,21\nLucas,\nSofia,22\"\n\ndonnees <- read.csv(text = texte)\ndonnees\n```\n\n```text\n    nom age\n1 Amina  21\n2 Lucas  NA\n3 Sofia  22\n```\n\nSi les manquants sont codés autrement dans le fichier (« inconnu », « -99 », « n/a »), la colonne est lue comme du **texte** et les calculs échouent. L'argument `na.strings` indique à R quels textes signifient « manquant » :\n\n```r\ntexte <- \"nom,age\nAmina,21\nLucas,inconnu\"\n\nclass(read.csv(text = texte)$age)\nclass(read.csv(text = texte, na.strings = \"inconnu\")$age)\n```\n\n```text\n[1] \"character\"\n[1] \"integer\"\n```\n\nAprès chaque import, vérifiez avec `str()` que les colonnes ont le type attendu : un nombre lu comme du texte est l'une des erreurs les plus fréquentes.\n\n## Écrire un fichier\n\n`write.csv()` enregistre un data frame :\n\n```r\nproduits <- data.frame(\n  produit = c(\"Stylo\", \"Cahier\", \"Sac\"),\n  prix    = c(1.5, 3.2, 24.9),\n  stock   = c(120, 80, 15)\n)\nwrite.csv(produits, \"produits_export.csv\", row.names = FALSE)\n```\n\nL'argument `row.names = FALSE` évite d'écrire les numéros de ligne dans une colonne supplémentaire : sans lui, une colonne inutile apparaît à la relecture. Sans nom de fichier, `write.csv()` écrit dans la console, ce qui permet de voir le résultat :\n\n```r\nproduits <- data.frame(\n  produit = c(\"Stylo\", \"Cahier\", \"Sac\"),\n  prix    = c(1.5, 3.2, 24.9),\n  stock   = c(120, 80, 15)\n)\nwrite.csv(produits, row.names = FALSE)\n```\n\n```text\n\"produit\",\"prix\",\"stock\"\n\"Stylo\",1.5,120\n\"Cahier\",3.2,80\n\"Sac\",24.9,15\n```\n\nPour produire un fichier lisible directement par un Excel français, utilisez `write.csv2()`. Pour conserver un objet R tel quel (types et facteurs compris), `saveRDS(produits, \"produits.rds\")` l'enregistre et `readRDS(\"produits.rds\")` le relit.\n\n## Accents et encodage\n\nSi les accents s'affichent mal après un import (par exemple « Ã© » au lieu de « é »), c'est un problème d'**encodage**. Essayez `read.csv(\"fichier.csv\", fileEncoding = \"UTF-8\")` ou, pour d'anciens fichiers Windows, `fileEncoding = \"latin1\"`. Enregistrez vos propres fichiers en UTF-8 chaque fois que possible.\n\n## D'autres formats et le tidyverse\n\n- **Excel** : le package `readxl` fournit `read_excel(\"fichier.xlsx\")` ;\n- **tidyverse** : le package `readr` propose `read_csv()` et `read_csv2()`, plus rapides, qui devinent les types de colonnes et renvoient un *tibble* (une variante moderne du data frame). Les noms diffèrent de ceux de R de base par un tiret bas : `read_csv` et non `read.csv`.\n\nDans cette formation, nous restons sur les fonctions de R de base pour l'import, afin que chaque exemple fonctionne sans installation.\n\n## À retenir\n\n- Travaillez dans un projet RStudio et utilisez des chemins relatifs avec `/`.\n- `read.csv()` : séparateur virgule ; `read.csv2()` : séparateur point-virgule et décimale virgule.\n- Un tableau d'une seule colonne après l'import signale un mauvais séparateur.\n- Vérifiez les types avec `str()` ; `na.strings` indique les codes de valeur manquante.\n- `write.csv(tableau, \"fichier.csv\", row.names = FALSE)` exporte ; `saveRDS()` / `readRDS()` conservent un objet R.\n\n## Exercices\n\n### Exercice 1 — Lire des notes\n\nLisez le texte ci-dessous (colonnes séparées par des points-virgules, décimale en virgule), puis affichez la moyenne de la colonne `note`.\n\n```r\ntexte <- \"eleve;note\nAmina;14,5\nLucas;9\nSofia;16\"\n```\n\n```solution-r\ntexte <- \"eleve;note\nAmina;14,5\nLucas;9\nSofia;16\"\nnotes <- read.csv2(text = texte)\nmean(notes$note)\n```\n\n```text\n[1] 13.16667\n```\n\nLa moyenne vaut (14.5 + 9 + 16) / 3, soit environ 13.16667.\n\n### Exercice 2 — Diagnostiquer un import\n\nAprès `donnees <- read.csv(\"clients.csv\")`, la commande `ncol(donnees)` renvoie 1 alors que le fichier devrait contenir 4 colonnes. Que s'est-il probablement passé et que faire ?\n\n```solution-text\nLe fichier est sans doute au format « français » : colonnes séparées par des points-virgules.\nread.csv() attend des virgules et lit donc chaque ligne comme une seule colonne.\nIl faut utiliser read.csv2(\"clients.csv\") ou read.csv(\"clients.csv\", sep = \";\").\nVérifier ensuite avec ncol() et str() que le tableau a 4 colonnes aux bons types.\n```\n\n### Exercice 3 — Exporter proprement\n\nÉcrivez l'instruction qui enregistre un data frame `resultats` dans le fichier `resultats.csv` sans numéros de ligne. Pourquoi cette précaution ?\n\n```solution-r\nresultats <- data.frame(produit = c(\"Stylo\", \"Sac\"), ventes = c(120, 15))\nwrite.csv(resultats, \"resultats.csv\", row.names = FALSE)\n```\n\nSans `row.names = FALSE`, R ajoute une première colonne contenant les numéros de ligne. À la relecture, cette colonne inutile apparaît comme une variable de plus, ce qui perturbe le tableau.",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "06553f05-2e04-5ee6-a1d3-36a1084e2eec",
+    "title": "Quiz — Les data frames",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "43c873c5-5d05-5569-bfdc-ef258808e381",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle fonction crée un tableau de données dans R ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4870aed6-f70b-5c08-8a88-cd721d3254ea",
+        "position": 1,
+        "label": "table()"
+       },
+       {
+        "id": "df8aed29-7ced-5e2d-be67-df109808c751",
+        "position": 2,
+        "label": "vector()"
+       },
+       {
+        "id": "32d527c2-dbf3-5ce9-ae43-9fe820240883",
+        "position": 3,
+        "label": "data.frame()"
+       },
+       {
+        "id": "d5abdbce-3cae-55a4-9b1a-4b714bce057e",
+        "position": 4,
+        "label": "matrix.data()"
+       }
+      ],
+      "correct": [
+       "32d527c2-dbf3-5ce9-ae43-9fe820240883"
+      ],
+      "explanation": "data.frame() assemble des colonnes de même longueur en un tableau. table() sert à compter des effectifs."
+     },
+     {
+      "id": "996cbceb-1a9c-5981-888f-de51e12f0580",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment extraire la colonne note d'un data frame nommé df ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1caa4a82-5c99-5810-8b18-56f7477910c1",
+        "position": 1,
+        "label": "df(note)"
+       },
+       {
+        "id": "7be595cd-5cc3-51bc-8d5f-3662998c5b4c",
+        "position": 2,
+        "label": "df.note"
+       },
+       {
+        "id": "bc7ab82f-ae6a-5e8b-ae8f-6040839afdb0",
+        "position": 3,
+        "label": "df$note"
+       },
+       {
+        "id": "ffffabd8-5768-51f4-b4c0-7d1eba60d8c1",
+        "position": 4,
+        "label": "note$df"
+       }
+      ],
+      "correct": [
+       "bc7ab82f-ae6a-5e8b-ae8f-6040839afdb0"
+      ],
+      "explanation": "Le symbole $ extrait une colonne par son nom, sous forme de vecteur."
+     },
+     {
+      "id": "4d6845e9-d325-5586-9ca1-27201a5b17a0",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que signifie df[2, ] ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f086959c-451e-5be2-a98a-96c641058232",
+        "position": 1,
+        "label": "La deuxième colonne de df"
+       },
+       {
+        "id": "8f1a3264-c301-5ce7-ae18-0734a615db25",
+        "position": 2,
+        "label": "La deuxième ligne de df, toutes colonnes"
+       },
+       {
+        "id": "0b71c540-8d3c-53c8-b2bb-31f02b086dfd",
+        "position": 3,
+        "label": "La valeur 2"
+       },
+       {
+        "id": "3ffcbd29-c3a6-58e5-9ddc-acf78573b7d3",
+        "position": 4,
+        "label": "Une erreur de syntaxe"
+       }
+      ],
+      "correct": [
+       "8f1a3264-c301-5ce7-ae18-0734a615db25"
+      ],
+      "explanation": "Dans df[lignes, colonnes], le premier indice désigne les lignes. Un indice vide signifie « tous »."
+     },
+     {
+      "id": "3ca7ed2d-2c03-5073-80b6-00ddbe45fb69",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Qu'affiche ce code ?",
+      "code": "df <- data.frame(x = c(5, 8, 12), y = c(\"a\", \"b\", \"c\"))\ndf$x[df$y == \"b\"]",
+      "points": 2,
+      "options": [
+       {
+        "id": "03c39a1e-f309-563d-a77d-fec3aa410da5",
+        "position": 1,
+        "label": "[1] 5"
+       },
+       {
+        "id": "9e0e73f2-a653-589d-8f1b-5243f5d47230",
+        "position": 2,
+        "label": "[1] 8"
+       },
+       {
+        "id": "cb6ed05c-12a4-5df5-ab2b-cdb665e87d8a",
+        "position": 3,
+        "label": "[1] 12"
+       },
+       {
+        "id": "14c1d188-d6e7-59b4-bd53-9c98af5a3d91",
+        "position": 4,
+        "label": "[1] \"b\""
+       }
+      ],
+      "correct": [
+       "9e0e73f2-a653-589d-8f1b-5243f5d47230"
+      ],
+      "explanation": "df$y == \"b\" vaut TRUE seulement à la deuxième position : on garde donc la deuxième valeur de x, soit 8."
+     },
+     {
+      "id": "a18cb49c-3b9e-5732-a89b-d50f2dc0bec6",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Quelles instructions permettent d'ajouter une colonne total à un data frame df ayant les colonnes a et b ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "09a59052-8d7f-567a-b2e8-5c2b53701093",
+        "position": 1,
+        "label": "df$total <- df$a + df$b"
+       },
+       {
+        "id": "6d54fb65-b65a-5067-88d6-62fd91aee339",
+        "position": 2,
+        "label": "df[[\"total\"]] <- df$a + df$b"
+       },
+       {
+        "id": "c61ddab0-9916-555a-a281-6596ae034713",
+        "position": 3,
+        "label": "df(total) <- df$a + df$b"
+       },
+       {
+        "id": "e1e69198-81ad-5696-a702-d5b9c28b4229",
+        "position": 4,
+        "label": "total$df <- df$a + df$b"
+       }
+      ],
+      "correct": [
+       "09a59052-8d7f-567a-b2e8-5c2b53701093",
+       "6d54fb65-b65a-5067-88d6-62fd91aee339"
+      ],
+      "explanation": "Les deux premières syntaxes créent une colonne par affectation. Les deux autres n'ont pas de sens en R."
+     },
+     {
+      "id": "9c1ecf8d-4f1f-5b70-b771-a1405e3c0d1f",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que renvoie order(c(30, 10, 20)) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7cdca208-944d-5ce6-9573-5f3bc5cfb22c",
+        "position": 1,
+        "label": "[1] 10 20 30"
+       },
+       {
+        "id": "c8f5faba-3000-5016-ab3b-ebafe734c70f",
+        "position": 2,
+        "label": "[1] 1 2 3"
+       },
+       {
+        "id": "7ddad871-e38b-56a5-a265-f13bf0c9d3ab",
+        "position": 3,
+        "label": "[1] 2 3 1"
+       },
+       {
+        "id": "eb2489c7-67fc-5302-84a6-9b16d8d8600f",
+        "position": 4,
+        "label": "[1] 3 1 2"
+       }
+      ],
+      "correct": [
+       "7ddad871-e38b-56a5-a265-f13bf0c9d3ab"
+      ],
+      "explanation": "order() renvoie les positions qui trient le vecteur : 10 est en position 2, 20 en position 3, 30 en position 1."
+     },
+     {
+      "id": "01f1781b-1980-5351-88f8-036ed769d817",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Un fichier CSV français utilise le point-virgule comme séparateur et la virgule comme décimale. Quelle fonction le lit directement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ef57156a-b8ac-58ad-af22-446b536c8161",
+        "position": 1,
+        "label": "read.csv()"
+       },
+       {
+        "id": "060f7708-00a0-5aa3-89e4-bb0bf30b8a43",
+        "position": 2,
+        "label": "read.csv2()"
+       },
+       {
+        "id": "d9ff4781-e051-595c-a5fb-bd063f793cec",
+        "position": 3,
+        "label": "write.csv2()"
+       },
+       {
+        "id": "3de5c691-0305-5db3-b7a5-9068ef3499de",
+        "position": 4,
+        "label": "load.csv()"
+       }
+      ],
+      "correct": [
+       "060f7708-00a0-5aa3-89e4-bb0bf30b8a43"
+      ],
+      "explanation": "read.csv2() est configurée pour le séparateur point-virgule et la décimale virgule."
+     },
+     {
+      "id": "e50cdc79-0444-5bb8-a401-59274eb4902e",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que fait head(df, 3) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d35775de-106a-5c6d-bdfa-03313df3e6b2",
+        "position": 1,
+        "label": "Affiche les 3 dernières lignes"
+       },
+       {
+        "id": "b3728d0e-1bb8-5e11-a01b-4e38dc1f8486",
+        "position": 2,
+        "label": "Affiche les 3 premières lignes"
+       },
+       {
+        "id": "4b999679-f6ef-55c0-b832-988f525be661",
+        "position": 3,
+        "label": "Supprime 3 lignes"
+       },
+       {
+        "id": "2735d585-ef7d-55c5-85a3-279c7a1e2e85",
+        "position": 4,
+        "label": "Affiche 3 colonnes au hasard"
+       }
+      ],
+      "correct": [
+       "b3728d0e-1bb8-5e11-a01b-4e38dc1f8486"
+      ],
+      "explanation": "head() affiche les premières lignes (6 par défaut) ; tail() affiche les dernières."
+     },
+     {
+      "id": "6578acdc-8f15-5c1d-bbd9-c023ae911acb",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "Par défaut, write.csv() ajoute une colonne contenant les numéros de ligne.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "835bb4cd-897f-583f-a040-47c8db627c11",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "5920f6eb-53be-58ec-bf2e-62fab6f04d00",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "835bb4cd-897f-583f-a040-47c8db627c11"
+      ],
+      "explanation": "Par défaut row.names = TRUE : il faut écrire row.names = FALSE pour éviter cette colonne supplémentaire."
+     },
+     {
+      "id": "25463bce-5540-554e-9410-499034bf1bd4",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Pourquoi vaut-il mieux utiliser un chemin relatif comme \"donnees/ventes.csv\" qu'un chemin absolu ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d7cb8312-5a28-5f90-a1a3-d46a1e05700f",
+        "position": 1,
+        "label": "Il est plus rapide à lire"
+       },
+       {
+        "id": "9d956388-0aff-5150-a65f-d283d383aa14",
+        "position": 2,
+        "label": "Il fonctionne sur d'autres ordinateurs, dans le dossier du projet"
+       },
+       {
+        "id": "6c6ebde1-bbd5-579b-a945-bc98932fd893",
+        "position": 3,
+        "label": "Il évite d'utiliser read.csv()"
+       },
+       {
+        "id": "5cf29dfd-f176-5875-885e-ecd32e729bd6",
+        "position": 4,
+        "label": "Il corrige automatiquement l'encodage"
+       }
+      ],
+      "correct": [
+       "9d956388-0aff-5150-a65f-d283d383aa14"
+      ],
+      "explanation": "Un chemin relatif dépend du dossier du projet et non d'un ordinateur particulier, donc le script reste portable."
+     }
+    ]
+   }
+  },
+  {
+   "id": "083b22ac-559f-520e-8b83-2d4ae1bf8c91",
+   "position": 4,
+   "title": "Manipuler les données avec dplyr",
+   "description": "Le pipe et les verbes de dplyr pour sélectionner, transformer, résumer et joindre des tableaux.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "c1359a56-6526-5574-bff7-456d1281ffc3",
+     "slug": "dplyr-select-filter-arrange",
+     "title": "Le pipe, select, filter et arrange",
+     "summary": "Enchaîner les opérations et extraire les lignes et colonnes utiles.",
+     "content_md": "## Le tidyverse et dplyr\n\n**dplyr** est un package du **tidyverse** dédié à la manipulation de tableaux. Il remplace les crochets par des **verbes** aux noms explicites : `select()` choisit des colonnes, `filter()` des lignes, `arrange()` trie, `mutate()` crée des colonnes, `summarise()` résume. Si vous ne l'avez pas encore, installez-le une fois (`install.packages(\"dplyr\")`), puis chargez-le à chaque session :\n\n```r\nlibrary(dplyr)\n```\n\nAu chargement, R affiche un message indiquant que certaines fonctions de dplyr (comme `filter()`) masquent des fonctions de R de base : c'est normal.\n\nLes exemples du module utilisent ce tableau de commandes d'une boutique (données fictives) :\n\n```r\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes\n```\n\n```text\n  id client    categorie montant ville\n1  1  Amina    Papeterie      45  Lyon\n2  2  Lucas Informatique     320 Paris\n3  3  Sofia    Papeterie      60  Lyon\n4  4  Karim     Mobilier     150  Nice\n5  5   Emma Informatique     210 Paris\n6  6   Hugo    Papeterie      30  Nice\n7  7  Amina    Papeterie      80  Lyon\n8  8  Sofia Informatique     400 Paris\n```\n\n## `select()` : choisir des colonnes\n\n```r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\nselect(commandes, client, montant)\n```\n\nLe premier argument est le tableau, les suivants sont les **noms de colonnes, sans guillemets**. Le résultat contient uniquement `client` et `montant`. On peut aussi exclure : `select(commandes, -id)` garde tout sauf `id`.\n\n## Le pipe : enchaîner les opérations\n\nLe **pipe** `|>` transmet le résultat de gauche comme **premier argument** de la fonction de droite. On lit « puis » :\n\n```r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |> select(client, montant) |> head(3)\n```\n\n```text\n  client montant\n1  Amina      45\n2  Lucas     320\n3  Sofia      60\n```\n\nCette instruction se lit : « prendre `commandes`, puis choisir les colonnes `client` et `montant`, puis garder les 3 premières lignes ». C'est équivalent à `head(select(commandes, client, montant), 3)`, mais bien plus lisible, car l'ordre d'écriture suit l'ordre des opérations.\n\n> Le pipe `|>` est intégré à R depuis la version 4.1. Dans beaucoup de codes, vous verrez aussi `%>%` (fourni par le package magrittr, chargé avec dplyr) : les deux s'utilisent de la même façon dans nos exemples. Dans RStudio, le raccourci Ctrl + Maj + M insère un pipe.\n\nPour la lisibilité, on écrit **un verbe par ligne**, le pipe en fin de ligne :\n\n```r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |>\n  select(client, montant) |>\n  head(3)\n```\n\n## `filter()` : garder des lignes\n\n```r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |> filter(montant >= 100)\n```\n\n```text\n  id client    categorie montant ville\n1  2  Lucas Informatique     320 Paris\n2  4  Karim     Mobilier     150  Nice\n3  5   Emma Informatique     210 Paris\n4  8  Sofia Informatique     400 Paris\n```\n\nLes noms de colonnes s'écrivent directement, sans `commandes$`. Remarquez que dplyr **renumérote** les lignes du résultat (1 à 4), contrairement aux crochets.\n\nPlusieurs conditions séparées par une virgule sont combinées avec **ET** :\n\n```r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |> filter(categorie == \"Informatique\", ville == \"Paris\")\n```\n\nLes trois commandes informatiques ont été passées à Paris : le résultat contient les lignes d'identifiant 2, 5 et 8. Pour un **OU**, on utilise `|`, et pour tester plusieurs valeurs possibles, `%in%` :\n\n```r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |> filter(ville %in% c(\"Lyon\", \"Nice\"))\n```\n\n```text\n  id client categorie montant ville\n1  1  Amina Papeterie      45  Lyon\n2  3  Sofia Papeterie      60  Lyon\n3  4  Karim  Mobilier     150  Nice\n4  6   Hugo Papeterie      30  Nice\n5  7  Amina Papeterie      80  Lyon\n```\n\nLa largeur de la colonne `categorie` s'adapte au texte le plus long **du résultat** (ici « Papeterie ») : R recalcule l'alignement à chaque affichage.\n\n## `arrange()` : trier\n\n```r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |> arrange(desc(montant)) |> select(client, montant) |> head(3)\n```\n\n```text\n  client montant\n1  Sofia     400\n2  Lucas     320\n3   Emma     210\n```\n\n`arrange(montant)` trie par ordre croissant ; `desc()` inverse l'ordre. On peut donner plusieurs colonnes : `arrange(ville, desc(montant))` trie par ville, puis par montant décroissant à l'intérieur de chaque ville.\n\n## Un pipeline complet\n\nOn enchaîne les verbes : les commandes de papeterie, de la plus grosse à la plus petite, avec seulement deux colonnes.\n\n```r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |>\n  filter(categorie == \"Papeterie\") |>\n  arrange(desc(montant)) |>\n  select(client, montant)\n```\n\n```text\n  client montant\n1  Amina      80\n2  Sofia      60\n3  Amina      45\n4   Hugo      30\n```\n\nFaites attention à l'**ordre** : si l'on appliquait `select(client, montant)` avant `filter(categorie == \"Papeterie\")`, la colonne `categorie` n'existerait plus et R renverrait une erreur.\n\n## Quelques verbes utiles\n\n| Verbe | Rôle | Exemple |\n|---|---|---|\n| `rename()` | renommer une colonne (nouveau nom = ancien) | `rename(commandes, prix = montant)` |\n| `distinct()` | supprimer les doublons | `commandes \\|> distinct(ville)` |\n| `slice_max()` | garder les lignes aux plus grandes valeurs | `slice_max(commandes, montant, n = 2)` |\n| `slice_head()` | garder les n premières lignes | `slice_head(commandes, n = 5)` |\n\n`distinct(ville)` renvoie les trois villes présentes : Lyon, Paris et Nice. `slice_max(commandes, montant, n = 2)` renvoie les deux commandes aux plus grands montants : celles de Sofia (400) et de Lucas (320).\n\n## À retenir\n\n- dplyr s'installe une fois (`install.packages(\"dplyr\")`) et se charge avec `library(dplyr)`.\n- `select()` choisit des colonnes, `filter()` des lignes, `arrange()` trie (`desc()` pour décroissant).\n- Le pipe `|>` envoie le résultat à gauche comme premier argument de la fonction suivante.\n- Les noms de colonnes s'écrivent sans guillemets ni `tableau$`.\n- Un verbe par ligne, et attention à l'ordre des étapes du pipeline.\n\n## Exercices\n\n### Exercice 1 — Grosses commandes\n\nAffichez les colonnes `client` et `montant` des commandes dont le montant est supérieur à 200 euros.\n\n```solution-r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |>\n  filter(montant > 200) |>\n  select(client, montant)\n```\n\n```text\n  client montant\n1  Lucas     320\n2   Emma     210\n3  Sofia     400\n```\n\n### Exercice 2 — Commandes de Lyon\n\nAffichez toutes les commandes passées à Lyon, triées de la plus petite à la plus grande.\n\n```solution-r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |>\n  filter(ville == \"Lyon\") |>\n  arrange(montant)\n```\n\n```text\n  id client categorie montant ville\n1  1  Amina Papeterie      45  Lyon\n2  3  Sofia Papeterie      60  Lyon\n3  7  Amina Papeterie      80  Lyon\n```\n\n### Exercice 3 — Trouver l'erreur\n\nCe code produit une erreur. Pourquoi ? `commandes |> select(client, montant) |> filter(ville == \"Paris\")`\n\n```solution-text\nAprès select(client, montant), le tableau ne contient plus que ces deux colonnes : la colonne ville n'existe plus,\ndonc filter(ville == \"Paris\") échoue (objet « ville » introuvable).\nIl faut filtrer d'abord, puis sélectionner :\ncommandes |> filter(ville == \"Paris\") |> select(client, montant)\n```",
+     "duration_minutes": 40,
+     "position": 1
+    },
+    {
+     "id": "f0fda774-440d-5009-a405-f95b2f1ee56d",
+     "slug": "dplyr-mutate-summarise",
+     "title": "mutate, group_by et summarise",
+     "summary": "Créer des colonnes, calculer des résumés par groupe, compter.",
+     "content_md": "## `mutate()` : créer ou modifier des colonnes\n\n`mutate()` ajoute des colonnes calculées à partir des colonnes existantes, sans modifier le tableau d'origine (le résultat est un nouveau tableau). On reprend le tableau `commandes` de la leçon précédente (à recréer si votre session est nouvelle) :\n\n```r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |>\n  mutate(montant_ttc = montant * 1.2) |>\n  select(client, montant, montant_ttc) |>\n  head(4)\n```\n\n```text\n  client montant montant_ttc\n1  Amina      45          54\n2  Lucas     320         384\n3  Sofia      60          72\n4  Karim     150         180\n```\n\nUn calcul sur une colonne s'applique à toutes les lignes (vectorisation). Pour conserver le résultat, affectez-le : `commandes <- commandes |> mutate(...)`. Si vous donnez à la nouvelle colonne le nom d'une colonne existante, celle-ci est remplacée.\n\n## `case_when()` : plusieurs cas\n\nPour répartir les lignes en catégories selon plusieurs conditions, `case_when()` remplace une série de `ifelse()` imbriqués. Chaque ligne écrit `condition ~ valeur` ; la **première** condition vraie l'emporte :\n\n```r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |>\n  mutate(taille = case_when(\n    montant >= 200 ~ \"grand\",\n    montant >= 100 ~ \"moyen\",\n    TRUE           ~ \"petit\"\n  )) |>\n  select(client, montant, taille)\n```\n\n```text\n  client montant taille\n1  Amina      45  petit\n2  Lucas     320  grand\n3  Sofia      60  petit\n4  Karim     150  moyen\n5   Emma     210  grand\n6   Hugo      30  petit\n7  Amina      80  petit\n8  Sofia     400  grand\n```\n\nLa dernière ligne `TRUE ~ \"petit\"` joue le rôle de cas par défaut : `TRUE` est toujours vrai, donc elle capte tout ce qui n'a pas été classé plus haut.\n\n## `summarise()` : résumer un tableau\n\n`summarise()` réduit le tableau à **une ligne** de résumés :\n\n```r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |>\n  summarise(total = sum(montant), moyenne = mean(montant), nb = n())\n```\n\n```text\n  total moyenne nb\n1  1295 161.875  8\n```\n\nLa fonction `n()` compte le nombre de lignes. Le chiffre d'affaires total est de 1295 euros pour 8 commandes, soit 161.875 euros en moyenne.\n\n## `group_by()` : résumer par groupe\n\nAssocié à `group_by()`, `summarise()` calcule un résumé **par groupe** : une ligne par modalité.\n\n```r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\npar_categorie <- commandes |>\n  group_by(categorie) |>\n  summarise(total = sum(montant), moyenne = mean(montant), nb = n())\npar_categorie\n```\n\nLe résultat contient une ligne par catégorie, triée par ordre alphabétique :\n\n| categorie | total | moyenne | nb |\n|---|---|---|---|\n| Informatique | 930 | 310 | 3 |\n| Mobilier | 150 | 150 | 1 |\n| Papeterie | 215 | 53.75 | 4 |\n\nR affiche ce résultat sous forme de **tibble** : un data frame modernisé, qui précise sa taille et le type de chaque colonne (`<chr>` pour le texte, `<dbl>` pour les nombres décimaux, `<int>` pour les entiers). Il s'utilise comme un data frame ordinaire. La présentation exacte dépend de la version des packages : c'est pourquoi nous décrivons ici le contenu sous forme de tableau.\n\nOn peut grouper par plusieurs variables : `group_by(ville, categorie)` produit une ligne par couple ville-catégorie présent dans les données.\n\n> Un tableau groupé reste groupé après `summarise()` dans certains cas. Si des calculs ultérieurs vous surprennent, ajoutez `ungroup()` à la fin du pipeline, ou `.groups = \"drop\"` dans `summarise()`.\n\n## Compter : `count()` et `n_distinct()`\n\nCompter les lignes par modalité est si courant que dplyr propose `count()` :\n\n```r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |> count(categorie, sort = TRUE)\n```\n\n```text\n     categorie n\n1    Papeterie 4\n2 Informatique 3\n3     Mobilier 1\n```\n\n`sort = TRUE` trie du plus fréquent au moins fréquent. `n_distinct()` compte les valeurs différentes : `n_distinct(commandes$client)` vaut 6 (Amina et Sofia ont chacune passé deux commandes).\n\n## Un exemple complet : les meilleurs clients\n\nQuels clients ont dépensé le plus ? On regroupe par client, on additionne, puis on trie :\n\n```r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\nmeilleurs <- commandes |>\n  group_by(client) |>\n  summarise(depense = sum(montant), commandes = n()) |>\n  arrange(desc(depense))\nmeilleurs\n```\n\n| client | depense | commandes |\n|---|---|---|\n| Sofia | 460 | 2 |\n| Lucas | 320 | 1 |\n| Emma | 210 | 1 |\n| Karim | 150 | 1 |\n| Amina | 125 | 2 |\n| Hugo | 30 | 1 |\n\nSofia arrive en tête avec 460 euros (60 + 400) en deux commandes. Notez l'intérêt de `summarise()` : le nom donné à chaque résumé (`depense`, `commandes`) devient le nom de la colonne.\n\n## Les valeurs manquantes dans les résumés\n\nComme pour les vecteurs, une colonne contenant des `NA` donne un résultat `NA`. On ajoute `na.rm = TRUE` dans la fonction de résumé : `summarise(moyenne = mean(montant, na.rm = TRUE))`. Pour ne garder que les lignes complètes, `filter(!is.na(montant))`.\n\n## À retenir\n\n- `mutate()` ajoute ou modifie des colonnes ; `case_when()` gère plusieurs cas (le premier vrai l'emporte).\n- `summarise()` réduit le tableau à une ligne de résumés ; `n()` compte les lignes.\n- `group_by()` + `summarise()` calcule un résumé par groupe ; `ungroup()` supprime le groupement.\n- `count(colonne)` compte les occurrences ; `sort = TRUE` trie du plus fréquent au moins fréquent.\n- Les `NA` contaminent les résumés : utilisez `na.rm = TRUE` ou filtrez avec `!is.na()`.\n\n## Exercices\n\n### Exercice 1 — Remise de 10 %\n\nCréez une colonne `montant_remise` égale à 90 % du montant, puis affichez les colonnes `id`, `montant` et `montant_remise` pour les 3 premières commandes.\n\n```solution-r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |>\n  mutate(montant_remise = montant * 0.9) |>\n  select(id, montant, montant_remise) |>\n  head(3)\n```\n\n```text\n  id montant montant_remise\n1  1      45           40.5\n2  2     320          288.0\n3  3      60           54.0\n```\n\n### Exercice 2 — Total par ville\n\nCalculez le chiffre d'affaires total et le nombre de commandes par ville, triés du plus grand total au plus petit. Quelle ville arrive en tête ?\n\n```solution-r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |>\n  group_by(ville) |>\n  summarise(total = sum(montant), nb = n()) |>\n  arrange(desc(total))\n```\n\n```solution-text\nLe résultat contient trois lignes :\nParis : 930 euros (3 commandes) ; Lyon : 185 euros (3 commandes) ; Nice : 180 euros (2 commandes).\nParis arrive largement en tête, avec les trois commandes informatiques.\n```\n\n### Exercice 3 — Part de chaque catégorie\n\nAvec `summarise()`, calculez le total des commandes de papeterie en filtrant d'abord, puis la proportion qu'il représente dans le total général (1295).\n\n```solution-r\nlibrary(dplyr)\n\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ntotal_papeterie <- commandes |>\n  filter(categorie == \"Papeterie\") |>\n  summarise(total = sum(montant))\ntotal_papeterie$total\nround(total_papeterie$total / sum(commandes$montant) * 100, 1)\n```\n\n```text\n[1] 215\n[1] 16.6\n```\n\n215 / 1295 vaut environ 0.166 : la papeterie représente environ 16.6 % du chiffre d'affaires.",
+     "duration_minutes": 40,
+     "position": 2
+    },
+    {
+     "id": "74b41f8e-90b0-5888-8844-abced53e216f",
+     "slug": "dplyr-jointures-pivots",
+     "title": "Joindre et remodeler des tableaux",
+     "summary": "left_join, inner_join, anti_join, pivot_longer et pivot_wider.",
+     "content_md": "## Pourquoi joindre des tableaux ?\n\nLes données sont souvent réparties dans **plusieurs tableaux** : les commandes d'un côté, la description des clients de l'autre. On les relie grâce à une colonne commune, la **clé de jointure** (ici `client`). Reprenons le tableau `commandes` (8 lignes) et ajoutons un tableau `clients` :\n\n```r\nclients <- data.frame(\n  client  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Nadia\"),\n  segment = c(\"Pro\", \"Particulier\", \"Pro\", \"Particulier\", \"Pro\", \"Particulier\")\n)\n```\n\nObservez deux détails : **Hugo** a passé une commande mais ne figure pas dans `clients`, et **Nadia** est dans `clients` sans avoir commandé.\n\n## `left_join()` : garder tout le tableau de gauche\n\n```r\nlibrary(dplyr)\n\nclients <- data.frame(\n  client  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Nadia\"),\n  segment = c(\"Pro\", \"Particulier\", \"Pro\", \"Particulier\", \"Pro\", \"Particulier\")\n)\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |>\n  left_join(clients, by = \"client\") |>\n  select(id, client, montant, segment)\n```\n\n```text\n  id client montant     segment\n1  1  Amina      45         Pro\n2  2  Lucas     320 Particulier\n3  3  Sofia      60         Pro\n4  4  Karim     150 Particulier\n5  5   Emma     210         Pro\n6  6   Hugo      30        <NA>\n7  7  Amina      80         Pro\n8  8  Sofia     400         Pro\n```\n\n`left_join()` conserve **toutes les lignes du tableau de gauche** (`commandes`) et ajoute les colonnes de droite. Hugo n'a pas de correspondance : son segment vaut `NA` (affiché `<NA>` pour les colonnes de texte). Nadia, absente des commandes, n'apparaît pas.\n\n## Les autres jointures\n\n| Fonction | Résultat |\n|---|---|\n| `left_join(x, y)` | toutes les lignes de `x`, avec les colonnes de `y` quand il y a correspondance |\n| `inner_join(x, y)` | seulement les lignes présentes **dans les deux** tableaux |\n| `full_join(x, y)` | toutes les lignes des deux tableaux |\n| `anti_join(x, y)` | les lignes de `x` **sans** correspondance dans `y` |\n\n```r\nlibrary(dplyr)\n\nclients <- data.frame(\n  client  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Nadia\"),\n  segment = c(\"Pro\", \"Particulier\", \"Pro\", \"Particulier\", \"Pro\", \"Particulier\")\n)\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\nnrow(inner_join(commandes, clients, by = \"client\"))\nnrow(left_join(commandes, clients, by = \"client\"))\n```\n\n```text\n[1] 7\n[1] 8\n```\n\n`inner_join()` perd la commande de Hugo (7 lignes) tandis que `left_join()` la conserve (8 lignes). Choisir la mauvaise jointure fait **perdre des lignes sans erreur ni message** : comparez toujours `nrow()` avant et après.\n\n`anti_join()` est idéal pour repérer les anomalies :\n\n```r\nlibrary(dplyr)\n\nclients <- data.frame(\n  client  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Nadia\"),\n  segment = c(\"Pro\", \"Particulier\", \"Pro\", \"Particulier\", \"Pro\", \"Particulier\")\n)\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\nanti_join(commandes, clients, by = \"client\")\nanti_join(clients, commandes, by = \"client\")\n```\n\n```text\n  id client categorie montant ville\n1  6   Hugo Papeterie      30  Nice\n  client     segment\n1  Nadia Particulier\n```\n\nLe premier appel retrouve la commande d'un client inconnu ; le second, un client qui n'a jamais commandé.\n\nSi la clé porte des noms différents dans les deux tableaux, on les associe : `left_join(commandes, clients, by = c(\"client\" = \"nom_client\"))`.\n\n> Une clé doit être **unique** dans le tableau de droite. Si `clients` contenait deux lignes pour « Amina », chaque commande d'Amina serait dupliquée dans le résultat. Vérifiez avec `count(clients, client)` : aucune valeur de `n` ne doit dépasser 1.\n\n## Résumer après une jointure\n\nOn peut enchaîner jointure et résumé : le chiffre d'affaires par segment.\n\n```r\nlibrary(dplyr)\n\nclients <- data.frame(\n  client  = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Nadia\"),\n  segment = c(\"Pro\", \"Particulier\", \"Pro\", \"Particulier\", \"Pro\", \"Particulier\")\n)\ncommandes <- data.frame(\n  id        = 1:8,\n  client    = c(\"Amina\", \"Lucas\", \"Sofia\", \"Karim\", \"Emma\", \"Hugo\", \"Amina\", \"Sofia\"),\n  categorie = c(\"Papeterie\", \"Informatique\", \"Papeterie\", \"Mobilier\",\n                \"Informatique\", \"Papeterie\", \"Papeterie\", \"Informatique\"),\n  montant   = c(45, 320, 60, 150, 210, 30, 80, 400),\n  ville     = c(\"Lyon\", \"Paris\", \"Lyon\", \"Nice\", \"Paris\", \"Nice\", \"Lyon\", \"Paris\")\n)\ncommandes |>\n  left_join(clients, by = \"client\") |>\n  group_by(segment) |>\n  summarise(total = sum(montant))\n```\n\n| segment | total |\n|---|---|\n| Particulier | 470 |\n| Pro | 795 |\n| NA | 30 |\n\nLes clients « Pro » représentent 795 euros, les « Particulier » 470 euros, et 30 euros (la commande de Hugo) ne sont rattachés à aucun segment. Le total 795 + 470 + 30 = 1295 retombe bien sur le chiffre d'affaires global.\n\n## Formats large et long\n\nUn même jeu de données peut s'écrire de deux façons :\n\n- **format large** : une colonne par mesure (pratique à lire pour un humain) ;\n- **format long** : une colonne « variable » et une colonne « valeur » (le format attendu par ggplot2 et par de nombreuses fonctions).\n\nLe package **tidyverse** `tidyr` convertit d'un format à l'autre. Voici des notes en format large :\n\n```r\nlibrary(tidyr)\n\nnotes_large <- data.frame(\n  etudiant = c(\"Amina\", \"Lucas\"),\n  maths    = c(14, 9),\n  info     = c(16, 12),\n  stats    = c(15, 11)\n)\n\nnotes_long <- pivot_longer(notes_large,\n                           cols = c(maths, info, stats),\n                           names_to = \"matiere\",\n                           values_to = \"note\")\nas.data.frame(notes_long)\n\nnotes_retour <- pivot_wider(notes_long,\n                            names_from = matiere,\n                            values_from = note)\nas.data.frame(notes_retour)\n```\n\n```text\n  etudiant matiere note\n1    Amina   maths   14\n2    Amina    info   16\n3    Amina   stats   15\n4    Lucas   maths    9\n5    Lucas    info   12\n6    Lucas   stats   11\n  etudiant maths info stats\n1    Amina    14   16    15\n2    Lucas     9   12    11\n```\n\n`pivot_longer()` empile les trois colonnes de matières : le résultat compte 6 lignes (2 étudiants × 3 matières) et trois colonnes, `etudiant`, `matiere` et `note`. L'opération inverse, `pivot_wider()`, reconstruit un tableau de 2 lignes avec une colonne par matière, comme au départ.\n\nLes fonctions de tidyr renvoient un **tibble** ; `as.data.frame()` le convertit ici en data frame classique, pour un affichage identique à celui du reste de la formation.\n\n## À retenir\n\n- Une jointure relie deux tableaux grâce à une clé : `by = \"client\"`.\n- `left_join()` garde toutes les lignes de gauche ; `inner_join()` seulement les correspondances ; `anti_join()` les lignes sans correspondance.\n- Comparez `nrow()` avant et après : une mauvaise jointure perd ou duplique des lignes sans message.\n- La clé du tableau de droite doit être unique.\n- `pivot_longer()` passe au format long, `pivot_wider()` au format large.\n\n## Exercices\n\n### Exercice 1 — Enrichir un tableau\n\nOn dispose de `prix <- data.frame(produit = c(\"Stylo\", \"Cahier\"), prix_unitaire = c(1.5, 3.2))` et de `ventes <- data.frame(produit = c(\"Stylo\", \"Cahier\", \"Stylo\", \"Sac\"), quantite = c(10, 5, 20, 2))`. Ajoutez le prix unitaire aux ventes avec `left_join()`. Que devient la vente du Sac ?\n\n```solution-r\nlibrary(dplyr)\n\nprix <- data.frame(produit = c(\"Stylo\", \"Cahier\"), prix_unitaire = c(1.5, 3.2))\nventes <- data.frame(produit = c(\"Stylo\", \"Cahier\", \"Stylo\", \"Sac\"), quantite = c(10, 5, 20, 2))\nleft_join(ventes, prix, by = \"produit\")\n```\n\n```text\n  produit quantite prix_unitaire\n1   Stylo       10           1.5\n2  Cahier        5           3.2\n3   Stylo       20           1.5\n4     Sac        2            NA\n```\n\nLe Sac n'a pas de prix dans le tableau `prix` : la vente est conservée (c'est le rôle de `left_join()`) mais son prix unitaire vaut `NA`.\n\n### Exercice 2 — Choisir la bonne jointure\n\nAvec les mêmes tableaux, quelle jointure donne uniquement les ventes dont le produit a un prix connu ? Combien de lignes obtient-on ? Quelle jointure isole la vente sans prix ?\n\n```solution-r\nlibrary(dplyr)\n\nventes <- data.frame(produit = c(\"Stylo\", \"Cahier\", \"Stylo\", \"Sac\"), quantite = c(10, 5, 20, 2))\nprix <- data.frame(produit = c(\"Stylo\", \"Cahier\"), prix_unitaire = c(1.5, 3.2))\nnrow(inner_join(ventes, prix, by = \"produit\"))\nanti_join(ventes, prix, by = \"produit\")\n```\n\n```text\n[1] 3\n  produit quantite\n1     Sac        2\n```\n\n`inner_join()` conserve les 3 ventes qui ont un prix ; `anti_join()` retrouve la vente du Sac, sans correspondance.\n\n### Exercice 3 — Format long ou large ?\n\nUn tableau possède les colonnes `ville`, `ventes_2023` et `ventes_2024`. Dans quel format est-il ? Quelle fonction le convertit en un tableau à trois colonnes `ville`, `annee` et `ventes` ?\n\n```solution-text\nIl est au format large : une colonne par année.\npivot_longer(tableau, cols = c(ventes_2023, ventes_2024), names_to = \"annee\", values_to = \"ventes\")\nproduit le format long, avec une ligne par couple ville-année.\n```",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "5578ba9d-4178-5b58-9e3e-3f7ce6988c2b",
+    "title": "Quiz — Manipuler les données avec dplyr",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "0dff0d3c-6cf2-50c6-ab4e-398caaee4250",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel verbe dplyr garde seulement certaines lignes selon une condition ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "82a603fa-029b-56df-add5-aea1ca1997e3",
+        "position": 1,
+        "label": "select()"
+       },
+       {
+        "id": "737d039c-3d0c-5920-b1fd-3f33e3a918ae",
+        "position": 2,
+        "label": "filter()"
+       },
+       {
+        "id": "24d50321-e904-5a2d-975b-40761f622998",
+        "position": 3,
+        "label": "mutate()"
+       },
+       {
+        "id": "c33f86e0-9580-5bca-92fa-9c403a70e546",
+        "position": 4,
+        "label": "arrange()"
+       }
+      ],
+      "correct": [
+       "737d039c-3d0c-5920-b1fd-3f33e3a918ae"
+      ],
+      "explanation": "filter() garde les lignes qui vérifient la condition ; select() choisit des colonnes."
+     },
+     {
+      "id": "cd25513f-93c7-5846-863f-314baf5125cd",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que fait le pipe |> ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2e41146c-9227-580e-92ef-036d336e9b70",
+        "position": 1,
+        "label": "Il compare deux valeurs"
+       },
+       {
+        "id": "3919a5b4-3f61-5ad4-b5ac-5560c44ecff1",
+        "position": 2,
+        "label": "Il transmet le résultat de gauche comme premier argument de la fonction de droite"
+       },
+       {
+        "id": "bd5ba29f-d187-5bf7-8ae6-7c91363dea82",
+        "position": 3,
+        "label": "Il crée une colonne"
+       },
+       {
+        "id": "955a9d04-656e-52c8-9f06-21dafc27d759",
+        "position": 4,
+        "label": "Il supprime les doublons"
+       }
+      ],
+      "correct": [
+       "3919a5b4-3f61-5ad4-b5ac-5560c44ecff1"
+      ],
+      "explanation": "Le pipe enchaîne les opérations : x |> f(y) équivaut à f(x, y)."
+     },
+     {
+      "id": "19b84db4-3b56-58b0-a0de-9b9260dd8bf3",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que renvoie ce code, si commandes contient 8 lignes dont 4 ont un montant supérieur à 100 ?",
+      "code": "commandes |> filter(montant > 100) |> nrow()",
+      "points": 2,
+      "options": [
+       {
+        "id": "b1b6e517-cd96-5fab-9642-b367dcf24e91",
+        "position": 1,
+        "label": "8"
+       },
+       {
+        "id": "1081995c-b14c-5061-a6df-f48e6b9e307b",
+        "position": 2,
+        "label": "100"
+       },
+       {
+        "id": "c674d21b-9cb9-51d4-b72d-df53b099144f",
+        "position": 3,
+        "label": "4"
+       },
+       {
+        "id": "46f12748-4c4b-5e30-89df-b93f70f3f99b",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "c674d21b-9cb9-51d4-b72d-df53b099144f"
+      ],
+      "explanation": "filter() garde les 4 lignes dont le montant dépasse 100 et nrow() compte les lignes restantes."
+     },
+     {
+      "id": "1e365c1d-9546-5e7d-9a10-02c757a49c65",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Comment trier un tableau du montant le plus grand au plus petit ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "806ef2c0-d513-5699-a448-30ff3fb0bf6d",
+        "position": 1,
+        "label": "arrange(montant)"
+       },
+       {
+        "id": "0158bb5f-331e-5797-b829-2fe90d249339",
+        "position": 2,
+        "label": "arrange(desc(montant))"
+       },
+       {
+        "id": "20d079ea-9066-5f70-bbd7-eee193ceac74",
+        "position": 3,
+        "label": "filter(desc(montant))"
+       },
+       {
+        "id": "61084eeb-197e-5021-8082-c5e12b979a2d",
+        "position": 4,
+        "label": "sort(montant)"
+       }
+      ],
+      "correct": [
+       "0158bb5f-331e-5797-b829-2fe90d249339"
+      ],
+      "explanation": "arrange() trie, croissant par défaut ; desc() inverse l'ordre."
+     },
+     {
+      "id": "ce428ff4-f197-5853-9829-fa2dee56f3e5",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Quels verbes peuvent réduire le nombre de lignes d'un tableau ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f0010cb8-d26e-5e94-80eb-8e3410d56d6d",
+        "position": 1,
+        "label": "filter()"
+       },
+       {
+        "id": "1aa0a6e6-8839-53b2-a437-e10c5e51efda",
+        "position": 2,
+        "label": "summarise()"
+       },
+       {
+        "id": "7d7dae76-bd5f-5d9c-869b-1eeaa8408bef",
+        "position": 3,
+        "label": "select()"
+       },
+       {
+        "id": "8147cc29-c10b-5937-9632-0b5d601db214",
+        "position": 4,
+        "label": "mutate()"
+       }
+      ],
+      "correct": [
+       "f0010cb8-d26e-5e94-80eb-8e3410d56d6d",
+       "1aa0a6e6-8839-53b2-a437-e10c5e51efda"
+      ],
+      "explanation": "filter() supprime des lignes et summarise() résume le tableau en moins de lignes. select() et mutate() ne changent que les colonnes."
+     },
+     {
+      "id": "b554e0dd-b62d-58f8-a2ca-93cc5d621e71",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que produit group_by(categorie) |> summarise(total = sum(montant)) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b64f675d-4ccf-574a-853b-2a1da7f0e04e",
+        "position": 1,
+        "label": "Une seule ligne avec le total général"
+       },
+       {
+        "id": "f32c07be-a53f-5a8f-94f8-4575d14ae732",
+        "position": 2,
+        "label": "Une ligne par catégorie avec le total des montants"
+       },
+       {
+        "id": "1addcaae-69f2-522f-9a63-be34be348851",
+        "position": 3,
+        "label": "Le même tableau trié"
+       },
+       {
+        "id": "edb091e1-3870-56bf-8753-2d6dd5c4a62f",
+        "position": 4,
+        "label": "Une erreur : il manque filter()"
+       }
+      ],
+      "correct": [
+       "f32c07be-a53f-5a8f-94f8-4575d14ae732"
+      ],
+      "explanation": "group_by() découpe les données par modalité ; summarise() calcule alors le résumé pour chaque groupe."
+     },
+     {
+      "id": "e310ffde-bc8c-5df0-b437-f28983bce80a",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que se passe-t-il pour une ligne du tableau de gauche sans correspondance dans left_join(x, y) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3bf6f4e0-19c4-5b51-a806-9b3dba88f450",
+        "position": 1,
+        "label": "Elle est supprimée"
+       },
+       {
+        "id": "7dea18c5-44de-5ae2-9d14-bfd2525ebe15",
+        "position": 2,
+        "label": "Elle est conservée, avec NA dans les colonnes issues de y"
+       },
+       {
+        "id": "f2238725-763c-5ed2-8186-5a687ea2e716",
+        "position": 3,
+        "label": "Une erreur est levée"
+       },
+       {
+        "id": "5240d11e-585a-5ade-99e6-51277df4a9aa",
+        "position": 4,
+        "label": "Elle est dupliquée"
+       }
+      ],
+      "correct": [
+       "7dea18c5-44de-5ae2-9d14-bfd2525ebe15"
+      ],
+      "explanation": "left_join() conserve toutes les lignes de x ; les colonnes de y valent NA quand il n'y a pas de correspondance."
+     },
+     {
+      "id": "31b8e08c-2342-57fd-a3ee-c2d7afb41c3e",
+      "position": 8,
+      "kind": "true_false",
+      "prompt": "anti_join(x, y, by = \"cle\") renvoie les lignes de x qui n'ont pas de correspondance dans y.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5efab5c4-045e-5ef7-a72d-1e4f45722a9a",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "eac0576d-4196-56cf-9a9e-98651a3952c4",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "5efab5c4-045e-5ef7-a72d-1e4f45722a9a"
+      ],
+      "explanation": "C'est précisément le rôle de anti_join() : repérer les lignes de x absentes de y."
+     },
+     {
+      "id": "fd113f7a-cd79-51f3-9108-3eacabf60cf5",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Dans quel cas utilise-t-on pivot_longer() ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "30356fbf-ccd4-56f6-9625-92e6798eac5e",
+        "position": 1,
+        "label": "Pour trier un tableau"
+       },
+       {
+        "id": "88d2bc8a-7711-50cd-a4f0-152bff9d5008",
+        "position": 2,
+        "label": "Pour passer d'une colonne par mesure à des colonnes « variable » et « valeur »"
+       },
+       {
+        "id": "036c0ba9-c6e3-572b-8866-784163003c0f",
+        "position": 3,
+        "label": "Pour joindre deux tableaux"
+       },
+       {
+        "id": "80fb1b4c-f494-57f0-839d-8b560410dd30",
+        "position": 4,
+        "label": "Pour supprimer les NA"
+       }
+      ],
+      "correct": [
+       "88d2bc8a-7711-50cd-a4f0-152bff9d5008"
+      ],
+      "explanation": "pivot_longer() convertit un tableau large en format long, avec une ligne par observation."
+     },
+     {
+      "id": "e998cf65-234a-58cc-a86f-b99f21429eae",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Quelle instruction compte le nombre de commandes par catégorie, de la plus fréquente à la moins fréquente ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0293ef74-abc4-58f6-85be-d450d57d41d0",
+        "position": 1,
+        "label": "count(commandes, categorie, sort = TRUE)"
+       },
+       {
+        "id": "524375ea-3fb4-58ff-8448-73066990016b",
+        "position": 2,
+        "label": "summarise(commandes, categorie)"
+       },
+       {
+        "id": "fc46ad0e-5f25-5bc3-87ae-3dd9848e5587",
+        "position": 3,
+        "label": "n(commandes$categorie)"
+       },
+       {
+        "id": "e166eb6b-96d7-5d3e-b948-ab844de4498b",
+        "position": 4,
+        "label": "table(categorie, desc)"
+       }
+      ],
+      "correct": [
+       "0293ef74-abc4-58f6-85be-d450d57d41d0"
+      ],
+      "explanation": "count() compte les lignes par modalité ; sort = TRUE trie par effectif décroissant."
+     }
+    ]
+   }
+  },
+  {
+   "id": "6c3d98dd-f006-5f24-b439-683366151821",
+   "position": 5,
+   "title": "Graphiques et statistiques",
+   "description": "Visualiser avec ggplot2, décrire des données avec des statistiques, puis mini-projet d'analyse.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "a98138e6-5e08-54cc-bab8-19b1c1d3b72a",
+     "slug": "ggplot2-graphiques",
+     "title": "Créer des graphiques avec ggplot2",
+     "summary": "La grammaire des graphiques : nuages de points, barres, histogrammes, boîtes.",
+     "content_md": "## Voir ses données\n\nUn bon graphique révèle en un coup d'œil ce qu'un tableau de chiffres cache : une tendance, des groupes, une valeur aberrante. R propose deux systèmes graphiques : les fonctions de **base** (`plot()`, `hist()`, `boxplot()`) et le package **ggplot2**, devenu la référence. Nous les présentons dans cet ordre.\n\nLes graphiques s'affichent dans le panneau **Plots** de RStudio. Les images produites ne peuvent pas être reproduites dans cette leçon : nous décrivons ce que vous devez voir.\n\n## Les graphiques de base en une ligne\n\n```r\nhist(mtcars$mpg)\nboxplot(mpg ~ cyl, data = mtcars)\nplot(mtcars$wt, mtcars$mpg)\n```\n\n`mtcars` est un jeu de données intégré à R sur des voitures : `mpg` est la consommation (en miles par gallon, donc plus la valeur est élevée, moins la voiture consomme), `wt` le poids et `cyl` le nombre de cylindres.\n\n- `hist()` trace un histogramme de la consommation ;\n- `boxplot(mpg ~ cyl, ...)` compare la consommation selon le nombre de cylindres (la formule se lit « mpg en fonction de cyl ») ;\n- `plot(x, y)` trace un nuage de points du poids en abscisse et de la consommation en ordonnée.\n\nCes fonctions sont rapides, parfaites pour explorer. Pour des graphiques soignés et personnalisables, on préfère ggplot2.\n\n## ggplot2 : la grammaire des graphiques\n\n**ggplot2** construit un graphique par **couches** successives, assemblées avec le signe `+`. Trois ingrédients sont indispensables :\n\n1. les **données** (un data frame) ;\n2. une **esthétique** `aes()` (*aesthetics*) : quelles colonnes correspondent à quelles propriétés visuelles (axe x, axe y, couleur…) ;\n3. une **géométrie** `geom_...()` : la forme dessinée (points, barres, lignes…).\n\n```r\nlibrary(ggplot2)\n\nggplot(data = mtcars, aes(x = wt, y = mpg)) +\n  geom_point()\n```\n\nVous obtenez un nuage de points : le poids sur l'axe horizontal, la consommation sur l'axe vertical, un point par voiture. Plus les voitures sont lourdes, plus leur point est bas : elles parcourent moins de miles par gallon.\n\n> Le `+` doit terminer la ligne, jamais en commencer une nouvelle : R considère qu'une ligne qui se termine sans `+` est une instruction complète. Écrire `+ geom_point()` en début de ligne provoque une erreur.\n\n## Ajouter des couleurs et des titres\n\nLes colonnes reliées à une propriété visuelle se placent **dans** `aes()` ; une valeur fixe se place **en dehors** :\n\n```r\nlibrary(ggplot2)\n\nggplot(iris, aes(x = Sepal.Length, y = Petal.Length, color = Species)) +\n  geom_point(size = 2) +\n  labs(\n    title = \"Longueur des pétales selon celle des sépales\",\n    x = \"Longueur du sépale (cm)\",\n    y = \"Longueur du pétale (cm)\",\n    color = \"Espèce\"\n  ) +\n  theme_minimal()\n```\n\nLe jeu de données `iris` rassemble 150 fleurs de trois espèces. Ici, la couleur de chaque point dépend de la colonne `Species` (elle est donc dans `aes()`), tandis que `size = 2` fixe la taille de tous les points (hors `aes()`). Le graphique montre trois groupes de points aux couleurs différentes, et une légende apparaît automatiquement.\n\n- `labs()` définit le titre, les noms des axes et de la légende ;\n- `theme_minimal()` applique un thème épuré ; `theme_bw()` et `theme_classic()` sont d'autres choix.\n\n## Les principales géométries\n\n| Besoin | Géométrie | Variables |\n|---|---|---|\n| Relation entre deux variables numériques | `geom_point()` | x et y numériques |\n| Distribution d'une variable numérique | `geom_histogram()` | x numérique |\n| Comparer des distributions par groupe | `geom_boxplot()` | x catégorie, y numérique |\n| Hauteur de barre = valeur donnée | `geom_col()` | x catégorie, y numérique |\n| Hauteur de barre = nombre de lignes | `geom_bar()` | x catégorie |\n| Évolution dans le temps | `geom_line()` | x ordonné, y numérique |\n\n```r\nlibrary(ggplot2)\n\n# Histogramme : on choisit le nombre de classes\nggplot(mtcars, aes(x = mpg)) +\n  geom_histogram(bins = 8, fill = \"steelblue\", color = \"white\")\n\n# Boîtes à moustaches : x doit être une catégorie, d'où factor()\nggplot(mtcars, aes(x = factor(cyl), y = mpg)) +\n  geom_boxplot() +\n  labs(x = \"Cylindres\", y = \"Consommation (mpg)\")\n```\n\nL'histogramme regroupe les voitures en 8 classes de consommation et montre la forme de la distribution. Les boîtes à moustaches comparent la consommation des voitures à 4, 6 et 8 cylindres : la boîte contient la moitié centrale des valeurs, le trait épais est la médiane, et les points isolés sont des valeurs atypiques.\n\n## Un diagramme en barres à partir d'un résumé\n\n`geom_col()` dessine des barres dont la hauteur est une valeur **déjà calculée**. On résume donc d'abord avec dplyr, puis on trace :\n\n```r\nlibrary(ggplot2)\nlibrary(dplyr)\n\ntotaux <- data.frame(\n  categorie = c(\"Papeterie\", \"Informatique\", \"Mobilier\"),\n  total     = c(215, 930, 150)\n)\n\nggplot(totaux, aes(x = reorder(categorie, total), y = total)) +\n  geom_col(fill = \"steelblue\") +\n  coord_flip() +\n  labs(x = NULL, y = \"Chiffre d'affaires (euros)\")\n```\n\n`reorder(categorie, total)` classe les catégories selon leur total, du plus petit au plus grand, au lieu de l'ordre alphabétique ; `coord_flip()` échange les axes pour obtenir des barres horizontales, plus lisibles quand les noms sont longs. `x = NULL` supprime le titre de l'axe horizontal.\n\n## Plusieurs graphiques en un : les facettes\n\n`facet_wrap()` découpe le graphique en **petits panneaux**, un par modalité d'une variable :\n\n```r\nlibrary(ggplot2)\n\nggplot(iris, aes(x = Sepal.Length, y = Petal.Length)) +\n  geom_point() +\n  facet_wrap(~ Species)\n```\n\nOn obtient trois nuages de points côte à côte, un par espèce, avec les mêmes axes pour comparer.\n\n## Ajouter une droite de tendance\n\n```r\nlibrary(ggplot2)\n\nggplot(mtcars, aes(x = wt, y = mpg)) +\n  geom_point() +\n  geom_smooth(method = \"lm\", se = FALSE)\n```\n\n`geom_smooth(method = \"lm\")` ajoute la droite de régression linéaire (nous y reviendrons en leçon 2) ; `se = FALSE` retire la bande d'incertitude autour de la droite.\n\n## Enregistrer un graphique\n\n```r\nlibrary(ggplot2)\n\nmon_graphique <- ggplot(mtcars, aes(x = wt, y = mpg)) + geom_point()\nggsave(\"consommation_poids.png\", mon_graphique, width = 6, height = 4)\n```\n\nOn stocke le graphique dans un objet, puis `ggsave()` l'enregistre ; le format est déduit de l'extension (`.png`, `.pdf`, `.svg`). Les dimensions sont en pouces par défaut.\n\n## Les bonnes pratiques\n\n- Un graphique doit répondre à **une question** : choisissez la géométrie en conséquence ;\n- donnez-lui un titre et des axes nommés, avec les unités ;\n- ne vous reposez pas sur la couleur seule : tout le monde ne distingue pas les mêmes teintes ;\n- évitez les effets décoratifs qui n'apportent aucune information.\n\n## À retenir\n\n- Un graphique ggplot2 se construit avec `ggplot(données, aes(...))` puis des couches ajoutées avec `+` (le `+` finit la ligne).\n- `aes()` relie des colonnes à des propriétés visuelles ; une valeur fixe se place hors de `aes()`.\n- `geom_point()`, `geom_histogram()`, `geom_boxplot()`, `geom_col()`, `geom_bar()`, `geom_line()` répondent à des besoins différents.\n- `labs()` et un thème (`theme_minimal()`) soignent la présentation ; `facet_wrap(~ variable)` découpe en panneaux.\n- `ggsave()` enregistre le dernier graphique ou celui qu'on lui donne.\n\n## Exercices\n\n### Exercice 1 — Un nuage de points\n\nAvec le jeu de données `mtcars`, tracez la puissance `hp` (axe x) et la consommation `mpg` (axe y) sous forme de nuage de points, en colorant les points selon le nombre de cylindres `cyl`. Quel piège évite-t-on avec `factor(cyl)` ?\n\n```solution-r\nlibrary(ggplot2)\n\nggplot(mtcars, aes(x = hp, y = mpg, color = factor(cyl))) +\n  geom_point(size = 2) +\n  labs(x = \"Puissance (hp)\", y = \"Consommation (mpg)\", color = \"Cylindres\")\n```\n\n`cyl` est une colonne numérique (4, 6, 8) : sans `factor()`, ggplot2 appliquerait un dégradé continu de couleurs. `factor(cyl)` indique qu'il s'agit de trois catégories distinctes, avec une couleur différente chacune.\n\n### Exercice 2 — Un histogramme\n\nTracez l'histogramme de la colonne `wt` de `mtcars` avec 10 classes, des barres bleues entourées de blanc et un titre.\n\n```solution-r\nlibrary(ggplot2)\n\nggplot(mtcars, aes(x = wt)) +\n  geom_histogram(bins = 10, fill = \"steelblue\", color = \"white\") +\n  labs(title = \"Poids des voitures\", x = \"Poids\", y = \"Effectif\")\n```\n\n### Exercice 3 — Corriger le code\n\nCe code produit une erreur : trouvez pourquoi.\n\n```r\nlibrary(ggplot2)\n\nggplot(mtcars, aes(x = wt, y = mpg))\n  + geom_point()\n```\n\n```text\nError in `+.gg`:\n! Cannot use `+` with a single argument\nℹ Did you accidentally put `+` on a new line?\n```\n\nCe message vient d'une version récente de ggplot2 ; sa formulation peut varier selon la version installée.\n\n```solution-text\nLe signe + commence la deuxième ligne. R considère la première ligne comme une instruction complète\n(un graphique vide) puis rencontre un + isolé, ce qui provoque une erreur.\nLe + doit terminer la première ligne :\nggplot(mtcars, aes(x = wt, y = mpg)) +\n  geom_point()\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "1f50e640-be50-5927-8aa2-aa54d785a7fb",
+     "slug": "statistiques-descriptives",
+     "title": "Statistiques descriptives",
+     "summary": "Moyenne, médiane, dispersion, quantiles, effectifs et corrélation.",
+     "content_md": "## Décrire une série de nombres\n\nLes **statistiques descriptives** résument un jeu de données par quelques nombres : où se situe le centre ? Les valeurs sont-elles proches ou dispersées ? Voici le temps de livraison (en minutes) de dix commandes d'une boutique en ligne :\n\n```r\nlivraisons <- c(25, 32, 18, 40, 22, 35, 28, 90, 30, 26)\n```\n\n## Mesures de tendance centrale\n\n```r\nlivraisons <- c(25, 32, 18, 40, 22, 35, 28, 90, 30, 26)\nmean(livraisons)\nmedian(livraisons)\n```\n\n```text\n[1] 34.6\n[1] 29\n```\n\n- La **moyenne** (`mean`) additionne les valeurs et divise par leur nombre ;\n- la **médiane** (`median`) est la valeur qui partage les données ordonnées en deux moitiés égales.\n\nIci, la moyenne (34.6) est nettement supérieure à la médiane (29), à cause d'**une** livraison exceptionnellement longue (90 minutes). La moyenne est **sensible aux valeurs extrêmes**, la médiane y est **robuste** :\n\n```r\nlivraisons <- c(25, 32, 18, 40, 22, 35, 28, 90, 30, 26)\nsans_extreme <- livraisons[livraisons < 90]\nmean(sans_extreme)\nmedian(sans_extreme)\n```\n\n```text\n[1] 28.44444\n[1] 28\n```\n\nEn retirant la valeur extrême, la moyenne chute de plus de 6 minutes, alors que la médiane ne bouge presque pas. Pour des données asymétriques (salaires, délais, prix de l'immobilier), la médiane décrit souvent mieux la situation « typique ».\n\n> Ne supprimez jamais une valeur extrême sans raison : vérifiez d'abord si elle est une erreur de saisie ou un cas réel. Ici, c'est peut-être une vraie livraison problématique, qui mérite justement d'être étudiée.\n\n## Mesures de dispersion\n\nDeux séries peuvent avoir la même moyenne et pourtant être très différentes : il faut mesurer leur **dispersion**.\n\n```r\nlivraisons <- c(25, 32, 18, 40, 22, 35, 28, 90, 30, 26)\nmin(livraisons)\nmax(livraisons)\nrange(livraisons)\nvar(livraisons)\nsd(livraisons)\n```\n\n```text\n[1] 18\n[1] 90\n[1] 18 90\n[1] 418.9333\n[1] 20.46786\n```\n\n- `range()` renvoie le minimum et le maximum ;\n- la **variance** `var()` mesure l'écart quadratique moyen à la moyenne ;\n- l'**écart-type** `sd()` (*standard deviation*) est la racine carrée de la variance : il s'exprime dans la même unité que les données (ici, des minutes). Les livraisons s'écartent typiquement d'une vingtaine de minutes autour de leur moyenne.\n\n> `var()` et `sd()` divisent par **n − 1** (n étant le nombre d'observations) et non par n : c'est la formule adaptée à un **échantillon**. Si vous comparez avec une calculatrice ou un autre logiciel, vérifiez la formule qu'ils utilisent.\n\nLe **coefficient de variation** compare la dispersion de séries d'unités différentes : `sd(x) / mean(x)`. Il vaut environ 0.59 ici, soit 59 % de la moyenne : une dispersion très forte.\n\n## Quantiles et valeurs aberrantes\n\nLes **quartiles** découpent les données ordonnées en quatre parts égales. `quantile()` calcule le quantile de votre choix :\n\n```r\nlivraisons <- c(25, 32, 18, 40, 22, 35, 28, 90, 30, 26)\nquantile(livraisons, 0.25)\nquantile(livraisons, 0.75)\nIQR(livraisons)\n```\n\n```text\n  25% \n25.25 \n  75% \n34.25 \n[1] 9\n```\n\nLe premier quartile vaut 25.25 : un quart des livraisons durent moins de 25.25 minutes. L'**écart interquartile** `IQR()` est la différence entre le troisième et le premier quartile (34.25 − 25.25 = 9) : il décrit la dispersion de la moitié centrale des données, sans être influencé par les extrêmes.\n\nUne règle courante, utilisée par les boîtes à moustaches, qualifie d'**atypique** toute valeur supérieure à Q3 + 1.5 × IQR (ou inférieure à Q1 − 1.5 × IQR) :\n\n```r\nlivraisons <- c(25, 32, 18, 40, 22, 35, 28, 90, 30, 26)\nq1 <- quantile(livraisons, 0.25)\nq3 <- quantile(livraisons, 0.75)\nlimite <- q3 + 1.5 * IQR(livraisons)\nlivraisons[livraisons > limite]\n```\n\n```text\n[1] 90\n```\n\nLa limite vaut 34.25 + 13.5 = 47.75 minutes : seule la livraison de 90 minutes la dépasse. `summary(livraisons)` résume en une instruction le minimum, les quartiles, la médiane, la moyenne et le maximum ; l'affichage arrondit les valeurs à quelques chiffres significatifs.\n\n## Variables qualitatives : effectifs et proportions\n\nPour du texte ou des catégories, on compte avec `table()` :\n\n```r\npaiements <- c(\"carte\", \"carte\", \"virement\", \"carte\", \"especes\", \"virement\", \"carte\", \"carte\")\ntable(paiements)\n```\n\n```text\npaiements\n   carte  especes virement \n       5        1        2 \n```\n\nCinq paiements sur huit se font par carte. `prop.table(table(paiements))` donne les proportions : 0.625 pour la carte, 0.125 pour les espèces et 0.25 pour le virement. Pour en faire un graphique, on passe le tableau à `barplot()` ou on utilise `geom_bar()` avec ggplot2.\n\n## Relation entre deux variables : la corrélation\n\nHuit étudiants ont noté leurs heures de révision et leur note à l'examen :\n\n```r\nheures <- c(2, 5, 1, 8, 4, 6, 3, 7)\nnote   <- c(8, 13, 9, 17, 12, 12, 10, 16)\ncor(heures, note)\n```\n\n```text\n[1] 0.9439219\n```\n\nLe **coefficient de corrélation de Pearson** `cor()` mesure la force d'une relation **linéaire** entre deux variables. Il est toujours compris entre **−1** et **+1** :\n\n| Valeur | Interprétation |\n|---|---|\n| proche de +1 | quand x augmente, y augmente (relation linéaire positive forte) |\n| proche de 0 | pas de relation linéaire |\n| proche de −1 | quand x augmente, y diminue (relation linéaire négative forte) |\n\nAvec 0.94, les étudiants qui révisent davantage ont en général de meilleures notes.\n\n> **Corrélation n'est pas causalité.** Une forte corrélation montre que deux variables évoluent ensemble, pas que l'une cause l'autre. Les ventes de glaces et les coups de soleil sont corrélés : la cause commune est la chaleur. Regardez toujours le nuage de points avant de vous fier au seul coefficient.\n\n## Une régression linéaire simple\n\nLa **régression linéaire** cherche la droite qui décrit le mieux `note` en fonction de `heures`. La fonction `lm()` (*linear model*) l'ajuste ; la formule `note ~ heures` se lit « note expliquée par heures » :\n\n```r\nnote   <- c(8, 13, 9, 17, 12, 12, 10, 16)\nheures <- c(2, 5, 1, 8, 4, 6, 3, 7)\nrevisions <- data.frame(heures = heures, note = note)\nmodele <- lm(note ~ heures, data = revisions)\nround(coef(modele), 2)\n```\n\n```text\n(Intercept)      heures \n       6.61        1.23 \n```\n\nLa droite a pour équation **note ≈ 6.61 + 1.23 × heures** : à zéro heure de révision, la note prédite est d'environ 6.61, et chaque heure supplémentaire est associée à environ 1.23 point de plus. On prédit la note pour 5 heures de révision avec :\n\n```r\nnote   <- c(8, 13, 9, 17, 12, 12, 10, 16)\nheures <- c(2, 5, 1, 8, 4, 6, 3, 7)\nrevisions <- data.frame(heures = heures, note = note)\nnote   <- c(8, 13, 9, 17, 12, 12, 10, 16)\nheures <- c(2, 5, 1, 8, 4, 6, 3, 7)\nmodele <- lm(note ~ heures, data = revisions)\nheures <- c(2, 5, 1, 8, 4, 6, 3, 7)\nround(predict(modele, data.frame(heures = 5)), 1)\n```\n\nLe résultat est environ 12.7 (6.61 + 1.23 × 5). Le coefficient de détermination R², obtenu par `summary(modele)$r.squared`, vaut ici environ 0.89 : la droite explique environ 89 % de la variation des notes. N'utilisez pas la droite pour prédire loin des valeurs observées : 30 heures de révision ne donneraient pas une note de 43 sur 20 !\n\n## À retenir\n\n- `mean()` et `median()` décrivent le centre ; la médiane est robuste aux valeurs extrêmes.\n- `sd()`, `var()` et `IQR()` mesurent la dispersion ; `var()` et `sd()` divisent par n − 1.\n- `quantile(x, p)` donne un quantile ; la règle Q3 + 1.5 × IQR repère les valeurs atypiques.\n- `table()` compte les catégories ; `prop.table()` donne les proportions.\n- `cor()` mesure une relation linéaire entre −1 et +1, sans prouver de causalité ; `lm()` ajuste une droite de régression.\n\n## Exercices\n\n### Exercice 1 — Résumer des notes\n\nAvec `notes <- c(14.5, 9, 16, 11.5, 18, 7.5)`, calculez la moyenne, la médiane et l'écart-type.\n\n```solution-r\nnotes <- c(14.5, 9, 16, 11.5, 18, 7.5)\nmean(notes)\nmedian(notes)\nsd(notes)\n```\n\n```text\n[1] 12.75\n[1] 13\n[1] 4.107919\n```\n\n### Exercice 2 — Moyenne ou médiane ?\n\nLes salaires mensuels (en euros) d'une petite entreprise sont `c(1800, 2000, 2100, 2200, 2300, 9500)`. Calculez moyenne et médiane. Laquelle représente le mieux le salaire « typique » ?\n\n```solution-r\nsalaires <- c(1800, 2000, 2100, 2200, 2300, 9500)\nmean(salaires)\nmedian(salaires)\n```\n\n```text\n[1] 3316.667\n[1] 2150\n```\n\nLa médiane (2150) décrit mieux le salaire typique : la moyenne (3316.667) est tirée vers le haut par un seul salaire très élevé (9500), que presque personne ne perçoit.\n\n### Exercice 3 — Interpréter une corrélation\n\nOn observe une corrélation de 0.85 entre le nombre de pompiers envoyés sur un incendie et les dégâts causés. Peut-on en conclure que les pompiers aggravent les dégâts ?\n\n```solution-text\nNon. Corrélation n'est pas causalité. Les deux variables dépendent d'une cause commune : la gravité de l'incendie.\nUn gros incendie mobilise beaucoup de pompiers et cause de gros dégâts. Avec ce seul coefficient,\non ne peut pas conclure que l'un cause l'autre.\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "052c36ce-5ddc-57c2-88b1-1d69b152dee5",
+     "slug": "mini-projet-analyse",
+     "title": "Mini-projet : analyser les ventes d'une boutique",
+     "summary": "Une analyse complète : import, nettoyage, dplyr, ggplot2 et conclusions.",
+     "content_md": "## Le projet\n\nVous êtes analyste pour la **Boutique Lumière**, une petite papeterie-informatique fictive. La gérante vous confie les ventes du premier trimestre et vous pose trois questions :\n\n1. Quel est le chiffre d'affaires total, et comment évolue-t-il de mois en mois ?\n2. Quelle catégorie (papeterie ou informatique) rapporte le plus ?\n3. Quels sont les produits les plus rentables ?\n\nCe mini-projet mobilise tout ce que vous avez appris : vecteurs, data frames, valeurs manquantes, dplyr, ggplot2 et statistiques descriptives. Les données sont fictives. Dans votre propre travail, écrivez tout dans **un seul script** (`analyse_boutique.R`) que vous relancerez en entier à la fin. Ici, chaque bloc recrée les données au début pour pouvoir être exécuté seul.\n\n## Étape 1 — Créer et inspecter les données\n\n```r\nlibrary(dplyr)\n\nventes <- data.frame(\n  mois      = rep(c(\"jan\", \"fev\", \"mar\"), each = 6),\n  produit   = rep(c(\"Stylo\", \"Cahier\", \"Classeur\", \"Souris\", \"Clavier\", \"Casque\"), times = 3),\n  categorie = rep(rep(c(\"Papeterie\", \"Informatique\"), each = 3), times = 3),\n  quantite  = c(120, 80, 40, 15, 10, 6,\n                100, 90, NA, 18, 8, 7,\n                140, 110, 55, 22, 12, 9),\n  prix      = rep(c(1.5, 3, 4, 20, 45, 35), times = 3)\n)\n\nnrow(ventes)\nsum(is.na(ventes$quantite))\nhead(ventes, 3)\n```\n\n```text\n[1] 18\n[1] 1\n  mois  produit categorie quantite prix\n1  jan    Stylo Papeterie      120  1.5\n2  jan   Cahier Papeterie       80  3.0\n3  jan Classeur Papeterie       40  4.0\n```\n\nDans un vrai projet, les données viendraient d'un fichier (`read.csv()`), mais le principe est identique. Notez l'usage de `rep()` pour éviter de recopier les mêmes valeurs : `each = 6` répète chaque mois six fois, `times = 3` répète la liste des produits trois fois.\n\nLe tableau compte 18 lignes (3 mois × 6 produits) et **une quantité manquante** : le classeur de février, dont le relevé est absent. Lancez aussi `str(ventes)` et `summary(ventes)` pour vérifier les types de colonnes.\n\n## Étape 2 — Nettoyer et calculer le chiffre d'affaires\n\nLe chiffre d'affaires d'une ligne est `quantite * prix`. On convertit aussi `mois` en **facteur** aux niveaux ordonnés, pour que les mois restent dans l'ordre du calendrier (sinon `group_by()` les trierait par ordre alphabétique : fev, jan, mar). Enfin, on retire la ligne incomplète :\n\n```r\nlibrary(dplyr)\n\nventes <- data.frame(\n  mois      = rep(c(\"jan\", \"fev\", \"mar\"), each = 6),\n  produit   = rep(c(\"Stylo\", \"Cahier\", \"Classeur\", \"Souris\", \"Clavier\", \"Casque\"), times = 3),\n  categorie = rep(rep(c(\"Papeterie\", \"Informatique\"), each = 3), times = 3),\n  quantite  = c(120, 80, 40, 15, 10, 6,\n                100, 90, NA, 18, 8, 7,\n                140, 110, 55, 22, 12, 9),\n  prix      = rep(c(1.5, 3, 4, 20, 45, 35), times = 3)\n)\n\nventes_ok <- ventes |>\n  mutate(mois = factor(mois, levels = c(\"jan\", \"fev\", \"mar\")),\n         ca   = quantite * prix) |>\n  filter(!is.na(quantite))\n\nnrow(ventes_ok)\nsum(ventes_ok$ca)\n```\n\n```text\n[1] 17\n[1] 4980\n```\n\nLe calcul de `ca` donne `NA` pour la ligne manquante ; `filter(!is.na(quantite))` la retire. Il reste 17 lignes, pour un chiffre d'affaires total de **4980 euros**. Cette décision doit être consignée dans le rapport : le total est en réalité sous-estimé de la vente inconnue.\n\n## Étape 3 — Répondre aux questions avec dplyr\n\n```r\nlibrary(dplyr)\n\nventes <- data.frame(\n  mois      = rep(c(\"jan\", \"fev\", \"mar\"), each = 6),\n  produit   = rep(c(\"Stylo\", \"Cahier\", \"Classeur\", \"Souris\", \"Clavier\", \"Casque\"), times = 3),\n  categorie = rep(rep(c(\"Papeterie\", \"Informatique\"), each = 3), times = 3),\n  quantite  = c(120, 80, 40, 15, 10, 6,\n                100, 90, NA, 18, 8, 7,\n                140, 110, 55, 22, 12, 9),\n  prix      = rep(c(1.5, 3, 4, 20, 45, 35), times = 3)\n)\n\nventes_ok <- ventes |>\n  mutate(mois = factor(mois, levels = c(\"jan\", \"fev\", \"mar\")),\n         ca   = quantite * prix) |>\n  filter(!is.na(quantite))\n\n# Question 1 : évolution mensuelle\nventes_ok |>\n  group_by(mois) |>\n  summarise(ca = sum(ca))\n\n# Question 2 : chiffre d'affaires par catégorie\nventes_ok |>\n  group_by(categorie) |>\n  summarise(ca = sum(ca), nb_lignes = n())\n\n# Question 3 : classement des produits\nventes_ok |>\n  group_by(produit, categorie) |>\n  summarise(ca = sum(ca), .groups = \"drop\") |>\n  arrange(desc(ca))\n```\n\nR affiche trois tibbles, dont voici le contenu :\n\n| mois | ca |\n|---|---|\n| jan | 1540 |\n| fev | 1385 |\n| mar | 2055 |\n\n| categorie | ca | nb_lignes |\n|---|---|---|\n| Informatique | 3220 | 9 |\n| Papeterie | 1760 | 8 |\n\n| produit | categorie | ca |\n|---|---|---|\n| Clavier | Informatique | 1350 |\n| Souris | Informatique | 1100 |\n| Cahier | Papeterie | 840 |\n| Casque | Informatique | 770 |\n| Stylo | Papeterie | 540 |\n| Classeur | Papeterie | 380 |\n\nVérifiez que la somme de chaque tableau redonne 4980 euros : c'est un excellent contrôle de cohérence. La part de l'informatique, `3220 / 4980`, vaut environ 0.647, soit environ 65 % du chiffre d'affaires.\n\n## Étape 4 — Visualiser\n\nDeux graphiques répondent aux questions 1 et 3 ; un troisième montre la dispersion des ventes.\n\n```r\nlibrary(ggplot2)\nlibrary(dplyr)\n\nventes <- data.frame(\n  mois      = rep(c(\"jan\", \"fev\", \"mar\"), each = 6),\n  produit   = rep(c(\"Stylo\", \"Cahier\", \"Classeur\", \"Souris\", \"Clavier\", \"Casque\"), times = 3),\n  categorie = rep(rep(c(\"Papeterie\", \"Informatique\"), each = 3), times = 3),\n  quantite  = c(120, 80, 40, 15, 10, 6,\n                100, 90, NA, 18, 8, 7,\n                140, 110, 55, 22, 12, 9),\n  prix      = rep(c(1.5, 3, 4, 20, 45, 35), times = 3)\n)\n\nventes_ok <- ventes |>\n  mutate(mois = factor(mois, levels = c(\"jan\", \"fev\", \"mar\")),\n         ca   = quantite * prix) |>\n  filter(!is.na(quantite))\n\npar_mois_cat <- ventes_ok |>\n  group_by(mois, categorie) |>\n  summarise(ca = sum(ca), .groups = \"drop\")\n\npar_produit <- ventes_ok |>\n  group_by(produit, categorie) |>\n  summarise(ca = sum(ca), .groups = \"drop\")\n\ng1 <- ggplot(par_mois_cat, aes(x = mois, y = ca, color = categorie, group = categorie)) +\n  geom_line(linewidth = 1) +\n  geom_point(size = 2) +\n  labs(title = \"Chiffre d'affaires mensuel par catégorie\",\n       x = \"Mois\", y = \"Chiffre d'affaires (euros)\", color = \"Catégorie\") +\n  theme_minimal()\n\ng2 <- ggplot(par_produit, aes(x = reorder(produit, ca), y = ca, fill = categorie)) +\n  geom_col() +\n  coord_flip() +\n  labs(title = \"Chiffre d'affaires par produit\",\n       x = NULL, y = \"Chiffre d'affaires (euros)\", fill = \"Catégorie\") +\n  theme_minimal()\n\ng3 <- ggplot(ventes_ok, aes(x = categorie, y = ca)) +\n  geom_boxplot() +\n  labs(title = \"Chiffre d'affaires par ligne de vente\", x = NULL, y = \"Euros\") +\n  theme_minimal()\n\nggsave(\"evolution_mensuelle.png\", g1, width = 7, height = 4)\nggsave(\"ca_par_produit.png\", g2, width = 7, height = 4)\nggsave(\"dispersion.png\", g3, width = 7, height = 4)\n```\n\nÀ quoi vous attendre :\n\n- **g1** montre deux lignes : l'informatique est constamment au-dessus de la papeterie, et les deux progressent en mars. La papeterie baisse en février, mais ce creux est trompeur : il correspond en partie à la ligne manquante (le classeur) ;\n- **g2** présente six barres horizontales, du Classeur au Clavier, colorées par catégorie : trois des quatre premiers produits sont informatiques ;\n- **g3** compare les lignes de vente : celles de l'informatique ont des montants plus élevés et plus dispersés.\n\n> `linewidth` remplace l'ancien argument `size` pour l'épaisseur des lignes depuis ggplot2 3.4. Avec une version plus ancienne, utilisez `size`.\n\n## Étape 5 — Statistiques descriptives\n\n```r\nlibrary(dplyr)\n\nventes <- data.frame(\n  mois      = rep(c(\"jan\", \"fev\", \"mar\"), each = 6),\n  produit   = rep(c(\"Stylo\", \"Cahier\", \"Classeur\", \"Souris\", \"Clavier\", \"Casque\"), times = 3),\n  categorie = rep(rep(c(\"Papeterie\", \"Informatique\"), each = 3), times = 3),\n  quantite  = c(120, 80, 40, 15, 10, 6,\n                100, 90, NA, 18, 8, 7,\n                140, 110, 55, 22, 12, 9),\n  prix      = rep(c(1.5, 3, 4, 20, 45, 35), times = 3)\n)\n\nventes_ok <- ventes |>\n  mutate(mois = factor(mois, levels = c(\"jan\", \"fev\", \"mar\")),\n         ca   = quantite * prix) |>\n  filter(!is.na(quantite))\n\nmean(ventes_ok$ca)\nmedian(ventes_ok$ca)\nsd(ventes_ok$ca)\ncor(ventes_ok$quantite, ventes_ok$prix)\n```\n\n```text\n[1] 292.9412\n[1] 270\n[1] 110.0576\n[1] -0.8323089\n```\n\nUne ligne de vente rapporte en moyenne environ 293 euros, avec une médiane de 270 euros : la moyenne est un peu tirée vers le haut par les grosses lignes (le clavier, la souris). La corrélation entre quantité et prix est fortement négative (environ −0.83) : les articles chers (informatique) se vendent en plus petites quantités que les articles bon marché.\n\n## Étape 6 — Rédiger les conclusions\n\nUne analyse se termine par une synthèse, avec ses limites :\n\n1. **Total** : 4980 euros de chiffre d'affaires sur le trimestre pour les 17 lignes renseignées, avec un pic en mars (2055 euros) et un creux en février (1385 euros).\n2. **Catégories** : l'informatique pèse environ 65 % du chiffre d'affaires, la papeterie environ 35 %.\n3. **Produits** : le clavier (1350 euros) et la souris (1100 euros) arrivent en tête ; le classeur est dernier (380 euros).\n4. **Limites** : une quantité manquante (classeur de février) rend le total et le creux de février sous-estimés ; trois mois ne suffisent pas pour parler de tendance ou de saisonnalité ; il s'agit de **ventes**, pas de bénéfices (les coûts d'achat ne sont pas connus).\n\nCette dernière étape est la plus importante : un chiffre sans contexte ni limites peut induire en erreur.\n\n## À retenir\n\n- Une analyse suit toujours la même démarche : importer, inspecter, nettoyer, transformer, résumer, visualiser, conclure.\n- Documentez chaque décision de nettoyage (ici, la ligne manquante retirée).\n- Contrôlez vos calculs par recoupement (la somme de chaque résumé doit redonner le total).\n- Donnez un ordre explicite aux catégories qui ont un ordre naturel (les mois).\n- Présentez des conclusions chiffrées **et** leurs limites.\n\n## Pour aller plus loin\n\n### Défi 1 — Part de chaque mois\n\nCalculez la part (en pourcentage, arrondie à une décimale) de chaque mois dans le chiffre d'affaires total.\n\n```solution-r\nlibrary(dplyr)\n\nventes <- data.frame(\n  mois      = rep(c(\"jan\", \"fev\", \"mar\"), each = 6),\n  produit   = rep(c(\"Stylo\", \"Cahier\", \"Classeur\", \"Souris\", \"Clavier\", \"Casque\"), times = 3),\n  categorie = rep(rep(c(\"Papeterie\", \"Informatique\"), each = 3), times = 3),\n  quantite  = c(120, 80, 40, 15, 10, 6,\n                100, 90, NA, 18, 8, 7,\n                140, 110, 55, 22, 12, 9),\n  prix      = rep(c(1.5, 3, 4, 20, 45, 35), times = 3)\n)\n\nventes_ok <- ventes |>\n  mutate(mois = factor(mois, levels = c(\"jan\", \"fev\", \"mar\")),\n         ca   = quantite * prix) |>\n  filter(!is.na(quantite))\n\nventes_ok |>\n  group_by(mois) |>\n  summarise(ca = sum(ca)) |>\n  mutate(part = round(ca / sum(ca) * 100, 1))\n```\n\nLe résultat donne 30.9 % pour janvier, 27.8 % pour février et 41.3 % pour mars (1540, 1385 et 2055 euros sur 4980).\n\n### Défi 2 — Compléter la valeur manquante\n\nLa gérante retrouve la quantité manquante : 50 classeurs vendus en février. Corrigez les données, recalculez le total et indiquez ce qui change.\n\n```solution-r\nlibrary(dplyr)\n\nventes <- data.frame(\n  mois      = rep(c(\"jan\", \"fev\", \"mar\"), each = 6),\n  produit   = rep(c(\"Stylo\", \"Cahier\", \"Classeur\", \"Souris\", \"Clavier\", \"Casque\"), times = 3),\n  categorie = rep(rep(c(\"Papeterie\", \"Informatique\"), each = 3), times = 3),\n  quantite  = c(120, 80, 40, 15, 10, 6,\n                100, 90, NA, 18, 8, 7,\n                140, 110, 55, 22, 12, 9),\n  prix      = rep(c(1.5, 3, 4, 20, 45, 35), times = 3)\n)\n\nventes$quantite[ventes$mois == \"fev\" & ventes$produit == \"Classeur\"] <- 50\nventes <- ventes |> mutate(ca = quantite * prix)\nsum(ventes$ca)\n```\n\n```text\n[1] 5180\n```\n\nLe classeur de février rapporte 50 × 4 = 200 euros : le total passe de 4980 à 5180 euros, et le chiffre d'affaires de février de 1385 à 1585 euros.\n\n### Défi 3 — Rapport reproductible\n\nQuel type de document permet de rassembler texte, code et graphiques dans un seul rapport mis à jour automatiquement ?\n\n```solution-text\nUn document R Markdown (fichier .Rmd) ou Quarto (fichier .qmd) : le texte explicatif et les blocs de code R sont\nmélangés, et RStudio produit un rapport HTML, PDF ou Word dont les chiffres et graphiques sont recalculés à chaque génération.\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "1eded1a9-30ae-5e3c-be2c-b9cc58f8a76a",
+    "title": "Quiz — Graphiques et statistiques",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "b43c260d-23e6-5f0a-8397-1e6321890a83",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Comment ajoute-t-on une couche à un graphique ggplot2 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7a163fdb-a12b-539a-954b-26d2e08ce24c",
+        "position": 1,
+        "label": "Avec le signe |>"
+       },
+       {
+        "id": "b16e81f0-e2a0-5693-9496-a6608ffc6ee0",
+        "position": 2,
+        "label": "Avec le signe +"
+       },
+       {
+        "id": "213bb49e-36a0-597c-a427-cfc67395b548",
+        "position": 3,
+        "label": "Avec la fonction add()"
+       },
+       {
+        "id": "c9a62e42-fdac-520b-9a55-bbbebed3ad8a",
+        "position": 4,
+        "label": "Avec le signe &"
+       }
+      ],
+      "correct": [
+       "b16e81f0-e2a0-5693-9496-a6608ffc6ee0"
+      ],
+      "explanation": "Les couches de ggplot2 s'assemblent avec +, placé en fin de ligne."
+     },
+     {
+      "id": "9694e3e5-a28e-561a-a45e-0be01c881549",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle géométrie trace un histogramme ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "69413a6c-c5bf-5cfa-ad02-1d5fa88952f1",
+        "position": 1,
+        "label": "geom_point()"
+       },
+       {
+        "id": "a4207bed-6cc2-50f3-89d6-f10fb5f88ad1",
+        "position": 2,
+        "label": "geom_col()"
+       },
+       {
+        "id": "2e5a9e06-0916-5af2-9795-d770aff2a55a",
+        "position": 3,
+        "label": "geom_histogram()"
+       },
+       {
+        "id": "e2e68ce7-8ac8-54a4-bd0b-4d2d87cd6927",
+        "position": 4,
+        "label": "geom_line()"
+       }
+      ],
+      "correct": [
+       "2e5a9e06-0916-5af2-9795-d770aff2a55a"
+      ],
+      "explanation": "geom_histogram() regroupe une variable numérique en classes et trace des barres d'effectifs."
+     },
+     {
+      "id": "b17cb6db-ba40-594f-91d4-5ff383b5ed06",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Où place-t-on color = Species pour colorer les points selon l'espèce ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d3631360-4212-5468-951a-df7046a405d3",
+        "position": 1,
+        "label": "Dans aes()"
+       },
+       {
+        "id": "dac6dbb3-4bad-5310-8cae-44f53b203c59",
+        "position": 2,
+        "label": "Après le dernier +"
+       },
+       {
+        "id": "78815aed-0710-559f-ba31-584382a658b7",
+        "position": 3,
+        "label": "Dans labs()"
+       },
+       {
+        "id": "0fc6e353-af20-5fdf-8d1c-f3732213ca18",
+        "position": 4,
+        "label": "Dans theme_minimal()"
+       }
+      ],
+      "correct": [
+       "d3631360-4212-5468-951a-df7046a405d3"
+      ],
+      "explanation": "Une propriété liée à une colonne s'écrit dans aes() ; une valeur fixe (color = \"blue\") s'écrit en dehors."
+     },
+     {
+      "id": "2139cded-13ae-53fc-bc7f-2a31724e3016",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur ggplot2 sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e8df7808-43ec-5fdc-a437-86679882bffb",
+        "position": 1,
+        "label": "aes() relie des colonnes à des propriétés visuelles."
+       },
+       {
+        "id": "b66d5c24-dbc1-5153-b387-8f58dadd6530",
+        "position": 2,
+        "label": "facet_wrap() découpe un graphique en panneaux."
+       },
+       {
+        "id": "ed12ced0-a5b2-5f7a-9146-a147b4b1e371",
+        "position": 3,
+        "label": "Le + doit terminer une ligne, pas en commencer une."
+       },
+       {
+        "id": "6a44c2a7-6536-5fe0-9f21-858ace61df2f",
+        "position": 4,
+        "label": "ggplot2 fait partie de R de base et ne s'installe pas."
+       }
+      ],
+      "correct": [
+       "e8df7808-43ec-5fdc-a437-86679882bffb",
+       "b66d5c24-dbc1-5153-b387-8f58dadd6530",
+       "ed12ced0-a5b2-5f7a-9146-a147b4b1e371"
+      ],
+      "explanation": "ggplot2 est un package à installer puis à charger avec library(ggplot2). Les trois autres affirmations sont exactes."
+     },
+     {
+      "id": "310e5163-a95e-59e9-8fa4-0f67e96b2075",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que vaut median(c(3, 9, 4, 100, 5)) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4bc575a6-a7bc-5c9d-a002-94ccfdd63cd9",
+        "position": 1,
+        "label": "4"
+       },
+       {
+        "id": "315e5776-c59d-5de4-b56f-bca08621e5fa",
+        "position": 2,
+        "label": "5"
+       },
+       {
+        "id": "fb2acaf1-c9c6-56cb-885b-dba9484d26e7",
+        "position": 3,
+        "label": "24.2"
+       },
+       {
+        "id": "7f39e851-79e7-5f33-9a4f-dc3b90ff77b7",
+        "position": 4,
+        "label": "100"
+       }
+      ],
+      "correct": [
+       "315e5776-c59d-5de4-b56f-bca08621e5fa"
+      ],
+      "explanation": "Une fois triées (3, 4, 5, 9, 100), la valeur centrale est 5. La moyenne, 24.2, est tirée par la valeur 100."
+     },
+     {
+      "id": "4525d826-48d9-593f-bfe5-f048552f3cf8",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quelle mesure est la plus sensible aux valeurs extrêmes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "78242a2c-5cc3-5f5e-8f97-5879c68339f0",
+        "position": 1,
+        "label": "La médiane"
+       },
+       {
+        "id": "5dbc81ca-a044-5e2b-9acf-3d1c713318cb",
+        "position": 2,
+        "label": "Le premier quartile"
+       },
+       {
+        "id": "9cfc850e-8b8b-55ca-87c5-5d9013ed8109",
+        "position": 3,
+        "label": "La moyenne"
+       },
+       {
+        "id": "e53974a0-541c-580a-9157-0622601ba684",
+        "position": 4,
+        "label": "L'écart interquartile"
+       }
+      ],
+      "correct": [
+       "9cfc850e-8b8b-55ca-87c5-5d9013ed8109"
+      ],
+      "explanation": "La moyenne prend en compte la valeur exacte de chaque observation, donc un extrême la déplace fortement."
+     },
+     {
+      "id": "55ae56da-de03-53a9-af73-3d3d7abbe594",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Par quel nombre sd() divise-t-elle la somme des carrés des écarts avant la racine carrée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "db56140d-0d07-5d73-85fe-b61d49cdfa08",
+        "position": 1,
+        "label": "n"
+       },
+       {
+        "id": "e4bbeca0-03ea-52b8-909a-03ce88cc3e7c",
+        "position": 2,
+        "label": "n - 1"
+       },
+       {
+        "id": "6de233ff-6b7d-576c-bfce-4b526c583bec",
+        "position": 3,
+        "label": "2"
+       },
+       {
+        "id": "48ee63ee-1cb9-57a9-bc2e-81c381b7a9dd",
+        "position": 4,
+        "label": "n + 1"
+       }
+      ],
+      "correct": [
+       "e4bbeca0-03ea-52b8-909a-03ce88cc3e7c"
+      ],
+      "explanation": "sd() et var() utilisent la formule d'échantillon, avec n - 1 au dénominateur."
+     },
+     {
+      "id": "20b8b75f-ed44-5705-9593-8d3b6807025e",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que signifie une corrélation cor(x, y) proche de -1 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "df03ef67-ebd3-5d1b-826b-bd0eaf99f062",
+        "position": 1,
+        "label": "Les variables sont indépendantes"
+       },
+       {
+        "id": "6220520e-03b4-524a-bbdf-2fb41ba235e4",
+        "position": 2,
+        "label": "Une relation linéaire négative forte : quand x augmente, y diminue"
+       },
+       {
+        "id": "cff2570d-05ff-5a91-abb8-0f27c12e3b42",
+        "position": 3,
+        "label": "Une relation linéaire positive forte"
+       },
+       {
+        "id": "f00c304e-0eec-5dbc-b033-47b6dfbcd33b",
+        "position": 4,
+        "label": "Une erreur de calcul"
+       }
+      ],
+      "correct": [
+       "6220520e-03b4-524a-bbdf-2fb41ba235e4"
+      ],
+      "explanation": "Le coefficient va de -1 à +1 ; près de -1, y diminue presque linéairement quand x augmente."
+     },
+     {
+      "id": "5eb64df9-02cf-54d4-a035-c5b166b26c80",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "Une forte corrélation entre deux variables prouve que l'une cause l'autre.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "486ec027-8603-5355-b1a8-7c1c9c868ac5",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "69e63999-574a-53bb-887e-804dce20bf9f",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "69e63999-574a-53bb-887e-804dce20bf9f"
+      ],
+      "explanation": "Corrélation n'est pas causalité : une cause commune ou le hasard peuvent expliquer la relation."
+     },
+     {
+      "id": "ecdf06b4-7588-5eba-b0fa-fa83e0ba55c5",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Dans lm(note ~ heures, data = revisions), que représente note ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b2e412f3-1483-5d7a-8f86-b8d089dfa7fb",
+        "position": 1,
+        "label": "La variable expliquée (à prédire)"
+       },
+       {
+        "id": "c64fa244-3947-51a1-9886-4557b3c79af0",
+        "position": 2,
+        "label": "La variable explicative"
+       },
+       {
+        "id": "3b2b3b2d-1f84-53f3-91f1-2a9066562b85",
+        "position": 3,
+        "label": "Le nom du modèle"
+       },
+       {
+        "id": "2849eda5-6ab1-53b1-8fe1-f5dee03ed69e",
+        "position": 4,
+        "label": "Le jeu de données"
+       }
+      ],
+      "correct": [
+       "b2e412f3-1483-5d7a-8f86-b8d089dfa7fb"
+      ],
+      "explanation": "Dans une formule, la variable à gauche du ~ est expliquée par celle(s) de droite."
+     }
+    ]
+   }
+  }
+ ]
+}
