@@ -1,0 +1,1884 @@
+{
+ "course": {
+  "slug": "mysql",
+  "title": "MySQL",
+  "subtitle": "La base de données du web.",
+  "description": "Installez MySQL Server et MySQL Workbench, puis construisez pas à pas une vraie base InnoDB : types MySQL, AUTO_INCREMENT, utf8mb4, clés étrangères et transactions. Vous apprendrez ensuite à accélérer vos requêtes avec les index et EXPLAIN, à écrire vues et procédures stockées, à gérer les utilisateurs et les sauvegardes, et à interroger MySQL depuis une application avec des requêtes préparées. Les différences utiles avec PostgreSQL sont signalées tout au long de la formation, qui se termine par la base complète d'un site de réservation.",
+  "level": "debutant",
+  "duration_minutes": 540,
+  "objectives": [
+   "Installer et administrer MySQL",
+   "Créer tables et relations",
+   "Optimiser des requêtes simples"
+  ],
+  "prerequisites": [
+   "SQL pour débutants"
+  ],
+  "is_premium": false,
+  "position": 27,
+  "status": "published",
+  "id": "9a043526-ff51-5839-856b-d8ffbdce7da1",
+  "category_slug": "bases-de-donnees",
+  "topic": "MySQL",
+  "cover_label": "My"
+ },
+ "modules": [
+  {
+   "id": "09a2eb86-4d12-5062-9c0a-e6cc190f7163",
+   "position": 1,
+   "title": "Découvrir et installer MySQL",
+   "description": "Comprendre l'architecture de MySQL, installer le serveur et Workbench, prendre en main le client.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "5815aba8-6168-54f9-9e3b-db915d07f44f",
+     "slug": "decouvrir-mysql",
+     "title": "Découvrir MySQL",
+     "summary": "SGBD client-serveur, bases et schémas, InnoDB, MariaDB et PostgreSQL.",
+     "content_md": "## MySQL en quelques mots\n\n**MySQL** est un **SGBD relationnel** (système de gestion de bases de données) : un logiciel qui stocke des données dans des tables et répond aux requêtes SQL. Créé au milieu des années 1990 par la société suédoise MySQL AB, rachetée par Sun Microsystems en 2008, il appartient à Oracle depuis le rachat de Sun en 2010.\n\nMySQL est souvent appelé « la base de données du web » : il forme avec Linux, Apache et PHP la célèbre pile **LAMP**, et de très nombreuses applications web l'utilisent, à commencer par WordPress. Ses atouts expliquent ce succès :\n\n- il est **gratuit et open source** dans son édition *Community* (licence GPL) ; Oracle vend aussi une édition *Enterprise* avec des outils supplémentaires ;\n- il est **simple à installer** et disponible chez presque tous les hébergeurs ;\n- il est **rapide** pour les lectures et écritures typiques d'un site web ;\n- il dispose d'un outil graphique officiel, **MySQL Workbench**, et de connecteurs pour tous les langages (PHP, Python, Java, Node.js…).\n\n> Cette formation s'appuie sur MySQL 8 (8.0 et 8.4, la version à support long). Les notions présentées restent valables sur les versions plus récentes ; lorsqu'une fonctionnalité dépend de la version, c'est indiqué.\n\n## Une architecture client-serveur\n\nContrairement à SQLite, qui est une simple bibliothèque lisant un fichier, MySQL fonctionne en **client-serveur** :\n\n- le **serveur** (le programme `mysqld`) tourne en permanence, garde les données sur le disque et écoute les connexions, par défaut sur le **port 3306** ;\n- les **clients** se connectent au serveur avec un nom d'utilisateur et un mot de passe, envoient des requêtes SQL et reçoivent les résultats.\n\nUn client peut être :\n\n| Client | Usage |\n|---|---|\n| `mysql` (ligne de commande) | administrer, exécuter des scripts, travailler sur un serveur distant |\n| MySQL Workbench | éditeur SQL graphique, schémas, sauvegardes |\n| votre application (PHP, Python…) | lire et écrire les données du site |\n\nPlusieurs clients peuvent travailler en même temps sur le même serveur : c'est ce qui permet à des milliers de visiteurs d'utiliser un site simultanément. Le serveur gère les accès concurrents, les droits de chacun et la cohérence des données.\n\n## Bases, tables et moteurs de stockage\n\nUn serveur MySQL contient plusieurs **bases de données** (on dit aussi **schémas** : en MySQL, `DATABASE` et `SCHEMA` sont synonymes). Chaque base contient des tables, des vues, des procédures…\n\n```text\nServeur MySQL (port 3306)\n├── librairie            ← votre base\n│   ├── clients\n│   ├── livres\n│   └── commandes\n├── mysql                ← base système : comptes, droits\n├── information_schema   ← description de toutes les bases\n├── performance_schema   ← mesures de performance\n└── sys                  ← vues d'aide au diagnostic\n```\n\nParticularité de MySQL : la façon dont une table est réellement stockée dépend de son **moteur de stockage** (*storage engine*). Le moteur par défaut, et celui que vous utiliserez toujours dans cette formation, est **InnoDB** : il gère les **transactions**, les **clés étrangères** et le verrouillage ligne par ligne. L'ancien moteur MyISAM, sans transactions ni clés étrangères, ne se rencontre plus que dans de vieilles applications.\n\n## MySQL, MariaDB et PostgreSQL\n\nAprès le rachat par Oracle, l'un des créateurs de MySQL a lancé **MariaDB**, un *fork* (une copie dérivée) de MySQL. Les deux restent très proches pour les usages courants, mais divergent sur certaines fonctionnalités avancées : ne les considérez pas comme interchangeables à 100 %.\n\nVous avez peut-être déjà utilisé **PostgreSQL** (c'est le cas de la formation « SQL pour débutants »). Le SQL de base est le même ; les différences portent sur des détails de syntaxe et de comportement, signalés tout au long de cette formation par l'encadré « Différence avec PostgreSQL ».\n\n| | MySQL | PostgreSQL | SQLite |\n|---|---|---|---|\n| Fonctionnement | serveur | serveur | bibliothèque, un fichier |\n| Licence | GPL (Community) ou commerciale | licence PostgreSQL (permissive) | domaine public |\n| Point fort | simplicité, omniprésent dans le web | richesse fonctionnelle, respect de la norme | aucune installation |\n| Identifiant auto-incrémenté | `AUTO_INCREMENT` | `GENERATED ... AS IDENTITY` | `INTEGER PRIMARY KEY` |\n\n## Le fil rouge de la formation\n\nVous construirez la base d'une petite **librairie en ligne** :\n\n- `clients` : les personnes inscrites sur le site ;\n- `livres` : le catalogue, avec prix et stock ;\n- `commandes` : qui a commandé, quand, et où en est la commande ;\n- `lignes_commande` : quels livres, en quelle quantité, dans chaque commande.\n\nVous la créerez au module 2, la remplirez au module 3, l'optimiserez au module 4 et la sécuriserez au module 5. Le mini-projet final vous fera ensuite concevoir seul la base d'un **site de réservation de logements**.\n\n## À retenir\n\n- MySQL est un SGBD relationnel **client-serveur**, gratuit dans son édition Community, très répandu dans le web.\n- Le serveur `mysqld` écoute par défaut sur le **port 3306** ; les clients (`mysql`, Workbench, applications) s'y connectent.\n- En MySQL, **base de données** et **schéma** sont synonymes.\n- Utilisez toujours le moteur **InnoDB** : transactions et clés étrangères.\n- MariaDB est un fork proche de MySQL ; PostgreSQL partage le même SQL de base mais diffère sur des détails.\n\n## Exercices\n\n### Exercice 1 — Client ou serveur ?\n\nClassez chacun des éléments suivants : `mysqld`, MySQL Workbench, un script PHP qui affiche les livres, la commande `mysql`, le port 3306.\n\n```solution-text\n- mysqld : le serveur (le programme qui garde les données et exécute les requêtes).\n- MySQL Workbench : un client graphique.\n- Le script PHP : un client (il se connecte au serveur pour envoyer ses requêtes).\n- La commande mysql : un client en ligne de commande.\n- Le port 3306 : ni l'un ni l'autre ; c'est le numéro sur lequel le serveur attend les connexions par défaut.\n```\n\n### Exercice 2 — Choisir un SGBD\n\nPour chaque situation, MySQL est-il un bon choix ? 1) Le site WordPress d'une association, chez un hébergeur mutualisé. 2) Une application mobile hors ligne qui stocke les notes de l'utilisateur sur le téléphone. 3) Une boutique en ligne avec des commandes à enregistrer de façon fiable.\n\n```solution-text\n1) Oui : WordPress fonctionne avec MySQL (ou MariaDB), proposé par presque tous les hébergeurs.\n2) Non : il n'y a pas de serveur sur le téléphone ; une base intégrée comme SQLite convient mieux.\n3) Oui, avec le moteur InnoDB : transactions et clés étrangères garantissent la cohérence des commandes.\n   PostgreSQL serait aussi un très bon choix.\n```\n\n### Exercice 3 — Moteur de stockage\n\nUn collègue vous montre une ancienne table créée avec `ENGINE=MyISAM` et s'étonne que la clé étrangère déclarée n'empêche pas d'enregistrer une commande pour un client inexistant. Expliquez.\n\n```solution-text\nMyISAM ne gère pas les clés étrangères : la déclaration est acceptée mais n'est pas appliquée.\nIl faut convertir la table en InnoDB (ALTER TABLE commandes ENGINE = InnoDB;), après avoir\nvérifié qu'aucune ligne existante ne viole la contrainte, pour que MySQL la fasse respecter.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "d6635788-c42b-59aa-a9ea-a5531463b39c",
+     "slug": "installer-mysql",
+     "title": "Installer MySQL Server et MySQL Workbench",
+     "summary": "Windows, macOS, Linux, Docker, sécurisation et première connexion.",
+     "content_md": "## Ce que vous allez installer\n\nDeux logiciels distincts, à ne pas confondre :\n\n1. **MySQL Server** (Community Server) : le serveur lui-même, qui stocke les données.\n2. **MySQL Workbench** : un client graphique pour écrire des requêtes, visualiser les tables et administrer le serveur.\n\nLe client en ligne de commande `mysql` est installé avec le serveur. Tous les téléchargements officiels se trouvent sur le site de MySQL (`dev.mysql.com/downloads`). Les écrans des installateurs évoluent d'une version à l'autre : les étapes ci-dessous décrivent les choix importants plutôt que chaque bouton.\n\n> Choisissez une version **LTS** (*Long Term Support*, support à long terme) comme MySQL 8.4 : elle reçoit des correctifs pendant plusieurs années, ce qui convient à l'apprentissage comme à la production.\n\n## Sous Windows\n\n1. Téléchargez l'installateur Windows de MySQL Community Server (fichier `.msi`).\n2. Lancez-le, puis laissez l'assistant de configuration proposer un **serveur de développement** (*Development Computer*).\n3. Conservez le **port 3306**.\n4. Choisissez la méthode d'authentification recommandée (chiffrement fort des mots de passe).\n5. Définissez le **mot de passe de `root`**, le super-administrateur : notez-le dans un gestionnaire de mots de passe.\n6. Laissez MySQL s'installer comme **service Windows** démarré automatiquement.\n7. Installez ensuite MySQL Workbench avec son propre installateur.\n\nPour utiliser `mysql` dans l'invite de commandes, ajoutez le dossier `bin` du serveur (par exemple `C:\\Program Files\\MySQL\\MySQL Server 8.4\\bin`) à la variable d'environnement `PATH`, ou ouvrez l'invite directement dans ce dossier.\n\n## Sous macOS\n\nDeux possibilités :\n\n- le **paquet `.dmg` officiel** : un assistant installe le serveur, vous demande le mot de passe de `root` et ajoute un panneau MySQL dans les Réglages Système pour démarrer ou arrêter le serveur ;\n- **Homebrew**, le gestionnaire de paquets très utilisé par les développeurs :\n\n```bash\nbrew install mysql\nbrew services start mysql      # démarre le serveur (et à chaque ouverture de session)\nmysql_secure_installation      # définit le mot de passe root et sécurise l'installation\n```\n\nAvec Homebrew, le compte `root` n'a pas de mot de passe juste après l'installation : ne sautez pas l'étape `mysql_secure_installation`. Workbench s'installe avec son paquet `.dmg`.\n\n## Sous Linux (Ubuntu)\n\nUbuntu fournit MySQL dans ses dépôts :\n\n```bash\nsudo apt update\nsudo apt install mysql-server\nsudo systemctl status mysql     # le service doit être « active (running) »\nsudo mysql_secure_installation\n```\n\nSur Ubuntu, le compte `root` de MySQL est relié par défaut au compte `root` du système : on s'y connecte avec `sudo mysql`, sans mot de passe MySQL. Créez ensuite un compte personnel pour travailler (module 5).\n\n> Sur d'autres distributions (Debian, Fedora…), le paquet par défaut peut être MariaDB. Pour obtenir MySQL, utilisez le dépôt officiel MySQL (MySQL APT Repository ou MySQL Yum Repository) décrit sur le site de MySQL.\n\n## Avec Docker\n\nSi Docker est installé, un conteneur évite de toucher à votre système :\n\n```bash\ndocker run --name mysql-formation \\\n  -e MYSQL_ROOT_PASSWORD='ChoisissezUnMotDePasse' \\\n  -p 3306:3306 \\\n  -v mysql-data:/var/lib/mysql \\\n  -d mysql:8.4\n\ndocker exec -it mysql-formation mysql -u root -p\n```\n\n- `-e MYSQL_ROOT_PASSWORD` fixe le mot de passe de `root` au premier démarrage ;\n- `-p 3306:3306` rend le serveur accessible depuis votre machine (et donc depuis Workbench) ;\n- `-v mysql-data:/var/lib/mysql` conserve les données dans un **volume** : supprimer le conteneur ne supprime pas vos bases.\n\n## Sécuriser l'installation\n\nLe script `mysql_secure_installation` pose une série de questions. Les réponses conseillées :\n\n| Question | Réponse conseillée |\n|---|---|\n| Activer le composant de validation des mots de passe ? | oui sur un serveur réel ; facultatif sur votre poste |\n| Supprimer les utilisateurs anonymes ? | oui |\n| Interdire la connexion de `root` à distance ? | oui |\n| Supprimer la base `test` ? | oui |\n| Recharger les tables de privilèges ? | oui |\n\n## Vérifier que tout fonctionne\n\nDans un terminal :\n\n```bash\nmysql --version\nmysql -u root -p\n```\n\nL'option `-u` donne le nom d'utilisateur, `-p` demande le mot de passe **sans l'afficher**. Une fois connecté, l'invite devient `mysql>` :\n\n```sql\nSELECT VERSION();\nSELECT CURRENT_USER();\n```\n\nLa première requête affiche la version du serveur, la seconde le compte avec lequel vous êtes connecté (par exemple `root@localhost`). Quittez avec `exit` ou `\\q`.\n\n> N'écrivez jamais le mot de passe collé à l'option (`-pMonMotDePasse`) : il resterait dans l'historique du terminal et serait visible par les autres utilisateurs de la machine dans la liste des processus.\n\n## Se connecter avec MySQL Workbench\n\n1. Ouvrez Workbench : l'écran d'accueil liste les **connexions** (*MySQL Connections*).\n2. Cliquez sur **+** pour en créer une : nom libre (« Local »), *Hostname* `127.0.0.1`, *Port* `3306`, *Username* `root`.\n3. Cliquez sur **Test Connection** et saisissez le mot de passe.\n4. Double-cliquez sur la connexion : l'éditeur SQL s'ouvre.\n\nSi la connexion échoue, vérifiez dans l'ordre : le serveur est-il démarré ? le port est-il le bon ? le mot de passe est-il correct ?\n\n## À retenir\n\n- MySQL Server (le serveur) et MySQL Workbench (le client graphique) s'installent séparément.\n- Préférez une version **LTS** ; le serveur écoute sur le port **3306**.\n- Lancez `mysql_secure_installation` et protégez le mot de passe de `root`.\n- Connexion en ligne de commande : `mysql -u utilisateur -p`, jamais de mot de passe en clair dans la commande.\n- Avec Docker, utilisez un **volume** pour conserver les données.\n\n## Exercices\n\n### Exercice 1 — Diagnostic de connexion\n\nVous tapez `mysql -u root -p` et obtenez une erreur indiquant que le client ne peut pas se connecter au serveur. Citez trois vérifications à faire.\n\n```solution-text\n1. Vérifier que le serveur est démarré (service Windows, Réglages Système sur macOS,\n   sudo systemctl status mysql sous Linux, docker ps pour un conteneur).\n2. Vérifier l'hôte et le port : le serveur écoute-t-il bien sur 3306, sur cette machine ?\n   (option -h 127.0.0.1 -P 3306 pour les préciser).\n3. Si le conteneur Docker est utilisé, vérifier que le port a été publié (-p 3306:3306).\nSi le message parle d'« Access denied », le serveur répond : c'est alors le nom\nd'utilisateur ou le mot de passe qui est en cause.\n```\n\n### Exercice 2 — Première connexion\n\nConnectez-vous à votre serveur, affichez sa version et le compte utilisé, puis quittez.\n\n```solution-sql\n-- Dans le terminal : mysql -u root -p   (ou sudo mysql sous Ubuntu)\nSELECT VERSION();\nSELECT CURRENT_USER();\nexit\n```\n\n### Exercice 3 — Commande dangereuse\n\nPourquoi la commande `mysql -u root -pSecret2026` est-elle une mauvaise pratique ? Que faire à la place ?\n\n```solution-text\nLe mot de passe apparaît en clair : il est enregistré dans l'historique du shell et peut être lu\ndans la liste des processus par d'autres utilisateurs. Il faut écrire seulement -p pour que le\nclient le demande sans l'afficher (ou, pour des scripts, utiliser un fichier d'options protégé,\nvu au module 5).\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "df7906fc-0266-5a43-9546-a0918ac8ddb6",
+     "slug": "client-mysql-workbench",
+     "title": "Prendre en main le client mysql et Workbench",
+     "summary": "Explorer le serveur, décrire une table, exécuter un script, lire une erreur.",
+     "content_md": "## Le client mysql\n\nUne fois connecté avec `mysql -u root -p`, vous êtes dans l'**invite** `mysql>`. Chaque instruction SQL se termine par un **point-virgule** : tant qu'il manque, le client affiche `->` et attend la suite.\n\n```sql\nmysql> SELECT 1 + 1\n    -> ;\n```\n\nEn plus du SQL, le client comprend quelques **commandes** qui lui sont propres :\n\n| Commande | Rôle |\n|---|---|\n| `exit` ou `\\q` | quitter |\n| `\\c` | annuler l'instruction en cours de saisie |\n| `\\G` à la place de `;` | afficher le résultat « verticalement », une colonne par ligne |\n| `SOURCE fichier.sql` | exécuter un fichier de script |\n| `status` ou `\\s` | afficher l'état de la connexion (version, base courante, jeu de caractères) |\n\n`\\G` est très pratique pour les résultats larges, par exemple `SHOW CREATE TABLE clients\\G`.\n\nSi les accents s'affichent mal (`�`) dans les résultats ou les messages d'erreur, votre terminal et le client n'utilisent pas le même jeu de caractères : lancez le client avec `mysql --default-character-set=utf8mb4 -u root -p`.\n\n## Explorer le serveur\n\n```sql\nSHOW DATABASES;          -- liste les bases\nCREATE DATABASE essai;   -- crée une base\nUSE essai;               -- en fait la base courante\nSELECT DATABASE();       -- affiche la base courante\nSHOW TABLES;             -- liste les tables de la base courante\nDROP DATABASE essai;     -- supprime la base ET tout son contenu\n```\n\nSur un serveur neuf, `SHOW DATABASES` liste les **bases système** : `mysql` (comptes et droits), `information_schema` (description de toutes les bases, en lecture seule), `performance_schema` et `sys` (mesures et diagnostics). **Ne modifiez jamais ces bases à la main** : passez par les commandes prévues (`CREATE USER`, `GRANT`…).\n\n`USE` évite de préfixer chaque table par le nom de sa base. Sans `USE`, on écrit `librairie.clients`.\n\n## Décrire une table\n\n```sql\nDESCRIBE clients;             -- colonnes, types, NULL autorisé, clés, valeurs par défaut\nSHOW COLUMNS FROM clients;    -- équivalent\nSHOW CREATE TABLE clients\\G   -- l'instruction CREATE TABLE complète\nSHOW INDEX FROM clients;      -- les index (module 4)\n```\n\n`SHOW CREATE TABLE` est la commande la plus complète : elle montre le moteur, le jeu de caractères et toutes les contraintes, y compris celles que MySQL a ajoutées par défaut.\n\n> **Différence avec PostgreSQL.** Les commandes `SHOW`, `DESCRIBE` et `USE` sont propres à MySQL. Dans `psql`, le client de PostgreSQL, on utilise des méta-commandes comme `\\l` (bases), `\\c base` (changer de base), `\\dt` (tables) et `\\d table` (décrire). Dans les deux SGBD, la norme SQL offre aussi `information_schema` :\n>\n> `SELECT table_name FROM information_schema.tables WHERE table_schema = 'librairie';`\n\n## Les commentaires\n\n```sql\n-- Commentaire jusqu'à la fin de la ligne (un espace est obligatoire après --)\n# Commentaire jusqu'à la fin de la ligne, propre à MySQL\n/* Commentaire\n   sur plusieurs lignes */\nSELECT VERSION(); -- un commentaire peut suivre une instruction\n```\n\nEn MySQL, `--` doit être suivi d'un espace (ou d'une fin de ligne) pour être reconnu comme commentaire.\n\n## Exécuter un script\n\nVous écrirez la plupart du temps vos instructions dans un fichier `.sql`, plus facile à relire et à rejouer. Deux façons de l'exécuter :\n\n```bash\n# Depuis le terminal : le contenu du fichier est envoyé au client\nmysql -u root -p librairie < creation.sql\n```\n\n```sql\n-- Depuis l'invite mysql>\nSOURCE /chemin/vers/creation.sql;\n```\n\nDans la première commande, `librairie` est la base courante utilisée par le script.\n\n## Avertissements et erreurs\n\nQuand MySQL exécute une instruction mais signale un problème mineur, il annonce des *warnings* (avertissements). Affichez-les aussitôt avec :\n\n```sql\nSHOW WARNINGS;\n```\n\nLes erreurs, elles, empêchent l'instruction de s'exécuter. Elles sont identifiées par un **code numérique** et un message, par exemple `ERROR 1146 (42S02): Table 'librairie.client' doesn't exist`. Le code (1146) est stable : c'est lui qu'il faut chercher dans la documentation.\n\n## L'éditeur SQL de MySQL Workbench\n\nDans Workbench, l'éditeur SQL se présente en plusieurs zones :\n\n- à gauche, le **navigateur** (*Navigator*) : l'onglet *Schemas* liste les bases, leurs tables, vues et procédures ; un double-clic sur une base en fait la base courante (l'équivalent de `USE`) ;\n- au centre, l'**éditeur** où vous écrivez vos requêtes ;\n- en dessous, la **grille de résultats** (*Result Grid*) puis la **sortie** (*Output*), qui indique pour chaque instruction le nombre de lignes et la durée, ou l'erreur.\n\nLes icônes en forme d'**éclair** exécutent soit tout le script (ou la sélection), soit uniquement l'instruction sous le curseur. Le menu *File* permet d'ouvrir et d'enregistrer des fichiers `.sql`.\n\nDeux réglages méritent votre attention :\n\n- Workbench **limite par défaut** le nombre de lignes affichées (la liste déroulante *Limit to … rows* de la barre d'outils) : une requête peut donc sembler renvoyer 1000 lignes alors que la table en contient davantage ;\n- le mode **Safe Updates** (dans les préférences de l'éditeur SQL) refuse les `UPDATE` et `DELETE` sans condition sur une clé : un garde-fou que vous retrouverez au module 3.\n\n## Les modes SQL\n\nLe comportement de MySQL dépend en partie de la variable `sql_mode`. Affichez-la :\n\n```sql\nSELECT @@sql_mode;\n```\n\nDans MySQL 8, elle contient notamment `STRICT_TRANS_TABLES` (refuser une valeur invalide au lieu de la tronquer) et `ONLY_FULL_GROUP_BY` (refuser un `GROUP BY` ambigu). **Gardez ces modes activés** : sans eux, MySQL accepte silencieusement des données ou des requêtes douteuses. Vous les rencontrerez de nouveau aux modules 2 et 3.\n\n## À retenir\n\n- Dans le client `mysql`, chaque instruction se termine par `;` (ou `\\G` pour un affichage vertical).\n- `SHOW DATABASES`, `USE`, `SHOW TABLES`, `DESCRIBE` et `SHOW CREATE TABLE` permettent d'explorer le serveur.\n- Ne modifiez jamais à la main les bases système (`mysql`, `information_schema`…).\n- Écrivez vos scripts dans des fichiers `.sql` et exécutez-les avec `SOURCE` ou `mysql … < fichier.sql`.\n- Notez le **code** d'une erreur et lisez `SHOW WARNINGS` après un avertissement.\n\n## Exercices\n\n### Exercice 1 — Une base d'essai\n\nCréez une base `essai`, faites-en la base courante, vérifiez qu'elle est vide, puis supprimez-la.\n\n```solution-sql\nCREATE DATABASE essai;\nUSE essai;\nSELECT DATABASE();   -- essai\nSHOW TABLES;         -- aucune table (Empty set)\nDROP DATABASE essai;\n```\n\n### Exercice 2 — Lister les tables avec la norme\n\nÉcrivez une requête portable (valable aussi en PostgreSQL) qui liste les tables de la base `mysql`.\n\n```solution-sql\nSELECT table_name\nFROM information_schema.tables\nWHERE table_schema = 'mysql';\n-- information_schema est défini par la norme SQL : la même requête fonctionne\n-- en PostgreSQL (en remplaçant le nom du schéma).\n```\n\n### Exercice 3 — Lire une erreur\n\nVous exécutez `SELECT * FROM livre;` et obtenez `ERROR 1146 (42S02): Table 'librairie.livre' doesn't exist`. Que vérifiez-vous ?\n\n```solution-text\nLe message indique la base courante (librairie) et le nom cherché (livre) :\n1. le nom de la table : elle s'appelle peut-être livres (au pluriel) — SHOW TABLES pour vérifier ;\n2. la base courante : la table est peut-être dans une autre base (SELECT DATABASE(), puis USE) ;\n3. sous Linux, la casse des noms de tables compte : Livres et livres sont deux tables différentes.\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "a9637b20-3a93-5bc6-b711-7951c93ec4bb",
+    "title": "Quiz — Découvrir et installer MySQL",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "7e84e288-51e9-5025-bae7-2c1a3f3a2675",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Sur quel port un serveur MySQL écoute-t-il par défaut ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "08528de8-7197-50a6-ba1a-c1c73365d555",
+        "position": 1,
+        "label": "5432"
+       },
+       {
+        "id": "f80ba864-2143-5408-bbf5-6212fe45155b",
+        "position": 2,
+        "label": "3306"
+       },
+       {
+        "id": "a9598e5e-189f-5cb3-9369-43850bacc98e",
+        "position": 3,
+        "label": "8080"
+       },
+       {
+        "id": "71f3973c-6303-566c-b741-bc66da147d54",
+        "position": 4,
+        "label": "1433"
+       }
+      ],
+      "correct": [
+       "f80ba864-2143-5408-bbf5-6212fe45155b"
+      ],
+      "explanation": "3306 est le port par défaut de MySQL. 5432 est celui de PostgreSQL, 1433 celui de SQL Server et 8080 un port web courant."
+     },
+     {
+      "id": "f811eeae-423a-54d0-9404-fbc78fc3da0f",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel est le rôle de MySQL Workbench ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c0de9c9b-f876-5616-9999-c4d1d2a59684",
+        "position": 1,
+        "label": "C'est le serveur qui stocke les données"
+       },
+       {
+        "id": "be1e16e1-36f9-5176-a644-fc6569431221",
+        "position": 2,
+        "label": "C'est un client graphique pour écrire des requêtes et administrer le serveur"
+       },
+       {
+        "id": "cbcdcc60-dc94-5423-aa0f-fb22accf3c04",
+        "position": 3,
+        "label": "C'est un moteur de stockage"
+       },
+       {
+        "id": "0c6ca9f4-c032-5060-8e6c-3d99c779c955",
+        "position": 4,
+        "label": "C'est un hébergeur en ligne"
+       }
+      ],
+      "correct": [
+       "be1e16e1-36f9-5176-a644-fc6569431221"
+      ],
+      "explanation": "Workbench est un client : il se connecte au serveur MySQL (mysqld), qui lui seul stocke les données et exécute les requêtes."
+     },
+     {
+      "id": "0065ca4a-5294-5642-8079-6100f2af57e6",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quel moteur de stockage faut-il utiliser pour bénéficier des transactions et des clés étrangères ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f9384ef4-457e-52ad-ab0b-bb72d8625ab0",
+        "position": 1,
+        "label": "MyISAM"
+       },
+       {
+        "id": "fbee4411-d4f2-57c9-958b-df059ad8612a",
+        "position": 2,
+        "label": "MEMORY"
+       },
+       {
+        "id": "3d610be6-cf14-5b85-bfce-d9c52aa449a1",
+        "position": 3,
+        "label": "InnoDB"
+       },
+       {
+        "id": "7c1c8b53-61b8-5ccc-b943-0378fe9e56ae",
+        "position": 4,
+        "label": "CSV"
+       }
+      ],
+      "correct": [
+       "3d610be6-cf14-5b85-bfce-d9c52aa449a1"
+      ],
+      "explanation": "InnoDB, le moteur par défaut, gère transactions, clés étrangères et verrouillage par ligne. MyISAM n'a ni transactions ni clés étrangères."
+     },
+     {
+      "id": "03945ed6-1cc0-59f4-a52b-0b384b4fa6e9",
+      "position": 4,
+      "kind": "true_false",
+      "prompt": "En MySQL, CREATE SCHEMA et CREATE DATABASE sont synonymes.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "44c3fb2d-8cd6-5eb5-9e8e-7c14ed85d76e",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "9483a534-38b0-5e77-8bf0-1f4911553c24",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "44c3fb2d-8cd6-5eb5-9e8e-7c14ed85d76e"
+      ],
+      "explanation": "Dans MySQL, un schéma est une base de données. En PostgreSQL au contraire, une base contient plusieurs schémas."
+     },
+     {
+      "id": "97ca2666-2def-537a-9bf3-1b738513ac45",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Pourquoi éviter la commande mysql -u root -pMonSecret ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "28d628cc-d38d-5899-ac5a-5aca5e0643ee",
+        "position": 1,
+        "label": "Elle ne fonctionne pas"
+       },
+       {
+        "id": "88d310b8-7da1-5272-86a8-35d4258a1479",
+        "position": 2,
+        "label": "Le mot de passe apparaît en clair dans l'historique et la liste des processus"
+       },
+       {
+        "id": "dc30f62c-93f7-5847-ac58-a6fe5b29fe56",
+        "position": 3,
+        "label": "Elle se connecte à une autre base"
+       },
+       {
+        "id": "34a467d2-cbc2-5c34-b96e-b167f0aab3bf",
+        "position": 4,
+        "label": "Elle désactive le chiffrement"
+       }
+      ],
+      "correct": [
+       "88d310b8-7da1-5272-86a8-35d4258a1479"
+      ],
+      "explanation": "Avec -p seul, le client demande le mot de passe sans l'afficher. Collé à l'option, il reste visible dans l'historique du terminal et dans la liste des processus."
+     },
+     {
+      "id": "d3098d98-0236-5dfa-8f84-0725ca57929f",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Quelles bases sont des bases système de MySQL, à ne pas modifier à la main ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7f74a2cc-6459-54f2-8c25-ad7b0818aba4",
+        "position": 1,
+        "label": "mysql"
+       },
+       {
+        "id": "5e9c9fa1-1016-528b-9c6c-06bdf59a4cba",
+        "position": 2,
+        "label": "information_schema"
+       },
+       {
+        "id": "24f60121-2602-5ad7-8bdb-2f3bda2cf584",
+        "position": 3,
+        "label": "librairie"
+       },
+       {
+        "id": "f1d73077-9223-50db-8082-9b6c735dc1d8",
+        "position": 4,
+        "label": "performance_schema"
+       }
+      ],
+      "correct": [
+       "7f74a2cc-6459-54f2-8c25-ad7b0818aba4",
+       "5e9c9fa1-1016-528b-9c6c-06bdf59a4cba",
+       "f1d73077-9223-50db-8082-9b6c735dc1d8"
+      ],
+      "explanation": "mysql (comptes et droits), information_schema (description des bases) et performance_schema (mesures) sont gérées par le serveur. librairie est une base utilisateur."
+     },
+     {
+      "id": "e1a89544-d719-511d-b7fe-5db5293b13e3",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Dans le client mysql, que fait \\G à la place du point-virgule ?",
+      "code": "SHOW CREATE TABLE clients\\G",
+      "points": 2,
+      "options": [
+       {
+        "id": "92f29ac1-0aed-598a-b2a4-eccd8bd78d49",
+        "position": 1,
+        "label": "Il exécute la requête en arrière-plan"
+       },
+       {
+        "id": "5cc4102d-1cc2-5af8-b414-f3634bfb3fc1",
+        "position": 2,
+        "label": "Il affiche le résultat verticalement, une colonne par ligne"
+       },
+       {
+        "id": "658dc018-b102-5c5b-8552-fcad853d35b6",
+        "position": 3,
+        "label": "Il enregistre le résultat dans un fichier"
+       },
+       {
+        "id": "84dafd30-5020-5c31-8fff-32f049df5c95",
+        "position": 4,
+        "label": "Il annule l'instruction"
+       }
+      ],
+      "correct": [
+       "5cc4102d-1cc2-5af8-b414-f3634bfb3fc1"
+      ],
+      "explanation": "\\G termine l'instruction comme ; mais affiche chaque colonne sur sa propre ligne : idéal pour les résultats larges comme SHOW CREATE TABLE."
+     },
+     {
+      "id": "9d7f2363-f8c4-5f7f-ac15-9017c578b3df",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle commande exécute un fichier de script depuis l'invite mysql> ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e97fa616-a618-504c-a378-b8c23ff8cb9b",
+        "position": 1,
+        "label": "RUN creation.sql;"
+       },
+       {
+        "id": "f4f74fd8-2721-516d-9930-7df318b3168c",
+        "position": 2,
+        "label": "SOURCE creation.sql;"
+       },
+       {
+        "id": "012fc518-1c82-5f70-8c5c-14e7f3cafc6d",
+        "position": 3,
+        "label": "EXECUTE creation.sql;"
+       },
+       {
+        "id": "27efb0d9-473f-5c8b-a665-c9526d7146ea",
+        "position": 4,
+        "label": "IMPORT creation.sql;"
+       }
+      ],
+      "correct": [
+       "f4f74fd8-2721-516d-9930-7df318b3168c"
+      ],
+      "explanation": "SOURCE (ou \\.) est une commande du client mysql qui lit et exécute un fichier. Depuis le terminal, on peut aussi écrire mysql -u root -p base < creation.sql."
+     },
+     {
+      "id": "30cb65ff-3d83-5207-83f5-0c60f36fb9a6",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quelle est l'équivalent MySQL de la méta-commande \\dt de psql (lister les tables) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8bd6c7ab-3d10-5c2f-84e7-77a7b202c2cb",
+        "position": 1,
+        "label": "SHOW TABLES;"
+       },
+       {
+        "id": "ce91ce0c-5c62-50a7-808c-e63747fee75a",
+        "position": 2,
+        "label": "LIST TABLES;"
+       },
+       {
+        "id": "9dd156a8-5a9f-552b-87d2-745d2a5c4c84",
+        "position": 3,
+        "label": "\\tables"
+       },
+       {
+        "id": "90aa6b08-062d-5653-ab5e-c97a81a12113",
+        "position": 4,
+        "label": "SELECT TABLES;"
+       }
+      ],
+      "correct": [
+       "8bd6c7ab-3d10-5c2f-84e7-77a7b202c2cb"
+      ],
+      "explanation": "SHOW TABLES liste les tables de la base courante. Les méta-commandes \\l, \\dt, \\d sont propres au client psql de PostgreSQL."
+     },
+     {
+      "id": "c4ef78d2-1a3a-5808-b0ac-e3abec687705",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Il est conseillé de désactiver STRICT_TRANS_TABLES pour éviter les erreurs à l'insertion.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "54168717-0d12-5853-9366-18550f3d1493",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "2a6cf62f-5b43-54ad-bf70-55da32c0c204",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "2a6cf62f-5b43-54ad-bf70-55da32c0c204"
+      ],
+      "explanation": "Sans mode strict, MySQL tronque ou remplace silencieusement les valeurs invalides : les erreurs disparaissent mais les données deviennent fausses. Gardez le mode strict."
+     }
+    ]
+   }
+  },
+  {
+   "id": "31f586fe-3acc-5cb7-97e1-7d1c8611e520",
+   "position": 2,
+   "title": "Créer une base et ses tables",
+   "description": "Jeux de caractères et collations, types MySQL, tables InnoDB, AUTO_INCREMENT et clés étrangères.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "1b5d4cc4-590b-55a3-a3d8-3db2aa5264a9",
+     "slug": "base-utf8mb4-collations",
+     "title": "Créer une base : utf8mb4 et collations",
+     "summary": "CREATE DATABASE, jeux de caractères, collations, nommage.",
+     "content_md": "## Créer la base de la librairie\n\n```sql\nCREATE DATABASE librairie\n  CHARACTER SET utf8mb4\n  COLLATE utf8mb4_0900_ai_ci;\n\nUSE librairie;\n```\n\nDeux options accompagnent la création : le **jeu de caractères** (*character set*) et la **collation**. Elles sont si importantes qu'elles méritent une leçon : de mauvais choix donnent des accents illisibles, des emojis refusés ou des recherches qui ne trouvent pas ce qu'elles devraient.\n\nPour éviter une erreur si la base existe déjà, ajoutez `IF NOT EXISTS` ; pour vérifier les options retenues :\n\n```sql\nCREATE DATABASE IF NOT EXISTS librairie CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;\nSHOW CREATE DATABASE librairie;\n```\n\n## Jeu de caractères : toujours utf8mb4\n\nUn **jeu de caractères** définit comment les lettres sont transformées en octets sur le disque. Le standard actuel est **UTF-8**, qui sait représenter toutes les écritures du monde ainsi que les emojis, en utilisant de 1 à 4 octets par caractère.\n\nPiège historique de MySQL : le jeu nommé `utf8` n'est **pas** un UTF-8 complet. C'est un ancien jeu limité à 3 octets par caractère (son vrai nom est `utf8mb3`), incapable de stocker les emojis et certains caractères rares. Le véritable UTF-8 s'appelle **`utf8mb4`** (*mb4* : jusqu'à 4 octets).\n\n| Jeu | Octets par caractère | Emojis | À utiliser ? |\n|---|---|---|---|\n| `utf8mb4` | 1 à 4 | oui | **oui, toujours** |\n| `utf8` / `utf8mb3` | 1 à 3 | non | non (obsolète) |\n| `latin1` | 1 | non | non, sauf ancienne base à maintenir |\n\nDepuis MySQL 8.0, `utf8mb4` est le jeu par défaut du serveur. Le préciser à la création de la base reste une bonne habitude : votre script fonctionnera de la même façon sur un serveur configuré autrement.\n\n> Le jeu de caractères doit être cohérent **de bout en bout** : base, tables, mais aussi connexion du client. Une application qui se connecte en `latin1` à une base `utf8mb4` affichera des caractères corrompus. Au module 5, vous préciserez `charset=utf8mb4` dans la connexion de l'application.\n\n## Collation : comment comparer et trier\n\nLa **collation** fixe les règles de **comparaison** et de **tri** des textes : `'a'` est-il égal à `'A'` ? `'é'` à `'e'` ? Où ranger `'Émile'` dans l'ordre alphabétique ?\n\nLe nom d'une collation se décode ainsi :\n\n| Partie | Signification |\n|---|---|\n| `utf8mb4` | jeu de caractères |\n| `0900` | version 9.0.0 de l'algorithme Unicode de tri (UCA) |\n| `ai` / `as` | *accent insensitive* / *accent sensitive* : ignore ou non les accents |\n| `ci` / `cs` | *case insensitive* / *case sensitive* : ignore ou non la casse |\n| `bin` | comparaison binaire, octet par octet |\n\nAvec la collation par défaut de MySQL 8, `utf8mb4_0900_ai_ci`, les comparaisons ignorent **la casse et les accents** :\n\n```sql\nSELECT 'élève' = 'ELEVE';                                    -- 1 (vrai)\nSELECT 'élève' = 'ELEVE' COLLATE utf8mb4_0900_as_cs;         -- 0 (faux)\n```\n\nEn MySQL, une condition vraie vaut `1` et une condition fausse `0`.\n\nConséquence très concrète : avec `utf8mb4_0900_ai_ci`, la recherche `WHERE ville = 'paris'` trouve `Paris`, et une contrainte `UNIQUE` sur l'email refuse `Amina@Exemple.fr` si `amina@exemple.fr` existe déjà. C'est généralement ce que l'on souhaite pour un site web. Pour un code produit où la casse compte, choisissez une collation `_cs` ou `_bin` sur **cette colonne** :\n\n```sql\nCREATE TABLE coupons (\n  code VARCHAR(20) COLLATE utf8mb4_bin NOT NULL PRIMARY KEY\n);\n```\n\n> **Différence avec PostgreSQL.** Dans PostgreSQL, les comparaisons de textes sont par défaut **sensibles à la casse** : `'Paris' = 'paris'` est faux, et `LIKE` distingue les majuscules (d'où l'opérateur `ILIKE`). Dans MySQL, avec les collations `_ci` par défaut, `=` et `LIKE` ignorent la casse. Une requête migrée d'un SGBD à l'autre peut donc renvoyer un résultat différent.\n\n## Bases, schémas et noms\n\n**En MySQL, une base est un schéma.** `CREATE SCHEMA librairie` et `CREATE DATABASE librairie` sont strictement équivalents. Une même connexion peut lire plusieurs bases du serveur en préfixant les tables : `SELECT * FROM autre_base.clients;`.\n\n> **Différence avec PostgreSQL.** PostgreSQL a trois niveaux : la **base** contient des **schémas** (par défaut `public`), qui contiennent les tables. Une connexion PostgreSQL ne voit qu'une seule base. Un « schéma » MySQL correspond donc plutôt à une base PostgreSQL.\n\nQuelques règles pour nommer bases, tables et colonnes :\n\n- écrivez en **minuscules**, avec des tirets bas : `lignes_commande`, `date_commande` (*snake_case*) ;\n- sous Linux, MySQL distingue la casse des noms de **tables** (ce sont des fichiers) ; sous Windows et macOS, non : les minuscules évitent toute surprise lors d'un changement de serveur ;\n- évitez les accents, espaces et mots réservés (`order`, `group`, `key`…).\n\nSi un nom pose problème, MySQL permet de l'entourer d'**accents graves** (*backticks*) :\n\n```sql\nSELECT `order`, `date de création` FROM `vieille table`;\n```\n\n> **Différence avec PostgreSQL.** PostgreSQL entoure les noms de **guillemets doubles** (`\"order\"`). En MySQL, par défaut, les guillemets doubles délimitent une **chaîne de caractères**, comme les apostrophes. Pour un code portable, réservez les apostrophes aux textes et évitez les noms qui nécessitent d'être entourés.\n\n## Supprimer une base\n\n```sql\nDROP DATABASE IF EXISTS essai;\n```\n\n`DROP DATABASE` supprime **immédiatement et définitivement** la base, toutes ses tables et leurs données, sans demander de confirmation et sans possibilité d'annulation. Avant de l'utiliser sur une base réelle, assurez-vous d'avoir une sauvegarde récente (module 5) et vérifiez deux fois le nom.\n\n## À retenir\n\n- Créez vos bases avec `CHARACTER SET utf8mb4` et une collation `utf8mb4_…` ; `utf8` (alias de `utf8mb3`) est un faux UTF-8.\n- La collation définit comparaisons et tris ; `utf8mb4_0900_ai_ci` ignore casse et accents.\n- Une colonne peut avoir sa propre collation (`utf8mb4_bin` pour un code sensible à la casse).\n- En MySQL, base et schéma sont synonymes ; les noms spéciaux s'entourent d'accents graves.\n- `DROP DATABASE` est définitif : sauvegarde d'abord.\n\n## Exercices\n\n### Exercice 1 — Créer la base du projet\n\nCréez (si elle n'existe pas) une base `reservations` en `utf8mb4` avec la collation `utf8mb4_0900_ai_ci`, puis vérifiez ses options.\n\n```solution-sql\nCREATE DATABASE IF NOT EXISTS reservations\n  CHARACTER SET utf8mb4\n  COLLATE utf8mb4_0900_ai_ci;\nSHOW CREATE DATABASE reservations;\n```\n\n### Exercice 2 — Prévoir le résultat\n\nAvec la collation `utf8mb4_0900_ai_ci`, que valent `'Zoé' = 'zoe'`, `'Zoé' = 'zoe' COLLATE utf8mb4_0900_as_ci` et `'Zoé' LIKE 'z%'` ?\n\n```solution-text\n- 'Zoé' = 'zoe' vaut 1 : la collation ignore la casse (ci) et les accents (ai).\n- Avec utf8mb4_0900_as_ci, les accents comptent mais pas la casse : 'é' ≠ 'e', donc 0.\n- 'Zoé' LIKE 'z%' vaut 1 : LIKE suit la même collation et ignore la casse.\n```\n\n### Exercice 3 — Un emoji refusé\n\nUne ancienne table en `utf8` refuse l'avis « Super livre 👍 ». Expliquez pourquoi et proposez une solution.\n\n```solution-text\nutf8 est l'alias de utf8mb3, limité à 3 octets par caractère ; un emoji en demande 4.\nIl faut convertir la table en utf8mb4, par exemple :\nALTER TABLE avis CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;\n(à tester d'abord sur une copie et après une sauvegarde), et vérifier que la connexion\nde l'application utilise aussi utf8mb4.\n```",
+     "duration_minutes": 35,
+     "position": 1
+    },
+    {
+     "id": "97160dc6-8432-57df-8a5d-ca9e477eb928",
+     "slug": "types-mysql",
+     "title": "Les types de données MySQL",
+     "summary": "Entiers, DECIMAL, textes, ENUM, dates, BOOLEAN, JSON et mode strict.",
+     "content_md": "## Pourquoi bien choisir ses types ?\n\nChaque colonne a un **type** qui détermine les valeurs acceptées, la place occupée sur le disque et les opérations possibles. Un bon type, c'est une base qui **refuse les données absurdes** (un prix « douze » ou une date au 31 février) et des index plus compacts, donc plus rapides.\n\n## Les nombres entiers\n\n| Type | Octets | Plage signée | Plage `UNSIGNED` |\n|---|---|---|---|\n| `TINYINT` | 1 | -128 à 127 | 0 à 255 |\n| `SMALLINT` | 2 | -32 768 à 32 767 | 0 à 65 535 |\n| `MEDIUMINT` | 3 | environ ± 8,3 millions | 0 à environ 16,7 millions |\n| `INT` | 4 | environ ± 2,1 milliards | 0 à environ 4,3 milliards |\n| `BIGINT` | 8 | environ ± 9,2 × 10¹⁸ | 0 à environ 1,8 × 10¹⁹ |\n\nL'attribut **`UNSIGNED`** (non signé) interdit les nombres négatifs et double la plage positive : idéal pour un identifiant, un stock ou une quantité.\n\n```sql\nstock    SMALLINT UNSIGNED NOT NULL DEFAULT 0,\nquantite SMALLINT UNSIGNED NOT NULL\n```\n\n> Vous croiserez dans d'anciens scripts des écritures comme `INT(11)`. Le nombre entre parenthèses n'a jamais limité la valeur : c'était une simple « largeur d'affichage », désormais dépréciée. Écrivez `INT`.\n\n## Les nombres décimaux\n\n- **`DECIMAL(p, s)`** stocke un nombre **exact** de `p` chiffres dont `s` après la virgule : `DECIMAL(6, 2)` va de -9999.99 à 9999.99. C'est **le** type des montants d'argent.\n- **`FLOAT`** et **`DOUBLE`** stockent des nombres **approchés** (virgule flottante) : parfaits pour des mesures scientifiques, à proscrire pour de l'argent, car `0.1 + 0.2` n'y vaut pas exactement `0.3`.\n\n```sql\nprix DECIMAL(6, 2) NOT NULL   -- 12.50 est stocké exactement\n```\n\nMySQL affiche toujours un `DECIMAL` avec toutes ses décimales : `12.5` inséré dans `DECIMAL(6, 2)` s'affiche `12.50`.\n\n## Les textes\n\n| Type | Usage |\n|---|---|\n| `CHAR(n)` | longueur fixe de `n` caractères (au plus 255) : codes de pays `FR`, codes postaux… |\n| `VARCHAR(n)` | longueur variable, au plus `n` **caractères** : noms, emails, titres |\n| `TEXT` | texte long (jusqu'à 64 Ko) : descriptions, avis |\n| `MEDIUMTEXT`, `LONGTEXT` | textes très longs (jusqu'à 16 Mo et 4 Go) |\n| `ENUM('a', 'b', …)` | une valeur parmi une liste fixe |\n\n`VARCHAR` est le choix par défaut. Donnez-lui une limite réaliste : `VARCHAR(255)` pour un email, `VARCHAR(50)` pour un prénom. Les colonnes `TEXT` ont des limites (pas d'index complet sans préciser une longueur de préfixe) : réservez-les aux textes vraiment longs.\n\n`ENUM` limite une colonne à quelques valeurs :\n\n```sql\nstatut ENUM('en_attente', 'payee', 'expediee', 'annulee') NOT NULL DEFAULT 'en_attente'\n```\n\nEn mode strict, insérer `'livree'` provoque une erreur. Pratique, mais ajouter une valeur à la liste impose un `ALTER TABLE` ; pour une liste susceptible d'évoluer souvent, préférez une table de référence avec une clé étrangère.\n\n## Les dates et heures\n\n| Type | Contenu | Exemple |\n|---|---|---|\n| `DATE` | une date | `'2026-11-05'` |\n| `TIME` | une heure (ou une durée) | `'14:30:00'` |\n| `DATETIME` | date et heure, sans fuseau | `'2026-11-05 14:30:00'` |\n| `TIMESTAMP` | date et heure converties en UTC pour le stockage | `'2026-11-05 14:30:00'` |\n| `YEAR` | une année | `2026` |\n\nLe format est toujours `'AAAA-MM-JJ HH:MM:SS'`. Différences entre les deux types date-heure :\n\n- `DATETIME` stocke la valeur **telle quelle** et couvre les années 1000 à 9999 ;\n- `TIMESTAMP` convertit la valeur en UTC à l'enregistrement et la reconvertit dans le **fuseau horaire de la session** à la lecture ; sa plage est limitée de 1970 à **janvier 2038**.\n\nPour une date d'événement (une réservation, une naissance), utilisez `DATE` ou `DATETIME`. Pour horodater automatiquement une ligne :\n\n```sql\ncree_le    DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,\nmodifie_le DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP\n```\n\n`ON UPDATE CURRENT_TIMESTAMP`, propre à MySQL, met la colonne à jour à chaque modification de la ligne.\n\n## Booléens et JSON\n\nMySQL n'a pas de vrai type booléen : **`BOOLEAN` est un synonyme de `TINYINT(1)`**. `TRUE` vaut `1` et `FALSE` vaut `0`.\n\n```sql\nnewsletter BOOLEAN NOT NULL DEFAULT FALSE\n```\n\nLe type **`JSON`** stocke un document JSON validé à l'insertion. Il dépanne pour des données réellement variables (options d'un produit), mais ne remplace pas des colonnes bien typées : on ne peut pas y poser de clé étrangère.\n\n## Le mode strict\n\nAvec le mode strict (`STRICT_TRANS_TABLES`, actif par défaut dans MySQL 8), une valeur invalide provoque une **erreur** :\n\n```sql\nCREATE TABLE test_types (n TINYINT UNSIGNED, nom VARCHAR(5));\nINSERT INTO test_types VALUES (300, 'Amina');      -- erreur : 300 dépasse 255\nINSERT INTO test_types VALUES (12, 'Alexandre');   -- erreur : texte trop long\n```\n\nSans mode strict, MySQL **tronquerait** silencieusement les valeurs (255 et `'Alexa'`) avec un simple avertissement. Si vous héritez d'un serveur configuré ainsi, c'est une source classique de données corrompues.\n\n## Comparaison avec PostgreSQL\n\n| Besoin | MySQL | PostgreSQL |\n|---|---|---|\n| Entier auto-incrémenté | `INT UNSIGNED AUTO_INCREMENT` | `integer GENERATED ALWAYS AS IDENTITY` (ou `serial`) |\n| Petit entier | `TINYINT`, `SMALLINT` | `smallint` (pas de `TINYINT`) |\n| Entier positif | `UNSIGNED` | pas d'`UNSIGNED` : utiliser `CHECK (x >= 0)` |\n| Montant | `DECIMAL(8, 2)` | `numeric(8, 2)` |\n| Texte | `VARCHAR(n)`, `TEXT` | `varchar(n)`, `text` (sans limite pratique) |\n| Date et heure | `DATETIME` / `TIMESTAMP` | `timestamp` / `timestamptz` |\n| Booléen | `BOOLEAN` = `TINYINT(1)` | vrai type `boolean` |\n| Liste de valeurs | `ENUM(...)` dans la colonne | `CREATE TYPE ... AS ENUM` |\n| JSON | `JSON` | `json` et `jsonb` (indexable) |\n\n## À retenir\n\n- Entiers : choisissez la taille utile et ajoutez `UNSIGNED` pour les valeurs jamais négatives.\n- Argent : **`DECIMAL`**, jamais `FLOAT` ou `DOUBLE`.\n- Textes : `VARCHAR(n)` par défaut, `TEXT` pour les longs contenus, `ENUM` pour une petite liste stable.\n- Dates : `DATE`, `DATETIME` ; `TIMESTAMP` dépend du fuseau de la session et s'arrête en 2038.\n- `BOOLEAN` est un `TINYINT(1)` ; gardez le **mode strict** activé.\n\n## Exercices\n\n### Exercice 1 — Choisir les types\n\nProposez un type pour : l'âge d'une personne, le prix d'une nuit d'hôtel, un code postal français, la date d'arrivée d'un séjour, une note de 1 à 5 étoiles, la description d'un logement.\n\n```solution-text\n- Âge : TINYINT UNSIGNED (0 à 255 suffit largement).\n- Prix d'une nuit : DECIMAL(7, 2) (montant exact, jusqu'à 99 999.99).\n- Code postal : CHAR(5) — c'est un code, pas un nombre (75001, mais aussi 01000 avec son zéro initial).\n- Date d'arrivée : DATE.\n- Note de 1 à 5 : TINYINT UNSIGNED avec CHECK (note BETWEEN 1 AND 5).\n- Description : TEXT.\n```\n\n### Exercice 2 — Le piège du code postal\n\nPourquoi stocker le code postal `01000` (Bourg-en-Bresse) dans une colonne `INT` est-il une erreur ?\n\n```solution-text\nUn INT ne conserve pas les zéros initiaux : 01000 serait enregistré et affiché 1000.\nDe plus, on ne fait jamais de calcul sur un code postal. C'est un identifiant textuel :\nCHAR(5) (ou VARCHAR(10) pour accepter des codes étrangers) est le bon choix.\n```\n\n### Exercice 3 — Traduire depuis PostgreSQL\n\nTraduisez en MySQL cette définition de colonnes PostgreSQL : `id integer GENERATED ALWAYS AS IDENTITY PRIMARY KEY, actif boolean NOT NULL DEFAULT true, montant numeric(8,2) NOT NULL CHECK (montant >= 0), cree_le timestamp NOT NULL DEFAULT now()`.\n\n```solution-sql\nid      INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,\nactif   BOOLEAN NOT NULL DEFAULT TRUE,\nmontant DECIMAL(8, 2) NOT NULL CHECK (montant >= 0),\ncree_le DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "d23aec0b-edee-5ffd-97a9-7ca33b4d1379",
+     "slug": "create-table-innodb",
+     "title": "Créer des tables InnoDB reliées",
+     "summary": "AUTO_INCREMENT, contraintes, clés étrangères, ALTER TABLE.",
+     "content_md": "## La structure d'un CREATE TABLE MySQL\n\nVoici la table des clients de la librairie :\n\n```sql\nCREATE TABLE clients (\n  id         INT UNSIGNED NOT NULL AUTO_INCREMENT,\n  prenom     VARCHAR(50)  NOT NULL,\n  nom        VARCHAR(50)  NOT NULL,\n  email      VARCHAR(255) NOT NULL,\n  ville      VARCHAR(80)  NULL,\n  inscrit_le DATE         NOT NULL,\n  PRIMARY KEY (id),\n  UNIQUE KEY uq_clients_email (email)\n) ENGINE = InnoDB\n  DEFAULT CHARSET = utf8mb4\n  COLLATE = utf8mb4_0900_ai_ci;\n```\n\n- **`AUTO_INCREMENT`** : si vous n'indiquez pas d'`id` à l'insertion, MySQL prend le compteur de la table et l'augmente de 1. Une table n'a qu'une colonne `AUTO_INCREMENT`, qui doit être indexée (en pratique, la clé primaire).\n- **`PRIMARY KEY (id)`** : identifie chaque ligne ; implique `NOT NULL` et unicité.\n- **`UNIQUE KEY uq_clients_email (email)`** : deux clients ne peuvent pas avoir le même email. Nommer la contrainte rend les messages d'erreur lisibles.\n- **`ENGINE = InnoDB`** : le moteur (c'est celui par défaut, mais l'écrire documente le choix).\n- `DEFAULT CHARSET` et `COLLATE` : facultatifs si la base les définit déjà ; la table en hérite.\n\n## Les contraintes\n\n| Contrainte | Rôle |\n|---|---|\n| `NOT NULL` | valeur obligatoire |\n| `DEFAULT valeur` | valeur utilisée si la colonne est absente de l'`INSERT` |\n| `PRIMARY KEY` | identifiant unique de la ligne |\n| `UNIQUE` | pas de doublon dans la colonne (les `NULL` restent autorisés) |\n| `CHECK (condition)` | condition vérifiée à chaque écriture |\n| `FOREIGN KEY … REFERENCES` | la valeur doit exister dans une autre table |\n\n> Les contraintes `CHECK` ne sont réellement **appliquées** qu'à partir de MySQL 8.0.16. Les versions antérieures les acceptaient dans la syntaxe… puis les ignoraient. Méfiez-vous des vieux serveurs.\n\n## Le catalogue et les commandes\n\n```sql\nCREATE TABLE livres (\n  id     INT UNSIGNED NOT NULL AUTO_INCREMENT,\n  titre  VARCHAR(200) NOT NULL,\n  auteur VARCHAR(100) NOT NULL,\n  genre  VARCHAR(40)  NOT NULL,\n  prix   DECIMAL(6, 2) NOT NULL,\n  stock  SMALLINT UNSIGNED NOT NULL DEFAULT 0,\n  PRIMARY KEY (id),\n  CONSTRAINT ck_livres_prix CHECK (prix >= 0)\n) ENGINE = InnoDB;\n\nCREATE TABLE commandes (\n  id            INT UNSIGNED NOT NULL AUTO_INCREMENT,\n  client_id     INT UNSIGNED NOT NULL,\n  date_commande DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,\n  statut        ENUM('en_attente', 'payee', 'expediee', 'annulee') NOT NULL DEFAULT 'en_attente',\n  PRIMARY KEY (id),\n  CONSTRAINT fk_commandes_client FOREIGN KEY (client_id)\n    REFERENCES clients (id)\n    ON DELETE RESTRICT\n    ON UPDATE CASCADE\n) ENGINE = InnoDB;\n\nCREATE TABLE lignes_commande (\n  commande_id   INT UNSIGNED NOT NULL,\n  livre_id      INT UNSIGNED NOT NULL,\n  quantite      SMALLINT UNSIGNED NOT NULL,\n  prix_unitaire DECIMAL(6, 2) NOT NULL,\n  PRIMARY KEY (commande_id, livre_id),\n  CONSTRAINT ck_lignes_quantite CHECK (quantite > 0),\n  CONSTRAINT fk_lignes_commande FOREIGN KEY (commande_id)\n    REFERENCES commandes (id) ON DELETE CASCADE,\n  CONSTRAINT fk_lignes_livre FOREIGN KEY (livre_id)\n    REFERENCES livres (id)\n) ENGINE = InnoDB;\n```\n\nLes tables doivent être créées **dans l'ordre des dépendances** : `clients` et `livres` d'abord, puis `commandes`, puis `lignes_commande`. Une clé étrangère ne peut pas référencer une table qui n'existe pas encore.\n\n## Comprendre les clés étrangères\n\nUne **clé étrangère** (*foreign key*) relie une colonne à la clé primaire d'une autre table. InnoDB vérifie alors à chaque écriture que la relation reste cohérente.\n\nLes **actions référentielles** disent quoi faire quand la ligne parente change :\n\n| Action | Si le parent est supprimé (`ON DELETE`) ou modifié (`ON UPDATE`) |\n|---|---|\n| `RESTRICT` / `NO ACTION` | refuser l'opération tant que des lignes enfants existent (par défaut) |\n| `CASCADE` | répercuter : supprimer ou modifier aussi les lignes enfants |\n| `SET NULL` | mettre la colonne enfant à `NULL` (elle doit l'accepter) |\n\nIci, on ne peut pas supprimer un client qui a des commandes (`RESTRICT`), mais supprimer une commande supprime ses lignes (`CASCADE`) : une ligne de commande n'a pas de sens seule.\n\nTrois règles propres à MySQL :\n\n1. La colonne enfant et la colonne parente doivent avoir **exactement le même type**, signe compris : `INT UNSIGNED` des deux côtés. Un `INT` qui référence un `INT UNSIGNED` est refusé.\n2. InnoDB a besoin d'un **index** sur la colonne enfant ; s'il n'en existe pas, il le **crée automatiquement**.\n3. Les clés étrangères n'existent qu'avec **InnoDB**.\n\n## Une clé primaire composée\n\nDans `lignes_commande`, la clé primaire porte sur **deux colonnes** : `(commande_id, livre_id)`. Un même livre ne peut donc apparaître qu'une fois par commande ; pour en commander deux, on augmente `quantite`. Cette table réalise une relation **plusieurs-à-plusieurs** : une commande contient plusieurs livres, un livre figure dans plusieurs commandes.\n\nRemarquez aussi `prix_unitaire` : on recopie le prix **au moment de la commande**. Si le prix du livre change demain, les anciennes commandes gardent le montant réellement payé.\n\n## Vérifier et modifier une table\n\n```sql\nSHOW TABLES;\nDESCRIBE commandes;\nSHOW CREATE TABLE lignes_commande\\G\n```\n\n`ALTER TABLE` modifie une table existante :\n\n```sql\nALTER TABLE clients ADD COLUMN telephone VARCHAR(20) NULL AFTER email;\nALTER TABLE clients MODIFY COLUMN telephone VARCHAR(25) NULL;\nALTER TABLE clients RENAME COLUMN telephone TO tel;\nALTER TABLE clients DROP COLUMN tel;\nALTER TABLE livres ADD CONSTRAINT ck_livres_stock CHECK (stock < 10000);\n```\n\n`AFTER email` (propre à MySQL) place la nouvelle colonne à un endroit précis ; sans lui, elle est ajoutée en dernier. `MODIFY` redéfinit la colonne entièrement : répétez `NOT NULL`, `DEFAULT`… sinon ils sont perdus.\n\n> **Différence avec PostgreSQL.** PostgreSQL permet d'annuler un `CREATE TABLE` ou un `ALTER TABLE` dans une transaction (`ROLLBACK`). En MySQL, les instructions de structure (`CREATE`, `ALTER`, `DROP`…) provoquent une **validation implicite** : elles ne s'annulent pas. Testez vos modifications de structure sur une copie.\n\n## Le compteur AUTO_INCREMENT\n\nQuelques comportements à connaître :\n\n- les identifiants ne sont **jamais réutilisés** : si vous supprimez le client 6, le prochain aura l'identifiant 7 ;\n- une insertion annulée (erreur, `ROLLBACK`) peut **consommer** un numéro : il peut y avoir des « trous » ;\n- `LAST_INSERT_ID()` renvoie le dernier identifiant généré **par votre connexion** (module 3).\n\nNe donnez donc jamais de sens aux numéros (« le client 100 est le centième inscrit ») : ce sont de simples identifiants.\n\n## À retenir\n\n- `CREATE TABLE … ENGINE = InnoDB` avec `id INT UNSIGNED NOT NULL AUTO_INCREMENT` et `PRIMARY KEY (id)`.\n- Nommez vos contraintes (`uq_…`, `ck_…`, `fk_…`) : les erreurs deviennent lisibles.\n- Une clé étrangère exige des types identiques (signe compris) ; InnoDB crée l'index manquant.\n- `ON DELETE RESTRICT` protège les parents ; `ON DELETE CASCADE` supprime les enfants.\n- Les instructions de structure ne s'annulent pas en MySQL (validation implicite).\n\n## Exercices\n\n### Exercice 1 — Table des avis\n\nCréez une table `avis` : identifiant auto-incrémenté, client (obligatoire), livre (obligatoire), note de 1 à 5, commentaire facultatif, date de publication remplie automatiquement. Un client ne peut laisser qu'un avis par livre. Supprimer un livre supprime ses avis.\n\n```solution-sql\nCREATE TABLE avis (\n  id          INT UNSIGNED NOT NULL AUTO_INCREMENT,\n  client_id   INT UNSIGNED NOT NULL,\n  livre_id    INT UNSIGNED NOT NULL,\n  note        TINYINT UNSIGNED NOT NULL,\n  commentaire TEXT NULL,\n  publie_le   DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,\n  PRIMARY KEY (id),\n  UNIQUE KEY uq_avis_client_livre (client_id, livre_id),\n  CONSTRAINT ck_avis_note CHECK (note BETWEEN 1 AND 5),\n  CONSTRAINT fk_avis_client FOREIGN KEY (client_id) REFERENCES clients (id),\n  CONSTRAINT fk_avis_livre FOREIGN KEY (livre_id) REFERENCES livres (id) ON DELETE CASCADE\n) ENGINE = InnoDB;\n```\n\n### Exercice 2 — Trouver l'erreur\n\nPourquoi MySQL refuse-t-il cette table ? Corrigez-la.\n\n```sql\nCREATE TABLE paiements (\n  id          INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,\n  commande_id INT NOT NULL,\n  montant     DECIMAL(8, 2) NOT NULL,\n  CONSTRAINT fk_paiements_commande FOREIGN KEY (commande_id) REFERENCES commandes (id)\n) ENGINE = InnoDB;\n```\n\n```solution-sql\n-- commandes.id est INT UNSIGNED, mais commande_id est INT (signé) :\n-- les deux colonnes d'une clé étrangère doivent avoir exactement le même type.\nCREATE TABLE paiements (\n  id          INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,\n  commande_id INT UNSIGNED NOT NULL,\n  montant     DECIMAL(8, 2) NOT NULL,\n  CONSTRAINT fk_paiements_commande FOREIGN KEY (commande_id) REFERENCES commandes (id)\n) ENGINE = InnoDB;\n```\n\n### Exercice 3 — Faire évoluer une table\n\nAjoutez à `livres` une colonne `isbn` de 13 caractères, facultative mais unique, placée juste après le titre.\n\n```solution-sql\nALTER TABLE livres\n  ADD COLUMN isbn CHAR(13) NULL AFTER titre,\n  ADD CONSTRAINT uq_livres_isbn UNIQUE (isbn);\n-- Plusieurs livres peuvent rester sans ISBN : UNIQUE accepte plusieurs NULL.\n```",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "0472d87b-40fa-5b5c-9ab8-04f664fc7c18",
+    "title": "Quiz — Créer une base et ses tables",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "143f6e9d-ca11-5b8a-adc2-7fdf0d0083c8",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel jeu de caractères choisir pour stocker du texte en français avec des emojis ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0eb7573c-1d78-58ce-9bc7-8a8fff304eef",
+        "position": 1,
+        "label": "utf8"
+       },
+       {
+        "id": "82b316f7-3aae-5da0-b525-3d78ac3c5841",
+        "position": 2,
+        "label": "latin1"
+       },
+       {
+        "id": "daa37752-6ead-5486-a0c6-586533b18af4",
+        "position": 3,
+        "label": "utf8mb4"
+       },
+       {
+        "id": "848fcdef-48d1-5a4e-9767-a127efb34b21",
+        "position": 4,
+        "label": "ascii"
+       }
+      ],
+      "correct": [
+       "daa37752-6ead-5486-a0c6-586533b18af4"
+      ],
+      "explanation": "utf8mb4 est le véritable UTF-8 (jusqu'à 4 octets). utf8 est un alias de utf8mb3, limité à 3 octets : il refuse les emojis."
+     },
+     {
+      "id": "a09cbae5-c485-5688-afb6-4cc9192af93d",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Avec la collation utf8mb4_0900_ai_ci, que vaut 'Héloïse' = 'heloise' ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c5646db6-7056-5af4-99ea-416d54602c95",
+        "position": 1,
+        "label": "0"
+       },
+       {
+        "id": "aa502b1a-35a0-51e1-80fc-89e77edd3187",
+        "position": 2,
+        "label": "1"
+       },
+       {
+        "id": "b0f8fe56-6374-5e67-879c-fcc0bebbe7c4",
+        "position": 3,
+        "label": "NULL"
+       },
+       {
+        "id": "b64175cf-9f5d-5adb-b736-0e304004c988",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "aa502b1a-35a0-51e1-80fc-89e77edd3187"
+      ],
+      "explanation": "ai = insensible aux accents, ci = insensible à la casse : les deux textes sont considérés comme égaux, la comparaison vaut 1."
+     },
+     {
+      "id": "f80f2c0a-dff3-5def-a706-0b495413355e",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quel type utiliser pour un prix ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0cfebdfb-e376-5979-9e90-1de053b29696",
+        "position": 1,
+        "label": "FLOAT"
+       },
+       {
+        "id": "fa4123fc-0f3b-559a-8bbb-4f03ca4c1795",
+        "position": 2,
+        "label": "DOUBLE"
+       },
+       {
+        "id": "5dda101f-54e6-581d-8f56-0b104e32adc5",
+        "position": 3,
+        "label": "DECIMAL(8, 2)"
+       },
+       {
+        "id": "c1bf67e8-81fb-5147-aa64-0f2e1e97747f",
+        "position": 4,
+        "label": "VARCHAR(10)"
+       }
+      ],
+      "correct": [
+       "5dda101f-54e6-581d-8f56-0b104e32adc5"
+      ],
+      "explanation": "DECIMAL stocke un nombre exact. FLOAT et DOUBLE sont approchés et créent des erreurs d'arrondi ; un VARCHAR empêche les calculs et accepte n'importe quoi."
+     },
+     {
+      "id": "6a934b33-3d23-5f2a-8cb5-6e6a54844e1d",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur AUTO_INCREMENT sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a07dd536-66e8-5fea-ab8d-a2cc90286d32",
+        "position": 1,
+        "label": "Les identifiants supprimés sont réutilisés"
+       },
+       {
+        "id": "5d66af0e-b854-500a-a6a4-c45c430b0b20",
+        "position": 2,
+        "label": "Une insertion annulée peut laisser un trou dans la numérotation"
+       },
+       {
+        "id": "20203876-c700-51a6-b8a4-ace81a217a47",
+        "position": 3,
+        "label": "LAST_INSERT_ID() renvoie le dernier identifiant généré par votre connexion"
+       },
+       {
+        "id": "46207156-a63c-53bc-b98c-121bb466c666",
+        "position": 4,
+        "label": "Une table peut avoir plusieurs colonnes AUTO_INCREMENT"
+       }
+      ],
+      "correct": [
+       "5d66af0e-b854-500a-a6a4-c45c430b0b20",
+       "20203876-c700-51a6-b8a4-ace81a217a47"
+      ],
+      "explanation": "Le compteur ne recule jamais : pas de réutilisation, et des trous sont possibles. LAST_INSERT_ID() est propre à chaque connexion. Une table n'a qu'une colonne AUTO_INCREMENT."
+     },
+     {
+      "id": "cd6e51eb-3096-5a81-aca4-00d87a09e650",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Pourquoi cette clé étrangère est-elle refusée ?",
+      "code": "-- commandes.id est INT UNSIGNED\nclient_ref INT NOT NULL,\nFOREIGN KEY (client_ref) REFERENCES commandes (id)",
+      "points": 2,
+      "options": [
+       {
+        "id": "6bb4dca8-a246-5c17-a18d-248a12ae5a4b",
+        "position": 1,
+        "label": "Il manque ON DELETE"
+       },
+       {
+        "id": "649cfad2-8baf-55a8-bd04-8ac9b23af5db",
+        "position": 2,
+        "label": "Les types diffèrent : INT et INT UNSIGNED"
+       },
+       {
+        "id": "5cc02c98-4231-5169-86ef-f64daa3c72cd",
+        "position": 3,
+        "label": "Une clé étrangère ne peut pas être NOT NULL"
+       },
+       {
+        "id": "4c4ef5c8-a284-5a9c-9664-fb7a51ff2dac",
+        "position": 4,
+        "label": "Le nom de la colonne doit être id"
+       }
+      ],
+      "correct": [
+       "649cfad2-8baf-55a8-bd04-8ac9b23af5db"
+      ],
+      "explanation": "MySQL exige des types identiques, signe compris, pour les deux colonnes d'une clé étrangère. ON DELETE est facultatif (RESTRICT par défaut)."
+     },
+     {
+      "id": "16b5b780-edf7-5c74-b7a7-03a80de541f2",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Avec ON DELETE CASCADE sur lignes_commande.commande_id, que se passe-t-il quand on supprime une commande ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7f975bc2-ab12-5815-9ea3-921dc41b0a39",
+        "position": 1,
+        "label": "La suppression est refusée"
+       },
+       {
+        "id": "010567bc-232f-5fcb-85ab-921fd92313a5",
+        "position": 2,
+        "label": "Les lignes de la commande sont supprimées aussi"
+       },
+       {
+        "id": "f65f5550-3d61-5253-89aa-593cef23603d",
+        "position": 3,
+        "label": "Les lignes gardent commande_id à NULL"
+       },
+       {
+        "id": "10359792-c18e-5b26-8ddb-bec54b54503e",
+        "position": 4,
+        "label": "Rien ne se passe pour les lignes"
+       }
+      ],
+      "correct": [
+       "010567bc-232f-5fcb-85ab-921fd92313a5"
+      ],
+      "explanation": "CASCADE répercute la suppression du parent sur ses enfants. RESTRICT la refuserait, SET NULL mettrait la colonne à NULL."
+     },
+     {
+      "id": "74a2ac79-1d19-5e07-bc0c-01d08d28cd5f",
+      "position": 7,
+      "kind": "true_false",
+      "prompt": "En MySQL, BOOLEAN est un vrai type distinct, comme en PostgreSQL.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "171c78eb-f976-5eff-b5c2-14783e3e96cb",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "ee61572f-bd56-5f8d-a407-66264745094d",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "ee61572f-bd56-5f8d-a407-66264745094d"
+      ],
+      "explanation": "BOOLEAN est un synonyme de TINYINT(1) : TRUE vaut 1 et FALSE vaut 0. PostgreSQL possède un vrai type boolean."
+     },
+     {
+      "id": "d586c3c4-1bcc-5784-a99e-ae9e447ad42e",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quel type a une plage limitée à janvier 2038 et dépend du fuseau horaire de la session ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6af2bc55-fc5e-579c-bb42-621c3b18115a",
+        "position": 1,
+        "label": "DATE"
+       },
+       {
+        "id": "ab9d73a2-032e-5459-8d6b-f16115aaefd8",
+        "position": 2,
+        "label": "DATETIME"
+       },
+       {
+        "id": "80f08b70-e82d-5f71-b35e-2906bd86d94d",
+        "position": 3,
+        "label": "TIMESTAMP"
+       },
+       {
+        "id": "402ad360-e105-5056-b757-89ca242e4c13",
+        "position": 4,
+        "label": "YEAR"
+       }
+      ],
+      "correct": [
+       "80f08b70-e82d-5f71-b35e-2906bd86d94d"
+      ],
+      "explanation": "TIMESTAMP stocke en UTC et convertit selon le fuseau de la session ; sa plage s'arrête en 2038. DATETIME stocke la valeur telle quelle, de l'an 1000 à 9999."
+     },
+     {
+      "id": "3fad1e1c-4dfe-5cb8-9d47-ef18cf3c13bc",
+      "position": 9,
+      "kind": "single",
+      "prompt": "En MySQL (configuration par défaut), comment entourer un nom de colonne qui est un mot réservé, comme order ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b9a5fc85-ef6f-562b-a516-de864cb1e3f2",
+        "position": 1,
+        "label": "\"order\""
+       },
+       {
+        "id": "1dfbdd62-90c4-5be6-ac13-ca2f9b26a16c",
+        "position": 2,
+        "label": "'order'"
+       },
+       {
+        "id": "ca5ff9ff-a75d-5660-a184-ab742e185381",
+        "position": 3,
+        "label": "`order`"
+       },
+       {
+        "id": "a9244077-5aab-5e0f-8d9d-e355fa7ee430",
+        "position": 4,
+        "label": "[order]"
+       }
+      ],
+      "correct": [
+       "ca5ff9ff-a75d-5660-a184-ab742e185381"
+      ],
+      "explanation": "MySQL utilise les accents graves (backticks). Les guillemets doubles délimitent une chaîne par défaut ; les crochets sont propres à SQL Server ; PostgreSQL utilise les guillemets doubles."
+     },
+     {
+      "id": "3761f143-c148-5546-a6ea-d6a04c2d2e77",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Que se passe-t-il si l'on exécute ROLLBACK après un ALTER TABLE dans une transaction MySQL ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0e3315e2-f2ab-5502-80b2-8d532322b3ba",
+        "position": 1,
+        "label": "La modification de structure est annulée"
+       },
+       {
+        "id": "f8b8e7fc-14c9-5850-9a84-b6a3d22c98bd",
+        "position": 2,
+        "label": "La modification reste : ALTER TABLE a provoqué une validation implicite"
+       },
+       {
+        "id": "791783b5-9c06-5b72-b3cb-c8f5ec83d823",
+        "position": 3,
+        "label": "MySQL redémarre"
+       },
+       {
+        "id": "0a9c92a5-17ec-5c62-ab3c-8d331d29e64b",
+        "position": 4,
+        "label": "La table est supprimée"
+       }
+      ],
+      "correct": [
+       "f8b8e7fc-14c9-5850-9a84-b6a3d22c98bd"
+      ],
+      "explanation": "En MySQL, les instructions de structure (CREATE, ALTER, DROP) valident implicitement la transaction : elles ne s'annulent pas. PostgreSQL, lui, permet d'annuler ces instructions."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ba165977-0e34-519d-ad10-4da9e79bc20d",
+   "position": 3,
+   "title": "Manipuler et interroger les données",
+   "description": "Insérer, lire, modifier et supprimer, utiliser les transactions, puis réviser jointures et agrégations.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "2d58893e-98eb-50a4-a6fa-65a556f6b932",
+     "slug": "insert-select",
+     "title": "Insérer et lire des données",
+     "summary": "INSERT, LAST_INSERT_ID, ON DUPLICATE KEY UPDATE, SELECT à la mode MySQL.",
+     "content_md": "## Remplir la librairie\n\nLes tables du module 2 sont vides. Exécutez ce script une fois (dans Workbench ou avec `SOURCE`) : il servira à tous les exemples de la suite.\n\n```sql\nUSE librairie;\n\nINSERT INTO clients (prenom, nom, email, ville, inscrit_le) VALUES\n  ('Amina', 'Benali', 'amina@exemple.fr', 'Paris',     '2025-01-12'),\n  ('Lucas', 'Martin', 'lucas@exemple.fr', 'Lyon',      '2025-02-03'),\n  ('Sofia', 'Rossi',  'sofia@exemple.fr', 'Paris',     '2025-03-18'),\n  ('Karim', 'Haddad', 'karim@exemple.fr', 'Marseille', '2025-05-07'),\n  ('Emma',  'Dubois', 'emma@exemple.fr',  'Lille',     '2025-06-21'),\n  ('Yanis', 'Morel',  'yanis@exemple.fr', NULL,        '2025-09-30');\n\nINSERT INTO livres (titre, auteur, genre, prix, stock) VALUES\n  ('Le Petit Prince',          'Antoine de Saint-Exupéry', 'Jeunesse',     8.90, 12),\n  ('Les Misérables',           'Victor Hugo',              'Roman',       12.50,  5),\n  ('Germinal',                 'Émile Zola',               'Roman',        9.80,  0),\n  ('Apprendre SQL',            'Claire Petit',             'Informatique', 34.00, 7),\n  ('Python facile',            'Marc Leroy',               'Informatique', 29.90, 3),\n  ('Astérix le Gaulois',       'Goscinny et Uderzo',       'BD',          10.95,  9),\n  ('Le Comte de Monte-Cristo', 'Alexandre Dumas',          'Roman',       14.20,  4);\n\nINSERT INTO commandes (client_id, date_commande, statut) VALUES\n  (1, '2026-09-02 10:15:00', 'expediee'),\n  (2, '2026-09-05 14:30:00', 'expediee'),\n  (1, '2026-09-20 09:05:00', 'payee'),\n  (3, '2026-10-01 18:45:00', 'expediee'),\n  (4, '2026-10-03 11:20:00', 'annulee'),\n  (5, '2026-10-15 16:00:00', 'payee'),\n  (2, '2026-10-28 08:50:00', 'en_attente');\n\nINSERT INTO lignes_commande (commande_id, livre_id, quantite, prix_unitaire) VALUES\n  (1, 1, 1,  8.90), (1, 4, 1, 34.00),\n  (2, 2, 2, 12.50),\n  (3, 5, 1, 29.90), (3, 6, 2, 10.95),\n  (4, 7, 1, 14.20), (4, 1, 1,  8.90),\n  (5, 3, 1,  9.80),\n  (6, 4, 1, 34.00), (6, 5, 1, 29.90),\n  (7, 6, 3, 10.95);\n```\n\nAucune colonne `id` n'est fournie pour `clients`, `livres` et `commandes` : `AUTO_INCREMENT` numérote les lignes 1, 2, 3… dans l'ordre d'insertion. C'est pourquoi les commandes peuvent référencer le client 1 (Amina) ou le livre 4 (*Apprendre SQL*).\n\n> Sur une base qui a déjà servi (lignes supprimées, insertions annulées), les numéros pourraient commencer plus loin. Pour repartir de zéro, supprimez et recréez la base avec le script du module 2.\n\n## INSERT : les formes à connaître\n\n> Les exemples d'insertion de cette leçon qui suivent le script modifieraient les résultats affichés plus loin. Pour garder la librairie identique, exécutez-les entre `START TRANSACTION;` et `ROLLBACK;` (expliqué à la leçon suivante), ou contentez-vous de les lire.\n\n**Toujours lister les colonnes** : la requête reste juste si l'on ajoute une colonne à la table plus tard. Une seule instruction peut insérer **plusieurs lignes**, ce qui est bien plus rapide que de multiples `INSERT`.\n\nMySQL accepte aussi une syntaxe propre, `INSERT … SET`, lisible pour une seule ligne :\n\n```sql\nINSERT INTO livres SET titre = 'Le Horla', auteur = 'Guy de Maupassant',\n                       genre = 'Nouvelles', prix = 4.50, stock = 6;\n```\n\n## Récupérer l'identifiant généré\n\nAprès une insertion, `LAST_INSERT_ID()` renvoie l'identifiant que vient de générer **votre connexion**, même si d'autres clients insèrent en même temps :\n\n```sql\nINSERT INTO commandes (client_id) VALUES (6);\nSELECT LAST_INSERT_ID();\n```\n\nPour un `INSERT` de plusieurs lignes, elle renvoie l'identifiant de la **première** ligne insérée. Les applications l'utilisent pour enchaîner les insertions : créer une commande, puis ses lignes (module 5).\n\n> **Différence avec PostgreSQL.** PostgreSQL renvoie l'identifiant directement avec `INSERT … RETURNING id`. MySQL ne connaît pas `RETURNING` : on utilise `LAST_INSERT_ID()` (ou la fonction équivalente du connecteur, comme `lastInsertId()` en PHP).\n\n## Insérer ou mettre à jour : ON DUPLICATE KEY UPDATE\n\nImaginons une table qui compte les consultations de chaque fiche livre :\n\n```sql\nCREATE TABLE vues_livres (\n  livre_id INT UNSIGNED NOT NULL PRIMARY KEY,\n  nb       INT UNSIGNED NOT NULL,\n  CONSTRAINT fk_vues_livre FOREIGN KEY (livre_id) REFERENCES livres (id)\n) ENGINE = InnoDB;\n\nINSERT INTO vues_livres (livre_id, nb) VALUES (4, 1)\nON DUPLICATE KEY UPDATE nb = nb + 1;\n```\n\nLa première exécution insère la ligne `(4, 1)`. Les suivantes provoquent un conflit sur la clé primaire : au lieu d'une erreur, MySQL exécute la partie `UPDATE` et incrémente `nb`. Le client indique 1 ligne affectée pour une insertion et 2 pour une mise à jour.\n\nDeux variantes à manier avec prudence :\n\n- `INSERT IGNORE` transforme les erreurs (doublon, valeur invalide…) en simples avertissements : la ligne fautive est **silencieusement** abandonnée ;\n- `REPLACE` **supprime** la ligne existante puis en insère une nouvelle : les colonnes non fournies reprennent leur valeur par défaut, et les clés étrangères en `ON DELETE CASCADE` peuvent supprimer des lignes liées.\n\n> **Différence avec PostgreSQL.** L'équivalent PostgreSQL s'écrit `INSERT … ON CONFLICT (livre_id) DO UPDATE SET nb = vues_livres.nb + 1`.\n\n## Lire les données : rappel et particularités MySQL\n\n`SELECT` fonctionne comme dans tout SGBD. Les clients :\n\n```sql\nSELECT id, prenom, nom, ville FROM clients;\n```\n\n```text\n+----+--------+--------+-----------+\n| id | prenom | nom    | ville     |\n+----+--------+--------+-----------+\n|  1 | Amina  | Benali | Paris     |\n|  2 | Lucas  | Martin | Lyon      |\n|  3 | Sofia  | Rossi  | Paris     |\n|  4 | Karim  | Haddad | Marseille |\n|  5 | Emma   | Dubois | Lille     |\n|  6 | Yanis  | Morel  | NULL      |\n+----+--------+--------+-----------+\n```\n\nLes résultats sont présentés tels que les affiche le client `mysql` en format tableau (option `-t`, ou en mode interactif). Ce client calcule la largeur des colonnes en octets : une colonne qui contient des lettres accentuées peut paraître un peu plus large que nécessaire.\n\n**Concaténer.** Par défaut, MySQL n'utilise pas `||` pour concaténer (c'est un ancien synonyme de `OR`) : on écrit `CONCAT`. Attention, `CONCAT` renvoie `NULL` dès qu'un argument est `NULL` ; `CONCAT_WS` (*with separator*) ignore les `NULL`.\n\n```sql\nSELECT CONCAT(prenom, ' ', nom) AS client,\n       IFNULL(ville, 'non renseignée') AS ville\nFROM clients\nORDER BY nom\nLIMIT 3;\n```\n\n```text\n+--------------+-----------+\n| client       | ville     |\n+--------------+-----------+\n| Amina Benali | Paris     |\n| Emma Dubois  | Lille     |\n| Karim Haddad | Marseille |\n+--------------+-----------+\n```\n\n`IFNULL(a, b)` est la version MySQL à deux arguments de `COALESCE`, qui fonctionne aussi.\n\n**Paginer.** MySQL accepte `LIMIT n OFFSET d` et une forme courte, `LIMIT d, n`, où le **décalage vient en premier** :\n\n```sql\nSELECT titre, prix\nFROM livres\nORDER BY prix DESC\nLIMIT 2, 2;      -- identique à LIMIT 2 OFFSET 2 : saute 2 lignes, en garde 2\n```\n\n```text\n+--------------------------+-------+\n| titre                    | prix  |\n+--------------------------+-------+\n| Le Comte de Monte-Cristo | 14.20 |\n| Les Misérables           | 12.50 |\n+--------------------------+-------+\n```\n\n**Casse.** Avec la collation par défaut, `WHERE ville = 'paris'` trouve les clients de Paris (module 2).\n\n**Division.** En MySQL, `/` donne toujours un résultat décimal : `7 / 2` vaut `3.5000`. La division entière s'écrit `7 DIV 2` (3). En PostgreSQL, `7 / 2` vaut 3.\n\n## À retenir\n\n- Listez toujours les colonnes dans `INSERT` ; insérez plusieurs lignes en une instruction.\n- `LAST_INSERT_ID()` renvoie le dernier identifiant généré par **votre** connexion ; pas de `RETURNING` en MySQL.\n- `ON DUPLICATE KEY UPDATE` insère ou met à jour ; `INSERT IGNORE` et `REPLACE` sont à manier avec prudence.\n- Concaténation avec `CONCAT` / `CONCAT_WS`, valeur par défaut avec `IFNULL` ou `COALESCE`.\n- `LIMIT d, n` : le décalage d'abord, le nombre de lignes ensuite.\n\n## Exercices\n\n### Exercice 1 — Nouveau client\n\nInscrivez la cliente Léa Fabre (`lea@exemple.fr`, Nantes, inscrite le 1er décembre 2026), puis affichez l'identifiant qui lui a été attribué.\n\n```solution-sql\nINSERT INTO clients (prenom, nom, email, ville, inscrit_le)\nVALUES ('Léa', 'Fabre', 'lea@exemple.fr', 'Nantes', '2026-12-01');\nSELECT LAST_INSERT_ID();\n-- 7 sur une base fraîchement remplie (les identifiants 1 à 6 sont pris).\n```\n\n### Exercice 2 — Doublon d'email\n\nQue se passe-t-il si vous réexécutez exactement la même insertion ? Et avec `'LEA@exemple.fr'` ?\n\n```solution-text\nLes deux insertions échouent avec l'erreur 1062 (Duplicate entry) sur la contrainte uq_clients_email.\nPour la seconde, la collation utf8mb4_0900_ai_ci ignore la casse : 'LEA@exemple.fr' est considéré\ncomme identique à 'lea@exemple.fr'. Et comme l'erreur a pu consommer un numéro AUTO_INCREMENT,\nle prochain client n'aura pas forcément l'identifiant suivant.\n```\n\n### Exercice 3 — Catalogue paginé\n\nAffichez la deuxième page du catalogue trié par titre, à raison de 3 livres par page, avec la syntaxe courte de `LIMIT`.\n\n```solution-sql\nSELECT titre, prix\nFROM livres\nORDER BY titre\nLIMIT 3, 3;\n-- Page p avec n lignes : LIMIT (p - 1) * n, n\n```",
+     "duration_minutes": 35,
+     "position": 1
+    },
+    {
+     "id": "7321c112-5956-53c7-a4e5-b18e77724cbc",
+     "slug": "update-delete-transactions",
+     "title": "Modifier, supprimer et utiliser les transactions",
+     "summary": "UPDATE, DELETE, Safe Updates, START TRANSACTION, COMMIT et ROLLBACK.",
+     "content_md": "## Travailler sans abîmer la base\n\nCette leçon modifie et supprime des données. Pour garder la librairie intacte pour la suite, exécutez les exemples **dans une transaction que vous annulez** :\n\n```sql\nSTART TRANSACTION;\n-- … vos UPDATE et DELETE, suivis de SELECT pour observer le résultat …\nROLLBACK;\n```\n\nVous comprendrez précisément ce mécanisme en fin de leçon.\n\n## UPDATE\n\n```sql\nUPDATE livres\nSET prix = 13.00, stock = stock + 10\nWHERE id = 2;\n```\n\nLa règle d'or est la même qu'avec tout SGBD : **sans `WHERE`, toutes les lignes sont modifiées**. Avant un `UPDATE` important, exécutez le `SELECT` qui a le même `WHERE` pour voir les lignes concernées.\n\n```sql\n-- Hausse de 5 % des romans, arrondie au centime\nSELECT id, titre, prix FROM livres WHERE genre = 'Roman';\nUPDATE livres SET prix = ROUND(prix * 1.05, 2) WHERE genre = 'Roman';\n```\n\nMySQL autorise un `UPDATE` **sur plusieurs tables** avec une jointure. Remettre en stock les livres de la commande annulée n° 5 :\n\n```sql\nUPDATE livres l\nJOIN lignes_commande lc ON lc.livre_id = l.id\nSET l.stock = l.stock + lc.quantite\nWHERE lc.commande_id = 5;\n```\n\n> **Différence avec PostgreSQL.** PostgreSQL écrit la jointure avec `FROM` : `UPDATE livres l SET stock = l.stock + lc.quantite FROM lignes_commande lc WHERE lc.livre_id = l.id AND lc.commande_id = 5;`\n\nPour une seule table, MySQL accepte aussi `ORDER BY` et `LIMIT` dans un `UPDATE` ou un `DELETE` (par exemple pour traiter un gros volume par paquets de 1000 lignes).\n\n## DELETE et TRUNCATE\n\n```sql\nDELETE FROM lignes_commande\nWHERE commande_id = 5 AND livre_id = 3;\n```\n\nSupprimer avec une jointure : toutes les lignes des commandes annulées. On indique après `DELETE` la table dont on supprime les lignes :\n\n```sql\nDELETE lc\nFROM lignes_commande lc\nJOIN commandes co ON co.id = lc.commande_id\nWHERE co.statut = 'annulee';\n```\n\n`TRUNCATE TABLE t` vide une table d'un coup et **remet son compteur `AUTO_INCREMENT` à 1**. Mais c'est une instruction de structure : elle valide implicitement la transaction et ne s'annule pas. InnoDB refuse aussi de vider une table référencée par une clé étrangère. Ne l'utilisez pas ici.\n\n## Les garde-fous\n\n**Le mode Safe Updates.** Workbench active par défaut l'option `sql_safe_updates` : un `UPDATE` ou un `DELETE` dont le `WHERE` n'utilise pas une colonne indexée (ou qui n'a pas de `LIMIT`) est refusé avec l'**erreur 1175**. Ce n'est pas un bug, c'est une protection : ajoutez une condition sur la clé, ou désactivez-la ponctuellement en connaissance de cause :\n\n```sql\nSET SQL_SAFE_UPDATES = 0;   -- pour la session en cours seulement\n-- … modification massive vérifiée au préalable …\nSET SQL_SAFE_UPDATES = 1;\n```\n\n**Les clés étrangères.** InnoDB refuse les opérations qui casseraient une relation :\n\n| Opération | Erreur |\n|---|---|\n| Supprimer le client 1, qui a des commandes (`ON DELETE RESTRICT`) | 1451 : *Cannot delete or update a parent row* |\n| Créer une commande pour le client 42, inexistant | 1452 : *Cannot add or update a child row* |\n| Insérer un email déjà utilisé | 1062 : *Duplicate entry* |\n\nEn revanche, `DELETE FROM commandes WHERE id = 7;` réussit et supprime aussi la ligne de cette commande, grâce à `ON DELETE CASCADE`.\n\n## Les transactions\n\nUne **transaction** regroupe plusieurs instructions en un bloc **tout ou rien**. Exemple : passer une commande, c'est créer la commande, créer ses lignes et diminuer le stock. Si l'une des étapes échoue, aucune ne doit rester.\n\n```sql\nSTART TRANSACTION;\n\nINSERT INTO commandes (client_id) VALUES (6);\nSET @cmd = LAST_INSERT_ID();\n\nINSERT INTO lignes_commande (commande_id, livre_id, quantite, prix_unitaire)\nSELECT @cmd, id, 1, prix FROM livres WHERE id = 2;\n\nUPDATE livres SET stock = stock - 1 WHERE id = 2;\n\nSELECT * FROM lignes_commande WHERE commande_id = @cmd;   -- la ligne est visible…\n\nROLLBACK;   -- … mais tout est annulé : remplacez par COMMIT pour valider\n```\n\n`@cmd` est une **variable de session** : elle garde une valeur le temps de la connexion. `SELECT … FROM livres` recopie le prix courant dans la ligne de commande.\n\nLes points à connaître :\n\n- **autocommit** : hors transaction explicite, MySQL valide chaque instruction **immédiatement** (`autocommit = 1`) ;\n- `START TRANSACTION` (ou `BEGIN`) ouvre une transaction ; `COMMIT` la valide ; `ROLLBACK` l'annule ;\n- les instructions de structure (`CREATE`, `ALTER`, `DROP`, `TRUNCATE`) **valident implicitement** la transaction en cours ;\n- les transactions n'existent qu'avec InnoDB ;\n- tant qu'une transaction n'est pas validée, les autres connexions ne voient pas ses modifications.\n\n## Verrouiller une ligne\n\nDeux clients achètent le dernier exemplaire de *Python facile* à la même seconde. Pour éviter de vendre deux fois le même livre, on **verrouille** la ligne lue :\n\n```sql\nSTART TRANSACTION;\nSELECT stock FROM livres WHERE id = 5 FOR UPDATE;   -- la seconde transaction attend ici\nUPDATE livres SET stock = stock - 1 WHERE id = 5 AND stock > 0;\nCOMMIT;\n```\n\n`FOR UPDATE` bloque les autres transactions qui veulent modifier ou verrouiller cette ligne jusqu'au `COMMIT` ou au `ROLLBACK`.\n\n> **Différence avec PostgreSQL.** Le niveau d'isolation par défaut d'InnoDB est `REPEATABLE READ` (`SELECT @@transaction_isolation;`), celui de PostgreSQL `READ COMMITTED`. Pour des transactions courtes comme celles-ci, la différence se voit rarement, mais elle explique certains écarts de comportement en cas d'accès concurrents.\n\n## À retenir\n\n- `UPDATE` et `DELETE` sans `WHERE` touchent toutes les lignes : vérifiez d'abord avec un `SELECT`.\n- MySQL permet `UPDATE` et `DELETE` avec jointure, et `ORDER BY … LIMIT` sur une seule table.\n- Safe Updates (erreur 1175) et clés étrangères (1451, 1452) sont des protections, pas des obstacles.\n- `START TRANSACTION` … `COMMIT` / `ROLLBACK` ; hors transaction, chaque instruction est validée aussitôt.\n- `SELECT … FOR UPDATE` verrouille les lignes lues jusqu'à la fin de la transaction.\n\n## Exercices\n\n### Exercice 1 — Solde sur la BD\n\nDans une transaction, baissez de 10 % le prix des livres du genre « BD », vérifiez le résultat, puis annulez.\n\n```solution-sql\nSTART TRANSACTION;\nUPDATE livres SET prix = ROUND(prix * 0.90, 2) WHERE genre = 'BD';\nSELECT titre, prix FROM livres WHERE genre = 'BD';   -- Astérix le Gaulois : 9.86\nROLLBACK;\nSELECT titre, prix FROM livres WHERE genre = 'BD';   -- de nouveau 10.95\n```\n\n### Exercice 2 — Expliquer un refus\n\n`DELETE FROM clients WHERE id = 2;` échoue avec l'erreur 1451. Pourquoi ? Comment supprimer Lucas si c'est vraiment nécessaire ?\n\n```solution-text\nLucas a des commandes (les commandes 2 et 7), et la clé étrangère\nfk_commandes_client est en ON DELETE RESTRICT : InnoDB refuse de laisser des commandes orphelines.\nPour le supprimer, il faudrait d'abord traiter ses commandes (les supprimer, ce qui supprime aussi\nleurs lignes par CASCADE, ou les rattacher à un autre compte), dans une transaction. En pratique,\non préfère souvent anonymiser le client (vider nom et email) pour conserver l'historique comptable.\n```\n\n### Exercice 3 — Stock épuisé\n\nDans une transaction, mettez à zéro le stock de tous les livres qui figurent dans une commande « en_attente », en une seule instruction, puis annulez.\n\n```solution-sql\nSTART TRANSACTION;\nUPDATE livres l\nJOIN lignes_commande lc ON lc.livre_id = l.id\nJOIN commandes co ON co.id = lc.commande_id\nSET l.stock = 0\nWHERE co.statut = 'en_attente';\nSELECT titre, stock FROM livres WHERE id = 6;   -- Astérix le Gaulois : 0\nROLLBACK;\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "d69c01de-3b36-580e-a2c3-3ee1dde90422",
+     "slug": "jointures-agregations",
+     "title": "Jointures et agrégations : rappel et spécificités",
+     "summary": "JOIN, LEFT JOIN, GROUP BY, GROUP_CONCAT, dates et fonctions de fenêtrage.",
+     "content_md": "## Les jointures : rappel\n\nUne jointure associe les lignes de plusieurs tables grâce à leurs clés. La syntaxe est identique à celle de PostgreSQL :\n\n- `JOIN` (ou `INNER JOIN`) ne garde que les lignes qui ont une correspondance des deux côtés ;\n- `LEFT JOIN` garde **toutes** les lignes de la table de gauche, avec des `NULL` à droite quand il n'y a pas de correspondance.\n\nLes clients qui n'ont jamais commandé :\n\n```sql\nSELECT c.prenom, c.nom\nFROM clients c\nLEFT JOIN commandes co ON co.client_id = c.id\nWHERE co.id IS NULL;\n```\n\n```text\n+--------+-------+\n| prenom | nom   |\n+--------+-------+\n| Yanis  | Morel |\n+--------+-------+\n```\n\n## Agréger : chiffre d'affaires par client\n\nQuatre tables sont reliées ici : chaque client, ses commandes non annulées et leurs lignes.\n\n```sql\nSELECT c.prenom,\n       COUNT(DISTINCT co.id)              AS nb_commandes,\n       SUM(lc.quantite * lc.prix_unitaire) AS total\nFROM clients c\nJOIN commandes co       ON co.client_id = c.id\nJOIN lignes_commande lc ON lc.commande_id = co.id\nWHERE co.statut <> 'annulee'\nGROUP BY c.id, c.prenom\nORDER BY total DESC;\n```\n\n```text\n+--------+--------------+-------+\n| prenom | nb_commandes | total |\n+--------+--------------+-------+\n| Amina  |            2 | 94.70 |\n| Emma   |            1 | 63.90 |\n| Lucas  |            2 | 57.85 |\n| Sofia  |            1 | 23.10 |\n+--------+--------------+-------+\n```\n\n`COUNT(DISTINCT co.id)` est indispensable : la jointure avec les lignes répète chaque commande autant de fois qu'elle contient de livres. Karim n'apparaît pas : sa seule commande est annulée. Les montants s'affichent avec deux décimales car ils sont calculés sur des `DECIMAL(6, 2)`.\n\n## ONLY_FULL_GROUP_BY\n\nAvec le mode `ONLY_FULL_GROUP_BY` (actif par défaut), chaque colonne du `SELECT` doit être groupée, agrégée ou **dépendre fonctionnellement** des colonnes groupées. Grouper par `c.id`, la clé primaire, suffit donc pour afficher `c.prenom`. En revanche :\n\n```sql\nSELECT ville, prenom, COUNT(*) FROM clients GROUP BY ville;   -- erreur 1055\n```\n\nest refusée : quel prénom afficher pour Paris, Amina ou Sofia ? D'anciennes versions de MySQL (ou un serveur où ce mode est désactivé) choisissaient un prénom **au hasard** sans prévenir. PostgreSQL applique la même règle stricte.\n\n## GROUP_CONCAT : une liste par groupe\n\n`GROUP_CONCAT`, propre à MySQL, assemble les valeurs d'un groupe en une seule chaîne :\n\n```sql\nSELECT genre,\n       COUNT(*) AS nb,\n       GROUP_CONCAT(titre ORDER BY titre SEPARATOR ', ') AS titres\nFROM livres\nGROUP BY genre\nORDER BY genre;\n```\n\n```text\n+--------------+----+-----------------------------------------------------+\n| genre        | nb | titres                                              |\n+--------------+----+-----------------------------------------------------+\n| BD           |  1 | Astérix le Gaulois                                  |\n| Informatique |  2 | Apprendre SQL, Python facile                        |\n| Jeunesse     |  1 | Le Petit Prince                                     |\n| Roman        |  3 | Germinal, Le Comte de Monte-Cristo, Les Misérables  |\n+--------------+----+-----------------------------------------------------+\n```\n\nLe résultat est tronqué au-delà de `group_concat_max_len` (1024 octets par défaut), avec un simple avertissement. L'équivalent PostgreSQL est `string_agg(titre, ', ' ORDER BY titre)`.\n\n`HAVING` filtre les groupes, comme ailleurs :\n\n```sql\nSELECT genre, COUNT(*) AS nb, ROUND(AVG(prix), 2) AS prix_moyen\nFROM livres\nGROUP BY genre\nHAVING COUNT(*) >= 2\nORDER BY genre;\n```\n\n```text\n+--------------+----+------------+\n| genre        | nb | prix_moyen |\n+--------------+----+------------+\n| Informatique |  2 |      31.95 |\n| Roman        |  3 |      12.17 |\n+--------------+----+------------+\n```\n\n## Le tri des ENUM\n\nPiège propre à MySQL : une colonne `ENUM` se trie selon l'**ordre de déclaration** des valeurs, pas selon l'ordre alphabétique. La colonne `statut` a été déclarée `ENUM('en_attente', 'payee', 'expediee', 'annulee')` :\n\n```sql\nSELECT statut, COUNT(*) AS nb\nFROM commandes\nGROUP BY statut\nORDER BY statut;\n```\n\n```text\n+------------+----+\n| statut     | nb |\n+------------+----+\n| en_attente |  1 |\n| payee      |  2 |\n| expediee   |  3 |\n| annulee    |  1 |\n+------------+----+\n```\n\nC'est souvent pratique (l'ordre suit le cycle de vie d'une commande). Pour un tri alphabétique, écrivez `ORDER BY CAST(statut AS CHAR)`.\n\n## Les dates en MySQL\n\n| Besoin | MySQL | PostgreSQL |\n|---|---|---|\n| Maintenant / aujourd'hui | `NOW()`, `CURDATE()` | `now()`, `current_date` |\n| Année, mois | `YEAR(d)`, `MONTH(d)` (ou `EXTRACT`) | `EXTRACT(YEAR FROM d)` |\n| Mettre en forme | `DATE_FORMAT(d, '%d/%m/%Y')` | `to_char(d, 'DD/MM/YYYY')` |\n| Ajouter 30 jours | `DATE_ADD(d, INTERVAL 30 DAY)` | `d + INTERVAL '30 days'` |\n| Écart en jours | `DATEDIFF(fin, debut)` | `fin - debut` (pour des `date`) |\n\nLe chiffre d'affaires par mois, hors commandes annulées :\n\n```sql\nSELECT DATE_FORMAT(co.date_commande, '%Y-%m') AS mois,\n       COUNT(DISTINCT co.id) AS commandes,\n       SUM(lc.quantite * lc.prix_unitaire) AS chiffre_affaires\nFROM commandes co\nJOIN lignes_commande lc ON lc.commande_id = co.id\nWHERE co.statut <> 'annulee'\nGROUP BY mois\nORDER BY mois;\n```\n\n```text\n+---------+-----------+------------------+\n| mois    | commandes | chiffre_affaires |\n+---------+-----------+------------------+\n| 2026-09 |         3 |           119.70 |\n| 2026-10 |         3 |           119.85 |\n+---------+-----------+------------------+\n```\n\nMySQL accepte ici l'alias `mois` dans le `GROUP BY` ; PostgreSQL aussi.\n\n## Ce qui existe… et ce qui manque\n\nDepuis MySQL 8.0, vous disposez des **expressions de table communes** (`WITH`, y compris récursives) et des **fonctions de fenêtrage** (`ROW_NUMBER`, `RANK`, `SUM(...) OVER`…). Le classement des livres par chiffre d'affaires :\n\n```sql\nSELECT l.titre,\n       SUM(lc.quantite * lc.prix_unitaire) AS ca,\n       RANK() OVER (ORDER BY SUM(lc.quantite * lc.prix_unitaire) DESC) AS rang\nFROM livres l\nJOIN lignes_commande lc ON lc.livre_id = l.id\nJOIN commandes co       ON co.id = lc.commande_id\nWHERE co.statut <> 'annulee'\nGROUP BY l.id, l.titre\nORDER BY rang;\n```\n\n```text\n+--------------------------+-------+------+\n| titre                    | ca    | rang |\n+--------------------------+-------+------+\n| Apprendre SQL            | 68.00 |    1 |\n| Python facile            | 59.80 |    2 |\n| Astérix le Gaulois       | 54.75 |    3 |\n| Les Misérables           | 25.00 |    4 |\n| Le Petit Prince          | 17.80 |    5 |\n| Le Comte de Monte-Cristo | 14.20 |    6 |\n+--------------------------+-------+------+\n```\n\nEn revanche, **MySQL ne connaît pas `FULL OUTER JOIN`**. On l'émule en réunissant un `LEFT JOIN` et un `RIGHT JOIN` :\n\n```sql\nSELECT c.id AS client_id, co.id AS commande_id\nFROM clients c LEFT JOIN commandes co ON co.client_id = c.id\nUNION\nSELECT c.id, co.id\nFROM clients c RIGHT JOIN commandes co ON co.client_id = c.id;\n```\n\n## À retenir\n\n- Jointures, `GROUP BY` et `HAVING` s'écrivent comme en PostgreSQL ; `COUNT(DISTINCT …)` évite les doubles comptes après une jointure.\n- `ONLY_FULL_GROUP_BY` (erreur 1055) interdit les colonnes ambiguës : gardez-le activé.\n- `GROUP_CONCAT` assemble une liste par groupe (équivalent de `string_agg`).\n- Une colonne `ENUM` se trie dans l'ordre de déclaration de ses valeurs.\n- Dates : `DATE_FORMAT`, `DATE_ADD`, `DATEDIFF` ; pas de `FULL OUTER JOIN` (émulation par `UNION`).\n\n## Exercices\n\n### Exercice 1 — Livres jamais vendus\n\nAffichez les livres qui ne figurent dans aucune commande non annulée.\n\n```solution-sql\nSELECT l.titre\nFROM livres l\nWHERE NOT EXISTS (\n  SELECT 1\n  FROM lignes_commande lc\n  JOIN commandes co ON co.id = lc.commande_id\n  WHERE lc.livre_id = l.id AND co.statut <> 'annulee'\n);\n-- Germinal (sa seule commande, la n° 5, est annulée)\n```\n\n### Exercice 2 — Fiche client\n\nPour chaque client, affichez son nom complet et la liste de ses numéros de commande séparés par des virgules ; les clients sans commande affichent « aucune ».\n\n```solution-sql\nSELECT CONCAT(c.prenom, ' ', c.nom) AS client,\n       IFNULL(GROUP_CONCAT(co.id ORDER BY co.id SEPARATOR ', '), 'aucune') AS commandes\nFROM clients c\nLEFT JOIN commandes co ON co.client_id = c.id\nGROUP BY c.id, c.prenom, c.nom\nORDER BY c.id;\n-- Amina Benali : 1, 3 ; Lucas Martin : 2, 7 ; Sofia Rossi : 4 ; Karim Haddad : 5 ;\n-- Emma Dubois : 6 ; Yanis Morel : aucune\n```\n\n### Exercice 3 — Commandes à relancer\n\nAffichez les commandes « en_attente » avec leur date au format `JJ/MM/AAAA` et la date limite de paiement, 7 jours après la commande.\n\n```solution-sql\nSELECT id,\n       DATE_FORMAT(date_commande, '%d/%m/%Y') AS passee_le,\n       DATE_FORMAT(DATE_ADD(date_commande, INTERVAL 7 DAY), '%d/%m/%Y') AS a_payer_avant\nFROM commandes\nWHERE statut = 'en_attente';\n-- 7 | 28/10/2026 | 04/11/2026\n```",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "14490b2f-0be3-5416-b531-eba1c541b857",
+    "title": "Quiz — Manipuler et interroger les données",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "d8d21d31-b916-50e1-b3af-502bc2d1e9db",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle fonction renvoie l'identifiant AUTO_INCREMENT généré par la dernière insertion de votre connexion ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "db7ed96d-9921-57e7-82f2-57fa06471525",
+        "position": 1,
+        "label": "MAX(id)"
+       },
+       {
+        "id": "34d833e3-7384-5e24-b18d-4133f38d7436",
+        "position": 2,
+        "label": "LAST_INSERT_ID()"
+       },
+       {
+        "id": "cf9a287b-7c72-539d-b7e7-5f9b00064cfa",
+        "position": 3,
+        "label": "CURRVAL()"
+       },
+       {
+        "id": "ffee3557-038b-5805-be7d-0c7bc43c366b",
+        "position": 4,
+        "label": "RETURNING id"
+       }
+      ],
+      "correct": [
+       "34d833e3-7384-5e24-b18d-4133f38d7436"
+      ],
+      "explanation": "LAST_INSERT_ID() est propre à chaque connexion : elle reste juste même si d'autres clients insèrent en même temps. MAX(id) peut renvoyer l'identifiant d'un autre client, et MySQL ne connaît pas RETURNING."
+     },
+     {
+      "id": "6dfa10d8-1bcc-5ff2-8885-e77ea065acb0",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que renvoie cette requête ?",
+      "code": "SELECT titre FROM livres ORDER BY prix DESC LIMIT 4, 2;",
+      "points": 2,
+      "options": [
+       {
+        "id": "28f025c0-2b79-5e0b-8068-ef7f1e2d6ced",
+        "position": 1,
+        "label": "Les 4 livres les plus chers"
+       },
+       {
+        "id": "76066339-2ccc-58bb-af0e-d2aada199e90",
+        "position": 2,
+        "label": "Les 5e et 6e livres les plus chers"
+       },
+       {
+        "id": "85dffccc-4d6c-548d-bd29-1f02492858b0",
+        "position": 3,
+        "label": "Les 2e à 4e livres"
+       },
+       {
+        "id": "751e33dc-1e85-5ea7-8b1f-2d348ef52f71",
+        "position": 4,
+        "label": "Une erreur de syntaxe"
+       }
+      ],
+      "correct": [
+       "76066339-2ccc-58bb-af0e-d2aada199e90"
+      ],
+      "explanation": "Dans la forme courte LIMIT d, n, le décalage vient en premier : on saute 4 lignes et on en garde 2, soit les 5e et 6e."
+     },
+     {
+      "id": "9c173c5a-be33-5971-a8dc-c64af4a8f3e3",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que vaut CONCAT('Livre : ', NULL) en MySQL ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "460c3fe4-65bb-5d05-8771-0910775203a3",
+        "position": 1,
+        "label": "'Livre : '"
+       },
+       {
+        "id": "efb94fb5-ad1c-5266-8abc-f67504288111",
+        "position": 2,
+        "label": "'Livre : NULL'"
+       },
+       {
+        "id": "a615c2ee-81e9-551d-8fed-6ac108c068a3",
+        "position": 3,
+        "label": "NULL"
+       },
+       {
+        "id": "8fb6947a-f112-5882-a22a-d8a80eeef39c",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "a615c2ee-81e9-551d-8fed-6ac108c068a3"
+      ],
+      "explanation": "CONCAT renvoie NULL dès qu'un argument est NULL. CONCAT_WS ignore les NULL, ou l'on peut écrire CONCAT('Livre : ', IFNULL(x, ''))."
+     },
+     {
+      "id": "b8d7d688-33a7-5a0d-a449-a519987cc852",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Quelles instructions peuvent être annulées par ROLLBACK dans une transaction InnoDB ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "00d43b7d-330a-5e02-814b-dc41f079b1be",
+        "position": 1,
+        "label": "INSERT"
+       },
+       {
+        "id": "800a693f-1590-5b15-a7b6-69a315053bcf",
+        "position": 2,
+        "label": "UPDATE"
+       },
+       {
+        "id": "406ba049-99e4-5602-a3f9-4fe4692817f9",
+        "position": 3,
+        "label": "TRUNCATE TABLE"
+       },
+       {
+        "id": "e579a868-48c4-5222-a4a1-5af35ed9c6fc",
+        "position": 4,
+        "label": "DELETE"
+       }
+      ],
+      "correct": [
+       "00d43b7d-330a-5e02-814b-dc41f079b1be",
+       "800a693f-1590-5b15-a7b6-69a315053bcf",
+       "e579a868-48c4-5222-a4a1-5af35ed9c6fc"
+      ],
+      "explanation": "INSERT, UPDATE et DELETE font partie de la transaction. TRUNCATE est une instruction de structure : elle valide implicitement la transaction et ne s'annule pas."
+     },
+     {
+      "id": "bfa550cb-c032-5941-9fae-d86017de5a56",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que fait cette instruction si le livre 4 a déjà une ligne dans vues_livres ?",
+      "code": "INSERT INTO vues_livres (livre_id, nb) VALUES (4, 1)\nON DUPLICATE KEY UPDATE nb = nb + 1;",
+      "points": 2,
+      "options": [
+       {
+        "id": "413f0a6f-33ab-5e0c-9781-bea9f3580609",
+        "position": 1,
+        "label": "Elle échoue avec l'erreur 1062"
+       },
+       {
+        "id": "835e2ef1-7811-5fab-bcb1-e0cf140c98cf",
+        "position": 2,
+        "label": "Elle ajoute une seconde ligne pour le livre 4"
+       },
+       {
+        "id": "974a3631-7663-516d-b7bd-fdbb495e54d3",
+        "position": 3,
+        "label": "Elle incrémente nb de la ligne existante"
+       },
+       {
+        "id": "2b5ad8c0-1c3f-5432-a6bc-3e527e1324d5",
+        "position": 4,
+        "label": "Elle remplace la ligne par (4, 1)"
+       }
+      ],
+      "correct": [
+       "974a3631-7663-516d-b7bd-fdbb495e54d3"
+      ],
+      "explanation": "En cas de conflit sur une clé primaire ou unique, MySQL exécute la partie UPDATE au lieu de lever l'erreur de doublon."
+     },
+     {
+      "id": "95243946-fc2d-59c6-8555-572b11b9393c",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Workbench refuse un UPDATE sans condition sur une clé avec l'erreur 1175. De quoi s'agit-il ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "25f4fdc7-da6a-5bdb-986a-5fba48da4930",
+        "position": 1,
+        "label": "D'une table corrompue"
+       },
+       {
+        "id": "cba2416b-6faf-59cb-a959-a7a48c6115bf",
+        "position": 2,
+        "label": "Du mode Safe Updates, une protection contre les modifications massives accidentelles"
+       },
+       {
+        "id": "fd09c814-ebca-573b-b170-d9e8f8003504",
+        "position": 3,
+        "label": "D'un manque de droits"
+       },
+       {
+        "id": "479d51a5-1c90-5e86-81d9-6112d27b3947",
+        "position": 4,
+        "label": "D'une clé étrangère violée"
+       }
+      ],
+      "correct": [
+       "cba2416b-6faf-59cb-a959-a7a48c6115bf"
+      ],
+      "explanation": "sql_safe_updates, activé par défaut dans Workbench, refuse les UPDATE et DELETE dont le WHERE n'utilise pas de colonne indexée (et sans LIMIT)."
+     },
+     {
+      "id": "90014eac-65fa-5f96-a19e-8591dac0398e",
+      "position": 7,
+      "kind": "true_false",
+      "prompt": "Hors transaction explicite, MySQL valide chaque instruction immédiatement.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "23e3739a-2693-5eb6-b841-008fd0326a2b",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "9ba92bf1-ee9a-5803-94cf-a4befb6bb841",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "23e3739a-2693-5eb6-b841-008fd0326a2b"
+      ],
+      "explanation": "C'est le mode autocommit, actif par défaut. Pour regrouper plusieurs instructions en un bloc tout ou rien, il faut START TRANSACTION … COMMIT."
+     },
+     {
+      "id": "039dcb61-65bc-5542-b813-c22b392bbfb1",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Comment MySQL trie-t-il une colonne ENUM('en_attente', 'payee', 'expediee', 'annulee') ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ca4351ce-9fdc-50b7-aa48-14aeb5e135b3",
+        "position": 1,
+        "label": "Par ordre alphabétique"
+       },
+       {
+        "id": "60d9bbc3-6d19-5a0e-80a8-21bca95f81ad",
+        "position": 2,
+        "label": "Par ordre de déclaration des valeurs dans l'ENUM"
+       },
+       {
+        "id": "345eae21-0447-5eed-8a20-2c47150e5c15",
+        "position": 3,
+        "label": "Par ordre d'insertion des lignes"
+       },
+       {
+        "id": "f3fd3042-7925-597b-8beb-d387cea8b75c",
+        "position": 4,
+        "label": "Il est impossible de trier un ENUM"
+       }
+      ],
+      "correct": [
+       "60d9bbc3-6d19-5a0e-80a8-21bca95f81ad"
+      ],
+      "explanation": "Un ENUM est trié selon la position de la valeur dans sa déclaration : en_attente, payee, expediee, annulee. CAST(statut AS CHAR) permet un tri alphabétique."
+     },
+     {
+      "id": "0c5d1481-2c4a-56f5-9069-201caf730c7d",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quel est l'équivalent MySQL de string_agg(titre, ', ') de PostgreSQL ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e09e8a7f-dd84-5004-a027-0596ba53d6b1",
+        "position": 1,
+        "label": "GROUP_CONCAT(titre SEPARATOR ', ')"
+       },
+       {
+        "id": "1cdbdbf6-8dd5-5767-8e99-2f9650abfd79",
+        "position": 2,
+        "label": "CONCAT_WS(', ', titre)"
+       },
+       {
+        "id": "7c0ea72d-0469-5a4f-a091-a35579dc78ce",
+        "position": 3,
+        "label": "LISTAGG(titre, ', ')"
+       },
+       {
+        "id": "bd508c0e-bb78-5070-b375-67d932f12d94",
+        "position": 4,
+        "label": "ARRAY_AGG(titre)"
+       }
+      ],
+      "correct": [
+       "e09e8a7f-dd84-5004-a027-0596ba53d6b1"
+      ],
+      "explanation": "GROUP_CONCAT assemble les valeurs d'un groupe en une chaîne, avec ORDER BY et SEPARATOR facultatifs. CONCAT_WS travaille sur une seule ligne ; LISTAGG est la syntaxe Oracle."
+     },
+     {
+      "id": "b81d809d-367a-5f92-9c61-66c0bd4df686",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur les jointures en MySQL 8 sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a94b589a-f077-5b9a-85e0-2ac740bd6d70",
+        "position": 1,
+        "label": "FULL OUTER JOIN n'existe pas ; on l'émule avec LEFT JOIN, RIGHT JOIN et UNION"
+       },
+       {
+        "id": "2b86830e-cf25-50fa-b4a4-2caee338be8c",
+        "position": 2,
+        "label": "Les fonctions de fenêtrage comme RANK() OVER (...) sont disponibles"
+       },
+       {
+        "id": "79b83fd7-9981-5f31-9f0b-33cd33c37704",
+        "position": 3,
+        "label": "Un UPDATE peut contenir une jointure"
+       },
+       {
+        "id": "35c55af3-7911-5847-aff9-2a1cb8d89c6e",
+        "position": 4,
+        "label": "LEFT JOIN n'est pas supporté"
+       }
+      ],
+      "correct": [
+       "a94b589a-f077-5b9a-85e0-2ac740bd6d70",
+       "2b86830e-cf25-50fa-b4a4-2caee338be8c",
+       "79b83fd7-9981-5f31-9f0b-33cd33c37704"
+      ],
+      "explanation": "MySQL ne connaît pas FULL OUTER JOIN, mais offre fonctions de fenêtrage et CTE depuis la version 8.0, ainsi que UPDATE et DELETE avec jointure. LEFT JOIN est bien sûr supporté."
+     }
+    ]
+   }
+  },
+  {
+   "id": "3870125e-b9e6-501c-b6e6-eaef0203023b",
+   "position": 4,
+   "title": "Index, EXPLAIN, vues et procédures",
+   "description": "Accélérer les requêtes avec les index, lire un plan d'exécution, enregistrer vues et procédures stockées.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "0f31a5e2-f09b-5d85-8c89-f77aa1190ccb",
+     "slug": "index",
+     "title": "Comprendre et créer des index",
+     "summary": "B-tree, index InnoDB, index composés, coût des index.",
+     "content_md": "## Le problème : chercher sans index\n\nImaginez un annuaire de 500 000 clients **non trié**. Pour trouver « Haddad », il faut lire toutes les pages. C'est exactement ce que fait MySQL quand aucune structure ne l'aide : un **parcours complet de la table** (*full table scan*). Sur nos quelques lignes, c'est instantané ; sur des millions, une requête peut prendre plusieurs secondes et ralentir tout le site.\n\nUn **index** joue le rôle de l'index alphabétique d'un livre : une structure triée, séparée de la table, qui permet d'aller directement aux lignes cherchées.\n\n## Comment InnoDB range les données\n\nInnoDB utilise des index en **B-tree** (arbre équilibré) : les valeurs y sont triées, et quelques lectures suffisent pour retrouver une valeur parmi des millions. Le B-tree sert pour l'égalité (`=`), les intervalles (`<`, `BETWEEN`), les préfixes (`LIKE 'Ha%'`) et le tri (`ORDER BY`).\n\nDeux sortes d'index coexistent :\n\n- l'**index de clé primaire** est *clusterisé* (*clustered index*) : les lignes elles-mêmes sont rangées dans l'ordre de la clé primaire. Chercher par `id` est donc toujours rapide ;\n- les **index secondaires** (tous les autres) contiennent la valeur indexée **et la clé primaire** de la ligne ; MySQL retrouve ensuite la ligne complète grâce à cette clé.\n\nConséquence : une clé primaire courte (un `INT UNSIGNED`) rend aussi tous les index secondaires plus compacts.\n\n## Les index que vous avez déjà\n\nSans le savoir, vous avez créé des index au module 2 :\n\n- `PRIMARY KEY` crée l'index `PRIMARY` ;\n- `UNIQUE KEY uq_clients_email` crée un index unique ;\n- chaque clé étrangère a besoin d'un index : InnoDB a créé `fk_commandes_client` sur `commandes.client_id`.\n\n```sql\nSHOW INDEX FROM commandes;\n```\n\nLes colonnes utiles du résultat : `Key_name` (nom de l'index), `Seq_in_index` (position de la colonne dans l'index), `Column_name`, `Non_unique` (0 pour un index unique) et `Cardinality` (estimation du nombre de valeurs distinctes).\n\n## Créer et supprimer un index\n\n```sql\n-- Les commandes d'une période sont souvent recherchées\nCREATE INDEX idx_commandes_date ON commandes (date_commande);\n\n-- Un index unique empêche aussi les doublons\nCREATE UNIQUE INDEX uq_livres_titre_auteur ON livres (titre, auteur);\n\n-- Supprimer un index\nDROP INDEX idx_commandes_date ON commandes;\n```\n\nOn peut aussi déclarer les index directement dans le `CREATE TABLE` (`INDEX idx_nom (colonne)`) ou les ajouter avec `ALTER TABLE t ADD INDEX …`.\n\nPour une longue colonne texte, on peut n'indexer qu'un **préfixe** : `CREATE INDEX idx_livres_titre ON livres (titre(50));`. Les colonnes `TEXT` l'exigent.\n\n## Les index composés et la règle du préfixe gauche\n\nUn **index composé** porte sur plusieurs colonnes, dans un ordre précis. Il est trié par la première colonne, puis par la deuxième à valeur égale de la première, comme un annuaire trié par nom puis par prénom.\n\n```sql\nCREATE INDEX idx_livres_genre_prix ON livres (genre, prix);\n```\n\n| Requête | L'index aide-t-il ? |\n|---|---|\n| `WHERE genre = 'Roman'` | oui : première colonne |\n| `WHERE genre = 'Roman' AND prix < 12` | oui : les deux colonnes |\n| `WHERE genre = 'Roman' ORDER BY prix` | oui : les prix sont déjà triés dans chaque genre |\n| `WHERE prix < 12` | mal ou pas du tout : `prix` n'est pas la première colonne |\n\nC'est la **règle du préfixe gauche** : un index `(a, b, c)` sert pour `a`, pour `a, b` et pour `a, b, c`, mais pas efficacement pour `b` ou `c` seules. L'ordre des colonnes se choisit donc d'après les requêtes : d'abord les colonnes testées par égalité, ensuite celles testées par intervalle ou utilisées pour trier.\n\nUn index `(genre, prix)` rend d'ailleurs inutile un index sur `genre` seul : c'est son préfixe.\n\n## Le coût des index\n\nLes index ne sont pas gratuits :\n\n- chaque `INSERT`, `UPDATE` ou `DELETE` doit aussi mettre à jour **tous** les index concernés ;\n- ils occupent de l'espace disque et de la mémoire ;\n- un index rarement utilisé ne fait que ralentir les écritures.\n\nUn index est utile sur une colonne **souvent filtrée, jointe ou triée** et **sélective** (beaucoup de valeurs différentes). Une colonne à deux valeurs (`newsletter` oui/non) en tire rarement profit.\n\nMySQL 8 permet de rendre un index **invisible** : il est maintenu mais ignoré par l'optimiseur. On vérifie ainsi, sans risque, qu'un index peut être supprimé :\n\n```sql\nALTER TABLE livres ALTER INDEX idx_livres_genre_prix INVISIBLE;\n-- … observer les performances …\nALTER TABLE livres ALTER INDEX idx_livres_genre_prix VISIBLE;\n```\n\n> **Différence avec PostgreSQL.** PostgreSQL ne range pas les lignes selon la clé primaire (pas d'index clusterisé maintenu automatiquement) et **ne crée pas** d'index pour les clés étrangères : il faut les créer soi-même. Il propose aussi d'autres types d'index (GIN, GiST, BRIN) et les index partiels (`WHERE …`), absents de MySQL.\n\n## À retenir\n\n- Un index est une structure triée (B-tree) qui évite de parcourir toute la table.\n- InnoDB range les lignes selon la clé primaire ; les index secondaires contiennent la clé primaire.\n- Clés primaires, contraintes `UNIQUE` et clés étrangères créent des index automatiquement.\n- Index composé : règle du **préfixe gauche** ; égalités d'abord, intervalles et tri ensuite.\n- Chaque index ralentit les écritures : n'indexez que ce qui est souvent recherché.\n\n## Exercices\n\n### Exercice 1 — Choisir des index\n\nLe site exécute très souvent : 1) les commandes d'un client triées de la plus récente à la plus ancienne ; 2) les livres d'un genre dont le stock est positif. Proposez des index.\n\n```solution-sql\n-- 1) client_id par égalité, puis date pour le tri\nCREATE INDEX idx_commandes_client_date ON commandes (client_id, date_commande);\n-- Il commence par client_id : il peut aussi servir à la clé étrangère.\n\n-- 2) genre par égalité, stock par intervalle\nCREATE INDEX idx_livres_genre_stock ON livres (genre, stock);\n```\n\n### Exercice 2 — Préfixe gauche\n\nAvec l'index `(nom, prenom, ville)` sur `clients`, quelles conditions en profitent ? a) `nom = 'Rossi'` ; b) `prenom = 'Sofia'` ; c) `nom = 'Rossi' AND prenom = 'Sofia'` ; d) `ville = 'Paris' AND nom = 'Rossi'`.\n\n```solution-text\na) Oui : nom est la première colonne.\nb) Non (ou très mal) : prenom seul n'est pas un préfixe gauche de l'index.\nc) Oui : nom puis prenom, les deux premières colonnes.\nd) Oui pour nom : l'ordre d'écriture dans le WHERE n'a pas d'importance ; MySQL utilise\n   nom = 'Rossi' via l'index, puis filtre la ville (qui n'est pas contiguë, puisque prenom manque).\n```\n\n### Exercice 3 — Index superflus\n\nUne table possède les index `(email)`, `(email, ville)` et `(ville)`. Lequel peut probablement être supprimé, et pourquoi pas les autres ?\n\n```solution-text\n(email) est le préfixe gauche de (email, ville) : les requêtes sur email peuvent utiliser ce dernier.\nOn peut donc le supprimer — sauf s'il est UNIQUE, car il garantit alors l'unicité des emails.\n(ville) est utile seul : ville n'est pas un préfixe gauche de (email, ville).\nAvant de supprimer, rendez l'index INVISIBLE pour vérifier qu'aucune requête ne ralentit.\n```",
+     "duration_minutes": 35,
+     "position": 1
+    },
+    {
+     "id": "daa58d5a-b13c-58b8-9958-c96146f3ccf1",
+     "slug": "explain-optimisation",
+     "title": "Lire EXPLAIN et optimiser une requête",
+     "summary": "Plan d'exécution, type d'accès, conditions qui empêchent l'usage d'un index.",
+     "content_md": "## Demander son plan à MySQL\n\nAvant d'exécuter une requête, l'**optimiseur** de MySQL choisit un **plan d'exécution** : dans quel ordre lire les tables, avec quels index. `EXPLAIN` affiche ce plan **sans exécuter** la requête :\n\n```sql\nEXPLAIN SELECT id, date_commande FROM commandes WHERE client_id = 2;\n```\n\nRésultat obtenu sur la librairie (MySQL 8.0) :\n\n```text\n+----+-------------+-----------+------------+------+---------------------+---------------------+---------+-------+------+----------+-------+\n| id | select_type | table     | partitions | type | possible_keys       | key                 | key_len | ref   | rows | filtered | Extra |\n+----+-------------+-----------+------------+------+---------------------+---------------------+---------+-------+------+----------+-------+\n|  1 | SIMPLE      | commandes | NULL       | ref  | fk_commandes_client | fk_commandes_client | 4       | const |    2 |   100.00 | NULL  |\n+----+-------------+-----------+------------+------+---------------------+---------------------+---------+-------+------+----------+-------+\n```\n\nLecture : MySQL lit la table `commandes` en utilisant l'index `fk_commandes_client` (accès `ref`) et estime qu'il examinera environ 2 lignes.\n\n> Sur une table de quelques lignes, l'optimiseur préfère parfois tout lire : c'est plus rapide que de passer par un index. Les plans prennent leur sens sur des volumes réalistes, et les nombres de `rows` sont des **estimations** qui varient d'un serveur à l'autre.\n\n## Les colonnes à regarder\n\n| Colonne | Ce qu'elle indique |\n|---|---|\n| `table` | la table lue à cette étape (une ligne par table dans une jointure) |\n| `type` | la méthode d'accès : **la colonne la plus importante** |\n| `possible_keys` | les index envisagés |\n| `key` | l'index réellement choisi (`NULL` : aucun) |\n| `rows` | le nombre estimé de lignes examinées |\n| `filtered` | le pourcentage estimé de ces lignes qui passe les conditions |\n| `Extra` | des informations complémentaires |\n\nLes valeurs de `type`, de la meilleure à la pire :\n\n| type | Signification |\n|---|---|\n| `const` | au plus une ligne, trouvée par la clé primaire ou un index unique (`WHERE id = 3`) |\n| `eq_ref` | dans une jointure, une seule ligne par ligne précédente, par clé primaire ou unique |\n| `ref` | plusieurs lignes possibles pour une valeur d'index (`WHERE client_id = 2`) |\n| `range` | un intervalle d'index (`BETWEEN`, `<`, `IN`, `LIKE 'abc%'`) |\n| `index` | parcours de **tout** l'index |\n| `ALL` | parcours de **toute** la table : à surveiller sur les grosses tables |\n\nEt les mentions fréquentes de `Extra` :\n\n- `Using index` : la réponse est entièrement dans l'index (**index couvrant**), sans lire la table : excellent ;\n- `Using where` : un filtre est appliqué aux lignes lues ;\n- `Using filesort` : un tri supplémentaire est nécessaire (aucun index ne fournit l'ordre voulu) ;\n- `Using temporary` : une table temporaire est créée (souvent pour un `GROUP BY` ou un `DISTINCT`).\n\n## Plan en arbre et mesure réelle\n\nDeux variantes plus récentes donnent davantage de détails :\n\n```sql\nEXPLAIN FORMAT=TREE\nSELECT c.prenom, co.id\nFROM clients c JOIN commandes co ON co.client_id = c.id\nWHERE c.ville = 'Paris';\n\nEXPLAIN ANALYZE\nSELECT c.prenom, co.id\nFROM clients c JOIN commandes co ON co.client_id = c.id\nWHERE c.ville = 'Paris';\n```\n\n- `FORMAT=TREE` présente le plan sous forme d'arbre, en partant des opérations les plus internes ;\n- `EXPLAIN ANALYZE` (MySQL 8.0.18 et suivants) **exécute réellement** la requête et affiche, pour chaque étape, le temps mesuré et le nombre de lignes réel à côté de l'estimation. Attention : avec une requête de modification, elle serait réellement exécutée.\n\n> **Différence avec PostgreSQL.** PostgreSQL offre `EXPLAIN` et `EXPLAIN ANALYZE` avec un plan en arbre (Seq Scan, Index Scan…), mais pas de tableau `type` / `key` / `Extra`. La démarche reste identique : repérer les parcours complets sur de grosses tables et les estimations très éloignées de la réalité.\n\n## Les conditions qui empêchent l'usage d'un index\n\nUn index sur `date_commande` existe (créé à la leçon précédente). Comparez :\n\n```sql\n-- L'index ne permet pas d'aller directement aux bonnes lignes : la fonction est appliquée à la colonne\nSELECT id FROM commandes WHERE YEAR(date_commande) = 2026;\n\n-- L'index permet un accès direct à l'intervalle : la colonne est laissée telle quelle (accès range)\nSELECT id FROM commandes\nWHERE date_commande >= '2026-01-01' AND date_commande < '2027-01-01';\n```\n\nL'index contient les valeurs de `date_commande`, pas celles de `YEAR(date_commande)` : au mieux, MySQL parcourt l'index en entier pour calculer `YEAR` sur chaque valeur (`type = index`), au pire la table entière. Sur notre petite table, l'optimiseur choisit d'ailleurs un parcours d'index (`index`) pour les deux requêtes ; sur un volume réaliste, la seconde obtient un accès `range`. Règle générale : **laissez la colonne seule d'un côté de la comparaison**. Une condition qui peut utiliser un index est dite *sargable*.\n\nAutres pièges classiques :\n\n| Condition | Problème | Réécriture |\n|---|---|---|\n| `WHERE prix * 1.2 > 30` | calcul sur la colonne | `WHERE prix > 30 / 1.2` |\n| `WHERE titre LIKE '%Prince'` | joker au début : pas de préfixe | recherche plein texte (`FULLTEXT`) si c'est un besoin réel |\n| `WHERE code_postal = 75001` sur un `VARCHAR` | conversion implicite de chaque valeur | `WHERE code_postal = '75001'` |\n| `WHERE email = ? OR ville = ?` | deux colonnes différentes | souvent deux requêtes réunies par `UNION` |\n\nSi vous avez vraiment besoin de filtrer sur une expression, MySQL 8.0.13 et suivants acceptent les **index fonctionnels** : `CREATE INDEX idx_annee ON commandes ((YEAR(date_commande)));` (notez la double parenthèse).\n\n## Autres bonnes habitudes\n\n- **Ne sélectionnez que les colonnes utiles.** `SELECT *` lit et transfère tout ; il empêche aussi l'index couvrant.\n- **Paginez par clé sur les grosses tables.** `LIMIT 100000, 20` doit lire puis jeter 100 000 lignes. Si l'on retient le dernier identifiant affiché, `WHERE id > 100020 ORDER BY id LIMIT 20` va directement au bon endroit (pagination *keyset*).\n- **Mettez à jour les statistiques** après de gros changements de données : `ANALYZE TABLE commandes;`. L'optimiseur s'appuie sur elles pour estimer `rows`.\n- **Trouvez les requêtes lentes** grâce au journal des requêtes lentes (*slow query log*) : variables `slow_query_log` et `long_query_time` (en secondes).\n\n## La démarche d'optimisation\n\n1. Repérer une requête lente (journal, plainte d'un utilisateur, outil de supervision).\n2. Lancer `EXPLAIN` : `type = ALL` sur une grosse table ? `key = NULL` ? `Using filesort` ?\n3. Réécrire la condition (sargable) ou créer l'index adapté, en respectant le préfixe gauche.\n4. Relancer `EXPLAIN` (ou `EXPLAIN ANALYZE`) et mesurer.\n5. Vérifier que l'index ajouté ne pénalise pas trop les écritures.\n\n## À retenir\n\n- `EXPLAIN` affiche le plan sans exécuter ; `EXPLAIN ANALYZE` exécute et mesure.\n- Regardez d'abord `type` (`const` > `eq_ref` > `ref` > `range` > `index` > `ALL`), `key` et `rows`.\n- `Using index` est une bonne nouvelle ; `Using filesort` et `Using temporary` méritent un examen.\n- Une fonction ou un calcul sur une colonne, un `LIKE '%…'` ou une conversion implicite empêchent l'usage de l'index.\n- Pour les grosses tables : colonnes utiles seulement, pagination par clé, statistiques à jour.\n\n## Exercices\n\n### Exercice 1 — Réécrire pour l'index\n\nRéécrivez ces conditions pour qu'un index sur la colonne puisse servir : a) `WHERE DATE(date_commande) = '2026-10-01'` ; b) `WHERE prix + 5 < 20` ; c) `WHERE LEFT(nom, 2) = 'Ro'`.\n\n```solution-sql\n-- a) toute la journée du 1er octobre\nWHERE date_commande >= '2026-10-01' AND date_commande < '2026-10-02'\n-- b) on isole la colonne\nWHERE prix < 15\n-- c) un préfixe s'écrit avec LIKE, sans joker au début\nWHERE nom LIKE 'Ro%'\n```\n\n### Exercice 2 — Lire un plan\n\n`EXPLAIN` sur une requête de jointure affiche, pour la table `lignes_commande`, `type = ALL`, `key = NULL`, `rows = 2400000`. Que concluez-vous et que faites-vous ?\n\n```solution-text\nMySQL parcourt les 2,4 millions de lignes de lignes_commande sans index : c'est probablement la\ncause de la lenteur. Il faut regarder la condition de jointure (par exemple ON lc.livre_id = l.id)\net vérifier qu'un index commence par cette colonne. Avec une clé étrangère sur livre_id, InnoDB\nen a créé un : si key reste NULL, cherchez un type différent entre les deux colonnes (conversion\nimplicite) ou une fonction appliquée à la colonne. Puis relancez EXPLAIN pour contrôler.\n```\n\n### Exercice 3 — Index couvrant\n\nQuel index permettrait d'obtenir `Using index` pour `SELECT prix FROM livres WHERE genre = 'Roman' ORDER BY prix;` ?\n\n```solution-sql\nCREATE INDEX idx_livres_genre_prix ON livres (genre, prix);\n-- genre sert au filtre, prix est déjà trié dans chaque genre (pas de filesort)\n-- et la seule colonne demandée (prix) est dans l'index : la table n'est pas lue.\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "9f6e0d3f-b4f4-5426-872d-e2876be3a429",
+     "slug": "vues-procedures",
+     "title": "Vues, procédures stockées et déclencheurs",
+     "summary": "CREATE VIEW, DELIMITER, paramètres IN/OUT, SIGNAL, fonctions et triggers.",
+     "content_md": "## Les vues : enregistrer une requête\n\nUne **vue** est une requête enregistrée sous un nom, que l'on interroge comme une table. Elle ne stocke pas de données : chaque lecture réexécute la requête.\n\n```sql\nCREATE VIEW v_ventes AS\nSELECT co.id AS commande_id,\n       co.date_commande,\n       co.statut,\n       c.id AS client_id,\n       CONCAT(c.prenom, ' ', c.nom) AS client,\n       l.titre,\n       lc.quantite,\n       lc.quantite * lc.prix_unitaire AS montant\nFROM commandes co\nJOIN clients c          ON c.id = co.client_id\nJOIN lignes_commande lc ON lc.commande_id = co.id\nJOIN livres l           ON l.id = lc.livre_id;\n```\n\nLes requêtes d'analyse deviennent bien plus simples :\n\n```sql\nSELECT client, SUM(montant) AS total\nFROM v_ventes\nWHERE statut <> 'annulee'\nGROUP BY client_id, client\nORDER BY total DESC;\n```\n\n```text\n+--------------+-------+\n| client       | total |\n+--------------+-------+\n| Amina Benali | 94.70 |\n| Emma Dubois  | 63.90 |\n| Lucas Martin | 57.85 |\n| Sofia Rossi  | 23.10 |\n+--------------+-------+\n```\n\nLes vues servent à :\n\n- **simplifier** : une jointure complexe écrite une fois ;\n- **sécuriser** : donner accès à une vue qui ne montre pas les emails, sans accès à la table (module 5) ;\n- **stabiliser** : l'application lit la vue, même si les tables évoluent.\n\nPour modifier une vue : `CREATE OR REPLACE VIEW v_ventes AS …` ; pour la supprimer : `DROP VIEW v_ventes;`. Une vue simple (une table, sans agrégation) peut même recevoir des `UPDATE` ; `WITH CHECK OPTION` refuse alors les modifications qui feraient sortir la ligne de la vue.\n\n> **Différence avec PostgreSQL.** PostgreSQL propose aussi des **vues matérialisées** (`CREATE MATERIALIZED VIEW`), qui stockent le résultat et se rafraîchissent à la demande. MySQL n'en a pas : on les remplace par une table remplie régulièrement.\n\n## Les procédures stockées\n\nUne **procédure stockée** est un programme enregistré **dans le serveur** : une suite d'instructions SQL, avec variables, conditions et gestion d'erreurs, que l'on exécute avec `CALL`.\n\nLe corps d'une procédure contient des points-virgules. Pour que le client `mysql` n'envoie pas la définition au premier `;`, on change temporairement le **délimiteur** de fin d'instruction avec `DELIMITER` (une commande du client, comprise aussi par Workbench) :\n\n```sql\nDELIMITER //\n\nCREATE PROCEDURE commandes_client(IN p_client_id INT UNSIGNED)\nBEGIN\n  SELECT co.id, co.date_commande, co.statut,\n         SUM(lc.quantite * lc.prix_unitaire) AS montant\n  FROM commandes co\n  JOIN lignes_commande lc ON lc.commande_id = co.id\n  WHERE co.client_id = p_client_id\n  GROUP BY co.id, co.date_commande, co.statut\n  ORDER BY co.date_commande;\nEND //\n\nDELIMITER ;\n\nCALL commandes_client(1);\n```\n\n```text\n+----+---------------------+----------+---------+\n| id | date_commande       | statut   | montant |\n+----+---------------------+----------+---------+\n|  1 | 2026-09-02 10:15:00 | expediee |   42.90 |\n|  3 | 2026-09-20 09:05:00 | payee    |   51.80 |\n+----+---------------------+----------+---------+\n```\n\nLe préfixe `p_` distingue les paramètres des colonnes : sans lui, un paramètre nommé `client_id` serait confondu avec la colonne.\n\n## Paramètres, variables, conditions et erreurs\n\nUne procédure plus complète : annuler une commande, remettre les livres en stock et renvoyer le nombre d'articles restitués dans un paramètre de sortie (`OUT`).\n\n```sql\nDELIMITER //\n\nCREATE PROCEDURE annuler_commande(IN p_commande_id INT UNSIGNED, OUT p_articles INT)\nBEGIN\n  DECLARE v_statut VARCHAR(20);\n  DECLARE EXIT HANDLER FOR SQLEXCEPTION\n  BEGIN\n    ROLLBACK;\n    RESIGNAL;\n  END;\n\n  START TRANSACTION;\n\n  SELECT statut INTO v_statut FROM commandes WHERE id = p_commande_id FOR UPDATE;\n\n  IF v_statut IS NULL THEN\n    SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Commande introuvable';\n  ELSEIF v_statut IN ('expediee', 'annulee') THEN\n    SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Cette commande ne peut plus être annulée';\n  END IF;\n\n  UPDATE livres l\n  JOIN lignes_commande lc ON lc.livre_id = l.id\n  SET l.stock = l.stock + lc.quantite\n  WHERE lc.commande_id = p_commande_id;\n\n  SELECT COALESCE(SUM(quantite), 0) INTO p_articles\n  FROM lignes_commande WHERE commande_id = p_commande_id;\n\n  UPDATE commandes SET statut = 'annulee' WHERE id = p_commande_id;\n\n  COMMIT;\nEND //\n\nDELIMITER ;\n```\n\nDécortiquons :\n\n- `DECLARE` crée une variable locale ; les déclarations se placent **au début** du bloc `BEGIN … END` ;\n- `SELECT … INTO` range un résultat dans une variable ;\n- `IF … THEN … ELSEIF … END IF` : les conditions ;\n- `SIGNAL SQLSTATE '45000'` lève une **erreur personnalisée** (code 45000 : « exception définie par l'utilisateur ») avec un message clair ;\n- le **gestionnaire** `EXIT HANDLER FOR SQLEXCEPTION` intercepte toute erreur : il annule la transaction puis relance l'erreur (`RESIGNAL`) pour que l'appelant la reçoive. Ainsi, jamais de stock modifié sans commande annulée.\n\nAppel, avec une **variable de session** pour récupérer le paramètre de sortie :\n\n```sql\nCALL annuler_commande(7, @nb);\nSELECT @nb;          -- 3 : les trois Astérix de la commande 7 retournent en stock\nCALL annuler_commande(1, @nb);\n-- ERROR 1644 (45000): Cette commande ne peut plus être annulée\n```\n\nCet appel modifie vraiment la base : la commande 7 est désormais annulée.\n\n## Les fonctions stockées\n\nUne **fonction** renvoie une seule valeur et s'utilise dans une requête :\n\n```sql\nDELIMITER //\n\nCREATE FUNCTION montant_commande(p_commande_id INT UNSIGNED)\nRETURNS DECIMAL(10, 2)\nREADS SQL DATA\nBEGIN\n  DECLARE v_total DECIMAL(10, 2);\n  SELECT COALESCE(SUM(quantite * prix_unitaire), 0) INTO v_total\n  FROM lignes_commande WHERE commande_id = p_commande_id;\n  RETURN v_total;\nEND //\n\nDELIMITER ;\n\nSELECT id, montant_commande(id) AS montant FROM commandes WHERE client_id = 1 ORDER BY id;\n-- 1 | 42.90 et 3 | 51.80\n```\n\nLa caractéristique `READS SQL DATA` (ou `DETERMINISTIC`, `NO SQL`) est **exigée** lorsque la journalisation binaire est active, ce qui est le cas par défaut dans MySQL 8 : sans elle, la création échoue avec l'erreur 1418.\n\n## Les déclencheurs (triggers)\n\nUn **déclencheur** s'exécute automatiquement avant ou après un `INSERT`, `UPDATE` ou `DELETE`, **pour chaque ligne**. `NEW` désigne la nouvelle ligne, `OLD` l'ancienne. Diminuer le stock à chaque ligne de commande ajoutée :\n\n```sql\nCREATE TRIGGER trg_lignes_stock\nAFTER INSERT ON lignes_commande\nFOR EACH ROW\n  UPDATE livres SET stock = stock - NEW.quantite WHERE id = NEW.livre_id;\n```\n\nComme `stock` est `UNSIGNED`, commander plus que le stock disponible provoque une erreur « valeur hors limites » (erreur 1690) : l'insertion de la ligne échoue avec le déclencheur.\n\nUne limite à connaître : un déclencheur ne peut pas modifier une table que l'instruction déclenchante lit déjà (erreur 1442). Avec `trg_lignes_stock`, `INSERT INTO lignes_commande … SELECT … FROM livres` (la forme utilisée au module 3) échoue donc : lisez d'abord le prix, puis insérez la ligne avec `VALUES`. Utilisez les déclencheurs avec parcimonie : leur logique est invisible dans le code de l'application.\n\n> **Différence avec PostgreSQL.** PostgreSQL écrit ses fonctions dans le langage PL/pgSQL, avec un corps entre `$$` (pas de `DELIMITER`) ; ses procédures (`CREATE PROCEDURE`, `CALL`) existent depuis la version 11. Un déclencheur PostgreSQL appelle une **fonction** de déclencheur créée au préalable, et peut s'exécuter une fois par instruction (`FOR EACH STATEMENT`), ce que MySQL ne sait pas faire.\n\n## À retenir\n\n- Une **vue** est une requête nommée ; elle simplifie et sécurise l'accès aux données.\n- `DELIMITER //` est nécessaire dans le client pour définir procédures, fonctions et déclencheurs à plusieurs instructions.\n- Procédure : `CALL`, paramètres `IN` / `OUT`, `DECLARE`, `IF`, `SIGNAL SQLSTATE '45000'`.\n- Un `EXIT HANDLER` avec `ROLLBACK` et `RESIGNAL` garantit le tout ou rien.\n- Fonction : `RETURNS` et une caractéristique (`READS SQL DATA`…) ; déclencheur : `NEW` / `OLD`, pour chaque ligne.\n\n## Exercices\n\n### Exercice 1 — Vue du catalogue\n\nCréez une vue `v_catalogue` qui montre le titre, l'auteur, le prix et une colonne `disponibilite` valant « En stock », « Dernier exemplaire » ou « Épuisé ».\n\n```solution-sql\nCREATE OR REPLACE VIEW v_catalogue AS\nSELECT titre, auteur, prix,\n       CASE\n         WHEN stock = 0 THEN 'Épuisé'\n         WHEN stock = 1 THEN 'Dernier exemplaire'\n         ELSE 'En stock'\n       END AS disponibilite\nFROM livres;\n\nSELECT * FROM v_catalogue WHERE disponibilite = 'Épuisé';   -- Germinal\n```\n\n### Exercice 2 — Procédure de réassort\n\nÉcrivez une procédure `reassort(p_livre_id, p_quantite)` qui ajoute la quantité au stock, refuse une quantité nulle et signale un livre inexistant.\n\n```solution-sql\nDELIMITER //\nCREATE PROCEDURE reassort(IN p_livre_id INT UNSIGNED, IN p_quantite SMALLINT UNSIGNED)\nBEGIN\n  IF p_quantite = 0 THEN\n    SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'La quantité doit être positive';\n  END IF;\n\n  UPDATE livres SET stock = stock + p_quantite WHERE id = p_livre_id;\n\n  IF ROW_COUNT() = 0 THEN\n    SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Livre introuvable';\n  END IF;\nEND //\nDELIMITER ;\n\nCALL reassort(3, 10);   -- Germinal repasse à 10 exemplaires\n-- ROW_COUNT() renvoie le nombre de lignes modifiées par l'instruction précédente.\n```\n\n### Exercice 3 — Vue ou procédure ?\n\nPour chaque besoin, choisissez entre vue, procédure, fonction ou déclencheur : a) afficher partout le prix TTC d'un montant HT ; b) offrir au service comptable une liste des ventes sans les emails ; c) enregistrer une réservation en vérifiant plusieurs règles dans une transaction ; d) remplir une table d'historique à chaque modification de prix.\n\n```solution-text\na) Une fonction : elle renvoie une valeur utilisable dans n'importe quelle requête.\nb) Une vue : une requête nommée, sur laquelle on donne des droits de lecture.\nc) Une procédure : plusieurs instructions, des conditions, SIGNAL et une transaction.\nd) Un déclencheur AFTER UPDATE ON livres, qui compare OLD.prix et NEW.prix.\n```",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "53273bf5-cd10-50e2-8b67-7bc253ad4349",
+    "title": "Quiz — Index, EXPLAIN, vues et procédures",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "3b9389e3-75d7-52ca-b134-9a8cfc57c3a3",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Avec un index composé (genre, prix), quelle condition ne peut PAS l'utiliser efficacement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "74c1c4f8-e2bb-5b9e-9d02-5f0169366ad2",
+        "position": 1,
+        "label": "WHERE genre = 'Roman'"
+       },
+       {
+        "id": "690d2211-0e1d-50a3-bd03-bd3453936caf",
+        "position": 2,
+        "label": "WHERE genre = 'Roman' AND prix < 12"
+       },
+       {
+        "id": "ceb3af1c-2126-5a8a-854a-4f7f0badb23e",
+        "position": 3,
+        "label": "WHERE prix < 12"
+       },
+       {
+        "id": "7acb1116-22a4-5fe0-9254-edbec74bc742",
+        "position": 4,
+        "label": "WHERE genre = 'Roman' ORDER BY prix"
+       }
+      ],
+      "correct": [
+       "ceb3af1c-2126-5a8a-854a-4f7f0badb23e"
+      ],
+      "explanation": "Règle du préfixe gauche : l'index est trié d'abord par genre. Une condition sur prix seul ne correspond pas à un préfixe de l'index."
+     },
+     {
+      "id": "96468f36-2729-5a67-8891-cfba6c4ded13",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Dans le résultat d'EXPLAIN, quelle valeur de la colonne type signale un parcours complet de la table ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e53db7f2-7281-5a8b-8f6f-9b73aec44d4e",
+        "position": 1,
+        "label": "const"
+       },
+       {
+        "id": "9fb9a721-7c93-5cae-9258-396040e0bc71",
+        "position": 2,
+        "label": "ref"
+       },
+       {
+        "id": "b0062377-2865-5655-9095-2b163bf25801",
+        "position": 3,
+        "label": "range"
+       },
+       {
+        "id": "ca957388-8f7a-5364-af37-6b585cd15371",
+        "position": 4,
+        "label": "ALL"
+       }
+      ],
+      "correct": [
+       "ca957388-8f7a-5364-af37-6b585cd15371"
+      ],
+      "explanation": "ALL signifie que toutes les lignes sont lues. const, ref et range indiquent un accès par index, du plus au moins sélectif."
+     },
+     {
+      "id": "fbce568f-89c4-5188-bf9e-be49248dc20f",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Pourquoi WHERE YEAR(date_commande) = 2026 n'utilise-t-il pas l'index sur date_commande ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d3f0e78f-a477-502b-a16c-02bdb8867e9d",
+        "position": 1,
+        "label": "YEAR n'existe pas en MySQL"
+       },
+       {
+        "id": "c32d3fed-3a68-5d68-8643-ce6adaf8290d",
+        "position": 2,
+        "label": "La fonction est appliquée à la colonne : l'index contient les dates, pas les années"
+       },
+       {
+        "id": "10db49b3-f599-5f62-a803-5de6eb838e4c",
+        "position": 3,
+        "label": "Les index ne fonctionnent pas sur les DATETIME"
+       },
+       {
+        "id": "d55ec32c-0a33-59dd-8599-0561af104a89",
+        "position": 4,
+        "label": "Il faudrait écrire 2026 entre apostrophes"
+       }
+      ],
+      "correct": [
+       "c32d3fed-3a68-5d68-8643-ce6adaf8290d"
+      ],
+      "explanation": "L'index est trié sur les valeurs brutes de la colonne. La réécriture date_commande >= '2026-01-01' AND date_commande < '2027-01-01' permet un accès range."
+     },
+     {
+      "id": "a6f5580d-f4e9-5bb0-ab11-a7bb0359d22c",
+      "position": 4,
+      "kind": "true_false",
+      "prompt": "EXPLAIN ANALYZE exécute réellement la requête.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b9bf075e-b102-5d67-8ae3-07f39e9b192a",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "a77022ac-c75c-5571-a5b2-44d15785e36d",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "b9bf075e-b102-5d67-8ae3-07f39e9b192a"
+      ],
+      "explanation": "Contrairement à EXPLAIN, EXPLAIN ANALYZE exécute la requête pour mesurer temps et nombres de lignes réels. Prudence avec les requêtes qui modifient des données."
+     },
+     {
+      "id": "63891a85-d1e5-54b5-8d71-6984eaa1205e",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur les index InnoDB sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "acecae1b-abb2-5045-900f-b80997beacc8",
+        "position": 1,
+        "label": "Les lignes sont rangées selon la clé primaire (index clusterisé)"
+       },
+       {
+        "id": "b5e2d248-88c4-535f-a3ef-a50ea03c8720",
+        "position": 2,
+        "label": "Chaque index secondaire contient aussi la clé primaire de la ligne"
+       },
+       {
+        "id": "6a615b72-95aa-5f34-bdeb-ff33811c2f06",
+        "position": 3,
+        "label": "Une clé étrangère sans index provoque la création automatique d'un index"
+       },
+       {
+        "id": "165be2eb-3e32-59ee-a005-35821d7309f2",
+        "position": 4,
+        "label": "Ajouter un index accélère toujours les INSERT"
+       }
+      ],
+      "correct": [
+       "acecae1b-abb2-5045-900f-b80997beacc8",
+       "b5e2d248-88c4-535f-a3ef-a50ea03c8720",
+       "6a615b72-95aa-5f34-bdeb-ff33811c2f06"
+      ],
+      "explanation": "InnoDB range les lignes par clé primaire, ses index secondaires pointent vers la clé primaire et il crée l'index nécessaire à une clé étrangère. Chaque index ralentit au contraire les écritures."
+     },
+     {
+      "id": "9d5b034b-db15-5eac-9512-43972b575d32",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que signifie « Using index » dans la colonne Extra d'EXPLAIN ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d76ac954-2d02-5f3b-8302-a3159cd109f2",
+        "position": 1,
+        "label": "Aucun index n'est utilisé"
+       },
+       {
+        "id": "90172f63-2de4-53f9-a802-f9c5bbf623f8",
+        "position": 2,
+        "label": "La réponse est obtenue entièrement depuis l'index, sans lire la table"
+       },
+       {
+        "id": "d7206258-639e-5c19-84f8-d6568a66f8ce",
+        "position": 3,
+        "label": "L'index doit être reconstruit"
+       },
+       {
+        "id": "0260a786-38f8-5d22-b691-8508d53ed6fb",
+        "position": 4,
+        "label": "Un tri supplémentaire est nécessaire"
+       }
+      ],
+      "correct": [
+       "90172f63-2de4-53f9-a802-f9c5bbf623f8"
+      ],
+      "explanation": "C'est un index couvrant : toutes les colonnes nécessaires sont dans l'index. Using filesort, lui, signale un tri supplémentaire."
+     },
+     {
+      "id": "686300dd-901f-57f3-864b-e59e27cbf530",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Pourquoi utilise-t-on DELIMITER // avant de créer une procédure dans le client mysql ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cc3c5d14-bd63-5108-85af-d37c93d12a1a",
+        "position": 1,
+        "label": "Pour activer les procédures sur le serveur"
+       },
+       {
+        "id": "0608b044-4469-5fa7-a26d-3c649fb85830",
+        "position": 2,
+        "label": "Pour que les ; du corps de la procédure ne terminent pas l'instruction CREATE PROCEDURE"
+       },
+       {
+        "id": "8a677ded-9a97-571b-9003-9a1819f73036",
+        "position": 3,
+        "label": "Pour commenter le code"
+       },
+       {
+        "id": "7b2ef26a-8e0d-57f3-b3d3-85492891a7e4",
+        "position": 4,
+        "label": "Pour exécuter la procédure deux fois"
+       }
+      ],
+      "correct": [
+       "0608b044-4469-5fa7-a26d-3c649fb85830"
+      ],
+      "explanation": "DELIMITER est une commande du client : elle change le symbole de fin d'instruction le temps d'envoyer la définition complète, qui contient elle-même des points-virgules."
+     },
+     {
+      "id": "e4c428b5-f69d-5c5c-9cad-3e549eb39ac8",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que fait SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Stock insuffisant'; dans une procédure ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "44bb239b-d80b-567d-8e80-337896a0fe74",
+        "position": 1,
+        "label": "Il affiche un avertissement et continue"
+       },
+       {
+        "id": "d0ca9fad-4d42-5604-b8ea-362a6be863cc",
+        "position": 2,
+        "label": "Il lève une erreur personnalisée qui interrompt la procédure"
+       },
+       {
+        "id": "63880ccd-b438-5f3d-bb87-305c4a94c6f7",
+        "position": 3,
+        "label": "Il envoie un email"
+       },
+       {
+        "id": "6887e467-ba07-5a24-9359-24e371f6bd69",
+        "position": 4,
+        "label": "Il annule la dernière instruction seulement"
+       }
+      ],
+      "correct": [
+       "d0ca9fad-4d42-5604-b8ea-362a6be863cc"
+      ],
+      "explanation": "SIGNAL lève une erreur (code 1644 côté client) avec le message choisi. Combinée à un EXIT HANDLER qui fait ROLLBACK, elle garantit le tout ou rien."
+     },
+     {
+      "id": "f73f30aa-d4ec-5b1d-b7a8-8f767501ba59",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "MySQL propose des vues matérialisées, comme PostgreSQL.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1a284590-7173-5833-8dbd-c29d0f34cc8b",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "d32414af-bd73-570a-8286-42002af39b47",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "d32414af-bd73-570a-8286-42002af39b47"
+      ],
+      "explanation": "Une vue MySQL réexécute sa requête à chaque lecture. Pour stocker un résultat précalculé, on utilise une table remplie régulièrement."
+     },
+     {
+      "id": "1739e99a-6536-5c8f-80bc-8dc24fb89d98",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Dans un déclencheur AFTER UPDATE ON livres, comment désigner l'ancien prix ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "456dd403-76b1-599e-9813-753dcb470a02",
+        "position": 1,
+        "label": "OLD.prix"
+       },
+       {
+        "id": "69ae686a-b834-559c-8d4a-89f51a235b34",
+        "position": 2,
+        "label": "NEW.prix"
+       },
+       {
+        "id": "2dd0b1d7-6c5f-5979-a561-14382155dc92",
+        "position": 3,
+        "label": "PREVIOUS.prix"
+       },
+       {
+        "id": "37dd6b06-b8c9-5dea-b2f8-9336ca75a457",
+        "position": 4,
+        "label": "livres.prix"
+       }
+      ],
+      "correct": [
+       "456dd403-76b1-599e-9813-753dcb470a02"
+      ],
+      "explanation": "OLD désigne la ligne avant modification, NEW la ligne après. Dans un déclencheur d'insertion, seul NEW existe ; dans un déclencheur de suppression, seul OLD."
+     }
+    ]
+   }
+  },
+  {
+   "id": "9e41c93a-a9c1-5cd2-b486-4f8ba4603a68",
+   "position": 5,
+   "title": "Sécuriser, sauvegarder et connecter une application",
+   "description": "Utilisateurs et droits, sauvegardes avec mysqldump, requêtes préparées, puis le mini-projet de réservation.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "7bc80190-1fc8-5576-8756-3747c9dfcff3",
+     "slug": "utilisateurs-droits-sauvegarde",
+     "title": "Utilisateurs, droits et sauvegardes",
+     "summary": "CREATE USER, GRANT, rôles, moindre privilège, mysqldump et restauration.",
+     "content_md": "## Les comptes MySQL\n\nJusqu'ici, vous avez tout fait avec `root`, qui a **tous les droits** sur **toutes les bases**. C'est acceptable sur votre poste d'apprentissage, jamais pour une application : une faille dans le site donnerait le contrôle complet du serveur.\n\nUn compte MySQL est identifié par un **nom et un hôte** : `'utilisateur'@'hôte'`. L'hôte indique d'où la connexion est autorisée :\n\n| Compte | Connexions acceptées |\n|---|---|\n| `'librairie_app'@'localhost'` | depuis la machine du serveur uniquement |\n| `'compta'@'192.168.1.%'` | depuis le réseau local 192.168.1.x (`%` est un joker) |\n| `'admin'@'%'` | depuis n'importe où : à éviter |\n\n`'app'@'localhost'` et `'app'@'%'` sont deux comptes **différents**, avec leurs propres mots de passe et droits.\n\n## Créer, modifier, supprimer un compte\n\n```sql\nCREATE USER 'librairie_app'@'localhost' IDENTIFIED BY 'remplacez-par-un-mot-de-passe-long';\n\nALTER USER 'librairie_app'@'localhost' IDENTIFIED BY 'un-autre-mot-de-passe-long';\nALTER USER 'librairie_app'@'localhost' ACCOUNT LOCK;     -- bloque le compte\nALTER USER 'librairie_app'@'localhost' ACCOUNT UNLOCK;\n```\n\nPour supprimer un compte : `DROP USER 'nom'@'hôte';`.\n\nLe mot de passe n'est jamais stocké en clair : MySQL n'en garde qu'une empreinte. Générez des mots de passe longs et aléatoires et conservez-les dans un gestionnaire de secrets, jamais dans le code source.\n\n## Donner des droits avec GRANT\n\nUn compte neuf ne peut presque rien faire. `GRANT` lui accorde des **privilèges** à un niveau précis. Depuis MySQL 8.0, `GRANT` ne crée plus de compte (erreur 1410) : chaque compte doit d'abord exister.\n\n```sql\nCREATE USER 'compta'@'192.168.1.%' IDENTIFIED BY 'mot-de-passe-long-pour-compta';\nCREATE USER 'stagiaire'@'localhost' IDENTIFIED BY 'mot-de-passe-long-pour-stagiaire';\n\n-- Toutes les tables de la base librairie\nGRANT SELECT, INSERT, UPDATE, DELETE ON librairie.* TO 'librairie_app'@'localhost';\n\n-- Une seule table, ou une seule vue\nGRANT SELECT ON librairie.v_ventes TO 'compta'@'192.168.1.%';\n\n-- Certaines colonnes seulement\nGRANT SELECT (id, prenom, ville) ON librairie.clients TO 'stagiaire'@'localhost';\n\n-- Une procédure stockée\nGRANT EXECUTE ON PROCEDURE librairie.annuler_commande TO 'librairie_app'@'localhost';\n```\n\n| Niveau | Syntaxe |\n|---|---|\n| global (tout le serveur) | `ON *.*` |\n| une base | `ON librairie.*` |\n| une table ou une vue | `ON librairie.clients` |\n| des colonnes | `GRANT SELECT (col1, col2) ON librairie.clients` |\n| une routine | `ON PROCEDURE librairie.nom` ou `ON FUNCTION librairie.nom` |\n\nLes privilèges courants : `SELECT`, `INSERT`, `UPDATE`, `DELETE` (données) ; `CREATE`, `ALTER`, `DROP`, `INDEX` (structure) ; `EXECUTE` (routines) ; `ALL PRIVILEGES` (tout, à réserver aux administrateurs).\n\nVérifier et retirer :\n\n```sql\nSHOW GRANTS FOR 'librairie_app'@'localhost';\nREVOKE DELETE ON librairie.* FROM 'librairie_app'@'localhost';\n```\n\nLes changements faits avec `GRANT` et `REVOKE` s'appliquent sans `FLUSH PRIVILEGES` (cette commande n'est utile qu'après une modification directe des tables système, à proscrire). Une session déjà ouverte peut toutefois conserver certains droits de niveau base jusqu'à sa reconnexion.\n\n## Le principe du moindre privilège\n\nChaque compte ne reçoit **que** les droits nécessaires à sa tâche :\n\n| Compte | Droits | Pourquoi |\n|---|---|---|\n| application web | `SELECT`, `INSERT`, `UPDATE` sur ses tables, `EXECUTE` sur ses procédures | jamais `DROP`, `ALTER` ou `GRANT` |\n| tableau de bord | `SELECT` sur quelques vues | lecture seule, sans données personnelles |\n| migrations | `CREATE`, `ALTER`, `INDEX`… sur la base | utilisé seulement lors des mises en production |\n| sauvegarde | lecture et verrouillage (voir plus bas) | aucune écriture |\n\nAvantage décisif : si l'application est compromise, l'attaquant ne peut ni supprimer les tables, ni lire les autres bases.\n\nUne procédure s'exécute par défaut avec les droits de son **créateur** (`SQL SECURITY DEFINER`). On peut donc donner à l'application le seul droit `EXECUTE` sur une procédure qui modifie des tables, sans lui donner de droit direct sur ces tables : elle ne pourra les modifier **qu'à travers** les règles de la procédure.\n\n## Les rôles\n\nUn **rôle** est un ensemble nommé de privilèges, attribué à plusieurs comptes :\n\n```sql\nCREATE ROLE 'lecture_librairie';\nGRANT SELECT ON librairie.* TO 'lecture_librairie';\n\nCREATE USER 'nadia'@'localhost' IDENTIFIED BY 'mot-de-passe-de-nadia';\nGRANT 'lecture_librairie' TO 'nadia'@'localhost';\nSET DEFAULT ROLE ALL TO 'nadia'@'localhost';\n```\n\nAttention : un rôle attribué n'est **pas actif** par défaut à la connexion. `SET DEFAULT ROLE` l'active automatiquement ; sinon, l'utilisateur doit taper `SET ROLE 'lecture_librairie';`.\n\n> **Différence avec PostgreSQL.** PostgreSQL ne distingue pas utilisateurs et rôles (un utilisateur est un rôle qui peut se connecter), et les règles d'accès par adresse se configurent dans le fichier `pg_hba.conf`, pas dans le nom du compte.\n\n## Sauvegarder avec mysqldump\n\n`mysqldump` produit un **fichier SQL** qui recrée les tables et réinsère les données. On le lance depuis le terminal :\n\n```bash\nmysqldump -u root -p --single-transaction --routines --events librairie > librairie_2026-12-01.sql\n```\n\n| Option | Rôle |\n|---|---|\n| `--single-transaction` | copie cohérente des tables InnoDB **sans bloquer** les écritures |\n| `--routines` | inclut procédures et fonctions (absentes par défaut) |\n| `--events` | inclut les événements planifiés (absents par défaut) |\n| `--databases a b` | plusieurs bases ; ajoute aussi `CREATE DATABASE` et `USE` |\n| `--no-data` | la structure seule, sans les données |\n\nLes déclencheurs sont inclus par défaut. Pour gagner de la place, compressez au passage :\n\n```bash\nmysqldump -u root -p --single-transaction --routines librairie | gzip > librairie.sql.gz\n```\n\n## Restaurer\n\nOn restaure en exécutant le fichier avec le client `mysql`. Restaurez d'abord dans une **nouvelle base** pour contrôler le résultat :\n\n```bash\nmysql -u root -p -e \"CREATE DATABASE librairie_test CHARACTER SET utf8mb4\"\nmysql -u root -p librairie_test < librairie_2026-12-01.sql\ngunzip < librairie.sql.gz | mysql -u root -p librairie_test\n```\n\nUne sauvegarde **jamais testée** n'est pas une sauvegarde : planifiez des essais de restauration réguliers. Dans Workbench, les menus *Server > Data Export* et *Server > Data Import* offrent les mêmes fonctions de manière graphique.\n\n## Automatiser sans exposer le mot de passe\n\nUn script de sauvegarde ne peut pas taper le mot de passe. Ne l'écrivez pas dans la commande : créez un compte dédié et stockez ses identifiants avec `mysql_config_editor`, qui les range dans un fichier `.mylogin.cnf` **obscurci** (pas chiffré : protégez l'accès au compte système) :\n\n```bash\nmysql_config_editor set --login-path=sauvegarde --user=sauvegarde --password\nmysqldump --login-path=sauvegarde --single-transaction --routines librairie > librairie.sql\n```\n\nUn compte de sauvegarde n'a besoin que de droits de lecture :\n\n```sql\nCREATE USER 'sauvegarde'@'localhost' IDENTIFIED BY 'mot-de-passe-de-sauvegarde';\nGRANT SELECT, SHOW VIEW, TRIGGER, LOCK TABLES, EVENT ON librairie.* TO 'sauvegarde'@'localhost';\nGRANT PROCESS, SHOW_ROUTINE ON *.* TO 'sauvegarde'@'localhost';\n```\n\n> **Piège vérifié.** Sans le privilège `SHOW_ROUTINE` (MySQL 8.0.20 et suivants), `mysqldump --routines` lancé par ce compte **n'exporte aucune procédure ni fonction, sans afficher la moindre erreur**. Contrôlez toujours le contenu d'une sauvegarde, par exemple avec `grep -c \"CREATE DEFINER\" librairie.sql`.\n\nEnfin, appliquez la règle **3-2-1** : 3 copies, sur 2 supports différents, dont 1 hors du site. Pour pouvoir revenir à un instant précis entre deux sauvegardes, MySQL s'appuie sur les **journaux binaires** (*binary logs*), qui enregistrent chaque modification : c'est un sujet d'administration avancée.\n\n> **Différence avec PostgreSQL.** Les équivalents sont `pg_dump` (sauvegarde d'une base), `pg_dumpall` (tout le serveur) et `pg_restore` (restauration d'une sauvegarde au format personnalisé) ; le fichier `.pgpass` joue le rôle de `.mylogin.cnf`.\n\n## À retenir\n\n- Un compte est `'nom'@'hôte'` ; évitez `'%'` et n'utilisez jamais `root` dans une application.\n- `GRANT … ON base.objet TO compte` et `REVOKE` ; vérifiez avec `SHOW GRANTS`.\n- Moindre privilège : chaque compte n'a que les droits de sa tâche ; les rôles regroupent des droits.\n- `mysqldump --single-transaction --routines --events base > fichier.sql`, restauration avec `mysql base < fichier.sql`.\n- Testez vos restaurations et ne mettez jamais de mot de passe dans une commande.\n\n## Exercices\n\n### Exercice 1 — Compte en lecture seule\n\nCréez un compte `analyste` connecté depuis la machine du serveur, qui peut seulement lire la vue `v_ventes` de la librairie. Vérifiez ses droits.\n\n```solution-sql\nCREATE USER 'analyste'@'localhost' IDENTIFIED BY 'mot-de-passe-long-pour-analyste';\nGRANT SELECT ON librairie.v_ventes TO 'analyste'@'localhost';\nSHOW GRANTS FOR 'analyste'@'localhost';\n-- SELECT * FROM librairie.clients refusera la lecture : seule la vue est autorisée.\n```\n\n### Exercice 2 — Retirer un droit dangereux\n\nLe compte `librairie_app` a reçu `ALL PRIVILEGES ON librairie.*`. Ramenez-le aux seuls droits nécessaires à un site qui lit le catalogue et enregistre des commandes.\n\n```solution-sql\nREVOKE ALL PRIVILEGES ON librairie.* FROM 'librairie_app'@'localhost';\nGRANT SELECT ON librairie.livres TO 'librairie_app'@'localhost';\nGRANT SELECT, INSERT, UPDATE ON librairie.clients TO 'librairie_app'@'localhost';\nGRANT SELECT, INSERT ON librairie.commandes TO 'librairie_app'@'localhost';\nGRANT SELECT, INSERT ON librairie.lignes_commande TO 'librairie_app'@'localhost';\nSHOW GRANTS FOR 'librairie_app'@'localhost';\n```\n\n### Exercice 3 — Plan de sauvegarde\n\nÉcrivez la commande qui sauvegarde la base `librairie` (avec ses procédures) dans un fichier compressé, puis celle qui la restaure dans une base `librairie_verif` pour contrôle.\n\n```solution-bash\nmysqldump --login-path=sauvegarde --single-transaction --routines --events librairie \\\n  | gzip > librairie_$(date +%F).sql.gz\n\nmysql -u root -p -e \"CREATE DATABASE librairie_verif CHARACTER SET utf8mb4\"\ngunzip < librairie_2026-12-01.sql.gz | mysql -u root -p librairie_verif\n```",
+     "duration_minutes": 40,
+     "position": 1
+    },
+    {
+     "id": "b3e87f7f-aad0-5a5b-b5ee-6363b4fa3626",
+     "slug": "application-requetes-preparees",
+     "title": "Se connecter depuis une application",
+     "summary": "Injection SQL, requêtes préparées avec PHP (PDO) et Python, transactions.",
+     "content_md": "## Une application, un serveur, des requêtes\n\nUn site web dynamique se connecte à MySQL grâce à un **connecteur** (on dit aussi *driver*) : PDO ou mysqli en PHP, `mysql-connector-python` ou PyMySQL en Python, `mysql2` en Node.js, JDBC en Java. Le principe est toujours le même :\n\n1. ouvrir une connexion (hôte, port, base, utilisateur, mot de passe, jeu de caractères) ;\n2. envoyer des requêtes, en transmettant les valeurs **séparément** du SQL ;\n3. lire les résultats ;\n4. gérer les erreurs et les transactions.\n\n## Le danger : l'injection SQL\n\nLa pire façon d'écrire une requête est de **coller** la saisie d'un utilisateur dans le texte SQL. Un visiteur malveillant peut alors écrire du SQL à la place d'une valeur : c'est l'**injection SQL**, l'une des failles les plus exploitées du web.\n\nLa démonstration ci-dessous utilise SQLite, intégré à Python, pour être exécutable sans serveur ; le mécanisme est **exactement le même** avec MySQL.\n\n```python\nimport sqlite3\n\nconn = sqlite3.connect(\":memory:\")\nconn.execute(\"CREATE TABLE clients (id INTEGER PRIMARY KEY, email TEXT, ville TEXT)\")\nconn.executemany(\n    \"INSERT INTO clients (email, ville) VALUES (?, ?)\",\n    [(\"amina@exemple.fr\", \"Paris\"), (\"lucas@exemple.fr\", \"Lyon\"), (\"sofia@exemple.fr\", \"Paris\")],\n)\n\nsaisie = \"x' OR '1'='1\"  # texte tapé par un visiteur malveillant dans le champ « ville »\n\n# 1) DANGEREUX : la saisie est collée dans le texte de la requête\nrequete = \"SELECT email FROM clients WHERE ville = '\" + saisie + \"'\"\nprint(requete)\nprint(\"Concaténation :\", conn.execute(requete).fetchall())\n\n# 2) SÛR : la saisie est transmise à part, comme une simple valeur\nsure = \"SELECT email FROM clients WHERE ville = ?\"\nprint(\"Paramètre     :\", conn.execute(sure, (saisie,)).fetchall())\nprint(\"Paramètre     :\", conn.execute(sure, (\"Paris\",)).fetchall())\n```\n\n```text\nSELECT email FROM clients WHERE ville = 'x' OR '1'='1'\nConcaténation : [('amina@exemple.fr',), ('lucas@exemple.fr',), ('sofia@exemple.fr',)]\nParamètre     : []\nParamètre     : [('amina@exemple.fr',), ('sofia@exemple.fr',)]\n```\n\nAvec la concaténation, l'apostrophe de la saisie **ferme la chaîne** et `OR '1'='1'` devient une condition toujours vraie : tous les emails fuient. Avec un paramètre, la saisie reste une simple valeur, cherchée telle quelle : aucune ville ne s'appelle `x' OR '1'='1`.\n\n## Les requêtes préparées\n\nUne **requête préparée** (*prepared statement*) est envoyée en deux temps :\n\n1. le **modèle** de la requête, avec des marqueurs (`?` ou `:nom`) à la place des valeurs ; le serveur l'analyse ;\n2. les **valeurs**, transmises séparément ; elles ne peuvent jamais être interprétées comme du SQL.\n\nMySQL le permet même directement en SQL, ce qui aide à comprendre le mécanisme :\n\n```sql\nPREPARE livres_par_genre FROM 'SELECT titre, prix FROM livres WHERE genre = ? AND prix <= ?';\nSET @genre = 'Roman', @max = 13;\nEXECUTE livres_par_genre USING @genre, @max;   -- Les Misérables, Germinal\nDEALLOCATE PREPARE livres_par_genre;\n```\n\nLes marqueurs remplacent **des valeurs**, jamais des noms de tables ou de colonnes ni des mots-clés. Pour un tri choisi par l'utilisateur, comparez sa saisie à une **liste blanche** de colonnes autorisées.\n\n## PHP : se connecter avec PDO\n\nPDO (*PHP Data Objects*) est l'interface standard de PHP pour les bases de données. Ce fichier `connexion.php` lit ses paramètres dans des **variables d'environnement** : aucun mot de passe n'est écrit dans le code.\n\n```php\n<?php\n// connexion.php : ouvre une connexion PDO vers MySQL\n$dsn = sprintf(\n    'mysql:host=%s;port=%s;dbname=%s;charset=utf8mb4',\n    getenv('DB_HOST') ?: '127.0.0.1',\n    getenv('DB_PORT') ?: '3306',\n    getenv('DB_NAME') ?: 'librairie'\n);\n\ntry {\n    $pdo = new PDO($dsn, getenv('DB_USER') ?: 'librairie_app', getenv('DB_PASSWORD') ?: '', [\n        PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,\n        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,\n        PDO::ATTR_EMULATE_PREPARES   => false,\n    ]);\n} catch (PDOException $e) {\n    error_log('Connexion MySQL impossible : ' . $e->getMessage());\n    exit(\"Service momentanément indisponible.\\n\");\n}\n```\n\n- `charset=utf8mb4` aligne la connexion sur la base (module 2) ;\n- `ERRMODE_EXCEPTION` transforme chaque erreur SQL en exception ;\n- `EMULATE_PREPARES => false` demande de vraies requêtes préparées côté serveur ;\n- en cas d'échec, le détail part dans le **journal** et le visiteur ne voit qu'un message neutre : un message d'erreur technique renseigne un attaquant.\n\n## PHP : lire et écrire\n\n```php\n<?php\nrequire __DIR__ . '/connexion.php';\n\n$genre = $_GET['genre'] ?? 'Roman';\n$prixMax = (float) ($_GET['prix_max'] ?? 20);\n\n$stmt = $pdo->prepare(\n    'SELECT titre, auteur, prix FROM livres WHERE genre = :genre AND prix <= :prix_max ORDER BY prix'\n);\n$stmt->execute(['genre' => $genre, 'prix_max' => $prixMax]);\n\nforeach ($stmt->fetchAll() as $livre) {\n    echo htmlspecialchars($livre['titre']) . ' — ' . $livre['prix'] . \" €\\n\";\n}\n```\n\n`htmlspecialchars` protège l'affichage HTML (contre l'injection de JavaScript) : c'est une autre protection, complémentaire de la requête préparée.\n\nPour plusieurs écritures liées, utilisez une **transaction** et `lastInsertId()` (l'équivalent de `LAST_INSERT_ID()`) :\n\n```php\n<?php\nrequire __DIR__ . '/connexion.php';\n\n$clientId = 6;\n$panier = [2 => 1, 6 => 2];   // identifiant du livre => quantité\n\ntry {\n    $pdo->beginTransaction();\n\n    $pdo->prepare('INSERT INTO commandes (client_id) VALUES (?)')->execute([$clientId]);\n    $commandeId = (int) $pdo->lastInsertId();\n\n    $prix = $pdo->prepare('SELECT prix FROM livres WHERE id = ?');\n    $ligne = $pdo->prepare(\n        'INSERT INTO lignes_commande (commande_id, livre_id, quantite, prix_unitaire) VALUES (?, ?, ?, ?)'\n    );\n    foreach ($panier as $livreId => $quantite) {\n        $prix->execute([$livreId]);\n        $prixUnitaire = $prix->fetchColumn();\n        if ($prixUnitaire === false) {\n            throw new RuntimeException(\"Livre $livreId introuvable\");\n        }\n        $ligne->execute([$commandeId, $livreId, $quantite, $prixUnitaire]);\n    }\n\n    $pdo->commit();\n} catch (Throwable $e) {\n    $pdo->rollBack();\n    throw $e;\n}\n```\n\nSi un livre n'existe pas, ou si le déclencheur du module 4 refuse un stock insuffisant, **rien** n'est enregistré.\n\n## Python : mysql-connector-python\n\nLe connecteur officiel s'installe avec `pip install mysql-connector-python`. Ses marqueurs s'écrivent `%s` (ce n'est **pas** un formatage de chaîne Python : les valeurs sont passées à part).\n\n```python\nimport os\n\nimport mysql.connector\n\ncnx = mysql.connector.connect(\n    host=os.environ.get(\"DB_HOST\", \"127.0.0.1\"),\n    user=os.environ[\"DB_USER\"],\n    password=os.environ[\"DB_PASSWORD\"],\n    database=\"librairie\",\n    charset=\"utf8mb4\",\n)\ntry:\n    cur = cnx.cursor(prepared=True)\n    cur.execute(\n        \"SELECT titre, prix FROM livres WHERE genre = %s AND prix <= %s ORDER BY prix\",\n        (\"Roman\", 20),\n    )\n    for titre, prix in cur:\n        print(titre, prix)\n\n    cur.execute(\"UPDATE livres SET stock = stock + %s WHERE id = %s\", (5, 3))\n    cnx.commit()   # le connecteur n'est pas en autocommit : sans commit, rien n'est enregistré\nfinally:\n    cnx.close()\n```\n\n`cursor(prepared=True)` utilise de vraies requêtes préparées côté serveur ; avec un curseur ordinaire, le connecteur échappe lui-même les valeurs, ce qui protège aussi de l'injection. Dans les deux cas, **ne construisez jamais** la requête avec `f\"…{saisie}…\"` ou `+`.\n\n## Les bonnes pratiques\n\n- Un **compte dédié** par application, avec le moindre privilège (leçon précédente), jamais `root`.\n- Les identifiants dans des **variables d'environnement** ou un gestionnaire de secrets, jamais dans le dépôt Git.\n- `utf8mb4` dans la connexion.\n- **Toujours** des requêtes paramétrées pour les valeurs ; une liste blanche pour les noms de colonnes.\n- Des **transactions** pour les écritures liées.\n- Les erreurs détaillées dans les journaux, un message neutre pour l'utilisateur.\n- Un **pool de connexions** (réutilisation des connexions ouvertes) pour les applications très sollicitées : la plupart des frameworks le gèrent pour vous.\n\n> **Différence avec PostgreSQL.** Le code applicatif change peu : PDO accepte les mêmes `?` et `:nom` avec le DSN `pgsql:…`. Les connecteurs natifs diffèrent : psycopg (Python) utilise `%s`, le protocole PostgreSQL et le module `pg` de Node.js utilisent `$1`, `$2`. Pour l'identifiant inséré, on utilise `RETURNING id` plutôt que `lastInsertId()`.\n\n## À retenir\n\n- Ne collez **jamais** une saisie dans le texte SQL : l'injection SQL permet de lire ou détruire des données.\n- Une requête préparée envoie le modèle puis les valeurs, séparément ; les marqueurs remplacent des valeurs, pas des noms.\n- PDO : DSN avec `charset=utf8mb4`, `ERRMODE_EXCEPTION`, `EMULATE_PREPARES => false`.\n- Transactions côté application : `beginTransaction`, `commit`, `rollBack` ; identifiant avec `lastInsertId()`.\n- Identifiants hors du code, compte à privilèges limités, erreurs détaillées dans les journaux seulement.\n\n## Exercices\n\n### Exercice 1 — Repérer la faille\n\nCe code PHP est-il sûr ? Corrigez-le.\n\n```php\n<?php\n$email = $_POST['email'];\n$client = $pdo->query(\"SELECT id, prenom FROM clients WHERE email = '$email'\")->fetch();\n```\n\n```solution-php\n<?php\n// Non : la saisie est insérée dans le texte SQL (injection possible avec une apostrophe).\n$stmt = $pdo->prepare('SELECT id, prenom FROM clients WHERE email = ?');\n$stmt->execute([$_POST['email'] ?? '']);\n$client = $stmt->fetch();\n```\n\n### Exercice 2 — Trier sans risque\n\nL'utilisateur choisit le tri du catalogue (`titre`, `prix` ou `auteur`) via le paramètre `tri`. Pourquoi ne peut-on pas écrire `ORDER BY ?` ? Proposez une solution.\n\n```solution-php\n<?php\n// Un marqueur remplace une valeur, pas un nom de colonne : ORDER BY ? trierait par une constante.\n// On compare la saisie à une liste blanche, puis on insère le nom de colonne VÉRIFIÉ.\n$colonnes = ['titre' => 'titre', 'prix' => 'prix', 'auteur' => 'auteur'];\n$tri = $colonnes[$_GET['tri'] ?? ''] ?? 'titre';\n$stmt = $pdo->query(\"SELECT titre, auteur, prix FROM livres ORDER BY $tri\");\n```\n\n### Exercice 3 — En Python\n\nÉcrivez avec `mysql-connector-python` l'insertion d'un client dont les informations viennent d'un formulaire (variables `prenom`, `nom`, `email`), puis affichez son identifiant.\n\n```solution-text\ncur = cnx.cursor()\ncur.execute(\n    \"INSERT INTO clients (prenom, nom, email, inscrit_le) VALUES (%s, %s, %s, CURDATE())\",\n    (prenom, nom, email),\n)\ncnx.commit()\nprint(cur.lastrowid)   # identifiant AUTO_INCREMENT généré (équivalent de LAST_INSERT_ID())\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "6375ad43-e40d-5de8-b32b-3e0cd6419abd",
+     "slug": "mini-projet-reservation",
+     "title": "Mini-projet : la base d'un site de réservation",
+     "summary": "Schéma, données, index, vue, procédure de réservation, droits et sauvegarde.",
+     "content_md": "## Cahier des charges\n\nUne petite agence loue des logements pour de courts séjours. Vous concevez la base de son futur site :\n\n- des **clients** (prénom, nom, email unique) ;\n- des **logements** (nom, ville, capacité, prix par nuit) ;\n- des **réservations** : un client, un logement, une date d'arrivée et de départ, un nombre de personnes, un montant, un statut (confirmée ou annulée) ;\n- règle essentielle : **un logement ne peut pas être réservé deux fois sur des nuits qui se chevauchent** ;\n- l'application ne doit pouvoir créer une réservation **qu'en passant par cette règle**.\n\nLe projet mobilise toute la formation. Essayez chaque étape avant d'ouvrir la correction.\n\n## Étape 1 — La base et les tables\n\nCréez la base `reservations` (utf8mb4) et ses trois tables InnoDB, avec des types adaptés, des contraintes nommées, des clés étrangères, et la règle « départ après arrivée ».\n\n```solution-sql\nCREATE DATABASE IF NOT EXISTS reservations CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;\nUSE reservations;\n\nCREATE TABLE clients (\n  id      INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,\n  prenom  VARCHAR(50)  NOT NULL,\n  nom     VARCHAR(50)  NOT NULL,\n  email   VARCHAR(255) NOT NULL,\n  cree_le DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,\n  CONSTRAINT uq_clients_email UNIQUE (email)\n) ENGINE = InnoDB;\n\nCREATE TABLE logements (\n  id        INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,\n  nom       VARCHAR(100) NOT NULL,\n  ville     VARCHAR(80)  NOT NULL,\n  capacite  TINYINT UNSIGNED NOT NULL,\n  prix_nuit DECIMAL(7, 2) NOT NULL,\n  CONSTRAINT ck_logements_capacite CHECK (capacite BETWEEN 1 AND 20),\n  CONSTRAINT ck_logements_prix CHECK (prix_nuit > 0)\n) ENGINE = InnoDB;\n\nCREATE TABLE reservations (\n  id           INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,\n  client_id    INT UNSIGNED NOT NULL,\n  logement_id  INT UNSIGNED NOT NULL,\n  arrivee      DATE NOT NULL,\n  depart       DATE NOT NULL,\n  nb_personnes TINYINT UNSIGNED NOT NULL,\n  montant      DECIMAL(9, 2) NOT NULL,\n  statut       ENUM('confirmee', 'annulee') NOT NULL DEFAULT 'confirmee',\n  cree_le      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,\n  INDEX idx_reservations_dispo (logement_id, arrivee, depart),\n  CONSTRAINT ck_reservations_dates CHECK (depart > arrivee),\n  CONSTRAINT ck_reservations_personnes CHECK (nb_personnes >= 1),\n  CONSTRAINT fk_reservations_client FOREIGN KEY (client_id) REFERENCES clients (id),\n  CONSTRAINT fk_reservations_logement FOREIGN KEY (logement_id) REFERENCES logements (id)\n) ENGINE = InnoDB;\n-- idx_reservations_dispo commence par logement_id : InnoDB s'en sert pour la clé étrangère\n-- (pas d'index supplémentaire) et pour la recherche de disponibilité (étape 3).\n-- client_id reçoit automatiquement son index de clé étrangère.\n```\n\n## Étape 2 — Les données de référence\n\n```sql\nINSERT INTO clients (prenom, nom, email) VALUES\n  ('Inès',   'Garnier',  'ines@exemple.fr'),\n  ('Hugo',   'Lambert',  'hugo@exemple.fr'),\n  ('Chloé',  'Fontaine', 'chloe@exemple.fr'),\n  ('Nathan', 'Roux',     'nathan@exemple.fr');\n\nINSERT INTO logements (nom, ville, capacite, prix_nuit) VALUES\n  ('Studio Vieux-Port',     'Marseille', 2,  65.00),\n  ('Appartement Bellecour', 'Lyon',      4,  95.00),\n  ('Maison du Lac',         'Annecy',    6, 180.00),\n  ('Chambre Montmartre',    'Paris',     2,  80.00);\n```\n\n## Étape 3 — La procédure de réservation\n\nDeux séjours sur le même logement se **chevauchent** si chacun commence avant la fin de l'autre : `nouvelle_arrivee < depart_existant AND nouveau_depart > arrivee_existante`. Un départ le 21 et une arrivée le 21 ne se chevauchent pas : le logement est libéré le matin.\n\nÉcrivez la procédure `reserver` : contrôles (dates, logement existant, capacité, disponibilité), calcul du montant (nuits × prix), insertion, identifiant renvoyé en `OUT`. Elle doit résister à deux réservations simultanées du même logement.\n\n```solution-sql\nDELIMITER //\n\nCREATE PROCEDURE reserver(\n  IN  p_client_id      INT UNSIGNED,\n  IN  p_logement_id    INT UNSIGNED,\n  IN  p_arrivee        DATE,\n  IN  p_depart         DATE,\n  IN  p_nb_personnes   TINYINT UNSIGNED,\n  OUT p_reservation_id INT UNSIGNED\n)\nBEGIN\n  DECLARE v_prix     DECIMAL(7, 2);\n  DECLARE v_capacite TINYINT UNSIGNED;\n  DECLARE v_conflits INT;\n  DECLARE EXIT HANDLER FOR SQLEXCEPTION\n  BEGIN\n    ROLLBACK;\n    RESIGNAL;\n  END;\n\n  IF p_depart <= p_arrivee THEN\n    SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Le départ doit être postérieur à l''arrivée';\n  END IF;\n\n  START TRANSACTION;\n\n  -- Verrouille le logement : deux réservations simultanées du même logement passent l'une après l'autre\n  SELECT prix_nuit, capacite INTO v_prix, v_capacite\n  FROM logements WHERE id = p_logement_id FOR UPDATE;\n\n  IF v_prix IS NULL THEN\n    SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Logement inconnu';\n  END IF;\n  IF p_nb_personnes > v_capacite THEN\n    SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Capacité du logement dépassée';\n  END IF;\n\n  SELECT COUNT(*) INTO v_conflits\n  FROM reservations\n  WHERE logement_id = p_logement_id\n    AND statut = 'confirmee'\n    AND p_arrivee < depart\n    AND p_depart > arrivee;\n\n  IF v_conflits > 0 THEN\n    SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Logement déjà réservé sur ces dates';\n  END IF;\n\n  INSERT INTO reservations (client_id, logement_id, arrivee, depart, nb_personnes, montant)\n  VALUES (p_client_id, p_logement_id, p_arrivee, p_depart, p_nb_personnes,\n          DATEDIFF(p_depart, p_arrivee) * v_prix);\n  SET p_reservation_id = LAST_INSERT_ID();\n\n  COMMIT;\nEND //\n\nDELIMITER ;\n```\n\nTestez-la, y compris les cas d'erreur :\n\n```sql\nCALL reserver(1, 2, '2026-12-18', '2026-12-21', 2, @id);\nCALL reserver(2, 3, '2026-12-24', '2026-12-28', 5, @id);\nCALL reserver(3, 2, '2026-12-21', '2026-12-23', 3, @id);   -- accepté : arrivée le jour du départ\nCALL reserver(4, 1, '2026-12-26', '2027-01-02', 2, @id);\nCALL reserver(1, 4, '2027-01-09', '2027-01-11', 1, @id);\nSELECT @id;                                                -- 5\n\nCALL reserver(4, 2, '2026-12-20', '2026-12-22', 2, @id);\n-- ERROR 1644 (45000): Logement déjà réservé sur ces dates\nCALL reserver(2, 1, '2027-02-01', '2027-02-03', 3, @id);\n-- ERROR 1644 (45000): Capacité du logement dépassée\n\nUPDATE reservations SET statut = 'annulee' WHERE id = 5;   -- Inès annule son séjour parisien\n```\n\n## Étape 4 — Vue et indicateurs\n\nCréez une vue `v_reservations` des réservations confirmées (client, logement, dates, nuits, montant), puis listez-les par date d'arrivée.\n\n```solution-sql\nCREATE VIEW v_reservations AS\nSELECT r.id,\n       CONCAT(c.prenom, ' ', c.nom) AS client,\n       lo.nom AS logement,\n       lo.ville,\n       r.arrivee,\n       r.depart,\n       DATEDIFF(r.depart, r.arrivee) AS nuits,\n       r.montant\nFROM reservations r\nJOIN clients c    ON c.id = r.client_id\nJOIN logements lo ON lo.id = r.logement_id\nWHERE r.statut = 'confirmee';\n\nSELECT id, client, logement, arrivee, nuits, montant\nFROM v_reservations\nORDER BY arrivee;\n```\n\n```text\n+----+-----------------+-----------------------+------------+-------+---------+\n| id | client          | logement              | arrivee    | nuits | montant |\n+----+-----------------+-----------------------+------------+-------+---------+\n|  1 | Inès Garnier    | Appartement Bellecour | 2026-12-18 |     3 |  285.00 |\n|  3 | Chloé Fontaine  | Appartement Bellecour | 2026-12-21 |     2 |  190.00 |\n|  2 | Hugo Lambert    | Maison du Lac         | 2026-12-24 |     4 |  720.00 |\n|  4 | Nathan Roux     | Studio Vieux-Port     | 2026-12-26 |     7 |  455.00 |\n+----+-----------------+-----------------------+------------+-------+---------+\n```\n\nLe chiffre d'affaires par logement, y compris ceux sans réservation :\n\n```solution-sql\nSELECT lo.nom,\n       COUNT(r.id) AS reservations,\n       COALESCE(SUM(r.montant), 0.00) AS chiffre_affaires\nFROM logements lo\nLEFT JOIN reservations r ON r.logement_id = lo.id AND r.statut = 'confirmee'\nGROUP BY lo.id, lo.nom\nORDER BY chiffre_affaires DESC;\n-- Maison du Lac 1 | 720.00 ; Appartement Bellecour 2 | 475.00 ;\n-- Studio Vieux-Port 1 | 455.00 ; Chambre Montmartre 0 | 0.00\n-- La condition sur le statut est dans le ON : dans le WHERE, elle éliminerait Chambre Montmartre.\n```\n\nLes logements libres du 20 au 27 décembre 2026 pour 2 personnes, la recherche que fera le site :\n\n```solution-sql\nSELECT lo.nom, lo.ville, lo.prix_nuit\nFROM logements lo\nWHERE lo.capacite >= 2\n  AND NOT EXISTS (\n    SELECT 1 FROM reservations r\n    WHERE r.logement_id = lo.id\n      AND r.statut = 'confirmee'\n      AND '2026-12-20' < r.depart\n      AND '2026-12-27' > r.arrivee\n  )\nORDER BY lo.prix_nuit;\n-- Chambre Montmartre (Paris, 80.00) : les trois autres ont une réservation sur la période.\n-- EXPLAIN doit montrer l'usage de idx_reservations_dispo pour la sous-requête.\n```\n\n## Étape 5 — Le compte de l'application\n\nCréez le compte `resa_app` : il lit les logements et la vue, gère les clients, et ne crée des réservations **que** par la procédure.\n\n```solution-sql\nCREATE USER 'resa_app'@'localhost' IDENTIFIED BY 'remplacez-par-un-mot-de-passe-long';\nGRANT SELECT ON reservations.logements TO 'resa_app'@'localhost';\nGRANT SELECT, INSERT, UPDATE ON reservations.clients TO 'resa_app'@'localhost';\nGRANT SELECT ON reservations.v_reservations TO 'resa_app'@'localhost';\nGRANT EXECUTE ON PROCEDURE reservations.reserver TO 'resa_app'@'localhost';\nSHOW GRANTS FOR 'resa_app'@'localhost';\n-- Aucun droit direct sur la table reservations : la procédure (SQL SECURITY DEFINER)\n-- s'exécute avec les droits de son créateur, et impose ses contrôles.\n```\n\n## Étape 6 — Réserver depuis le site\n\nCôté PHP, avec la connexion PDO de la leçon précédente (configurée pour la base `reservations` et le compte `resa_app`) :\n\n```solution-php\n<?php\nrequire __DIR__ . '/connexion.php';\n\ntry {\n    $stmt = $pdo->prepare('CALL reserver(?, ?, ?, ?, ?, @id)');\n    $stmt->execute([$clientId, $logementId, $arrivee, $depart, $nbPersonnes]);\n    $stmt->closeCursor();\n    $reservationId = (int) $pdo->query('SELECT @id')->fetchColumn();\n    echo \"Réservation n° $reservationId confirmée.\";\n} catch (PDOException $e) {\n    if (($e->errorInfo[1] ?? null) === 1644) {\n        // Erreur métier levée par SIGNAL : le message est prévu pour l'utilisateur\n        echo htmlspecialchars($e->errorInfo[2]);\n    } else {\n        error_log($e->getMessage());\n        echo 'Réservation impossible pour le moment.';\n    }\n}\n```\n\n## Étape 7 — Sauvegarder\n\nSauvegardez la base avec sa procédure, compressée, puis vérifiez la restauration dans une base de contrôle.\n\n```solution-bash\nmysqldump -u root -p --single-transaction --routines reservations | gzip > reservations.sql.gz\nmysql -u root -p -e \"CREATE DATABASE reservations_verif CHARACTER SET utf8mb4\"\ngunzip < reservations.sql.gz | mysql -u root -p reservations_verif\nmysql -u root -p reservations_verif -e \"SELECT COUNT(*) FROM reservations\"   # 5\n```\n\n## À retenir\n\n- Un bon schéma porte les règles simples : types, `NOT NULL`, `UNIQUE`, `CHECK`, clés étrangères.\n- Les règles qui touchent plusieurs lignes (chevauchement) se vérifient dans une transaction, avec un verrou `FOR UPDATE`.\n- Une procédure + le seul droit `EXECUTE` forcent l'application à respecter ces règles.\n- Un index pensé pour la requête principale (`logement_id, arrivee, depart`) sert aussi la clé étrangère.\n- Vue pour la lecture, compte à privilèges limités, sauvegarde testée : la base est prête pour la production.\n\n## Exercices\n\n### Exercice 1 — Annuler par procédure\n\nLe compte `resa_app` ne peut pas modifier `reservations`. Écrivez une procédure `annuler_reservation(p_id)` qui passe une réservation confirmée au statut « annulee » et signale une réservation introuvable ou déjà annulée, puis donnez le droit d'exécution à `resa_app`.\n\n```solution-sql\nDELIMITER //\nCREATE PROCEDURE annuler_reservation(IN p_id INT UNSIGNED)\nBEGIN\n  UPDATE reservations SET statut = 'annulee' WHERE id = p_id AND statut = 'confirmee';\n  IF ROW_COUNT() = 0 THEN\n    SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Réservation introuvable ou déjà annulée';\n  END IF;\nEND //\nDELIMITER ;\n\nGRANT EXECUTE ON PROCEDURE reservations.annuler_reservation TO 'resa_app'@'localhost';\n```\n\n### Exercice 2 — Fidélité\n\nAffichez, pour chaque client ayant au moins une réservation confirmée, le nombre de nuits réservées et le montant total, du plus gros montant au plus petit.\n\n```solution-sql\nSELECT CONCAT(c.prenom, ' ', c.nom) AS client,\n       SUM(DATEDIFF(r.depart, r.arrivee)) AS nuits,\n       SUM(r.montant) AS total\nFROM clients c\nJOIN reservations r ON r.client_id = c.id\nWHERE r.statut = 'confirmee'\nGROUP BY c.id, c.prenom, c.nom\nORDER BY total DESC;\n-- Hugo Lambert 4 | 720.00 ; Nathan Roux 7 | 455.00 ; Inès Garnier 3 | 285.00 ; Chloé Fontaine 2 | 190.00\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "4f40928d-b01a-52f1-8762-9a942430a041",
+    "title": "Quiz — Sécuriser, sauvegarder et connecter une application",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "e5a27878-bf15-57c9-8b4c-2bf048c391f3",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que désigne le compte 'app'@'localhost' ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1f13fd64-17c6-5a16-91e2-ebe46e33c2f2",
+        "position": 1,
+        "label": "L'utilisateur app, connecté depuis n'importe quelle machine"
+       },
+       {
+        "id": "756dce88-2740-5b57-83d6-ce03bdc4618b",
+        "position": 2,
+        "label": "L'utilisateur app, connecté depuis la machine du serveur uniquement"
+       },
+       {
+        "id": "9defcee9-e302-53bc-abdf-0eb4eaaba748",
+        "position": 3,
+        "label": "Tous les utilisateurs de la machine locale"
+       },
+       {
+        "id": "eddde462-3fdc-5273-a19b-f8fda5771fba",
+        "position": 4,
+        "label": "La base app"
+       }
+      ],
+      "correct": [
+       "756dce88-2740-5b57-83d6-ce03bdc4618b"
+      ],
+      "explanation": "Un compte MySQL est un couple nom + hôte. 'app'@'localhost' n'accepte que les connexions locales ; 'app'@'%' serait un compte distinct, ouvert à toutes les adresses."
+     },
+     {
+      "id": "580d6f38-2f92-58cb-9b59-cd1b6c351d6c",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle instruction donne à un compte le droit de lire toutes les tables de la base librairie ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ec71eec3-a0b5-5b4f-b799-1c23aa006655",
+        "position": 1,
+        "label": "GRANT SELECT ON *.* TO 'lecteur'@'localhost';"
+       },
+       {
+        "id": "9a431898-cbc1-5b62-ae15-85a5f70d985c",
+        "position": 2,
+        "label": "GRANT SELECT ON librairie.* TO 'lecteur'@'localhost';"
+       },
+       {
+        "id": "cc78edb9-6e36-5c6a-bb6c-ab055893d0a2",
+        "position": 3,
+        "label": "GRANT READ ON librairie TO 'lecteur'@'localhost';"
+       },
+       {
+        "id": "aec703ce-9e75-57ad-b893-a6c11764da36",
+        "position": 4,
+        "label": "ALTER USER 'lecteur'@'localhost' SELECT librairie;"
+       }
+      ],
+      "correct": [
+       "9a431898-cbc1-5b62-ae15-85a5f70d985c"
+      ],
+      "explanation": "librairie.* désigne toutes les tables de la base. *.* donnerait la lecture de tout le serveur, bien plus que nécessaire ; READ n'est pas un privilège MySQL."
+     },
+     {
+      "id": "1d1108a0-e808-591c-af95-5f9d950a4001",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quelles pratiques respectent le principe du moindre privilège ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bf41087d-29ec-5cec-ab81-b8c4199d9153",
+        "position": 1,
+        "label": "Utiliser root dans la configuration du site"
+       },
+       {
+        "id": "2d61f8fc-193c-5620-9553-2fa4913dfa7b",
+        "position": 2,
+        "label": "Donner à l'application seulement SELECT, INSERT, UPDATE sur ses tables"
+       },
+       {
+        "id": "c4ef3491-f355-5b14-84c6-bc172db3b1d7",
+        "position": 3,
+        "label": "Donner au tableau de bord un accès SELECT à quelques vues"
+       },
+       {
+        "id": "dd2a5f6f-9d0e-56e4-83e7-0c885c6aa1f8",
+        "position": 4,
+        "label": "Accorder ALL PRIVILEGES ON *.* au compte de sauvegarde"
+       }
+      ],
+      "correct": [
+       "2d61f8fc-193c-5620-9553-2fa4913dfa7b",
+       "c4ef3491-f355-5b14-84c6-bc172db3b1d7"
+      ],
+      "explanation": "Chaque compte ne reçoit que les droits de sa tâche. root ou ALL PRIVILEGES ON *.* donneraient le contrôle total du serveur en cas de compromission."
+     },
+     {
+      "id": "74251992-2f37-5d75-acef-a8cb3c34976d",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle option de mysqldump produit une copie cohérente des tables InnoDB sans bloquer les écritures ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "40d9ff55-780e-5f17-ae23-535dba190453",
+        "position": 1,
+        "label": "--no-data"
+       },
+       {
+        "id": "ddc3e011-f0e3-592b-a8e8-2be8a653aa94",
+        "position": 2,
+        "label": "--routines"
+       },
+       {
+        "id": "e6a1ced8-b76a-5f80-9082-21a3f423a0ba",
+        "position": 3,
+        "label": "--single-transaction"
+       },
+       {
+        "id": "d33a5e47-4aa1-51fb-8923-2744a16f51be",
+        "position": 4,
+        "label": "--events"
+       }
+      ],
+      "correct": [
+       "e6a1ced8-b76a-5f80-9082-21a3f423a0ba"
+      ],
+      "explanation": "--single-transaction lit toutes les tables dans un même instantané transactionnel. --routines et --events ajoutent procédures et événements ; --no-data exclut les données."
+     },
+     {
+      "id": "22b32f1b-6aee-5e5f-b998-b2b5fe8a0633",
+      "position": 5,
+      "kind": "true_false",
+      "prompt": "Par défaut, mysqldump inclut les procédures stockées dans la sauvegarde.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a253a61e-31da-5058-86f8-b6d3ded2b6ea",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "00af5cf1-2932-55ba-9109-424361232fd2",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "00af5cf1-2932-55ba-9109-424361232fd2"
+      ],
+      "explanation": "Les procédures et fonctions ne sont exportées qu'avec --routines (et les événements avec --events). Les déclencheurs, eux, sont inclus par défaut."
+     },
+     {
+      "id": "1d5caaca-308a-5c13-8526-c2e478d30ee3",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment restaurer la sauvegarde librairie.sql dans la base existante librairie_test ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b6775b86-aeb7-5665-8f8b-ecbc7154db12",
+        "position": 1,
+        "label": "mysqldump librairie_test < librairie.sql"
+       },
+       {
+        "id": "c87a2493-5176-5bd5-bd2c-8b02065f8c95",
+        "position": 2,
+        "label": "mysql -u root -p librairie_test < librairie.sql"
+       },
+       {
+        "id": "fec0db7e-1687-5f38-97c4-d0b98091a763",
+        "position": 3,
+        "label": "mysql -u root -p librairie_test > librairie.sql"
+       },
+       {
+        "id": "06fe99f8-e5b8-5840-902b-b6dfa96c97c9",
+        "position": 4,
+        "label": "RESTORE DATABASE librairie_test FROM 'librairie.sql';"
+       }
+      ],
+      "correct": [
+       "c87a2493-5176-5bd5-bd2c-8b02065f8c95"
+      ],
+      "explanation": "La restauration exécute le fichier SQL avec le client mysql, en entrée (<). Le sens > écraserait le fichier ; RESTORE DATABASE n'existe pas en MySQL."
+     },
+     {
+      "id": "31ede0fe-1b11-50c8-ad77-fc8165bbf1f7",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Pourquoi cette requête PHP est-elle dangereuse ?",
+      "code": "$pdo->query(\"SELECT * FROM clients WHERE email = '$email'\");",
+      "points": 2,
+      "options": [
+       {
+        "id": "e4460494-9943-511e-965b-ab074993e64d",
+        "position": 1,
+        "label": "Elle est trop lente"
+       },
+       {
+        "id": "fd96a217-2d44-5c25-9226-38b9f20651a2",
+        "position": 2,
+        "label": "La saisie est insérée dans le texte SQL : injection SQL possible"
+       },
+       {
+        "id": "871533a9-5f63-5f42-b973-add8f9c59b61",
+        "position": 3,
+        "label": "query() n'existe pas en PDO"
+       },
+       {
+        "id": "cef8bb4d-e459-5ae9-9fc2-aa45e9408e72",
+        "position": 4,
+        "label": "Il manque un point-virgule dans la requête"
+       }
+      ],
+      "correct": [
+       "fd96a217-2d44-5c25-9226-38b9f20651a2"
+      ],
+      "explanation": "Une apostrophe dans $email permet d'ajouter du SQL à la requête. Il faut prepare() avec un marqueur, puis execute() avec la valeur."
+     },
+     {
+      "id": "9ff73212-bfa9-5ab8-9972-9640e937925a",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que peut remplacer un marqueur ? dans une requête préparée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4880f4b9-d7fb-53d5-b4ca-2c14f6505419",
+        "position": 1,
+        "label": "Un nom de table"
+       },
+       {
+        "id": "819e3ff1-81bc-5288-9593-557c77933107",
+        "position": 2,
+        "label": "Un nom de colonne dans ORDER BY"
+       },
+       {
+        "id": "4ea42a8b-f97e-5aad-8b77-76a511ef6908",
+        "position": 3,
+        "label": "Une valeur, par exemple dans WHERE email = ?"
+       },
+       {
+        "id": "552ec083-cb93-57d7-bbf4-0f7e91211338",
+        "position": 4,
+        "label": "Un mot-clé comme ASC"
+       }
+      ],
+      "correct": [
+       "4ea42a8b-f97e-5aad-8b77-76a511ef6908"
+      ],
+      "explanation": "Les marqueurs ne remplacent que des valeurs. Pour un nom de colonne choisi par l'utilisateur, on compare sa saisie à une liste blanche."
+     },
+     {
+      "id": "42badbbe-40c5-5d11-b164-3224edd6a937",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quelles options sont recommandées pour une connexion PDO à MySQL ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "be6ca25e-b9ce-5f6f-b6de-0362673b6604",
+        "position": 1,
+        "label": "charset=utf8mb4 dans le DSN"
+       },
+       {
+        "id": "a0b83aa0-1b96-59c5-b32c-0a8145acdd4f",
+        "position": 2,
+        "label": "PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION"
+       },
+       {
+        "id": "b7a7103c-4d73-5479-a408-47ab783536b9",
+        "position": 3,
+        "label": "Le mot de passe écrit en dur dans le fichier PHP versionné"
+       },
+       {
+        "id": "04550e82-e6d0-5dd5-8269-61234e495455",
+        "position": 4,
+        "label": "PDO::ATTR_EMULATE_PREPARES => false"
+       }
+      ],
+      "correct": [
+       "be6ca25e-b9ce-5f6f-b6de-0362673b6604",
+       "a0b83aa0-1b96-59c5-b32c-0a8145acdd4f",
+       "04550e82-e6d0-5dd5-8269-61234e495455"
+      ],
+      "explanation": "utf8mb4 aligne la connexion sur la base, les exceptions rendent les erreurs visibles et EMULATE_PREPARES à false utilise de vraies requêtes préparées. Les identifiants vont dans l'environnement, pas dans le code."
+     },
+     {
+      "id": "42b13244-d860-542a-8130-fe83b432448e",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Dans le mini-projet, pourquoi la procédure reserver verrouille-t-elle le logement avec SELECT … FOR UPDATE ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fcb6f8fc-9d53-5c08-8ede-32825b59811c",
+        "position": 1,
+        "label": "Pour accélérer la requête"
+       },
+       {
+        "id": "bffe78af-abcf-5079-8307-097a3806dd21",
+        "position": 2,
+        "label": "Pour que deux réservations simultanées du même logement soient traitées l'une après l'autre"
+       },
+       {
+        "id": "aa002bab-2611-548a-9e7d-0bf8f23b68e0",
+        "position": 3,
+        "label": "Pour empêcher la lecture du logement par le site"
+       },
+       {
+        "id": "c5dadaca-7919-5dd2-8c70-e3d08401256a",
+        "position": 4,
+        "label": "Parce que SELECT INTO l'exige"
+       }
+      ],
+      "correct": [
+       "bffe78af-abcf-5079-8307-097a3806dd21"
+      ],
+      "explanation": "Sans verrou, deux transactions pourraient vérifier la disponibilité en même temps, ne voir aucun conflit et insérer deux séjours qui se chevauchent. Le verrou les sérialise."
+     }
+    ]
+   }
+  }
+ ]
+}
