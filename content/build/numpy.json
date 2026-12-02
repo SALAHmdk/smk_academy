@@ -1,0 +1,1867 @@
+{
+ "course": {
+  "slug": "numpy",
+  "title": "NumPy",
+  "subtitle": "Calcul numérique efficace en Python.",
+  "description": "NumPy est la bibliothèque de calcul numérique sur laquelle reposent pandas, scikit-learn ou matplotlib. Cette formation vous apprend à créer et manipuler des tableaux, à remplacer les boucles par des calculs vectorisés, à résumer des données selon un axe et à utiliser l'algèbre linéaire de base. Chaque leçon propose des exemples exécutés et des exercices corrigés, chaque module se termine par un quiz noté sur 20, et un mini-projet d'analyse de notes conclut le parcours.",
+  "level": "debutant",
+  "duration_minutes": 360,
+  "objectives": [
+   "Créer et manipuler des tableaux (création, type, forme, indexation, découpage)",
+   "Vectoriser des calculs grâce aux opérations élément par élément, au broadcasting et aux agrégations",
+   "Utiliser l'algèbre linéaire de base (produit matriciel, résolution de systèmes)"
+  ],
+  "prerequisites": [
+   "Python pour débutants (variables, listes, boucles, fonctions)"
+  ],
+  "is_premium": false,
+  "position": 30,
+  "status": "published",
+  "id": "4c685dbd-163e-5984-acba-14eaa51ed4f3",
+  "category_slug": "data-science",
+  "topic": "NumPy",
+  "cover_label": "Np"
+ },
+ "modules": [
+  {
+   "id": "347d38ec-5601-5f83-9109-95dbd5b92d22",
+   "position": 1,
+   "title": "Découvrir NumPy et le tableau ndarray",
+   "description": "Comprendre l'intérêt de NumPy, créer des tableaux et maîtriser leur type et leur forme.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "6e29f9f0-7920-5c0e-9157-365758144620",
+     "slug": "pourquoi-numpy",
+     "title": "Pourquoi NumPy ? Votre premier tableau",
+     "summary": "Installer et importer NumPy, comparer listes et tableaux, découvrir la vectorisation.",
+     "content_md": "## Pourquoi une bibliothèque de calcul ?\n\nLes listes Python sont souples : elles peuvent contenir des nombres, du texte, d'autres listes, le tout mélangé. Cette souplesse a un coût. Pour calculer sur un million de nombres, Python doit parcourir la liste élément par élément, vérifier à chaque fois le type de la valeur, puis faire le calcul. C'est lent, et le code devient vite long.\n\n**NumPy** (pour *Numerical Python*) résout ce problème. C'est une bibliothèque, c'est-à-dire un ensemble de fonctions prêtes à l'emploi, qui apporte un nouveau type d'objet : le **tableau NumPy**, appelé `ndarray` (*N-dimensional array*, « tableau à N dimensions »). Ses atouts :\n\n- tous ses éléments ont **le même type** (par exemple des nombres décimaux) et sont rangés côte à côte en mémoire ;\n- les calculs sont exécutés par du code compilé, bien plus rapide qu'une boucle Python ;\n- on écrit `a * 2` au lieu d'une boucle : c'est la **vectorisation**.\n\nNumPy est la fondation de tout l'écosystème scientifique Python : pandas, SciPy, scikit-learn ou matplotlib manipulent des tableaux NumPy en interne. Le maîtriser vous servira dans toute la suite de votre parcours en data.\n\n## Installer et importer NumPy\n\nNumPy ne fait pas partie de la bibliothèque standard. Installez-le une fois dans un terminal :\n\n```bash\npip install numpy\n```\n\n> Dans un environnement comme Anaconda, Google Colab ou Jupyter, NumPy est généralement déjà installé.\n\nDans vos programmes, l'usage universel est de l'importer sous l'alias `np` :\n\n```python\nimport numpy as np\n\nprint(np.__version__)\n```\n\n```text\n2.5.3\n```\n\nVotre numéro de version peut différer. Cette formation utilise **NumPy 2.x** ; les notions présentées fonctionnent aussi pour l'essentiel avec les versions 1.x, mais l'affichage de certains résultats peut légèrement varier.\n\n> Ne nommez jamais l'un de vos fichiers `numpy.py` : Python l'importerait à la place de la vraie bibliothèque, et `np.array` deviendrait introuvable.\n\n## Votre premier tableau\n\nLa fonction `np.array()` transforme une liste Python en tableau NumPy :\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 15, 9, 18, 14])\nprint(notes)\nprint(type(notes))\n```\n\n```text\n[12 15  9 18 14]\n<class 'numpy.ndarray'>\n```\n\nRemarquez l'affichage : des crochets, mais **pas de virgules** entre les éléments. C'est la façon dont NumPy affiche ses tableaux avec `print()`.\n\n## Liste ou tableau : la différence en un exemple\n\nAjoutons 1 point à chaque note. Avec une liste, il faut une boucle (ou une compréhension de liste) :\n\n```python\nnotes_liste = [12, 15, 9, 18, 14]\nbonus = [n + 1 for n in notes_liste]\nprint(bonus)\n```\n\n```text\n[13, 16, 10, 19, 15]\n```\n\nAvec NumPy, l'opération s'applique directement à **tous** les éléments :\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 15, 9, 18, 14])\nprint(notes + 1)\nprint(notes * 2)\nprint(notes / 20)\n```\n\n```text\n[13 16 10 19 15]\n[24 30 18 36 28]\n[0.6  0.75 0.45 0.9  0.7 ]\n```\n\nAttention : le même symbole n'a pas le même sens selon le type. Sur une liste, `*` **répète** la liste ; sur un tableau, il **multiplie** chaque élément.\n\n```python\nimport numpy as np\n\nprint([1, 2, 3] * 2)\nprint(np.array([1, 2, 3]) * 2)\nprint([1, 2] + [3, 4])\nprint(np.array([1, 2]) + np.array([3, 4]))\n```\n\n```text\n[1, 2, 3, 1, 2, 3]\n[2 4 6]\n[1, 2, 3, 4]\n[4 6]\n```\n\n| Opération | Liste Python | Tableau NumPy |\n|---|---|---|\n| `x * 2` | répète la liste | multiplie chaque élément par 2 |\n| `x + y` | met les listes bout à bout | additionne élément par élément |\n| `x + 1` | erreur (`TypeError`) | ajoute 1 à chaque élément |\n| Types mélangés | autorisés | un seul type pour tout le tableau |\n\n## Des fonctions mathématiques intégrées\n\nNumPy fournit des fonctions qui travaillent sur tout un tableau d'un coup :\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 15, 9, 18, 14])\nprint(\"Moyenne :\", notes.mean())\nprint(\"Minimum :\", notes.min())\nprint(\"Maximum :\", notes.max())\nprint(\"Somme :\", notes.sum())\n```\n\n```text\nMoyenne : 13.6\nMinimum : 9\nMaximum : 18\nSomme : 68\n```\n\n## Affichage avec print() ou dans la console\n\nDans une console interactive (Jupyter, terminal Python), taper simplement le nom d'une variable affiche sa **représentation** (`repr`), légèrement différente de `print()`. Depuis NumPy 2.0, un nombre isolé issu d'un calcul s'affiche avec son type :\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 15, 9, 18, 14])\nprint(repr(notes))\nprint(repr(notes.mean()))\nprint(notes.mean())\n```\n\n```text\narray([12, 15,  9, 18, 14])\nnp.float64(13.6)\n13.6\n```\n\n`np.float64(13.6)` signifie « le nombre 13,6 stocké en décimal 64 bits ». C'est bien un nombre, utilisable dans n'importe quel calcul ; seul l'affichage change. Dans cette formation, nous utilisons surtout `print()`.\n\n## À retenir\n\n- NumPy apporte le tableau `ndarray` : des éléments **du même type**, rangés de façon compacte en mémoire.\n- On l'importe avec `import numpy as np` et on crée un tableau avec `np.array(liste)`.\n- Les opérations (`+`, `*`, `/`…) s'appliquent **élément par élément**, sans boucle : c'est la vectorisation.\n- `*` et `+` n'ont pas le même sens sur une liste et sur un tableau.\n- Les méthodes `mean()`, `min()`, `max()`, `sum()` résument un tableau en une seule valeur.\n\n## Exercices\n\n### Exercice 1 — Conversion de prix\n\nUne boutique affiche ses prix hors taxe : `[10, 25, 40, 8]` euros. Créez un tableau NumPy et affichez les prix TTC avec une TVA de 20 % (multipliez par 1,2).\n\n```solution-python\nimport numpy as np\n\nprix_ht = np.array([10, 25, 40, 8])\nprix_ttc = prix_ht * 1.2\nprint(prix_ttc)\n```\n\n```text\n[12.  30.  48.   9.6]\n```\n\nLes prix TTC sont des décimaux : NumPy a converti automatiquement le résultat en nombres à virgule. Le point final de `12.` ou de `48.` indique un décimal dont la partie après la virgule est nulle (NumPy, comme Python, utilise le point comme séparateur décimal).\n\n### Exercice 2 — Liste ou tableau ?\n\nSans exécuter le code, prévoyez ce qu'affichent `print([5, 6] * 3)` et `print(np.array([5, 6]) * 3)`, puis vérifiez.\n\n```solution-python\nimport numpy as np\n\nprint([5, 6] * 3)\nprint(np.array([5, 6]) * 3)\n```\n\n```text\n[5, 6, 5, 6, 5, 6]\n[15 18]\n```\n\nLa liste est répétée trois fois ; le tableau voit chacun de ses éléments multiplié par 3.\n\n### Exercice 3 — Températures\n\nLes températures d'une semaine sont `[14, 17, 19, 16, 21, 23, 18]` °C. Affichez la moyenne, la plus basse et la plus haute.\n\n```solution-python\nimport numpy as np\n\ntemperatures = np.array([14, 17, 19, 16, 21, 23, 18])\nprint(\"Moyenne :\", temperatures.mean())\nprint(\"Min :\", temperatures.min(), \"- Max :\", temperatures.max())\n```\n\n```text\nMoyenne : 18.285714285714285\nMin : 14 - Max : 23\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "92fbcbf6-647f-5ab6-9027-b1a59918b7ea",
+     "slug": "creer-des-tableaux",
+     "title": "Créer des tableaux",
+     "summary": "np.array, zeros, ones, full, arange, linspace et eye.",
+     "content_md": "## Plusieurs façons de créer un tableau\n\nÉcrire chaque valeur à la main convient pour cinq notes, pas pour mille. NumPy propose des **fonctions de création** pour fabriquer des tableaux de n'importe quelle taille en une ligne. Cette leçon passe en revue les plus utiles.\n\n## À partir d'une liste : np.array()\n\nVous connaissez déjà `np.array()`. Avec une **liste de listes**, on obtient un tableau à deux dimensions, c'est-à-dire une **matrice** organisée en lignes et en colonnes :\n\n```python\nimport numpy as np\n\nmatrice = np.array([[1, 2, 3],\n                    [4, 5, 6]])\nprint(matrice)\n```\n\n```text\n[[1 2 3]\n [4 5 6]]\n```\n\nChaque liste intérieure devient une ligne. Toutes les lignes doivent avoir **la même longueur** : un tableau NumPy est toujours rectangulaire.\n\n```python\nimport numpy as np\n\nirregulier = np.array([[1, 2, 3], [4, 5]])\n```\n\n```text\nTraceback (most recent call last):\n  ...\nValueError: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (2,) + inhomogeneous part.\n```\n\nNumPy refuse de créer un tableau « en escalier » et l'explique : la forme (*shape*) n'est pas homogène.\n\n## Des tableaux remplis d'une valeur\n\nPour préparer un tableau que vous remplirez ensuite, ou pour initialiser des compteurs :\n\n```python\nimport numpy as np\n\nprint(np.zeros(5))\nprint(np.ones(3))\nprint(np.full(4, 7))\nprint(np.zeros((2, 3)))\n```\n\n```text\n[0. 0. 0. 0. 0.]\n[1. 1. 1.]\n[7 7 7 7]\n[[0. 0. 0.]\n [0. 0. 0.]]\n```\n\n- `np.zeros(n)` : `n` zéros ;\n- `np.ones(n)` : `n` uns ;\n- `np.full(n, valeur)` : `n` fois la même valeur.\n\nPour un tableau à deux dimensions, on passe la forme sous forme de **tuple** `(lignes, colonnes)` : attention aux doubles parenthèses dans `np.zeros((2, 3))`.\n\n> Par défaut, `np.zeros` et `np.ones` créent des **décimaux** (d'où l'affichage `0.` et `1.`). Nous verrons à la leçon suivante comment choisir le type.\n\n## Des suites de nombres : np.arange()\n\n`np.arange()` fonctionne comme `range()`, mais renvoie directement un tableau :\n\n```python\nimport numpy as np\n\nprint(np.arange(5))\nprint(np.arange(2, 10))\nprint(np.arange(0, 20, 5))\nprint(np.arange(0, 1, 0.25))\n```\n\n```text\n[0 1 2 3 4]\n[2 3 4 5 6 7 8 9]\n[ 0  5 10 15]\n[0.   0.25 0.5  0.75]\n```\n\nComme `range()`, la borne de fin est **exclue**. Contrairement à `range()`, `np.arange()` accepte un pas décimal.\n\n> Avec un pas décimal, les arrondis des nombres à virgule peuvent rendre incertain le nombre d'éléments obtenus. Dans ce cas, préférez `np.linspace()`.\n\n## Des points régulièrement espacés : np.linspace()\n\n`np.linspace(debut, fin, n)` crée `n` valeurs régulièrement réparties entre `debut` et `fin`, **fin incluse** :\n\n```python\nimport numpy as np\n\nprint(np.linspace(0, 1, 5))\nprint(np.linspace(0, 100, 3))\n```\n\n```text\n[0.   0.25 0.5  0.75 1.  ]\n[  0.  50. 100.]\n```\n\nC'est l'outil idéal pour échantillonner un intervalle, par exemple pour tracer une courbe : vous choisissez le nombre de points plutôt que le pas.\n\n| Fonction | Ce qu'on choisit | Fin incluse ? |\n|---|---|---|\n| `np.arange(debut, fin, pas)` | le pas | non |\n| `np.linspace(debut, fin, n)` | le nombre de points | oui |\n\n## La matrice identité : np.eye()\n\nEn algèbre linéaire, la **matrice identité** a des 1 sur la diagonale et des 0 ailleurs. `np.eye(n)` la crée :\n\n```python\nimport numpy as np\n\nprint(np.eye(3))\n```\n\n```text\n[[1. 0. 0.]\n [0. 1. 0.]\n [0. 0. 1.]]\n```\n\n## Copier la forme d'un tableau existant\n\n`np.zeros_like(a)` et `np.ones_like(a)` créent un tableau de même forme et de même type que `a` :\n\n```python\nimport numpy as np\n\nnotes = np.array([[12, 15], [9, 18]])\nprint(np.zeros_like(notes))\n```\n\n```text\n[[0 0]\n [0 0]]\n```\n\n## Et np.empty() ?\n\n`np.empty(n)` réserve la mémoire **sans l'initialiser** : le tableau contient alors des valeurs quelconques, laissées par d'autres calculs. Il est un peu plus rapide, mais réservez-le aux cas où vous remplirez **toutes** les cases ensuite. En cas de doute, utilisez `np.zeros()`.\n\n## Construire à partir d'une fonction : les compréhensions\n\nVous pouvez aussi partir d'une compréhension de liste, puis convertir. Mais, le plus souvent, un calcul vectorisé fait la même chose plus simplement :\n\n```python\nimport numpy as np\n\ncarres_liste = np.array([i ** 2 for i in range(6)])\ncarres_numpy = np.arange(6) ** 2\nprint(carres_liste)\nprint(carres_numpy)\n```\n\n```text\n[ 0  1  4  9 16 25]\n[ 0  1  4  9 16 25]\n```\n\nLa seconde version ne contient aucune boucle Python : c'est le style à privilégier avec NumPy.\n\n## À retenir\n\n- `np.array(liste)` crée un tableau ; une liste de listes donne un tableau 2D, qui doit être rectangulaire.\n- `np.zeros`, `np.ones`, `np.full` créent des tableaux remplis ; la forme 2D se donne en tuple `(lignes, colonnes)`.\n- `np.arange(debut, fin, pas)` exclut la fin ; `np.linspace(debut, fin, n)` l'inclut et fixe le nombre de points.\n- `np.eye(n)` crée la matrice identité ; `np.zeros_like(a)` copie la forme de `a`.\n- `np.empty` ne met pas les cases à zéro : à utiliser seulement si vous les remplissez toutes.\n\n## Exercices\n\n### Exercice 1 — Grille de températures\n\nCréez un tableau de 3 lignes et 4 colonnes rempli de la valeur `20.5`, puis affichez-le.\n\n```solution-python\nimport numpy as np\n\ngrille = np.full((3, 4), 20.5)\nprint(grille)\n```\n\n```text\n[[20.5 20.5 20.5 20.5]\n [20.5 20.5 20.5 20.5]\n [20.5 20.5 20.5 20.5]]\n```\n\n### Exercice 2 — Les multiples de 7\n\nCréez, sans boucle, le tableau des multiples de 7 compris entre 7 et 70 inclus.\n\n```solution-python\nimport numpy as np\n\nmultiples = np.arange(7, 71, 7)\nprint(multiples)\n```\n\n```text\n[ 7 14 21 28 35 42 49 56 63 70]\n```\n\nLa borne de fin étant exclue, on écrit `71` (ou toute valeur entre 71 et 77) pour inclure 70. Autre solution : `np.arange(1, 11) * 7`.\n\n### Exercice 3 — Échantillonner une heure\n\nVous mesurez une grandeur toutes les 15 minutes entre 0 et 60 minutes, bornes comprises. Créez le tableau des instants de mesure de deux façons : avec `np.arange` et avec `np.linspace`.\n\n```solution-python\nimport numpy as np\n\nprint(np.arange(0, 61, 15))\nprint(np.linspace(0, 60, 5))\n```\n\n```text\n[ 0 15 30 45 60]\n[ 0. 15. 30. 45. 60.]\n```\n\nLes deux tableaux contiennent les mêmes instants. `np.arange` donne ici des entiers (toutes ses valeurs d'entrée sont entières), tandis que `np.linspace` renvoie toujours des décimaux par défaut.",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "6cf81bbb-0655-5c85-b502-d7957a93ec63",
+     "slug": "type-et-forme",
+     "title": "Type et forme d'un tableau",
+     "summary": "ndim, shape, size, dtype, astype, reshape et aplatissement.",
+     "content_md": "## Les attributs d'un tableau\n\nUn tableau NumPy n'est pas qu'une suite de valeurs : il connaît sa **forme** et le **type** de ses éléments. Ces informations sont accessibles par des **attributs**, qui s'écrivent sans parenthèses.\n\n```python\nimport numpy as np\n\nnotes = np.array([[12, 15, 9],\n                  [18, 14, 11]])\nprint(\"ndim  :\", notes.ndim)\nprint(\"shape :\", notes.shape)\nprint(\"size  :\", notes.size)\nprint(\"dtype :\", notes.dtype)\n```\n\n```text\nndim  : 2\nshape : (2, 3)\nsize  : 6\ndtype : int64\n```\n\n| Attribut | Signification | Ici |\n|---|---|---|\n| `ndim` | nombre de dimensions (d'axes) | 2 |\n| `shape` | taille selon chaque dimension, sous forme de tuple | 2 lignes, 3 colonnes |\n| `size` | nombre total d'éléments | 6 |\n| `dtype` | type des éléments (*data type*) | entier 64 bits |\n\nPour un tableau à une dimension, `shape` est un tuple d'un seul élément, qui s'écrit avec une virgule : `(5,)`.\n\n```python\nimport numpy as np\n\na = np.array([3, 1, 4, 1, 5])\nprint(a.shape, a.ndim)\n```\n\n```text\n(5,) 1\n```\n\n> `len(a)` renvoie la taille de la **première** dimension seulement (le nombre de lignes en 2D). Pour le nombre total d'éléments, utilisez `a.size`.\n\n## Le type des éléments : dtype\n\nTous les éléments d'un tableau ont le même type. NumPy le choisit automatiquement à la création :\n\n```python\nimport numpy as np\n\nprint(np.array([1, 2, 3]).dtype)\nprint(np.array([1.5, 2, 3]).dtype)\nprint(np.array([True, False]).dtype)\nprint(np.array([1, 2.5, True]))\n```\n\n```text\nint64\nfloat64\nbool\n[1.  2.5 1. ]\n```\n\nQuand les valeurs sont mélangées, NumPy choisit un type capable de toutes les représenter : un seul décimal suffit pour que tout le tableau soit en `float64`, et `True` devient `1.`.\n\nLes types les plus courants :\n\n| dtype | Contenu | Taille d'un élément |\n|---|---|---|\n| `int64` | entiers de −2⁶³ à 2⁶³ − 1 | 8 octets |\n| `int32` | entiers d'environ ±2,1 milliards | 4 octets |\n| `float64` | décimaux en double précision | 8 octets |\n| `float32` | décimaux en simple précision | 4 octets |\n| `bool` | `True` ou `False` | 1 octet |\n\n> Sur la plupart des systèmes 64 bits actuels, l'entier par défaut est `int64`. Ne soyez pas surpris de voir `int32` sur d'anciennes configurations.\n\nOn peut imposer le type avec le paramètre `dtype`, et mesurer la mémoire occupée avec `itemsize` (octets par élément) et `nbytes` (octets au total) :\n\n```python\nimport numpy as np\n\na = np.zeros(1000, dtype=np.float64)\nb = np.zeros(1000, dtype=np.float32)\nprint(a.itemsize, a.nbytes)\nprint(b.itemsize, b.nbytes)\nprint(np.ones(3, dtype=int))\n```\n\n```text\n8 8000\n4 4000\n[1 1 1]\n```\n\n## Convertir un tableau : astype()\n\nLa méthode `astype()` renvoie une **copie** du tableau convertie dans un autre type :\n\n```python\nimport numpy as np\n\nprix = np.array([9.99, 14.5, 3.2])\nprint(prix.astype(int))\n\ncodes = np.array([\"12\", \"7\", \"30\"])\nprint(codes.dtype)\nprint(codes.astype(int) + 1)\n```\n\n```text\n[ 9 14  3]\n<U2\n[13  8 31]\n```\n\nDeux remarques :\n\n- la conversion en entier **tronque** la partie décimale (9.99 devient 9), elle n'arrondit pas ;\n- un tableau de chaînes a un type texte (`<U2` : texte Unicode de 2 caractères au plus) ; il faut le convertir avant de calculer.\n\n> Piège : un entier de taille fixe a des limites. Un `int8` ne va que de −128 à 127. Au-delà, la valeur « fait le tour » sans erreur. Choisissez un type assez grand, et en cas de doute gardez `int64` ou `float64`.\n\n```python\nimport numpy as np\n\npetits = np.array([100, 120], dtype=np.int8)\nprint(petits + 10)\n```\n\n```text\n[ 110 -126]\n```\n\n## Changer la forme : reshape()\n\nLa méthode `reshape()` réorganise les mêmes éléments selon une nouvelle forme. Le nombre total d'éléments doit rester identique :\n\n```python\nimport numpy as np\n\na = np.arange(12)\nprint(a.reshape(3, 4))\nprint(a.reshape(2, 6))\n```\n\n```text\n[[ 0  1  2  3]\n [ 4  5  6  7]\n [ 8  9 10 11]]\n[[ 0  1  2  3  4  5]\n [ 6  7  8  9 10 11]]\n```\n\nLes éléments sont rangés **ligne par ligne**. Une dimension peut valoir `-1` : NumPy la calcule alors pour vous.\n\n```python\nimport numpy as np\n\na = np.arange(12)\nprint(a.reshape(4, -1).shape)\nprint(a.reshape(-1, 6).shape)\n```\n\n```text\n(4, 3)\n(2, 6)\n```\n\nSi la forme demandée est impossible, NumPy le signale :\n\n```python\nimport numpy as np\n\nnp.arange(12).reshape(5, 2)\n```\n\n```text\nTraceback (most recent call last):\n  ...\nValueError: cannot reshape array of size 12 into shape (5,2)\n```\n\n## Aplatir un tableau\n\nPour revenir à une seule dimension, utilisez `ravel()` ou `flatten()`. La différence : `flatten()` renvoie toujours une copie, `ravel()` évite la copie quand c'est possible (nous reviendrons sur les copies au module 2).\n\n```python\nimport numpy as np\n\nm = np.array([[1, 2], [3, 4], [5, 6]])\nprint(m.ravel())\nprint(m.flatten())\nprint(m.T)\nprint(m.T.shape)\n```\n\n```text\n[1 2 3 4 5 6]\n[1 2 3 4 5 6]\n[[1 3 5]\n [2 4 6]]\n(2, 3)\n```\n\nL'attribut `T` donne la **transposée** : les lignes deviennent des colonnes. Il servira en algèbre linéaire.\n\n## À retenir\n\n- `ndim`, `shape`, `size` et `dtype` décrivent un tableau ; ce sont des attributs, sans parenthèses.\n- Le `dtype` est commun à tous les éléments ; un mélange d'entiers et de décimaux donne `float64`.\n- `astype()` convertit (la conversion en entier tronque) ; les petits types entiers peuvent déborder sans erreur.\n- `reshape()` change la forme sans changer le nombre d'éléments ; `-1` laisse NumPy calculer une dimension.\n- `ravel()` et `flatten()` aplatissent ; `T` transpose.\n\n## Exercices\n\n### Exercice 1 — Inspecter un tableau\n\nCréez `np.zeros((4, 5))` et affichez son nombre de dimensions, sa forme, son nombre d'éléments, son type et la mémoire qu'il occupe.\n\n```solution-python\nimport numpy as np\n\nt = np.zeros((4, 5))\nprint(t.ndim, t.shape, t.size, t.dtype, t.nbytes)\n```\n\n```text\n2 (4, 5) 20 float64 160\n```\n\n20 éléments `float64` de 8 octets chacun occupent 160 octets.\n\n### Exercice 2 — Un calendrier\n\nCréez les nombres de 1 à 28 et organisez-les en 4 semaines de 7 jours (une semaine par ligne).\n\n```solution-python\nimport numpy as np\n\njours = np.arange(1, 29).reshape(4, 7)\nprint(jours)\n```\n\n```text\n[[ 1  2  3  4  5  6  7]\n [ 8  9 10 11 12 13 14]\n [15 16 17 18 19 20 21]\n [22 23 24 25 26 27 28]]\n```\n\n### Exercice 3 — Des notes saisies en texte\n\nUn formulaire renvoie les notes sous forme de texte : `[\"12.5\", \"8\", \"15.25\"]`. Convertissez-les en décimaux, puis affichez leur moyenne.\n\n```solution-python\nimport numpy as np\n\nsaisies = np.array([\"12.5\", \"8\", \"15.25\"])\nnotes = saisies.astype(float)\nprint(notes)\nprint(notes.mean())\n```\n\n```text\n[12.5   8.   15.25]\n11.916666666666666\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "392d1535-3dd4-537c-810d-6d9ac2914973",
+    "title": "Quiz — Découvrir NumPy et le tableau ndarray",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "0f988ea4-6884-53f2-a1ef-0408206d9100",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Qu'affiche ce programme ?",
+      "code": "import numpy as np\nprint(np.array([1, 2, 3]) * 2)",
+      "points": 2,
+      "options": [
+       {
+        "id": "965876a5-7121-5e9b-a5db-09c26fd64f50",
+        "position": 1,
+        "label": "[1, 2, 3, 1, 2, 3]"
+       },
+       {
+        "id": "c7f70b1a-5540-5330-a4aa-7545555c4bcd",
+        "position": 2,
+        "label": "[2 4 6]"
+       },
+       {
+        "id": "d64e5cd2-0cb1-5986-94d2-7f346af89124",
+        "position": 3,
+        "label": "[1 2 3 1 2 3]"
+       },
+       {
+        "id": "ff9c5f2f-95db-5c64-b934-d333d622994f",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "c7f70b1a-5540-5330-a4aa-7545555c4bcd"
+      ],
+      "explanation": "Sur un tableau NumPy, * multiplie chaque élément : on obtient [2 4 6]. C'est sur une liste Python que * répète les éléments."
+     },
+     {
+      "id": "d139b15e-3409-53db-badd-99de514bc2be",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle est la forme (shape) de np.zeros((3, 4)) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bc121805-7891-57fa-b5df-6f3dc8f0689c",
+        "position": 1,
+        "label": "(4, 3)"
+       },
+       {
+        "id": "3d31ff07-404f-545e-ab6f-4648471e4668",
+        "position": 2,
+        "label": "12"
+       },
+       {
+        "id": "5313ed5e-44e4-5bde-acd6-68d0c8a8be77",
+        "position": 3,
+        "label": "(3, 4)"
+       },
+       {
+        "id": "7a761dd5-b504-55cc-b922-ba15708c4e25",
+        "position": 4,
+        "label": "(3,)"
+       }
+      ],
+      "correct": [
+       "5313ed5e-44e4-5bde-acd6-68d0c8a8be77"
+      ],
+      "explanation": "Le tuple passé à np.zeros est précisément la forme du tableau : 3 lignes et 4 colonnes, soit (3, 4)."
+     },
+     {
+      "id": "8ac4969c-4815-5c2f-ab58-c2d784b9c2ec",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur un tableau NumPy sont vraies ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "52f7b995-94f2-5b49-8209-c07599db9548",
+        "position": 1,
+        "label": "Tous ses éléments ont le même type"
+       },
+       {
+        "id": "7d863596-6332-5dcd-8c9f-d101b95962b6",
+        "position": 2,
+        "label": "Il peut mélanger librement texte et nombres comme une liste"
+       },
+       {
+        "id": "cb26e79b-7a24-54ba-9c8d-c2a7808749f7",
+        "position": 3,
+        "label": "Ses opérations arithmétiques s'appliquent élément par élément"
+       },
+       {
+        "id": "c7be4eee-5b5f-5d52-a013-c74d26754ba3",
+        "position": 4,
+        "label": "Sa taille totale est donnée par l'attribut size"
+       }
+      ],
+      "correct": [
+       "52f7b995-94f2-5b49-8209-c07599db9548",
+       "cb26e79b-7a24-54ba-9c8d-c2a7808749f7",
+       "c7be4eee-5b5f-5d52-a013-c74d26754ba3"
+      ],
+      "explanation": "Un ndarray a un dtype unique, ses opérations sont vectorisées et size donne le nombre total d'éléments. Mélanger texte et nombres convertit tout en texte : ce n'est pas un mélange libre comme dans une liste."
+     },
+     {
+      "id": "d0034c7d-e706-5bc6-beea-59e87b8790bd",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quel est le dtype de np.array([1, 2.5, 3]) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2219ed68-4c5c-5d92-a8c1-236eff56c40a",
+        "position": 1,
+        "label": "int64"
+       },
+       {
+        "id": "96653d41-57e6-520a-913a-60a9b479ca8b",
+        "position": 2,
+        "label": "float64"
+       },
+       {
+        "id": "a22ba77d-5827-5a23-9c10-b7f82e2559e5",
+        "position": 3,
+        "label": "object"
+       },
+       {
+        "id": "76839d3b-d843-56fd-9022-0ab6cdcb3b85",
+        "position": 4,
+        "label": "Une erreur : types mélangés"
+       }
+      ],
+      "correct": [
+       "96653d41-57e6-520a-913a-60a9b479ca8b"
+      ],
+      "explanation": "NumPy choisit un type capable de représenter toutes les valeurs : la présence de 2.5 rend tout le tableau décimal (float64)."
+     },
+     {
+      "id": "43e1ad90-6a7b-53ba-b1f2-25e647862711",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que produit np.linspace(0, 10, 5) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "df96cdd2-7b88-59e4-9026-867c8ef3c0b1",
+        "position": 1,
+        "label": "[ 0.   2.5  5.   7.5 10. ]"
+       },
+       {
+        "id": "5d11e9b4-e002-539c-9602-1571951e117b",
+        "position": 2,
+        "label": "[0 2 4 6 8]"
+       },
+       {
+        "id": "762c6e5d-4b48-555c-8e73-8d862767de3a",
+        "position": 3,
+        "label": "[ 0.  2.  4.  6.  8. 10.]"
+       },
+       {
+        "id": "b0593c3d-6073-5d2d-8195-5d7660d56e97",
+        "position": 4,
+        "label": "[0 5 10]"
+       }
+      ],
+      "correct": [
+       "df96cdd2-7b88-59e4-9026-867c8ef3c0b1"
+      ],
+      "explanation": "linspace répartit 5 points régulièrement entre 0 et 10, bornes incluses : l'écart est de 10 / 4 = 2,5."
+     },
+     {
+      "id": "ad31da72-98a2-5fbb-83c9-86835ccfba90",
+      "position": 6,
+      "kind": "true_false",
+      "prompt": "np.arange(0, 5) contient la valeur 5.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ba3b8d9a-74fa-5b0f-9a44-357937165027",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "e45591ae-f8a1-5697-8a16-47d486a482f8",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "e45591ae-f8a1-5697-8a16-47d486a482f8"
+      ],
+      "explanation": "Comme range(), np.arange exclut la borne de fin : on obtient [0 1 2 3 4]."
+     },
+     {
+      "id": "e1f6f6a5-4d3c-5475-b088-93c9f3523e69",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que vaut np.array([9.99, 2.5]).astype(int) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3cea12e5-47b8-5edd-9908-9905daf8ed72",
+        "position": 1,
+        "label": "[10  3]"
+       },
+       {
+        "id": "960e910a-1416-588d-86eb-f4b2085f7189",
+        "position": 2,
+        "label": "[10  2]"
+       },
+       {
+        "id": "d05bcb92-9042-576b-91a8-1e29b62d8a63",
+        "position": 3,
+        "label": "[9 2]"
+       },
+       {
+        "id": "8d6b211f-7184-5d8c-b94b-d5bfbe87e92c",
+        "position": 4,
+        "label": "[9.99 2.5]"
+       }
+      ],
+      "correct": [
+       "d05bcb92-9042-576b-91a8-1e29b62d8a63"
+      ],
+      "explanation": "La conversion d'un décimal en entier tronque la partie après la virgule, sans arrondir : 9.99 devient 9 et 2.5 devient 2."
+     },
+     {
+      "id": "7f8d64b7-04ca-56f9-9536-0f32689bda53",
+      "position": 8,
+      "kind": "single",
+      "prompt": "np.arange(12).reshape(3, -1) a pour forme :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6389deeb-a6fd-5beb-ba19-44d2e0e8218a",
+        "position": 1,
+        "label": "(3, 4)"
+       },
+       {
+        "id": "6c50af65-f9c6-5b3c-ac66-924cb4474eda",
+        "position": 2,
+        "label": "(3, -1)"
+       },
+       {
+        "id": "454f2428-8b59-5477-90f9-69740d71f8ca",
+        "position": 3,
+        "label": "(4, 3)"
+       },
+       {
+        "id": "8f58edbd-6db0-599c-8577-f2ec15a06e18",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "6389deeb-a6fd-5beb-ba19-44d2e0e8218a"
+      ],
+      "explanation": "-1 demande à NumPy de calculer la dimension manquante : 12 éléments sur 3 lignes donnent 4 colonnes."
+     },
+     {
+      "id": "a3de8d3e-7811-5f88-b495-f2757d4b6c26",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quelles instructions créent un tableau contenant exactement les valeurs 0, 1, 2, 3, 4 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "56f4cf4f-1009-58b2-bd34-43ec4669265a",
+        "position": 1,
+        "label": "np.arange(5)"
+       },
+       {
+        "id": "991f5312-84c7-5929-a78c-d842f6712601",
+        "position": 2,
+        "label": "np.array(range(5))"
+       },
+       {
+        "id": "2afba7c2-98bc-5b43-8d36-ae90554cc7bd",
+        "position": 3,
+        "label": "np.linspace(0, 4, 5)"
+       },
+       {
+        "id": "05ac71d6-f98d-59a4-930b-3033b337141e",
+        "position": 4,
+        "label": "np.zeros(5)"
+       }
+      ],
+      "correct": [
+       "56f4cf4f-1009-58b2-bd34-43ec4669265a",
+       "991f5312-84c7-5929-a78c-d842f6712601",
+       "2afba7c2-98bc-5b43-8d36-ae90554cc7bd"
+      ],
+      "explanation": "arange(5) et array(range(5)) donnent les entiers 0 à 4 ; linspace(0, 4, 5) donne les mêmes valeurs en décimaux (0., 1., …, 4.). zeros(5) ne contient que des zéros."
+     },
+     {
+      "id": "ec30d7c1-6aa8-58c0-82ae-cfae7a9177a9",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Pour un tableau de forme (4, 6), len(a) vaut 24.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "af920252-66dc-5156-a135-7e59ae354223",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "33e6cf61-28e8-5087-9c7b-d9b77bdacfd0",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "33e6cf61-28e8-5087-9c7b-d9b77bdacfd0"
+      ],
+      "explanation": "len() renvoie la taille de la première dimension, ici 4. Le nombre total d'éléments (24) est donné par a.size."
+     }
+    ]
+   }
+  },
+  {
+   "id": "63544768-d8db-55be-8c2c-4d55d734d7ff",
+   "position": 2,
+   "title": "Indexation et découpage",
+   "description": "Accéder aux éléments, découper des tableaux, distinguer vues et copies, filtrer par condition.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "e121653a-5454-598a-98da-3180c38db469",
+     "slug": "indexation-et-tranches",
+     "title": "Indexation et tranches",
+     "summary": "Indices, tranches debut:fin:pas, lignes et colonnes d'une matrice.",
+     "content_md": "## Accéder à un élément\n\nComme pour une liste, on accède à un élément d'un tableau à une dimension par son **indice**, en commençant à 0. Les indices négatifs partent de la fin :\n\n```python\nimport numpy as np\n\ntemperatures = np.array([14, 17, 19, 16, 21, 23, 18])\nprint(temperatures[0])\nprint(temperatures[3])\nprint(temperatures[-1])\nprint(temperatures[-2])\n```\n\n```text\n14\n16\n18\n23\n```\n\nUn élément isolé extrait d'un tableau d'entiers est un entier NumPy (`np.int64`) : il s'utilise exactement comme un entier Python dans vos calculs et vos affichages.\n\nUn indice hors limites provoque une erreur `IndexError` :\n\n```python\nimport numpy as np\n\ntemperatures = np.array([14, 17, 19, 16, 21, 23, 18])\nprint(temperatures[7])\n```\n\n```text\nTraceback (most recent call last):\n  ...\nIndexError: index 7 is out of bounds for axis 0 with size 7\n```\n\n## Découper : les tranches (slices)\n\nUne **tranche** (*slice*) sélectionne une portion du tableau avec la syntaxe `debut:fin:pas`, la fin étant **exclue**, comme pour les listes :\n\n```python\nimport numpy as np\n\na = np.arange(10)\nprint(a[2:5])\nprint(a[:3])\nprint(a[7:])\nprint(a[::2])\nprint(a[::-1])\n```\n\n```text\n[2 3 4]\n[0 1 2]\n[7 8 9]\n[0 2 4 6 8]\n[9 8 7 6 5 4 3 2 1 0]\n```\n\n- `a[:3]` : les trois premiers éléments ;\n- `a[7:]` : à partir de l'indice 7 ;\n- `a[::2]` : un élément sur deux ;\n- `a[::-1]` : le tableau à l'envers.\n\n## Modifier des éléments\n\nOn peut modifier un élément, ou toute une tranche d'un coup. Si on affecte une seule valeur à une tranche, elle est recopiée dans chaque case :\n\n```python\nimport numpy as np\n\na = np.zeros(8, dtype=int)\na[0] = 5\na[2:5] = 9\na[-2:] = [1, 2]\nprint(a)\n```\n\n```text\n[5 0 9 9 9 0 1 2]\n```\n\n> Le type du tableau ne change pas lors d'une affectation. Si vous écrivez `a[0] = 3.7` dans un tableau d'entiers, la valeur est tronquée à 3.\n\n## Les tableaux à deux dimensions\n\nEn 2D, on indique d'abord la **ligne**, puis la **colonne**, séparées par une virgule : `m[ligne, colonne]`.\n\n```python\nimport numpy as np\n\n# 3 élèves (lignes) x 4 évaluations (colonnes)\nnotes = np.array([[12, 15,  9, 14],\n                  [18, 14, 11, 16],\n                  [ 8, 10, 13, 12]])\nprint(notes[0, 0])\nprint(notes[1, 2])\nprint(notes[-1, -1])\n```\n\n```text\n12\n11\n12\n```\n\nLa notation `notes[1][2]` fonctionne aussi, mais elle crée un tableau intermédiaire : préférez `notes[1, 2]`, plus lisible et plus efficace.\n\n## Extraire des lignes et des colonnes\n\nLe symbole `:` seul signifie « tout le long de cet axe ». On obtient ainsi une ligne ou une colonne entière :\n\n```python\nimport numpy as np\n\nnotes = np.array([[12, 15,  9, 14],\n                  [18, 14, 11, 16],\n                  [ 8, 10, 13, 12]])\nprint(\"Élève 1 :\", notes[0])\nprint(\"Élève 2 :\", notes[1, :])\nprint(\"Évaluation 3 :\", notes[:, 2])\n```\n\n```text\nÉlève 1 : [12 15  9 14]\nÉlève 2 : [18 14 11 16]\nÉvaluation 3 : [ 9 11 13]\n```\n\n`notes[0]` et `notes[0, :]` sont équivalents : si on ne précise pas la colonne, NumPy prend toutes les colonnes.\n\n## Combiner les tranches\n\nOn peut découper selon les deux axes en même temps pour extraire un sous-tableau :\n\n```python\nimport numpy as np\n\nnotes = np.array([[12, 15,  9, 14],\n                  [18, 14, 11, 16],\n                  [ 8, 10, 13, 12]])\nprint(notes[:2, 1:3])\nprint(notes[:, -2:])\nprint(notes[::2, ::2])\n```\n\n```text\n[[15  9]\n [14 11]]\n[[ 9 14]\n [11 16]\n [13 12]]\n[[12  9]\n [ 8 13]]\n```\n\n| Expression | Sélection |\n|---|---|\n| `m[i, j]` | l'élément ligne `i`, colonne `j` |\n| `m[i]` ou `m[i, :]` | la ligne `i` entière |\n| `m[:, j]` | la colonne `j` entière |\n| `m[a:b, c:d]` | le sous-tableau lignes `a` à `b−1`, colonnes `c` à `d−1` |\n\n## Modifier une colonne entière\n\nComme en 1D, on peut affecter une valeur à toute une sélection. Par exemple, l'évaluation 2 (colonne d'indice 1) a été annulée et vaut 10 pour tout le monde :\n\n```python\nimport numpy as np\n\nnotes = np.array([[12, 15,  9, 14],\n                  [18, 14, 11, 16],\n                  [ 8, 10, 13, 12]])\nnotes[:, 1] = 10\nprint(notes)\n```\n\n```text\n[[12 10  9 14]\n [18 10 11 16]\n [ 8 10 13 12]]\n```\n\n## Au-delà de deux dimensions\n\nLe principe se généralise : un tableau 3D s'indexe avec trois indices. Par exemple, des températures relevées sur 2 semaines, 7 jours, 3 moments de la journée forment un tableau de forme `(2, 7, 3)` ; `t[1, 0, 2]` désigne la semaine 2, le jour 1, le troisième relevé.\n\n```python\nimport numpy as np\n\nt = np.arange(42).reshape(2, 7, 3)\nprint(t.shape)\nprint(t[1, 0, 2])\nprint(t[0, :, 0])\n```\n\n```text\n(2, 7, 3)\n23\n[ 0  3  6  9 12 15 18]\n```\n\n## À retenir\n\n- Les indices commencent à 0 ; les indices négatifs partent de la fin.\n- `debut:fin:pas` découpe une tranche, fin exclue ; `[::-1]` inverse.\n- En 2D, on écrit `m[ligne, colonne]` ; `:` seul signifie « tout cet axe ».\n- `m[:, j]` donne une colonne, `m[i]` une ligne, `m[a:b, c:d]` un sous-tableau.\n- On peut affecter une valeur à une sélection entière ; le `dtype` du tableau ne change pas.\n\n## Exercices\n\n### Exercice 1 — Le week-end\n\nAvec `temperatures = np.array([14, 17, 19, 16, 21, 23, 18])` (lundi à dimanche), affichez les températures du week-end, puis celles des jours de semaine.\n\n```solution-python\nimport numpy as np\n\ntemperatures = np.array([14, 17, 19, 16, 21, 23, 18])\nprint(\"Week-end :\", temperatures[-2:])\nprint(\"Semaine :\", temperatures[:5])\n```\n\n```text\nWeek-end : [23 18]\nSemaine : [14 17 19 16 21]\n```\n\n### Exercice 2 — Le coin d'une matrice\n\nCréez `m = np.arange(1, 26).reshape(5, 5)`, puis affichez : la dernière colonne, le carré 2 × 2 en bas à droite, et la diagonale avec `np.diag(m)`.\n\n```solution-python\nimport numpy as np\n\nm = np.arange(1, 26).reshape(5, 5)\nprint(m[:, -1])\nprint(m[-2:, -2:])\nprint(np.diag(m))\n```\n\n```text\n[ 5 10 15 20 25]\n[[19 20]\n [24 25]]\n[ 1  7 13 19 25]\n```\n\n### Exercice 3 — Correction d'une note\n\nDans le tableau `notes` de la leçon, l'élève 3 (indice 2) a obtenu 15 et non 13 à l'évaluation 3 (indice 2). Corrigez la note et affichez la ligne de cet élève.\n\n```solution-python\nimport numpy as np\n\nnotes = np.array([[12, 15,  9, 14],\n                  [18, 14, 11, 16],\n                  [ 8, 10, 13, 12]])\nnotes[2, 2] = 15\nprint(notes[2])\n```\n\n```text\n[ 8 10 15 12]\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "070006e8-aadd-5096-9035-80703df9aa11",
+     "slug": "vues-et-copies",
+     "title": "Vues et copies",
+     "summary": "Pourquoi une tranche modifie l'original, et comment l'éviter avec copy().",
+     "content_md": "## Une surprise par rapport aux listes\n\nAvec une liste Python, une tranche crée une **nouvelle liste** indépendante. Modifier la tranche ne change pas la liste d'origine :\n\n```python\nliste = [1, 2, 3, 4, 5]\nmorceau = liste[1:3]\nmorceau[0] = 99\nprint(liste)\n```\n\n```text\n[1, 2, 3, 4, 5]\n```\n\nAvec NumPy, le comportement est différent :\n\n```python\nimport numpy as np\n\na = np.array([1, 2, 3, 4, 5])\nmorceau = a[1:3]\nmorceau[0] = 99\nprint(a)\n```\n\n```text\n[ 1 99  3  4  5]\n```\n\nLe tableau d'origine a été modifié ! C'est l'une des différences les plus importantes entre listes et tableaux.\n\n## Les vues\n\nUne tranche NumPy n'est pas une copie : c'est une **vue** (*view*), c'est-à-dire une nouvelle « fenêtre » sur les **mêmes données** en mémoire. Lire ou écrire dans la vue revient à lire ou écrire dans le tableau d'origine.\n\nPourquoi ce choix ? Pour la **performance** : un tableau peut contenir des millions de valeurs, et copier les données à chaque découpage coûterait du temps et de la mémoire. Une vue se crée instantanément, quelle que soit sa taille.\n\nOn peut vérifier si deux tableaux partagent leurs données avec `np.shares_memory()`, et l'attribut `base` indique le tableau dont une vue est issue :\n\n```python\nimport numpy as np\n\na = np.arange(6)\nv = a[2:]\nprint(np.shares_memory(a, v))\nprint(v.base is a)\n```\n\n```text\nTrue\nTrue\n```\n\nLes vues fonctionnent dans les deux sens : modifier l'original modifie aussi la vue.\n\n```python\nimport numpy as np\n\na = np.arange(6)\nv = a[::2]\na[0] = 100\nprint(v)\n```\n\n```text\n[100   2   4]\n```\n\n## Faire une vraie copie : copy()\n\nQuand vous voulez travailler sur une partie d'un tableau **sans toucher à l'original**, demandez explicitement une copie avec la méthode `copy()` :\n\n```python\nimport numpy as np\n\na = np.array([1, 2, 3, 4, 5])\nmorceau = a[1:3].copy()\nmorceau[0] = 99\nprint(a)\nprint(morceau)\nprint(np.shares_memory(a, morceau))\n```\n\n```text\n[1 2 3 4 5]\n[99  3]\nFalse\n```\n\n## Qu'est-ce qui crée une vue, qu'est-ce qui crée une copie ?\n\n| Opération | Résultat |\n|---|---|\n| Tranche `a[1:4]`, `m[:, 0]`, `a[::2]` | vue |\n| `reshape()` (dans les cas courants), `T`, `ravel()` (quand c'est possible) | vue |\n| `a.copy()`, `flatten()`, `astype()` | copie |\n| Indexation par masque ou par liste d'indices (leçon suivante) | copie |\n| Résultat d'un calcul (`a + 1`, `a * 2`…) | nouveau tableau |\n\nExemple avec `reshape()` : la matrice obtenue partage les données du tableau de départ.\n\n```python\nimport numpy as np\n\na = np.arange(6)\nm = a.reshape(2, 3)\nm[0, 0] = -1\nprint(a)\n```\n\n```text\n[-1  1  2  3  4  5]\n```\n\n## L'affectation simple ne copie rien\n\nAttention à un piège encore plus fréquent : écrire `b = a` ne crée ni vue ni copie. `b` est simplement un **second nom** pour le même objet, exactement comme avec les listes.\n\n```python\nimport numpy as np\n\na = np.array([10, 20, 30])\nb = a\nb[0] = 0\nprint(a)\nprint(b is a)\n```\n\n```text\n[ 0 20 30]\nTrue\n```\n\n## Un cas concret : normaliser sans abîmer les données\n\nImaginez une fonction qui ramène des notes sur 20 à des notes sur 10. Si elle modifie son argument « en place », l'appelant perd ses données d'origine :\n\n```python\nimport numpy as np\n\ndef sur_dix_en_place(notes):\n    notes[:] = notes / 2      # écrit dans le tableau reçu\n\ndef sur_dix(notes):\n    return notes / 2          # crée un nouveau tableau\n\nnotes = np.array([12.0, 16.0, 9.0])\nresultat = sur_dix(notes)\nprint(notes, resultat)\n\nsur_dix_en_place(notes)\nprint(notes)\n```\n\n```text\n[12. 16.  9.] [6.  8.  4.5]\n[6.  8.  4.5]\n```\n\n`notes[:] = ...` écrit dans les cases existantes : l'original est remplacé. `notes / 2` crée un nouveau tableau et laisse l'original intact.\n\n> Bonne pratique : une fonction ne doit modifier son argument que si c'est son rôle explicite, et cela doit être indiqué dans sa documentation. Sinon, renvoyez un nouveau tableau.\n\n## Les opérateurs « en place »\n\nLes opérateurs `+=`, `-=`, `*=`… modifient le tableau **en place**, sans en créer un nouveau. Ils agissent donc aussi à travers les vues :\n\n```python\nimport numpy as np\n\na = np.arange(5)\ndebut = a[:2]\ndebut += 10\nprint(a)\n```\n\n```text\n[10 11  2  3  4]\n```\n\nAutre conséquence : `+=` conserve le type du tableau. Ajouter un décimal en place à un tableau d'entiers provoque une erreur, car le résultat ne peut pas être rangé dans des cases entières :\n\n```python\nimport numpy as np\n\na = np.array([1, 2, 3])\na += 0.5\n```\n\n```text\nTraceback (most recent call last):\n  ...\nnumpy._core._exceptions._UFuncOutputCastingError: Cannot cast ufunc 'add' output from dtype('float64') to dtype('int64') with casting rule 'same_kind'\n```\n\nÉcrivez dans ce cas `a = a + 0.5`, qui crée un nouveau tableau de décimaux.\n\n## À retenir\n\n- Une tranche NumPy est une **vue** : elle partage les données du tableau d'origine.\n- Modifier une vue modifie l'original, et inversement.\n- `copy()` crée une copie indépendante ; utilisez-la dès que vous voulez préserver l'original.\n- `b = a` ne copie rien : ce sont deux noms pour le même tableau.\n- `np.shares_memory(a, b)` permet de vérifier si deux tableaux partagent des données.\n\n## Exercices\n\n### Exercice 1 — Prévoir le résultat\n\nSans exécuter, prévoyez ce qu'affiche ce programme, puis vérifiez.\n\n```python\nimport numpy as np\n\na = np.arange(1, 7)\nb = a[3:]\nc = a[3:].copy()\nb[0] = 0\nc[1] = 0\nprint(a)\n```\n\n```solution-python\nimport numpy as np\n\na = np.arange(1, 7)\nb = a[3:]\nc = a[3:].copy()\nb[0] = 0\nc[1] = 0\nprint(a)\n```\n\n```text\n[1 2 3 0 5 6]\n```\n\n`b` est une vue : `b[0] = 0` modifie `a[3]`, qui valait 4. `c` est une copie : `c[1] = 0` ne touche pas `a`.\n\n### Exercice 2 — Préserver une colonne\n\n`mesures = np.array([[1.0, 2.0], [3.0, 4.0]])`. Extrayez la première colonne dans une variable `col`, multipliez `col` par 10 **sans** modifier `mesures`, et affichez les deux.\n\n```solution-python\nimport numpy as np\n\nmesures = np.array([[1.0, 2.0], [3.0, 4.0]])\ncol = mesures[:, 0].copy()\ncol *= 10\nprint(col)\nprint(mesures)\n```\n\n```text\n[10. 30.]\n[[1. 2.]\n [3. 4.]]\n```\n\nSans `copy()`, l'opération en place `col *= 10` aurait modifié `mesures`.",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "f9acc3f4-ef15-5b70-ab5e-a39adc83a282",
+     "slug": "masques-et-indexation-avancee",
+     "title": "Masques et indexation avancée",
+     "summary": "Filtrer par condition, combiner avec & | ~, np.where et listes d'indices.",
+     "content_md": "## Sélectionner selon une condition\n\nJusqu'ici, nous avons sélectionné des éléments par leur **position**. Très souvent, on veut plutôt les sélectionner selon leur **valeur** : les notes au-dessus de 10, les températures négatives, les ventes supérieures à un objectif. NumPy offre pour cela l'**indexation booléenne**.\n\n## Les comparaisons produisent des tableaux de booléens\n\nComparer un tableau à une valeur compare **chaque élément** et renvoie un tableau de `True`/`False` de même forme :\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 7, 15, 9, 18, 10])\nprint(notes >= 10)\n```\n\n```text\n[ True False  True False  True  True]\n```\n\nCe tableau de booléens s'appelle un **masque** (*mask*).\n\n## Filtrer avec un masque\n\nPlacé entre crochets, un masque ne garde que les éléments correspondant à `True` :\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 7, 15, 9, 18, 10])\nreussite = notes >= 10\nprint(notes[reussite])\nprint(notes[notes < 10])\n```\n\n```text\n[12 15 18 10]\n[7 9]\n```\n\nOn écrit souvent la condition directement entre crochets : `notes[notes < 10]` se lit « les notes telles que la note est inférieure à 10 ».\n\nUn masque permet aussi de **compter** : `True` vaut 1 et `False` vaut 0 dans un calcul.\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 7, 15, 9, 18, 10])\nprint(\"Nombre de réussites :\", (notes >= 10).sum())\nprint(\"Taux de réussite :\", (notes >= 10).mean())\n```\n\n```text\nNombre de réussites : 4\nTaux de réussite : 0.6666666666666666\n```\n\n## Combiner des conditions : &, | et ~\n\nPour combiner des conditions, on n'utilise **pas** `and`, `or` et `not`, mais les opérateurs `&` (et), `|` (ou) et `~` (non). Chaque condition doit être entourée de **parenthèses**, car ces opérateurs sont prioritaires sur les comparaisons.\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 7, 15, 9, 18, 10])\nprint(notes[(notes >= 10) & (notes < 15)])\nprint(notes[(notes < 8) | (notes > 16)])\nprint(notes[~(notes >= 10)])\n```\n\n```text\n[12 10]\n[ 7 18]\n[7 9]\n```\n\n| Logique | Python (valeurs simples) | NumPy (tableaux) |\n|---|---|---|\n| et | `and` | `&` |\n| ou | `or` | `\\|` |\n| non | `not` | `~` |\n\nUtiliser `and` avec des tableaux provoque une erreur, car Python ne sait pas dire si un tableau entier est « vrai » ou « faux » :\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 7, 15])\nprint(notes[(notes > 8) and (notes < 14)])\n```\n\n```text\nTraceback (most recent call last):\n  ...\nValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()\n```\n\n## Modifier selon une condition\n\nUn masque sert aussi à **modifier** les éléments sélectionnés. Par exemple, plafonner les notes bonifiées à 20 :\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 7, 15, 9, 18, 10]) + 3\nprint(notes)\nnotes[notes > 20] = 20\nprint(notes)\n```\n\n```text\n[15 10 18 12 21 13]\n[15 10 18 12 20 13]\n```\n\n## Choisir entre deux valeurs : np.where()\n\n`np.where(condition, si_vrai, si_faux)` construit un nouveau tableau en choisissant, pour chaque élément, l'une ou l'autre valeur :\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 7, 15, 9, 18, 10])\nprint(np.where(notes >= 10, \"admis\", \"ajourné\"))\nprint(np.where(notes >= 10, notes, 0))\n```\n\n```text\n['admis' 'ajourné' 'admis' 'ajourné' 'admis' 'admis']\n[12  0 15  0 18 10]\n```\n\nAvec un seul argument, `np.where(condition)` renvoie les **indices** des éléments vrais (sous forme de tuple, un tableau par dimension) :\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 7, 15, 9, 18, 10])\nprint(np.where(notes < 10))\nprint(np.where(notes < 10)[0])\n```\n\n```text\n(array([1, 3]),)\n[1 3]\n```\n\n## Sélectionner par une liste d'indices (fancy indexing)\n\nOn peut aussi passer une **liste d'indices** entre crochets. NumPy renvoie les éléments correspondants, dans l'ordre demandé, avec répétitions possibles. On parle d'indexation avancée (*fancy indexing*) :\n\n```python\nimport numpy as np\n\nprenoms = np.array([\"Lina\", \"Hugo\", \"Inès\", \"Noah\", \"Jade\"])\nprint(prenoms[[0, 2, 4]])\nprint(prenoms[[4, 0]])\nprint(prenoms[[1, 1, 1]])\n```\n\n```text\n['Lina' 'Inès' 'Jade']\n['Jade' 'Lina']\n['Hugo' 'Hugo' 'Hugo']\n```\n\nEn 2D, une liste d'indices sélectionne des lignes entières (ou des colonnes avec `m[:, liste]`) :\n\n```python\nimport numpy as np\n\nnotes = np.array([[12, 15,  9],\n                  [18, 14, 11],\n                  [ 8, 10, 13]])\nprint(notes[[2, 0]])\nprint(notes[:, [0, 2]])\n```\n\n```text\n[[ 8 10 13]\n [12 15  9]]\n[[12  9]\n [18 11]\n [ 8 13]]\n```\n\n> Contrairement aux tranches, l'indexation booléenne et l'indexation par liste renvoient des **copies**. Modifier le résultat ne touche donc pas l'original ; en revanche, une affectation directe comme `notes[notes > 20] = 20` modifie bien le tableau.\n\n## Filtrer un tableau grâce à un autre\n\nC'est l'usage le plus puissant : un masque calculé sur un tableau sert à filtrer un autre tableau **de même longueur**.\n\n```python\nimport numpy as np\n\nprenoms = np.array([\"Lina\", \"Hugo\", \"Inès\", \"Noah\", \"Jade\"])\nmoyennes = np.array([13.5, 8.25, 16.0, 9.75, 11.0])\nprint(prenoms[moyennes >= 10])\nprint(prenoms[moyennes == moyennes.max()])\n```\n\n```text\n['Lina' 'Inès' 'Jade']\n['Inès']\n```\n\n## À retenir\n\n- Comparer un tableau donne un **masque** de booléens de même forme.\n- `a[masque]` ne garde que les éléments vrais ; `masque.sum()` les compte, `masque.mean()` donne la proportion.\n- On combine les conditions avec `&`, `|`, `~`, chaque condition entre parenthèses — jamais `and`/`or`.\n- `np.where(cond, x, y)` choisit élément par élément ; `np.where(cond)` donne les indices.\n- Une liste d'indices sélectionne dans l'ordre voulu ; masques et listes d'indices renvoient des copies.\n\n## Exercices\n\n### Exercice 1 — Jours de gel\n\n`temperatures = np.array([3, -2, 0, -5, 4, 1, -1])`. Affichez les températures négatives, leur nombre et les indices des jours concernés.\n\n```solution-python\nimport numpy as np\n\ntemperatures = np.array([3, -2, 0, -5, 4, 1, -1])\ngel = temperatures < 0\nprint(temperatures[gel])\nprint(gel.sum())\nprint(np.where(gel)[0])\n```\n\n```text\n[-2 -5 -1]\n3\n[1 3 6]\n```\n\n### Exercice 2 — Mentions\n\nAvec `moyennes = np.array([13.5, 8.25, 16.0, 9.75, 11.0])`, affichez les moyennes comprises entre 10 inclus et 14 exclu, puis un tableau où chaque moyenne est remplacée par `\"B\"` si elle vaut au moins 14 et par `\"-\"` sinon.\n\n```solution-python\nimport numpy as np\n\nmoyennes = np.array([13.5, 8.25, 16.0, 9.75, 11.0])\nprint(moyennes[(moyennes >= 10) & (moyennes < 14)])\nprint(np.where(moyennes >= 14, \"B\", \"-\"))\n```\n\n```text\n[13.5 11. ]\n['-' '-' 'B' '-' '-']\n```\n\n### Exercice 3 — Valeurs aberrantes\n\nUn capteur renvoie parfois `-999` quand il est en panne : `mesures = np.array([21.5, -999, 22.0, 21.8, -999, 22.4])`. Calculez la moyenne des seules mesures valides.\n\n```solution-python\nimport numpy as np\n\nmesures = np.array([21.5, -999, 22.0, 21.8, -999, 22.4])\nvalides = mesures[mesures != -999]\nprint(valides)\nprint(valides.mean())\n```\n\n```text\n[21.5 22.  21.8 22.4]\n21.924999999999997\n```\n\nSans ce filtre, les deux valeurs `-999` fausseraient complètement la moyenne. L'affichage `21.924999999999997` au lieu de `21.925` vient de la représentation binaire des décimaux : nous verrons au module 3 comment arrondir avec `np.round`.",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "4553035c-8f72-505e-b42b-8931b1f598f4",
+    "title": "Quiz — Indexation et découpage",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "10701d71-7e10-5dcc-8f1b-a8c6591ccb0e",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Avec a = np.arange(10), que vaut a[2:8:3] ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "eb20d389-c9f5-51a8-aa61-155ad4377d02",
+        "position": 1,
+        "label": "[2 5]"
+       },
+       {
+        "id": "05e5d1c4-38df-5aaa-a1e9-0dc1d35002bb",
+        "position": 2,
+        "label": "[2 5 8]"
+       },
+       {
+        "id": "aa6b5492-1518-5657-94c6-81e9ef48ddb7",
+        "position": 3,
+        "label": "[3 6]"
+       },
+       {
+        "id": "09b0f73e-b9dc-5a87-97c2-b1e6dff35178",
+        "position": 4,
+        "label": "[2 3 4 5 6 7]"
+       }
+      ],
+      "correct": [
+       "eb20d389-c9f5-51a8-aa61-155ad4377d02"
+      ],
+      "explanation": "La tranche part de 2, avance de 3 en 3 et s'arrête avant 8 : on obtient 2 et 5."
+     },
+     {
+      "id": "c5d52216-8e7a-5ece-ae04-3937a3be467b",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Dans une matrice m, que désigne m[:, 1] ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "30435acf-f86d-5423-9ec5-d9862b6686ce",
+        "position": 1,
+        "label": "La deuxième ligne"
+       },
+       {
+        "id": "56129794-e91f-521f-80b8-f7672224d31e",
+        "position": 2,
+        "label": "La deuxième colonne"
+       },
+       {
+        "id": "83a26c94-5b0a-538c-b426-387be1f58acd",
+        "position": 3,
+        "label": "L'élément ligne 0, colonne 1"
+       },
+       {
+        "id": "da92275f-a896-53c6-8baf-e8c94fc97820",
+        "position": 4,
+        "label": "La première colonne"
+       }
+      ],
+      "correct": [
+       "56129794-e91f-521f-80b8-f7672224d31e"
+      ],
+      "explanation": ": signifie « toutes les lignes » et 1 est l'indice de colonne (les indices commencent à 0) : c'est la deuxième colonne."
+     },
+     {
+      "id": "2a7a37d5-4bbd-599c-917c-dc002fba4c2b",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Qu'affiche ce programme ?",
+      "code": "import numpy as np\na = np.array([1, 2, 3, 4])\nb = a[:2]\nb[0] = 50\nprint(a)",
+      "points": 2,
+      "options": [
+       {
+        "id": "3813a46a-b3fc-5cef-9b8b-d18b959f50f0",
+        "position": 1,
+        "label": "[1 2 3 4]"
+       },
+       {
+        "id": "7bdf2de9-1587-5992-ad81-86d6cda1a17a",
+        "position": 2,
+        "label": "[50  2  3  4]"
+       },
+       {
+        "id": "7138ff29-2277-5f87-9d98-7e8e520b9fe2",
+        "position": 3,
+        "label": "[50  2]"
+       },
+       {
+        "id": "baf75b76-6f0a-5a33-8365-80786ceda099",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "7bdf2de9-1587-5992-ad81-86d6cda1a17a"
+      ],
+      "explanation": "Une tranche est une vue sur les mêmes données : modifier b[0] modifie a[0]. NumPy aligne l'affichage, d'où les espaces."
+     },
+     {
+      "id": "58f144c5-d388-5976-b4f9-931e05eab4d6",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Quelles opérations renvoient une copie indépendante de l'original ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "953781ee-668b-5d0f-8e65-b14375ec23d3",
+        "position": 1,
+        "label": "a.copy()"
+       },
+       {
+        "id": "8b133e73-a957-54b3-ab39-0b5f870f34b5",
+        "position": 2,
+        "label": "a[1:3]"
+       },
+       {
+        "id": "72c93f9d-0b6e-5033-98dc-d7b1d434058c",
+        "position": 3,
+        "label": "a[a > 0]"
+       },
+       {
+        "id": "1ba73135-180e-5ac3-8121-285e501b6604",
+        "position": 4,
+        "label": "a[[0, 2]]"
+       }
+      ],
+      "correct": [
+       "953781ee-668b-5d0f-8e65-b14375ec23d3",
+       "72c93f9d-0b6e-5033-98dc-d7b1d434058c",
+       "1ba73135-180e-5ac3-8121-285e501b6604"
+      ],
+      "explanation": "copy(), l'indexation booléenne et l'indexation par liste d'indices créent des copies. Une tranche comme a[1:3] est une vue."
+     },
+     {
+      "id": "e56f8441-3305-58cf-b3ac-5e228c195da2",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quelle écriture sélectionne les valeurs de a comprises entre 5 et 10 inclus ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d2bfc469-43a5-55bb-843b-dc3cc0418b33",
+        "position": 1,
+        "label": "a[a >= 5 and a <= 10]"
+       },
+       {
+        "id": "ad2807e1-f273-5515-b52d-9e0561a58ae4",
+        "position": 2,
+        "label": "a[(a >= 5) & (a <= 10)]"
+       },
+       {
+        "id": "eca947bd-b689-5105-939e-7f8169f0db38",
+        "position": 3,
+        "label": "a[a >= 5 & a <= 10]"
+       },
+       {
+        "id": "e58b392d-ea8b-5e6e-b551-7786efd7ecb6",
+        "position": 4,
+        "label": "a[5:10]"
+       }
+      ],
+      "correct": [
+       "ad2807e1-f273-5515-b52d-9e0561a58ae4"
+      ],
+      "explanation": "On combine les masques avec & et chaque comparaison doit être entre parenthèses, car & est prioritaire sur les comparaisons. and provoque une erreur sur un tableau ; a[5:10] sélectionne des positions, pas des valeurs."
+     },
+     {
+      "id": "2808d6c4-504a-576d-9ab0-d4f60acca8e9",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que vaut np.where(np.array([3, 12, 8]) > 5, 1, 0) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "67c02933-0e05-512e-b3c1-f5516bd4d272",
+        "position": 1,
+        "label": "[0 1 1]"
+       },
+       {
+        "id": "40010684-1c22-523b-be0b-3a66a78aee14",
+        "position": 2,
+        "label": "[1 0 0]"
+       },
+       {
+        "id": "f90698e0-813f-5dec-bba2-945153c083b0",
+        "position": 3,
+        "label": "(array([1, 2]),)"
+       },
+       {
+        "id": "1d9d3662-d804-5c1d-b556-969cd05ddf51",
+        "position": 4,
+        "label": "[12 8]"
+       }
+      ],
+      "correct": [
+       "67c02933-0e05-512e-b3c1-f5516bd4d272"
+      ],
+      "explanation": "Pour chaque élément, where prend 1 si la condition est vraie et 0 sinon : 3 > 5 est faux, 12 et 8 sont supérieurs à 5."
+     },
+     {
+      "id": "c8b5b277-6081-55c2-9c0e-a821e5a13a78",
+      "position": 7,
+      "kind": "true_false",
+      "prompt": "Après b = a (a étant un tableau NumPy), modifier b[0] modifie aussi a[0].",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6118378b-a68b-5cff-aac7-62eef081c504",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "a385ba6a-b0a8-5ec1-8c7e-8d8e152f17b4",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "6118378b-a68b-5cff-aac7-62eef081c504"
+      ],
+      "explanation": "b = a ne crée ni vue ni copie : a et b sont deux noms pour le même objet, donc toute modification est visible des deux côtés."
+     },
+     {
+      "id": "2af1d89f-9b65-51d7-aa4e-1c4aff1a222b",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Avec notes = np.array([12, 7, 15, 9]), que vaut (notes >= 10).sum() ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e6291921-0d71-5ab8-8182-091eaad9fadf",
+        "position": 1,
+        "label": "34"
+       },
+       {
+        "id": "de4ff261-f6e2-527c-a241-07bd3b157c96",
+        "position": 2,
+        "label": "2"
+       },
+       {
+        "id": "a6972e4b-2ed0-5c23-a328-38fa22905c54",
+        "position": 3,
+        "label": "27"
+       },
+       {
+        "id": "054c9bee-e1f6-504c-ab99-43c3bfa42334",
+        "position": 4,
+        "label": "True"
+       }
+      ],
+      "correct": [
+       "de4ff261-f6e2-527c-a241-07bd3b157c96"
+      ],
+      "explanation": "Le masque vaut [True, False, True, False] ; dans une somme, True compte pour 1 : il y a 2 notes supérieures ou égales à 10."
+     },
+     {
+      "id": "ab17e1d6-1c1f-547c-b6ca-52b117f0d569",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Avec p = np.array(['a', 'b', 'c', 'd']), que vaut p[[3, 0, 3]] ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1ffe1317-49cf-5863-b9de-4ea072597c31",
+        "position": 1,
+        "label": "['d' 'a' 'd']"
+       },
+       {
+        "id": "6e36898d-581d-59b4-8d33-99eaa8902c5c",
+        "position": 2,
+        "label": "['a' 'd']"
+       },
+       {
+        "id": "51c85656-30e7-560f-898b-a88f7cd01edf",
+        "position": 3,
+        "label": "['d' 'a']"
+       },
+       {
+        "id": "a1f4e305-9777-5831-a9b1-e4eba67bd570",
+        "position": 4,
+        "label": "Une erreur : indice répété"
+       }
+      ],
+      "correct": [
+       "1ffe1317-49cf-5863-b9de-4ea072597c31"
+      ],
+      "explanation": "L'indexation par liste renvoie les éléments dans l'ordre demandé, répétitions comprises : d, a, d."
+     },
+     {
+      "id": "b41554a6-55e0-550b-93a1-3e9a047916e3",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Pour un tableau 2D, m[1, 2] et m[1][2] désignent le même élément.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f8e2a027-3d50-567a-9af6-6a80ecdf9c9c",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "f8a9d2ec-a972-5cd9-885a-5904ff48932f",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "f8e2a027-3d50-567a-9af6-6a80ecdf9c9c"
+      ],
+      "explanation": "Les deux désignent la ligne 1, colonne 2. m[1, 2] est cependant préférable : plus lisible, il évite de créer un tableau intermédiaire."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ce6d95de-e034-5a91-a3f1-d4bafa59ad32",
+   "position": 3,
+   "title": "Calculs vectorisés et broadcasting",
+   "description": "Calculer sans boucle, comprendre les règles du broadcasting et utiliser les fonctions courantes.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "197d9087-4cb1-55c9-bdfb-7d31cd960bd9",
+     "slug": "operations-vectorisees",
+     "title": "Opérations vectorisées et fonctions universelles",
+     "summary": "Arithmétique élément par élément, ufuncs, arrondis, nan et inf.",
+     "content_md": "## Calculer élément par élément\n\nVous avez vu au module 1 qu'une opération entre un tableau et un nombre s'applique à chaque élément. Il en va de même entre **deux tableaux de même forme** : NumPy associe les éléments situés à la même position.\n\n```python\nimport numpy as np\n\nprix = np.array([2.5, 4.0, 1.2, 8.0])\nquantites = np.array([3, 1, 10, 2])\nprint(prix * quantites)\nprint(prix + quantites)\nprint(quantites - 1)\n```\n\n```text\n[ 7.5  4.  12.  16. ]\n[ 5.5  5.  11.2 10. ]\n[2 0 9 1]\n```\n\nTous les opérateurs arithmétiques de Python fonctionnent ainsi :\n\n| Opérateur | Sens | Exemple avec `a = [7 8 9]` |\n|---|---|---|\n| `+`, `-`, `*`, `/` | addition, soustraction, multiplication, division | `a / 2` → `[3.5 4.  4.5]` |\n| `//` | division entière | `a // 2` → `[3 4 4]` |\n| `%` | reste (modulo) | `a % 2` → `[1 0 1]` |\n| `**` | puissance | `a ** 2` → `[49 64 81]` |\n\n```python\nimport numpy as np\n\na = np.array([7, 8, 9])\nprint(a / 2)\nprint(a // 2)\nprint(a % 2)\nprint(a ** 2)\n```\n\n```text\n[3.5 4.  4.5]\n[3 4 4]\n[1 0 1]\n[49 64 81]\n```\n\nLes comparaisons (`==`, `!=`, `<`, `>=`…) sont elles aussi élément par élément et renvoient des masques, comme vu au module 2.\n\n## Les fonctions universelles (ufuncs)\n\nNumPy fournit des **fonctions universelles**, ou *ufuncs* : des fonctions mathématiques qui s'appliquent à chaque élément d'un tableau, en code compilé. Elles remplacent avantageusement le module `math`, qui ne travaille que sur un nombre à la fois.\n\n```python\nimport numpy as np\n\nx = np.array([1.0, 4.0, 9.0, 16.0])\nprint(np.sqrt(x))\nprint(np.log10(np.array([1, 10, 100, 1000])))\nprint(np.abs(np.array([-3, 2, -7])))\nprint(np.exp(np.array([0, 1])))\n```\n\n```text\n[1. 2. 3. 4.]\n[0. 1. 2. 3.]\n[3 2 7]\n[1.         2.71828183]\n```\n\nQuelques ufuncs courantes :\n\n| Fonction | Rôle |\n|---|---|\n| `np.sqrt`, `np.abs` | racine carrée, valeur absolue |\n| `np.exp`, `np.log`, `np.log10` | exponentielle, logarithme népérien, logarithme décimal |\n| `np.sin`, `np.cos` | trigonométrie (angles en radians) |\n| `np.floor`, `np.ceil` | arrondi à l'entier inférieur, supérieur |\n| `np.round(x, n)` | arrondi à `n` décimales |\n| `np.maximum(a, b)`, `np.minimum(a, b)` | maximum, minimum élément par élément |\n\n> Ne confondez pas `np.maximum(a, b)`, qui compare deux tableaux case par case, et `np.max(a)`, qui renvoie la plus grande valeur d'un seul tableau.\n\n```python\nimport numpy as np\n\na = np.array([3, 9, 4])\nb = np.array([5, 2, 4])\nprint(np.maximum(a, b))\nprint(np.max(a))\n```\n\n```text\n[5 9 4]\n9\n```\n\n## Arrondir\n\n`np.round(x, n)` arrondit à `n` décimales, ce qui est très utile pour l'affichage. Attention à une particularité : quand un nombre est exactement à mi-chemin, NumPy arrondit vers le chiffre **pair** le plus proche (arrondi « du banquier »), comme la fonction `round()` de Python.\n\n```python\nimport numpy as np\n\nprint(np.round(np.array([3.14159, 2.71828]), 2))\nprint(np.round(np.array([0.5, 1.5, 2.5, 3.5])))\nprint(np.floor(np.array([2.7, -2.7])))\nprint(np.ceil(np.array([2.1, -2.1])))\n```\n\n```text\n[3.14 2.72]\n[0. 2. 2. 4.]\n[ 2. -3.]\n[ 3. -2.]\n```\n\n`0.5` devient `0.` et `2.5` devient `2.` : ce n'est pas une erreur, c'est la règle de l'arrondi au pair, qui évite de biaiser les sommes vers le haut.\n\n## Les nombres décimaux ne sont pas exacts\n\nLes décimaux (`float64`) sont stockés en binaire, ce qui produit de minuscules écarts d'arrondi. Ne comparez donc jamais deux décimaux avec `==` ; utilisez `np.isclose()` (élément par élément) ou `np.allclose()` (tout le tableau) :\n\n```python\nimport numpy as np\n\nx = np.array([0.1 + 0.2, 1.0])\nprint(x == np.array([0.3, 1.0]))\nprint(np.isclose(x, np.array([0.3, 1.0])))\nprint(np.allclose(x, np.array([0.3, 1.0])))\n```\n\n```text\n[False  True]\n[ True  True]\nTrue\n```\n\n## Division par zéro : inf et nan\n\nAvec un nombre Python, diviser par zéro lève une exception `ZeroDivisionError`. Avec NumPy, le calcul continue et produit des **valeurs spéciales** :\n\n- `inf` (*infinity*) : l'infini, par exemple `1 / 0` ;\n- `nan` (*Not a Number*) : un résultat indéfini, par exemple `0 / 0`.\n\nNumPy affiche en plus un avertissement (`RuntimeWarning`) sur la sortie d'erreur, mais ne s'arrête pas :\n\n```python\nimport numpy as np\n\na = np.array([1.0, 0.0, -2.0])\nb = np.array([0.0, 0.0, 4.0])\nwith np.errstate(divide=\"ignore\", invalid=\"ignore\"):\n    print(a / b)\n```\n\n```text\n[ inf  nan -0.5]\n```\n\nIci, `np.errstate` sert seulement à masquer les avertissements, pour un affichage propre. Dans vos programmes, laissez-les visibles : ils signalent souvent une donnée inattendue.\n\n`nan` a une propriété déroutante : il n'est égal à rien, pas même à lui-même. Pour le détecter, utilisez `np.isnan()` :\n\n```python\nimport numpy as np\n\nx = np.array([1.0, np.nan, 3.0])\nprint(x == np.nan)\nprint(np.isnan(x))\nprint(np.isinf(np.array([np.inf, 2.0])))\n```\n\n```text\n[False False False]\n[False  True False]\n[ True False]\n```\n\n> `np.nan` est aussi la façon usuelle de représenter une **valeur manquante** dans un tableau de décimaux. Nous verrons au module 4 comment calculer une moyenne en l'ignorant.\n\n## Formes incompatibles\n\nCombiner deux tableaux de longueurs différentes provoque une erreur :\n\n```python\nimport numpy as np\n\nprint(np.array([1, 2, 3]) + np.array([10, 20]))\n```\n\n```text\nTraceback (most recent call last):\n  ...\nValueError: operands could not be broadcast together with shapes (3,) (2,)\n```\n\nLe message parle de *broadcast* : c'est le mécanisme qui permet, dans certains cas, de combiner des tableaux de formes différentes. C'est l'objet de la leçon suivante.\n\n## À retenir\n\n- Entre deux tableaux de même forme, `+ - * / // % **` agissent élément par élément.\n- Les ufuncs (`np.sqrt`, `np.exp`, `np.log`, `np.abs`, `np.round`…) appliquent une fonction à tout un tableau.\n- `np.round` arrondit au pair en cas d'égalité ; `np.floor` et `np.ceil` arrondissent vers le bas et vers le haut.\n- Comparez des décimaux avec `np.isclose` ou `np.allclose`, jamais avec `==`.\n- La division par zéro donne `inf` ou `nan` avec un avertissement ; `np.isnan` détecte les `nan`.\n\n## Exercices\n\n### Exercice 1 — Distance parcourue\n\nUne voiture roule à des vitesses `[50, 90, 130, 30]` km/h pendant des durées `[0.5, 1.0, 1.5, 0.25]` heures. Calculez la distance de chaque étape et la distance totale.\n\n```solution-python\nimport numpy as np\n\nvitesses = np.array([50, 90, 130, 30])\ndurees = np.array([0.5, 1.0, 1.5, 0.25])\ndistances = vitesses * durees\nprint(distances)\nprint(distances.sum())\n```\n\n```text\n[ 25.   90.  195.    7.5]\n317.5\n```\n\n### Exercice 2 — Conversion de températures\n\nConvertissez les températures `[-10, 0, 21.5, 37]` °C en degrés Fahrenheit (F = C × 9 / 5 + 32), arrondies à une décimale.\n\n```solution-python\nimport numpy as np\n\ncelsius = np.array([-10, 0, 21.5, 37])\nfahrenheit = np.round(celsius * 9 / 5 + 32, 1)\nprint(fahrenheit)\n```\n\n```text\n[14.  32.  70.7 98.6]\n```\n\n### Exercice 3 — Évolution en pourcentage\n\nLes ventes de deux années sont `avant = [200, 0, 150]` et `apres = [250, 40, 120]`. Calculez l'évolution en pourcentage `(apres - avant) / avant * 100`. Que se passe-t-il pour le deuxième produit ?\n\n```solution-python\nimport numpy as np\n\navant = np.array([200, 0, 150])\napres = np.array([250, 40, 120])\nwith np.errstate(divide=\"ignore\"):\n    evolution = (apres - avant) / avant * 100\nprint(evolution)\nprint(np.isinf(evolution))\n```\n\n```text\n[ 25.  inf -20.]\n[False  True False]\n```\n\nLe deuxième produit n'était pas vendu avant : la division par zéro donne `inf`. Dans un vrai rapport, il faudrait traiter ce cas à part (par exemple avec `np.where`) plutôt que d'afficher une évolution infinie.",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "bdb8d8e5-75db-5d28-b2fb-6c36a38e1dac",
+     "slug": "broadcasting",
+     "title": "Le broadcasting",
+     "summary": "Combiner des tableaux de formes différentes : règles et exemples.",
+     "content_md": "## Le principe\n\nLe **broadcasting** (« diffusion ») est la règle qui permet à NumPy de combiner des tableaux de **formes différentes**. Vous l'utilisez déjà sans le savoir : dans `a * 2`, le nombre 2 est « étiré » pour avoir la même forme que `a`, puis la multiplication se fait élément par élément.\n\nNumPy ne recopie pas réellement les données en mémoire : il fait **comme si** le petit tableau était répété. C'est donc à la fois pratique et efficace.\n\n## Une ligne combinée à une matrice\n\nPrenons les notes de 3 élèves sur 4 évaluations, et un bonus différent par évaluation :\n\n```python\nimport numpy as np\n\nnotes = np.array([[12, 15,  9, 14],\n                  [18, 14, 11, 16],\n                  [ 8, 10, 13, 12]])\nbonus = np.array([1, 0, 2, 0])\nprint(notes.shape, bonus.shape)\nprint(notes + bonus)\n```\n\n```text\n(3, 4) (4,)\n[[13 15 11 14]\n [19 14 13 16]\n [ 9 10 15 12]]\n```\n\nLe tableau `bonus`, de forme `(4,)`, a été ajouté à **chaque ligne** de la matrice `(3, 4)` : la colonne 1 a reçu +1, la colonne 3 a reçu +2.\n\n## Une colonne combinée à une matrice\n\nEt pour un bonus différent **par élève** ? Il faut un tableau qui ait la forme d'une colonne, `(3, 1)` : 3 lignes, 1 colonne.\n\n```python\nimport numpy as np\n\nnotes = np.array([[12, 15,  9, 14],\n                  [18, 14, 11, 16],\n                  [ 8, 10, 13, 12]])\nbonus_eleve = np.array([[1], [0], [3]])\nprint(bonus_eleve.shape)\nprint(notes + bonus_eleve)\n```\n\n```text\n(3, 1)\n[[13 16 10 15]\n [18 14 11 16]\n [11 13 16 15]]\n```\n\nCette fois, chaque élève a reçu son bonus sur toutes ses évaluations.\n\n## Les règles du broadcasting\n\nNumPy compare les formes des deux tableaux **en partant de la droite** (la dernière dimension), dimension par dimension. Deux dimensions sont compatibles si :\n\n1. elles sont **égales**, ou\n2. l'une des deux vaut **1** (elle est alors étirée).\n\nSi un tableau a moins de dimensions, NumPy ajoute des dimensions de taille 1 **à gauche** de sa forme.\n\n| Forme A | Forme B | Résultat |\n|---|---|---|\n| `(3, 4)` | `(4,)` → `(1, 4)` | `(3, 4)` ✔ |\n| `(3, 4)` | `(3, 1)` | `(3, 4)` ✔ |\n| `(3, 1)` | `(1, 4)` | `(3, 4)` ✔ (les deux sont étirés) |\n| `(3, 4)` | `(3,)` → `(1, 3)` | erreur : 4 et 3 diffèrent ✘ |\n\nLe dernier cas est un piège classique : un tableau de 3 valeurs (une par élève) ne s'ajoute **pas** directement à une matrice `(3, 4)`, car NumPy l'aligne sur les colonnes.\n\n```python\nimport numpy as np\n\nnotes = np.zeros((3, 4))\nbonus_eleve = np.array([1, 0, 3])\nprint(notes + bonus_eleve)\n```\n\n```text\nTraceback (most recent call last):\n  ...\nValueError: operands could not be broadcast together with shapes (3,4) (3,)\n```\n\n## Transformer une ligne en colonne\n\nPour corriger ce cas, on ajoute une dimension avec `reshape(-1, 1)` ou avec `np.newaxis` (souvent écrit `[:, None]`) :\n\n```python\nimport numpy as np\n\nbonus_eleve = np.array([1, 0, 3])\nprint(bonus_eleve.reshape(-1, 1).shape)\nprint(bonus_eleve[:, np.newaxis].shape)\n\nnotes = np.zeros((3, 4), dtype=int)\nprint(notes + bonus_eleve[:, np.newaxis])\n```\n\n```text\n(3, 1)\n(3, 1)\n[[1 1 1 1]\n [0 0 0 0]\n [3 3 3 3]]\n```\n\n## Exemple : une table de multiplication\n\nEn combinant une colonne `(10, 1)` et une ligne `(1, 10)`, on obtient tous les produits possibles, sans aucune boucle :\n\n```python\nimport numpy as np\n\nn = np.arange(1, 11)\ntable = n[:, np.newaxis] * n\nprint(table.shape)\nprint(table[:4, :6])\n```\n\n```text\n(10, 10)\n[[ 1  2  3  4  5  6]\n [ 2  4  6  8 10 12]\n [ 3  6  9 12 15 18]\n [ 4  8 12 16 20 24]]\n```\n\nLes deux tableaux ont été étirés : la colonne horizontalement, la ligne verticalement.\n\n## Exemple : centrer des données\n\nEn analyse de données, on **centre** souvent chaque colonne en lui retirant sa moyenne. `notes.mean(axis=0)` (que nous détaillerons au module 4) renvoie la moyenne de chaque colonne, sous forme `(4,)` ; le broadcasting fait le reste :\n\n```python\nimport numpy as np\n\nnotes = np.array([[12, 15,  9, 14],\n                  [18, 14, 11, 16],\n                  [ 8, 10, 13, 12]])\nmoyennes_eval = notes.mean(axis=0)\nprint(moyennes_eval)\nprint(notes - moyennes_eval)\n```\n\n```text\n[12.66666667 13.         11.         14.        ]\n[[-0.66666667  2.         -2.          0.        ]\n [ 5.33333333  1.          0.          2.        ]\n [-4.66666667 -3.          2.         -2.        ]]\n```\n\nUne valeur positive signifie « au-dessus de la moyenne de l'évaluation ».\n\n## Exemple : convertir des prix dans plusieurs devises\n\nDes prix en euros (une colonne) multipliés par des taux de change (une ligne) donnent un tableau de tous les prix convertis. Les taux ci-dessous sont fictifs.\n\n```python\nimport numpy as np\n\nprix_eur = np.array([10.0, 25.0, 99.9])\ntaux = np.array([1.0, 1.1, 0.85])   # EUR, devise A, devise B (taux fictifs)\nprint(np.round(prix_eur[:, None] * taux, 2))\n```\n\n```text\n[[ 10.    11.     8.5 ]\n [ 25.    27.5   21.25]\n [ 99.9  109.89  84.92]]\n```\n\n> Avant d'écrire une opération entre deux tableaux, affichez leurs `shape` et appliquez la règle « en partant de la droite, égales ou 1 ». C'est le meilleur réflexe pour éviter les erreurs de broadcasting.\n\n## À retenir\n\n- Le broadcasting combine des tableaux de formes différentes en étirant (virtuellement) les dimensions de taille 1.\n- Les formes sont comparées de droite à gauche : chaque paire doit être égale ou contenir un 1.\n- Un tableau `(n,)` s'aligne sur les **colonnes** d'une matrice ; pour agir par ligne, transformez-le en colonne `(n, 1)`.\n- `reshape(-1, 1)`, `[:, np.newaxis]` ou `[:, None]` ajoutent une dimension.\n- Combiner une colonne `(n, 1)` et une ligne `(1, m)` produit un tableau `(n, m)` de toutes les combinaisons.\n\n## Exercices\n\n### Exercice 1 — Compatible ou non ?\n\nPour chaque paire de formes, indiquez la forme du résultat ou s'il y a une erreur : `(5, 3)` et `(3,)` ; `(5, 3)` et `(5,)` ; `(5, 1)` et `(1, 3)` ; `(2, 5, 3)` et `(5, 1)`. Vérifiez ensuite avec des tableaux de zéros.\n\n```solution-python\nimport numpy as np\n\npaires = [((5, 3), (3,)), ((5, 3), (5,)), ((5, 1), (1, 3)), ((2, 5, 3), (5, 1))]\nfor forme_a, forme_b in paires:\n    try:\n        resultat = np.zeros(forme_a) + np.zeros(forme_b)\n        print(forme_a, forme_b, \"->\", resultat.shape)\n    except ValueError:\n        print(forme_a, forme_b, \"-> erreur\")\n```\n\n```text\n(5, 3) (3,) -> (5, 3)\n(5, 3) (5,) -> erreur\n(5, 1) (1, 3) -> (5, 3)\n(2, 5, 3) (5, 1) -> (2, 5, 3)\n```\n\n`(5,)` est aligné sur la dernière dimension (3) : 5 et 3 diffèrent, d'où l'erreur. Pour `(2, 5, 3)` et `(5, 1)`, on complète en `(1, 5, 1)` : toutes les paires sont compatibles.\n\n### Exercice 2 — Remise par client\n\nTrois clients ont acheté chacun les mêmes 4 articles aux prix `[10, 20, 5, 40]`. Leurs remises respectives sont de 0 %, 10 % et 25 %. Calculez le tableau `(3, 4)` des prix payés.\n\n```solution-python\nimport numpy as np\n\nprix = np.array([10, 20, 5, 40])\nremises = np.array([0.0, 0.10, 0.25])\nprix_payes = prix * (1 - remises[:, np.newaxis])\nprint(prix_payes)\n```\n\n```text\n[[10.   20.    5.   40.  ]\n [ 9.   18.    4.5  36.  ]\n [ 7.5  15.    3.75 30.  ]]\n```\n\n`1 - remises[:, np.newaxis]` a la forme `(3, 1)` ; multiplié par `prix` de forme `(4,)`, il donne `(3, 4)`.\n\n### Exercice 3 — Distances à des points\n\nCalculez la distance entre la ville située en `(0, 0)` et trois villages situés en `(3, 4)`, `(6, 8)` et `(-5, 12)` (coordonnées en km). Rangez les villages dans un tableau `(3, 2)`.\n\n```solution-python\nimport numpy as np\n\nvillages = np.array([[3, 4], [6, 8], [-5, 12]])\nville = np.array([0, 0])\necarts = villages - ville\ndistances = np.sqrt((ecarts ** 2).sum(axis=1))\nprint(distances)\n```\n\n```text\n[ 5. 10. 13.]\n```\n\n`villages - ville` utilise le broadcasting (`(3, 2)` moins `(2,)`) ; `sum(axis=1)` additionne les deux coordonnées de chaque ligne.",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "e1b4acf5-b6ab-534f-aa72-4ddc799294df",
+     "slug": "trier-assembler-tableaux",
+     "title": "Trier, dédoublonner et assembler",
+     "summary": "sort, argsort, unique, concatenate, vstack, hstack et clip.",
+     "content_md": "## Trier un tableau\n\n`np.sort()` renvoie une **copie triée** par ordre croissant ; la méthode `a.sort()` trie le tableau **en place** et ne renvoie rien :\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 7, 15, 9, 18, 10])\nprint(np.sort(notes))\nprint(notes)\nnotes.sort()\nprint(notes)\n```\n\n```text\n[ 7  9 10 12 15 18]\n[12  7 15  9 18 10]\n[ 7  9 10 12 15 18]\n```\n\nIl n'y a pas d'option « décroissant » : on inverse le résultat avec `[::-1]`.\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 7, 15, 9, 18, 10])\nprint(np.sort(notes)[::-1])\n```\n\n```text\n[18 15 12 10  9  7]\n```\n\n## Trier un tableau grâce à un autre : argsort()\n\n`np.argsort()` ne renvoie pas les valeurs triées, mais les **indices** qui permettraient de les trier. C'est très utile pour classer des éléments associés : des noms selon leurs notes, des produits selon leur prix…\n\n```python\nimport numpy as np\n\nprenoms = np.array([\"Lina\", \"Hugo\", \"Inès\", \"Noah\", \"Jade\"])\nmoyennes = np.array([13.5, 8.25, 16.0, 9.75, 11.0])\nordre = np.argsort(moyennes)\nprint(ordre)\nprint(prenoms[ordre])\nprint(prenoms[ordre[::-1]])\n```\n\n```text\n[1 3 4 0 2]\n['Hugo' 'Noah' 'Jade' 'Lina' 'Inès']\n['Inès' 'Lina' 'Jade' 'Noah' 'Hugo']\n```\n\nL'indice 1 (Hugo, 8.25) vient en premier, puis l'indice 3 (Noah)… En inversant l'ordre, on obtient le classement du meilleur au moins bon.\n\n> `argmin()` et `argmax()` donnent directement l'indice du plus petit et du plus grand élément : `prenoms[moyennes.argmax()]` renvoie le premier de la classe.\n\n## Valeurs uniques et comptage : np.unique()\n\n`np.unique()` renvoie les valeurs distinctes, **triées**. Avec `return_counts=True`, il renvoie aussi le nombre d'occurrences de chacune :\n\n```python\nimport numpy as np\n\nreponses = np.array([\"oui\", \"non\", \"oui\", \"sans avis\", \"oui\", \"non\"])\nvaleurs, effectifs = np.unique(reponses, return_counts=True)\nprint(valeurs)\nprint(effectifs)\nfor v, n in zip(valeurs, effectifs):\n    print(f\"{v} : {n}\")\n```\n\n```text\n['non' 'oui' 'sans avis']\n[2 3 1]\nnon : 2\noui : 3\nsans avis : 1\n```\n\nPour tester l'appartenance de chaque élément à un ensemble de valeurs, utilisez `np.isin()` :\n\n```python\nimport numpy as np\n\njours = np.array([\"lun\", \"sam\", \"mer\", \"dim\"])\nprint(np.isin(jours, [\"sam\", \"dim\"]))\n```\n\n```text\n[False  True False  True]\n```\n\n## Limiter les valeurs : np.clip()\n\n`np.clip(a, mini, maxi)` ramène toutes les valeurs dans l'intervalle `[mini, maxi]` : celles qui dépassent sont remplacées par la borne la plus proche. Idéal pour plafonner des notes bonifiées :\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 7, 15, 9, 18, 10]) + 3\nprint(notes)\nprint(np.clip(notes, 0, 20))\n```\n\n```text\n[15 10 18 12 21 13]\n[15 10 18 12 20 13]\n```\n\n## Assembler des tableaux\n\nPour réunir plusieurs tableaux en un seul :\n\n- `np.concatenate([a, b])` met bout à bout des tableaux selon un axe existant ;\n- `np.vstack([a, b])` empile verticalement (ajoute des **lignes**) ;\n- `np.hstack([a, b])` juxtapose horizontalement ;\n- `np.column_stack([a, b])` range des tableaux 1D comme des **colonnes**.\n\n```python\nimport numpy as np\n\nlundi = np.array([14, 15, 16])\nmardi = np.array([13, 17, 18])\nprint(np.concatenate([lundi, mardi]))\nprint(np.vstack([lundi, mardi]))\nprint(np.column_stack([lundi, mardi]))\n```\n\n```text\n[14 15 16 13 17 18]\n[[14 15 16]\n [13 17 18]]\n[[14 13]\n [15 17]\n [16 18]]\n```\n\nAvec des matrices, `axis=0` ajoute des lignes et `axis=1` ajoute des colonnes. Les autres dimensions doivent correspondre :\n\n```python\nimport numpy as np\n\ngroupe_a = np.array([[12, 15], [9, 14]])\ngroupe_b = np.array([[18, 11]])\nnouvelle_eval = np.array([[10], [16]])\nprint(np.concatenate([groupe_a, groupe_b], axis=0))\nprint(np.hstack([groupe_a, nouvelle_eval]))\n```\n\n```text\n[[12 15]\n [ 9 14]\n [18 11]]\n[[12 15 10]\n [ 9 14 16]]\n```\n\n| Fonction | Effet sur des matrices |\n|---|---|\n| `np.concatenate([...], axis=0)` ou `np.vstack` | ajoute des lignes (même nombre de colonnes) |\n| `np.concatenate([...], axis=1)` ou `np.hstack` | ajoute des colonnes (même nombre de lignes) |\n\n> Évitez d'assembler un tableau élément par élément dans une boucle (`np.append` ou `np.concatenate` à chaque tour) : chaque appel recopie tout le tableau. Accumulez plutôt dans une liste Python, puis convertissez une seule fois avec `np.array()`, ou préallouez avec `np.zeros()`.\n\n## À retenir\n\n- `np.sort(a)` renvoie une copie triée ; `a.sort()` trie en place ; `[::-1]` donne l'ordre décroissant.\n- `np.argsort(a)` donne les indices de tri : `b[np.argsort(a)]` range `b` selon `a`.\n- `np.unique(a, return_counts=True)` donne les valeurs distinctes et leurs effectifs ; `np.isin` teste l'appartenance.\n- `np.clip(a, mini, maxi)` borne les valeurs.\n- `concatenate`, `vstack`, `hstack` et `column_stack` assemblent des tableaux aux dimensions compatibles.\n\n## Exercices\n\n### Exercice 1 — Le podium\n\nAvec `prenoms = np.array([\"Lina\", \"Hugo\", \"Inès\", \"Noah\", \"Jade\"])` et `moyennes = np.array([13.5, 8.25, 16.0, 9.75, 11.0])`, affichez les trois meilleurs élèves, du premier au troisième, avec leur moyenne.\n\n```solution-python\nimport numpy as np\n\nprenoms = np.array([\"Lina\", \"Hugo\", \"Inès\", \"Noah\", \"Jade\"])\nmoyennes = np.array([13.5, 8.25, 16.0, 9.75, 11.0])\npodium = np.argsort(moyennes)[::-1][:3]\nfor rang, i in enumerate(podium, start=1):\n    print(rang, prenoms[i], moyennes[i])\n```\n\n```text\n1 Inès 16.0\n2 Lina 13.5\n3 Jade 11.0\n```\n\n### Exercice 2 — Lancers de dé\n\nDes lancers de dé ont donné `[3, 6, 1, 6, 2, 3, 6, 5, 1, 3]`. Affichez chaque face obtenue avec son nombre d'apparitions, puis la face la plus fréquente.\n\n```solution-python\nimport numpy as np\n\nlancers = np.array([3, 6, 1, 6, 2, 3, 6, 5, 1, 3])\nfaces, effectifs = np.unique(lancers, return_counts=True)\nprint(faces)\nprint(effectifs)\nprint(\"La plus fréquente :\", faces[effectifs.argmax()])\n```\n\n```text\n[1 2 3 5 6]\n[2 1 3 1 3]\nLa plus fréquente : 3\n```\n\nLe 3 et le 6 sortent tous deux 3 fois ; `argmax()` renvoie le **premier** maximum rencontré, ici celui du 3.\n\n### Exercice 3 — Fusionner deux relevés\n\nDeux capteurs ont relevé les températures `[19.5, 20.1, 35.0]` et `[-40.0, 18.7]`. Réunissez les relevés, ramenez les valeurs dans l'intervalle plausible `[-10, 30]`, puis triez-les.\n\n```solution-python\nimport numpy as np\n\ncapteur_1 = np.array([19.5, 20.1, 35.0])\ncapteur_2 = np.array([-40.0, 18.7])\nreleves = np.concatenate([capteur_1, capteur_2])\nprint(np.sort(np.clip(releves, -10, 30)))\n```\n\n```text\n[-10.   18.7  19.5  20.1  30. ]\n```\n\nDans un vrai projet, on se demanderait aussi si ces valeurs extrêmes ne sont pas plutôt des erreurs de mesure à écarter : `clip` corrige la valeur, il ne dit pas si elle était fiable.",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "d411d2a9-6bd5-5783-889f-82d1c035cf76",
+    "title": "Quiz — Calculs vectorisés et broadcasting",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "0dde0d84-6a63-5308-888b-0a90505278f4",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Qu'affiche ce programme ?",
+      "code": "import numpy as np\na = np.array([1, 2, 3])\nb = np.array([10, 20, 30])\nprint(a * b)",
+      "points": 2,
+      "options": [
+       {
+        "id": "0a467615-cf9e-5916-a2bc-2815e01d20f8",
+        "position": 1,
+        "label": "[10 40 90]"
+       },
+       {
+        "id": "7b080cc9-33f6-5021-8627-8061ca2754c0",
+        "position": 2,
+        "label": "140"
+       },
+       {
+        "id": "5d4bc2cc-0327-53da-98e3-3550fceffde2",
+        "position": 3,
+        "label": "[11 22 33]"
+       },
+       {
+        "id": "05a28c95-50ba-53a6-a8fd-107415c4fb1f",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "0a467615-cf9e-5916-a2bc-2815e01d20f8"
+      ],
+      "explanation": "Entre deux tableaux de même forme, * multiplie élément par élément : 1×10, 2×20, 3×30. La somme 140 correspondrait au produit scalaire (a @ b)."
+     },
+     {
+      "id": "ad93dd17-fba7-5dd8-83ba-8910d6dd7c7d",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle est la forme du résultat de np.zeros((4, 3)) + np.zeros(3) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "933f9251-757f-56bb-8b22-4c67ab4dbdff",
+        "position": 1,
+        "label": "(4, 3)"
+       },
+       {
+        "id": "0736e017-5824-5a2f-a731-54114ee6b8ad",
+        "position": 2,
+        "label": "(3, 4)"
+       },
+       {
+        "id": "d6fdbce1-7878-5bd7-8078-63ded7a873fd",
+        "position": 3,
+        "label": "(4,)"
+       },
+       {
+        "id": "16a082cc-f4f0-5799-9e30-24f1bf40ba0a",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "933f9251-757f-56bb-8b22-4c67ab4dbdff"
+      ],
+      "explanation": "En partant de la droite, 3 et 3 sont égaux ; le tableau (3,) est complété en (1, 3) puis étiré sur les 4 lignes : le résultat a la forme (4, 3)."
+     },
+     {
+      "id": "4787c9bb-142f-5961-8bd8-a206263a3420",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que donne np.zeros((4, 3)) + np.zeros(4) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2a35fe83-25cc-5d58-a57e-5a1564ddc2a2",
+        "position": 1,
+        "label": "Un tableau (4, 3)"
+       },
+       {
+        "id": "385ddc5b-6e9a-5ace-8178-53af2ed0e15a",
+        "position": 2,
+        "label": "Un tableau (4, 4)"
+       },
+       {
+        "id": "4ef90b1e-239c-5dc7-b746-a4f00fc94464",
+        "position": 3,
+        "label": "Une erreur de broadcasting"
+       },
+       {
+        "id": "a151d88b-dfe5-51c5-b23a-3cc30361977c",
+        "position": 4,
+        "label": "Un tableau (3, 4)"
+       }
+      ],
+      "correct": [
+       "4ef90b1e-239c-5dc7-b746-a4f00fc94464"
+      ],
+      "explanation": "Un tableau (4,) s'aligne sur la dernière dimension, qui vaut 3 : 4 et 3 sont différents et aucun ne vaut 1, donc NumPy lève une erreur. Il faudrait le transformer en colonne (4, 1)."
+     },
+     {
+      "id": "2bfd1ccb-df27-5e8b-a493-63c8a389beee",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Quelles écritures transforment v (forme (5,)) en colonne de forme (5, 1) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f4bacbcb-e0f9-5848-9e89-02ea387ea82c",
+        "position": 1,
+        "label": "v.reshape(-1, 1)"
+       },
+       {
+        "id": "e2b3ca80-fee3-52cd-9c0f-d6866bdf95f4",
+        "position": 2,
+        "label": "v[:, np.newaxis]"
+       },
+       {
+        "id": "22ba00a9-524d-51b4-a589-05f9ea41c8f6",
+        "position": 3,
+        "label": "v.T"
+       },
+       {
+        "id": "d5bf3240-91a4-5f68-82ba-c1be126571c0",
+        "position": 4,
+        "label": "v[:, None]"
+       }
+      ],
+      "correct": [
+       "f4bacbcb-e0f9-5848-9e89-02ea387ea82c",
+       "e2b3ca80-fee3-52cd-9c0f-d6866bdf95f4",
+       "d5bf3240-91a4-5f68-82ba-c1be126571c0"
+      ],
+      "explanation": "reshape(-1, 1), [:, np.newaxis] et [:, None] ajoutent une dimension de taille 1. La transposée d'un tableau 1D ne change rien : v.T a toujours la forme (5,)."
+     },
+     {
+      "id": "d9317de6-f859-517f-9a59-6154efa07178",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que vaut np.round(np.array([0.5, 1.5, 2.5])) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5c69009b-5b01-584d-a7ea-e8c5be7301e5",
+        "position": 1,
+        "label": "[1. 2. 3.]"
+       },
+       {
+        "id": "3f55626d-c02f-5d9c-8dfd-23849112728a",
+        "position": 2,
+        "label": "[0. 2. 2.]"
+       },
+       {
+        "id": "391d9391-016b-5266-bcd0-be4940cbcb20",
+        "position": 3,
+        "label": "[0. 1. 2.]"
+       },
+       {
+        "id": "b973623c-33ec-5983-9e60-87d4d14975d6",
+        "position": 4,
+        "label": "[1. 1. 3.]"
+       }
+      ],
+      "correct": [
+       "3f55626d-c02f-5d9c-8dfd-23849112728a"
+      ],
+      "explanation": "NumPy arrondit les valeurs situées exactement à mi-chemin vers l'entier pair le plus proche : 0.5 donne 0, 1.5 donne 2 et 2.5 donne 2."
+     },
+     {
+      "id": "f31c5b71-13c4-5d88-975c-99ed04b26bd9",
+      "position": 6,
+      "kind": "true_false",
+      "prompt": "Avec NumPy, np.array([1.0]) / 0 lève une exception ZeroDivisionError qui arrête le programme.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9ad40b33-4103-56ed-924f-5334fed1843b",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "30c56634-c22c-5221-9f3e-b9e28d6666e0",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "30c56634-c22c-5221-9f3e-b9e28d6666e0"
+      ],
+      "explanation": "NumPy ne lève pas d'exception : il produit inf (ou nan pour 0/0) et affiche seulement un avertissement RuntimeWarning."
+     },
+     {
+      "id": "5568bc45-0450-5f72-a40a-f74113dacca9",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quelle expression teste correctement si les valeurs de x sont manquantes (nan) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0b617f98-3d35-5d14-8e59-be3563ac0c08",
+        "position": 1,
+        "label": "x == np.nan"
+       },
+       {
+        "id": "755e51ec-e54a-55d8-9d58-1916c5554c5a",
+        "position": 2,
+        "label": "x is np.nan"
+       },
+       {
+        "id": "d1b1a3cf-c0b5-50ca-a26c-8469be6b3724",
+        "position": 3,
+        "label": "np.isnan(x)"
+       },
+       {
+        "id": "2b2564cd-2eab-5de4-b001-d68da81f51df",
+        "position": 4,
+        "label": "x == None"
+       }
+      ],
+      "correct": [
+       "d1b1a3cf-c0b5-50ca-a26c-8469be6b3724"
+      ],
+      "explanation": "nan n'est égal à rien, pas même à lui-même : x == np.nan renvoie toujours False. np.isnan teste chaque élément correctement."
+     },
+     {
+      "id": "cb531ba3-1190-5afd-a33b-29595b08360f",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Avec m = np.array([4, 1, 3]), que vaut np.argsort(m) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9d6834df-25be-5b47-ae38-1e1c933c4fec",
+        "position": 1,
+        "label": "[1 3 4]"
+       },
+       {
+        "id": "889c0101-fe03-56cc-a6c7-4b4ae4abc359",
+        "position": 2,
+        "label": "[2 0 1]"
+       },
+       {
+        "id": "1304d5bf-a11e-5288-894a-08bb79d1950c",
+        "position": 3,
+        "label": "[1 2 0]"
+       },
+       {
+        "id": "1ad0f235-48a1-5098-b7bf-83b59f2d9607",
+        "position": 4,
+        "label": "[0 2 1]"
+       }
+      ],
+      "correct": [
+       "1304d5bf-a11e-5288-894a-08bb79d1950c"
+      ],
+      "explanation": "argsort renvoie les indices qui trient le tableau : la plus petite valeur (1) est à l'indice 1, puis 3 à l'indice 2, puis 4 à l'indice 0."
+     },
+     {
+      "id": "516b3c46-5b18-592d-a959-fcd2f624679c",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sont vraies ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "794b2441-bdcb-5e35-9573-0ec85675d0c0",
+        "position": 1,
+        "label": "np.sort(a) renvoie une copie triée"
+       },
+       {
+        "id": "462a6b52-c9a2-5b85-a7b3-407bccb1199c",
+        "position": 2,
+        "label": "a.sort() trie le tableau en place"
+       },
+       {
+        "id": "af021292-95b6-5fcb-bbf9-b3381b65741e",
+        "position": 3,
+        "label": "np.unique renvoie les valeurs distinctes triées"
+       },
+       {
+        "id": "e870d293-14fe-56e7-b63c-c629e4d618ff",
+        "position": 4,
+        "label": "np.clip(a, 0, 20) supprime les valeurs hors de [0, 20]"
+       }
+      ],
+      "correct": [
+       "794b2441-bdcb-5e35-9573-0ec85675d0c0",
+       "462a6b52-c9a2-5b85-a7b3-407bccb1199c",
+       "af021292-95b6-5fcb-bbf9-b3381b65741e"
+      ],
+      "explanation": "sort renvoie une copie, la méthode sort trie en place et unique renvoie des valeurs distinctes triées. clip ne supprime rien : il remplace les valeurs hors limites par la borne la plus proche."
+     },
+     {
+      "id": "b7d61fe5-1c3d-5859-8e9a-cbb44badf8dc",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Deux matrices a et b ont la forme (2, 3). Quelle est la forme de np.vstack([a, b]) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ccffef95-9354-592c-8906-f46556d086dd",
+        "position": 1,
+        "label": "(2, 6)"
+       },
+       {
+        "id": "38ff4cf8-6996-5157-8534-1fc26dd3449e",
+        "position": 2,
+        "label": "(4, 3)"
+       },
+       {
+        "id": "f7bfb304-16cf-5a6c-b68b-996de7ba5e4e",
+        "position": 3,
+        "label": "(2, 2, 3)"
+       },
+       {
+        "id": "741d315f-90b9-526b-ae22-0b7d3bacc522",
+        "position": 4,
+        "label": "(12,)"
+       }
+      ],
+      "correct": [
+       "38ff4cf8-6996-5157-8534-1fc26dd3449e"
+      ],
+      "explanation": "vstack empile verticalement, c'est-à-dire ajoute des lignes : 2 + 2 = 4 lignes de 3 colonnes. hstack donnerait (2, 6)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "176beee7-18ab-507f-8504-dd29ff8b41ba",
+   "position": 4,
+   "title": "Agrégations, axes et algèbre linéaire",
+   "description": "Résumer des données, raisonner par axe et effectuer les calculs matriciels de base.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "1c2e7cf3-cae1-591a-ab00-237bdd9aa28e",
+     "slug": "agregations",
+     "title": "Agrégations et statistiques",
+     "summary": "sum, mean, median, std, argmax, cumsum et valeurs manquantes.",
+     "content_md": "## Résumer un tableau en une valeur\n\nUne **agrégation** (ou réduction) résume tout un tableau par un seul nombre : sa somme, sa moyenne, son maximum… Chaque agrégation existe sous deux formes équivalentes : une méthode (`a.sum()`) et une fonction (`np.sum(a)`).\n\n```python\nimport numpy as np\n\nventes = np.array([120, 95, 143, 88, 160, 210, 175])\nprint(ventes.sum(), np.sum(ventes))\nprint(ventes.mean())\nprint(ventes.min(), ventes.max())\n```\n\n```text\n991 991\n141.57142857142858\n88 210\n```\n\n## Les agrégations courantes\n\n| Fonction | Résultat |\n|---|---|\n| `sum`, `prod` | somme, produit |\n| `mean` | moyenne |\n| `np.median` | médiane (valeur du milieu) |\n| `min`, `max` | minimum, maximum |\n| `argmin`, `argmax` | **indice** du minimum, du maximum |\n| `std`, `var` | écart type, variance |\n| `np.percentile(a, q)` | centile `q` (de 0 à 100) |\n| `any`, `all` | au moins un vrai, tous vrais |\n\n> `np.median` et `np.percentile` n'existent que sous forme de fonction : il n'y a pas de méthode `a.median()`.\n\n```python\nimport numpy as np\n\nventes = np.array([120, 95, 143, 88, 160, 210, 175])\njours = np.array([\"lun\", \"mar\", \"mer\", \"jeu\", \"ven\", \"sam\", \"dim\"])\nprint(\"Médiane :\", np.median(ventes))\nprint(\"Meilleur jour :\", jours[ventes.argmax()])\nprint(\"Pire jour :\", jours[ventes.argmin()])\nprint(\"Premier quartile :\", np.percentile(ventes, 25))\n```\n\n```text\nMédiane : 143.0\nMeilleur jour : sam\nPire jour : jeu\nPremier quartile : 107.5\n```\n\n## Moyenne ou médiane ?\n\nLa moyenne est sensible aux valeurs extrêmes ; la médiane l'est beaucoup moins. Comparez sur des salaires fictifs, dont un très élevé :\n\n```python\nimport numpy as np\n\nsalaires = np.array([2100, 2300, 2250, 2400, 2200, 15000])\nprint(\"Moyenne :\", round(salaires.mean(), 2))\nprint(\"Médiane :\", np.median(salaires))\n```\n\n```text\nMoyenne : 4375.0\nMédiane : 2275.0\n```\n\nUn seul salaire élevé tire la moyenne vers le haut, alors que la médiane reste représentative de la majorité. Regardez toujours les deux.\n\n## Mesurer la dispersion : l'écart type\n\nL'**écart type** (*standard deviation*, `std`) mesure à quel point les valeurs s'éloignent de la moyenne. Deux classes peuvent avoir la même moyenne et des profils très différents :\n\n```python\nimport numpy as np\n\nclasse_a = np.array([10, 10, 11, 9, 10])\nclasse_b = np.array([2, 18, 5, 15, 10])\nprint(classe_a.mean(), classe_a.std())\nprint(classe_b.mean(), np.round(classe_b.std(), 2))\n```\n\n```text\n10.0 0.6324555320336759\n10.0 5.97\n```\n\n> Par défaut, `std()` calcule l'écart type de la **population** (division par n). Pour l'écart type d'un **échantillon** (division par n − 1), comme le font pandas ou les tableurs avec `ECARTYPE`, écrivez `std(ddof=1)`.\n\n```python\nimport numpy as np\n\nclasse_b = np.array([2, 18, 5, 15, 10])\nprint(np.round(classe_b.std(ddof=0), 3))\nprint(np.round(classe_b.std(ddof=1), 3))\n```\n\n```text\n5.967\n6.671\n```\n\n## Sommes cumulées\n\n`cumsum()` renvoie la somme cumulée : chaque case contient le total depuis le début. Pratique pour suivre un chiffre d'affaires au fil de la semaine :\n\n```python\nimport numpy as np\n\nventes = np.array([120, 95, 143, 88, 160, 210, 175])\ncumul = ventes.cumsum()\nprint(cumul)\nprint(\"Objectif de 500 atteint le jour d'indice\", np.argmax(cumul >= 500))\n```\n\n```text\n[120 215 358 446 606 816 991]\nObjectif de 500 atteint le jour d'indice 4\n```\n\nAstuce : `np.argmax` sur un masque renvoie l'indice du premier `True`, c'est-à-dire du premier jour où la condition est remplie. Attention cependant : si aucune valeur n'est vraie, il renvoie 0 ; vérifiez avec `(cumul >= 500).any()`.\n\n## any() et all()\n\n```python\nimport numpy as np\n\ntemperatures = np.array([3, -2, 0, 5])\nprint((temperatures < 0).any())\nprint((temperatures < 10).all())\n```\n\n```text\nTrue\nTrue\n```\n\n## Les valeurs manquantes\n\nSi un tableau contient `nan`, les agrégations classiques renvoient `nan` : une valeur inconnue rend le résultat inconnu. Les versions préfixées par `nan` (`np.nanmean`, `np.nansum`, `np.nanmax`, `np.nanstd`, `np.nanmedian`…) **ignorent** les valeurs manquantes :\n\n```python\nimport numpy as np\n\nreleves = np.array([21.5, np.nan, 22.0, 21.8, np.nan, 22.4])\nprint(releves.mean())\nprint(np.nanmean(releves))\nprint(np.nanmax(releves))\nprint(\"Valeurs manquantes :\", np.isnan(releves).sum())\n```\n\n```text\nnan\n21.924999999999997\n22.4\nValeurs manquantes : 2\n```\n\n> Ignorer les valeurs manquantes est un **choix** : si elles sont nombreuses, ou si elles manquent pour une raison particulière (capteur en panne par grand froid…), la moyenne obtenue peut être trompeuse. Indiquez toujours combien de valeurs ont été écartées.\n\n## À retenir\n\n- `sum`, `mean`, `min`, `max`, `std` existent en méthode et en fonction ; `np.median` et `np.percentile` en fonction seulement.\n- `argmin` et `argmax` renvoient des **indices**, utiles pour retrouver le nom associé.\n- La médiane résiste aux valeurs extrêmes, la moyenne non ; l'écart type mesure la dispersion (`ddof=1` pour un échantillon).\n- `cumsum` donne un cumul ; `any` et `all` résument un masque.\n- Avec des `nan`, utilisez `np.nanmean`, `np.nansum`… et comptez les valeurs manquantes.\n\n## Exercices\n\n### Exercice 1 — Bilan d'un mois\n\nLes dépenses quotidiennes d'une semaine sont `[32.5, 12.0, 48.9, 5.5, 27.0, 64.2, 18.4]` €. Affichez le total, la moyenne arrondie au centime, la médiane et l'indice du jour le plus coûteux.\n\n```solution-python\nimport numpy as np\n\ndepenses = np.array([32.5, 12.0, 48.9, 5.5, 27.0, 64.2, 18.4])\nprint(round(depenses.sum(), 2))\nprint(round(depenses.mean(), 2))\nprint(np.median(depenses))\nprint(depenses.argmax())\n```\n\n```text\n208.5\n29.79\n27.0\n5\n```\n\n### Exercice 2 — Notes avec absences\n\nUn élève a été absent à deux évaluations, notées `nan` : `[14, np.nan, 11, 16, np.nan]`. Calculez sa moyenne sur les évaluations passées et le nombre d'absences.\n\n```solution-python\nimport numpy as np\n\nnotes = np.array([14, np.nan, 11, 16, np.nan])\nprint(round(np.nanmean(notes), 2))\nprint(int(np.isnan(notes).sum()))\n```\n\n```text\n13.67\n2\n```\n\n### Exercice 3 — Premier dépassement\n\nUne épargne reçoit les versements `[50, 80, 30, 120, 60, 90]` €. À partir de quel versement (numéro, en commençant à 1) le total dépasse-t-il 250 € ?\n\n```solution-python\nimport numpy as np\n\nversements = np.array([50, 80, 30, 120, 60, 90])\ncumul = versements.cumsum()\nprint(cumul)\nif (cumul > 250).any():\n    print(\"Versement n°\", np.argmax(cumul > 250) + 1)\n```\n\n```text\n[ 50 130 160 280 340 430]\nVersement n° 4\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "ab538115-08de-5742-857b-59954d6a0d37",
+     "slug": "calculer-selon-un-axe",
+     "title": "Calculer selon un axe",
+     "summary": "axis=0, axis=1, keepdims et normalisation par ligne ou par colonne.",
+     "content_md": "## Agréger selon un axe\n\nSur une matrice, une agrégation sans argument résume **tout** le tableau. Mais on veut souvent un résultat par ligne (la moyenne de chaque élève) ou par colonne (la moyenne de chaque évaluation). C'est le rôle du paramètre `axis`.\n\n```python\nimport numpy as np\n\n# 3 élèves (lignes) x 4 évaluations (colonnes)\nnotes = np.array([[12, 15,  9, 14],\n                  [18, 14, 11, 16],\n                  [ 8, 10, 13, 12]])\nprint(notes.mean())\nprint(notes.mean(axis=0))\nprint(notes.mean(axis=1))\n```\n\n```text\n12.666666666666666\n[12.66666667 13.         11.         14.        ]\n[12.5  14.75 10.75]\n```\n\n## Comprendre axis=0 et axis=1\n\nLa règle à retenir : **l'axe indiqué est celui qui disparaît**.\n\n- `axis=0` agrège **le long des lignes** (on descend dans chaque colonne) : il reste un résultat **par colonne**. La forme `(3, 4)` devient `(4,)`.\n- `axis=1` agrège **le long des colonnes** (on parcourt chaque ligne) : il reste un résultat **par ligne**. La forme `(3, 4)` devient `(3,)`.\n\n| Appel | On parcourt… | Résultat | Forme |\n|---|---|---|---|\n| `notes.mean()` | tout | 1 nombre | `()` |\n| `notes.mean(axis=0)` | chaque colonne, de haut en bas | moyenne par évaluation | `(4,)` |\n| `notes.mean(axis=1)` | chaque ligne, de gauche à droite | moyenne par élève | `(3,)` |\n\n> Moyen mnémotechnique : `axis=0` correspond au premier indice (`notes[i, :]`, les lignes) ; c'est lui qu'on fait varier puis qu'on « écrase ».\n\nTous les agrégats acceptent `axis` : `sum`, `min`, `max`, `std`, `argmax`, `np.median`, `np.percentile`, `any`, `all`, `cumsum`…\n\n```python\nimport numpy as np\n\nnotes = np.array([[12, 15,  9, 14],\n                  [18, 14, 11, 16],\n                  [ 8, 10, 13, 12]])\nprint(\"Meilleure note de chaque élève :\", notes.max(axis=1))\nprint(\"Note la plus basse par évaluation :\", notes.min(axis=0))\nprint(\"Évaluation réussie par tous ? \", (notes >= 10).all(axis=0))\nprint(\"Indice de la meilleure évaluation de chaque élève :\", notes.argmax(axis=1))\n```\n\n```text\nMeilleure note de chaque élève : [15 18 13]\nNote la plus basse par évaluation : [ 8 10  9 12]\nÉvaluation réussie par tous ?  [False  True False  True]\nIndice de la meilleure évaluation de chaque élève : [1 0 2]\n```\n\n## Exemple : ventes par magasin et par jour\n\n```python\nimport numpy as np\n\n# 3 magasins (lignes) x 5 jours (colonnes)\nventes = np.array([[120,  95, 143,  88, 160],\n                   [ 60,  72,  65,  80,  91],\n                   [200, 185, 210, 190, 230]])\nmagasins = np.array([\"Lyon\", \"Nantes\", \"Paris\"])\njours = np.array([\"lun\", \"mar\", \"mer\", \"jeu\", \"ven\"])\n\ntotal_magasin = ventes.sum(axis=1)\ntotal_jour = ventes.sum(axis=0)\nprint(total_magasin)\nprint(total_jour)\nprint(\"Magasin en tête :\", magasins[total_magasin.argmax()])\nprint(\"Meilleur jour :\", jours[total_jour.argmax()])\nprint(\"Cumul par magasin :\")\nprint(ventes.cumsum(axis=1))\n```\n\n```text\n[ 606  368 1015]\n[380 352 418 358 481]\nMagasin en tête : Paris\nMeilleur jour : ven\nCumul par magasin :\n[[ 120  215  358  446  606]\n [  60  132  197  277  368]\n [ 200  385  595  785 1015]]\n```\n\n## Garder la dimension : keepdims\n\nUn piège fréquent survient quand on combine un agrégat par ligne avec la matrice d'origine. La moyenne par ligne a la forme `(3,)`, qui s'aligne sur les **colonnes** (leçon sur le broadcasting) : avec 3 lignes et 4 colonnes, l'opération échoue.\n\n```python\nimport numpy as np\n\nnotes = np.array([[12, 15,  9, 14],\n                  [18, 14, 11, 16],\n                  [ 8, 10, 13, 12]])\necarts = notes - notes.mean(axis=1)\n```\n\n```text\nTraceback (most recent call last):\n  ...\nValueError: operands could not be broadcast together with shapes (3,4) (3,)\n```\n\nLa solution : `keepdims=True` conserve l'axe agrégé avec une taille de 1. Le résultat a la forme `(3, 1)`, une colonne, qui se diffuse correctement :\n\n```python\nimport numpy as np\n\nnotes = np.array([[12, 15,  9, 14],\n                  [18, 14, 11, 16],\n                  [ 8, 10, 13, 12]])\nmoy = notes.mean(axis=1, keepdims=True)\nprint(moy.shape)\nprint(notes - moy)\n```\n\n```text\n(3, 1)\n[[-0.5   2.5  -3.5   1.5 ]\n [ 3.25 -0.75 -3.75  1.25]\n [-2.75 -0.75  2.25  1.25]]\n```\n\nChaque note est maintenant comparée à la moyenne **de l'élève** : on voit ses points forts (valeurs positives) et ses points faibles.\n\n> Une matrice carrée ne lève pas d'erreur dans ce cas, mais le calcul est **faux** silencieusement : NumPy aligne le vecteur sur les colonnes. Utilisez `keepdims=True` systématiquement quand vous recombinez un agrégat par ligne.\n\n## Exemple : des pourcentages par ligne\n\nPour exprimer chaque vente en pourcentage du total de son magasin, on divise chaque ligne par sa somme :\n\n```python\nimport numpy as np\n\nventes = np.array([[120,  95, 143,  88, 160],\n                   [ 60,  72,  65,  80,  91],\n                   [200, 185, 210, 190, 230]])\nparts = ventes / ventes.sum(axis=1, keepdims=True) * 100\nprint(np.round(parts, 1))\nprint(parts.sum(axis=1))\n```\n\n```text\n[[19.8 15.7 23.6 14.5 26.4]\n [16.3 19.6 17.7 21.7 24.7]\n [19.7 18.2 20.7 18.7 22.7]]\n[100. 100. 100.]\n```\n\nChaque ligne totalise bien 100 % (aux arrondis près des décimaux).\n\n## Normaliser par colonne\n\nPour comparer des colonnes d'unités différentes, on **standardise** souvent : on retire la moyenne de la colonne et on divise par son écart type. Chaque colonne a alors une moyenne de 0 et un écart type de 1. Ici, `axis=0` donne des résultats de forme `(n_colonnes,)`, qui se diffusent naturellement :\n\n```python\nimport numpy as np\n\n# taille (cm) et poids (kg) de 4 personnes fictives\nmesures = np.array([[170, 65],\n                    [182, 80],\n                    [158, 52],\n                    [175, 71]], dtype=float)\ncentrees = mesures - mesures.mean(axis=0)\nstandard = centrees / mesures.std(axis=0)\nprint(np.round(standard, 2))\nprint(np.round(standard.mean(axis=0), 10))\nprint(standard.std(axis=0))\n```\n\n```text\n[[-0.14 -0.2 ]\n [ 1.23  1.28]\n [-1.51 -1.47]\n [ 0.43  0.39]]\n[ 0. -0.]\n[1. 1.]\n```\n\nLa ligne `[ 0. -0.]` montre des moyennes nulles : `-0.` est un zéro arrondi issu d'une valeur infime et négative, il vaut bien 0.\n\n## Plus de deux dimensions\n\nLe principe reste le même. Pour un tableau `(2, 7, 3)` — 2 semaines, 7 jours, 3 relevés par jour — `axis=2` donne une moyenne par jour `(2, 7)`, `axis=(1, 2)` une moyenne par semaine `(2,)`.\n\n```python\nimport numpy as np\n\nt = np.arange(42).reshape(2, 7, 3)\nprint(t.mean(axis=2).shape)\nprint(t.mean(axis=(1, 2)))\n```\n\n```text\n(2, 7)\n[10. 31.]\n```\n\n## À retenir\n\n- `axis=k` agrège selon l'axe `k`, qui **disparaît** du résultat.\n- Sur une matrice, `axis=0` donne un résultat par colonne, `axis=1` un résultat par ligne.\n- Tous les agrégats (`sum`, `mean`, `max`, `argmax`, `std`, `cumsum`, `all`…) acceptent `axis`.\n- `keepdims=True` garde l'axe avec une taille 1, indispensable pour recombiner un agrégat par ligne avec la matrice.\n- Standardiser une colonne : `(x - x.mean(axis=0)) / x.std(axis=0)`.\n\n## Exercices\n\n### Exercice 1 — Bulletin\n\nAvec la matrice `notes` de la leçon, affichez pour chaque élève sa moyenne arrondie à 2 décimales, et pour chaque évaluation l'écart entre la meilleure et la moins bonne note.\n\n```solution-python\nimport numpy as np\n\nnotes = np.array([[12, 15,  9, 14],\n                  [18, 14, 11, 16],\n                  [ 8, 10, 13, 12]])\nprint(np.round(notes.mean(axis=1), 2))\nprint(notes.max(axis=0) - notes.min(axis=0))\n```\n\n```text\n[12.5  14.75 10.75]\n[10  5  4  4]\n```\n\n### Exercice 2 — Températures mensuelles\n\n`temp = np.array([[3, 5, 9], [12, 16, 20], [24, 23, 19], [14, 8, 4]])` contient les températures moyennes de 4 trimestres (lignes) sur leurs 3 mois (colonnes). Affichez la moyenne de chaque trimestre et le numéro (1 à 4) du trimestre le plus chaud.\n\n```solution-python\nimport numpy as np\n\ntemp = np.array([[3, 5, 9], [12, 16, 20], [24, 23, 19], [14, 8, 4]])\nmoy_trimestre = temp.mean(axis=1)\nprint(np.round(moy_trimestre, 2))\nprint(\"Trimestre le plus chaud :\", moy_trimestre.argmax() + 1)\n```\n\n```text\n[ 5.67 16.   22.    8.67]\nTrimestre le plus chaud : 3\n```\n\n### Exercice 3 — Écart à la moyenne de l'élève\n\nToujours avec `notes`, affichez, pour chaque élève, l'indice de l'évaluation où il est le plus au-dessus de sa propre moyenne.\n\n```solution-python\nimport numpy as np\n\nnotes = np.array([[12, 15,  9, 14],\n                  [18, 14, 11, 16],\n                  [ 8, 10, 13, 12]])\necarts = notes - notes.mean(axis=1, keepdims=True)\nprint(ecarts.argmax(axis=1))\n```\n\n```text\n[1 0 2]\n```\n\nComme la moyenne de chaque élève est une constante sur sa ligne, le résultat est identique à `notes.argmax(axis=1)` ; l'intérêt de `ecarts` est de mesurer **de combien** il dépasse sa moyenne.",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "d1296ddf-6981-5875-bcea-0cfd477e482f",
+     "slug": "algebre-lineaire",
+     "title": "Algèbre linéaire de base",
+     "summary": "Produit matriciel @, transposée, systèmes linéaires, inverse et norme.",
+     "content_md": "## Vecteurs et matrices\n\nEn algèbre linéaire, un tableau 1D est un **vecteur** et un tableau 2D une **matrice**. NumPy fournit les opérations de base, et le sous-module `np.linalg` (*linear algebra*) les outils plus avancés. Cette leçon reste volontairement concrète : pas de démonstration, mais des usages que vous rencontrerez en data science.\n\n## Le produit scalaire\n\nLe **produit scalaire** de deux vecteurs de même longueur est la somme des produits terme à terme. Exemple concret : le montant d'un panier est le produit scalaire des quantités et des prix unitaires.\n\n```python\nimport numpy as np\n\nquantites = np.array([2, 1, 3])\nprix = np.array([4.5, 12.0, 2.0])\nprint((quantites * prix).sum())\nprint(np.dot(quantites, prix))\nprint(quantites @ prix)\n```\n\n```text\n27.0\n27.0\n27.0\n```\n\nLes trois écritures donnent le même résultat. L'opérateur `@` est la forme la plus lisible et la plus utilisée aujourd'hui.\n\nAutre usage : la **moyenne pondérée**. Avec des coefficients, elle vaut `notes @ coefs / coefs.sum()`.\n\n```python\nimport numpy as np\n\nnotes = np.array([12, 15, 9])\ncoefs = np.array([2, 1, 3])\nprint(notes @ coefs / coefs.sum())\n```\n\n```text\n11.0\n```\n\n## Le produit matriciel : @ et non *\n\nAttention : entre deux matrices, `*` multiplie **élément par élément**, alors que `@` calcule le **produit matriciel** au sens mathématique.\n\n```python\nimport numpy as np\n\nA = np.array([[1, 2],\n              [3, 4]])\nB = np.array([[5, 6],\n              [7, 8]])\nprint(A * B)\nprint(A @ B)\n```\n\n```text\n[[ 5 12]\n [21 32]]\n[[19 22]\n [43 50]]\n```\n\nDans `A @ B`, la case ligne `i`, colonne `j` est le produit scalaire de la ligne `i` de `A` et de la colonne `j` de `B`. Par exemple, la case en haut à gauche vaut 1 × 5 + 2 × 7 = 19.\n\n**Règle des formes** : on peut calculer `A @ B` si le nombre de **colonnes** de `A` est égal au nombre de **lignes** de `B`. Une matrice `(n, k)` multipliée par une matrice `(k, m)` donne une matrice `(n, m)`.\n\n```python\nimport numpy as np\n\nA = np.ones((2, 3))\nB = np.ones((3, 4))\nprint((A @ B).shape)\nprint(B @ A)\n```\n\n```text\n(2, 4)\nTraceback (most recent call last):\n  ...\nValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 2 is different from 4)\n```\n\n> Le produit matriciel n'est pas commutatif : `A @ B` et `B @ A` sont en général différents, et l'un des deux peut même être impossible.\n\n## Exemple : le chiffre d'affaires de plusieurs magasins\n\nChaque ligne de `ventes` donne les quantités vendues par un magasin pour 3 produits ; `prix` donne le prix de chaque produit. Le produit matrice-vecteur calcule d'un coup le chiffre d'affaires de chaque magasin :\n\n```python\nimport numpy as np\n\nventes = np.array([[10, 4, 0],\n                   [ 3, 8, 5],\n                   [ 0, 2, 12]])\nprix = np.array([2.5, 10.0, 4.0])\nprint(ventes @ prix)\n```\n\n```text\n[ 65.  107.5  68. ]\n```\n\n## La transposée\n\nLa transposée `A.T` échange lignes et colonnes. Elle sert souvent à rendre des formes compatibles :\n\n```python\nimport numpy as np\n\nM = np.array([[1, 2, 3],\n              [4, 5, 6]])\nprint(M.T)\nprint(M @ M.T)\n```\n\n```text\n[[1 4]\n [2 5]\n [3 6]]\n[[14 32]\n [32 77]]\n```\n\n`M` a la forme `(2, 3)` et `M.T` la forme `(3, 2)` : le produit `M @ M.T` est donc une matrice `(2, 2)`.\n\n## Résoudre un système d'équations linéaires\n\nPrenons un problème concret. Au cinéma, 2 places adulte et 3 places enfant coûtent 41 € ; 1 place adulte et 2 places enfant coûtent 24 €. Quel est le prix de chaque place ?\n\nLe système s'écrit :\n\n- 2x + 3y = 41\n- 1x + 2y = 24\n\nSous forme matricielle, `A @ inconnues = b`, avec `A` la matrice des coefficients et `b` le second membre. `np.linalg.solve(A, b)` trouve les inconnues :\n\n```python\nimport numpy as np\n\nA = np.array([[2, 3],\n              [1, 2]])\nb = np.array([41, 24])\nsolution = np.linalg.solve(A, b)\nprint(solution)\nprint(np.allclose(A @ solution, b))\n```\n\n```text\n[10.  7.]\nTrue\n```\n\nLa place adulte coûte 10 € et la place enfant 7 €. La dernière ligne vérifie la solution en la réinjectant : c'est un bon réflexe.\n\nSi le système n'a pas de solution unique (par exemple deux équations proportionnelles), NumPy lève une erreur `LinAlgError` :\n\n```python\nimport numpy as np\n\nA = np.array([[1, 2],\n              [2, 4]])\nnp.linalg.solve(A, np.array([3, 6]))\n```\n\n```text\nTraceback (most recent call last):\n  ...\nnumpy.linalg.LinAlgError: Singular matrix\n```\n\n## Inverse et déterminant\n\nLe **déterminant** (`np.linalg.det`) d'une matrice carrée indique si elle est inversible : il l'est si et seulement si le déterminant est non nul. L'**inverse** (`np.linalg.inv`) est la matrice `A⁻¹` telle que `A @ A⁻¹` donne l'identité.\n\n```python\nimport numpy as np\n\nA = np.array([[2, 3],\n              [1, 2]])\nprint(np.linalg.det(A))\nA_inv = np.linalg.inv(A)\nprint(A_inv)\nprint(np.round(A @ A_inv, 10))\nprint(np.linalg.det(np.array([[1, 2], [3, 4]])))\n```\n\n```text\n1.0\n[[ 2. -3.]\n [-1.  2.]]\n[[1. 0.]\n [0. 1.]]\n-2.0000000000000004\n```\n\nLe déterminant de `A` s'affiche bien `1.0`, mais regardez la dernière ligne : celui de la matrice `[[1, 2], [3, 4]]`, qui vaut exactement −2, s'affiche `-2.0000000000000004`. Le déterminant est calculé en décimaux, avec de petites erreurs d'arrondi. D'où l'usage de `np.round` ou de `np.allclose` pour vérifier.\n\n> Pour résoudre un système, préférez `np.linalg.solve(A, b)` à `np.linalg.inv(A) @ b` : le résultat est le même en théorie, mais `solve` est plus rapide et plus précis numériquement.\n\n## La norme d'un vecteur\n\n`np.linalg.norm(v)` calcule la **longueur** (norme euclidienne) d'un vecteur : la racine de la somme des carrés. C'est la distance entre deux points `p` et `q` quand on l'applique à `p - q`.\n\n```python\nimport numpy as np\n\nv = np.array([3, 4])\nprint(np.linalg.norm(v))\np = np.array([1, 2, 3])\nq = np.array([4, 6, 3])\nprint(np.linalg.norm(p - q))\n```\n\n```text\n5.0\n5.0\n```\n\n## À retenir\n\n- `a @ b` (ou `np.dot`) calcule le produit scalaire de deux vecteurs et le produit matriciel de deux matrices.\n- `*` multiplie élément par élément ; ne le confondez pas avec `@`.\n- `(n, k) @ (k, m)` donne `(n, m)` ; le produit matriciel n'est pas commutatif.\n- `np.linalg.solve(A, b)` résout un système linéaire ; vérifiez avec `np.allclose(A @ x, b)`.\n- `np.linalg.det`, `np.linalg.inv` et `np.linalg.norm` donnent déterminant, inverse et norme ; attention aux arrondis.\n\n## Exercices\n\n### Exercice 1 — Facture\n\nUn client achète 3 cahiers à 2,40 €, 2 stylos à 1,50 € et 1 sac à 24,90 €. Calculez le total avec `@`.\n\n```solution-python\nimport numpy as np\n\nquantites = np.array([3, 2, 1])\nprix = np.array([2.40, 1.50, 24.90])\nprint(round(quantites @ prix, 2))\n```\n\n```text\n35.1\n```\n\n### Exercice 2 — Un système à trois inconnues\n\nRésolvez le système : x + y + z = 6 ; 2y + 5z = −4 ; 2x + 5y − z = 27. Vérifiez la solution.\n\n```solution-python\nimport numpy as np\n\nA = np.array([[1, 1, 1],\n              [0, 2, 5],\n              [2, 5, -1]])\nb = np.array([6, -4, 27])\nx = np.linalg.solve(A, b)\nprint(np.round(x, 10))\nprint(np.allclose(A @ x, b))\n```\n\n```text\n[ 5.  3. -2.]\nTrue\n```\n\nSolution : x = 5, y = 3, z = −2. `np.round(x, 10)` masque les minuscules erreurs d'arrondi éventuelles (`-0.` peut apparaître pour un zéro arrondi : il vaut bien 0).\n\n### Exercice 3 — Formes compatibles\n\nAvec `A` de forme `(4, 2)`, `B` de forme `(2, 3)` et `v` de forme `(3,)`, quelle est la forme de `A @ B @ v` ? Et `B @ A` est-il possible ?\n\n```solution-python\nimport numpy as np\n\nA = np.ones((4, 2))\nB = np.ones((2, 3))\nv = np.ones(3)\nprint((A @ B @ v).shape)\ntry:\n    B @ A\nexcept ValueError:\n    print(\"B @ A impossible : 3 colonnes contre 4 lignes\")\n```\n\n```text\n(4,)\nB @ A impossible : 3 colonnes contre 4 lignes\n```\n\n`A @ B` a la forme `(4, 3)`, puis `(4, 3) @ (3,)` donne un vecteur de forme `(4,)`.",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "5c4d2bfd-a190-5795-8ffe-a1f1f3fbbfd5",
+    "title": "Quiz — Agrégations, axes et algèbre linéaire",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "a338ae97-0d73-59f7-9ea7-279bfbd5ebb2",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Pour une matrice notes de forme (30, 5) (30 élèves, 5 matières), quelle est la forme de notes.mean(axis=0) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0492d60a-849b-5faa-8a2a-ab730370d94f",
+        "position": 1,
+        "label": "(30,)"
+       },
+       {
+        "id": "dd7720bb-9608-596a-ad01-db6799a86b8d",
+        "position": 2,
+        "label": "(5,)"
+       },
+       {
+        "id": "76ed5736-df77-5e97-832c-719eeab65379",
+        "position": 3,
+        "label": "(30, 5)"
+       },
+       {
+        "id": "29e10f1e-8c26-5cce-a6a6-6812c7f81ecc",
+        "position": 4,
+        "label": "()"
+       }
+      ],
+      "correct": [
+       "dd7720bb-9608-596a-ad01-db6799a86b8d"
+      ],
+      "explanation": "L'axe 0 (les 30 lignes) est agrégé et disparaît : il reste une moyenne par colonne, soit par matière, de forme (5,)."
+     },
+     {
+      "id": "aff6f26d-e972-529c-8220-b8ac162c9042",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment obtenir la moyenne de chaque élève, avec une ligne par élève ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4666bc2c-781a-52f6-ad1f-e8561e81dbe8",
+        "position": 1,
+        "label": "notes.mean()"
+       },
+       {
+        "id": "c8904b14-a7d9-5535-b4e8-d0d368573ccc",
+        "position": 2,
+        "label": "notes.mean(axis=0)"
+       },
+       {
+        "id": "ea781d64-36dd-5eed-a1f2-fbf643828342",
+        "position": 3,
+        "label": "notes.mean(axis=1)"
+       },
+       {
+        "id": "d7ddfcf6-80ae-5429-a588-2d1dd91c7d16",
+        "position": 4,
+        "label": "np.mean(notes, 0)"
+       }
+      ],
+      "correct": [
+       "ea781d64-36dd-5eed-a1f2-fbf643828342"
+      ],
+      "explanation": "axis=1 parcourt chaque ligne de gauche à droite : on obtient un résultat par ligne, donc par élève."
+     },
+     {
+      "id": "1d459b92-f267-5cb4-affb-51ee5214edf7",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Qu'affiche ce programme ?",
+      "code": "import numpy as np\nv = np.array([3, 9, 2, 9])\nprint(v.argmax())",
+      "points": 2,
+      "options": [
+       {
+        "id": "bf5e9963-2179-537e-9ee8-0343199f10a4",
+        "position": 1,
+        "label": "9"
+       },
+       {
+        "id": "f824a763-ff3b-557f-9754-3b633fef1c42",
+        "position": 2,
+        "label": "1"
+       },
+       {
+        "id": "3587f46d-f99e-57ec-8334-b484173711e0",
+        "position": 3,
+        "label": "3"
+       },
+       {
+        "id": "ea5269e2-cd7d-58ae-ae42-d6b5d06e27d5",
+        "position": 4,
+        "label": "[1 3]"
+       }
+      ],
+      "correct": [
+       "f824a763-ff3b-557f-9754-3b633fef1c42"
+      ],
+      "explanation": "argmax renvoie l'indice du maximum, pas sa valeur ; en cas d'égalité, c'est l'indice de la première occurrence : 1."
+     },
+     {
+      "id": "6d82fdf0-ac29-54df-aad0-1f3766ac730b",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Le tableau x contient des nan. Quelles instructions calculent une moyenne qui ignore les valeurs manquantes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b913c5db-2cd6-5fbf-a9dc-18398ac8648f",
+        "position": 1,
+        "label": "x.mean()"
+       },
+       {
+        "id": "9fdbe0e9-acd0-5c34-94a5-ed4449f10898",
+        "position": 2,
+        "label": "np.nanmean(x)"
+       },
+       {
+        "id": "d73ca2b3-8c26-58fc-9f2a-eab888cc90d2",
+        "position": 3,
+        "label": "x[~np.isnan(x)].mean()"
+       },
+       {
+        "id": "3879f4c4-04af-5197-8652-3ab1873b0260",
+        "position": 4,
+        "label": "np.mean(x)"
+       }
+      ],
+      "correct": [
+       "9fdbe0e9-acd0-5c34-94a5-ed4449f10898",
+       "d73ca2b3-8c26-58fc-9f2a-eab888cc90d2"
+      ],
+      "explanation": "np.nanmean ignore les nan, et filtrer d'abord avec le masque ~np.isnan(x) donne le même résultat. x.mean() et np.mean(x) renvoient nan dès qu'une valeur manque."
+     },
+     {
+      "id": "3c9ce975-d70d-5de5-a23f-d3de76cd3348",
+      "position": 5,
+      "kind": "true_false",
+      "prompt": "La médiane est moins sensible aux valeurs extrêmes que la moyenne.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c50935c8-a72f-582d-a302-e31d65d16c48",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "86f44e8b-2902-504b-b5c4-81e9275c45bf",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "c50935c8-a72f-582d-a302-e31d65d16c48"
+      ],
+      "explanation": "La médiane ne dépend que de la valeur du milieu une fois les données triées : un salaire très élevé change fortement la moyenne, presque pas la médiane."
+     },
+     {
+      "id": "2db81f1f-479f-50fd-bdd9-2cb042797a62",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Pourquoi écrire notes - notes.mean(axis=1, keepdims=True) plutôt que notes - notes.mean(axis=1) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f3a3578d-4187-5745-a777-28964241c7ec",
+        "position": 1,
+        "label": "Pour arrondir le résultat"
+       },
+       {
+        "id": "dfebdc41-9f56-5caa-aa1a-fa6923207d77",
+        "position": 2,
+        "label": "Pour que la moyenne par ligne ait la forme (n, 1) et se diffuse sur chaque ligne"
+       },
+       {
+        "id": "769a04e9-9823-59be-b65f-d35746f70dc4",
+        "position": 3,
+        "label": "Pour trier les moyennes"
+       },
+       {
+        "id": "7f768887-2df4-5c65-82c1-2cf4e025b397",
+        "position": 4,
+        "label": "Pour ignorer les valeurs manquantes"
+       }
+      ],
+      "correct": [
+       "dfebdc41-9f56-5caa-aa1a-fa6923207d77"
+      ],
+      "explanation": "keepdims=True conserve l'axe agrégé avec une taille 1 : la moyenne devient une colonne (n, 1), soustraite à chaque ligne. Sans lui, le vecteur (n,) s'aligne sur les colonnes."
+     },
+     {
+      "id": "f5047a8d-5a50-504e-8a10-32f518b97b5f",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Qu'affiche ce programme ?",
+      "code": "import numpy as np\nA = np.array([[1, 2], [3, 4]])\nprint(A @ np.array([1, 1]))",
+      "points": 2,
+      "options": [
+       {
+        "id": "2920df13-896c-5050-8401-8ea3d4671d35",
+        "position": 1,
+        "label": "[3 7]"
+       },
+       {
+        "id": "1314f9d7-e269-5ffe-9e30-8859597575c0",
+        "position": 2,
+        "label": "[4 6]"
+       },
+       {
+        "id": "7e5644b7-e4eb-59e4-8c5e-c611a0400ad2",
+        "position": 3,
+        "label": "[[1 2] [3 4]]"
+       },
+       {
+        "id": "01aa7025-36c9-53fe-b53b-d09f2154a933",
+        "position": 4,
+        "label": "10"
+       }
+      ],
+      "correct": [
+       "2920df13-896c-5050-8401-8ea3d4671d35"
+      ],
+      "explanation": "A @ v calcule le produit scalaire de chaque ligne de A avec v : 1 + 2 = 3 et 3 + 4 = 7."
+     },
+     {
+      "id": "6ba0eb61-2a01-5a84-9ed9-2b730d7c2688",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur le produit matriciel sont vraies ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cfdad7fa-1b0b-5598-b321-c37184e9673b",
+        "position": 1,
+        "label": "A @ B est possible si A a autant de colonnes que B a de lignes"
+       },
+       {
+        "id": "424c1f1b-069e-5182-8e97-c9707f5cb27c",
+        "position": 2,
+        "label": "A * B calcule le produit matriciel"
+       },
+       {
+        "id": "5baf9b6a-d6e6-55c0-9106-be14c2daaab8",
+        "position": 3,
+        "label": "Une matrice (2, 3) multipliée par une matrice (3, 5) donne une matrice (2, 5)"
+       },
+       {
+        "id": "3d7eb6ac-719e-56da-af73-c6519bb07a8e",
+        "position": 4,
+        "label": "A @ B et B @ A sont toujours égaux"
+       }
+      ],
+      "correct": [
+       "cfdad7fa-1b0b-5598-b321-c37184e9673b",
+       "5baf9b6a-d6e6-55c0-9106-be14c2daaab8"
+      ],
+      "explanation": "Le produit (n, k) @ (k, m) donne (n, m). * multiplie élément par élément et le produit matriciel n'est pas commutatif."
+     },
+     {
+      "id": "0c8fd0d6-d01f-51ac-a247-3efc5b42283f",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quelle fonction faut-il privilégier pour résoudre le système A x = b ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8235bfba-6030-52fe-b96d-a8c8cefd3575",
+        "position": 1,
+        "label": "np.linalg.inv(A) * b"
+       },
+       {
+        "id": "83f0b647-ca4f-59bd-bc3f-6963aed36ce9",
+        "position": 2,
+        "label": "np.linalg.solve(A, b)"
+       },
+       {
+        "id": "8a5ee941-0dc6-53fb-87b1-39d6030f3316",
+        "position": 3,
+        "label": "A / b"
+       },
+       {
+        "id": "8bf428ab-a439-522e-a15b-49443164c074",
+        "position": 4,
+        "label": "np.linalg.det(A) @ b"
+       }
+      ],
+      "correct": [
+       "83f0b647-ca4f-59bd-bc3f-6963aed36ce9"
+      ],
+      "explanation": "np.linalg.solve résout directement le système, de façon plus rapide et plus précise que de calculer l'inverse. inv(A) * b serait de plus une multiplication élément par élément."
+     },
+     {
+      "id": "97cf41cb-738e-5d8c-8f53-4377e49178bc",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Pour vérifier une solution x calculée en décimaux, np.allclose(A @ x, b) est plus fiable que (A @ x == b).all().",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5f41935d-e63d-5598-9f9e-4a59c4adb2d9",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "8ea1fd73-be0e-5928-986f-6481a2210031",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "5f41935d-e63d-5598-9f9e-4a59c4adb2d9"
+      ],
+      "explanation": "Les calculs en décimaux produisent de minuscules erreurs d'arrondi : np.allclose tolère ces écarts, alors que l'égalité stricte peut échouer pour une solution correcte."
+     }
+    ]
+   }
+  },
+  {
+   "id": "95416f4d-d084-5116-b71c-47e28a45b6f9",
+   "position": 5,
+   "title": "Aléatoire, performances et mini-projet",
+   "description": "Générer des données aléatoires reproductibles, mesurer les gains de NumPy et analyser des notes.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "51490c8d-caaf-5c1f-93bb-b7f028fed4f5",
+     "slug": "nombres-aleatoires",
+     "title": "Nombres aléatoires reproductibles",
+     "summary": "default_rng, graine, entiers, lois uniforme et normale, tirages et permutations.",
+     "content_md": "## Pourquoi générer des nombres aléatoires ?\n\nLes nombres aléatoires servent à **simuler** (lancers de dé, files d'attente, risques), à **tester** un programme sur des données fictives, à **échantillonner** des données ou à **mélanger** un jeu de données avant un apprentissage automatique.\n\nUn ordinateur produit en réalité des nombres **pseudo-aléatoires** : ils sont calculés par un algorithme à partir d'une valeur de départ, la **graine** (*seed*). Même graine, même suite de nombres : c'est ce qui rend une expérience **reproductible**.\n\n## Le générateur moderne : default_rng()\n\nLa méthode recommandée consiste à créer un **générateur** avec `np.random.default_rng()`, puis à appeler ses méthodes. On lui passe une graine pour obtenir toujours les mêmes résultats ; toute la leçon utilise la graine 42.\n\n```python\nimport numpy as np\n\nrng = np.random.default_rng(42)\nprint(rng.integers(1, 7, size=10))\n```\n\n```text\n[1 5 4 3 3 6 1 5 2 1]\n```\n\n`rng.integers(bas, haut, size=n)` tire `n` entiers entre `bas` inclus et `haut` **exclu** : ici, de 1 à 6, comme un dé. Relancez le programme : vous obtiendrez exactement la même suite, car la graine est fixée.\n\n> Vous rencontrerez dans d'anciens tutoriels `np.random.seed(42)` et `np.random.randint(...)`. Cette ancienne interface fonctionne toujours, mais la documentation de NumPy recommande le générateur `default_rng` pour tout nouveau code.\n\n## Reproductibilité : la graine en pratique\n\nDeux générateurs créés avec la même graine produisent les mêmes tirages ; une graine différente donne une autre suite :\n\n```python\nimport numpy as np\n\na = np.random.default_rng(42).integers(0, 100, size=5)\nb = np.random.default_rng(42).integers(0, 100, size=5)\nc = np.random.default_rng(7).integers(0, 100, size=5)\nprint(a)\nprint(b)\nprint(c)\n```\n\n```text\n[ 8 77 65 43 43]\n[ 8 77 65 43 43]\n[94 62 68 89 57]\n```\n\nCréez **un seul** générateur au début du programme et réutilisez-le : chaque appel fait avancer sa suite. Sans graine (`np.random.default_rng()`), les tirages changent à chaque exécution.\n\n## Décimaux uniformes et loi normale\n\n- `rng.random(n)` : décimaux uniformes dans `[0, 1[` ;\n- `rng.uniform(bas, haut, n)` : décimaux uniformes dans `[bas, haut[` ;\n- `rng.normal(moyenne, ecart_type, n)` : valeurs suivant une **loi normale** (la « courbe en cloche »), autour d'une moyenne.\n\n```python\nimport numpy as np\n\nrng = np.random.default_rng(42)\nprint(np.round(rng.random(4), 3))\nprint(np.round(rng.uniform(15, 25, 4), 1))\ntailles = rng.normal(170, 8, 5)\nprint(np.round(tailles, 1))\n```\n\n```text\n[0.774 0.439 0.859 0.697]\n[15.9 24.8 22.6 22.9]\n[169.9 163.2 177.  176.2 170.5]\n```\n\nAvec beaucoup de tirages, la moyenne et l'écart type observés se rapprochent des paramètres demandés :\n\n```python\nimport numpy as np\n\nrng = np.random.default_rng(42)\ntailles = rng.normal(170, 8, 100_000)\nprint(round(tailles.mean(), 2), round(tailles.std(), 2))\nprint(\"Part entre 162 et 178 cm :\", round(((tailles > 162) & (tailles < 178)).mean(), 3))\n```\n\n```text\n169.97 8.03\nPart entre 162 et 178 cm : 0.682\n```\n\nEnviron 68 % des valeurs d'une loi normale se situent à moins d'un écart type de la moyenne : la simulation le retrouve.\n\n## Tableaux aléatoires en plusieurs dimensions\n\nLe paramètre `size` accepte une forme. Par exemple, 4 élèves × 3 notes entières entre 5 et 20 :\n\n```python\nimport numpy as np\n\nrng = np.random.default_rng(42)\nprint(rng.integers(5, 21, size=(4, 3)))\n```\n\n```text\n[[ 6 17 15]\n [12 11 18]\n [ 6 16  8]\n [ 6 13 20]]\n```\n\n## Tirer au sort et mélanger\n\n- `rng.choice(tableau, size=k, replace=False)` tire `k` éléments **sans remise** (`replace=True` autorise les doublons) ;\n- `rng.permutation(tableau)` renvoie une copie mélangée ;\n- `rng.shuffle(tableau)` mélange **en place**.\n\n```python\nimport numpy as np\n\nrng = np.random.default_rng(42)\neleves = np.array([\"Lina\", \"Hugo\", \"Inès\", \"Noah\", \"Jade\", \"Malo\"])\nprint(rng.choice(eleves, size=2, replace=False))\nprint(rng.permutation(eleves))\nprint(eleves)\n```\n\n```text\n['Lina' 'Jade']\n['Noah' 'Lina' 'Malo' 'Inès' 'Jade' 'Hugo']\n['Lina' 'Hugo' 'Inès' 'Noah' 'Jade' 'Malo']\n```\n\n`choice` accepte aussi des probabilités avec le paramètre `p` (leur somme doit valoir 1), par exemple pour simuler une pièce truquée :\n\n```python\nimport numpy as np\n\nrng = np.random.default_rng(42)\nlancers = rng.choice([\"pile\", \"face\"], size=1000, p=[0.7, 0.3])\nprint(np.unique(lancers, return_counts=True))\n```\n\n```text\n(array(['face', 'pile'], dtype='<U4'), array([304, 696]))\n```\n\n## Exemple : simuler 10 000 lancers de deux dés\n\nQuelle est la somme la plus fréquente avec deux dés ? Simulons sans boucle :\n\n```python\nimport numpy as np\n\nrng = np.random.default_rng(42)\ndes = rng.integers(1, 7, size=(10_000, 2))\nsommes = des.sum(axis=1)\nvaleurs, effectifs = np.unique(sommes, return_counts=True)\nfor v, n in zip(valeurs, effectifs):\n    print(f\"{v:2d} : {n / len(sommes):.3f}\")\n```\n\n```text\n 2 : 0.028\n 3 : 0.058\n 4 : 0.091\n 5 : 0.108\n 6 : 0.141\n 7 : 0.165\n 8 : 0.135\n 9 : 0.111\n10 : 0.086\n11 : 0.051\n12 : 0.028\n```\n\nLa somme 7 est la plus fréquente : elle peut être obtenue de 6 façons sur 36, soit une probabilité théorique d'environ 0,167, très proche de la fréquence simulée.\n\n## À retenir\n\n- Créez un générateur avec `rng = np.random.default_rng(graine)` et réutilisez-le.\n- Une graine fixée rend les tirages reproductibles : indispensable pour des résultats vérifiables.\n- `integers(bas, haut, size)` exclut `haut` ; `random`, `uniform` et `normal` produisent des décimaux.\n- `size` accepte une forme, par exemple `(lignes, colonnes)`.\n- `choice` tire au sort (avec ou sans remise, avec probabilités `p`) ; `permutation` et `shuffle` mélangent.\n\n## Exercices\n\n### Exercice 1 — Un tirage de loto\n\nAvec la graine 42, tirez 6 numéros différents entre 1 et 49 et affichez-les triés.\n\n```solution-python\nimport numpy as np\n\nrng = np.random.default_rng(42)\ntirage = rng.choice(np.arange(1, 50), size=6, replace=False)\nprint(np.sort(tirage))\n```\n\n```text\n[ 4 21 31 35 43 48]\n```\n\n`replace=False` garantit l'absence de doublon, comme dans un vrai tirage.\n\n### Exercice 2 — Températures simulées\n\nAvec la graine 42, simulez 30 jours de températures suivant une loi normale de moyenne 18 °C et d'écart type 4 °C. Affichez la moyenne simulée (2 décimales), le nombre de jours au-dessus de 25 °C et la température maximale (1 décimale).\n\n```solution-python\nimport numpy as np\n\nrng = np.random.default_rng(42)\ntemperatures = rng.normal(18, 4, 30)\nprint(round(temperatures.mean(), 2))\nprint((temperatures > 25).sum())\nprint(round(temperatures.max(), 1))\n```\n\n```text\n18.07\n0\n22.9\n```\n\nAvec seulement 30 tirages, la moyenne observée n'est pas exactement 18, et aucun jour ne dépasse ici 25 °C : sur un petit échantillon, les résultats fluctuent. Changez la graine pour voir d'autres tirages.\n\n### Exercice 3 — Estimer une probabilité\n\nAvec la graine 42, estimez par simulation (100 000 essais) la probabilité d'obtenir au moins un 6 en lançant 4 dés. La valeur théorique est 1 − (5/6)⁴ ≈ 0,518.\n\n```solution-python\nimport numpy as np\n\nrng = np.random.default_rng(42)\nlancers = rng.integers(1, 7, size=(100_000, 4))\nau_moins_un_six = (lancers == 6).any(axis=1)\nprint(round(au_moins_un_six.mean(), 3))\nprint(round(1 - (5 / 6) ** 4, 3))\n```\n\n```text\n0.516\n0.518\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "c848f0d3-4435-5a9c-88ea-765eb2492e84",
+     "slug": "performances",
+     "title": "Performances : NumPy face aux listes",
+     "summary": "Mesurer le temps, comprendre pourquoi NumPy est rapide, éviter les boucles.",
+     "content_md": "## Mesurer avant d'affirmer\n\nOn dit souvent que NumPy est « beaucoup plus rapide » que les listes Python. Plutôt que de le croire sur parole, mesurons-le. Le module standard `time` fournit `time.perf_counter()`, une horloge précise : on note l'heure avant et après un calcul, puis on fait la différence.\n\nLe programme ci-dessous calcule la somme des carrés d'un million de nombres, d'abord avec une boucle Python, puis avec NumPy :\n\n```python\nimport time\nimport numpy as np\n\nn = 1_000_000\nliste = list(range(n))\ntableau = np.arange(n)\n\ndebut = time.perf_counter()\ntotal_liste = sum(x * x for x in liste)\nduree_liste = time.perf_counter() - debut\n\ndebut = time.perf_counter()\ntotal_numpy = int((tableau * tableau).sum())\nduree_numpy = time.perf_counter() - debut\n\nprint(\"Mêmes résultats :\", total_liste == total_numpy)\nprint(f\"Liste : {duree_liste * 1000:.1f} ms\")\nprint(f\"NumPy : {duree_numpy * 1000:.1f} ms\")\nprint(f\"NumPy est environ {duree_liste / duree_numpy:.0f} fois plus rapide\")\n```\n\nLes durées dépendent de votre machine, de votre version de Python et de la charge du moment : elles varient d'une exécution à l'autre. C'est pourquoi nous n'en donnons pas de valeur exacte. Lors de la rédaction de ce cours, sur la machine de test, la version NumPy était environ **10 fois** plus rapide avec ce programme (une seule mesure), et environ **50 fois** avec le programme `timeit` ci-dessous (meilleur temps sur plusieurs répétitions). Exécutez le programme chez vous pour obtenir vos propres chiffres.\n\n> Le seul résultat stable est la première ligne : les deux méthodes calculent bien la même valeur. Une optimisation qui change le résultat n'en est pas une.\n\nPour des mesures plus fiables, le module `timeit` répète le calcul plusieurs fois et vous permet de garder le meilleur temps ; dans Jupyter, la commande magique `%timeit` fait de même.\n\n```python\nimport timeit\nimport numpy as np\n\ntableau = np.arange(1_000_000)\nliste = list(range(1_000_000))\nt_liste = min(timeit.repeat(lambda: sum(x * x for x in liste), number=3, repeat=3)) / 3\nt_numpy = min(timeit.repeat(lambda: (tableau * tableau).sum(), number=3, repeat=3)) / 3\nprint(f\"Rapport : environ {t_liste / t_numpy:.0f}\")\n```\n\n## Pourquoi NumPy est-il plus rapide ?\n\nTrois raisons principales :\n\n1. **Un type unique.** Dans une liste, chaque élément est un objet Python complet ; à chaque opération, l'interpréteur vérifie son type. Dans un tableau, le `dtype` est connu une fois pour toutes.\n2. **Des données contiguës.** Les valeurs d'un tableau sont rangées côte à côte en mémoire, sans intermédiaire ; une liste stocke des **références** vers des objets dispersés.\n3. **Des boucles compilées.** `tableau * tableau` lance une boucle écrite en C, compilée, qui peut aussi exploiter les instructions vectorielles du processeur.\n\n## La mémoire aussi\n\nUn tableau `int64` occupe 8 octets par élément. Une liste stocke 8 octets par **référence** (sur un système 64 bits), auxquels s'ajoute la taille de chaque objet entier :\n\n```python\nimport sys\nimport numpy as np\n\nn = 1000\ntableau = np.arange(n)\nliste = list(range(n))\nprint(\"Tableau (données) :\", tableau.nbytes, \"octets\")\nprint(\"Liste (références seules) :\", sys.getsizeof(liste) - sys.getsizeof([]), \"octets\")\nprint(\"Un entier Python :\", sys.getsizeof(500), \"octets\")\nprint(\"Un élément int64 :\", tableau.itemsize, \"octets\")\n```\n\n```text\nTableau (données) : 8000 octets\nListe (références seules) : 8000 octets\nUn entier Python : 28 octets\nUn élément int64 : 8 octets\n```\n\nCes chiffres correspondent à CPython sur un système 64 bits ; ils peuvent légèrement varier selon la version de Python. Un entier Python pèse plusieurs fois plus lourd qu'une case `int64`.\n\nVous pouvez encore diviser la mémoire par deux en choisissant `float32` au lieu de `float64` quand la précision suffit (mesures physiques, images…).\n\n## Règle d'or : pas de boucle Python sur les éléments\n\nLe gain de NumPy disparaît si vous parcourez le tableau avec une boucle `for` : chaque accès redevient une opération Python. Comparez deux façons de calculer des prix TTC remisés :\n\n```python\nimport numpy as np\n\nprix = np.array([12.0, 45.5, 8.9, 120.0, 33.3])\n\n# Version boucle : à éviter\nresultat_boucle = np.zeros(len(prix))\nfor i in range(len(prix)):\n    if prix[i] > 40:\n        resultat_boucle[i] = prix[i] * 0.9 * 1.2\n    else:\n        resultat_boucle[i] = prix[i] * 1.2\n\n# Version vectorisée\nresultat_vect = np.where(prix > 40, prix * 0.9, prix) * 1.2\n\nprint(np.round(resultat_vect, 2))\nprint(np.allclose(resultat_boucle, resultat_vect))\n```\n\n```text\n[ 14.4   49.14  10.68 129.6   39.96]\nTrue\n```\n\nLa version vectorisée est plus courte, plus lisible une fois l'habitude prise, et bien plus rapide sur de grands tableaux.\n\n| À éviter | À préférer |\n|---|---|\n| `for` sur les éléments avec un `if` | `np.where`, masques |\n| boucle qui additionne | `sum`, `mean`, `cumsum` |\n| `np.append` à chaque tour de boucle | liste puis `np.array`, ou `np.zeros` préalloué |\n| deux boucles imbriquées sur deux tableaux | broadcasting |\n| `np.vectorize(fonction)` pour gagner du temps | une vraie formule vectorisée |\n\n> `np.vectorize` rend une fonction Python applicable à un tableau, mais il s'agit d'une commodité d'écriture : en interne, il exécute toujours une boucle Python. La documentation de NumPy précise qu'il n'est pas conçu pour la performance.\n\n## Quand NumPy n'est pas utile\n\nPour une dizaine de valeurs, ou pour des données hétérogènes (texte, objets variés), une liste ou un dictionnaire reste parfaitement adapté : créer un tableau a un petit coût fixe. NumPy brille sur **beaucoup de nombres du même type**.\n\n## Éviter des copies inutiles\n\nSur de très grands tableaux, chaque expression crée un nouveau tableau temporaire. Les opérateurs en place (`+=`, `*=`) et le paramètre `out` des ufuncs écrivent directement dans un tableau existant :\n\n```python\nimport numpy as np\n\na = np.arange(5, dtype=float)\na *= 2\nnp.sqrt(a, out=a)\nprint(np.round(a, 3))\n```\n\n```text\n[0.    1.414 2.    2.449 2.828]\n```\n\nN'optimisez ainsi que si la mémoire pose réellement problème : la lisibilité compte d'abord.\n\n## À retenir\n\n- Mesurez avec `time.perf_counter()` ou `timeit` ; les durées varient selon la machine, seuls les ordres de grandeur comptent.\n- NumPy est rapide grâce à un type unique, des données contiguës et des boucles compilées.\n- Un tableau `int64` utilise 8 octets par valeur, bien moins qu'une liste d'entiers Python.\n- Évitez les boucles Python sur les éléments : masques, `np.where`, agrégations et broadcasting les remplacent.\n- `np.vectorize` n'accélère pas ; pour de petites données hétérogènes, les structures Python suffisent.\n\n## Exercices\n\n### Exercice 1 — Vectoriser une boucle\n\nRéécrivez sans boucle ce calcul de la distance totale parcourue entre des points successifs d'un trajet, puis vérifiez que les résultats sont égaux.\n\n```python\nimport numpy as np\n\nx = np.array([0.0, 3.0, 3.0, 7.0])\ny = np.array([0.0, 4.0, 10.0, 13.0])\ntotal = 0.0\nfor i in range(1, len(x)):\n    total += ((x[i] - x[i - 1]) ** 2 + (y[i] - y[i - 1]) ** 2) ** 0.5\nprint(total)\n```\n\n```text\n16.0\n```\n\n```solution-python\nimport numpy as np\n\nx = np.array([0.0, 3.0, 3.0, 7.0])\ny = np.array([0.0, 4.0, 10.0, 13.0])\ndx = x[1:] - x[:-1]\ndy = y[1:] - y[:-1]\ntotal = np.sqrt(dx ** 2 + dy ** 2).sum()\nprint(total)\n```\n\n```text\n16.0\n```\n\n`x[1:] - x[:-1]` calcule d'un coup tous les écarts entre points successifs (NumPy propose aussi `np.diff(x)`).\n\n### Exercice 2 — Plafonner sans boucle\n\nRemplacez cette boucle par une seule instruction NumPy et vérifiez l'égalité avec `np.array_equal`.\n\n```python\nimport numpy as np\n\nnotes = np.array([14, 22, 18, 25, 9])\nresultat = notes.copy()\nfor i in range(len(resultat)):\n    if resultat[i] > 20:\n        resultat[i] = 20\nprint(resultat)\n```\n\n```text\n[14 20 18 20  9]\n```\n\n```solution-python\nimport numpy as np\n\nnotes = np.array([14, 22, 18, 25, 9])\nresultat = np.minimum(notes, 20)\nprint(resultat)\nprint(np.array_equal(resultat, np.clip(notes, None, 20)))\n```\n\n```text\n[14 20 18 20  9]\nTrue\n```\n\n`np.minimum(notes, 20)` et `np.clip(notes, None, 20)` donnent le même résultat ; `None` signifie « pas de borne inférieure ».",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "e1bb7802-2aa9-5f02-a324-7c34c01cb6b8",
+     "slug": "mini-projet-analyse-de-notes",
+     "title": "Mini-projet : analyser les notes d'une classe",
+     "summary": "Moyennes pondérées, statistiques, mentions et classement avec NumPy.",
+     "content_md": "## Le projet\n\nVous êtes chargé d'analyser les résultats d'une classe fictive. Chaque élève a une note sur 20 dans quatre matières, chacune avec un **coefficient**. Votre programme doit :\n\n1. calculer la moyenne pondérée de chaque élève ;\n2. produire les statistiques de chaque matière ;\n3. attribuer une mention à chaque élève ;\n4. établir un classement ;\n5. repérer les points forts et les points faibles ;\n6. passer à l'échelle sur une promotion simulée de 300 élèves.\n\nCe mini-projet mobilise toute la formation : création de tableaux, indexation, masques, broadcasting, agrégations par axe, produit matriciel et aléatoire reproductible. Chaque étape est un bloc autonome que vous pouvez exécuter seul.\n\n## Étape 1 — Les données\n\nLes notes sont rangées dans une matrice : une ligne par élève, une colonne par matière.\n\n```python\nimport numpy as np\n\neleves = np.array([\"Lina\", \"Hugo\", \"Inès\", \"Noah\", \"Jade\", \"Malo\", \"Sara\", \"Yanis\"])\nmatieres = np.array([\"Maths\", \"Français\", \"Histoire\", \"Anglais\"])\ncoefs = np.array([4, 3, 2, 2])\nnotes = np.array([\n    [14.5, 12.0, 11.0, 16.0],\n    [ 8.0,  9.5, 12.5, 10.0],\n    [17.0, 15.5, 14.0, 18.0],\n    [11.0,  7.5,  9.0, 12.5],\n    [12.5, 16.0, 15.5, 13.0],\n    [ 6.5, 10.0,  8.0,  9.5],\n    [15.0, 13.5, 17.0, 14.0],\n    [10.0, 11.0, 10.5,  7.0],\n])\nprint(notes.shape, notes.dtype)\nprint(\"Notes valides :\", ((notes >= 0) & (notes <= 20)).all())\n```\n\n```text\n(8, 4) float64\nNotes valides : True\n```\n\n> Vérifier les données dès le départ (forme, type, valeurs dans `[0, 20]`) évite des conclusions fausses plus tard.\n\n## Étape 2 — Moyennes pondérées\n\nLa moyenne pondérée d'un élève est le produit scalaire de ses notes et des coefficients, divisé par la somme des coefficients. Le produit matrice-vecteur `notes @ coefs` le calcule pour tous les élèves d'un coup :\n\n```python\nimport numpy as np\n\neleves = np.array([\"Lina\", \"Hugo\", \"Inès\", \"Noah\", \"Jade\", \"Malo\", \"Sara\", \"Yanis\"])\ncoefs = np.array([4, 3, 2, 2])\nnotes = np.array([[14.5, 12.0, 11.0, 16.0], [8.0, 9.5, 12.5, 10.0], [17.0, 15.5, 14.0, 18.0],\n                  [11.0, 7.5, 9.0, 12.5], [12.5, 16.0, 15.5, 13.0], [6.5, 10.0, 8.0, 9.5],\n                  [15.0, 13.5, 17.0, 14.0], [10.0, 11.0, 10.5, 7.0]])\nmoyennes = notes @ coefs / coefs.sum()\nfor nom, moy in zip(eleves, moyennes):\n    print(f\"{nom:6} {moy:5.2f}\")\nprint(\"Moyenne de la classe :\", round(moyennes.mean(), 2))\n```\n\n```text\nLina   13.45\nHugo    9.59\nInès   16.23\nNoah    9.95\nJade   14.09\nMalo    8.27\nSara   14.77\nYanis   9.82\nMoyenne de la classe : 12.02\n```\n\n## Étape 3 — Statistiques par matière\n\nLes agrégations avec `axis=0` donnent un résultat par colonne, donc par matière :\n\n```python\nimport numpy as np\n\nmatieres = np.array([\"Maths\", \"Français\", \"Histoire\", \"Anglais\"])\nnotes = np.array([[14.5, 12.0, 11.0, 16.0], [8.0, 9.5, 12.5, 10.0], [17.0, 15.5, 14.0, 18.0],\n                  [11.0, 7.5, 9.0, 12.5], [12.5, 16.0, 15.5, 13.0], [6.5, 10.0, 8.0, 9.5],\n                  [15.0, 13.5, 17.0, 14.0], [10.0, 11.0, 10.5, 7.0]])\nmoy = notes.mean(axis=0)\nmed = np.median(notes, axis=0)\necart = notes.std(axis=0)\nreussite = (notes >= 10).mean(axis=0) * 100\nprint(f\"{'Matière':9} {'Moy':>6} {'Méd':>6} {'Écart':>6} {'≥10':>5}\")\nfor i in range(len(matieres)):\n    print(f\"{matieres[i]:9} {moy[i]:6.2f} {med[i]:6.2f} {ecart[i]:6.2f} {reussite[i]:4.0f}%\")\nprint(\"Matière la plus dispersée :\", matieres[ecart.argmax()])\n```\n\n```text\nMatière      Moy    Méd  Écart   ≥10\nMaths      11.81  11.75   3.38   75%\nFrançais   11.88  11.50   2.78   75%\nHistoire   12.19  11.75   2.95   75%\nAnglais    12.50  12.75   3.36   75%\nMatière la plus dispersée : Maths\n```\n\nLa boucle ne sert ici qu'à **mettre en forme** l'affichage : tous les calculs sont vectorisés.\n\n## Étape 4 — Les mentions\n\nOn attribue une mention selon la moyenne : « Très bien » à partir de 16, « Bien » à partir de 14, « Assez bien » à partir de 12, « Passable » à partir de 10, sinon « Insuffisant ». `np.select` généralise `np.where` à plusieurs conditions : il prend la **première** condition vraie de la liste.\n\n```python\nimport numpy as np\n\neleves = np.array([\"Lina\", \"Hugo\", \"Inès\", \"Noah\", \"Jade\", \"Malo\", \"Sara\", \"Yanis\"])\ncoefs = np.array([4, 3, 2, 2])\nnotes = np.array([[14.5, 12.0, 11.0, 16.0], [8.0, 9.5, 12.5, 10.0], [17.0, 15.5, 14.0, 18.0],\n                  [11.0, 7.5, 9.0, 12.5], [12.5, 16.0, 15.5, 13.0], [6.5, 10.0, 8.0, 9.5],\n                  [15.0, 13.5, 17.0, 14.0], [10.0, 11.0, 10.5, 7.0]])\nmoyennes = notes @ coefs / coefs.sum()\nconditions = [moyennes >= 16, moyennes >= 14, moyennes >= 12, moyennes >= 10]\nlibelles = [\"Très bien\", \"Bien\", \"Assez bien\", \"Passable\"]\nmentions = np.select(conditions, libelles, default=\"Insuffisant\")\nfor nom, moy, mention in zip(eleves, moyennes, mentions):\n    print(f\"{nom:6} {moy:5.2f}  {mention}\")\nvaleurs, effectifs = np.unique(mentions, return_counts=True)\nprint(dict(zip(valeurs.tolist(), effectifs.tolist())))\n```\n\n```text\nLina   13.45  Assez bien\nHugo    9.59  Insuffisant\nInès   16.23  Très bien\nNoah    9.95  Insuffisant\nJade   14.09  Bien\nMalo    8.27  Insuffisant\nSara   14.77  Bien\nYanis   9.82  Insuffisant\n{'Assez bien': 1, 'Bien': 2, 'Insuffisant': 4, 'Très bien': 1}\n```\n\nL'ordre des conditions est essentiel : une moyenne de 17 vérifie aussi `>= 14`, mais `np.select` retient la première condition vraie, « Très bien ». La méthode `tolist()` convertit un tableau en liste Python, pour un affichage plus simple du dictionnaire.\n\n## Étape 5 — Le classement\n\n`np.argsort` sur les moyennes, inversé, donne l'ordre du meilleur au moins bon :\n\n```python\nimport numpy as np\n\neleves = np.array([\"Lina\", \"Hugo\", \"Inès\", \"Noah\", \"Jade\", \"Malo\", \"Sara\", \"Yanis\"])\ncoefs = np.array([4, 3, 2, 2])\nnotes = np.array([[14.5, 12.0, 11.0, 16.0], [8.0, 9.5, 12.5, 10.0], [17.0, 15.5, 14.0, 18.0],\n                  [11.0, 7.5, 9.0, 12.5], [12.5, 16.0, 15.5, 13.0], [6.5, 10.0, 8.0, 9.5],\n                  [15.0, 13.5, 17.0, 14.0], [10.0, 11.0, 10.5, 7.0]])\nmoyennes = notes @ coefs / coefs.sum()\nordre = np.argsort(moyennes)[::-1]\nfor rang, i in enumerate(ordre, start=1):\n    print(f\"{rang}. {eleves[i]:6} {moyennes[i]:.2f}\")\n```\n\n```text\n1. Inès   16.23\n2. Sara   14.77\n3. Jade   14.09\n4. Lina   13.45\n5. Noah   9.95\n6. Yanis  9.82\n7. Hugo   9.59\n8. Malo   8.27\n```\n\n> En cas d'égalité parfaite entre deux moyennes, l'ordre entre les ex æquo dépend de l'algorithme de tri. Pour un classement officiel, définissez une règle de départage explicite (par exemple la note de la matière au plus fort coefficient).\n\n## Étape 6 — Points forts et points faibles\n\nPour chaque élève, on compare chaque note à **sa propre** moyenne simple, grâce à `keepdims=True`, puis on repère la matière la plus forte et la plus faible avec `argmax` et `argmin` selon `axis=1`. On signale aussi les élèves ayant au moins une note sous 8 :\n\n```python\nimport numpy as np\n\neleves = np.array([\"Lina\", \"Hugo\", \"Inès\", \"Noah\", \"Jade\", \"Malo\", \"Sara\", \"Yanis\"])\nmatieres = np.array([\"Maths\", \"Français\", \"Histoire\", \"Anglais\"])\nnotes = np.array([[14.5, 12.0, 11.0, 16.0], [8.0, 9.5, 12.5, 10.0], [17.0, 15.5, 14.0, 18.0],\n                  [11.0, 7.5, 9.0, 12.5], [12.5, 16.0, 15.5, 13.0], [6.5, 10.0, 8.0, 9.5],\n                  [15.0, 13.5, 17.0, 14.0], [10.0, 11.0, 10.5, 7.0]])\necarts = notes - notes.mean(axis=1, keepdims=True)\nfort = matieres[ecarts.argmax(axis=1)]\nfaible = matieres[ecarts.argmin(axis=1)]\nfor nom, f, fa in zip(eleves, fort, faible):\n    print(f\"{nom:6} point fort : {f:9} point faible : {fa}\")\nalerte = (notes < 8).any(axis=1)\nprint(\"À accompagner :\", eleves[alerte])\n```\n\n```text\nLina   point fort : Anglais   point faible : Histoire\nHugo   point fort : Histoire  point faible : Maths\nInès   point fort : Anglais   point faible : Histoire\nNoah   point fort : Anglais   point faible : Français\nJade   point fort : Français  point faible : Maths\nMalo   point fort : Français  point faible : Maths\nSara   point fort : Histoire  point faible : Français\nYanis  point fort : Français  point faible : Anglais\nÀ accompagner : ['Noah' 'Malo' 'Yanis']\n```\n\n## Étape 7 — Passer à l'échelle\n\nLe même code fonctionne pour une promotion entière. Simulons 300 élèves avec une graine fixée : notes suivant une loi normale de moyenne 11 et d'écart type 3,5, bornées à `[0, 20]` avec `np.clip` et arrondies au demi-point.\n\n```python\nimport numpy as np\n\nrng = np.random.default_rng(42)\ncoefs = np.array([4, 3, 2, 2])\nbrut = rng.normal(11, 3.5, size=(300, 4))\nnotes = np.round(np.clip(brut, 0, 20) * 2) / 2\nmoyennes = notes @ coefs / coefs.sum()\n\nprint(\"Forme :\", notes.shape)\nprint(\"Moyenne de la promotion :\", round(moyennes.mean(), 2))\nprint(\"Médiane :\", round(np.median(moyennes), 2))\nprint(\"Taux de réussite :\", round((moyennes >= 10).mean() * 100, 1), \"%\")\nprint(f\"Meilleure moyenne : {moyennes.max():.2f} (élève n° {moyennes.argmax()})\")\nbornes = np.array([0, 8, 10, 12, 14, 16, 20.01])\neffectifs = [int(((moyennes >= bas) & (moyennes < haut)).sum()) for bas, haut in zip(bornes[:-1], bornes[1:])]\nprint(\"Répartition :\", effectifs)\n```\n\n```text\nForme : (300, 4)\nMoyenne de la promotion : 10.9\nMédiane : 10.93\nTaux de réussite : 68.3 %\nMeilleure moyenne : 15.68 (élève n° 113)\nRépartition : [15, 80, 119, 71, 15, 0]\n```\n\nArrondir au demi-point se fait en multipliant par 2, en arrondissant à l'entier, puis en divisant par 2. La dernière borne, 20.01, permet d'inclure une éventuelle moyenne de 20 dans la dernière tranche. Les tranches de la répartition sont : `[0, 8[`, `[8, 10[`, `[10, 12[`, `[12, 14[`, `[14, 16[` et `[16, 20]`.\n\n> Les données étant simulées, ces chiffres ne décrivent aucune classe réelle. Ils montrent simplement que le même code traite 8 ou 300 élèves sans modification.\n\n## Étape 8 — Tout rassembler dans une fonction\n\nPour réutiliser l'analyse, on l'encapsule dans une fonction qui renvoie un dictionnaire de résultats :\n\n```python\nimport numpy as np\n\ndef analyser(notes, coefs, seuil=10):\n    # Renvoie les indicateurs principaux d'une classe (notes : élèves x matières).\n    notes = np.asarray(notes, dtype=float)\n    coefs = np.asarray(coefs, dtype=float)\n    if notes.ndim != 2 or notes.shape[1] != coefs.size:\n        raise ValueError(\"forme des notes incompatible avec les coefficients\")\n    moyennes = notes @ coefs / coefs.sum()\n    return {\n        \"moyennes\": np.round(moyennes, 2),\n        \"moyenne_classe\": round(float(moyennes.mean()), 2),\n        \"reussite_pct\": round(float((moyennes >= seuil).mean() * 100), 1),\n        \"moyenne_par_matiere\": np.round(notes.mean(axis=0), 2),\n        \"rang\": np.argsort(moyennes)[::-1],\n    }\n\nresultats = analyser([[12, 15, 9], [18, 14, 11], [8, 10, 13]], [2, 1, 1])\nfor cle, valeur in resultats.items():\n    print(cle, \":\", valeur)\n```\n\n```text\nmoyennes : [12.   15.25  9.75]\nmoyenne_classe : 12.33\nreussite_pct : 66.7\nmoyenne_par_matiere : [12.67 13.   11.  ]\nrang : [1 0 2]\n```\n\n`np.asarray` accepte aussi bien une liste qu'un tableau, et la vérification de forme produit un message clair au lieu d'une erreur de broadcasting obscure.\n\n## À retenir\n\n- Organisez les données en matrice (une ligne par individu, une colonne par variable) et vérifiez-les dès le départ.\n- `notes @ coefs / coefs.sum()` calcule toutes les moyennes pondérées en une ligne.\n- `axis=0` résume par matière, `axis=1` par élève ; `keepdims=True` permet de comparer chaque note à la moyenne de l'élève.\n- `np.select` attribue des catégories selon plusieurs seuils ; `np.argsort(...)[::-1]` classe.\n- Un code vectorisé passe sans modification de 8 à des centaines d'élèves ; une graine fixée rend la simulation reproductible.\n\n## Pour aller plus loin\n\n### Défi 1 — Matière la plus réussie\n\nAvec les données de l'étape 1, affichez la matière où la proportion de notes supérieures ou égales à 12 est la plus forte.\n\n```solution-python\nimport numpy as np\n\nmatieres = np.array([\"Maths\", \"Français\", \"Histoire\", \"Anglais\"])\nnotes = np.array([[14.5, 12.0, 11.0, 16.0], [8.0, 9.5, 12.5, 10.0], [17.0, 15.5, 14.0, 18.0],\n                  [11.0, 7.5, 9.0, 12.5], [12.5, 16.0, 15.5, 13.0], [6.5, 10.0, 8.0, 9.5],\n                  [15.0, 13.5, 17.0, 14.0], [10.0, 11.0, 10.5, 7.0]])\ntaux = (notes >= 12).mean(axis=0)\nprint(taux)\nprint(matieres[taux.argmax()])\n```\n\n```text\n[0.5   0.5   0.5   0.625]\nAnglais\n```\n\n### Défi 2 — Simuler un changement de coefficients\n\nQue deviennent les moyennes si toutes les matières ont le coefficient 1 ? Affichez les élèves dont la mention changerait de « admis » (moyenne ≥ 10) à « non admis », ou l'inverse.\n\n```solution-python\nimport numpy as np\n\neleves = np.array([\"Lina\", \"Hugo\", \"Inès\", \"Noah\", \"Jade\", \"Malo\", \"Sara\", \"Yanis\"])\nnotes = np.array([[14.5, 12.0, 11.0, 16.0], [8.0, 9.5, 12.5, 10.0], [17.0, 15.5, 14.0, 18.0],\n                  [11.0, 7.5, 9.0, 12.5], [12.5, 16.0, 15.5, 13.0], [6.5, 10.0, 8.0, 9.5],\n                  [15.0, 13.5, 17.0, 14.0], [10.0, 11.0, 10.5, 7.0]])\navant = notes @ np.array([4, 3, 2, 2]) / 11\napres = notes.mean(axis=1)\nchange = (avant >= 10) != (apres >= 10)\nprint(np.round(avant, 2))\nprint(np.round(apres, 2))\nprint(\"Statut modifié :\", eleves[change])\n```\n\n```text\n[13.45  9.59 16.23  9.95 14.09  8.27 14.77  9.82]\n[13.38 10.   16.12 10.   14.25  8.5  14.88  9.62]\nStatut modifié : ['Hugo' 'Noah']\n```\n\nComparer deux masques avec `!=` revient à un « ou exclusif » : vrai quand exactement un des deux est vrai.",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "2ffd017d-d022-5fbf-84fa-05aba9b354f0",
+    "title": "Quiz — Aléatoire, performances et mini-projet",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "4250b3d6-40d4-5adc-b2da-2a2f1f33b273",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle est la façon recommandée de créer un générateur aléatoire reproductible ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b414e058-69be-5a5a-a70e-2bb1206240b5",
+        "position": 1,
+        "label": "rng = np.random.default_rng(42)"
+       },
+       {
+        "id": "ede97040-5d5b-57f4-a611-9f9283285ed0",
+        "position": 2,
+        "label": "rng = np.random(42)"
+       },
+       {
+        "id": "58fcc5d4-46af-5601-af9d-8fbedc0e3f4f",
+        "position": 3,
+        "label": "rng = random.seed(42)"
+       },
+       {
+        "id": "051092e8-4313-529f-baa9-bb6a3537bac2",
+        "position": 4,
+        "label": "rng = np.rng(42)"
+       }
+      ],
+      "correct": [
+       "b414e058-69be-5a5a-a70e-2bb1206240b5"
+      ],
+      "explanation": "default_rng(graine) crée un générateur moderne ; la même graine produit toujours la même suite de tirages."
+     },
+     {
+      "id": "e6036d6e-e9dc-5260-bfc7-263a68ec37a1",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelles valeurs peut produire rng.integers(1, 7, size=5) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d7c0fee9-7a79-5e91-be7f-98cb5ac9fd25",
+        "position": 1,
+        "label": "Des entiers de 1 à 7"
+       },
+       {
+        "id": "961f6fbf-03c5-5d8a-b94a-6754974f68c8",
+        "position": 2,
+        "label": "Des entiers de 1 à 6"
+       },
+       {
+        "id": "6dd8896e-117e-522b-bb1a-192125ae5f7e",
+        "position": 3,
+        "label": "Des décimaux entre 1 et 7"
+       },
+       {
+        "id": "64712a02-58a1-5149-b18d-ef4e055e5dd2",
+        "position": 4,
+        "label": "Des entiers de 0 à 6"
+       }
+      ],
+      "correct": [
+       "961f6fbf-03c5-5d8a-b94a-6754974f68c8"
+      ],
+      "explanation": "La borne haute de integers est exclue (comme pour range) : on obtient des entiers de 1 à 6, comme un dé."
+     },
+     {
+      "id": "11cbeab8-37de-5c7d-9961-960cef344b17",
+      "position": 3,
+      "kind": "true_false",
+      "prompt": "Deux générateurs créés avec np.random.default_rng(42) produisent la même suite de nombres.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "aef0f450-e880-5ae1-b42e-89cb423f9a45",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "aa2a68cf-94a3-5c97-9b43-223f10ab032b",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "aef0f450-e880-5ae1-b42e-89cb423f9a45"
+      ],
+      "explanation": "Les nombres sont pseudo-aléatoires : ils sont calculés à partir de la graine. Même graine, même suite : c'est ce qui rend une expérience reproductible."
+     },
+     {
+      "id": "ab8ed7bf-9f07-514d-a332-a861e24a943b",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Quelles instructions tirent 3 élèves différents dans le tableau eleves ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "05bc1c4f-8042-5df4-9539-39ba058c870b",
+        "position": 1,
+        "label": "rng.choice(eleves, size=3, replace=False)"
+       },
+       {
+        "id": "ec9f8f8b-fddc-56f2-a8c7-7608be6d67e7",
+        "position": 2,
+        "label": "rng.choice(eleves, size=3)"
+       },
+       {
+        "id": "16177f52-2ad6-5534-9d49-d2a56edcfcce",
+        "position": 3,
+        "label": "rng.permutation(eleves)[:3]"
+       },
+       {
+        "id": "8b061fbd-8eba-5a43-a1e9-8aa5050f4dee",
+        "position": 4,
+        "label": "rng.integers(0, 3)"
+       }
+      ],
+      "correct": [
+       "05bc1c4f-8042-5df4-9539-39ba058c870b",
+       "16177f52-2ad6-5534-9d49-d2a56edcfcce"
+      ],
+      "explanation": "replace=False interdit les doublons, et les 3 premiers éléments d'une permutation sont forcément distincts. Par défaut, choice tire avec remise (doublons possibles) ; integers(0, 3) ne renvoie qu'un nombre."
+     },
+     {
+      "id": "19efdf1e-d021-5a61-81d2-10fafc83b849",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que génère rng.normal(170, 8, 1000) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e6da1a2a-b671-5f91-9dfa-8f3ab950da31",
+        "position": 1,
+        "label": "1000 valeurs entre 162 et 178"
+       },
+       {
+        "id": "eeb7f2e8-28a2-5dda-8427-bfc80e175bf8",
+        "position": 2,
+        "label": "1000 valeurs d'une loi normale de moyenne 170 et d'écart type 8"
+       },
+       {
+        "id": "84f9b6e7-9911-594a-8108-e321296cd39e",
+        "position": 3,
+        "label": "8 valeurs de moyenne 170"
+       },
+       {
+        "id": "e369c862-c8fa-5ee2-94dc-32d99e257e4b",
+        "position": 4,
+        "label": "1000 entiers entre 170 et 8"
+       }
+      ],
+      "correct": [
+       "eeb7f2e8-28a2-5dda-8427-bfc80e175bf8"
+      ],
+      "explanation": "Les paramètres sont la moyenne, l'écart type et le nombre de tirages. Les valeurs ne sont pas bornées : environ 68 % tombent entre 162 et 178."
+     },
+     {
+      "id": "1aa847de-1a6d-510f-a6c5-0ae34193bd21",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Pourquoi les calculs NumPy sont-ils généralement plus rapides qu'une boucle sur une liste ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c4ff7714-1d35-5ab7-b3dd-1f970f9cc5d3",
+        "position": 1,
+        "label": "Les éléments ont un type unique connu à l'avance"
+       },
+       {
+        "id": "5b243d82-2716-51af-9c93-f333e8a46d03",
+        "position": 2,
+        "label": "Les données sont rangées de façon contiguë en mémoire"
+       },
+       {
+        "id": "db4feabc-c0f5-5118-92d9-9d0f17c4f042",
+        "position": 3,
+        "label": "Les boucles sont exécutées par du code compilé"
+       },
+       {
+        "id": "7c19d05b-ce19-5d0d-8195-39de2f38c9a0",
+        "position": 4,
+        "label": "NumPy utilise toujours la carte graphique"
+       }
+      ],
+      "correct": [
+       "c4ff7714-1d35-5ab7-b3dd-1f970f9cc5d3",
+       "5b243d82-2716-51af-9c93-f333e8a46d03",
+       "db4feabc-c0f5-5118-92d9-9d0f17c4f042"
+      ],
+      "explanation": "Type unique, mémoire contiguë et boucles compilées expliquent le gain. NumPy calcule sur le processeur ; il n'utilise pas la carte graphique."
+     },
+     {
+      "id": "ef3703f2-ca47-5e7e-babf-2d4c26d380c2",
+      "position": 7,
+      "kind": "true_false",
+      "prompt": "np.vectorize transforme une fonction Python en calcul compilé aussi rapide qu'une ufunc.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "486372a2-885e-511d-931e-0484edb97e9d",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "0516097b-31be-55f4-989c-0ecfd269b2aa",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "0516097b-31be-55f4-989c-0ecfd269b2aa"
+      ],
+      "explanation": "np.vectorize est une commodité d'écriture : il exécute toujours une boucle Python en interne. Pour gagner du temps, il faut une vraie formule vectorisée."
+     },
+     {
+      "id": "744f02d1-0f44-5363-899a-7cbb66e3c75d",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle instruction remplace cette boucle ?",
+      "code": "for i in range(len(p)):\n    if p[i] > 100:\n        p[i] = 100",
+      "points": 2,
+      "options": [
+       {
+        "id": "b2e80f80-178c-5cfb-952c-6371479d15ef",
+        "position": 1,
+        "label": "p = np.max(p, 100)"
+       },
+       {
+        "id": "b021502c-9aa4-5d3f-85b0-8480b4130398",
+        "position": 2,
+        "label": "p = np.minimum(p, 100)"
+       },
+       {
+        "id": "4844281a-3001-5b75-87a5-a89cc9b6316c",
+        "position": 3,
+        "label": "p = np.maximum(p, 100)"
+       },
+       {
+        "id": "e0b495ec-474f-5969-b6e2-0448e896c016",
+        "position": 4,
+        "label": "p = p[p <= 100]"
+       }
+      ],
+      "correct": [
+       "b021502c-9aa4-5d3f-85b0-8480b4130398"
+      ],
+      "explanation": "np.minimum compare chaque élément à 100 et garde le plus petit : les valeurs au-dessus de 100 sont ramenées à 100. p[p <= 100] supprimerait des éléments au lieu de les plafonner."
+     },
+     {
+      "id": "7b216db6-3e6c-5402-8678-7b43be7eda62",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Dans le mini-projet, que calcule notes @ coefs / coefs.sum() pour une matrice notes (élèves × matières) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ae1a52bc-148c-5f1a-87d3-0ab952308645",
+        "position": 1,
+        "label": "La moyenne de chaque matière"
+       },
+       {
+        "id": "ca1be431-3e02-5f8c-baea-957dacf75147",
+        "position": 2,
+        "label": "La moyenne pondérée de chaque élève"
+       },
+       {
+        "id": "55d80529-6644-51ca-bf0f-91e38d901654",
+        "position": 3,
+        "label": "La note maximale de chaque élève"
+       },
+       {
+        "id": "7917ad4f-92f4-5382-aed5-2b74632f1de9",
+        "position": 4,
+        "label": "Le classement des élèves"
+       }
+      ],
+      "correct": [
+       "ca1be431-3e02-5f8c-baea-957dacf75147"
+      ],
+      "explanation": "Chaque ligne (un élève) est multipliée par les coefficients puis sommée ; divisée par la somme des coefficients, on obtient la moyenne pondérée de l'élève."
+     },
+     {
+      "id": "5bf525c2-e8f2-5a55-be8b-9d5194b6e85d",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Avec np.select([m >= 16, m >= 14, m >= 12], ['TB', 'B', 'AB'], default='-'), quelle mention reçoit une moyenne de 17 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6fc16277-c6ee-5e41-894e-02be109b91b3",
+        "position": 1,
+        "label": "B"
+       },
+       {
+        "id": "d14ad660-1330-5052-be27-0f8d49f897f6",
+        "position": 2,
+        "label": "AB"
+       },
+       {
+        "id": "ce301bc6-c9f0-5213-8478-1cdc19f67484",
+        "position": 3,
+        "label": "TB"
+       },
+       {
+        "id": "aee28c41-babf-53c5-87c5-0c9e30cad418",
+        "position": 4,
+        "label": "Les trois"
+       }
+      ],
+      "correct": [
+       "ce301bc6-c9f0-5213-8478-1cdc19f67484"
+      ],
+      "explanation": "np.select retient la première condition vraie dans l'ordre de la liste : 17 >= 16 est vrai, donc la mention est TB, même si les conditions suivantes sont aussi vraies."
+     }
+    ]
+   }
+  }
+ ]
+}
