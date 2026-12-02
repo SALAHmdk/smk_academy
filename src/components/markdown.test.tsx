@@ -50,10 +50,17 @@ describe("Markdown des leçons", () => {
 
 describe("alias des corrections", () => {
   it("colore les corrections de chaque langage enseigné", () => {
-    for (const lang of ["c", "java", "ts", "jsx", "cpp", "rust", "go", "php", "kotlin", "swift", "csharp", "r", "bash"]) {
+    for (const lang of ["c", "java", "ts", "jsx", "cpp", "rust", "go", "php", "kotlin", "swift", "csharp", "r", "bash", "plsql"]) {
       const html = renderToStaticMarkup(<Markdown source={"```solution-" + lang + "\nint x = 1;\n```"} />);
       expect(html).toContain("Voir la correction");
       expect(html).toContain("hljs");
     }
+  });
+});
+
+describe("langages inconnus", () => {
+  it("colore un bloc plsql comme du SQL", () => {
+    const html = renderToStaticMarkup(<Markdown source={"```plsql\nBEGIN NULL; END;\n```"} />);
+    expect(html).toContain("hljs-keyword");
   });
 });

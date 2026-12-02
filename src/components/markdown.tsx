@@ -8,7 +8,7 @@ type CodeElement = ReactElement<{ className?: string; children?: ReactNode }>;
 // ```solution-<suffixe> → langage highlight.js utilisé pour la coloration.
 const SOLUTION_LANGUAGES: Record<string, string[]> = {
   python: ["", "py", "python"],
-  sql: ["sql"],
+  sql: ["sql", "plsql"],
   plaintext: ["text"],
   javascript: ["js", "jsx", "javascript"],
   typescript: ["ts", "tsx", "typescript"],
@@ -35,6 +35,8 @@ const highlightAliases = Object.fromEntries(
     suffixes.map((s) => (s === "" ? "solution" : `solution-${s}`)),
   ]),
 );
+// Blocs de code hors corrections dont highlight.js ne connaît pas le nom.
+highlightAliases.sql.push("plsql");
 
 const components: Components = {
   // Les blocs ```solution (Python), ```solution-sql, ```solution-text deviennent une correction repliable.
