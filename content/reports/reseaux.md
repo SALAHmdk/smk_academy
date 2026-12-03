@@ -1,0 +1,15 @@
+# Réseaux informatiques — rapport de rédaction
+- Modules / leçons / questions : 5 / 15 / 50 (durée cumulée des leçons : 540 min pour 540 annoncées)
+- Code exécuté : 56 blocs vérifiés (41 `python` + 15 `solution-python`, tous suivis de leur sortie réelle), 0 avertissement, 0 échec (`check_code_blocks.py`). `validate_course.py` : OK.
+  - Tous les calculs d'adressage (masques, réseau, broadcast, plages, nombre d'hôtes, sous-réseaux, VLSM, chevauchements, agrégation, IPv6, plan du mini-projet) passent par le module `ipaddress` dans des blocs exécutés.
+  - Les sockets TCP/UDP et les serveurs `http.server` n'utilisent que 127.0.0.1, sur un port choisi par le système (port 0) ; des threads les arrêtent tout seuls. Aucune sortie ne dépend du port obtenu.
+- Non exécutable ici :
+  - 11 blocs `bash` (ip, ping, traceroute, nslookup, dig, ss, nmcli, ufw, ip route add). Ni les outils ni l'accès réseau ne sont disponibles dans le bac à sable. Les blocs `text` qui les suivent sont des **exemples illustratifs**, présentés comme tels dans les leçons. Ils utilisent des adresses privées de LAN, des adresses de documentation (192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24, 2001:db8::/32) et example.com. Leur format suit celui d'iputils, iproute2, traceroute et dig, de mémoire : il n'a pas été comparé à une vraie sortie.
+  - Les commandes d'administration (ufw, ip route add) sont décrites, pas exécutées.
+- Points d'attention pour la relecture :
+  - `ipaddress.is_private` est plus large que la RFC 1918 (adresses de documentation, bouclage, lien local → True). La leçon M2 L2 le dit, et l'exercice teste donc la RFC 1918 avec des réseaux explicites. Ce comportement est celui de Python 3.13 ; il a déjà changé selon les versions (3.12.4+ / 3.13).
+  - L'en-tête `Content-Type` de la réponse 404 de `http.server` (`text/html;charset=utf-8`) et la version minimale TLS par défaut (`TLSv1_2`) sont des sorties de Python 3.13. D'autres versions de Python peuvent donner autre chose.
+  - Valeurs données comme ordres de grandeur et non comme normes : seuils de signal Wi-Fi (−50 / −75 à −80 dBm) ; renouvellement du bail DHCP « en général » à mi-durée ; plage éphémère de Linux décrite sans chiffres.
+  - Wi-Fi : le recouvrement des canaux est simplifié (largeur de 20 MHz). La recommandation 1/6/11 vient historiquement de signaux d'environ 22 MHz. Le tableau des générations ne donne aucun débit.
+  - Longueurs : http-https-tls ≈ 11 700 caractères et le mini-projet (M5 L3) ≈ 14 700. Les deux dépassent les 11 000 recommandés mais restent sous la limite de 16 000. Comme le contrôle l'autorise, le mini-projet n'a pas de section Exercices : il propose à la place « Pour aller plus loin ».
+  - Le mini-projet (entreprise fictive « Atelier Lumen ») utilise 10.42.0.0/23 et 2001:db8:42::/48. Dans ce dernier, les numéros de VLAN sont recopiés dans le 4e groupe (lus en hexadécimal), ce que la leçon signale.
