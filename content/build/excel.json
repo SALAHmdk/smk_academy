@@ -1,0 +1,1909 @@
+{
+ "course": {
+  "slug": "excel",
+  "title": "Excel",
+  "subtitle": "Formules, tableaux croisés et graphiques.",
+  "description": "Apprenez à utiliser Excel avec méthode, de la première cellule saisie jusqu'au tableau de bord. Un seul classeur d'exemple, les ventes d'une papeterie fictive, vous accompagne tout au long de la formation : formules essentielles, calculs conditionnels, fonctions de recherche, tableaux croisés dynamiques et graphiques. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 480,
+  "objectives": [
+   "Utiliser les formules essentielles (calculs, conditions, recherches, textes et dates)",
+   "Construire des tableaux croisés dynamiques pour résumer des données",
+   "Créer des graphiques lisibles et un petit tableau de bord"
+  ],
+  "prerequisites": [
+   "Aucun prérequis",
+   "Avoir accès à Microsoft Excel (version de bureau ou Excel pour le web)"
+  ],
+  "is_premium": false,
+  "position": 50,
+  "status": "published",
+  "id": "b194766c-2d16-543d-ae77-6b3d68bfed39",
+  "category_slug": "business-intelligence",
+  "topic": "Excel",
+  "cover_label": "Xl"
+ },
+ "modules": [
+  {
+   "id": "e4876122-18a9-572a-bf46-7f9b6918fcae",
+   "position": 1,
+   "title": "Prendre en main Excel",
+   "description": "Se repérer dans un classeur, saisir des données, écrire ses premières formules et organiser un tableau.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "23935c51-6ec5-5297-8a55-9ae624472523",
+     "slug": "decouvrir-excel",
+     "title": "Découvrir Excel et son interface",
+     "summary": "Classeur, feuilles, cellules, ruban, types de données et le classeur de la formation.",
+     "content_md": "## À quoi sert Excel ?\n\nMicrosoft Excel est un **tableur** : un logiciel qui range des informations dans une grille et qui fait des calculs sur ces informations. On l'utilise pour suivre un budget, des ventes, des stocks, des notes, des heures de travail… Sa force tient en une idée : quand une donnée change, tous les calculs qui en dépendent se mettent à jour automatiquement.\n\nCette formation utilise **Excel en français**. Les noms des fonctions, des menus et des boutons sont donc ceux de la version française. Lorsque c'est utile, l'équivalent de la version anglaise est indiqué une fois entre parenthèses, car vous rencontrerez souvent des tutoriels en anglais.\n\n> Les captures d'écran ne sont pas nécessaires : chaque manipulation est décrite pas à pas. L'emplacement exact de certains boutons peut varier légèrement selon votre version d'Excel (Microsoft 365, Excel 2021, Excel pour le web, Mac), mais les noms restent les mêmes.\n\n## Classeur, feuilles et cellules\n\n- Un fichier Excel s'appelle un **classeur** (*workbook*). Il porte l'extension `.xlsx`.\n- Un classeur contient une ou plusieurs **feuilles** (*worksheets*), visibles sous forme d'onglets en bas de la fenêtre. Double-cliquez sur un onglet pour le renommer.\n- Chaque feuille est une grille de **colonnes** désignées par des lettres (A, B, C… puis AA, AB…) et de **lignes** numérotées (1, 2, 3…).\n- L'intersection d'une colonne et d'une ligne est une **cellule**. Son **adresse** (ou **référence**) est la lettre de la colonne suivie du numéro de ligne : `B3` est la cellule de la colonne B, ligne 3.\n- Un ensemble rectangulaire de cellules est une **plage**, notée avec deux-points : `A1:H17` va de A1 (en haut à gauche) à H17 (en bas à droite).\n\n## Le tour de l'écran\n\nEn haut de la fenêtre se trouve le **ruban** : une barre d'onglets qui regroupe toutes les commandes.\n\n| Onglet | Ce que vous y trouvez |\n|---|---|\n| **Accueil** | police, alignement, formats de nombre, mise en forme conditionnelle, Somme automatique, Trier et filtrer |\n| **Insertion** | tableaux, tableaux croisés dynamiques, graphiques, segments |\n| **Formules** | bibliothèque de fonctions, noms définis, audit des formules |\n| **Données** | trier, filtrer, supprimer les doublons, validation des données |\n| **Affichage** | figer les volets, zoom, quadrillage |\n\nSous le ruban, deux zones sont essentielles :\n\n- la **zone Nom**, à gauche, affiche l'adresse de la cellule sélectionnée (par exemple `B3`) ;\n- la **barre de formule**, à droite de la zone Nom, affiche le **contenu réel** de la cellule. C'est là que vous verrez une formule, alors que la cellule elle-même affiche son résultat.\n\n## Saisir des données\n\n1. Cliquez sur une cellule pour la sélectionner.\n2. Tapez votre valeur.\n3. Validez avec **Entrée** (la sélection descend d'une ligne) ou **Tab** (elle passe à droite).\n4. Pour corriger une cellule, sélectionnez-la et appuyez sur **F2**, ou double-cliquez dessus. Pour l'effacer, appuyez sur **Suppr**.\n\nExcel reconnaît automatiquement trois grands types de valeurs :\n\n| Type | Exemple saisi | Alignement par défaut |\n|---|---|---|\n| Nombre | `3,5` ou `150` | à droite |\n| Texte | `Cahier` | à gauche |\n| Date | `05/01/2026` | à droite (c'est un nombre déguisé) |\n\n> Dans un Excel réglé en français, le séparateur décimal est la **virgule** : tapez `3,5` et non `3.5`. Si vous tapez `3.5`, Excel risque de le prendre pour du texte (aligné à gauche) ou pour une date. Un nombre aligné à gauche est souvent le signe d'une saisie mal reconnue.\n\n## Les dates sont des nombres\n\nExcel stocke chaque date sous la forme d'un **numéro de série** : le nombre de jours écoulés depuis le 1er janvier 1900, qui porte le numéro 1. Le 05/01/2026 correspond ainsi au nombre **46027**. Vous pouvez le constater : saisissez `05/01/2026` dans une cellule, puis choisissez le format **Standard** dans **Accueil > Nombre** : la cellule affiche 46027.\n\nC'est ce qui permet de calculer avec des dates : la différence entre deux dates donne un nombre de jours. Vous l'exploiterez au module 3.\n\n## Le classeur de la formation\n\nToute la formation utilise le même classeur, celui d'une papeterie fictive qui vend à des entreprises. Créez un classeur vide, renommez la première feuille **Ventes** et saisissez-y le tableau suivant à partir de la cellule A1 (la ligne 1 contient les **en-têtes**, les données occupent les lignes 2 à 17).\n\n| | A | B | C | D | E | F | G |\n|---|---|---|---|---|---|---|---|\n| **1** | Date | Vendeur | Région | Produit | Catégorie | Quantité | Prix unitaire |\n| **2** | 05/01/2026 | Amina | Nord | Cahier | Papeterie | 40 | 3,50 |\n| **3** | 08/01/2026 | Sofia | Sud | Lampe | Bureau | 6 | 35,00 |\n| **4** | 12/01/2026 | Lucas | Nord | Chaise | Bureau | 2 | 120,00 |\n| **5** | 15/01/2026 | Karim | Sud | Stylo | Papeterie | 150 | 1,20 |\n| **6** | 22/01/2026 | Amina | Nord | Agenda | Papeterie | 15 | 12,00 |\n| **7** | 29/01/2026 | Sofia | Sud | Cahier | Papeterie | 60 | 3,50 |\n| **8** | 03/02/2026 | Karim | Sud | Chaise | Bureau | 3 | 120,00 |\n| **9** | 10/02/2026 | Lucas | Nord | Stylo | Papeterie | 250 | 1,20 |\n| **10** | 14/02/2026 | Amina | Nord | Lampe | Bureau | 4 | 35,00 |\n| **11** | 19/02/2026 | Sofia | Sud | Agenda | Papeterie | 25 | 12,00 |\n| **12** | 24/02/2026 | Lucas | Nord | Cahier | Papeterie | 80 | 3,50 |\n| **13** | 02/03/2026 | Karim | Sud | Lampe | Bureau | 8 | 35,00 |\n| **14** | 09/03/2026 | Amina | Nord | Chaise | Bureau | 1 | 120,00 |\n| **15** | 16/03/2026 | Sofia | Sud | Stylo | Papeterie | 90 | 1,20 |\n| **16** | 23/03/2026 | Karim | Sud | Agenda | Papeterie | 10 | 12,00 |\n| **17** | 30/03/2026 | Lucas | Nord | Lampe | Bureau | 5 | 35,00 |\n\nChaque **ligne** décrit une vente, chaque **colonne** une caractéristique de la vente. Cette organisation « une ligne par enregistrement, une colonne par information » est la clé de tout ce qui suit : formules, tris, filtres et tableaux croisés dynamiques en dépendent.\n\nConseils de saisie :\n\n- tapez les prix sans le symbole € : le format monétaire sera appliqué à la leçon 3 ;\n- saisissez `3,5` : l'affichage `3,50` viendra du format ;\n- n'insérez **aucune ligne vide** et ne fusionnez aucune cellule dans le tableau.\n\n## Enregistrer son travail\n\nChoisissez **Fichier > Enregistrer sous**, donnez un nom (par exemple `ventes-papeterie`) et gardez le format **Classeur Excel (.xlsx)**. Le format **CSV** existe aussi : il ne conserve qu'une seule feuille, sans formules ni mise en forme. Réservez-le à l'échange de données avec d'autres logiciels.\n\n> Pensez à enregistrer régulièrement avec **Ctrl+S**. Avec un classeur stocké sur OneDrive ou SharePoint, l'enregistrement automatique peut être activé en haut à gauche de la fenêtre.\n\n## À retenir\n\n- Un **classeur** contient des **feuilles** ; une feuille est une grille de **cellules** repérées par une adresse comme `B3`.\n- Une **plage** se note `A1:H17` (coin supérieur gauche, deux-points, coin inférieur droit).\n- La **barre de formule** montre le contenu réel d'une cellule ; la cellule affiche le résultat.\n- En français, le séparateur décimal est la **virgule** ; un nombre aligné à gauche a sans doute été mal saisi.\n- Une date est un **nombre de jours** : le 05/01/2026 vaut 46027.\n- Organisez vos données avec **une ligne par enregistrement** et **une colonne par information**, sans ligne vide ni cellule fusionnée.\n\n## Exercices\n\n### Exercice 1 — Se repérer\n\nDans la feuille Ventes, donnez : l'adresse de la cellule qui contient le vendeur de la vente du 19/02/2026 ; le contenu de la cellule `F9` ; le nombre de cellules de la plage `A2:G17`.\n\n```solution-text\n- La vente du 19/02/2026 est en ligne 11 ; le vendeur est en colonne B : cellule B11 (Sofia).\n- F9 est la quantité de la vente du 10/02/2026 : 250 (stylos vendus par Lucas).\n- A2:G17 compte 7 colonnes (A à G) et 16 lignes (2 à 17) : 7 × 16 = 112 cellules.\n```\n\n### Exercice 2 — Repérer les saisies douteuses\n\nUn collègue a saisi les valeurs suivantes dans un Excel réglé en français : `12.5` dans une colonne de prix, `Cahier ` (avec une espace à la fin) dans la colonne Produit et `2026-01-05` dans la colonne Date. Lesquelles posent problème et comment le voir ?\n\n```solution-text\n- 12.5 : avec le point, Excel en français peut le prendre pour du texte (aligné à gauche, refusé par les calculs) ou pour une date. Il faut saisir 12,5.\n- « Cahier » suivi d'une espace : invisible à l'écran, mais Excel le considère comme différent de « Cahier ». Les comptages et les tableaux croisés le traiteront à part. La fonction SUPPRESPACE (module 3) corrige ce problème.\n- 2026-01-05 : ce format (année-mois-jour) est en général reconnu comme une date ; vérifiez-le : une date reconnue s'aligne à droite et affiche un nombre (46027) au format Standard.\n```\n\n### Exercice 3 — Les dates sont des nombres\n\nSachant que le 05/01/2026 vaut 46027, quel numéro de série correspond au 30/03/2026 (dernière vente du tableau) ? Combien de jours séparent la première et la dernière vente ?\n\n```solution-text\nDu 05/01 au 30/03/2026, il y a 26 jours restants en janvier (du 5 au 31), 28 jours en février et 30 jours en mars :\n26 + 28 + 30 = 84 jours.\nLe 30/03/2026 vaut donc 46027 + 84 = 46111.\nDans Excel, la formule =A17-A2 renvoie directement 84.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "ec7a3bc3-0dc0-57c2-aa19-607a88fc82c7",
+     "slug": "premieres-formules",
+     "title": "Premières formules et références",
+     "summary": "Opérateurs, recopie, références relatives, absolues et mixtes, messages d'erreur.",
+     "content_md": "## Une formule commence par =\n\nUne **formule** est un calcul que vous demandez à Excel. Elle commence **toujours** par le signe égal `=`. Sans lui, Excel considère votre saisie comme du texte.\n\nDans la feuille Ventes, ajoutez l'en-tête **Montant** en `H1`. Puis, en `H2`, tapez :\n\n```text\n=F2*G2\n```\n\nValidez avec Entrée : la cellule affiche **140** (40 cahiers à 3,50). La barre de formule, elle, montre toujours `=F2*G2`. Si vous modifiez la quantité en F2, le montant se recalcule tout seul : c'est l'intérêt d'écrire `=F2*G2` plutôt que `=40*3,5`.\n\n> Astuce : au lieu de taper `F2`, cliquez sur la cellule F2 pendant la saisie de la formule. Excel insère sa référence et l'encadre de couleur. Moins de fautes de frappe, et vous voyez tout de suite quelles cellules sont utilisées.\n\n## Les opérateurs et leur priorité\n\n| Opérateur | Rôle | Exemple | Résultat |\n|---|---|---|---|\n| `+` | addition | `=2+3` | 5 |\n| `-` | soustraction | `=10-4` | 6 |\n| `*` | multiplication | `=4*3` | 12 |\n| `/` | division | `=10/4` | 2,5 |\n| `^` | puissance | `=2^3` | 8 |\n| `&` | mise bout à bout de textes | `=\"Nord\"&\"-Est\"` | Nord-Est |\n\nComme en mathématiques, la multiplication et la division passent avant l'addition et la soustraction. Les **parenthèses** imposent un autre ordre :\n\n```text\n=2+3*4      → 14   (3*4 d'abord, puis +2)\n=(2+3)*4    → 20   (la parenthèse d'abord)\n```\n\n## Recopier une formule : les références relatives\n\nInutile de retaper la formule pour chaque ligne. Sélectionnez `H2`, puis placez le pointeur sur le petit carré en bas à droite de la cellule : la **poignée de recopie**. Le pointeur devient une croix noire fine. Faites glisser jusqu'à `H17` (ou double-cliquez sur la poignée : Excel recopie jusqu'à la dernière ligne remplie de la colonne voisine).\n\nExcel adapte la formule à chaque ligne :\n\n| Cellule | Formule | Résultat |\n|---|---|---|\n| H2 | `=F2*G2` | 140 |\n| H3 | `=F3*G3` | 210 |\n| H4 | `=F4*G4` | 240 |\n| … | … | … |\n| H17 | `=F17*G17` | 175 |\n\nC'est le principe des **références relatives** : `F2` ne signifie pas vraiment « la cellule F2 », mais « la cellule située deux colonnes à gauche, sur la même ligne ». En recopiant vers le bas, ce décalage est conservé.\n\nVoici la colonne Montant complète, qui servira dans toute la formation :\n\n| Ligne | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Montant | 140 | 210 | 240 | 180 | 180 | 210 | 360 | 300 | 140 | 300 | 280 | 280 | 120 | 108 | 120 | 175 |\n\n## Les références absolues : le signe $\n\nAjoutez un paramètre à côté du tableau : en `J1`, tapez **Taux de TVA**, et en `J2`, tapez `20%`. Nous voulons un montant toutes taxes comprises (TTC) en colonne I. En `I2`, une première idée serait `=H2*(1+J2)`. Cela donne bien 168 pour la ligne 2… mais une fois recopiée vers le bas, la formule de la ligne 3 devient `=H3*(1+J3)`, et `J3` est vide : le taux est perdu.\n\nIl faut **figer** la référence au taux avec le signe dollar `$` :\n\n```text\n=H2*(1+$J$2)\n```\n\n- `$J$2` est une **référence absolue** : elle désigne toujours la cellule J2, quelle que soit la recopie.\n- `H2` reste relative : elle devient H3, H4… en descendant.\n\nRésultats : 168 en I2 (140 × 1,2) et 216 en I5 (180 × 1,2). Si le taux change, modifiez seulement `J2` : toute la colonne se met à jour.\n\n> Raccourci : pendant la saisie d'une formule, placez le curseur sur une référence et appuyez sur **F4** (sous Windows) pour faire défiler `J2` → `$J$2` → `J$2` → `$J2` → `J2`.\n\n## Les références mixtes\n\nUne référence peut être figée sur une seule dimension :\n\n| Notation | Colonne | Ligne |\n|---|---|---|\n| `B2` | relative | relative |\n| `$B$2` | figée | figée |\n| `$B2` | figée | relative |\n| `B$2` | relative | figée |\n\nExemple classique : une table de multiplication. Tapez 1, 2, 3 en `A2:A4` et 1, 2, 3 en `B1:D1`. En `B2`, écrivez `=$A2*B$1` et recopiez vers la droite puis vers le bas jusqu'à `D4`. La colonne A reste figée pour le premier facteur, la ligne 1 pour le second : `D4` contient `=$A4*D$1`, soit 9.\n\n## Les messages d'erreur\n\n| Erreur | Signification | Cause fréquente |\n|---|---|---|\n| `#DIV/0!` | division par zéro | le diviseur est vide ou nul |\n| `#NOM?` | nom inconnu | fonction mal orthographiée, texte sans guillemets |\n| `#VALEUR!` | type de valeur incorrect | calcul sur un texte, par exemple `=\"abc\"*2` |\n| `#REF!` | référence invalide | une cellule utilisée a été supprimée |\n| `#N/A` | valeur non disponible | recherche sans résultat (module 3) |\n| `#####` | colonne trop étroite | ce n'est pas une erreur : élargissez la colonne |\n\nDans la version anglaise, `#NOM?` s'écrit `#NAME?` et `#VALEUR!` s'écrit `#VALUE!`.\n\n> Pour comprendre une formule, sélectionnez sa cellule puis **Formules > Repérer les antécédents** : des flèches montrent les cellules utilisées. **Formules > Afficher les formules** affiche toutes les formules à la place des résultats.\n\n## À retenir\n\n- Une formule commence par `=` ; elle affiche un résultat, la barre de formule montre le calcul.\n- Utilisez des **références** (`=F2*G2`) plutôt que des valeurs recopiées : le calcul suit les données.\n- `*` et `/` passent avant `+` et `-` ; les parenthèses imposent l'ordre.\n- Une référence **relative** se décale à la recopie ; une référence **absolue** (`$J$2`) reste fixe ; une référence **mixte** (`$A2`, `B$1`) fige une seule dimension.\n- **F4** fait défiler les types de références pendant la saisie.\n\n## Exercices\n\n### Exercice 1 — Remise sur quantité\n\nEn colonne V, calculez pour chaque vente un montant remisé de 5 %, en plaçant le taux de remise `5%` dans la cellule `W1`. Écrivez la formule de `V2`, puis donnez le résultat pour la ligne 5 (150 stylos).\n\n```solution-text\nFormule en V2, à recopier jusqu'en V17 :\n=H2*(1-$W$1)\nLa référence au taux est absolue ($W$1) pour rester fixe pendant la recopie.\nLigne 5 : 180 × (1 − 0,05) = 180 × 0,95 = 171.\n```\n\n### Exercice 2 — Trouver l'erreur\n\nUn collègue a écrit `=H2*(1+J2)` en `I2` puis l'a recopiée jusqu'en `I17`. La ligne 2 affiche 168, mais toutes les autres lignes affichent le même montant que la colonne H. Expliquez et corrigez.\n\n```solution-text\nLa référence J2 est relative : recopiée en ligne 3, elle devient J3, puis J4… Ces cellules sont vides, et une cellule vide vaut 0 dans un calcul : le résultat devient H3*(1+0) = H3.\nCorrection : =H2*(1+$J$2), puis recopier à nouveau.\n```\n\n### Exercice 3 — Priorité des opérateurs\n\nSans Excel, donnez le résultat de `=10+20/5`, `=(10+20)/5` et `=2*3^2`.\n\n```solution-text\n=10+20/5 → 20/5 = 4, puis 10 + 4 = 14.\n=(10+20)/5 → 30/5 = 6.\n=2*3^2 → la puissance passe en premier : 3^2 = 9, puis 2 × 9 = 18.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "8adcf73b-e36d-582b-a412-f5e4c01443f8",
+     "slug": "mise-en-forme-tri-filtre",
+     "title": "Mettre en forme, trier, filtrer",
+     "summary": "Formats de nombre, tri, filtres, tableaux Excel et validation des données.",
+     "content_md": "## Pourquoi la mise en forme compte\n\nUne donnée bien présentée se lit plus vite et provoque moins d'erreurs. La mise en forme ne change **jamais** la valeur stockée : elle ne change que l'**affichage**. Gardez cette distinction en tête, elle explique bien des surprises.\n\n## Les formats de nombre\n\nSélectionnez une plage, puis ouvrez la liste déroulante du groupe **Accueil > Nombre** (elle affiche « Standard » par défaut).\n\n| Format | Valeur stockée | Affichage |\n|---|---|---|\n| Standard | 3,5 | 3,5 |\n| Nombre (2 décimales) | 3,5 | 3,50 |\n| Monétaire | 3,5 | 3,50 € |\n| Pourcentage | 0,2 | 20 % |\n| Date courte | 46027 | 05/01/2026 |\n| Date longue | 46027 | lundi 5 janvier 2026 |\n\nAppliquez au classeur de la formation :\n\n1. Sélectionnez `G2:I17` (prix unitaire, montant, montant TTC) et choisissez **Monétaire**.\n2. Sélectionnez `J2` et choisissez **Pourcentage** (il l'est déjà si vous avez tapé `20%`).\n3. Vérifiez que `A2:A17` est au format **Date courte**.\n\nLes boutons **Ajouter une décimale** et **Réduire les décimales** du même groupe ajustent l'affichage. Pour des formats plus fins, cliquez sur la petite flèche en bas à droite du groupe Nombre : la boîte **Format de cellule** s'ouvre (raccourci **Ctrl+1** sous Windows).\n\n> Le format n'arrondit pas la valeur. Si une cellule contient 208,9375 et affiche 208,94, c'est bien 208,9375 qui sera utilisé dans les calculs. Pour arrondir réellement, on utilise la fonction ARRONDI (module 2).\n\n## Rendre le tableau lisible\n\n- **Largeur de colonne** : double-cliquez sur la bordure droite de l'en-tête de colonne (entre les lettres A et B, par exemple) pour l'ajuster au contenu.\n- **En-têtes** : mettez la ligne 1 en gras (**Ctrl+G** dans l'Excel français) et ajoutez une couleur de remplissage discrète.\n- **Alignement** : laissez les nombres alignés à droite, ils se comparent mieux.\n- **Figer les volets** : pour garder la ligne d'en-têtes visible quand vous faites défiler un long tableau, choisissez **Affichage > Figer les volets > Figer la ligne supérieure**.\n\n## Trier les données\n\nPour classer les ventes par montant décroissant :\n\n1. Cliquez sur **une seule cellule** de la colonne Montant (inutile de sélectionner le tableau : Excel détecte la plage).\n2. Choisissez **Données > Trier de Z à A** (pour une colonne de nombres, l'info-bulle indique « Trier du plus grand au plus petit »).\n\nLes trois premières lignes deviennent :\n\n| Date | Vendeur | Produit | Montant |\n|---|---|---|---|\n| 03/02/2026 | Karim | Chaise | 360,00 € |\n| 10/02/2026 | Lucas | Stylo | 300,00 € |\n| 19/02/2026 | Sofia | Agenda | 300,00 € |\n\nPour trier sur plusieurs critères (par exemple par Région, puis par Montant décroissant), utilisez **Données > Trier** : la boîte de dialogue permet d'**ajouter des niveaux**.\n\n> Ne triez jamais une seule colonne isolée en ignorant l'avertissement d'Excel : les autres colonnes ne suivraient pas, et chaque vente serait mélangée avec les informations d'une autre. Si Excel propose « Étendre la sélection », acceptez.\n\n## Filtrer les données\n\nUn **filtre** masque temporairement les lignes qui ne vous intéressent pas, sans les supprimer.\n\n1. Cliquez dans le tableau, puis **Données > Filtrer** (**Ctrl+Maj+L**). Des flèches apparaissent dans les en-têtes.\n2. Cliquez sur la flèche de **Région**, décochez **(Sélectionner tout)**, cochez **Sud**, puis **OK**.\n\nIl reste 8 lignes visibles : celles de Sofia et de Karim. Les numéros de ligne s'affichent en bleu pour signaler le filtre. Pour un critère numérique, la flèche propose **Filtres numériques** (par exemple « Supérieur ou égal à… 200 »). Pour tout réafficher : **Données > Effacer**.\n\n## Mettre sous forme de tableau\n\nExcel propose un objet plus puissant qu'une simple plage : le **tableau** (*table* en anglais, parfois appelé « tableau structuré »).\n\n1. Cliquez dans vos données.\n2. Choisissez **Accueil > Mettre sous forme de tableau** et un style, ou **Insertion > Tableau** (**Ctrl+L** dans l'Excel français, Ctrl+T dans l'Excel anglais).\n3. Vérifiez la plage proposée et cochez **Mon tableau comporte des en-têtes**.\n\nCe que vous gagnez :\n\n- les filtres sont activés et les lignes sont alternées en couleur ;\n- le tableau **s'agrandit tout seul** quand vous ajoutez une ligne juste en dessous, et les formules sont recopiées automatiquement ;\n- l'onglet contextuel **Création de tableau** permet de lui donner un nom (par exemple `T_Ventes`) et d'afficher une **ligne des totaux** ;\n- les formules peuvent utiliser des **références structurées**, plus lisibles que les adresses de cellules.\n\nDans un tableau, si vous écrivez la formule du montant en cliquant sur les cellules, Excel écrit :\n\n```text\n=[@Quantité]*[@[Prix unitaire]]\n```\n\n`[@Quantité]` signifie « la valeur de la colonne Quantité sur cette ligne ». Les doubles crochets entourent les noms de colonnes qui contiennent une espace. Depuis une autre feuille, `=SOMME(T_Ventes[Montant])` additionne toute la colonne Montant du tableau, même après l'ajout de nouvelles ventes.\n\n> Tableau ou plage ? Pour des données qui grandissent (ventes, inscriptions, dépenses), le tableau est presque toujours préférable : les formules, les graphiques et les tableaux croisés dynamiques qui s'appuient dessus prennent automatiquement en compte les nouvelles lignes. Dans la suite de la formation, les formules sont écrites avec des plages (`H2:H17`) pour que vous voyiez exactement quelles cellules sont utilisées.\n\n## Supprimer les doublons et valider la saisie\n\n- **Données > Supprimer les doublons** retire les lignes identiques sur les colonnes choisies. Faites-le sur une copie : l'opération supprime des lignes.\n- **Données > Validation des données** limite ce qu'on peut saisir dans une cellule. Exemple : sélectionnez `C2:C17`, choisissez **Autoriser : Liste** et tapez `Nord;Sud` dans **Source**. Une liste déroulante apparaît, et toute autre saisie (« Sudd », « Nord-Est »…) est refusée.\n\n## À retenir\n\n- La mise en forme change l'**affichage**, jamais la **valeur** stockée.\n- Formats utiles : Monétaire, Pourcentage, Date courte ; **Ctrl+1** ouvre la boîte Format de cellule.\n- **Trier** réorganise toutes les colonnes ensemble ; **filtrer** masque des lignes sans les supprimer.\n- **Mettre sous forme de tableau** apporte filtres, extension automatique, ligne des totaux et références structurées comme `[@Quantité]`.\n- La **validation des données** évite les fautes de saisie en amont.\n\n## Exercices\n\n### Exercice 1 — Trier sur deux niveaux\n\nVous voulez afficher les ventes regroupées par Vendeur (ordre alphabétique) puis, pour chaque vendeur, de la plus récente à la plus ancienne. Décrivez la manipulation et donnez la première ligne obtenue.\n\n```solution-text\nCliquer dans le tableau, puis Données > Trier.\nNiveau 1 : Trier par Vendeur, ordre « De A à Z ».\nAjouter un niveau : Puis par Date, ordre « Du plus récent au plus ancien ».\nLes vendeurs dans l'ordre alphabétique : Amina, Karim, Lucas, Sofia.\nLa vente la plus récente d'Amina est celle du 09/03/2026 (1 chaise, 120 €) : c'est la première ligne.\n```\n\n### Exercice 2 — Filtrer\n\nAvec un filtre, combien de ventes de la catégorie Bureau obtenez-vous ? Et parmi elles, combien atteignent au moins 200 € ?\n\n```solution-text\nFiltre sur Catégorie = Bureau : 7 lignes (lampes et chaises : lignes 3, 4, 8, 10, 13, 14 et 17).\nMontants : 210, 240, 360, 140, 280, 120, 175.\nEn ajoutant sur Montant le filtre numérique « Supérieur ou égal à 200 » : 210, 240, 360 et 280, soit 4 ventes.\n```\n\n### Exercice 3 — Format ou arrondi ?\n\nLa cellule `M1` contient `=10/3` et est au format Nombre avec 2 décimales. Elle affiche 3,33. Que donne `=M1*3` ?\n\n```solution-text\nLe format ne modifie que l'affichage : M1 contient toujours 3,3333… (10/3).\n=M1*3 renvoie donc 10, et non 9,99.\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "525c5c03-4402-59b7-9d84-4c2af066f4a6",
+    "title": "Quiz — Prendre en main Excel",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "d96bd873-325d-5fa9-bdf3-9188ebb7a6a6",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que désigne la plage B2:D5 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9a975be5-dcdf-5545-8777-133a0a8e2e66",
+        "position": 1,
+        "label": "Les cellules B2 et D5 uniquement"
+       },
+       {
+        "id": "ca70c6da-8fe5-5699-8b75-496cbf9fee04",
+        "position": 2,
+        "label": "Un rectangle de 3 colonnes et 4 lignes"
+       },
+       {
+        "id": "8b16965f-3113-5f25-a3f8-2093af49f98e",
+        "position": 3,
+        "label": "Les colonnes B à D en entier"
+       },
+       {
+        "id": "dac44975-3585-5139-a62b-0c44daa9e5ea",
+        "position": 4,
+        "label": "Un rectangle de 4 colonnes et 3 lignes"
+       }
+      ],
+      "correct": [
+       "ca70c6da-8fe5-5699-8b75-496cbf9fee04"
+      ],
+      "explanation": "Les deux-points désignent tout le rectangle entre B2 (coin supérieur gauche) et D5 (coin inférieur droit) : colonnes B, C, D (3) et lignes 2 à 5 (4)."
+     },
+     {
+      "id": "12bb5d13-a85d-5cfd-a81b-e290fa0b09aa",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Dans un Excel réglé en français, quelle saisie est reconnue comme le nombre trois et demi ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b2584bea-96ef-5d11-946c-23a9cd7d4b76",
+        "position": 1,
+        "label": "3.5"
+       },
+       {
+        "id": "5c618f1f-cc12-5a1d-9058-7ad17361d7c0",
+        "position": 2,
+        "label": "3,5"
+       },
+       {
+        "id": "bb11dd6d-0f85-5f7e-9af7-e10f2d9ce60c",
+        "position": 3,
+        "label": "3;5"
+       },
+       {
+        "id": "077273cf-1919-5a5b-97e3-a17464aec4ed",
+        "position": 4,
+        "label": "\"3,5\""
+       }
+      ],
+      "correct": [
+       "5c618f1f-cc12-5a1d-9058-7ad17361d7c0"
+      ],
+      "explanation": "Le séparateur décimal français est la virgule. Le point risque d'être interprété comme du texte ou une date ; le point-virgule sépare les arguments des fonctions."
+     },
+     {
+      "id": "8d09fdd8-e88c-5a80-9d48-424da93c99d5",
+      "position": 3,
+      "kind": "single",
+      "prompt": "La cellule H2 contient =F2*G2. On la recopie en H3. Quelle formule obtient-on ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "353adab8-12f3-555a-af70-601c8eb16add",
+        "position": 1,
+        "label": "=F2*G2"
+       },
+       {
+        "id": "0abb598e-84fb-50d7-bd07-fe682ec033d6",
+        "position": 2,
+        "label": "=F3*G3"
+       },
+       {
+        "id": "1a387013-c837-56bf-a8d9-3f1e6f330f80",
+        "position": 3,
+        "label": "=G2*H2"
+       },
+       {
+        "id": "4985144b-19e0-5ecc-adac-af847f9010b3",
+        "position": 4,
+        "label": "=$F$3*$G$3"
+       }
+      ],
+      "correct": [
+       "0abb598e-84fb-50d7-bd07-fe682ec033d6"
+      ],
+      "explanation": "Les références sont relatives : en descendant d'une ligne, F2 devient F3 et G2 devient G3. C'est ce qui permet de recopier un calcul sur tout un tableau."
+     },
+     {
+      "id": "d79c0261-d3a4-525a-b36b-9e5826ea4b33",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que vaut =2+3*4 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "894f6758-6b4f-55d4-aaaf-ac08f9fa57c2",
+        "position": 1,
+        "label": "20"
+       },
+       {
+        "id": "09ce45b1-d394-5b4e-ad6b-359dac4f4ac3",
+        "position": 2,
+        "label": "24"
+       },
+       {
+        "id": "809ece94-9834-5f67-87ab-b66fcbb43eda",
+        "position": 3,
+        "label": "14"
+       },
+       {
+        "id": "b04660f8-7e81-53cd-9368-da4a347e6b5f",
+        "position": 4,
+        "label": "9"
+       }
+      ],
+      "correct": [
+       "809ece94-9834-5f67-87ab-b66fcbb43eda"
+      ],
+      "explanation": "La multiplication est prioritaire : 3*4 = 12, puis 2 + 12 = 14. Il faudrait écrire =(2+3)*4 pour obtenir 20."
+     },
+     {
+      "id": "0fbf446d-eb18-5dbb-82ac-e8765ba3aef3",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Le taux de TVA est en J2. Quelle formule écrire en I2 pour pouvoir la recopier jusqu'en I17 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4a6c1869-54f6-5ea6-a402-20f9ecb653b7",
+        "position": 1,
+        "label": "=H2*(1+J2)"
+       },
+       {
+        "id": "11059f41-8134-59fb-974b-830714fd75a2",
+        "position": 2,
+        "label": "=H2*(1+$J$2)"
+       },
+       {
+        "id": "8412aad9-4489-50fa-87c9-ab55ffdfa33c",
+        "position": 3,
+        "label": "=$H$2*(1+$J$2)"
+       },
+       {
+        "id": "767339db-0cc1-561c-9192-37d9927cebe3",
+        "position": 4,
+        "label": "=H$2*(1+J2)"
+       }
+      ],
+      "correct": [
+       "11059f41-8134-59fb-974b-830714fd75a2"
+      ],
+      "explanation": "Le taux doit rester fixe (référence absolue $J$2) tandis que le montant H2 doit suivre la ligne (référence relative). =$H$2 figerait le montant de la ligne 2 pour toutes les lignes."
+     },
+     {
+      "id": "d7caa63c-b95a-55f0-8143-90ad28772973",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur les dates dans Excel sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5c9c62e8-f8fc-5ed7-8d2a-9e74f2ee4e9e",
+        "position": 1,
+        "label": "Une date est stockée sous forme de nombre de jours"
+       },
+       {
+        "id": "acc02ebf-acb7-57ad-88aa-8dc79b25801b",
+        "position": 2,
+        "label": "La différence de deux dates donne un nombre de jours"
+       },
+       {
+        "id": "cad25a17-5e42-5da1-95a7-9aa6abc9b61a",
+        "position": 3,
+        "label": "Une date est toujours stockée comme un texte"
+       },
+       {
+        "id": "b777cecc-1d58-5d3f-abb6-079848282bf8",
+        "position": 4,
+        "label": "Une date reconnue s'aligne à droite par défaut"
+       }
+      ],
+      "correct": [
+       "5c9c62e8-f8fc-5ed7-8d2a-9e74f2ee4e9e",
+       "acc02ebf-acb7-57ad-88aa-8dc79b25801b",
+       "b777cecc-1d58-5d3f-abb6-079848282bf8"
+      ],
+      "explanation": "Excel stocke une date comme un numéro de série (le 05/01/2026 vaut 46027). On peut donc soustraire deux dates, et elles s'alignent à droite comme les nombres. Une date stockée comme du texte serait justement une erreur de saisie."
+     },
+     {
+      "id": "a9ff6e37-b029-5be9-8426-27177b89dd36",
+      "position": 7,
+      "kind": "true_false",
+      "prompt": "Appliquer le format « Nombre, 2 décimales » à une cellule qui contient 208,9375 remplace sa valeur par 208,94.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "998f76dd-bde3-56a8-a3be-ae1c5b377856",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "1be7ae94-fcef-5318-bc23-980d313c267c",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "1be7ae94-fcef-5318-bc23-980d313c267c"
+      ],
+      "explanation": "Le format ne change que l'affichage : la cellule contient toujours 208,9375 et c'est cette valeur qui est utilisée dans les calculs. Pour modifier la valeur, il faut ARRONDI."
+     },
+     {
+      "id": "a9aaf7a7-c1fa-55a2-8074-233d9e441699",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que signifie l'affichage ##### dans une cellule qui contient un montant ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "accd5662-7801-5cee-92cb-96069fd358d2",
+        "position": 1,
+        "label": "Une division par zéro"
+       },
+       {
+        "id": "8c1ebe99-a088-5a52-b1df-ed7b50e2775d",
+        "position": 2,
+        "label": "Une formule mal écrite"
+       },
+       {
+        "id": "106813fd-2f50-5aed-819c-6ee297987c55",
+        "position": 3,
+        "label": "Une référence supprimée"
+       },
+       {
+        "id": "71d24df0-1070-53e4-aabc-6ac46097b4b1",
+        "position": 4,
+        "label": "La colonne est trop étroite pour afficher la valeur"
+       }
+      ],
+      "correct": [
+       "71d24df0-1070-53e4-aabc-6ac46097b4b1"
+      ],
+      "explanation": "##### n'est pas une erreur de calcul : la valeur existe mais ne tient pas dans la largeur de la colonne. Il suffit d'élargir la colonne (double-clic sur la bordure de l'en-tête)."
+     },
+     {
+      "id": "a9347a3c-ac44-5aeb-8195-3ad51ecc6708",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quels avantages apporte « Mettre sous forme de tableau » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "dac3e367-f194-5b00-8f40-737ccb7a6c24",
+        "position": 1,
+        "label": "Le tableau s'agrandit quand on ajoute une ligne juste en dessous"
+       },
+       {
+        "id": "d365bcf7-1c4e-5263-9662-9a28222f511c",
+        "position": 2,
+        "label": "Les formules peuvent utiliser des références structurées comme [@Quantité]"
+       },
+       {
+        "id": "7fe2fe49-0890-57dd-84d5-64aeec33836e",
+        "position": 3,
+        "label": "Les données sont automatiquement corrigées"
+       },
+       {
+        "id": "b0e64be3-de8c-5320-80f6-91c2583a6778",
+        "position": 4,
+        "label": "Une ligne des totaux peut être affichée en un clic"
+       }
+      ],
+      "correct": [
+       "dac3e367-f194-5b00-8f40-737ccb7a6c24",
+       "d365bcf7-1c4e-5263-9662-9a28222f511c",
+       "b0e64be3-de8c-5320-80f6-91c2583a6778"
+      ],
+      "explanation": "Un tableau Excel s'étend automatiquement, recopie ses formules, propose des références structurées lisibles et une ligne des totaux. Il ne corrige pas les erreurs de saisie : c'est le rôle de la validation des données ou de votre vigilance."
+     },
+     {
+      "id": "1e46a3ef-76d9-5826-b692-1aca43cb78fd",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Vous filtrez la colonne Région sur « Sud ». Que deviennent les ventes du Nord ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a0622bd6-7b41-5afd-be36-bb8b99166dfc",
+        "position": 1,
+        "label": "Elles sont supprimées"
+       },
+       {
+        "id": "c07e2eac-fae9-5967-9ced-f5a4354491bf",
+        "position": 2,
+        "label": "Elles sont déplacées en bas du tableau"
+       },
+       {
+        "id": "55a41ec1-e277-50cd-b614-8df9f0eef7b9",
+        "position": 3,
+        "label": "Elles sont masquées temporairement"
+       },
+       {
+        "id": "dc3f2dbb-da8e-5c71-9a5c-9b454cf66bc1",
+        "position": 4,
+        "label": "Elles sont copiées dans une nouvelle feuille"
+       }
+      ],
+      "correct": [
+       "55a41ec1-e277-50cd-b614-8df9f0eef7b9"
+      ],
+      "explanation": "Un filtre masque les lignes sans les supprimer ni les déplacer. Données > Effacer (ou la flèche du filtre) les réaffiche."
+     }
+    ]
+   }
+  },
+  {
+   "id": "1ca30482-d8a0-5c25-9e6c-6705d777d4cd",
+   "position": 2,
+   "title": "Les formules essentielles",
+   "description": "Résumer des données, prendre des décisions avec SI et calculer sous conditions.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "583cfc33-d89e-5193-9339-38f69ee4182e",
+     "slug": "fonctions-statistiques",
+     "title": "SOMME, MOYENNE et les fonctions de base",
+     "summary": "Additionner, compter, trouver le minimum et le maximum, arrondir.",
+     "content_md": "## Qu'est-ce qu'une fonction ?\n\nUne **fonction** est une formule toute prête, identifiée par un nom. On l'écrit ainsi :\n\n```text\n=NOM_DE_LA_FONCTION(argument1;argument2;…)\n```\n\n- Les **arguments** sont les informations dont la fonction a besoin : une plage, un nombre, un texte, une condition…\n- Dans l'Excel français, les arguments sont séparés par un **point-virgule** `;`. Dans l'Excel anglais, c'est une **virgule** `,` (et le séparateur décimal est le point). Si vous recopiez une formule d'un tutoriel anglais, il faut donc traduire le nom de la fonction **et** les séparateurs.\n\nQuand vous commencez à taper `=SOM`, Excel propose une liste de fonctions : sélectionnez-en une avec les flèches et appuyez sur **Tab**. Une info-bulle rappelle ensuite les arguments attendus. Le bouton **fx**, à gauche de la barre de formule, ouvre un assistant qui décrit chaque argument.\n\nDans cette leçon, toutes les formules portent sur la feuille Ventes, colonne Montant `H2:H17`.\n\n## SOMME et la Somme automatique\n\n`SOMME` (*SUM* en anglais) additionne des nombres :\n\n```text\n=SOMME(H2:H17)\n```\n\n```text\n3343\n```\n\nLe chiffre d'affaires du trimestre est de **3 343 €**. `SOMME` accepte plusieurs plages : `=SOMME(H2:H6;H10)` additionne H2 à H6 puis H10.\n\nLa **Somme automatique** évite de taper la formule : cliquez sur la cellule sous la colonne (`H18`), puis sur **Accueil > Somme automatique** (le symbole Σ), ou appuyez sur **Alt+=** sous Windows. Excel propose une plage : vérifiez-la, puis validez avec Entrée. La petite flèche à côté du bouton Σ propose aussi Moyenne, Nombre, Max et Min.\n\n> Vérifiez toujours la plage proposée par la Somme automatique : elle s'arrête à la première cellule vide. Si une ligne vide traîne dans le tableau, une partie des données est oubliée.\n\n## MOYENNE, MIN, MAX et MEDIANE\n\n| Formule | Version anglaise | Résultat | Signification |\n|---|---|---|---|\n| `=MOYENNE(H2:H17)` | AVERAGE | 208,9375 | montant moyen d'une vente |\n| `=MIN(H2:H17)` | MIN | 108 | plus petite vente |\n| `=MAX(H2:H17)` | MAX | 360 | plus grosse vente |\n| `=MEDIANE(H2:H17)` | MEDIAN | 195 | la moitié des ventes est en dessous, l'autre au-dessus |\n\nLa moyenne (208,94 €) est supérieure à la médiane (195 €) : quelques grosses ventes, comme la vente de chaises à 360 €, tirent la moyenne vers le haut. Comparer les deux est un bon réflexe pour repérer des valeurs extrêmes.\n\nPour obtenir la deuxième plus grosse vente, utilisez `GRANDE.VALEUR` (*LARGE*) : `=GRANDE.VALEUR(H2:H17;2)` renvoie **300**. Son pendant `PETITE.VALEUR` (*SMALL*) renvoie la k-ième plus petite valeur : `=PETITE.VALEUR(H2:H17;1)` donne 108, comme `MIN`.\n\n## Compter : NB, NBVAL et NB.VIDE\n\nTrois fonctions comptent des cellules, chacune à sa façon :\n\n| Fonction | Version anglaise | Ce qu'elle compte |\n|---|---|---|\n| `NB` | COUNT | les cellules contenant un **nombre** (les dates aussi) |\n| `NBVAL` | COUNTA | les cellules **non vides** (nombres, textes…) |\n| `NB.VIDE` | COUNTBLANK | les cellules **vides** |\n\n```text\n=NB(F2:F17)     → 16   (16 quantités numériques)\n=NB(B2:B17)     → 0    (la colonne Vendeur ne contient que du texte)\n=NBVAL(B2:B17)  → 16   (16 cellules non vides)\n```\n\nLe nombre de ventes se compte donc avec `NBVAL` sur une colonne de texte, ou avec `NB` sur une colonne numérique. `NB` qui renvoie un nombre plus petit que prévu sur une colonne de nombres trahit souvent des nombres saisis comme du texte.\n\n## Arrondir pour de bon : ARRONDI\n\nVous l'avez vu à la leçon précédente : le format n'arrondit que l'affichage. Pour arrondir réellement une valeur, utilisez `ARRONDI` (*ROUND*), dont le second argument est le nombre de décimales :\n\n```text\n=ARRONDI(MOYENNE(H2:H17);2)\n```\n\n```text\n208,94\n```\n\nCette formule **imbrique** deux fonctions : `MOYENNE` calcule 208,9375, puis `ARRONDI` garde deux décimales. Excel évalue toujours la fonction la plus intérieure en premier.\n\nVariantes : `ARRONDI.SUP` (*ROUNDUP*) arrondit toujours vers le haut, `ARRONDI.INF` (*ROUNDDOWN*) toujours vers le bas. Avec un nombre de décimales négatif, on arrondit à la dizaine (`-1`) ou à la centaine (`-2`) : `=ARRONDI(3343;-2)` donne 3300.\n\n> Arrondir ou non ? Gardez les valeurs complètes dans les calculs intermédiaires et n'arrondissez qu'au résultat final, lorsque la règle de gestion l'exige (montant facturé au centime, par exemple). Sinon, un simple format d'affichage suffit.\n\n## Construire un petit bloc de synthèse\n\nÀ droite du tableau, en `R1:S6`, construisez un bloc de synthèse que vous réutiliserez :\n\n| | R | S |\n|---|---|---|\n| **1** | Indicateur | Valeur |\n| **2** | Chiffre d'affaires | `=SOMME(H2:H17)` → 3 343 |\n| **3** | Nombre de ventes | `=NBVAL(B2:B17)` → 16 |\n| **4** | Vente moyenne | `=ARRONDI(MOYENNE(H2:H17);2)` → 208,94 |\n| **5** | Plus grosse vente | `=MAX(H2:H17)` → 360 |\n| **6** | Quantité totale | `=SOMME(F2:F17)` → 749 |\n\nCe bloc est **dynamique** : si vous corrigez une quantité dans le tableau, tous les indicateurs se mettent à jour.\n\n## À retenir\n\n- Une fonction s'écrit `=NOM(arguments)` ; en français, les arguments sont séparés par `;` (en anglais par `,`).\n- `SOMME`, `MOYENNE`, `MIN`, `MAX`, `MEDIANE` résument une plage de nombres.\n- `NB` compte les nombres, `NBVAL` les cellules non vides, `NB.VIDE` les cellules vides.\n- `ARRONDI(valeur;décimales)` modifie la valeur ; un format ne modifie que l'affichage.\n- Les fonctions s'**imbriquent** : la plus intérieure est calculée en premier.\n\n## Exercices\n\n### Exercice 1 — Statistiques sur les quantités\n\nCalculez la quantité moyenne vendue par vente (colonne F), arrondie à une décimale, ainsi que la plus petite quantité.\n\n```solution-text\n=ARRONDI(MOYENNE(F2:F17);1) → 46,8 (la moyenne exacte est 749 / 16 = 46,8125)\n=MIN(F2:F17) → 1 (une seule chaise vendue le 09/03/2026)\n```\n\n### Exercice 2 — Pourquoi 15 ?\n\nUn collègue obtient 15 avec `=NB(F2:F17)` sur une copie du classeur, alors qu'il y a 16 ventes. Proposez une explication et une façon de le vérifier.\n\n```solution-text\nUne quantité a probablement été saisie comme du texte (par exemple « 40 » précédé d'une apostrophe, ou avec une espace) : NB ne compte que les nombres.\nVérification : =NBVAL(F2:F17) renvoie 16, ce qui confirme qu'une cellule non vide n'est pas numérique. On repère ensuite la cellule alignée à gauche (ou marquée d'un petit triangle vert) et on la corrige.\n```\n\n### Exercice 3 — Deuxième et troisième\n\nQuelles sont la deuxième et la troisième plus grosses ventes ? Que remarquez-vous ?\n\n```solution-text\n=GRANDE.VALEUR(H2:H17;2) → 300\n=GRANDE.VALEUR(H2:H17;3) → 300\nDeux ventes valent 300 € (les stylos de Lucas le 10/02 et les agendas de Sofia le 19/02) : GRANDE.VALEUR tient compte des ex æquo, la deuxième et la troisième valeur sont donc identiques.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "58a03609-8cc3-5a2f-b332-7df8c0d81a72",
+     "slug": "fonctions-logiques",
+     "title": "Prendre des décisions avec SI",
+     "summary": "SI, ET, OU, SI imbriqués, SI.CONDITIONS et SIERREUR.",
+     "content_md": "## Prendre une décision avec SI\n\nLa fonction `SI` (*IF* en anglais) renvoie une valeur ou une autre selon qu'une condition est vraie ou fausse :\n\n```text\n=SI(condition;valeur_si_vrai;valeur_si_faux)\n```\n\nLa papeterie fixe un objectif de **200 €** par vente. En `K1`, tapez **Objectif**, puis en `K2` :\n\n```text\n=SI(H2>=200;\"Objectif atteint\";\"À relancer\")\n```\n\nRecopiez jusqu'en K17. La ligne 2 (140 €) affiche « À relancer », la ligne 3 (210 €) affiche « Objectif atteint ».\n\nPoints de syntaxe :\n\n- un **texte** s'écrit entre guillemets droits `\"…\"` ; un nombre ou une référence, sans guillemets ;\n- les **comparaisons** possibles sont `=`, `<>` (différent), `<`, `<=`, `>`, `>=` ;\n- pour renvoyer une cellule vide, écrivez deux guillemets collés : `\"\"`.\n\nUn résultat peut aussi être un calcul. Exemple : 5 % de remise pour les commandes d'au moins 100 articles :\n\n```text\n=SI(F5>=100;H5*0,95;H5)\n```\n\nLa ligne 5 (150 stylos, 180 €) donne **171**. Notez la virgule décimale dans `0,95`.\n\n## Plusieurs conditions : ET, OU, NON\n\n- `ET(cond1;cond2;…)` (*AND*) est vrai si **toutes** les conditions sont vraies.\n- `OU(cond1;cond2;…)` (*OR*) est vrai si **au moins une** condition est vraie.\n- `NON(cond)` (*NOT*) inverse une condition.\n\nUne prime est versée pour les ventes de la région Sud d'au moins 200 € :\n\n```text\n=SI(ET(C3=\"Sud\";H3>=200);\"Prime\";\"\")\n```\n\nLigne 3 : Sofia, Sud, 210 € → « Prime ». Ligne 5 : Karim, Sud, mais 180 € → cellule vide.\n\nAvec `OU`, on signale les ventes de mobilier **ou** les grosses ventes :\n\n```text\n=SI(OU(E2=\"Bureau\";H2>=250);\"Suivi\";\"-\")\n```\n\nLigne 2 (Cahier, 140 €) → « - » ; ligne 3 (Lampe, catégorie Bureau) → « Suivi » ; ligne 9 (Stylo, 300 €) → « Suivi ».\n\n> Les comparaisons de texte ne tiennent pas compte de la casse : `C3=\"sud\"` est vrai si C3 contient « Sud ». En revanche, une espace en trop à la fin de « Sud » rend la comparaison fausse.\n\n## Plus de deux cas : SI imbriqués\n\nPour classer chaque vente en trois tailles (Grande à partir de 300 €, Moyenne à partir de 150 €, Petite en dessous), on place un `SI` dans le `SI` :\n\n```text\n=SI(H2>=300;\"Grande\";SI(H2>=150;\"Moyenne\";\"Petite\"))\n```\n\nExcel teste les conditions **dans l'ordre** et s'arrête à la première vraie :\n\n| Montant | H2>=300 ? | H2>=150 ? | Résultat |\n|---|---|---|---|\n| 360 | vrai | (non testé) | Grande |\n| 210 | faux | vrai | Moyenne |\n| 140 | faux | faux | Petite |\n\nSur les 16 ventes, on obtient 3 « Grande », 8 « Moyenne » et 5 « Petite ».\n\n> L'ordre des tests est essentiel. Si vous écrivez `=SI(H2>=150;\"Moyenne\";SI(H2>=300;\"Grande\";\"Petite\"))`, la vente de 360 € est classée « Moyenne » : la première condition est déjà vraie et la seconde n'est jamais testée. Testez toujours le seuil le plus exigeant en premier.\n\n## SI.CONDITIONS : plus lisible\n\nDans les versions récentes d'Excel (Microsoft 365, Excel 2019 et suivantes), `SI.CONDITIONS` (*IFS*) remplace avantageusement les `SI` imbriqués. Elle prend des paires « condition ; valeur » :\n\n```text\n=SI.CONDITIONS(H2>=300;\"Grande\";H2>=150;\"Moyenne\";VRAI;\"Petite\")\n```\n\nLa dernière paire `VRAI;\"Petite\"` joue le rôle de « sinon » : la condition `VRAI` est toujours vraie. Sans elle, une valeur qui ne vérifie aucune condition provoque l'erreur `#N/A`.\n\n## Gérer les erreurs : SIERREUR\n\nCertaines formules produisent une erreur dans des cas prévisibles. Par exemple, le prix moyen par article `=H2/F2` renvoie `#DIV/0!` si la quantité est vide ou nulle. `SIERREUR` (*IFERROR*) remplace toute erreur par une valeur de votre choix :\n\n```text\n=SIERREUR(H2/F2;0)\n```\n\nSi le calcul réussit, son résultat s'affiche (3,5 pour la ligne 2) ; sinon, la formule renvoie 0. Elle prendra tout son intérêt avec les fonctions de recherche du module 3.\n\n> N'utilisez pas `SIERREUR` pour cacher les erreurs que vous ne comprenez pas. Une erreur est un signal : traitez seulement les cas prévus (diviseur vide, produit introuvable) et cherchez la cause des autres.\n\n## VRAI et FAUX\n\nUne comparaison seule renvoie une valeur **logique** : `=H2>=200` affiche FAUX en ligne 2 et VRAI en ligne 3 (TRUE et FALSE en anglais). Dans un calcul, VRAI vaut 1 et FAUX vaut 0. Ces valeurs sont utiles pour vérifier une condition avant de l'intégrer dans un `SI`.\n\n## À retenir\n\n- `=SI(condition;si_vrai;si_faux)` : les textes entre guillemets, `\"\"` pour une cellule vide.\n- `ET` exige toutes les conditions, `OU` au moins une, `NON` inverse.\n- Dans des `SI` imbriqués comme dans `SI.CONDITIONS`, les conditions sont testées **dans l'ordre** : commencez par la plus exigeante.\n- `SI.CONDITIONS` se termine par `VRAI;valeur` pour traiter le cas « sinon ».\n- `SIERREUR(calcul;valeur)` remplace une erreur prévisible par une valeur choisie.\n\n## Exercices\n\n### Exercice 1 — Livraison offerte\n\nLa livraison est offerte si le montant atteint 250 € **ou** si la quantité dépasse 100 articles. Écrivez la formule de la ligne 2 qui affiche « Offerte » ou « Payante », puis donnez le résultat pour les lignes 5, 8 et 14.\n\n```solution-text\n=SI(OU(H2>=250;F2>100);\"Offerte\";\"Payante\")\nLigne 5 : 150 stylos (180 €) → plus de 100 articles → « Offerte ».\nLigne 8 : 3 chaises (360 €) → montant ≥ 250 → « Offerte ».\nLigne 14 : 1 chaise (120 €) → aucune condition vraie → « Payante ».\n```\n\n### Exercice 2 — Corriger un classement\n\nCette formule devait classer les ventes en « Grande » (≥ 300), « Moyenne » (≥ 150) et « Petite », mais toutes les ventes de 300 € ou plus sont classées « Moyenne » :\n\n```text\n=SI(H2>=150;\"Moyenne\";SI(H2>=300;\"Grande\";\"Petite\"))\n```\n\nExpliquez et corrigez.\n\n```solution-text\nLes conditions sont testées dans l'ordre : une vente de 360 € vérifie déjà H2>=150, donc le résultat est « Moyenne » et le test H2>=300 n'est jamais atteint.\nCorrection : tester le seuil le plus élevé en premier.\n=SI(H2>=300;\"Grande\";SI(H2>=150;\"Moyenne\";\"Petite\"))\nou\n=SI.CONDITIONS(H2>=300;\"Grande\";H2>=150;\"Moyenne\";VRAI;\"Petite\")\n```\n\n### Exercice 3 — Prime de la région Nord\n\nUne prime de 3 % du montant est versée pour les ventes de la région Nord dont le montant dépasse 200 € (strictement). Écrivez la formule et donnez la prime de la ligne 9 (Lucas, Nord, 300 €) et de la ligne 2 (Amina, Nord, 140 €).\n\n```solution-text\n=SI(ET(C2=\"Nord\";H2>200);H2*3%;0)\nLigne 9 : Nord et 300 > 200 → 300 × 3 % = 9.\nLigne 2 : 140 n'est pas supérieur à 200 → 0.\n(3% peut aussi s'écrire 0,03.)\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "105c9bd9-99a9-54c0-9b82-5ad068642206",
+     "slug": "calculs-conditionnels",
+     "title": "Compter et additionner sous conditions",
+     "summary": "NB.SI, SOMME.SI, MOYENNE.SI et leurs versions à plusieurs critères.",
+     "content_md": "## Compter et additionner sous condition\n\nCombien de ventes dans la région Sud ? Quel chiffre d'affaires pour Lucas ? Ces questions combinent un **calcul** (compter, additionner, faire une moyenne) et une **condition**. Excel propose des fonctions dédiées, beaucoup plus simples qu'une colonne de `SI`.\n\n| Fonction | Version anglaise | Rôle |\n|---|---|---|\n| `NB.SI` | COUNTIF | compter les cellules qui vérifient **un** critère |\n| `SOMME.SI` | SUMIF | additionner selon **un** critère |\n| `MOYENNE.SI` | AVERAGEIF | moyenne selon **un** critère |\n| `NB.SI.ENS` | COUNTIFS | compter selon **plusieurs** critères |\n| `SOMME.SI.ENS` | SUMIFS | additionner selon **plusieurs** critères |\n| `MOYENNE.SI.ENS` | AVERAGEIFS | moyenne selon **plusieurs** critères |\n\n## NB.SI : compter\n\n```text\n=NB.SI(plage;critère)\n```\n\n```text\n=NB.SI(C2:C17;\"Sud\")       → 8\n=NB.SI(H2:H17;\">=200\")     → 8\n```\n\n- Le premier exemple compte les cellules de la colonne Région égales à « Sud ».\n- Le second compte les ventes d'au moins 200 €. Le critère avec un opérateur s'écrit **entre guillemets** : `\">=200\"`.\n\n## SOMME.SI : additionner\n\n```text\n=SOMME.SI(plage_critère;critère;plage_somme)\n```\n\n```text\n=SOMME.SI(C2:C17;\"Sud\";H2:H17)\n```\n\n```text\n1768\n```\n\nExcel parcourt la colonne Région ; à chaque « Sud », il ajoute le montant de la même ligne. Pour le Nord, on obtient 1 575 : les deux régions totalisent bien 1 575 + 1 768 = 3 343, le chiffre d'affaires total.\n\n> Les deux plages doivent avoir la **même taille** et commencer à la **même ligne** (`C2:C17` et `H2:H17`). Un décalage (`C2:C17` avec `H3:H18`) ne provoque pas toujours d'erreur, mais additionne les mauvais montants.\n\n`MOYENNE.SI` fonctionne de la même façon :\n\n```text\n=MOYENNE.SI(C2:C17;\"Nord\";H2:H17)   → 196,875\n=MOYENNE.SI(C2:C17;\"Sud\";H2:H17)    → 221\n```\n\nUne vente moyenne rapporte plus dans le Sud que dans le Nord.\n\n## Critères avec références : l'opérateur &\n\nÉcrire le critère « en dur » dans la formule oblige à la modifier pour chaque nouvelle question. Mieux vaut placer le critère dans une cellule. Si `W3` contient `Lucas` :\n\n```text\n=SOMME.SI(B2:B17;W3;H2:H17)   → 995\n```\n\nPour un critère avec opérateur, on **assemble** l'opérateur (texte) et la cellule avec `&`. Si `W4` contient `200` :\n\n```text\n=NB.SI(H2:H17;\">=\"&W4)\n```\n\nrenvoie 8, comme `=NB.SI(H2:H17;\">=200\")`. Changez W4 en 300 et le résultat devient 3.\n\n> Erreur fréquente : `=NB.SI(H2:H17;\">=W4\")`. Entre guillemets, `W4` est un simple texte, pas une référence : Excel cherche les montants supérieurs ou égaux au texte « W4 » et renvoie 0.\n\n## Caractères génériques\n\nDans un critère texte, `*` remplace **n'importe quelle suite de caractères** et `?` **un seul caractère** :\n\n```text\n=NB.SI(D2:D17;\"C*\")   → 6\n```\n\nLes produits commençant par C sont les cahiers (3 ventes) et les chaises (3 ventes). `\"*a*\"` désignerait tout texte contenant un « a ».\n\n## Plusieurs critères : les fonctions .ENS\n\nLes fonctions `NB.SI.ENS`, `SOMME.SI.ENS` et `MOYENNE.SI.ENS` acceptent autant de paires « plage ; critère » que nécessaire. Une ligne n'est retenue que si **tous** les critères sont vérifiés (c'est un ET).\n\n```text\n=SOMME.SI.ENS(plage_somme;plage_critère1;critère1;plage_critère2;critère2;…)\n```\n\nAttention : dans `SOMME.SI.ENS`, la plage à additionner vient **en premier**, alors qu'elle vient en dernier dans `SOMME.SI`.\n\nChiffre d'affaires des articles de bureau dans le Sud :\n\n```text\n=SOMME.SI.ENS(H2:H17;C2:C17;\"Sud\";E2:E17;\"Bureau\")\n```\n\n```text\n850\n```\n\nTrois ventes correspondent : la lampe de Sofia (210), les chaises de Karim (360) et sa lampe (280).\n\nNombre de ventes d'Amina supérieures à 150 € :\n\n```text\n=NB.SI.ENS(B2:B17;\"Amina\";H2:H17;\">150\")   → 1\n```\n\nSeuls les agendas du 22/01 (180 €) dépassent 150 € parmi ses quatre ventes.\n\n## Critères sur des dates\n\nPour le chiffre d'affaires de février, on combine deux critères sur la même colonne : « à partir du 1er février » et « avant le 1er mars ».\n\n```text\n=SOMME.SI.ENS(H2:H17;A2:A17;\">=\"&DATE(2026;2;1);A2:A17;\"<\"&DATE(2026;3;1))\n```\n\n```text\n1380\n```\n\nLa fonction `DATE(année;mois;jour)` construit une date sans ambiguïté de format. Utiliser `\"<\"&DATE(2026;3;1)` plutôt que `\"<=28/02/2026\"` évite de se demander combien de jours compte le mois.\n\n## Les variantes MAX.SI.ENS et MIN.SI.ENS\n\nDisponibles dans les versions récentes, `MAX.SI.ENS` (*MAXIFS*) et `MIN.SI.ENS` (*MINIFS*) renvoient la plus grande et la plus petite valeur sous conditions. Plus grosse vente du Nord :\n\n```text\n=MAX.SI.ENS(H2:H17;C2:C17;\"Nord\")   → 300\n```\n\n## Un tableau récapitulatif par vendeur\n\nCes fonctions permettent de construire un tableau de synthèse. En `N1:P5` :\n\n| | N | O | P |\n|---|---|---|---|\n| **1** | Vendeur | Nb ventes | Chiffre d'affaires |\n| **2** | Amina | `=NB.SI($B$2:$B$17;N2)` → 4 | `=SOMME.SI($B$2:$B$17;N2;$H$2:$H$17)` → 580 |\n| **3** | Karim | 4 | 940 |\n| **4** | Lucas | 4 | 995 |\n| **5** | Sofia | 4 | 828 |\n\nLes plages sont **absolues** pour pouvoir recopier la formule vers le bas ; seul le critère `N2` est relatif. La somme de la colonne P redonne 3 343 : c'est un bon contrôle. Vous ferez la même synthèse en quelques clics avec un tableau croisé dynamique au module 4.\n\n## À retenir\n\n- `NB.SI`, `SOMME.SI`, `MOYENNE.SI` : un critère ; `NB.SI.ENS`, `SOMME.SI.ENS`, `MOYENNE.SI.ENS` : plusieurs critères, tous obligatoires.\n- Dans `SOMME.SI.ENS`, la plage à additionner est le **premier** argument.\n- Un critère avec opérateur s'écrit entre guillemets (`\">=200\"`) ; avec une cellule, on assemble : `\">=\"&W4`.\n- `*` et `?` sont des caractères génériques dans les critères texte.\n- Les plages doivent avoir la même taille et être figées (`$`) avant de recopier.\n\n## Exercices\n\n### Exercice 1 — Papeterie\n\nCalculez le nombre de ventes et le chiffre d'affaires de la catégorie Papeterie.\n\n```solution-text\n=NB.SI(E2:E17;\"Papeterie\") → 9\n=SOMME.SI(E2:E17;\"Papeterie\";H2:H17) → 1818\nContrôle : la catégorie Bureau compte 7 ventes pour 1 525 € ; 9 + 7 = 16 ventes et 1 818 + 1 525 = 3 343 €.\n```\n\n### Exercice 2 — Lampes vendues\n\nCombien de lampes ont été vendues au total (en nombre d'articles, pas en nombre de ventes) ?\n\n```solution-text\n=SOMME.SI(D2:D17;\"Lampe\";F2:F17) → 23\nLes quatre ventes de lampes portent sur 6 + 4 + 8 + 5 = 23 articles.\n```\n\n### Exercice 3 — Critère paramétrable\n\nEn `W6`, l'utilisateur choisit une région ; en `W7`, un montant minimum. Écrivez la formule qui compte les ventes de cette région dont le montant est au moins égal au minimum. Quel est le résultat pour « Nord » et 200 ?\n\n```solution-text\n=NB.SI.ENS(C2:C17;W6;H2:H17;\">=\"&W7)\nPour Nord et 200 : les ventes du Nord sont 140, 240, 180, 300, 140, 280, 120 et 175.\nTrois atteignent 200 € (240, 300 et 280) : le résultat est 3.\n```",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "6df0ff88-4958-5246-a522-e04363eb6c99",
+    "title": "Quiz — Les formules essentielles",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "45c289a8-be72-57f8-b0d8-7c2237859a45",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Dans l'Excel français, quel caractère sépare les arguments d'une fonction ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "562029af-0399-59b0-add9-dfd1c85f6efc",
+        "position": 1,
+        "label": "La virgule"
+       },
+       {
+        "id": "f17e61d8-6890-56ec-b160-03b2d9b1aa8b",
+        "position": 2,
+        "label": "Le point-virgule"
+       },
+       {
+        "id": "c6416b82-0e06-540d-9c81-8e7f7b592197",
+        "position": 3,
+        "label": "Les deux-points"
+       },
+       {
+        "id": "c666102c-da2a-5d15-acc3-9ba44ea8914f",
+        "position": 4,
+        "label": "L'espace"
+       }
+      ],
+      "correct": [
+       "f17e61d8-6890-56ec-b160-03b2d9b1aa8b"
+      ],
+      "explanation": "En français, la virgule est réservée aux décimales : les arguments sont séparés par un point-virgule, par exemple =ARRONDI(A1;2). L'Excel anglais utilise la virgule."
+     },
+     {
+      "id": "0e4d162d-68de-52ba-a35b-8f5cd279a565",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que renvoie =NB(B2:B17) si la colonne B ne contient que des prénoms ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "576f1c8b-15ce-5584-8403-cefc23c18545",
+        "position": 1,
+        "label": "16"
+       },
+       {
+        "id": "5ab2138b-8e0f-5b67-8a7d-b4cd25df7370",
+        "position": 2,
+        "label": "1"
+       },
+       {
+        "id": "f8bde84c-cbed-53a9-94ed-b8139bc20af1",
+        "position": 3,
+        "label": "#VALEUR!"
+       },
+       {
+        "id": "e01c2b6c-fac9-5f85-90c4-a2f7a1196387",
+        "position": 4,
+        "label": "0"
+       }
+      ],
+      "correct": [
+       "e01c2b6c-fac9-5f85-90c4-a2f7a1196387"
+      ],
+      "explanation": "NB (COUNT) ne compte que les cellules numériques. Pour compter des cellules de texte non vides, il faut NBVAL (COUNTA), qui renverrait 16."
+     },
+     {
+      "id": "12c17252-0e2e-5c75-b4fc-97075744daa0",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quel est le résultat affiché par la formule suivante, sachant que H2 vaut 140 ?",
+      "code": "=SI(H2>=200;\"Objectif atteint\";\"À relancer\")",
+      "points": 2,
+      "options": [
+       {
+        "id": "bc465867-793a-5ad7-a36b-396061b6d53e",
+        "position": 1,
+        "label": "Objectif atteint"
+       },
+       {
+        "id": "bcc84e09-bfdd-5cbf-bc06-ff60ef29e1fe",
+        "position": 2,
+        "label": "À relancer"
+       },
+       {
+        "id": "25dc32b9-96cb-5b46-ab32-1e5179082441",
+        "position": 3,
+        "label": "FAUX"
+       },
+       {
+        "id": "b74db834-fd82-5afa-9717-d39ad7a5f50e",
+        "position": 4,
+        "label": "#NOM?"
+       }
+      ],
+      "correct": [
+       "bcc84e09-bfdd-5cbf-bc06-ff60ef29e1fe"
+      ],
+      "explanation": "La condition 140 >= 200 est fausse : SI renvoie son troisième argument, « À relancer »."
+     },
+     {
+      "id": "afa94800-839e-56e8-80d3-71c0994ec93f",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Avec cette formule, quelle catégorie obtient une vente de 360 € ?",
+      "code": "=SI(H2>=150;\"Moyenne\";SI(H2>=300;\"Grande\";\"Petite\"))",
+      "points": 2,
+      "options": [
+       {
+        "id": "cc97a9c1-5013-5fec-a638-4ec121845166",
+        "position": 1,
+        "label": "Grande"
+       },
+       {
+        "id": "78670fe1-85ba-5c83-a364-1f8925755c39",
+        "position": 2,
+        "label": "Moyenne"
+       },
+       {
+        "id": "7766c10b-ba22-51a3-aa78-7a24c2978e2c",
+        "position": 3,
+        "label": "Petite"
+       },
+       {
+        "id": "b66d9f7c-8927-5b3c-8e46-b846be8a40e6",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "78670fe1-85ba-5c83-a364-1f8925755c39"
+      ],
+      "explanation": "Les conditions sont testées dans l'ordre : 360 >= 150 est vrai, donc « Moyenne » est renvoyé et le test >= 300 n'est jamais évalué. Il faut tester le seuil le plus élevé en premier."
+     },
+     {
+      "id": "3f2b6556-ac31-5eda-8951-9d46fc0c6f0e",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Quelles formules renvoient le chiffre d'affaires de la région Sud (région en C2:C17, montants en H2:H17) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d586a1b7-c4ec-5b50-95b7-d2a42c54c0ff",
+        "position": 1,
+        "label": "=SOMME.SI(C2:C17;\"Sud\";H2:H17)"
+       },
+       {
+        "id": "64fd0424-c44c-514c-a8e6-ca061f434f07",
+        "position": 2,
+        "label": "=SOMME.SI.ENS(H2:H17;C2:C17;\"Sud\")"
+       },
+       {
+        "id": "c07dcac1-7d7c-5755-b52f-8b2eb47b2c62",
+        "position": 3,
+        "label": "=SOMME.SI(H2:H17;\"Sud\";C2:C17)"
+       },
+       {
+        "id": "50a8d0af-54c8-51c3-b13a-027d3c7c2ab9",
+        "position": 4,
+        "label": "=NB.SI(C2:C17;\"Sud\")"
+       }
+      ],
+      "correct": [
+       "d586a1b7-c4ec-5b50-95b7-d2a42c54c0ff",
+       "64fd0424-c44c-514c-a8e6-ca061f434f07"
+      ],
+      "explanation": "SOMME.SI prend la plage du critère, le critère puis la plage à additionner ; SOMME.SI.ENS commence par la plage à additionner. La troisième formule inverse les plages et NB.SI compte les ventes au lieu de les additionner."
+     },
+     {
+      "id": "0cc68467-bd1f-5b19-842c-b0bda4b609ea",
+      "position": 6,
+      "kind": "single",
+      "prompt": "N3 contient 200. Quelle formule compte les montants de H2:H17 supérieurs ou égaux à N3 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "74365480-cba5-529b-a31b-64570e8f5cbc",
+        "position": 1,
+        "label": "=NB.SI(H2:H17;\">=N3\")"
+       },
+       {
+        "id": "a29545af-ac07-5962-b531-76f219184542",
+        "position": 2,
+        "label": "=NB.SI(H2:H17;>=N3)"
+       },
+       {
+        "id": "f4ca96f4-f6fb-52f7-a698-523aee0e759e",
+        "position": 3,
+        "label": "=NB.SI(H2:H17;\">=\"&N3)"
+       },
+       {
+        "id": "bcae5365-4b54-55dc-b048-6b7a83d8ba2c",
+        "position": 4,
+        "label": "=NB.SI(\">=\"&N3;H2:H17)"
+       }
+      ],
+      "correct": [
+       "f4ca96f4-f6fb-52f7-a698-523aee0e759e"
+      ],
+      "explanation": "Le critère est un texte assemblé avec & : \">=\"&N3 donne \">=200\". Entre guillemets, \">=N3\" chercherait le texte « N3 » ; sans guillemets, la syntaxe est invalide."
+     },
+     {
+      "id": "a09e2a01-a1ae-50b5-87c4-1e4069e66edb",
+      "position": 7,
+      "kind": "true_false",
+      "prompt": "SIERREUR(H2/F2;0) renvoie 0 lorsque F2 est vide, au lieu de l'erreur #DIV/0!.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "775207fe-96d8-5238-ba2f-d26fc0617f93",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "b3145422-b20f-5583-bb1c-e5e26db9d7be",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "775207fe-96d8-5238-ba2f-d26fc0617f93"
+      ],
+      "explanation": "Une cellule vide vaut 0 dans un calcul : H2/F2 produit #DIV/0!. SIERREUR intercepte cette erreur et renvoie la valeur de remplacement, ici 0."
+     },
+     {
+      "id": "10ce5db0-191d-5bbf-8fb4-7c1d0fd74668",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que renvoie =NB.SI(D2:D17;\"C*\") si la colonne Produit contient 3 « Cahier », 3 « Chaise », 4 « Lampe », 3 « Stylo » et 3 « Agenda » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d3c2c538-b1ab-59b3-ab65-a904568585a5",
+        "position": 1,
+        "label": "3"
+       },
+       {
+        "id": "ae30e7a8-e77e-5c16-83f0-48b9f4593cd5",
+        "position": 2,
+        "label": "6"
+       },
+       {
+        "id": "9a6be78e-0a69-5524-aa84-d00c0c122d39",
+        "position": 3,
+        "label": "16"
+       },
+       {
+        "id": "28ef76b5-d32a-5c42-a701-e37bfd81c2bd",
+        "position": 4,
+        "label": "0"
+       }
+      ],
+      "correct": [
+       "ae30e7a8-e77e-5c16-83f0-48b9f4593cd5"
+      ],
+      "explanation": "L'astérisque remplace n'importe quelle suite de caractères : « C* » correspond aux textes commençant par C, soit les cahiers et les chaises (3 + 3 = 6)."
+     },
+     {
+      "id": "ec780a29-05f4-5016-b27c-5a84c485db6f",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que renvoie =ARRONDI(208,9375;2) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d3d0d13a-0a74-5603-b152-8022d530d744",
+        "position": 1,
+        "label": "208,9"
+       },
+       {
+        "id": "19d62d2e-444e-5383-b752-4cd14caf5b3c",
+        "position": 2,
+        "label": "208,93"
+       },
+       {
+        "id": "ca49d630-97d3-55a9-a2a7-561f20d9005c",
+        "position": 3,
+        "label": "208,94"
+       },
+       {
+        "id": "ff34dcd5-e2ae-5e68-aa40-7e681b7130c9",
+        "position": 4,
+        "label": "209"
+       }
+      ],
+      "correct": [
+       "ca49d630-97d3-55a9-a2a7-561f20d9005c"
+      ],
+      "explanation": "ARRONDI garde deux décimales et arrondit au plus proche : la troisième décimale (7) fait passer 208,93 à 208,94."
+     },
+     {
+      "id": "6adaa743-b466-5ac2-9fd9-f0181ae1b74a",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Avec SOMME.SI.ENS(H2:H17;C2:C17;\"Sud\";E2:E17;\"Bureau\"), quelles lignes sont additionnées ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1432ad89-dd62-5f7a-a7d2-ba1595419a87",
+        "position": 1,
+        "label": "Les ventes du Sud de la catégorie Bureau"
+       },
+       {
+        "id": "6647dc5a-48b8-518d-81a6-3cfd492e12de",
+        "position": 2,
+        "label": "Toutes les ventes du Sud"
+       },
+       {
+        "id": "bf3a7de7-14ad-5b51-88f3-bf94d981c7bb",
+        "position": 3,
+        "label": "Toutes les ventes de la catégorie Bureau"
+       },
+       {
+        "id": "84c48ea5-316b-5bff-ad39-caccfb429f3e",
+        "position": 4,
+        "label": "Aucune vente du Nord"
+       }
+      ],
+      "correct": [
+       "1432ad89-dd62-5f7a-a7d2-ba1595419a87",
+       "84c48ea5-316b-5bff-ad39-caccfb429f3e"
+      ],
+      "explanation": "Les critères des fonctions .ENS se cumulent (ET) : seules les lignes à la fois « Sud » et « Bureau » sont retenues. Aucune vente du Nord ne peut donc être additionnée."
+     }
+    ]
+   }
+  },
+  {
+   "id": "b167b952-fe53-51f4-8c44-7633c010b5eb",
+   "position": 3,
+   "title": "Rechercher et transformer",
+   "description": "Retrouver une information dans une autre table et nettoyer des textes et des dates.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "736f1c7b-0080-516a-8781-632ab8cc1eea",
+     "slug": "recherchev-recherchex",
+     "title": "RECHERCHEV et RECHERCHEX",
+     "summary": "Aller chercher une valeur dans une table de référence.",
+     "content_md": "## Le problème : l'information est ailleurs\n\nDans la feuille Ventes, chaque ligne indique le produit vendu, mais pas son code ni son stock. Ces informations se trouvent dans une **table de référence**. Ajoutez une feuille nommée **Produits** (clic droit sur l'onglet Ventes > **Insérer**, ou le bouton **+** à droite des onglets) et saisissez :\n\n| | A | B | C | D | E |\n|---|---|---|---|---|---|\n| **1** | Code | Produit | Catégorie | Prix | Stock |\n| **2** | P01 | Cahier | Papeterie | 3,50 | 120 |\n| **3** | P02 | Stylo | Papeterie | 1,20 | 800 |\n| **4** | P03 | Agenda | Papeterie | 12,00 | 45 |\n| **5** | P04 | Lampe | Bureau | 35,00 | 18 |\n| **6** | P05 | Chaise | Bureau | 120,00 | 6 |\n\nRecopier ces informations à la main dans chaque vente serait long et source d'erreurs. Les **fonctions de recherche** vont les chercher pour vous : on leur donne une valeur à trouver (« Agenda »), l'endroit où la chercher et la colonne à renvoyer.\n\n## RECHERCHEV\n\n`RECHERCHEV` (*VLOOKUP* en anglais, le V signifiant « verticale ») cherche une valeur dans la **première colonne** d'une plage et renvoie la valeur d'une autre colonne, sur la même ligne.\n\n```text\n=RECHERCHEV(valeur_cherchée;table;numéro_de_colonne;FAUX)\n```\n\n| Argument | Signification |\n|---|---|\n| valeur_cherchée | ce que l'on cherche, par exemple `\"Agenda\"` ou `D2` |\n| table | la plage de recherche ; sa **première colonne** doit contenir la valeur cherchée |\n| numéro_de_colonne | la position de la colonne à renvoyer **dans la table** (1 = première colonne de la table) |\n| FAUX | recherche **exacte** (on y revient plus bas) |\n\nPrix catalogue de l'agenda :\n\n```text\n=RECHERCHEV(\"Agenda\";Produits!B2:E6;3;FAUX)\n```\n\n```text\n12\n```\n\nLa table commence en colonne B (Produit) : B est la colonne 1, C la colonne 2, **D (Prix) la colonne 3**, E (Stock) la colonne 4. Avec 4, on obtiendrait le stock : 45.\n\nLa notation `Produits!B2:E6` désigne une plage d'une **autre feuille** : le nom de la feuille, un point d'exclamation, puis la plage. Pas besoin de la taper : pendant la saisie de la formule, cliquez sur l'onglet Produits et sélectionnez la plage à la souris.\n\n## Recopier une recherche sur tout le tableau\n\nDans la feuille Ventes, ajoutez la colonne **Stock** en `T1`. En `T2` :\n\n```text\n=RECHERCHEV(D2;Produits!$B$2:$E$6;4;FAUX)\n```\n\n- `D2` est relative : chaque ligne cherche **son** produit ;\n- la table est **absolue** (`$B$2:$E$6`) : elle ne doit pas glisser pendant la recopie.\n\nRecopiez jusqu'en T17 : la ligne 2 (Cahier) affiche 120, la ligne 3 (Lampe) affiche 18. Même principe pour contrôler les prix : `=RECHERCHEV(D2;Produits!$B$2:$E$6;3;FAUX)` renvoie 3,5 pour la ligne 2, identique au prix saisi en G2.\n\n> Pensez à transformer la table de référence en tableau Excel (leçon « Mettre en forme, trier, filtrer ») : si vous ajoutez un produit, la recherche le trouvera sans qu'il faille modifier la plage.\n\n## Le quatrième argument : FAUX ou VRAI\n\n- `FAUX` (ou `0`) : **correspondance exacte**. Si la valeur n'existe pas, la fonction renvoie `#N/A`. C'est le choix à faire dans la très grande majorité des cas.\n- `VRAI` (ou argument omis) : **correspondance approchée**. La première colonne doit être triée par ordre croissant ; Excel renvoie la ligne de la plus grande valeur inférieure ou égale à la valeur cherchée. Utile pour les barèmes (leçon suivante).\n\n> Piège classique : oublier le quatrième argument. Excel suppose alors `VRAI`, et sur une liste non triée, la fonction peut renvoyer un résultat faux **sans aucun message d'erreur**. Écrivez toujours `FAUX` explicitement pour une recherche exacte.\n\n## Les limites de RECHERCHEV\n\n1. **Elle ne regarde qu'à droite.** La valeur cherchée doit être dans la première colonne de la table. Pour trouver le **code** d'un produit à partir de son nom, impossible : le code (colonne A) est à gauche du nom (colonne B).\n2. **Le numéro de colonne est fragile.** Si quelqu'un insère une colonne dans la table Produits entre Catégorie et Prix, le « 3 » désigne la nouvelle colonne et la formule renvoie une mauvaise information.\n3. **Elle renvoie la première correspondance** seulement, s'il y a des doublons.\n\n## RECHERCHEX : la version moderne\n\nLes versions récentes d'Excel (Microsoft 365, Excel 2021 et suivantes, Excel pour le web) proposent `RECHERCHEX` (*XLOOKUP*), qui corrige ces défauts :\n\n```text\n=RECHERCHEX(valeur_cherchée;plage_de_recherche;plage_de_résultat;[si_non_trouvé])\n```\n\nOn désigne **séparément** la colonne où chercher et la colonne à renvoyer. Le code de la lampe, situé **à gauche** du nom :\n\n```text\n=RECHERCHEX(\"Lampe\";Produits!B2:B6;Produits!A2:A6)\n```\n\n```text\nP04\n```\n\nLe prix d'un produit, recopiable sur tout le tableau des ventes :\n\n```text\n=RECHERCHEX(D2;Produits!$B$2:$B$6;Produits!$D$2:$D$6)\n```\n\nLigne 2 (Cahier) : 3,5. Insérer une colonne dans la table Produits ne casse rien, puisque la formule désigne des colonnes et non un numéro.\n\nLe quatrième argument, facultatif, remplace l'erreur `#N/A` quand la valeur n'existe pas :\n\n```text\n=RECHERCHEX(\"Gomme\";Produits!B2:B6;Produits!D2:D6;\"Introuvable\")\n```\n\n```text\nIntrouvable\n```\n\n| | RECHERCHEV | RECHERCHEX |\n|---|---|---|\n| Chercher à gauche | impossible | possible |\n| Recherche exacte | à préciser (`FAUX`) | par défaut |\n| Insertion de colonnes | peut casser la formule | sans effet |\n| Valeur si introuvable | via `SIERREUR` | 4e argument intégré |\n| Disponibilité | toutes les versions | versions récentes uniquement |\n\n> Si vous partagez un classeur avec des personnes qui utilisent une ancienne version d'Excel (2016 ou 2019, par exemple), `RECHERCHEX` y affichera une erreur. Dans ce cas, préférez `RECHERCHEV` ou la combinaison `INDEX`/`EQUIV` de la leçon suivante, qui fonctionnent partout.\n\n## À retenir\n\n- `RECHERCHEV(valeur;table;n°_colonne;FAUX)` cherche dans la **première colonne** de la table et renvoie la colonne n° indiquée.\n- Écrivez toujours `FAUX` pour une recherche exacte ; l'omettre déclenche une recherche approchée.\n- Figez la table (`$B$2:$E$6`) avant de recopier la formule.\n- `RECHERCHEX(valeur;plage_recherche;plage_résultat;si_non_trouvé)` cherche dans n'importe quelle direction et gère l'absence de résultat.\n- `#N/A` signifie « valeur introuvable » : vérifiez l'orthographe et les espaces superflues.\n\n## Exercices\n\n### Exercice 1 — Retrouver un produit à partir de son code\n\nUn bon de commande indique seulement le code « P03 ». Écrivez une formule `RECHERCHEV` qui renvoie le nom du produit, puis une qui renvoie son stock.\n\n```solution-text\nLa table doit commencer par la colonne des codes (A) :\n=RECHERCHEV(\"P03\";Produits!A2:E6;2;FAUX) → Agenda\n=RECHERCHEV(\"P03\";Produits!A2:E6;5;FAUX) → 45\n(Dans la plage A2:E6, Produit est la colonne 2 et Stock la colonne 5.)\n```\n\n### Exercice 2 — Diagnostiquer un #N/A\n\nLa formule `=RECHERCHEV(D2;Produits!$B$2:$E$6;3;FAUX)` renvoie `#N/A` sur une ligne où le produit affiché est « Lampe ». Le produit existe pourtant dans la table. Donnez deux causes possibles.\n\n```solution-text\n1. Une espace invisible : « Lampe » suivi d'une espace dans la feuille Ventes (ou dans la table Produits). Les deux textes sont alors différents. Correction : SUPPRESPACE (leçon « Travailler avec les textes et les dates »).\n2. Une faute de frappe ou un caractère différent (« Lampes », « Lmape »).\n(Si la plage n'avait pas été figée avec $, elle aurait pu glisser pendant la recopie et ne plus contenir la ligne de la lampe : c'est une troisième cause fréquente.)\n```\n\n### Exercice 3 — RECHERCHEX avec message\n\nÉcrivez avec `RECHERCHEX` la formule qui renvoie la catégorie du produit de la cellule `D2`, en affichant « À créer » si le produit n'existe pas dans la table.\n\n```solution-text\n=RECHERCHEX(D2;Produits!$B$2:$B$6;Produits!$C$2:$C$6;\"À créer\")\nPour la ligne 2 (Cahier), le résultat est « Papeterie ».\n```",
+     "duration_minutes": 35,
+     "position": 1
+    },
+    {
+     "id": "94037443-d901-5278-af3c-76079d51e380",
+     "slug": "index-equiv",
+     "title": "INDEX, EQUIV et recherche approchée",
+     "summary": "La combinaison INDEX/EQUIV, les barèmes et la gestion des erreurs.",
+     "content_md": "## Deux fonctions qui travaillent ensemble\n\n`INDEX` et `EQUIV` sont deux fonctions simples. Combinées, elles font tout ce que fait `RECHERCHEV`, sans ses limites, et fonctionnent dans **toutes** les versions d'Excel.\n\n## EQUIV : trouver une position\n\n`EQUIV` (*MATCH* en anglais) renvoie la **position** d'une valeur dans une liste :\n\n```text\n=EQUIV(valeur_cherchée;plage;0)\n```\n\nLe `0` final demande une correspondance **exacte**.\n\n```text\n=EQUIV(\"Chaise\";Produits!B2:B6;0)\n```\n\n```text\n5\n```\n\n« Chaise » est le 5e élément de la plage `B2:B6` (Cahier, Stylo, Agenda, Lampe, Chaise). Attention : c'est une position **dans la plage**, pas un numéro de ligne de la feuille (la chaise est en ligne 6).\n\n## INDEX : lire une case à partir de sa position\n\n`INDEX` fait l'inverse : on lui donne une plage et une position, il renvoie le contenu.\n\n```text\n=INDEX(plage;numéro_de_ligne;[numéro_de_colonne])\n```\n\n```text\n=INDEX(Produits!A2:E6;3;4)\n```\n\n```text\n12\n```\n\nDans la plage `A2:E6`, la 3e ligne est celle de l'agenda et la 4e colonne celle du prix. Avec une plage d'une seule colonne, le numéro de colonne est inutile : `=INDEX(Produits!A2:A6;4)` renvoie P04.\n\n## La combinaison INDEX/EQUIV\n\nOn place `EQUIV` à l'intérieur d'`INDEX` : `EQUIV` trouve la position, `INDEX` lit la valeur à cette position dans **une autre colonne**.\n\nLe code de la lampe (colonne A, à gauche du nom) :\n\n```text\n=INDEX(Produits!A2:A6;EQUIV(\"Lampe\";Produits!B2:B6;0))\n```\n\n```text\nP04\n```\n\nLecture pas à pas :\n\n1. `EQUIV(\"Lampe\";Produits!B2:B6;0)` renvoie 4 (la lampe est 4e dans la liste des noms) ;\n2. `INDEX(Produits!A2:A6;4)` renvoie la 4e valeur de la colonne des codes : P04.\n\nLes deux plages doivent avoir **la même taille** et commencer **à la même ligne** (`A2:A6` et `B2:B6`). Comme avec `RECHERCHEX`, on désigne des colonnes et non un numéro : insérer une colonne ne casse rien.\n\n> INDEX/EQUIV ou RECHERCHEX ? Si tous les utilisateurs du classeur disposent d'une version récente, `RECHERCHEX` est plus simple à lire. INDEX/EQUIV reste indispensable pour la compatibilité et vous le rencontrerez dans énormément de classeurs existants.\n\n## Recherche à double entrée\n\nAvec deux `EQUIV`, on choisit à la fois la ligne et la colonne. Le stock de la chaise :\n\n```text\n=INDEX(Produits!A2:E6;EQUIV(\"Chaise\";Produits!B2:B6;0);EQUIV(\"Stock\";Produits!A1:E1;0))\n```\n\n```text\n6\n```\n\nLe premier `EQUIV` donne la ligne (5), le second cherche « Stock » dans les en-têtes et donne la colonne (5). Si l'en-tête cherché est placé dans une cellule, l'utilisateur peut choisir l'information à afficher (Prix, Stock…) sans toucher à la formule.\n\n## La recherche approchée : les barèmes\n\nCertaines recherches ne portent pas sur une valeur exacte mais sur une **tranche**. La papeterie verse à ses vendeurs une commission qui dépend du montant de chaque vente. Créez une feuille **Commissions** :\n\n| | A | B |\n|---|---|---|\n| **1** | Montant minimum | Taux |\n| **2** | 0 | 0 % |\n| **3** | 150 | 2 % |\n| **4** | 250 | 3 % |\n| **5** | 350 | 5 % |\n\nUne vente de 280 € se situe dans la tranche « à partir de 250 » : son taux est 3 %. Aucune ligne ne contient exactement 280, il faut donc une **recherche approchée** :\n\n```text\n=RECHERCHEV(280;Commissions!A2:B5;2;VRAI)\n```\n\n```text\n0,03\n```\n\nAvec `VRAI`, Excel descend dans la première colonne et s'arrête à **la plus grande valeur inférieure ou égale** à 280, soit 250. Deux conditions sont indispensables :\n\n- la première colonne est triée par ordre **croissant** ;\n- la première tranche commence à la plus petite valeur possible (ici 0), sinon un montant trop petit renvoie `#N/A`.\n\n| Montant | Tranche retenue | Taux |\n|---|---|---|\n| 140 | 0 | 0 % |\n| 250 | 250 | 3 % (la borne est incluse) |\n| 280 | 250 | 3 % |\n| 360 | 350 | 5 % |\n\nLa même recherche s'écrit avec `EQUIV` en type 1 (correspondance approchée, liste croissante) : `=INDEX(Commissions!B2:B5;EQUIV(280;Commissions!A2:A5;1))`. Avec `RECHERCHEX`, on précise le mode de correspondance `-1` (« valeur exacte ou immédiatement inférieure ») en cinquième argument :\n\n```text\n=RECHERCHEX(280;Commissions!A2:A5;Commissions!B2:B5;;-1)\n```\n\nLes deux points-virgules consécutifs laissent vide l'argument « si non trouvé ».\n\n## Calculer la commission de chaque vente\n\nDans la feuille Ventes, colonne **Commission** en `U1`, puis en `U2` :\n\n```text\n=H2*RECHERCHEV(H2;Commissions!$A$2:$B$5;2;VRAI)\n```\n\nRecopiée jusqu'en U17, cette formule donne par exemple 0 pour la ligne 2 (140 €, taux 0 %), 4,2 pour la ligne 3 (210 € × 2 %) et 18 pour la ligne 8 (360 € × 5 %). Le total des commissions, `=SOMME(U2:U17)`, vaut **76,7 €**.\n\n> Placer le barème dans une feuille séparée plutôt que dans des `SI` imbriqués présente un gros avantage : si la direction change les taux ou ajoute une tranche, on modifie le tableau, pas les formules.\n\n## SIERREUR avec les recherches\n\nUne recherche exacte infructueuse renvoie `#N/A`. Dans un rapport, mieux vaut afficher un message explicite :\n\n```text\n=SIERREUR(RECHERCHEV(\"Gomme\";Produits!B2:E6;3;FAUX);\"Inconnu\")\n```\n\n```text\nInconnu\n```\n\n> Gardez `SIERREUR` pour les absences **attendues**. Si toutes vos recherches renvoient « Inconnu », le problème vient probablement d'une plage mal figée ou d'espaces superflues, et `SIERREUR` le masque.\n\n## À retenir\n\n- `EQUIV(valeur;plage;0)` renvoie la **position** d'une valeur ; `INDEX(plage;n)` renvoie la valeur à une position.\n- `INDEX(colonne_résultat;EQUIV(valeur;colonne_recherche;0))` cherche dans n'importe quelle direction et marche dans toutes les versions.\n- Deux `EQUIV` dans un `INDEX` permettent une recherche à double entrée (ligne et colonne).\n- Recherche approchée (`VRAI`, `EQUIV` type 1, `RECHERCHEX` mode `-1`) : idéale pour les barèmes, avec une première colonne triée par ordre croissant.\n- `SIERREUR` affiche un message à la place de `#N/A` pour les absences prévues.\n\n## Exercices\n\n### Exercice 1 — INDEX/EQUIV\n\nAvec `INDEX`/`EQUIV`, écrivez la formule qui renvoie la catégorie du produit dont le code est « P05 ».\n\n```solution-text\n=INDEX(Produits!C2:C6;EQUIV(\"P05\";Produits!A2:A6;0)) → Bureau\nEQUIV trouve « P05 » en 5e position de A2:A6 ; INDEX renvoie la 5e valeur de C2:C6.\n```\n\n### Exercice 2 — Lire le barème\n\nSans Excel, donnez le taux de commission et la commission pour des ventes de 180 €, 300 € et 120 €. Vérifiez ensuite la commission totale de Lucas (ventes de 240, 300, 280 et 175 €).\n\n```solution-text\n180 € : tranche 150 → 2 % → 3,6 €.\n300 € : tranche 250 → 3 % → 9 €.\n120 € : tranche 0 → 0 % → 0 €.\nLucas : 240 × 2 % = 4,8 ; 300 × 3 % = 9 ; 280 × 3 % = 8,4 ; 175 × 2 % = 3,5.\nTotal : 4,8 + 9 + 8,4 + 3,5 = 25,7 €.\n```\n\n### Exercice 3 — Une tranche manquante\n\nUn collègue a supprimé la ligne « 0 / 0 % » du barème : la première tranche commence donc à 150. Que renvoie la formule de commission pour la vente de 140 € ? Comment rendre la formule robuste ?\n\n```solution-text\n140 est inférieur à la plus petite valeur du barème (150) : la recherche approchée ne trouve aucune tranche et renvoie #N/A. La multiplication H2*#N/A donne aussi #N/A.\nLe plus propre est de rétablir la ligne 0 / 0 %. À défaut, on peut écrire :\n=SIERREUR(H2*RECHERCHEV(H2;Commissions!$A$2:$B$5;2;VRAI);0)\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "cdbc84dc-8d08-554c-b8fe-c8919e910577",
+     "slug": "textes-et-dates",
+     "title": "Travailler avec les textes et les dates",
+     "summary": "Nettoyer, découper et assembler des textes ; calculer avec des dates.",
+     "content_md": "## Des données rarement propres\n\nLes données importées d'un autre logiciel ou saisies par plusieurs personnes contiennent souvent des espaces en trop, des majuscules incohérentes, des informations collées dans une seule cellule… Les **fonctions texte** permettent de les nettoyer avant de les analyser. Ajoutez une feuille **Clients** :\n\n| | A | B | C | D | E |\n|---|---|---|---|---|---|\n| **1** | Code | Nom | Email | Référence | Date inscription |\n| **2** | C001 | ␣␣amina␣␣␣BENALI␣ | amina.benali@exemple.fr | FR-75-0012 | 14/03/2024 |\n| **3** | C002 | lucas martin | lucas.martin@exemple.fr | FR-69-0450 | 02/11/2025 |\n| **4** | C003 | SOFIA ROSSI | sofia.rossi@exemple.fr | FR-13-0007 | 25/06/2023 |\n\nLe symbole ␣ représente une espace : la cellule B2 contient deux espaces au début, trois espaces entre le prénom et le nom et une espace à la fin.\n\n## Nettoyer : SUPPRESPACE, NOMPROPRE, MAJUSCULE, MINUSCULE\n\n| Formule | Version anglaise | Résultat |\n|---|---|---|\n| `=SUPPRESPACE(B2)` | TRIM | amina BENALI |\n| `=NOMPROPRE(SUPPRESPACE(B2))` | PROPER | Amina Benali |\n| `=MAJUSCULE(B3)` | UPPER | LUCAS MARTIN |\n| `=MINUSCULE(B4)` | LOWER | sofia rossi |\n\n`SUPPRESPACE` retire les espaces au début et à la fin, et réduit les espaces multiples entre les mots à une seule. `NOMPROPRE` met une majuscule au début de chaque mot et le reste en minuscules.\n\nDans une colonne F intitulée **Nom propre**, écrivez `=NOMPROPRE(SUPPRESPACE(B2))` et recopiez : vous obtenez « Amina Benali », « Lucas Martin » et « Sofia Rossi ».\n\n> Pour remplacer définitivement les données d'origine par les valeurs nettoyées : copiez la colonne F, puis **clic droit > Options de collage > Valeurs** sur la colonne B. Les formules sont remplacées par leur résultat. Gardez une copie de l'original.\n\n## Mesurer et découper : NBCAR, GAUCHE, DROITE, STXT\n\nLa référence client `FR-75-0012` combine un pays, un département et un numéro.\n\n| Formule | Version anglaise | Résultat | Explication |\n|---|---|---|---|\n| `=NBCAR(D2)` | LEN | 10 | nombre de caractères |\n| `=GAUCHE(D2;2)` | LEFT | FR | les 2 premiers caractères |\n| `=STXT(D2;4;2)` | MID | 75 | 2 caractères à partir du 4e |\n| `=DROITE(D2;4)` | RIGHT | 0012 | les 4 derniers caractères |\n\nLe résultat de ces fonctions est toujours un **texte**, même s'il ressemble à un nombre : « 0012 » garde ses zéros. Pour obtenir un nombre, `CNUM` (*VALUE*) convertit : `=CNUM(DROITE(D2;4))` renvoie 12.\n\n## Trouver un séparateur : CHERCHE\n\nQuand la longueur varie, on repère la position d'un séparateur avec `CHERCHE` (*SEARCH*), qui renvoie la position d'un texte dans un autre :\n\n```text\n=CHERCHE(\"@\";C2)\n```\n\n```text\n13\n```\n\nL'arobase est le 13e caractère de « amina.benali@exemple.fr ». Tout ce qui précède est l'identifiant :\n\n```text\n=GAUCHE(C2;CHERCHE(\"@\";C2)-1)\n```\n\n```text\namina.benali\n```\n\nMême technique pour extraire le prénom du nom nettoyé en F2 (« Amina Benali ») : `=GAUCHE(F2;CHERCHE(\" \";F2)-1)` renvoie « Amina ». `TROUVE` (*FIND*) fait la même chose que `CHERCHE` mais distingue majuscules et minuscules.\n\n## Assembler : & et CONCAT\n\nL'opérateur `&` met des textes bout à bout. Pensez à ajouter vous-même les espaces et la ponctuation :\n\n```text\n=F2&\" (\"&A2&\")\"\n```\n\n```text\nAmina Benali (C001)\n```\n\nLa fonction `CONCAT` (*CONCAT*) fait la même chose avec des arguments : `=CONCAT(F2;\" (\";A2;\")\")`. Dans les versions récentes, `JOINDRE.TEXTE` (*TEXTJOIN*) assemble une plage avec un séparateur : `=JOINDRE.TEXTE(\", \";VRAI;F2:F4)` donne « Amina Benali, Lucas Martin, Sofia Rossi ».\n\n## Mettre en forme un nombre dans un texte : TEXTE\n\nAssembler une date avec du texte donne une surprise : `=\"Vente du \"&Ventes!A2` affiche « Vente du 46027 », car la date est un nombre. La fonction `TEXTE` (*TEXT*) convertit une valeur en texte selon un format :\n\n```text\n=\"Vente du \"&TEXTE(Ventes!A2;\"jj/mm/aaaa\")\n```\n\n```text\nVente du 05/01/2026\n```\n\nLes codes de format dépendent de la langue d'Excel : en français, `jj` (jour), `mm` (mois), `aaaa` (année) ; en anglais, `dd`, `mm`, `yyyy`. `TEXTE(Ventes!A2;\"mmmm aaaa\")` donne « janvier 2026 » dans un Excel en français.\n\n## Calculer avec les dates\n\nUne date étant un nombre de jours, on peut l'additionner et la soustraire. Quelques fonctions indispensables, appliquées à la feuille Ventes :\n\n| Formule | Version anglaise | Résultat |\n|---|---|---|\n| `=AUJOURDHUI()` | TODAY | la date du jour, mise à jour à chaque ouverture |\n| `=DATE(2026;1;5)` | DATE | 05/01/2026 |\n| `=ANNEE(A2)` | YEAR | 2026 |\n| `=MOIS(A9)` | MONTH | 2 |\n| `=JOUR(A9)` | DAY | 10 |\n| `=JOURSEM(A2;2)` | WEEKDAY | 1 (lundi, avec le type 2 : lundi = 1 … dimanche = 7) |\n| `=FIN.MOIS(A2;0)` | EOMONTH | 31/01/2026 (dernier jour du mois) |\n| `=MOIS.DECALER(A2;3)` | EDATE | 05/04/2026 (trois mois plus tard) |\n| `=A17-A2` | | 84 (jours entre la première et la dernière vente) |\n\n> `FIN.MOIS` et `MOIS.DECALER` renvoient un numéro de série : appliquez le format **Date courte** à la cellule pour l'afficher comme une date.\n\nPour connaître le trimestre d'une vente, combinez `MOIS` et `ARRONDI.SUP` : `=\"T\"&ARRONDI.SUP(MOIS(A9)/3;0)` renvoie « T1 » pour février.\n\n## Jours ouvrés et ancienneté\n\n`NB.JOURS.OUVRES` (*NETWORKDAYS*) compte les jours du lundi au vendredi entre deux dates, bornes comprises. Un troisième argument facultatif accepte une plage de jours fériés à exclure.\n\n```text\n=NB.JOURS.OUVRES(DATE(2026;3;1);DATE(2026;3;31))   → 22\n=NB.JOURS.OUVRES(A2;A17)                            → 61\n```\n\nPour une ancienneté en années complètes, la fonction `DATEDIF` calcule l'écart entre deux dates dans l'unité choisie (`\"y\"` pour les années, `\"m\"` pour les mois, `\"d\"` pour les jours). Elle n'apparaît pas dans la liste de saisie semi-automatique d'Excel, mais fonctionne :\n\n```text\n=DATEDIF(Clients!E2;DATE(2026;12;31);\"y\")\n```\n\n```text\n2\n```\n\nInscrite le 14/03/2024, Amina aura au 31/12/2026 deux années complètes d'ancienneté.\n\n## À retenir\n\n- `SUPPRESPACE` et `NOMPROPRE` sont les premiers réflexes de nettoyage ; collez ensuite **en valeurs** si nécessaire.\n- `GAUCHE`, `DROITE`, `STXT` découpent un texte ; `CHERCHE` repère un séparateur ; `NBCAR` mesure la longueur.\n- Les fonctions texte renvoient du **texte** : `CNUM` reconvertit en nombre.\n- `&` ou `CONCAT` assemblent ; `TEXTE(valeur;format)` contrôle l'affichage d'un nombre ou d'une date dans un texte.\n- Les dates se calculent : `ANNEE`, `MOIS`, `FIN.MOIS`, `MOIS.DECALER`, `NB.JOURS.OUVRES`, `DATEDIF`.\n\n## Exercices\n\n### Exercice 1 — Département\n\nÉcrivez la formule qui extrait le département de la référence en `D3` (« FR-69-0450 ») sous forme de nombre.\n\n```solution-text\n=CNUM(STXT(D3;4;2)) → 69\nSTXT renvoie le texte « 69 » (2 caractères à partir du 4e) ; CNUM le convertit en nombre.\n```\n\n### Exercice 2 — Libellé de vente\n\nDans la feuille Ventes, construisez pour la ligne 9 le libellé « Lucas – Stylo – 10/02/2026 ».\n\n```solution-text\n=B9&\" – \"&D9&\" – \"&TEXTE(A9;\"jj/mm/aaaa\")\nSans TEXTE, la date s'afficherait sous forme de nombre de série (46063).\n```\n\n### Exercice 3 — Échéances de paiement\n\nLes factures sont payables à la fin du mois suivant la vente. Écrivez la formule de l'échéance de la vente de la ligne 2 (05/01/2026), puis celle qui compte les jours ouvrés entre la vente et l'échéance.\n\n```solution-text\nÉchéance : =FIN.MOIS(A2;1) → 28/02/2026 (dernier jour du mois suivant), au format Date courte.\nJours ouvrés : =NB.JOURS.OUVRES(A2;FIN.MOIS(A2;1)) → 40\n```",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "5ab17f01-a897-59b6-b512-d474d0727cd2",
+    "title": "Quiz — Rechercher et transformer",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "7eaf7b28-b989-5ec6-84d1-f02dd4e7f27c",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que renvoie cette formule, sachant que la plage Produits!B2:E6 a pour colonnes Produit, Catégorie, Prix, Stock et que l'agenda coûte 12 € pour un stock de 45 ?",
+      "code": "=RECHERCHEV(\"Agenda\";Produits!B2:E6;3;FAUX)",
+      "points": 2,
+      "options": [
+       {
+        "id": "34a45dd1-00b8-59bd-aab6-72f7e81793d1",
+        "position": 1,
+        "label": "Papeterie"
+       },
+       {
+        "id": "52ea1e56-f9eb-5182-a4d1-6c5ae7539894",
+        "position": 2,
+        "label": "12"
+       },
+       {
+        "id": "7b9b35ab-c446-5e45-b542-69b4a559742e",
+        "position": 3,
+        "label": "45"
+       },
+       {
+        "id": "5e331e97-c22c-5ab4-98a7-6f91d2996ce1",
+        "position": 4,
+        "label": "#N/A"
+       }
+      ],
+      "correct": [
+       "52ea1e56-f9eb-5182-a4d1-6c5ae7539894"
+      ],
+      "explanation": "Le numéro de colonne se compte dans la table : Produit = 1, Catégorie = 2, Prix = 3. La formule renvoie donc le prix, 12."
+     },
+     {
+      "id": "f97300ec-382e-5158-a7b1-67bd38524ca4",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Pourquoi écrire FAUX en quatrième argument de RECHERCHEV ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7a3c0aee-38d4-55f0-898c-77435750f5de",
+        "position": 1,
+        "label": "Pour renvoyer FAUX si la valeur est absente"
+       },
+       {
+        "id": "f1231484-b110-5e5e-af27-86f97ebfd78d",
+        "position": 2,
+        "label": "Pour imposer une correspondance exacte"
+       },
+       {
+        "id": "90fe85ee-c33b-5971-b6d9-d61ad9102509",
+        "position": 3,
+        "label": "Pour chercher de droite à gauche"
+       },
+       {
+        "id": "f3687838-6101-5309-bce4-0e82f4f35e7d",
+        "position": 4,
+        "label": "Pour ignorer les majuscules"
+       }
+      ],
+      "correct": [
+       "f1231484-b110-5e5e-af27-86f97ebfd78d"
+      ],
+      "explanation": "FAUX impose une recherche exacte. Omis, cet argument vaut VRAI (recherche approchée), qui peut renvoyer un résultat faux sans erreur sur une liste non triée."
+     },
+     {
+      "id": "1ca85e48-c705-5215-9c8e-0d7b1ece6ae8",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quelles formules renvoient le code (colonne A) du produit « Lampe » (noms en colonne B) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "64ab2122-db76-5cb9-856c-20a93c7847c0",
+        "position": 1,
+        "label": "=INDEX(Produits!A2:A6;EQUIV(\"Lampe\";Produits!B2:B6;0))"
+       },
+       {
+        "id": "90172af4-f02a-50d9-8218-06924b5a791a",
+        "position": 2,
+        "label": "=RECHERCHEV(\"Lampe\";Produits!A2:E6;1;FAUX)"
+       },
+       {
+        "id": "0c7ae799-965f-5794-8270-59d5585e26ba",
+        "position": 3,
+        "label": "=RECHERCHEX(\"Lampe\";Produits!B2:B6;Produits!A2:A6)"
+       },
+       {
+        "id": "c81458e0-3dd6-534e-a154-14fc7671db1b",
+        "position": 4,
+        "label": "=EQUIV(\"Lampe\";Produits!B2:B6;0)"
+       }
+      ],
+      "correct": [
+       "64ab2122-db76-5cb9-856c-20a93c7847c0",
+       "0c7ae799-965f-5794-8270-59d5585e26ba"
+      ],
+      "explanation": "INDEX/EQUIV et RECHERCHEX peuvent renvoyer une colonne située à gauche de la colonne de recherche. RECHERCHEV cherche toujours dans la première colonne (ici les codes), et EQUIV renvoie une position (4), pas le code."
+     },
+     {
+      "id": "ae0a8d69-4b3b-5468-934a-dde177655b56",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que renvoie =EQUIV(\"Chaise\";Produits!B2:B6;0) si la plage contient Cahier, Stylo, Agenda, Lampe, Chaise ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d633c4fe-97ed-5d27-abae-56093cb2427d",
+        "position": 1,
+        "label": "6"
+       },
+       {
+        "id": "39866e14-94f9-5f43-b572-b4d51361ad4d",
+        "position": 2,
+        "label": "5"
+       },
+       {
+        "id": "06c7dd0e-7900-55cb-a8da-0ed56fbfacd6",
+        "position": 3,
+        "label": "Chaise"
+       },
+       {
+        "id": "f6dcae9f-1f31-5b6d-a1a8-b2126dcb92ab",
+        "position": 4,
+        "label": "P05"
+       }
+      ],
+      "correct": [
+       "39866e14-94f9-5f43-b572-b4d51361ad4d"
+      ],
+      "explanation": "EQUIV renvoie la position dans la plage : Chaise est le 5e élément. Ce n'est pas le numéro de ligne de la feuille (6)."
+     },
+     {
+      "id": "bd1ca184-bfa4-5c9e-94a9-1fff494efc32",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Avec le barème 0 → 0 %, 150 → 2 %, 250 → 3 %, 350 → 5 % et une recherche approchée, quel taux obtient une vente de 250 € ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "db31fdb2-7716-5a97-9b20-6462e702102c",
+        "position": 1,
+        "label": "0 %"
+       },
+       {
+        "id": "cc225ca6-5464-5792-b2c5-c52b58c5315a",
+        "position": 2,
+        "label": "2 %"
+       },
+       {
+        "id": "651b9ced-cf65-5510-b907-a020322ec7df",
+        "position": 3,
+        "label": "3 %"
+       },
+       {
+        "id": "1529d0e8-de79-5a88-9f81-006baf95a970",
+        "position": 4,
+        "label": "5 %"
+       }
+      ],
+      "correct": [
+       "651b9ced-cf65-5510-b907-a020322ec7df"
+      ],
+      "explanation": "La recherche approchée retient la plus grande valeur inférieure ou égale à 250, soit 250 elle-même : la borne est incluse, le taux est 3 %."
+     },
+     {
+      "id": "924ef749-fb57-596f-bdd7-929920d0d721",
+      "position": 6,
+      "kind": "true_false",
+      "prompt": "Pour une recherche approchée avec RECHERCHEV(…;VRAI), la première colonne de la table doit être triée par ordre croissant.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1f0244dd-470a-50ac-a8ad-5c3078fcd007",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "ee252668-4780-56ac-bd3e-d8af17f992fc",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "1f0244dd-470a-50ac-a8ad-5c3078fcd007"
+      ],
+      "explanation": "La recherche approchée parcourt la colonne en supposant un ordre croissant ; sur une colonne non triée, le résultat n'est pas fiable."
+     },
+     {
+      "id": "7fb60cfb-3591-5834-b7e3-fc254e538871",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que renvoie =SUPPRESPACE(\"  amina   BENALI \") ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "97bb6e9d-0001-5916-9a9e-cb02455c166d",
+        "position": 1,
+        "label": "\"aminaBENALI\""
+       },
+       {
+        "id": "c259abef-9486-5497-a1c6-d8889f9d9e91",
+        "position": 2,
+        "label": "\"amina BENALI\""
+       },
+       {
+        "id": "f5e4acea-0a58-5dd3-8bd4-b4a1d9016564",
+        "position": 3,
+        "label": "\"Amina Benali\""
+       },
+       {
+        "id": "ab49f300-210b-52af-9cc4-0b21e7b104c5",
+        "position": 4,
+        "label": "\"  amina BENALI\""
+       }
+      ],
+      "correct": [
+       "c259abef-9486-5497-a1c6-d8889f9d9e91"
+      ],
+      "explanation": "SUPPRESPACE supprime les espaces de début et de fin et réduit les espaces multiples entre les mots à une seule. Elle ne change pas la casse : c'est le rôle de NOMPROPRE."
+     },
+     {
+      "id": "f0faf8ab-6949-5458-a0c3-481541f39e14",
+      "position": 8,
+      "kind": "single",
+      "prompt": "D2 contient FR-75-0012. Quelle formule renvoie le texte « 75 » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b070529c-9cd5-5be0-8c27-8ffe9b9176e6",
+        "position": 1,
+        "label": "=GAUCHE(D2;2)"
+       },
+       {
+        "id": "3d5245cf-69ec-5acf-bc5e-372a6bc4ba4e",
+        "position": 2,
+        "label": "=DROITE(D2;4)"
+       },
+       {
+        "id": "5131ec4a-c9fa-5a9d-ad7e-8698698514f1",
+        "position": 3,
+        "label": "=STXT(D2;4;2)"
+       },
+       {
+        "id": "d9abdf05-c4f5-5f85-b6af-4bec7f6c18f4",
+        "position": 4,
+        "label": "=STXT(D2;2;4)"
+       }
+      ],
+      "correct": [
+       "5131ec4a-c9fa-5a9d-ad7e-8698698514f1"
+      ],
+      "explanation": "STXT(texte;départ;longueur) extrait 2 caractères à partir du 4e : « 75 ». GAUCHE(D2;2) donne « FR » et DROITE(D2;4) donne « 0012 »."
+     },
+     {
+      "id": "c5b81da3-c618-5ebe-a8cc-4e38ff97d76a",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "A2 contient la date 05/01/2026. Quelles affirmations sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d6e06d3a-6c39-560e-afc9-c353f0a502a9",
+        "position": 1,
+        "label": "=MOIS(A2) renvoie 1"
+       },
+       {
+        "id": "71b65c6b-0ce8-52a6-a238-6004f60e64db",
+        "position": 2,
+        "label": "=FIN.MOIS(A2;0) renvoie le 31/01/2026 (avec un format de date)"
+       },
+       {
+        "id": "62517476-7ede-5936-bfe0-effe6c72963f",
+        "position": 3,
+        "label": "=\"Vente du \"&A2 affiche « Vente du 05/01/2026 »"
+       },
+       {
+        "id": "915ad991-669e-5df8-be96-3845b72743fa",
+        "position": 4,
+        "label": "=A2+30 renvoie une date de février"
+       }
+      ],
+      "correct": [
+       "d6e06d3a-6c39-560e-afc9-c353f0a502a9",
+       "71b65c6b-0ce8-52a6-a238-6004f60e64db",
+       "915ad991-669e-5df8-be96-3845b72743fa"
+      ],
+      "explanation": "MOIS extrait le mois (1), FIN.MOIS renvoie le dernier jour du mois et A2+30 donne le 04/02/2026. En revanche, assembler une date avec & affiche son numéro de série (46027) : il faut TEXTE(A2;\"jj/mm/aaaa\")."
+     },
+     {
+      "id": "0efc2f2b-667e-5372-b5cc-3fd0dcf4345b",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Pourquoi utiliser SIERREUR autour d'une recherche exacte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7ab90927-cc9b-57d6-ba12-d3229a8153d3",
+        "position": 1,
+        "label": "Pour accélérer le calcul"
+       },
+       {
+        "id": "66992420-575d-5f55-a2c1-78cef0d4f7bd",
+        "position": 2,
+        "label": "Pour transformer une recherche exacte en recherche approchée"
+       },
+       {
+        "id": "c31d5d89-9fa4-5765-b607-100bc0d088fa",
+        "position": 3,
+        "label": "Pour corriger automatiquement l'orthographe"
+       },
+       {
+        "id": "6e9673f1-35a2-5196-adf2-dcf01abcafbe",
+        "position": 4,
+        "label": "Pour afficher un message à la place de #N/A quand la valeur est absente"
+       }
+      ],
+      "correct": [
+       "6e9673f1-35a2-5196-adf2-dcf01abcafbe"
+      ],
+      "explanation": "SIERREUR remplace une erreur, ici le #N/A d'une valeur introuvable, par une valeur choisie (« Inconnu »). À réserver aux absences prévues pour ne pas masquer de vrais problèmes."
+     }
+    ]
+   }
+  },
+  {
+   "id": "af60838e-49fd-5a44-a09a-4c7043b08ee8",
+   "position": 4,
+   "title": "Les tableaux croisés dynamiques",
+   "description": "Résumer des centaines de lignes en quelques clics et analyser les données sous tous les angles.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "92f94cbc-7241-513f-ae0b-747d3f152d95",
+     "slug": "creer-tcd",
+     "title": "Créer un tableau croisé dynamique",
+     "summary": "Préparer les données, insérer un TCD, comprendre les quatre zones.",
+     "content_md": "## Le pouvoir du tableau croisé dynamique\n\nAu module 2, vous avez construit un tableau par vendeur avec `NB.SI` et `SOMME.SI`. Il fallait connaître la liste des vendeurs, écrire les formules, les figer, les recopier. Un **tableau croisé dynamique** (TCD, *PivotTable* en anglais) produit ce genre de synthèse en quelques clics, sans aucune formule, et permet de changer d'angle d'analyse instantanément : par région, par produit, par mois…\n\nUn TCD **résume** une table de données : il regroupe les lignes qui partagent une même valeur (toutes les ventes de Lucas, toutes les ventes du Sud) et calcule pour chaque groupe une somme, un nombre, une moyenne…\n\n## Préparer les données\n\nUn TCD n'est fiable que si la table source respecte quelques règles, déjà rencontrées au module 1 :\n\n| Règle | Pourquoi |\n|---|---|\n| Une ligne d'en-têtes, un nom **unique** par colonne | chaque en-tête devient un **champ** du TCD |\n| Une ligne par enregistrement (une vente) | le TCD compte et additionne les lignes |\n| Aucune ligne ni colonne vide | une ligne vide coupe la plage détectée |\n| Aucune cellule fusionnée, aucun sous-total dans les données | sinon les totaux sont faussés ou comptés deux fois |\n| Des valeurs homogènes dans une colonne | « Sud » et « Sud » (avec une espace) formeraient deux groupes |\n\n> Le meilleur réflexe : transformer d'abord la plage en **tableau Excel** (**Insertion > Tableau**), nommé par exemple `T_Ventes`. Le TCD s'appuie alors sur le tableau, et les ventes ajoutées plus tard seront prises en compte à la prochaine actualisation.\n\nRappel de la table source (feuille Ventes, colonnes utiles pour la suite) :\n\n| Date | Vendeur | Région | Produit | Catégorie | Quantité | Montant |\n|---|---|---|---|---|---|---|\n| 05/01/2026 | Amina | Nord | Cahier | Papeterie | 40 | 140 |\n| 08/01/2026 | Sofia | Sud | Lampe | Bureau | 6 | 210 |\n| 12/01/2026 | Lucas | Nord | Chaise | Bureau | 2 | 240 |\n| 15/01/2026 | Karim | Sud | Stylo | Papeterie | 150 | 180 |\n| 22/01/2026 | Amina | Nord | Agenda | Papeterie | 15 | 180 |\n| 29/01/2026 | Sofia | Sud | Cahier | Papeterie | 60 | 210 |\n| 03/02/2026 | Karim | Sud | Chaise | Bureau | 3 | 360 |\n| 10/02/2026 | Lucas | Nord | Stylo | Papeterie | 250 | 300 |\n| 14/02/2026 | Amina | Nord | Lampe | Bureau | 4 | 140 |\n| 19/02/2026 | Sofia | Sud | Agenda | Papeterie | 25 | 300 |\n| 24/02/2026 | Lucas | Nord | Cahier | Papeterie | 80 | 280 |\n| 02/03/2026 | Karim | Sud | Lampe | Bureau | 8 | 280 |\n| 09/03/2026 | Amina | Nord | Chaise | Bureau | 1 | 120 |\n| 16/03/2026 | Sofia | Sud | Stylo | Papeterie | 90 | 108 |\n| 23/03/2026 | Karim | Sud | Agenda | Papeterie | 10 | 120 |\n| 30/03/2026 | Lucas | Nord | Lampe | Bureau | 5 | 175 |\n\nLa colonne Montant contient la formule `=F2*G2` vue au module 1 : un TCD peut parfaitement s'appuyer sur des colonnes calculées.\n\n## Insérer un TCD pas à pas\n\n1. Cliquez sur **une cellule** du tableau des ventes.\n2. Choisissez **Insertion > Tableau croisé dynamique**. Selon la version, une petite liste propose « À partir d'un tableau ou d'une plage » : choisissez-la.\n3. Dans la boîte de dialogue, vérifiez la source : `T_Ventes` (ou `Ventes!$A$1:$H$17` si vous n'avez pas créé de tableau).\n4. Choisissez l'emplacement : **Nouvelle feuille de calcul** (recommandé pour débuter).\n5. Cliquez sur **OK**.\n\nUne nouvelle feuille apparaît, avec à gauche une zone vide marquée du nom du TCD et, à droite, le volet **Champs de tableau croisé dynamique**. Si le volet disparaît, cliquez dans la zone du TCD : il revient (sinon, clic droit dans le TCD > **Afficher la liste des champs**).\n\n> Excel propose aussi **Insertion > Tableaux croisés dynamiques recommandés** : quelques suggestions toutes faites. Pratique pour démarrer, mais apprenez à construire le vôtre : c'est vous qui savez quelle question vous posez.\n\n## Les quatre zones\n\nLe haut du volet liste les **champs** (les en-têtes de colonnes). Le bas comporte quatre zones dans lesquelles vous faites glisser les champs :\n\n| Zone | Rôle | Exemple |\n|---|---|---|\n| **Lignes** | une ligne du TCD par valeur distincte | Vendeur → Amina, Karim, Lucas, Sofia |\n| **Colonnes** | une colonne par valeur distincte | Région → Nord, Sud |\n| **Valeurs** | le calcul effectué pour chaque case | Somme de Montant |\n| **Filtres** | un filtre global au-dessus du TCD | Catégorie = Bureau |\n\n## Premier TCD : le chiffre d'affaires par région\n\n1. Faites glisser **Région** dans la zone **Lignes**.\n2. Faites glisser **Montant** dans la zone **Valeurs**.\n\nLe TCD affiche :\n\n| Étiquettes de lignes | Somme de Montant |\n|---|---|\n| Nord | 1575 |\n| Sud | 1768 |\n| **Total général** | **3343** |\n\nExcel a choisi **Somme** parce que Montant est un champ numérique. Le total général est bien le chiffre d'affaires calculé au module 2 avec `=SOMME(H2:H17)`. Ce contrôle croisé est un excellent réflexe : quand vous construisez un TCD, vérifiez que son total correspond à une somme calculée autrement.\n\n## Changer d'angle en un geste\n\nRetirez **Région** de la zone Lignes (faites-le glisser hors du volet ou décochez-le) et cochez **Vendeur** à la place :\n\n| Étiquettes de lignes | Somme de Montant |\n|---|---|\n| Amina | 580 |\n| Karim | 940 |\n| Lucas | 995 |\n| Sofia | 828 |\n| **Total général** | **3343** |\n\nVous retrouvez exactement les résultats du tableau `SOMME.SI` du module 2, sans aucune formule. Les étiquettes sont triées par ordre alphabétique par défaut.\n\n## Croiser deux dimensions\n\nGardez **Vendeur** en Lignes et ajoutez **Région** dans **Colonnes** :\n\n| Somme de Montant | Nord | Sud | Total général |\n|---|---|---|---|\n| Amina | 580 | | 580 |\n| Karim | | 940 | 940 |\n| Lucas | 995 | | 995 |\n| Sofia | | 828 | 828 |\n| **Total général** | **1575** | **1768** | **3343** |\n\nLe TCD « croise » les vendeurs et les régions : chaque case est la somme des ventes qui ont **à la fois** ce vendeur et cette région. Les cases vides indiquent qu'aucune vente ne correspond (chaque vendeur travaille dans une seule région). On peut afficher 0 à la place : clic droit dans le TCD > **Options du tableau croisé dynamique** > onglet **Disposition et mise en forme** > **Pour les cellules vides, afficher : 0**.\n\nRemplacez Région par **Catégorie** en colonnes : on voit, par exemple, que Karim réalise 640 € en mobilier de bureau et 300 € en papeterie.\n\n| Somme de Montant | Bureau | Papeterie | Total général |\n|---|---|---|---|\n| Amina | 260 | 320 | 580 |\n| Karim | 640 | 300 | 940 |\n| Lucas | 415 | 580 | 995 |\n| Sofia | 210 | 618 | 828 |\n| **Total général** | **1525** | **1818** | **3343** |\n\n## Voir le détail d'un chiffre\n\nDouble-cliquez sur une case de valeurs, par exemple 640 (Karim, Bureau) : Excel crée une **nouvelle feuille** contenant les lignes source qui composent ce chiffre (la chaise du 03/02 à 360 € et la lampe du 02/03 à 280 €). C'est l'outil idéal pour comprendre ou vérifier un résultat surprenant. Cette feuille est une copie : vous pouvez la supprimer ensuite.\n\n## À retenir\n\n- Un TCD regroupe les lignes d'une table et calcule une synthèse par groupe, sans formule.\n- Données sources : en-têtes uniques, une ligne par enregistrement, ni ligne vide, ni cellule fusionnée, ni sous-total.\n- **Insertion > Tableau croisé dynamique**, de préférence à partir d'un tableau Excel.\n- Quatre zones : **Lignes**, **Colonnes**, **Valeurs**, **Filtres**.\n- Contrôlez le total général avec une autre méthode ; double-cliquez sur une valeur pour voir son détail.\n\n## Exercices\n\n### Exercice 1 — Chiffre d'affaires par produit\n\nConstruisez le TCD du chiffre d'affaires par produit. Quel produit rapporte le plus ? Lequel rapporte le moins ?\n\n```solution-text\nLignes : Produit ; Valeurs : Somme de Montant.\nAgenda 600 ; Cahier 630 ; Chaise 720 ; Lampe 805 ; Stylo 588 ; Total général 3 343.\nLa lampe rapporte le plus (805 €), le stylo le moins (588 €), alors que c'est le produit vendu en plus grand nombre.\n```\n\n### Exercice 2 — Quantités par produit et par région\n\nConstruisez un TCD avec Produit en lignes, Région en colonnes et la somme des quantités en valeurs. Combien de stylos ont été vendus dans le Nord ?\n\n```solution-text\nValeurs : Somme de Quantité (glisser Quantité dans Valeurs).\nStylos : Nord 250 (Lucas, 10/02) ; Sud 150 + 90 = 240 ; total 490.\n```\n\n### Exercice 3 — Un total qui ne colle pas\n\nUn collègue obtient un total général de 3 203 € au lieu de 3 343 €. Sa table source contient une ligne vide entre la ligne 9 et la ligne 10. Expliquez.\n\n```solution-text\nLa ligne vide coupe la plage détectée par Excel : le TCD a probablement été créé sur une plage qui s'arrête avant la ligne vide, ou une partie des ventes a été ignorée.\n3 343 − 3 203 = 140 : il manque exactement une vente de 140 € (la lampe d'Amina du 14/02), qui se trouve juste après la ligne vide.\nCorrection : supprimer la ligne vide, transformer la plage en tableau Excel, puis modifier la source du TCD (Analyse du tableau croisé dynamique > Changer la source de données) et actualiser.\n```",
+     "duration_minutes": 35,
+     "position": 1
+    },
+    {
+     "id": "2a0df3ce-8a38-5eef-9bb9-ad4c4ed0a0d0",
+     "slug": "parametrer-tcd",
+     "title": "Paramétrer les calculs d'un TCD",
+     "summary": "Synthèse, pourcentages, regroupement des dates, tri et actualisation.",
+     "content_md": "## Les paramètres des champs de valeurs\n\nPar défaut, un TCD additionne les champs numériques et **compte** les champs de texte. Pour changer le calcul, faites un **clic droit** sur une valeur du TCD > **Paramètres des champs de valeurs** (ou cliquez sur le champ dans la zone Valeurs du volet). La boîte de dialogue comporte deux onglets :\n\n- **Synthèse des valeurs par** : Somme, Nombre, Moyenne, Max, Min, Produit…\n- **Afficher les valeurs** : le même résultat exprimé en pourcentage, en cumul, en rang…\n\nLe bouton **Format de nombre**, en bas de la boîte, applique un format (monétaire, pourcentage) à **tout le champ**, même quand le TCD change de taille. C'est préférable à une mise en forme des cellules, qui se perd lors des réorganisations.\n\n## Somme, nombre, moyenne\n\nAvec **Région** en lignes, ajoutez **trois fois** le champ Montant dans la zone Valeurs, puis réglez chacun :\n\n| Région | Somme de Montant | Nombre de Montant | Moyenne de Montant |\n|---|---|---|---|\n| Nord | 1575 | 8 | 196,875 |\n| Sud | 1768 | 8 | 221 |\n| **Total général** | **3343** | **16** | **208,9375** |\n\n- **Nombre** compte les ventes (8 de chaque côté).\n- **Moyenne** donne la vente moyenne ; le total général (208,94 €) est la moyenne des 16 ventes, pas la moyenne des deux moyennes régionales.\n\nPensez à **renommer** les en-têtes : cliquez dans la cellule « Somme de Montant » et tapez « Chiffre d'affaires ». Le nouveau nom ne peut pas être identique au nom d'un champ (« Montant ») ; ajoutez au besoin une espace à la fin.\n\n> Si une colonne numérique contient une seule cellule de texte (ou des cellules vides), Excel peut proposer **Nombre** au lieu de **Somme** en la plaçant dans Valeurs. Corrigez la synthèse, et surtout vérifiez la source.\n\n## Afficher les valeurs en pourcentage\n\nDans **Paramètres des champs de valeurs > Afficher les valeurs**, choisissez **% du total général** :\n\n| Région | Part du chiffre d'affaires |\n|---|---|\n| Nord | 47,11 % |\n| Sud | 52,89 % |\n| **Total général** | **100,00 %** |\n\nLes autres options utiles :\n\n| Option | Question à laquelle elle répond |\n|---|---|\n| % du total général | quelle part du total représente chaque case ? |\n| % du total de la colonne | dans chaque colonne, comment se répartissent les lignes ? |\n| % du total de la ligne | dans chaque ligne, comment se répartissent les colonnes ? |\n| Résultat cumulé par | quel total depuis le début (de l'année, de la liste) ? |\n| Rang du plus grand au plus petit | quel classement ? |\n\n> Combinez les deux : placez Montant deux fois dans Valeurs, l'un en Somme, l'autre en % du total général. Vous lisez à la fois les euros et les parts.\n\n## Grouper les dates par mois\n\nPlacez **Date** dans la zone Lignes. Selon votre version, Excel regroupe automatiquement les dates (il ajoute alors des champs comme Mois ou Trimestres) ou affiche une ligne par date. Pour contrôler vous-même le regroupement :\n\n1. Faites un clic droit sur une date du TCD > **Grouper**.\n2. Dans **Par**, sélectionnez **Mois** (et **Années** si vos données couvrent plusieurs années, sinon janvier 2025 et janvier 2026 seraient additionnés).\n3. Cliquez sur **OK**.\n\nAvec Montant en valeurs :\n\n| Mois | Somme de Montant |\n|---|---|\n| janv | 1160 |\n| févr | 1380 |\n| mars | 803 |\n| **Total général** | **3343** |\n\nLe chiffre de février est identique à celui obtenu au module 2 avec `SOMME.SI.ENS` et deux critères de date : 1 380 €. Pour défaire le regroupement : clic droit > **Dissocier**.\n\n> Le groupement fonctionne seulement si **toutes** les cellules de la colonne Date sont de vraies dates. Une seule date saisie comme du texte (alignée à gauche) et Excel refuse de grouper.\n\n## Trier les résultats\n\nPar défaut, les étiquettes sont triées par ordre alphabétique. Pour classer les produits du plus rentable au moins rentable : clic droit sur une valeur de la colonne « Somme de Montant » > **Trier** > **Trier du plus grand au plus petit**.\n\n| Produit | Somme de Montant |\n|---|---|\n| Lampe | 805 |\n| Chaise | 720 |\n| Cahier | 630 |\n| Agenda | 600 |\n| Stylo | 588 |\n| **Total général** | **3343** |\n\nLe tri est conservé quand le TCD est actualisé.\n\n## Actualiser : le TCD ne se met pas à jour tout seul\n\nContrairement aux formules, un TCD **ne se recalcule pas automatiquement** quand les données sources changent. Il travaille sur une copie mémorisée des données (le *cache*). Après toute modification de la source :\n\n- clic droit dans le TCD > **Actualiser** ;\n- ou **Analyse du tableau croisé dynamique > Actualiser** (la liste du bouton propose **Actualiser tout** pour tous les TCD du classeur) ;\n- ou **Données > Actualiser tout**.\n\nEssayez : dans la feuille Ventes, changez la quantité de la ligne 2 de 40 à 50. Le montant passe à 175, mais le TCD affiche toujours 1 575 pour le Nord. Actualisez : il affiche 1 610. Remettez ensuite 40 et actualisez à nouveau.\n\n> Si vous ajoutez des lignes à une **plage** (et non à un tableau Excel), l'actualisation ne suffit pas : il faut aussi élargir la source par **Analyse du tableau croisé dynamique > Changer la source de données**. C'est la meilleure raison d'utiliser un tableau Excel comme source.\n\n## Champ calculé\n\nUn **champ calculé** ajoute au TCD un calcul fait à partir d'autres champs. Exemple : le prix moyen payé par article, par catégorie.\n\n1. Cliquez dans le TCD (Catégorie en lignes).\n2. **Analyse du tableau croisé dynamique > Champs, éléments et jeux > Champ calculé**.\n3. Nom : `Prix moyen article` ; Formule : `=Montant/Quantité` (double-cliquez sur les champs de la liste pour les insérer).\n4. **Ajouter**, puis **OK**.\n\n| Catégorie | Somme de Montant | Somme de Quantité | Prix moyen article |\n|---|---|---|---|\n| Bureau | 1525 | 29 | 52,59 |\n| Papeterie | 1818 | 720 | 2,525 |\n\nLe champ calculé s'applique aux **sommes** : 1 525 / 29 ≈ 52,59 pour le mobilier de bureau. C'est différent de la « Moyenne de Prix unitaire » (qui vaudrait 71,43 pour Bureau), car celle-ci fait la moyenne des prix ligne par ligne sans tenir compte des quantités vendues. Choisissez le calcul qui répond à votre question.\n\n## À retenir\n\n- **Paramètres des champs de valeurs** : choisissez la synthèse (Somme, Nombre, Moyenne…) et le format de nombre du champ.\n- **Afficher les valeurs** exprime un résultat en % du total général, de la ligne, de la colonne, en cumul ou en rang.\n- Clic droit > **Grouper** regroupe des dates par mois, trimestres, années.\n- Un TCD ne se met **pas** à jour seul : **Actualiser** après chaque modification des données.\n- Un **champ calculé** opère sur les sommes des champs, pas ligne par ligne.\n\n## Exercices\n\n### Exercice 1 — Part de chaque catégorie\n\nConstruisez un TCD qui affiche, pour chaque catégorie, le chiffre d'affaires et sa part du total. Donnez les résultats.\n\n```solution-text\nLignes : Catégorie. Valeurs : Montant (Somme) et une deuxième fois Montant, affiché en « % du total général ».\nBureau : 1 525 € soit 45,62 % ; Papeterie : 1 818 € soit 54,38 % ; total 3 343 € (100 %).\n```\n\n### Exercice 2 — Le meilleur mois de chaque vendeur\n\nConstruisez un TCD avec Vendeur en lignes, Date groupée par mois en colonnes et la somme des montants. Quel est le meilleur mois de Karim ?\n\n```solution-text\nRésultats (janv / févr / mars / total) :\nAmina : 320 / 140 / 120 / 580\nKarim : 180 / 360 / 400 / 940\nLucas : 240 / 580 / 175 / 995\nSofia : 420 / 300 / 108 / 828\nTotal : 1 160 / 1 380 / 803 / 3 343\nLe meilleur mois de Karim est mars (400 € : lampes 280 € + agendas 120 €).\n```\n\n### Exercice 3 — Pourquoi rien ne bouge ?\n\nVous corrigez dans la source le prix d'une chaise de 120 € à 130 €. Le TCD affiche toujours le même chiffre d'affaires. Que faites-vous ?\n\n```solution-text\nLe TCD travaille sur une copie mémorisée des données : il faut l'actualiser (clic droit > Actualiser, ou Données > Actualiser tout).\nSi le montant est calculé par une formule (=F*G), la colonne Montant de la source est déjà à jour ; seul le TCD doit être actualisé.\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "8a5b57cf-687c-5db1-bf74-d93f48f7175d",
+     "slug": "analyser-tcd",
+     "title": "Filtrer et analyser avec un TCD",
+     "summary": "Filtres, segments, chronologie, disposition et pièges courants.",
+     "content_md": "## Filtrer un TCD\n\nUn TCD répond à une question ; les filtres permettent de la préciser (« et si l'on ne regardait que le mobilier ? »). Il existe trois façons de filtrer.\n\n### La zone Filtres\n\nFaites glisser **Catégorie** dans la zone **Filtres** du volet. Une liste déroulante apparaît **au-dessus** du TCD. Choisissez **Bureau** : tout le TCD ne prend plus en compte que les ventes de mobilier. Avec Région en lignes et la somme des montants :\n\n| Région | Somme de Montant |\n|---|---|\n| Nord | 675 |\n| Sud | 850 |\n| **Total général** | **1525** |\n\nOn retrouve dans le Sud les 850 € calculés au module 2 avec `SOMME.SI.ENS` (région Sud et catégorie Bureau). Cochez **Sélectionner plusieurs éléments** dans la liste pour combiner plusieurs valeurs.\n\n### Les flèches des étiquettes\n\nLa flèche à côté de **Étiquettes de lignes** propose les mêmes cases à cocher, plus des filtres avancés : **Filtres s'appliquant aux étiquettes** (contient, commence par…) et **Filtres s'appliquant aux valeurs**, dont **10 premiers** qui permet d'afficher, par exemple, les 3 meilleurs produits.\n\n### Les segments\n\nUn **segment** (*slicer*) est un panneau de boutons qui filtre le TCD d'un clic, beaucoup plus visible qu'une liste déroulante.\n\n1. Cliquez dans le TCD.\n2. **Analyse du tableau croisé dynamique > Insérer un segment**.\n3. Cochez **Région** et **Vendeur**, puis **OK**.\n\nDeux panneaux apparaissent. Cliquez sur **Sud** : le TCD se filtre. Pour sélectionner plusieurs boutons, activez le bouton **Sélection multiple** du segment (ou maintenez **Ctrl**). L'icône d'entonnoir barrée, en haut à droite du segment, efface le filtre.\n\nLes boutons d'un segment qui n'ont plus de données correspondantes s'affichent grisés : avec **Sud** sélectionné dans le segment Région, Amina et Lucas sont grisés dans le segment Vendeur. On voit ainsi d'un coup d'œil ce qui reste disponible.\n\n> Un segment peut piloter **plusieurs TCD** construits sur la même source : clic droit sur le segment > **Connexions de rapport** et cochez les TCD concernés. C'est la base d'un tableau de bord interactif (module 5).\n\n### La chronologie\n\nPour un champ de dates, **Analyse du tableau croisé dynamique > Insérer une chronologie** affiche une frise de mois sur laquelle on sélectionne une période en faisant glisser la souris. On peut basculer l'échelle entre années, trimestres, mois et jours.\n\n## Disposition et présentation\n\nL'onglet **Création** (des outils de TCD) contrôle l'apparence :\n\n| Commande | Effet |\n|---|---|\n| **Disposition du rapport > Afficher sous forme tabulaire** | une colonne par champ de lignes, avec son vrai nom d'en-tête (au lieu de « Étiquettes de lignes ») |\n| **Disposition du rapport > Répéter toutes les étiquettes d'éléments** | répète la valeur du premier champ sur chaque ligne, pratique pour réutiliser le TCD |\n| **Sous-totaux** | afficher ou masquer les sous-totaux par groupe |\n| **Totaux généraux** | afficher ou masquer les totaux de lignes et de colonnes |\n| **Styles de tableau croisé dynamique** | couleurs et lignes à bandes |\n\nAvec deux champs en lignes (Région puis Vendeur), la forme tabulaire donne :\n\n| Région | Vendeur | Somme de Montant |\n|---|---|---|\n| Nord | Amina | 580 |\n| | Lucas | 995 |\n| **Total Nord** | | **1575** |\n| Sud | Karim | 940 |\n| | Sofia | 828 |\n| **Total Sud** | | **1768** |\n| **Total général** | | **3343** |\n\nL'ordre des champs dans la zone Lignes compte : Région puis Vendeur regroupe les vendeurs par région ; Vendeur puis Région ferait l'inverse. Les boutons **−** et **+** à côté des régions réduisent ou développent un groupe.\n\n## Lire un TCD pour en tirer des conclusions\n\nUn TCD n'est pas une fin en soi : il sert à répondre à des questions. Reprenons les tableaux construits jusqu'ici.\n\n| Question | TCD | Constat |\n|---|---|---|\n| Quelle région vend le plus ? | Région × Somme | Sud : 1 768 € (52,89 %) contre 1 575 € pour le Nord |\n| Les ventes du Sud sont-elles plus grosses ? | Région × Moyenne | Oui : 221 € en moyenne contre 196,88 € dans le Nord, pour le même nombre de ventes (8) |\n| Comment évolue l'activité ? | Mois × Somme | Hausse en février (1 380 €), baisse nette en mars (803 €) |\n| Quel produit rapporte le plus ? | Produit × Somme triée | Lampe (805 €), devant la chaise (720 €) |\n| Qui vend du mobilier ? | Vendeur × Catégorie | Karim (640 €) ; Sofia surtout de la papeterie (618 € sur 828 €) |\n\nUne analyse rigoureuse se méfie des conclusions hâtives : avec 16 ventes sur un trimestre, la baisse de mars peut tenir à une ou deux commandes. Un TCD décrit les données ; il n'explique pas les causes.\n\n## Utiliser un résultat de TCD dans une formule\n\nSi, dans une cellule hors du TCD, vous tapez `=` puis cliquez sur une valeur du TCD, Excel n'écrit pas une simple référence comme `B5` mais une formule `LIREDONNEESTABCROISDYNAMIQUE` (*GETPIVOTDATA*) :\n\n```text\n=LIREDONNEESTABCROISDYNAMIQUE(\"Montant\";$A$3;\"Région\";\"Sud\")\n```\n\nElle désigne la valeur par son **sens** (« le montant de la région Sud ») et non par sa position. Elle reste donc juste si le TCD est trié ou réorganisé, alors qu'une référence `B5` pointerait vers une autre case. Si vous préférez une référence simple, désactivez l'option : **Analyse du tableau croisé dynamique > Options** (liste du bouton) > décochez **Générer GetPivotData**.\n\n## Les pièges courants\n\n| Symptôme | Cause probable | Remède |\n|---|---|---|\n| Les chiffres ne changent pas après une correction | le TCD n'a pas été actualisé | Actualiser |\n| Les nouvelles ventes n'apparaissent pas | la source est une plage fixe | tableau Excel, ou Changer la source de données |\n| « Nombre de Montant » au lieu de « Somme » | une cellule de texte ou vide dans la colonne | corriger la source, puis la synthèse |\n| Deux lignes « Sud » | une espace ou une faute dans la source | SUPPRESPACE, validation des données |\n| Grouper par mois est impossible | une date est stockée comme du texte | corriger les dates de la source |\n| Totaux doublés | des lignes de sous-total dans la source | supprimer les sous-totaux de la table |\n\n## À retenir\n\n- Trois façons de filtrer : la zone **Filtres**, les **flèches** d'étiquettes (dont 10 premiers) et les **segments** ; la **chronologie** filtre les dates.\n- Un segment peut piloter plusieurs TCD grâce aux **Connexions de rapport**.\n- L'onglet **Création** règle la disposition (forme tabulaire), les sous-totaux et les totaux généraux.\n- `LIREDONNEESTABCROISDYNAMIQUE` lit une valeur du TCD par son sens, même après réorganisation.\n- Un TCD décrit des données : vérifiez la source, actualisez, et gardez un regard critique sur les conclusions.\n\n## Exercices\n\n### Exercice 1 — Les trois meilleurs produits du Sud\n\nAvec un TCD (Produit en lignes, somme des montants), affichez uniquement les trois produits qui rapportent le plus dans la région Sud. Décrivez la manipulation et le résultat.\n\n```solution-text\n1. Région dans la zone Filtres (ou un segment Région) : choisir Sud.\n2. Flèche des étiquettes de lignes > Filtres s'appliquant aux valeurs > 10 premiers : afficher les 3 premiers éléments selon Somme de Montant.\nVentes du Sud par produit : Lampe 490 (210 + 280), Agenda 420 (300 + 120), Chaise 360, Stylo 288 (180 + 108), Cahier 210.\nRésultat : Lampe 490, Agenda 420, Chaise 360 ; total affiché 1 270.\n```\n\n### Exercice 2 — Lire un tableau\n\nLe TCD Vendeur × Région affiche 580 pour Amina et 995 pour Lucas, chacun avec 4 ventes. Que valent leurs ventes moyennes ? Quelle conclusion peut-on prudemment en tirer ?\n\n```solution-text\nAmina : 580 / 4 = 145 € ; Lucas : 995 / 4 = 248,75 €.\nAvec le même nombre de ventes, Lucas réalise des ventes nettement plus importantes. Prudence toutefois : 4 ventes chacun, c'est peu, et la nature des produits vendus (stylos en gros volume, chaises) pèse beaucoup sur le résultat.\n```\n\n### Exercice 3 — Une référence qui se trompe\n\nUn collègue a écrit `=B5` pour récupérer le chiffre d'affaires du Sud depuis un TCD. Après un tri du TCD par montant décroissant, la cellule affiche le chiffre du Nord. Expliquez et proposez une solution.\n\n```solution-text\nB5 désigne une position. Le tri a placé le Sud en première ligne : la case B5 contient désormais la valeur du Nord.\nSolution : utiliser LIREDONNEESTABCROISDYNAMIQUE, qui désigne la valeur par son sens :\n=LIREDONNEESTABCROISDYNAMIQUE(\"Montant\";$A$3;\"Région\";\"Sud\")\n(Excel l'écrit automatiquement si l'on clique sur la valeur du TCD pendant la saisie de la formule.)\nOn peut aussi calculer directement avec =SOMME.SI(Ventes!C2:C17;\"Sud\";Ventes!H2:H17).\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "c6e1a1e5-5632-5f35-9f0f-94b5f5b52489",
+    "title": "Quiz — Les tableaux croisés dynamiques",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "089a9540-bcdb-55b8-9838-9595e525ca16",
+      "position": 1,
+      "kind": "multiple",
+      "prompt": "Quelles caractéristiques d'une table source rendent un tableau croisé dynamique fiable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e998f0e2-709c-5c89-8f4b-f48cafba5d88",
+        "position": 1,
+        "label": "Un en-tête unique par colonne"
+       },
+       {
+        "id": "3c429f58-4d75-571a-a2f6-0eeb9bfc195a",
+        "position": 2,
+        "label": "Une ligne par enregistrement"
+       },
+       {
+        "id": "0c9bf9e5-1960-513c-841a-a7df80e0317f",
+        "position": 3,
+        "label": "Des lignes de sous-totaux entre les groupes"
+       },
+       {
+        "id": "264f118b-3d88-5deb-a95b-576c7e9438e2",
+        "position": 4,
+        "label": "Aucune ligne vide dans les données"
+       }
+      ],
+      "correct": [
+       "e998f0e2-709c-5c89-8f4b-f48cafba5d88",
+       "3c429f58-4d75-571a-a2f6-0eeb9bfc195a",
+       "264f118b-3d88-5deb-a95b-576c7e9438e2"
+      ],
+      "explanation": "Chaque en-tête devient un champ, chaque ligne est un enregistrement, et une ligne vide coupe la plage. Des sous-totaux dans la source seraient comptés en plus des données et fausseraient les totaux."
+     },
+     {
+      "id": "5ceb90a9-8b5a-596c-8930-f0d6dac4a9fa",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Dans quelle zone placer le champ Vendeur pour obtenir une ligne par vendeur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4a9c1958-2c53-51e4-8aec-6c735b20a12d",
+        "position": 1,
+        "label": "Filtres"
+       },
+       {
+        "id": "c0e4cb41-8c89-5528-a00f-e197177fb9eb",
+        "position": 2,
+        "label": "Colonnes"
+       },
+       {
+        "id": "e6324726-1e34-5aa2-9433-d4a90147626d",
+        "position": 3,
+        "label": "Valeurs"
+       },
+       {
+        "id": "451bedf2-fdb6-5bb3-aa9f-0f2f15d6c948",
+        "position": 4,
+        "label": "Lignes"
+       }
+      ],
+      "correct": [
+       "451bedf2-fdb6-5bb3-aa9f-0f2f15d6c948"
+      ],
+      "explanation": "La zone Lignes crée une ligne par valeur distincte du champ. Colonnes créerait une colonne par vendeur, Valeurs ferait un calcul (un comptage pour un texte)."
+     },
+     {
+      "id": "73025985-1bbc-5480-ac69-02aaa16567c2",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Montant est placé en Valeurs. Quelle synthèse Excel choisit-il par défaut si la colonne ne contient que des nombres ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9e075aa8-397b-58d2-8abd-9f76ae1fd348",
+        "position": 1,
+        "label": "Nombre"
+       },
+       {
+        "id": "083462d4-7d2e-540a-8241-8294f555a320",
+        "position": 2,
+        "label": "Moyenne"
+       },
+       {
+        "id": "104e4096-028a-591f-af5b-86323e54449f",
+        "position": 3,
+        "label": "Somme"
+       },
+       {
+        "id": "c71dc1ad-7a08-5499-83d0-aa6199da447c",
+        "position": 4,
+        "label": "Max"
+       }
+      ],
+      "correct": [
+       "104e4096-028a-591f-af5b-86323e54449f"
+      ],
+      "explanation": "Pour un champ numérique, la synthèse par défaut est la somme. Excel propose Nombre pour un champ texte ou une colonne contenant du texte ou des cellules vides."
+     },
+     {
+      "id": "66f1f1e3-0197-5846-8f34-20d17f4438b6",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Le TCD Région × Somme de Montant affiche Nord 1 575 et Sud 1 768. Que montre l'option « % du total général » pour le Sud ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9564dce9-1fc7-5438-96bc-0734a301ca44",
+        "position": 1,
+        "label": "52,89 %"
+       },
+       {
+        "id": "ff2f1574-b9c4-56c9-96ef-bb3e92ed43a1",
+        "position": 2,
+        "label": "47,11 %"
+       },
+       {
+        "id": "5addfb61-4bbc-531c-a70a-ac5e74a2c4dd",
+        "position": 3,
+        "label": "100 %"
+       },
+       {
+        "id": "5eefc441-9878-5238-8b0f-c33bd50be578",
+        "position": 4,
+        "label": "1 768 %"
+       }
+      ],
+      "correct": [
+       "9564dce9-1fc7-5438-96bc-0734a301ca44"
+      ],
+      "explanation": "1 768 / 3 343 ≈ 0,5289, soit 52,89 % du chiffre d'affaires total. Les deux pourcentages (47,11 % et 52,89 %) totalisent 100 %."
+     },
+     {
+      "id": "1928445e-54af-5d26-b829-5dfae8b948cf",
+      "position": 5,
+      "kind": "true_false",
+      "prompt": "Un tableau croisé dynamique se recalcule automatiquement dès qu'une donnée source est modifiée.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d3fd5ca3-4c5a-50de-866f-a6e9b794e029",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "220646e0-3e00-597a-9b21-97dfd36281df",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "220646e0-3e00-597a-9b21-97dfd36281df"
+      ],
+      "explanation": "Un TCD travaille sur une copie mémorisée des données (le cache) : il faut l'actualiser (clic droit > Actualiser, ou Données > Actualiser tout)."
+     },
+     {
+      "id": "c10ab496-22aa-5a42-9230-16789d3cc85f",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment afficher le chiffre d'affaires par mois quand le champ Date contient des dates jour par jour ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "398ff235-83f1-5d28-9ba8-73e49ff46ba1",
+        "position": 1,
+        "label": "Trier le champ Date"
+       },
+       {
+        "id": "2d7d96a6-0536-5062-9db5-11eebd41894c",
+        "position": 2,
+        "label": "Clic droit sur une date > Grouper > Mois"
+       },
+       {
+        "id": "a2feef21-0596-5f59-9127-d002e3b1eb8c",
+        "position": 3,
+        "label": "Ajouter le champ Date dans la zone Filtres"
+       },
+       {
+        "id": "f559cdb8-c956-514a-8c30-ae413febcf69",
+        "position": 4,
+        "label": "Remplacer les dates par du texte"
+       }
+      ],
+      "correct": [
+       "2d7d96a6-0536-5062-9db5-11eebd41894c"
+      ],
+      "explanation": "La commande Grouper regroupe les dates par mois (et années, trimestres…). Elle échoue si une date de la source est stockée comme du texte."
+     },
+     {
+      "id": "95498e75-c3f6-5566-a125-93927797c490",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que se passe-t-il quand on double-clique sur une valeur d'un TCD ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7f90c516-6371-54e3-bd59-3fc715afa134",
+        "position": 1,
+        "label": "La valeur est supprimée"
+       },
+       {
+        "id": "a2a7d819-7ee5-592f-b37c-d5ec369e3cfe",
+        "position": 2,
+        "label": "Excel crée une feuille avec les lignes source qui composent cette valeur"
+       },
+       {
+        "id": "1a115414-8a55-5326-b97f-944da9035625",
+        "position": 3,
+        "label": "Le TCD est actualisé"
+       },
+       {
+        "id": "5c29a4f4-730c-5ec9-bb16-612e1c04e9a6",
+        "position": 4,
+        "label": "La valeur devient modifiable"
+       }
+      ],
+      "correct": [
+       "a2a7d819-7ee5-592f-b37c-d5ec369e3cfe"
+      ],
+      "explanation": "Le double-clic affiche le détail : une nouvelle feuille liste les lignes source agrégées dans cette case, ce qui permet de vérifier un résultat."
+     },
+     {
+      "id": "ad6b8785-1280-535b-8a43-f122bee9eea2",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quels outils permettent de filtrer un tableau croisé dynamique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7cab1a5c-cedd-5efa-846f-1d043ab9d091",
+        "position": 1,
+        "label": "La zone Filtres"
+       },
+       {
+        "id": "66bf103a-9068-593c-8d0b-3f082410031b",
+        "position": 2,
+        "label": "Un segment"
+       },
+       {
+        "id": "ad8f9602-6c1f-5f07-b759-a074287ae5ba",
+        "position": 3,
+        "label": "Une chronologie (pour un champ de dates)"
+       },
+       {
+        "id": "a3c14c38-8c2c-54b6-8bb0-9ca1420860fc",
+        "position": 4,
+        "label": "La barre de formule"
+       }
+      ],
+      "correct": [
+       "7cab1a5c-cedd-5efa-846f-1d043ab9d091",
+       "66bf103a-9068-593c-8d0b-3f082410031b",
+       "ad8f9602-6c1f-5f07-b759-a074287ae5ba"
+      ],
+      "explanation": "La zone Filtres, les segments et la chronologie filtrent le TCD (les flèches des étiquettes aussi). La barre de formule sert à lire ou modifier le contenu d'une cellule."
+     },
+     {
+      "id": "93622ff1-dee2-5f92-922e-8452c91e2cfd",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Un champ calculé « =Montant/Quantité » donne 52,59 pour la catégorie Bureau (1 525 € pour 29 articles). Pourquoi diffère-t-il de la « Moyenne de Prix unitaire » (71,43) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "806ff501-930f-59b3-a7c8-aa0d2177374c",
+        "position": 1,
+        "label": "Le champ calculé est faux"
+       },
+       {
+        "id": "f740cc4b-e060-59cd-867c-571c7d3d939d",
+        "position": 2,
+        "label": "Le champ calculé divise les sommes, la moyenne des prix ignore les quantités vendues"
+       },
+       {
+        "id": "c41674b7-3f13-57c8-b6ba-8d26fe560af9",
+        "position": 3,
+        "label": "La moyenne des prix inclut la TVA"
+       },
+       {
+        "id": "87280087-90e3-5ff9-adf8-ca646ce05605",
+        "position": 4,
+        "label": "Les deux devraient être identiques après actualisation"
+       }
+      ],
+      "correct": [
+       "f740cc4b-e060-59cd-867c-571c7d3d939d"
+      ],
+      "explanation": "Le champ calculé opère sur les totaux (1 525 / 29), ce qui pondère par les quantités. La moyenne des prix unitaires fait la moyenne des lignes, sans tenir compte du nombre d'articles."
+     },
+     {
+      "id": "2bd69aa6-5a22-5268-8e0e-10994840670e",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Quel est l'intérêt de LIREDONNEESTABCROISDYNAMIQUE par rapport à une référence comme =B5 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c79e360a-cec9-519d-89c3-cc08e3b21a1f",
+        "position": 1,
+        "label": "Elle calcule plus vite"
+       },
+       {
+        "id": "d163179c-c2e9-5038-8510-a169c88f601c",
+        "position": 2,
+        "label": "Elle désigne la valeur par son sens et reste juste si le TCD est trié ou réorganisé"
+       },
+       {
+        "id": "81f63ec1-1a91-5b3b-b0bc-0759dde80353",
+        "position": 3,
+        "label": "Elle actualise automatiquement le TCD"
+       },
+       {
+        "id": "43b4e387-38bf-5f74-8ba3-93e7239fce2f",
+        "position": 4,
+        "label": "Elle fonctionne sans tableau croisé dynamique"
+       }
+      ],
+      "correct": [
+       "d163179c-c2e9-5038-8510-a169c88f601c"
+      ],
+      "explanation": "La fonction identifie la valeur par ses champs (Région = Sud). Une référence B5 désigne une position, qui peut contenir une autre valeur après un tri."
+     }
+    ]
+   }
+  },
+  {
+   "id": "914e1fa2-1f53-5709-af29-c3cbb4ae0ebf",
+   "position": 5,
+   "title": "Graphiques et tableau de bord",
+   "description": "Choisir le bon graphique, le rendre lisible et assembler un tableau de bord.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "2b372e2b-15e9-5de9-a7f5-ecfb48c0cec1",
+     "slug": "choisir-graphique",
+     "title": "Choisir le bon graphique",
+     "summary": "Histogramme, barres, courbes, secteurs, nuage de points : à chaque question son graphique.",
+     "content_md": "## Un graphique répond à une question\n\nUn tableau de chiffres demande un effort de lecture ; un bon graphique fait apparaître une tendance, un écart ou une proportion en un coup d'œil. Mais un graphique mal choisi peut aussi **brouiller** le message, voire induire en erreur.\n\nAvant d'insérer quoi que ce soit, formulez la question à laquelle le graphique doit répondre :\n\n| Question | Type de comparaison | Graphique adapté |\n|---|---|---|\n| Quel produit rapporte le plus ? | comparer des catégories | histogramme ou barres |\n| Comment évolue le chiffre d'affaires ? | évolution dans le temps | courbes (ou histogramme si peu de périodes) |\n| Quelle part représente chaque région ? | parts d'un tout | secteurs ou anneau (peu de parts), barres empilées à 100 % |\n| Le prix influence-t-il la quantité vendue ? | relation entre deux mesures | nuage de points |\n| Montant et nombre de ventes sur la même période ? | deux mesures d'échelles différentes | graphique combiné |\n\nLes noms utilisés ici sont ceux de l'Excel français : un **histogramme** désigne des colonnes verticales (*column chart* en anglais), à ne pas confondre avec l'histogramme statistique, qui représente une distribution. Les **barres** sont horizontales (*bar chart*).\n\n## Comparer des catégories : histogramme et barres\n\nPour comparer le chiffre d'affaires des cinq produits, on utilise des rectangles dont la **longueur** est proportionnelle à la valeur : l'œil compare très bien des longueurs alignées sur une même base.\n\n| Produit | Chiffre d'affaires |\n|---|---|\n| Lampe | 805 |\n| Chaise | 720 |\n| Cahier | 630 |\n| Agenda | 600 |\n| Stylo | 588 |\n\nBonnes pratiques :\n\n- **Triez** les catégories (du plus grand au plus petit) quand leur ordre n'a pas de signification propre : le classement saute aux yeux.\n- Préférez les **barres horizontales** quand les libellés sont longs (noms de clients, intitulés de formation) : ils se lisent sans être inclinés.\n- L'axe des valeurs doit **commencer à zéro**. Avec un axe qui démarre à 550, la barre de la lampe (805) paraîtrait plus de six fois plus longue que celle du stylo (588), alors que l'écart réel est d'environ 37 %.\n\n> Un écart réel se calcule : (805 − 588) / 588 ≈ 0,37, soit 37 %. Si votre graphique donne une impression très différente, l'axe est probablement tronqué.\n\n## Montrer une évolution : courbes\n\nLe temps se lit de gauche à droite. Pour suivre une grandeur sur de nombreuses périodes (12 mois, 52 semaines), la **courbe** est le meilleur choix : elle met en évidence la tendance, les pics et les creux.\n\n| Mois | Chiffre d'affaires |\n|---|---|\n| Janvier | 1160 |\n| Février | 1380 |\n| Mars | 803 |\n\nAvec seulement trois mois, un **histogramme** est tout aussi lisible, et plus honnête : relier trois points par une ligne suggère une continuité qu'on ne connaît pas. Une courbe devient vraiment utile à partir d'une demi-douzaine de périodes.\n\nPour comparer l'évolution de deux séries (Nord et Sud), tracez **deux courbes** sur le même graphique, avec une légende ou, mieux, des étiquettes au bout de chaque ligne.\n\n## Montrer des parts : secteurs, avec modération\n\nLe graphique en **secteurs** (*pie chart*, le « camembert ») montre la répartition d'un total. Il ne fonctionne bien que dans des conditions précises :\n\n- les parts forment **un tout** (100 %) ;\n- il y a **peu de parts** (deux à cinq) ;\n- les écarts sont assez marqués.\n\nLe partage Nord (47,11 %) / Sud (52,89 %) s'y prête. En revanche, les cinq produits (de 17,59 % à 24,08 % du chiffre d'affaires) donneraient des parts presque identiques, impossibles à classer à l'œil : les barres triées sont bien plus efficaces. L'œil compare mal des angles et des surfaces.\n\n> Évitez les secteurs en 3D : la perspective agrandit les parts situées au premier plan et fausse la lecture. Plus généralement, la 3D n'apporte aucune information dans un graphique d'entreprise.\n\n## Montrer une relation : nuage de points\n\nLe **nuage de points** (*scatter chart*) place chaque observation selon deux mesures numériques : une sur l'axe horizontal, l'autre sur l'axe vertical. Avec le prix unitaire en abscisse et la quantité vendue en ordonnée, les ventes de stylos (1,20 €, de 90 à 250 articles) se situent en haut à gauche et celles de chaises (120 €, 1 à 3 articles) en bas à droite : plus le prix est élevé, plus les quantités par vente sont faibles.\n\nLe nuage de points montre une **association**, pas une cause : il ne dit pas *pourquoi* les quantités varient.\n\n## Deux mesures : le graphique combiné\n\nQuand on veut montrer deux mesures d'échelles différentes (un chiffre d'affaires en centaines d'euros et un nombre de ventes de 4 à 6), un **graphique combiné** associe par exemple un histogramme et une courbe tracée sur un **axe secondaire**, à droite. À manier avec précaution : deux axes différents rendent la lecture plus difficile, et le lecteur peut croire que les deux séries sont comparables. Indiquez clairement l'unité de chaque axe.\n\n## Les règles d'un graphique lisible\n\n1. **Un message par graphique.** Si vous avez deux idées, faites deux graphiques.\n2. **Un titre qui dit ce qu'il faut voir** : « Février, meilleur mois du trimestre » plutôt que « CA par mois ».\n3. **Peu d'encre inutile** : supprimez le quadrillage superflu, les bordures, les effets d'ombre et de relief.\n4. **Des couleurs qui ont un sens** : une couleur neutre pour toutes les barres, et une couleur vive pour la seule barre à mettre en valeur. Évitez d'opposer uniquement rouge et vert, que certaines personnes distinguent mal.\n5. **Des étiquettes de données** plutôt qu'un axe chargé, quand il y a peu de valeurs.\n6. **Les unités** indiquées (€, %, nombre d'articles).\n\n## À retenir\n\n- Partez de la **question** : comparer, suivre une évolution, montrer des parts ou une relation.\n- Catégories → **histogramme** ou **barres** (triées, axe à zéro) ; évolution → **courbes** ; parts d'un tout → **secteurs** seulement avec peu de parts ; relation → **nuage de points**.\n- L'axe des valeurs d'un histogramme ou de barres commence à **zéro**.\n- Pas de 3D, un message par graphique, un titre qui énonce le constat.\n- Une couleur d'accentuation pour l'élément important, du gris pour le reste.\n\n## Exercices\n\n### Exercice 1 — Quel graphique ?\n\nPour chaque question, proposez un type de graphique : a) le chiffre d'affaires des quatre vendeurs ; b) le chiffre d'affaires mensuel sur deux ans ; c) la répartition du chiffre d'affaires entre Bureau et Papeterie ; d) la relation entre la quantité et le montant de chaque vente.\n\n```solution-text\na) Histogramme ou barres, triés du plus grand au plus petit (comparaison de catégories).\nb) Courbe : 24 périodes, l'évolution dans le temps est le message.\nc) Secteurs (ou anneau) : deux parts d'un même tout (45,62 % / 54,38 %). Une barre empilée à 100 % convient aussi.\nd) Nuage de points : deux mesures numériques par vente.\n```\n\n### Exercice 2 — Un graphique trompeur\n\nUn histogramme du chiffre d'affaires par région a un axe vertical qui commence à 1 500. La barre du Sud (1 768) paraît plus de trois fois plus haute que celle du Nord (1 575). Quel est l'écart réel ? Que faut-il corriger ?\n\n```solution-text\nAu-dessus de 1 500, les barres mesurent 268 (Sud) et 75 (Nord) : la barre du Sud paraît environ 3,6 fois plus haute.\nÉcart réel : (1 768 − 1 575) / 1 575 ≈ 0,12, soit environ 12 % de plus pour le Sud.\nCorrection : faire commencer l'axe vertical à 0 (double-clic sur l'axe > Options d'axe > Minimum : 0, ou bouton Réinitialiser pour revenir au mode automatique).\n```\n\n### Exercice 3 — Améliorer un titre\n\nProposez un titre informatif pour l'histogramme des cinq produits triés (Lampe 805, Chaise 720, Cahier 630, Agenda 600, Stylo 588).\n\n```solution-text\nExemples : « La lampe, premier produit du trimestre (805 €) » ou « Le mobilier de bureau en tête : lampe et chaise ».\nLe titre énonce le constat que le lecteur doit retenir, au lieu de décrire seulement le contenu (« CA par produit »).\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "bc1d8525-2006-5eb0-89a0-a56a20bf4246",
+     "slug": "creer-graphique",
+     "title": "Créer et soigner un graphique",
+     "summary": "Insérer, modifier, mettre en valeur ; graphiques croisés, sparklines et mise en forme conditionnelle.",
+     "content_md": "## Préparer les données du graphique\n\nUn graphique Excel s'appuie sur une plage de cellules : une colonne (ou ligne) d'**étiquettes** et une ou plusieurs colonnes de **valeurs** (les **séries**). Le plus simple est de partir d'un petit tableau de synthèse, obtenu avec `SOMME.SI` ou avec un TCD. Dans une nouvelle feuille **Graphiques**, préparez :\n\n| | A | B |\n|---|---|---|\n| **1** | Produit | Chiffre d'affaires |\n| **2** | Lampe | 805 |\n| **3** | Chaise | 720 |\n| **4** | Cahier | 630 |\n| **5** | Agenda | 600 |\n| **6** | Stylo | 588 |\n\nLes valeurs sont calculées, par exemple en `B2` : `=SOMME.SI(Ventes!$D$2:$D$17;A2;Ventes!$H$2:$H$17)`, recopiée vers le bas. Les produits sont déjà triés du plus grand au plus petit.\n\n## Insérer un histogramme pas à pas\n\n1. Sélectionnez `A1:B6` (étiquettes et valeurs, en-têtes compris).\n2. Choisissez **Insertion > Insérer un histogramme ou un graphique à barres > Histogramme groupé** (première icône du groupe Graphiques). Vous pouvez aussi passer par **Insertion > Graphiques recommandés**.\n3. Le graphique apparaît au milieu de la feuille. Faites-le glisser par sa bordure pour le déplacer, et utilisez les poignées des coins pour le redimensionner.\n\nTant que le graphique est sélectionné, deux onglets contextuels apparaissent dans le ruban : **Création de graphique** et **Format**. Trois boutons s'affichent aussi à droite du graphique : **Éléments de graphique** (le signe +), **Styles du graphique** (le pinceau) et **Filtres du graphique** (l'entonnoir).\n\n> Le graphique reste lié aux cellules : si un chiffre de la plage change, le graphique se met à jour aussitôt.\n\n## Soigner le graphique\n\nReprenez les règles de la leçon précédente, une par une.\n\n1. **Titre** : cliquez sur le titre (« Chiffre d'affaires ») et remplacez-le par un constat : « La lampe, premier produit du trimestre ».\n2. **Étiquettes de données** : bouton **+** > cochez **Étiquettes de données**. Chaque colonne affiche sa valeur.\n3. **Quadrillage** : avec des étiquettes, le quadrillage et même l'axe vertical deviennent inutiles ; dans le bouton **+**, décochez **Quadrillage** (et éventuellement **Axes > Vertical principal**).\n4. **Couleur d'accentuation** : cliquez une fois sur une colonne (toute la série est sélectionnée), puis une seconde fois sur la colonne de la lampe (elle seule est sélectionnée). **Format > Remplissage de forme** : choisissez une couleur vive. Sélectionnez ensuite les autres colonnes et donnez-leur un gris.\n5. **Légende** : avec une seule série, elle répète le titre ; supprimez-la (sélectionnez-la et appuyez sur **Suppr**).\n\nPour modifier n'importe quel élément en détail, double-cliquez dessus : le volet **Format** s'ouvre à droite, avec toutes ses options (remplissage, bordure, échelle de l'axe…).\n\n## Les commandes de l'onglet Création de graphique\n\n| Commande | Usage |\n|---|---|\n| **Modifier le type de graphique** | passer d'un histogramme à des barres, une courbe… sans tout refaire |\n| **Sélectionner des données** | ajouter ou retirer une série, modifier la plage |\n| **Intervertir les lignes/colonnes** | échanger ce qui est en abscisse et ce qui forme les séries |\n| **Ajouter un élément graphique** | titres des axes, étiquettes, légende, courbe de tendance |\n| **Déplacer le graphique** | le placer dans une autre feuille ou dans sa propre feuille graphique |\n\n## Une courbe à deux séries\n\nPréparez le tableau des ventes mensuelles par région (en `D1:F4` de la feuille Graphiques) :\n\n| Mois | Nord | Sud |\n|---|---|---|\n| Janvier | 560 | 600 |\n| Février | 720 | 660 |\n| Mars | 295 | 508 |\n\nSélectionnez-le, puis **Insertion > Insérer un graphique en courbes ou en aires > Courbes avec marques**. Excel trace une courbe par colonne : Nord et Sud. Si les mois se retrouvent en légende au lieu d'être en abscisse, utilisez **Intervertir les lignes/colonnes**.\n\nOn lit que le Nord a dépassé le Sud en février (720 contre 660), puis que les deux régions ont reculé en mars, le Nord plus nettement (295).\n\n## Les graphiques croisés dynamiques\n\nUn graphique peut s'appuyer directement sur un TCD : c'est un **graphique croisé dynamique**. Cliquez dans un TCD, puis **Analyse du tableau croisé dynamique > Graphique croisé dynamique**, et choisissez un type.\n\n- Le graphique suit le TCD : changez un champ, filtrez, actualisez, et le graphique s'adapte.\n- Il affiche des **boutons de champ** (Somme de Montant, Région…) qui permettent de filtrer depuis le graphique. Pour un rendu épuré, masquez-les : clic droit sur un bouton > **Masquer tous les boutons de champ sur le graphique**.\n- Les segments connectés au TCD filtrent aussi le graphique.\n\n## Les sparklines : un mini-graphique par ligne\n\nUn **graphique sparkline** est un minuscule graphique logé **dans une cellule**. Il montre la tendance d'une ligne de chiffres, à côté des chiffres eux-mêmes. Préparez le tableau Vendeur × Mois en `H1:K5` :\n\n| Vendeur | Janv | Févr | Mars |\n|---|---|---|---|\n| Amina | 320 | 140 | 120 |\n| Karim | 180 | 360 | 400 |\n| Lucas | 240 | 580 | 175 |\n| Sofia | 420 | 300 | 108 |\n\n1. Sélectionnez les cellules de destination `L2:L5`.\n2. **Insertion > Graphiques sparkline > Courbe**.\n3. Dans **Plage de données**, sélectionnez `I2:K5` ; vérifiez la **Plage d'emplacements** (`L2:L5`) ; **OK**.\n4. Dans l'onglet contextuel **Sparkline**, cochez **Point haut** et **Point bas** pour marquer les extrêmes.\n\nD'un coup d'œil : Karim est le seul en progression continue, Amina et Sofia reculent chaque mois, Lucas culmine en février.\n\n> Par défaut, chaque sparkline a sa propre échelle verticale : une petite variation peut sembler aussi forte qu'une grande. Pour comparer les vendeurs entre eux, utilisez **Sparkline > Axe > Même valeur pour tous les graphiques sparkline** (minimum et maximum).\n\n## La mise en forme conditionnelle\n\nLa **mise en forme conditionnelle** colore des cellules selon leur valeur. Elle transforme un tableau en graphique discret.\n\nDans la feuille Ventes, sélectionnez `H2:H17`, puis **Accueil > Mise en forme conditionnelle** :\n\n| Commande | Effet |\n|---|---|\n| **Barres de données** | une barre proportionnelle à la valeur dans chaque cellule |\n| **Nuances de couleurs** | un dégradé du plus petit au plus grand |\n| **Jeux d'icônes** | flèches ou pastilles selon des seuils |\n| **Règles de mise en surbrillance des cellules > Supérieur à…** | colorer les cellules au-dessus d'un seuil |\n| **Règles des valeurs plus/moins élevées > 10 valeurs les plus élevées…** | mettre en valeur un classement (le nombre est réglable) |\n\nPour colorer **toute la ligne** des ventes d'au moins 300 € :\n\n1. Sélectionnez `A2:H17`.\n2. **Mise en forme conditionnelle > Nouvelle règle > Utiliser une formule pour déterminer pour quelles cellules le format sera appliqué**.\n3. Formule : `=$H2>=300` ; bouton **Format** : choisissez un remplissage clair ; **OK**.\n\nTrois lignes sont mises en valeur (360, 300 et 300). Le `$` devant `H` fige la colonne : chaque cellule de la ligne regarde le montant de **sa** ligne. La formule est écrite pour la première ligne de la sélection (ligne 2) et Excel l'adapte aux autres.\n\nPour modifier ou supprimer une règle : **Mise en forme conditionnelle > Gérer les règles**.\n\n> Avec modération : trois styles de mise en forme conditionnelle sur un même tableau, et plus rien ne ressort. Choisissez la règle qui sert votre message.\n\n## À retenir\n\n- Sélectionnez étiquettes et valeurs, puis **Insertion > (type de graphique)** ; les onglets **Création de graphique** et **Format** apparaissent.\n- Le bouton **+** ajoute ou retire titres, étiquettes, quadrillage et légende ; un double-clic ouvre le volet **Format**.\n- **Intervertir les lignes/colonnes** corrige un graphique dont les séries sont inversées.\n- Un **graphique croisé dynamique** suit son TCD et ses segments ; les **sparklines** montrent une tendance dans une cellule.\n- La **mise en forme conditionnelle** colore selon la valeur ; une règle par formule (`=$H2>=300`) colore des lignes entières.\n\n## Exercices\n\n### Exercice 1 — Le graphique des régions\n\nDécrivez les étapes pour créer un graphique en secteurs de la répartition du chiffre d'affaires entre Nord et Sud, avec les pourcentages affichés.\n\n```solution-text\n1. Préparer le tableau : Région / Chiffre d'affaires ; Nord 1 575 ; Sud 1 768 (avec SOMME.SI ou un TCD).\n2. Sélectionner les deux colonnes, puis Insertion > Insérer un graphique en secteurs ou en anneau > Secteurs.\n3. Bouton + > Étiquettes de données > Autres options : cocher Pourcentage (et Nom de catégorie), décocher Valeur.\n4. Titre : « Le Sud réalise 53 % du chiffre d'affaires ». Les étiquettes affichent environ 47 % et 53 %.\n```\n\n### Exercice 2 — Mise en forme conditionnelle\n\nDans la feuille Ventes, vous voulez colorer en orange clair les cellules de la colonne Quantité (`F2:F17`) supérieures à 100. Décrivez la manipulation et dites combien de cellules sont colorées.\n\n```solution-text\nSélectionner F2:F17, puis Accueil > Mise en forme conditionnelle > Règles de mise en surbrillance des cellules > Supérieur à…\nSaisir 100, choisir un format personnalisé (remplissage orange clair), OK.\nDeux cellules sont colorées : 150 (ligne 5) et 250 (ligne 9). Les quantités 80 et 90 restent inférieures à 100.\n```\n\n### Exercice 3 — Graphique qui ne se met pas à jour\n\nVotre graphique croisé dynamique n'affiche pas une vente que vous venez d'ajouter en bas du tableau Excel `T_Ventes`. Que faut-il faire ?\n\n```solution-text\nLe graphique croisé dynamique dépend du TCD, qui travaille sur une copie mémorisée des données. Il faut actualiser le TCD (clic droit > Actualiser, ou Données > Actualiser tout).\nComme la source est un tableau Excel, la nouvelle ligne est incluse automatiquement : l'actualisation suffit.\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "7f993c36-7c22-5a80-90f1-640b6283b3cb",
+     "slug": "mini-projet-tableau-de-bord",
+     "title": "Mini-projet : le tableau de bord des ventes",
+     "summary": "Indicateurs, tableaux croisés, graphiques et segments réunis sur une page.",
+     "content_md": "## L'objectif\n\nVous allez assembler sur une seule feuille un **tableau de bord** des ventes du premier trimestre : quelques indicateurs clés, deux tableaux croisés dynamiques, deux graphiques et des segments qui pilotent l'ensemble. Ce mini-projet mobilise toute la formation : formules, recherche, tableaux croisés dynamiques et graphiques.\n\nLe destinataire est la directrice commerciale de la papeterie. Elle veut savoir en moins d'une minute : combien a-t-on vendu, qui vend le plus, quels produits rapportent, comment évolue l'activité.\n\nLe classeur de départ contient les feuilles construites pendant la formation : **Ventes** (A1:H17, avec la colonne Montant), **Produits** et **Commissions**.\n\n## Étape 1 — Fiabiliser la source\n\n1. Supprimez les colonnes d'essai ajoutées à droite des données pendant les leçons (montant TTC, stock, commission, synthèses…) : seules les colonnes A à H restent. Vérifiez ensuite la feuille Ventes : 16 lignes de données, aucune ligne vide, des dates reconnues (alignées à droite), des noms sans espace superflue.\n2. Cliquez dans les données, puis **Insertion > Tableau**, cochez **Mon tableau comporte des en-têtes**.\n3. Dans **Création de tableau**, nommez-le `T_Ventes`.\n4. Ajoutez deux colonnes calculées à droite du tableau (le tableau s'étend tout seul et recopie la formule) :\n   - **Commission** : `=[@Montant]*RECHERCHEV([@Montant];Commissions!$A$2:$B$5;2;VRAI)` ;\n   - **Objectif** : `=SI([@Montant]>=200;\"Atteint\";\"À relancer\")`.\n\nContrôle : la somme de la colonne Commission vaut 76,7 € et 8 ventes sont « Atteint ».\n\n> Une colonne calculée dans un tableau utilise la même formule sur toutes les lignes. Si vous modifiez la formule d'une cellule, Excel propose de l'appliquer à toute la colonne : acceptez, une colonne avec des formules différentes est une source d'erreurs.\n\n## Étape 2 — Les indicateurs clés\n\nCréez une feuille **Tableau de bord**. En haut à gauche, construisez le bloc d'indicateurs. Les formules ci-dessous utilisent les plages de la feuille Ventes ; avec le tableau, vous pouvez écrire de façon équivalente `=SOMME(T_Ventes[Montant])`.\n\n| Indicateur | Formule | Résultat |\n|---|---|---|\n| Chiffre d'affaires | `=SOMME(Ventes!H2:H17)` | 3 343 € |\n| Nombre de ventes | `=NBVAL(Ventes!B2:B17)` | 16 |\n| Vente moyenne | `=ARRONDI(MOYENNE(Ventes!H2:H17);2)` | 208,94 € |\n| Part de la papeterie | `=SOMME.SI(Ventes!E2:E17;\"Papeterie\";Ventes!H2:H17)/SOMME(Ventes!H2:H17)` | 54,38 % |\n| Ventes ≥ 200 € | `=NB.SI(Ventes!H2:H17;\">=200\")` | 8 |\n| Commissions | `=SOMME(Ventes!I2:I17)` | 76,7 € |\n\nLa colonne Commission, ajoutée juste après Montant, occupe la colonne I de la feuille Ventes (et Objectif la colonne J). Appliquez les formats **Monétaire** et **Pourcentage** (2 décimales) aux résultats.\n\nPrésentation : une grande taille de police pour les valeurs, une petite pour les libellés, pas de bordures inutiles.\n\n## Étape 3 — Le meilleur vendeur, par formule\n\nSous les indicateurs, construisez le petit tableau par vendeur (en `A10:B14`) avec `SOMME.SI`, comme au module 2 :\n\n| Vendeur | Chiffre d'affaires |\n|---|---|\n| Amina | 580 |\n| Karim | 940 |\n| Lucas | 995 |\n| Sofia | 828 |\n\nPuis affichez automatiquement le nom du meilleur vendeur :\n\n```text\n=INDEX(A11:A14;EQUIV(MAX(B11:B14);B11:B14;0))\n```\n\n```text\nLucas\n```\n\n`MAX` trouve le plus grand chiffre d'affaires (995), `EQUIV` sa position (3) et `INDEX` le nom à cette position. Avec une version récente, `=RECHERCHEX(MAX(B11:B14);B11:B14;A11:A14)` donne le même résultat. Un indicateur de libellé complète bien le bloc : `=\"Meilleur vendeur : \"&INDEX(A11:A14;EQUIV(MAX(B11:B14);B11:B14;0))`.\n\n## Étape 4 — Deux tableaux croisés dynamiques\n\nCréez les deux TCD à partir de `T_Ventes`, dans une feuille de travail nommée **TCD** (le tableau de bord n'affichera que les graphiques et les indicateurs).\n\n**TCD 1 — Évolution mensuelle** : Date en Lignes, groupée par **Mois** ; Région en Colonnes ; Somme de Montant en Valeurs.\n\n| Mois | Nord | Sud | Total général |\n|---|---|---|---|\n| janv | 560 | 600 | 1160 |\n| févr | 720 | 660 | 1380 |\n| mars | 295 | 508 | 803 |\n| **Total général** | **1575** | **1768** | **3343** |\n\n**TCD 2 — Produits** : Produit en Lignes ; Somme de Montant en Valeurs, triée du plus grand au plus petit.\n\n| Produit | Somme de Montant |\n|---|---|\n| Lampe | 805 |\n| Chaise | 720 |\n| Cahier | 630 |\n| Agenda | 600 |\n| Stylo | 588 |\n| **Total général** | **3343** |\n\nContrôle : les deux totaux généraux valent 3 343, comme l'indicateur Chiffre d'affaires.\n\n## Étape 5 — Deux graphiques croisés dynamiques\n\n1. Cliquez dans le TCD 1, puis **Analyse du tableau croisé dynamique > Graphique croisé dynamique > Histogramme groupé**. Titre : « Février, meilleur mois du trimestre ».\n2. Cliquez dans le TCD 2, puis **Graphique croisé dynamique > Barres groupées**. Titre : « Lampe et chaise en tête ». Avec des barres, Excel affiche la première catégorie en bas ; pour garder la lampe en haut, double-cliquez sur l'axe des catégories et cochez **Abscisses en ordre inverse**.\n3. Pour chacun : supprimez la légende inutile (graphique 2), ajoutez les étiquettes de données, retirez le quadrillage, masquez les boutons de champ (clic droit sur un bouton > **Masquer tous les boutons de champ sur le graphique**).\n4. Coupez chaque graphique (**Ctrl+X**) et collez-le (**Ctrl+V**) dans la feuille Tableau de bord, à droite des indicateurs. Il reste lié à son TCD.\n\n## Étape 6 — Les segments\n\n1. Cliquez dans le TCD 1, puis **Analyse du tableau croisé dynamique > Insérer un segment** : cochez **Vendeur** et **Catégorie**.\n2. Clic droit sur chaque segment > **Connexions de rapport** : cochez les **deux** TCD.\n3. Coupez les segments et collez-les dans le tableau de bord, au-dessus des graphiques.\n\nTestez : cliquez sur **Bureau** dans le segment Catégorie. Les deux graphiques se mettent à jour ; le graphique des produits n'affiche plus que la lampe (805) et la chaise (720), et le graphique mensuel montre le mobilier par région.\n\n> Les indicateurs calculés par formules (étape 2) ne réagissent **pas** aux segments : ils portent sur toutes les ventes. Indiquez-le dans un sous-titre (« Indicateurs : tout le trimestre ») pour éviter toute confusion, ou remplacez-les par des valeurs tirées d'un TCD filtré par les mêmes segments.\n\n## Étape 7 — Finitions et contrôle\n\n- Dans la feuille Ventes, ajoutez une **mise en forme conditionnelle** (barres de données sur la colonne Montant) pour les personnes qui consulteront le détail.\n- Dans le tableau de bord : masquez le quadrillage (**Affichage** > décochez **Quadrillage**), alignez les blocs, ajoutez un titre et la période couverte (« Ventes du 1er trimestre 2026 »).\n- Ajoutez une vente fictive à la fin de `T_Ventes`, puis **Données > Actualiser tout** : vérifiez que les indicateurs, les TCD et les graphiques en tiennent compte. Supprimez ensuite cette vente et actualisez à nouveau.\n\nListe de contrôle finale :\n\n| Vérification | Attendu |\n|---|---|\n| Total des TCD = indicateur Chiffre d'affaires | 3 343 |\n| Somme des chiffres d'affaires par vendeur | 3 343 |\n| Nombre de ventes | 16 |\n| Meilleur vendeur | Lucas (995 €) |\n| Meilleur mois | février (1 380 €) |\n| Graphiques : axe à zéro, titre informatif, pas de 3D | oui |\n| Les segments filtrent les deux graphiques | oui |\n\n## Étape 8 — Rédiger le message\n\nUn tableau de bord s'accompagne de trois ou quatre phrases de synthèse, que vous pouvez placer dans une zone de texte (**Insertion > Zone de texte**). Exemple :\n\n```solution-text\nPremier trimestre 2026 : 3 343 € de chiffre d'affaires pour 16 ventes (208,94 € en moyenne).\nLe Sud devance le Nord (1 768 € contre 1 575 €) avec le même nombre de ventes : ses ventes sont plus importantes en moyenne (221 € contre 196,88 €).\nFévrier a été le meilleur mois (1 380 €) ; mars recule nettement (803 €), surtout dans le Nord (295 €) : à surveiller, même si le faible nombre de ventes invite à la prudence.\nLucas est le premier vendeur (995 €) ; la lampe est le produit qui rapporte le plus (805 €).\n```\n\n## À retenir\n\n- Un tableau de bord répond à quelques questions précises d'un destinataire identifié.\n- La fiabilité commence par la source : un tableau Excel propre, des colonnes calculées homogènes.\n- Indicateurs par formules, analyses par TCD, visualisation par graphiques croisés dynamiques, interactivité par segments connectés.\n- Contrôlez toujours la cohérence : les totaux obtenus par des chemins différents doivent concorder.\n- Terminez par un message écrit : les chiffres clés et ce qu'ils signifient, avec prudence.\n\n## Pour aller plus loin\n\n### Défi 1 — Objectif par vendeur\n\nChaque vendeur a un objectif trimestriel de 900 €. Ajoutez au tableau par vendeur une colonne « Écart » et une colonne « Statut » (« Atteint » ou « Non atteint »). Qui atteint l'objectif ?\n\n```solution-text\nEn C11 : =B11-900 ; en D11 : =SI(B11>=900;\"Atteint\";\"Non atteint\"), recopiées jusqu'à la ligne 14.\nAmina : 580 → −320, Non atteint\nKarim : 940 → +40, Atteint\nLucas : 995 → +95, Atteint\nSofia : 828 → −72, Non atteint\nDeux vendeurs sur quatre atteignent l'objectif. Une mise en forme conditionnelle (texte « Atteint » en vert) rend le statut visible.\n```\n\n### Défi 2 — Commission par vendeur\n\nAjoutez au TCD 1 (ou à un troisième TCD) la somme des commissions par vendeur. Donnez les résultats et vérifiez le total.\n\n```solution-text\nTCD : Vendeur en lignes, Somme de Commission en valeurs.\nAmina 3,6 ; Karim 30 ; Lucas 25,7 ; Sofia 17,4 ; total 76,7 €, identique à l'indicateur Commissions.\nKarim touche plus que Lucas malgré un chiffre d'affaires inférieur : sa vente de chaises à 360 € entre dans la tranche à 5 %.\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "93dda696-501a-5547-94c4-4f780dc001e0",
+    "title": "Quiz — Graphiques et tableau de bord",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "7a8e8dd4-821f-5616-9479-95a978b8e8e5",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel graphique choisir pour suivre le chiffre d'affaires mensuel sur deux ans ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "edd7db0e-dd17-5e13-9009-373b782ff0ba",
+        "position": 1,
+        "label": "Secteurs"
+       },
+       {
+        "id": "d8c8a57a-0196-55a6-9a13-d375406f6945",
+        "position": 2,
+        "label": "Courbes"
+       },
+       {
+        "id": "93e98014-ae06-5eea-a654-f6c0a2669aa7",
+        "position": 3,
+        "label": "Nuage de points"
+       },
+       {
+        "id": "0b44e43f-033f-5163-b92d-645ffd1a9a74",
+        "position": 4,
+        "label": "Anneau"
+       }
+      ],
+      "correct": [
+       "d8c8a57a-0196-55a6-9a13-d375406f6945"
+      ],
+      "explanation": "Une évolution sur de nombreuses périodes se lit le mieux avec une courbe, de gauche à droite. Les secteurs et l'anneau montrent des parts d'un tout."
+     },
+     {
+      "id": "28d2efcf-2c03-50e4-8c54-6298385db1ad",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Pourquoi l'axe des valeurs d'un histogramme doit-il commencer à zéro ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6c3ca7c3-2858-50b2-b9e7-f4ba69fdcdbf",
+        "position": 1,
+        "label": "C'est une obligation technique d'Excel"
+       },
+       {
+        "id": "8eab6bab-8286-5e49-b105-7318357d9d48",
+        "position": 2,
+        "label": "Sinon la longueur des colonnes exagère les écarts"
+       },
+       {
+        "id": "77258374-928c-5744-a368-20361f4df252",
+        "position": 3,
+        "label": "Pour afficher plus d'étiquettes"
+       },
+       {
+        "id": "6a0e8f35-4ae9-5970-8f82-ad2efe3d5ee2",
+        "position": 4,
+        "label": "Pour que la légende apparaisse"
+       }
+      ],
+      "correct": [
+       "8eab6bab-8286-5e49-b105-7318357d9d48"
+      ],
+      "explanation": "L'œil compare les longueurs. Avec un axe tronqué, une différence de 12 % peut paraître trois ou quatre fois plus grande. Excel permet de tronquer l'axe, mais c'est trompeur pour des colonnes."
+     },
+     {
+      "id": "50c0fccd-8724-5150-bd40-196db30df3c9",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Dans quels cas un graphique en secteurs est-il adapté ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "dae0b536-c52f-5b77-a9c5-b584bdd39c0c",
+        "position": 1,
+        "label": "Les parts forment un tout (100 %)"
+       },
+       {
+        "id": "87e4e2a0-62fb-5169-a4a8-9b5348799738",
+        "position": 2,
+        "label": "Il y a peu de parts, par exemple deux à cinq"
+       },
+       {
+        "id": "99eba49a-f8a7-5b6b-9fdf-3472fd768a85",
+        "position": 3,
+        "label": "On veut montrer une évolution mensuelle"
+       },
+       {
+        "id": "61a93905-0411-514c-960a-eb0410f94fc7",
+        "position": 4,
+        "label": "Les parts sont nettement différentes"
+       }
+      ],
+      "correct": [
+       "dae0b536-c52f-5b77-a9c5-b584bdd39c0c",
+       "87e4e2a0-62fb-5169-a4a8-9b5348799738",
+       "61a93905-0411-514c-960a-eb0410f94fc7"
+      ],
+      "explanation": "Les secteurs montrent la répartition d'un total en quelques parts bien distinctes. Pour une évolution, on utilise des courbes ou un histogramme."
+     },
+     {
+      "id": "72a8387b-ad2d-5c7f-8b27-566e20bb61c2",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quel graphique montre le mieux la relation entre le prix unitaire et la quantité vendue de chaque vente ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a6ccb63f-1139-5f19-a7c9-14357140a2ab",
+        "position": 1,
+        "label": "Histogramme empilé"
+       },
+       {
+        "id": "c2342ddc-cdad-53bf-bc24-8c700379f299",
+        "position": 2,
+        "label": "Secteurs"
+       },
+       {
+        "id": "d86befd4-eaae-5348-bd76-d0862597281b",
+        "position": 3,
+        "label": "Nuage de points"
+       },
+       {
+        "id": "848ccc8e-3ba5-5c53-9f4b-939a27ad3eff",
+        "position": 4,
+        "label": "Sparkline"
+       }
+      ],
+      "correct": [
+       "d86befd4-eaae-5348-bd76-d0862597281b"
+      ],
+      "explanation": "Le nuage de points place chaque vente selon deux mesures numériques (prix en abscisse, quantité en ordonnée) et fait apparaître une éventuelle association."
+     },
+     {
+      "id": "ae48b73d-7398-5ad9-aa74-15472247bead",
+      "position": 5,
+      "kind": "true_false",
+      "prompt": "Un graphique en 3D facilite la comparaison des parts d'un graphique en secteurs.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7afbdf23-5ab8-55fb-8c31-d2032694c92f",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "9f080184-af21-5031-ab30-ce20ab804ac3",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "9f080184-af21-5031-ab30-ce20ab804ac3"
+      ],
+      "explanation": "La perspective agrandit les parts du premier plan et déforme les angles : la 3D rend la comparaison moins fiable, sans apporter d'information."
+     },
+     {
+      "id": "f8a89fdf-e758-5b6e-afd5-060e8ed54f2a",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Votre courbe affiche les mois en légende et les régions en abscisse. Quelle commande corrige cela ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "05d81624-9498-56a0-b0aa-24fee174bb3c",
+        "position": 1,
+        "label": "Modifier le type de graphique"
+       },
+       {
+        "id": "6ca450ab-6506-5ef9-a2ec-7152e78ad304",
+        "position": 2,
+        "label": "Intervertir les lignes/colonnes"
+       },
+       {
+        "id": "542fde50-581e-54c5-812d-7a66ad5db8a6",
+        "position": 3,
+        "label": "Déplacer le graphique"
+       },
+       {
+        "id": "80edd320-1989-5933-a5d8-351f48593032",
+        "position": 4,
+        "label": "Ajouter une courbe de tendance"
+       }
+      ],
+      "correct": [
+       "6ca450ab-6506-5ef9-a2ec-7152e78ad304"
+      ],
+      "explanation": "Intervertir les lignes/colonnes (onglet Création de graphique) échange ce qui est en abscisse et ce qui forme les séries."
+     },
+     {
+      "id": "7c2bae91-5b56-5674-8572-3d5337cd7aa7",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un graphique sparkline ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f4eca229-3f69-59b0-9349-a1dbdc1ebf6e",
+        "position": 1,
+        "label": "Un graphique animé"
+       },
+       {
+        "id": "c544a869-a1c6-5e4a-828a-16f91ccf9ce0",
+        "position": 2,
+        "label": "Un graphique en secteurs éclaté"
+       },
+       {
+        "id": "78b59bca-5ec9-5883-a34d-f9a39334a74b",
+        "position": 3,
+        "label": "Un graphique lié à une source externe"
+       },
+       {
+        "id": "5a3677b8-7258-5f45-86ba-58b2a75a2fe1",
+        "position": 4,
+        "label": "Un mini-graphique placé dans une cellule"
+       }
+      ],
+      "correct": [
+       "5a3677b8-7258-5f45-86ba-58b2a75a2fe1"
+      ],
+      "explanation": "Un sparkline (Insertion > Graphiques sparkline) loge un petit graphique dans une cellule pour montrer la tendance d'une ligne de chiffres."
+     },
+     {
+      "id": "11ff6745-79b6-5f53-b239-fcc6367317c7",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Pour colorer toute la ligne des ventes d'au moins 300 € (sélection A2:H17), quelle formule de mise en forme conditionnelle faut-il ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "aa5ded48-9138-5a64-9727-8f7243d28aae",
+        "position": 1,
+        "label": "=H2>=300"
+       },
+       {
+        "id": "c96699b3-7336-591c-b340-500e6c8f629d",
+        "position": 2,
+        "label": "=$H$2>=300"
+       },
+       {
+        "id": "54a5ff8d-4a29-5b35-a946-0c29b2d9735e",
+        "position": 3,
+        "label": "=$H2>=300"
+       },
+       {
+        "id": "0d121bab-a5ec-5178-9f0b-2f69ca322153",
+        "position": 4,
+        "label": "=H$2>=300"
+       }
+      ],
+      "correct": [
+       "54a5ff8d-4a29-5b35-a946-0c29b2d9735e"
+      ],
+      "explanation": "Le $ devant H fige la colonne du montant ; la ligne reste relative pour que chaque ligne teste son propre montant. $H$2 testerait toujours la ligne 2, H2 sans $ décalerait la colonne testée."
+     },
+     {
+      "id": "a127e264-4e28-5b59-ac99-a0efb256aacd",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Comment faire en sorte qu'un segment filtre deux tableaux croisés dynamiques construits sur la même source ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "876648fe-411b-5bfe-a459-37c23bf62adf",
+        "position": 1,
+        "label": "Clic droit sur le segment > Connexions de rapport, puis cocher les deux TCD"
+       },
+       {
+        "id": "76db7fec-3988-564b-bf89-8350a02fe213",
+        "position": 2,
+        "label": "Créer un segment séparé pour chaque TCD sans les relier"
+       },
+       {
+        "id": "458aad05-fd80-52d9-806e-d42903803638",
+        "position": 3,
+        "label": "Insérer le segment depuis l'un des TCD puis le connecter à l'autre"
+       },
+       {
+        "id": "34885b82-d4dd-5080-92fd-8fc8c80b78b0",
+        "position": 4,
+        "label": "Copier les données sources dans une deuxième feuille"
+       }
+      ],
+      "correct": [
+       "876648fe-411b-5bfe-a459-37c23bf62adf",
+       "458aad05-fd80-52d9-806e-d42903803638"
+      ],
+      "explanation": "Un segment inséré depuis un TCD peut être connecté à d'autres TCD de la même source avec Connexions de rapport. Deux segments séparés ne sont pas synchronisés."
+     },
+     {
+      "id": "3ac7d0de-0dfa-5d7b-a2fe-3fd0e7aa5d43",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Dans le tableau de bord, que renvoie =INDEX(A11:A14;EQUIV(MAX(B11:B14);B11:B14;0)) si A11:A14 contient Amina, Karim, Lucas, Sofia et B11:B14 contient 580, 940, 995, 828 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "57303907-73e7-581e-ab32-6a3acebe0875",
+        "position": 1,
+        "label": "995"
+       },
+       {
+        "id": "ed08864c-c86f-502f-bd7d-e21e99e5e52b",
+        "position": 2,
+        "label": "3"
+       },
+       {
+        "id": "faf8d4b1-44a0-5323-ae81-2b069426545c",
+        "position": 3,
+        "label": "Lucas"
+       },
+       {
+        "id": "1e52f21b-e758-5de5-892a-0a028178eb47",
+        "position": 4,
+        "label": "Karim"
+       }
+      ],
+      "correct": [
+       "faf8d4b1-44a0-5323-ae81-2b069426545c"
+      ],
+      "explanation": "MAX donne 995, EQUIV trouve sa position (3) et INDEX renvoie le 3e nom : Lucas."
+     }
+    ]
+   }
+  }
+ ]
+}
