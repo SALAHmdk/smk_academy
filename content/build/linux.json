@@ -1,0 +1,1912 @@
+{
+ "course": {
+  "slug": "linux",
+  "title": "Linux",
+  "subtitle": "La ligne de commande et l'administration système.",
+  "description": "Prenez en main Linux par la ligne de commande, l'outil quotidien des administrateurs système et des équipes de cybersécurité. Vous apprendrez à naviguer dans l'arborescence, à manipuler et rechercher des fichiers, à enchaîner les commandes avec les redirections et les pipes, puis à gérer utilisateurs, droits, processus et paquets. La formation se termine par l'écriture de scripts Bash et un mini-projet : une petite boîte à outils d'administration et d'analyse de journaux.",
+  "level": "debutant",
+  "duration_minutes": 480,
+  "objectives": [
+   "Naviguer et gérer des fichiers",
+   "Gérer utilisateurs et droits",
+   "Écrire des scripts Bash"
+  ],
+  "prerequisites": [
+   "Aucun prérequis"
+  ],
+  "is_premium": false,
+  "position": 47,
+  "status": "published",
+  "id": "b6572d4d-0c4d-505d-9a3a-8bacb9b6f72d",
+  "category_slug": "cybersecurite",
+  "topic": "Linux",
+  "cover_label": "Lx"
+ },
+ "modules": [
+  {
+   "id": "b86971f0-a6fc-575d-a1fd-b648b8ab9d47",
+   "position": 1,
+   "title": "Premiers pas dans le terminal",
+   "description": "Découvrir Linux et le shell, se repérer dans l'arborescence, gérer fichiers et dossiers.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "cec4c625-aaa4-598d-a1f7-fdff37dd38d4",
+     "slug": "decouvrir-linux-terminal",
+     "title": "Découvrir Linux et le terminal",
+     "summary": "Noyau, distributions, shell, structure d'une commande et premiers réflexes d'aide.",
+     "content_md": "## Linux, qu'est-ce que c'est ?\n\n**Linux** est, au sens strict, un **noyau** (en anglais *kernel*) : le cœur du système d'exploitation, qui gère le processeur, la mémoire, les disques et le réseau. Linus Torvalds l'a publié en 1991. Autour de ce noyau, on assemble des outils (beaucoup proviennent du projet GNU), un gestionnaire de paquets et souvent une interface graphique : l'ensemble forme une **distribution**.\n\n| Distribution | Usage typique |\n|---|---|\n| Ubuntu, Linux Mint | postes de travail et serveurs, très répandues pour débuter |\n| Debian | serveurs, réputée pour sa stabilité ; Ubuntu en dérive |\n| Fedora, Red Hat Enterprise Linux, Rocky Linux | postes de développement et serveurs d'entreprise |\n| Kali Linux | distribution dérivée de Debian, outillée pour les tests d'intrusion |\n\nLinux fait tourner l'immense majorité des serveurs web, les infrastructures cloud, de nombreux équipements réseau et le système Android. Pour un administrateur ou un professionnel de la cybersécurité, savoir s'en servir est indispensable : les journaux à analyser, les serveurs à durcir et beaucoup d'outils de sécurité vivent sous Linux.\n\nCette formation utilise **Ubuntu**, mais presque tout ce que vous apprendrez s'applique aux autres distributions.\n\n## Où pratiquer ?\n\nPlusieurs solutions, toutes gratuites :\n\n- **Ubuntu installé** sur un ordinateur, ou en double démarrage à côté de Windows ;\n- une **machine virtuelle** (*virtual machine*, un ordinateur simulé) avec VirtualBox, par exemple : idéal pour expérimenter sans risque ;\n- sous Windows, **WSL** (*Windows Subsystem for Linux*), qui installe un vrai Ubuntu accessible depuis un terminal Windows ;\n- un petit serveur loué chez un hébergeur, auquel on se connecte à distance.\n\n> Le terminal de macOS ressemble beaucoup à celui de Linux, mais ce n'est pas Linux : certaines options de commandes diffèrent. Pour suivre la formation, préférez une machine virtuelle ou WSL.\n\n## Le terminal et le shell\n\nLe **terminal** est la fenêtre dans laquelle vous tapez des commandes (sous Ubuntu : raccourci `Ctrl` + `Alt` + `T`). Le programme qui lit et exécute ces commandes s'appelle le **shell** (« coquille » autour du noyau). Sur Ubuntu, le shell par défaut est **Bash** (*Bourne Again SHell*).\n\nEn ouvrant un terminal, vous voyez une **invite de commande** (*prompt*) :\n\n```text\nsophie@pc-sophie:~$\n```\n\n| Partie | Signification |\n|---|---|\n| `sophie` | l'utilisateur connecté |\n| `pc-sophie` | le nom de la machine |\n| `~` | le dossier courant (`~` désigne votre dossier personnel) |\n| `$` | vous êtes un utilisateur ordinaire ; `#` signalerait l'administrateur `root` |\n\nDans cette formation, les commandes sont écrites **sans l'invite**, pour que vous puissiez les copier directement. Leur résultat apparaît dans le bloc suivant. Les sorties ont été obtenues sur Ubuntu avec un système configuré en anglais : sur un système en français, certains messages sont traduits. Votre nom d'utilisateur, vos dates et vos tailles de fichiers seront différents.\n\n## Vos premières commandes\n\n`echo` affiche le texte qu'on lui donne :\n\n```bash\necho Bonjour Linux\n```\n\n```text\nBonjour Linux\n```\n\n`whoami` (« qui suis-je ? ») affiche votre nom d'utilisateur et `pwd` (*print working directory*) le dossier dans lequel vous vous trouvez :\n\n```bash\nwhoami\npwd\n```\n\n```text\nsophie\n/home/sophie\n```\n\n`date` affiche la date et l'heure (la vôtre sera évidemment différente), et `uname -s` le nom du noyau :\n\n```bash\nuname -s\n```\n\n```text\nLinux\n```\n\n## Anatomie d'une commande\n\nUne commande suit presque toujours la même structure :\n\n```text\ncommande  -options  arguments\n```\n\n- la **commande** est le programme à lancer (`echo`, `ls`, `uname`…) ;\n- les **options** modifient son comportement. Les options courtes commencent par un tiret (`-s`) et peuvent souvent se regrouper (`-sm` équivaut à `-s -m`) ; les options longues commencent par deux tirets (`--help`) ;\n- les **arguments** indiquent sur quoi agir : un texte, un fichier, un dossier.\n\n```bash\nuname -sm\n```\n\n```text\nLinux x86_64\n```\n\n`-m` ajoute l'architecture du processeur : `x86_64` sur la plupart des PC, `aarch64` sur un processeur ARM.\n\n> Linux distingue les majuscules des minuscules : `echo` est une commande, `Echo` n'en est pas une. Il en va de même pour les noms de fichiers : `Notes.txt` et `notes.txt` sont deux fichiers différents.\n\n## Obtenir de l'aide\n\nPersonne ne retient toutes les options. Trois réflexes :\n\n1. `commande --help` affiche un résumé de l'aide (ici, on garde seulement les trois premières lignes grâce à `| head -3`, expliqué au module 2) ;\n2. `man commande` ouvre le **manuel** complet ; on le parcourt avec les flèches, on cherche avec `/mot` et on quitte avec `q` ;\n3. `type commande` indique de quel genre de commande il s'agit.\n\n```bash\nls --help | head -3\n```\n\n```text\nUsage: ls [OPTION]... [FILE]...\nList information about the FILEs (the current directory by default).\nSort entries alphabetically if none of -cftuvSUX nor --sort is specified.\n```\n\n```bash\ntype cd\ntype mkdir\n```\n\n```text\ncd is a shell builtin\nmkdir is /usr/bin/mkdir\n```\n\n`cd` est intégré au shell (*builtin*), tandis que `mkdir` est un programme rangé dans le dossier `/usr/bin`.\n\n## Les raccourcis qui font gagner du temps\n\n| Raccourci | Effet |\n|---|---|\n| `Tab` | complète un nom de commande ou de fichier ; deux fois : affiche les possibilités |\n| flèches haut / bas | parcourent les commandes déjà tapées |\n| `Ctrl` + `R` | recherche dans l'historique |\n| `Ctrl` + `C` | interrompt la commande en cours |\n| `Ctrl` + `L` (ou `clear`) | efface l'écran |\n| `Ctrl` + `Maj` + `C` / `V` | copier / coller dans la plupart des terminaux |\n\nLa commande `history` affiche la liste numérotée de vos commandes précédentes.\n\n> Utilisez `Tab` en permanence : cela évite les fautes de frappe dans les noms de fichiers, la cause d'erreur la plus fréquente des débutants.\n\n## À retenir\n\n- Linux est un noyau ; une distribution (Ubuntu, Debian, Fedora…) y ajoute outils et logiciels.\n- Le terminal affiche une invite ; le shell (Bash sur Ubuntu) exécute les commandes tapées.\n- Une commande s'écrit `commande -options arguments` ; Linux respecte la casse.\n- `--help`, `man` et `type` sont vos premières sources d'aide.\n- `Tab`, les flèches et `Ctrl` + `C` sont les raccourcis à utiliser dès maintenant.\n\n## Exercices\n\n### Exercice 1 — Se présenter\n\nAffichez la phrase « Je découvre Linux », puis votre nom d'utilisateur et le dossier courant.\n\n```solution-bash\necho Je découvre Linux\nwhoami\npwd\n```\n\n### Exercice 2 — Lire une invite\n\nQue vous apprend l'invite `admin@serveur-web:/var/log#` ?\n\n```solution-text\n- L'utilisateur connecté s'appelle admin.\n- La machine s'appelle serveur-web.\n- Le dossier courant est /var/log (le dossier des journaux).\n- Le symbole # indique un shell administrateur (root) : chaque commande peut modifier tout le système, prudence.\n```\n\n### Exercice 3 — Chercher une option\n\nEn utilisant l'aide de `uname`, trouvez l'option qui affiche **toutes** les informations disponibles, puis essayez-la.\n\n```solution-bash\nuname --help | head -5\n# L'option -a (ou --all) affiche toutes les informations :\nuname -a\n# La sortie (version du noyau, nom de la machine, date de compilation…) varie selon chaque ordinateur.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "28aaecd0-cc28-568d-a956-fc6b56bc03db",
+     "slug": "arborescence-navigation",
+     "title": "Se repérer dans l'arborescence",
+     "summary": "La racine /, les dossiers système, pwd, cd, chemins absolus et relatifs, ls.",
+     "content_md": "## Préparer le dossier d'exercice\n\nToutes les manipulations de cette formation se font dans un dossier d'exercice, `atelier`, placé dans votre dossier personnel. Copiez ce bloc dans votre terminal : il crée quelques dossiers et fichiers vides. Vous comprendrez `mkdir` et `touch` à la leçon suivante.\n\n```bash\nmkdir -p ~/atelier/projets/site ~/atelier/projets/scripts ~/atelier/documents/factures ~/atelier/photos\ntouch ~/atelier/documents/cv.txt ~/atelier/documents/factures/f-001.pdf ~/atelier/photos/plage.jpg\ntouch ~/atelier/projets/site/index.html ~/atelier/.config-secrete\n```\n\n## Une seule arborescence\n\nSous Windows, chaque disque a sa lettre (`C:`, `D:`). Sous Linux, tout part d'une **racine** unique, notée `/`. Les disques, clés USB et partages réseau sont rattachés (on dit **montés**) quelque part dans cette arborescence.\n\n| Dossier | Contenu |\n|---|---|\n| `/home` | les dossiers personnels des utilisateurs (`/home/sophie`) |\n| `/root` | le dossier personnel de l'administrateur `root` |\n| `/etc` | les fichiers de configuration du système |\n| `/var` | les données qui varient ; `/var/log` contient les **journaux** (*logs*) |\n| `/tmp` | les fichiers temporaires, souvent effacés au redémarrage |\n| `/usr` | les programmes et bibliothèques installés (`/usr/bin`) |\n| `/bin`, `/sbin` | les commandes essentielles (sur Ubuntu, ce sont des raccourcis vers `/usr/bin` et `/usr/sbin`) |\n| `/dev` | les périphériques, représentés comme des fichiers |\n| `/proc` | des informations sur les processus et le noyau, générées à la volée |\n| `/boot` | le noyau et le chargeur de démarrage |\n| `/mnt`, `/media` | les points de montage (disques, clés USB) |\n\n> Sous Linux, « tout est fichier » : un disque, un terminal ou les informations d'un processus se lisent comme des fichiers. C'est ce qui rend les outils en ligne de commande si polyvalents.\n\nLe séparateur des dossiers est la barre oblique `/` (et non `\\` comme sous Windows).\n\n## Où suis-je ? `pwd`\n\n```bash\npwd\n```\n\n```text\n/home/sophie\n```\n\nÀ l'ouverture d'un terminal, vous êtes dans votre dossier personnel, que le shell abrège en `~` (tilde).\n\n## Se déplacer : `cd`\n\n`cd` (*change directory*) change le dossier courant :\n\n```bash\ncd ~/atelier/projets\npwd\n```\n\n```text\n/home/sophie/atelier/projets\n```\n\nQuelques raccourcis indispensables :\n\n| Écriture | Signification |\n|---|---|\n| `.` | le dossier courant |\n| `..` | le dossier parent (un niveau au-dessus) |\n| `~` | votre dossier personnel |\n| `cd` seul | retour au dossier personnel |\n| `cd -` | retour au dossier précédent (il l'affiche) |\n\n```bash\ncd ~/atelier/projets/site\ncd ..\npwd\ncd ../documents\npwd\ncd -\n```\n\n```text\n/home/sophie/atelier/projets\n/home/sophie/atelier/documents\n/home/sophie/atelier/projets\n```\n\n## Chemins absolus et relatifs\n\n- Un chemin **absolu** commence par `/` : il part de la racine et fonctionne où que vous soyez (`/home/sophie/atelier/photos`).\n- Un chemin **relatif** part du dossier courant (`photos`, `../documents`, `./site`).\n\nDepuis `~/atelier`, les trois dernières commandes suivantes mènent au même endroit (remplacez `sophie` par votre propre nom d'utilisateur dans le chemin absolu) :\n\n```bash\ncd ~/atelier\ncd photos\ncd /home/sophie/atelier/photos\ncd ~/atelier/photos\n```\n\nSi le dossier n'existe pas, `cd` le signale :\n\n```bash\ncd ~/atelier\ncd videos\n```\n\n```text\nbash: cd: videos: No such file or directory\n```\n\n## Lister le contenu : `ls`\n\n`ls` (*list*) affiche le contenu d'un dossier, le dossier courant par défaut :\n\n```bash\ncd ~/atelier\nls\n```\n\n```text\ndocuments  photos  projets\n```\n\nOn peut lui donner un ou plusieurs chemins :\n\n```bash\ncd ~/atelier\nls documents projets\n```\n\n```text\ndocuments:\ncv.txt  factures\n\nprojets:\nscripts  site\n```\n\n### Les options les plus utiles\n\n| Option | Effet |\n|---|---|\n| `-l` | format long : droits, propriétaire, taille, date |\n| `-a` | affiche aussi les fichiers **cachés** (ceux dont le nom commence par un point) |\n| `-h` | tailles lisibles (`4.0K`, `12M`) avec `-l` |\n| `-R` | parcourt les sous-dossiers récursivement |\n| `-d` | affiche le dossier lui-même et non son contenu |\n| `-F` | ajoute `/` après les dossiers |\n\n```bash\ncd ~/atelier\nls -a\n```\n\n```text\n.  ..  .config-secrete  documents  photos  projets\n```\n\nLe fichier `.config-secrete` n'apparaissait pas avec `ls` seul : les fichiers commençant par un point sont **cachés**. Ce n'est pas une protection, seulement une convention pour ranger les fichiers de configuration (`.bashrc`, `.ssh`…). `.` et `..` désignent le dossier lui-même et son parent.\n\n```bash\ncd ~/atelier\nls -l\n```\n\n```text\ntotal 12\ndrwxrwxr-x 3 sophie sophie 4096 Dec  2 11:20 documents\ndrwxrwxr-x 2 sophie sophie 4096 Dec  2 11:20 photos\ndrwxrwxr-x 4 sophie sophie 4096 Dec  2 11:20 projets\n```\n\nLe premier caractère indique le type : `d` pour un dossier (*directory*), `-` pour un fichier ordinaire, `l` pour un lien. Les colonnes suivantes (droits, propriétaire, groupe) sont détaillées au module 3. La date est celle de la dernière modification : la vôtre sera différente.\n\nLes options se combinent. Pour voir l'ensemble de l'arborescence :\n\n```bash\ncd ~/atelier\nls -RF\n```\n\n```text\n.:\ndocuments/  photos/  projets/\n\n./documents:\ncv.txt  factures/\n\n./documents/factures:\nf-001.pdf\n\n./photos:\nplage.jpg\n\n./projets:\nscripts/  site/\n\n./projets/scripts:\n\n./projets/site:\nindex.html\n```\n\nEnfin, `ls -d` permet de vérifier l'existence de dossiers système sans afficher leur contenu :\n\n```bash\nls -d /etc /home /tmp /usr/bin /var/log\n```\n\n```text\n/etc  /home  /tmp  /usr/bin  /var/log\n```\n\n## À retenir\n\n- Tout part de la racine `/` ; votre dossier personnel est `/home/<nom>`, abrégé `~`.\n- `pwd` affiche le dossier courant, `cd` en change, `ls` liste le contenu.\n- `.` = ici, `..` = parent, `~` = dossier personnel, `cd -` = dossier précédent.\n- Un chemin absolu commence par `/`, un chemin relatif part du dossier courant.\n- `ls -l` (détails), `-a` (fichiers cachés), `-h` (tailles lisibles), `-R` (récursif).\n\n## Exercices\n\n### Exercice 1 — Aller-retour\n\nDepuis votre dossier personnel, allez dans `~/atelier/documents/factures` avec un chemin relatif, affichez le dossier courant, puis remontez dans `~/atelier` en une seule commande.\n\n```solution-bash\ncd\ncd atelier/documents/factures\npwd\n# /home/sophie/atelier/documents/factures\ncd ../..\npwd\n# /home/sophie/atelier\n```\n\n### Exercice 2 — Fichiers cachés\n\nAffichez, au format long, **tous** les fichiers de `~/atelier`, y compris les fichiers cachés. Quelle est la taille de `.config-secrete` ?\n\n```solution-bash\nls -la ~/atelier\n# .config-secrete a une taille de 0 octet : il a été créé vide par touch.\n```\n\n### Exercice 3 — Absolu ou relatif ?\n\nClassez ces chemins : `/var/log`, `../photos`, `~/atelier`, `site/index.html`, `/home/sophie`.\n\n```solution-text\n- Absolus : /var/log et /home/sophie (ils commencent par /).\n- Relatifs : ../photos et site/index.html (ils dépendent du dossier courant).\n- ~/atelier est un cas particulier : le shell remplace ~ par le chemin absolu de votre dossier personnel\n  (/home/sophie/atelier), il fonctionne donc où que vous soyez.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "ef253918-15a5-5104-bec9-ee5be5658c5b",
+     "slug": "gerer-fichiers-dossiers",
+     "title": "Créer, copier, déplacer et supprimer",
+     "summary": "mkdir, touch, cp, mv, rm, rmdir, jokers et accolades.",
+     "content_md": "## Préparer le dossier d'exercice\n\nPartez d'un dossier `atelier` vide (la commande `rm -rf`, expliquée plus bas, supprime l'ancien s'il existe) :\n\n```bash\nrm -rf ~/atelier\nmkdir ~/atelier\ncd ~/atelier\n```\n\n## Créer des dossiers : `mkdir`\n\n`mkdir` (*make directory*) crée un ou plusieurs dossiers :\n\n```bash\ncd ~/atelier\nmkdir notes archives\nls\n```\n\n```text\narchives  notes\n```\n\nPour créer une arborescence complète d'un coup, ajoutez `-p` (*parents*) : les dossiers intermédiaires manquants sont créés, et aucune erreur n'est signalée si le dossier existe déjà.\n\n```bash\ncd ~/atelier\nmkdir clients/2026/janvier\nmkdir -p clients/2026/janvier\nls -R clients\n```\n\n```text\nmkdir: cannot create directory ‘clients/2026/janvier’: No such file or directory\nclients:\n2026\n\nclients/2026:\njanvier\n\nclients/2026/janvier:\n```\n\nSans `-p`, la première commande échoue car `clients` et `clients/2026` n'existent pas encore.\n\n## Créer des fichiers vides : `touch`\n\n`touch` crée un fichier vide s'il n'existe pas (et met simplement à jour sa date de modification s'il existe déjà) :\n\n```bash\ncd ~/atelier\ntouch notes/reunion.txt notes/idees.txt\nls notes\n```\n\n```text\nidees.txt  reunion.txt\n```\n\n> Évitez les espaces et les accents dans les noms de fichiers : ils compliquent l'écriture des commandes. Préférez `compte-rendu.txt` ou `compte_rendu.txt`. Si un nom contient un espace, entourez-le de guillemets : `touch \"mon fichier.txt\"`.\n\n## Copier : `cp`\n\n`cp source destination` copie un fichier. Si la destination est un dossier existant, la copie y est placée sous le même nom.\n\n```bash\ncd ~/atelier\ncp notes/idees.txt notes/idees-copie.txt\ncp notes/reunion.txt archives/\nls notes archives\n```\n\n```text\narchives:\nreunion.txt\n\nnotes:\nidees-copie.txt  idees.txt  reunion.txt\n```\n\nPour copier un **dossier** et tout son contenu, il faut l'option `-r` (*recursive*) :\n\n```bash\ncd ~/atelier\ncp notes archives\ncp -r notes archives/notes-sauvegarde\nls archives\n```\n\n```text\ncp: -r not specified; omitting directory 'notes'\nnotes-sauvegarde  reunion.txt\n```\n\n> Attention : `cp` écrase sans prévenir un fichier de destination qui existe déjà. L'option `-i` (*interactive*) demande confirmation avant d'écraser.\n\n## Déplacer et renommer : `mv`\n\n`mv` (*move*) sert à la fois à **déplacer** et à **renommer**. Contrairement à `cp`, il fonctionne directement sur les dossiers.\n\n```bash\ncd ~/atelier\nmv notes/idees-copie.txt notes/brouillon.txt\nmv notes/brouillon.txt archives/\nmv clients clients-2026\nls notes archives\nls -d clients*\n```\n\n```text\narchives:\nbrouillon.txt  notes-sauvegarde  reunion.txt\n\nnotes:\nidees.txt  reunion.txt\nclients-2026\n```\n\n## Supprimer : `rm` et `rmdir`\n\n- `rm fichier` supprime un fichier ;\n- `rmdir dossier` supprime un dossier **vide** ;\n- `rm -r dossier` supprime un dossier et tout son contenu ;\n- `rm -i` demande confirmation pour chaque fichier ;\n- `rm -f` (*force*) ne pose aucune question et ignore les fichiers absents.\n\n```bash\ncd ~/atelier\nrm archives/brouillon.txt\nrmdir archives\nrm archives/reunion.txt\nrm -r archives/notes-sauvegarde\nrmdir archives\nls\n```\n\n```text\nrmdir: failed to remove 'archives': Directory not empty\nclients-2026  notes\n```\n\nLe premier `rmdir` échoue car `archives` contient encore `reunion.txt` et le dossier `notes-sauvegarde`. Une fois ceux-ci supprimés, le second `rmdir` réussit. Ce garde-fou fait de `rmdir` un choix prudent : il ne supprime jamais rien d'autre qu'un dossier déjà vide.\n\n> **Il n'y a pas de corbeille** dans le terminal : un fichier supprimé avec `rm` est perdu. La commande `rm -rf` (récursif et sans confirmation) est particulièrement dangereuse : relisez toujours le chemin avant de valider, et ne l'utilisez jamais avec `sudo` sans être certain de ce que vous faites.\n\n## Les jokers\n\nLe shell remplace certains caractères spéciaux par les noms de fichiers qui correspondent, **avant** d'exécuter la commande :\n\n| Joker | Correspond à | Exemple |\n|---|---|---|\n| `*` | n'importe quelle suite de caractères (même vide) | `*.txt` |\n| `?` | exactement un caractère | `photo-?.jpg` |\n| `[abc]` | un caractère parmi ceux listés | `f-00[12].pdf` |\n\n```bash\ncd ~/atelier\nmkdir photos\ntouch photos/photo-1.jpg photos/photo-2.jpg photos/photo-10.jpg photos/logo.png\nls photos/*.jpg\nls photos/photo-?.jpg\n```\n\n```text\nphotos/photo-1.jpg  photos/photo-10.jpg  photos/photo-2.jpg\nphotos/photo-1.jpg  photos/photo-2.jpg\n```\n\n`photo-10.jpg` n'est pas retenu par `photo-?.jpg`, car `10` compte deux caractères.\n\n## Les accolades\n\nLes accolades `{…}` génèrent plusieurs mots à partir d'un modèle, ce qui évite de répéter un chemin :\n\n```bash\ncd ~/atelier\necho rapport-{janvier,fevrier,mars}.txt\nmkdir -p projet/{src,docs,tests}\nls projet\n```\n\n```text\nrapport-janvier.txt rapport-fevrier.txt rapport-mars.txt\ndocs  src  tests\n```\n\n> Avant une suppression avec un joker, remplacez `rm` par `ls` (ou `echo`) : vous verrez exactement quels fichiers seraient touchés. Par exemple `ls photos/*.jpg` avant `rm photos/*.jpg`.\n\n## À retenir\n\n- `mkdir -p` crée une arborescence complète ; `touch` crée un fichier vide.\n- `cp` copie (`-r` pour un dossier), `mv` déplace **et** renomme.\n- `rm` supprime définitivement ; `rm -r` pour un dossier, `rmdir` pour un dossier vide.\n- `*`, `?` et `[…]` sont des jokers développés par le shell ; `{a,b}` génère plusieurs mots.\n- Vérifiez avec `ls` avant toute suppression utilisant un joker.\n\n## Exercices\n\n### Exercice 1 — Organiser un projet\n\nDans `~/atelier`, créez en une seule commande l'arborescence `blog/articles/brouillons` et `blog/images`, puis créez trois fichiers vides `article-1.md`, `article-2.md` et `article-3.md` dans `blog/articles/brouillons`.\n\n```solution-bash\ncd ~/atelier\nmkdir -p blog/articles/brouillons blog/images\n# ou : mkdir -p blog/{articles/brouillons,images}\ntouch blog/articles/brouillons/article-{1,2,3}.md\nls blog/articles/brouillons\n# article-1.md  article-2.md  article-3.md\n```\n\n### Exercice 2 — Publier un article\n\nDéplacez `article-1.md` du dossier `brouillons` vers `blog/articles` en le renommant `bienvenue.md`, puis faites-en une copie de sauvegarde `bienvenue.md.bak` dans le même dossier.\n\n```solution-bash\ncd ~/atelier/blog/articles\nmv brouillons/article-1.md bienvenue.md\ncp bienvenue.md bienvenue.md.bak\nls\n# bienvenue.md  bienvenue.md.bak  brouillons\n```\n\n### Exercice 3 — Nettoyer sans risque\n\nSupprimez tous les fichiers `.jpg` du dossier `~/atelier/photos` en gardant `logo.png`. Vérifiez d'abord la liste des fichiers concernés.\n\n```solution-bash\ncd ~/atelier/photos\nls *.jpg\n# photo-1.jpg  photo-10.jpg  photo-2.jpg : ce sont bien les fichiers à supprimer\nrm *.jpg\nls\n# logo.png\n```",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "a6ca8b31-8585-51e4-9c99-a5f60e77e284",
+    "title": "Quiz — Premiers pas dans le terminal",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "20e032c2-9923-5fbd-b5eb-4d44c2002f9a",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Qu'est-ce que Linux, au sens strict ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ff279d41-8f2d-5a79-b040-32735f2290e1",
+        "position": 1,
+        "label": "Une distribution complète avec interface graphique"
+       },
+       {
+        "id": "1b19683b-1536-5cfd-a2b9-600d182e7803",
+        "position": 2,
+        "label": "Un noyau de système d'exploitation"
+       },
+       {
+        "id": "7e7a6de5-8f28-5dda-a0f2-2d4567c55995",
+        "position": 3,
+        "label": "Un langage de script"
+       },
+       {
+        "id": "6b4d5ea7-9383-50ea-8542-5326d308b4b1",
+        "position": 4,
+        "label": "Un logiciel de virtualisation"
+       }
+      ],
+      "correct": [
+       "1b19683b-1536-5cfd-a2b9-600d182e7803"
+      ],
+      "explanation": "Linux désigne le noyau, qui gère le matériel. Une distribution (Ubuntu, Debian, Fedora…) ajoute autour de lui les outils, le gestionnaire de paquets et souvent une interface graphique."
+     },
+     {
+      "id": "501b611c-8152-5e35-9834-9e890e53ed0e",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que signifie le symbole # à la fin de l'invite root@serveur:~# ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "32b4fa96-2296-5638-b44e-5279e489d377",
+        "position": 1,
+        "label": "Une erreur dans la commande précédente"
+       },
+       {
+        "id": "72a236fc-a69a-51da-9de1-5814112e1871",
+        "position": 2,
+        "label": "Un commentaire"
+       },
+       {
+        "id": "73ce8502-fece-5994-9823-19cb2aec27df",
+        "position": 3,
+        "label": "Le shell est celui de l'administrateur root"
+       },
+       {
+        "id": "b66b5f8c-89fd-52e9-8169-31e3534a11cf",
+        "position": 4,
+        "label": "Le dossier courant est la racine"
+       }
+      ],
+      "correct": [
+       "73ce8502-fece-5994-9823-19cb2aec27df"
+      ],
+      "explanation": "Par convention, l'invite se termine par $ pour un utilisateur ordinaire et par # pour root, l'administrateur. C'est un signal pour redoubler de prudence."
+     },
+     {
+      "id": "90e7f770-51dd-56b5-bfc2-27e2b3dfe3ee",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quels moyens permettent d'obtenir de l'aide sur une commande ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8eff4b46-fce4-53cf-9138-25cd672d4e5a",
+        "position": 1,
+        "label": "commande --help"
+       },
+       {
+        "id": "2fdd6fa9-d38d-5b26-9bef-146ff2f4dc7a",
+        "position": 2,
+        "label": "man commande"
+       },
+       {
+        "id": "6d59cc8c-6f4d-598a-afd3-fb7d59daafa0",
+        "position": 3,
+        "label": "help --commande"
+       },
+       {
+        "id": "537bcb08-b6a0-5b01-bfb8-6eed8ef978de",
+        "position": 4,
+        "label": "type commande"
+       }
+      ],
+      "correct": [
+       "8eff4b46-fce4-53cf-9138-25cd672d4e5a",
+       "2fdd6fa9-d38d-5b26-9bef-146ff2f4dc7a",
+       "537bcb08-b6a0-5b01-bfb8-6eed8ef978de"
+      ],
+      "explanation": "--help affiche un résumé des options, man ouvre le manuel complet et type indique la nature de la commande (intégrée au shell ou programme). help --commande n'est pas une syntaxe valide."
+     },
+     {
+      "id": "38d28851-41aa-5e58-b5b8-9b6798c0cbb3",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Vous êtes dans /home/sophie/atelier/projets. Où vous mène cd ../documents ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "84042b5b-2ade-5c67-ac28-76853200d4df",
+        "position": 1,
+        "label": "/home/sophie/documents"
+       },
+       {
+        "id": "43fc527e-d763-52c7-8f33-23315294c721",
+        "position": 2,
+        "label": "/documents"
+       },
+       {
+        "id": "25a3514f-0487-55d1-9761-6b45efbac60e",
+        "position": 3,
+        "label": "/home/sophie/atelier/projets/documents"
+       },
+       {
+        "id": "16144bd0-d07b-5afb-858e-987ec23be4a4",
+        "position": 4,
+        "label": "/home/sophie/atelier/documents"
+       }
+      ],
+      "correct": [
+       "16144bd0-d07b-5afb-858e-987ec23be4a4"
+      ],
+      "explanation": ".. désigne le dossier parent, /home/sophie/atelier ; on y entre ensuite dans documents."
+     },
+     {
+      "id": "d97ca2a8-1e29-56e9-80f3-eab1d0868c48",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Lequel de ces chemins est absolu ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ceb91f7a-4606-5a0e-99f8-269f06331889",
+        "position": 1,
+        "label": "../photos"
+       },
+       {
+        "id": "9eecb70b-e856-5fc3-8d84-d959ec7c7417",
+        "position": 2,
+        "label": "photos/plage.jpg"
+       },
+       {
+        "id": "8fbc4341-96e9-5abf-a7ab-5602ca5d10cb",
+        "position": 3,
+        "label": "/var/log"
+       },
+       {
+        "id": "0e0c5730-5740-58e0-995a-437e8ffee54e",
+        "position": 4,
+        "label": "./script.sh"
+       }
+      ],
+      "correct": [
+       "8fbc4341-96e9-5abf-a7ab-5602ca5d10cb"
+      ],
+      "explanation": "Un chemin absolu commence par la racine /. Les autres partent du dossier courant et dépendent donc de l'endroit où vous vous trouvez."
+     },
+     {
+      "id": "1348da70-10a0-5e73-bd5d-c7c409c6fcb3",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quelle option de ls affiche les fichiers cachés ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "53dd58e5-8413-584b-9748-29cc397a2960",
+        "position": 1,
+        "label": "-l"
+       },
+       {
+        "id": "c088d904-8d30-5aff-b311-91e6549786b0",
+        "position": 2,
+        "label": "-h"
+       },
+       {
+        "id": "85216eed-ec4d-586e-a1fb-0d9298980517",
+        "position": 3,
+        "label": "-R"
+       },
+       {
+        "id": "21e62d5d-5dbe-5c8a-b2c7-38d34457d133",
+        "position": 4,
+        "label": "-a"
+       }
+      ],
+      "correct": [
+       "21e62d5d-5dbe-5c8a-b2c7-38d34457d133"
+      ],
+      "explanation": "-a (all) affiche aussi les fichiers dont le nom commence par un point. -l donne le format long, -h des tailles lisibles, -R parcourt les sous-dossiers."
+     },
+     {
+      "id": "11440e40-29af-5152-bd5e-258e1f63d8f7",
+      "position": 7,
+      "kind": "true_false",
+      "prompt": "La commande rm place les fichiers supprimés dans une corbeille d'où l'on peut les restaurer.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a8ab65e1-d502-5d82-af6d-72ad06906162",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "dccf15ec-316d-59bb-98c3-e70c5724095d",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "dccf15ec-316d-59bb-98c3-e70c5724095d"
+      ],
+      "explanation": "Dans le terminal, rm supprime définitivement : il n'y a pas de corbeille. D'où l'importance de vérifier avec ls avant de supprimer, surtout avec des jokers."
+     },
+     {
+      "id": "aebf04e6-dad0-5d40-a446-71791f685bf1",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que fait mv rapport.txt bilan.txt dans un dossier où bilan.txt n'existe pas ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "628fbf3f-a64a-5571-ab27-9490b8c892fc",
+        "position": 1,
+        "label": "Renomme rapport.txt en bilan.txt"
+       },
+       {
+        "id": "b224b944-1236-51cc-a1f4-ee09cb082759",
+        "position": 2,
+        "label": "Copie rapport.txt sous le nom bilan.txt"
+       },
+       {
+        "id": "6f110227-1650-5d4a-9e5a-41c7e5751152",
+        "position": 3,
+        "label": "Provoque une erreur car bilan.txt n'existe pas"
+       },
+       {
+        "id": "0abf3a89-e322-5461-b6ff-22b1166a829b",
+        "position": 4,
+        "label": "Crée un dossier bilan.txt"
+       }
+      ],
+      "correct": [
+       "628fbf3f-a64a-5571-ab27-9490b8c892fc"
+      ],
+      "explanation": "mv déplace et renomme. Ici, source et destination sont dans le même dossier : le fichier est simplement renommé, sans copie."
+     },
+     {
+      "id": "2afdf9ad-56d6-531a-b845-7ec94eb8b697",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Dans un dossier contenant photo-1.jpg, photo-2.jpg et photo-10.jpg, que liste ls photo-?.jpg ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8ead79e5-f9be-5ca5-9534-3db82b1ecf44",
+        "position": 1,
+        "label": "Les trois fichiers"
+       },
+       {
+        "id": "24c66e11-9fc6-5320-9d3b-719470172e8d",
+        "position": 2,
+        "label": "photo-1.jpg et photo-2.jpg"
+       },
+       {
+        "id": "5021261f-3608-5a64-85f1-3223f5d382b5",
+        "position": 3,
+        "label": "photo-10.jpg seulement"
+       },
+       {
+        "id": "636f92b0-b3a7-567f-b2b9-725edcb4acb0",
+        "position": 4,
+        "label": "Aucun fichier"
+       }
+      ],
+      "correct": [
+       "24c66e11-9fc6-5320-9d3b-719470172e8d"
+      ],
+      "explanation": "? remplace exactement un caractère. Dans photo-10.jpg, la partie variable compte deux caractères (10), il n'est donc pas retenu."
+     },
+     {
+      "id": "ce516eec-5cbd-50f5-a225-cd892d7428bd",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Quelles commandes peuvent créer un dossier avec ses sous-dossiers manquants en une fois ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "92182dde-1548-5d0e-82be-16aa350f9f5d",
+        "position": 1,
+        "label": "mkdir -p a/b/c"
+       },
+       {
+        "id": "df46bcfa-a6ad-5536-8903-6bc80d037440",
+        "position": 2,
+        "label": "mkdir a/b/c"
+       },
+       {
+        "id": "2828b9a5-cacd-586e-be37-54725b20a2b4",
+        "position": 3,
+        "label": "mkdir -p projet/{src,docs}"
+       },
+       {
+        "id": "96c1a8a2-aa23-5d83-93c7-b0562157e16f",
+        "position": 4,
+        "label": "touch -p a/b/c"
+       }
+      ],
+      "correct": [
+       "92182dde-1548-5d0e-82be-16aa350f9f5d",
+       "2828b9a5-cacd-586e-be37-54725b20a2b4"
+      ],
+      "explanation": "L'option -p crée les dossiers intermédiaires manquants ; les accolades génèrent plusieurs chemins. Sans -p, mkdir échoue si a et a/b n'existent pas ; touch crée des fichiers, pas des dossiers."
+     }
+    ]
+   }
+  },
+  {
+   "id": "82dc9ff4-63b9-5a31-af0e-3abb2a05d21b",
+   "position": 2,
+   "title": "Lire, chercher et enchaîner",
+   "description": "Lire des fichiers et des journaux, chercher avec grep et find, combiner les commandes.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "dc13c6d5-f41d-55bc-86d5-978d9a2f5230",
+     "slug": "lire-ecrire-fichiers",
+     "title": "Lire et écrire dans des fichiers",
+     "summary": "cat, head, tail, less, wc, file, redirections simples et éditeur nano.",
+     "content_md": "## Préparer le dossier d'exercice\n\nCe module travaille sur un petit **journal d'accès** (*access log*) de site web et sur un fichier de contacts. Copiez ce bloc dans votre terminal : il recrée `~/atelier` et y écrit les deux fichiers. La syntaxe `cat > fichier <<'FIN' … FIN` écrit toutes les lignes situées entre les deux `FIN` dans le fichier ; elle est expliquée à la leçon sur les redirections.\n\n```bash\nrm -rf ~/atelier && mkdir -p ~/atelier/journal && cd ~/atelier\ncat > journal/acces.log <<'FIN'\n2026-11-02 08:01:12 192.0.2.10 GET /index.html 200\n2026-11-02 08:01:15 198.51.100.7 GET /contact.html 200\n2026-11-02 08:02:01 203.0.113.42 POST /login 401\n2026-11-02 08:02:03 203.0.113.42 POST /login 401\n2026-11-02 08:02:05 203.0.113.42 POST /login 401\n2026-11-02 08:03:44 192.0.2.10 GET /images/logo.png 200\n2026-11-02 08:05:09 198.51.100.7 GET /admin 403\n2026-11-02 08:06:30 192.0.2.25 GET /index.html 200\n2026-11-02 08:07:12 203.0.113.42 POST /login 200\n2026-11-02 08:09:55 192.0.2.25 GET /page-inconnue 404\n2026-11-02 08:10:02 198.51.100.7 GET /index.html 200\n2026-11-02 08:12:40 192.0.2.10 POST /login 401\nFIN\ncat > contacts.csv <<'FIN'\nnom;ville;service\nBenali;Paris;Support\nMartin;Lyon;Ventes\nRossi;Paris;Technique\nHaddad;Marseille;Support\nDubois;Lille;Ventes\nFIN\n```\n\nChaque ligne du journal décrit une requête reçue par le serveur : date, heure, adresse IP du visiteur, méthode HTTP, page demandée et **code de réponse** (`200` = succès, `401` = authentification refusée, `403` = accès interdit, `404` = page introuvable). Les adresses `192.0.2.x`, `198.51.100.x` et `203.0.113.x` sont réservées à la documentation : elles n'appartiennent à personne.\n\n## Afficher un fichier : `cat`\n\n`cat` (de *concatenate*) affiche tout le contenu d'un ou plusieurs fichiers :\n\n```bash\ncd ~/atelier\ncat contacts.csv\n```\n\n```text\nnom;ville;service\nBenali;Paris;Support\nMartin;Lyon;Ventes\nRossi;Paris;Technique\nHaddad;Marseille;Support\nDubois;Lille;Ventes\n```\n\nL'option `-n` numérote les lignes, pratique pour se repérer :\n\n```bash\ncd ~/atelier\ncat -n contacts.csv\n```\n\n```text\n     1  nom;ville;service\n     2  Benali;Paris;Support\n     3  Martin;Lyon;Ventes\n     4  Rossi;Paris;Technique\n     5  Haddad;Marseille;Support\n     6  Dubois;Lille;Ventes\n```\n\n`cat` convient aux petits fichiers. Sur un journal de plusieurs milliers de lignes, le texte défilerait trop vite : on utilise alors `head`, `tail` ou `less`.\n\n## Le début et la fin : `head` et `tail`\n\n`head` affiche les 10 premières lignes, `tail` les 10 dernières ; `-n` choisit le nombre de lignes :\n\n```bash\ncd ~/atelier\nhead -n 3 journal/acces.log\n```\n\n```text\n2026-11-02 08:01:12 192.0.2.10 GET /index.html 200\n2026-11-02 08:01:15 198.51.100.7 GET /contact.html 200\n2026-11-02 08:02:01 203.0.113.42 POST /login 401\n```\n\n```bash\ncd ~/atelier\ntail -n 2 journal/acces.log\n```\n\n```text\n2026-11-02 08:10:02 198.51.100.7 GET /index.html 200\n2026-11-02 08:12:40 192.0.2.10 POST /login 401\n```\n\nLes événements récents se trouvant à la fin d'un journal, `tail` est l'une des commandes les plus utilisées en administration. Avec l'option `-f` (*follow*), il reste ouvert et affiche les nouvelles lignes au fur et à mesure qu'elles sont écrites :\n\n```bash\ntail -f /var/log/syslog\n```\n\nOn l'arrête avec `Ctrl` + `C`. Selon la distribution et la configuration, le journal système peut s'appeler `/var/log/syslog` ou être consultable uniquement avec `journalctl` (module 4). La lecture de certains journaux nécessite des droits d'administration.\n\n## Parcourir un long fichier : `less`\n\n`less fichier` affiche un fichier page par page, sans le charger entièrement :\n\n| Touche | Action |\n|---|---|\n| `Espace` / `b` | page suivante / précédente |\n| flèches | ligne par ligne |\n| `/mot` | rechercher « mot » vers le bas ; `n` pour l'occurrence suivante |\n| `g` / `G` | début / fin du fichier |\n| `q` | quitter |\n\nC'est aussi le programme utilisé par `man` pour afficher les manuels : les mêmes touches y fonctionnent.\n\n## Compter : `wc`\n\n`wc` (*word count*) compte les lignes, les mots et les octets :\n\n```bash\ncd ~/atelier\nwc journal/acces.log\nwc -l journal/acces.log contacts.csv\n```\n\n```text\n 12  72 611 journal/acces.log\n 12 journal/acces.log\n  6 contacts.csv\n 18 total\n```\n\nLe journal compte 12 lignes, 72 mots et 611 octets. Avec plusieurs fichiers, `wc` ajoute un total. `wc -l` (nombre de lignes) est de loin la forme la plus utilisée : combien de requêtes, combien d'erreurs, combien d'utilisateurs…\n\n## Quel type de fichier ? `file`\n\nSous Linux, l'extension (`.txt`, `.jpg`) n'est qu'une convention. La commande `file` examine le **contenu** pour en déduire le type :\n\n```bash\ncd ~/atelier\ntouch vide.txt\nfile contacts.csv journal vide.txt /usr/bin/ls\n```\n\n```text\ncontacts.csv: ASCII text\njournal:      directory\nvide.txt:     empty\n/usr/bin/ls:  ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=44900829b39271d878615772bb2a6ffa422f0891, for GNU/Linux 3.2.0, stripped\n```\n\nPour `/usr/bin/ls`, `file` reconnaît un programme compilé (format ELF) ; le détail (architecture, identifiant `BuildID`) varie d'une machine à l'autre.\n\n> En sécurité, ne vous fiez jamais à l'extension : un fichier `facture.pdf` peut très bien être un programme. `file` est un premier réflexe d'analyse.\n\n## Écrire dans un fichier depuis le terminal\n\nL'opérateur `>` envoie la sortie d'une commande dans un fichier **en écrasant** son contenu ; `>>` **ajoute** à la fin :\n\n```bash\ncd ~/atelier\necho \"Première note\" > notes.txt\necho \"Deuxième note\" >> notes.txt\ncat notes.txt\necho \"Tout est remplacé\" > notes.txt\ncat notes.txt\n```\n\n```text\nPremière note\nDeuxième note\nTout est remplacé\n```\n\n> `>` écrase sans demander de confirmation : une faute de frappe (`>` au lieu de `>>`) peut vider un fichier important.\n\n## Modifier un fichier : `nano`\n\nPour éditer un fichier, l'éditeur le plus simple est **nano**, installé par défaut sur Ubuntu :\n\n```bash\nnano ~/atelier/notes.txt\n```\n\nTapez votre texte, puis :\n\n| Raccourci | Action |\n|---|---|\n| `Ctrl` + `O` puis `Entrée` | enregistrer (*Write Out*) |\n| `Ctrl` + `X` | quitter |\n| `Ctrl` + `W` | rechercher |\n| `Ctrl` + `K` / `Ctrl` + `U` | couper / coller une ligne |\n\nLes raccourcis sont rappelés en bas de l'écran (`^` signifie `Ctrl`). Les administrateurs utilisent aussi beaucoup **vim**, plus puissant mais déroutant au début : si vous y entrez par erreur, tapez `Échap` puis `:q!` et `Entrée` pour quitter sans enregistrer.\n\n## À retenir\n\n- `cat` affiche un fichier entier (`-n` numérote) ; réservez-le aux petits fichiers.\n- `head` et `tail` montrent le début et la fin ; `tail -f` suit un journal en direct.\n- `less` parcourt un long fichier (`/` pour chercher, `q` pour quitter).\n- `wc -l` compte les lignes ; `file` identifie le type réel d'un fichier.\n- `>` écrase, `>>` ajoute ; `nano` permet d'éditer simplement un fichier.\n\n## Exercices\n\n### Exercice 1 — Les dernières requêtes\n\nAffichez les 4 dernières lignes du journal, numérotées de 1 à 4.\n\n```solution-bash\ncd ~/atelier\ntail -n 4 journal/acces.log | cat -n\n# Le | (pipe) envoie la sortie de tail à cat -n : il est présenté à la leçon 3 de ce module.\n```\n\n### Exercice 2 — Combien de contacts ?\n\nLe fichier `contacts.csv` commence par une ligne d'en-tête. Combien de contacts contient-il ? Utilisez une commande pour compter les lignes.\n\n```solution-bash\ncd ~/atelier\nwc -l contacts.csv\n# 6 contacts.csv : 6 lignes dont l'en-tête, soit 5 contacts.\n```\n\n### Exercice 3 — Un journal de bord\n\nCréez un fichier `bord.txt` contenant trois lignes (« Lundi : installation », « Mardi : configuration », « Mercredi : tests »), en n'utilisant que `echo` et des redirections, puis affichez-le.\n\n```solution-bash\ncd ~/atelier\necho \"Lundi : installation\" > bord.txt\necho \"Mardi : configuration\" >> bord.txt\necho \"Mercredi : tests\" >> bord.txt\ncat bord.txt\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "99db7cca-f5cf-57ff-813b-42f607df2a67",
+     "slug": "rechercher-grep-find",
+     "title": "Rechercher avec grep et find",
+     "summary": "Filtrer des lignes, expressions régulières, retrouver des fichiers et agir dessus.",
+     "content_md": "## Préparer le dossier d'exercice\n\nCette leçon reprend le journal et les contacts de la leçon précédente, et ajoute quelques fichiers pour les recherches :\n\n```bash\nrm -rf ~/atelier && mkdir -p ~/atelier/journal ~/atelier/docs/anciens && cd ~/atelier\ncat > journal/acces.log <<'FIN'\n2026-11-02 08:01:12 192.0.2.10 GET /index.html 200\n2026-11-02 08:01:15 198.51.100.7 GET /contact.html 200\n2026-11-02 08:02:01 203.0.113.42 POST /login 401\n2026-11-02 08:02:03 203.0.113.42 POST /login 401\n2026-11-02 08:02:05 203.0.113.42 POST /login 401\n2026-11-02 08:03:44 192.0.2.10 GET /images/logo.png 200\n2026-11-02 08:05:09 198.51.100.7 GET /admin 403\n2026-11-02 08:06:30 192.0.2.25 GET /index.html 200\n2026-11-02 08:07:12 203.0.113.42 POST /login 200\n2026-11-02 08:09:55 192.0.2.25 GET /page-inconnue 404\n2026-11-02 08:10:02 198.51.100.7 GET /index.html 200\n2026-11-02 08:12:40 192.0.2.10 POST /login 401\nFIN\ncat > contacts.csv <<'FIN'\nnom;ville;service\nBenali;Paris;Support\nMartin;Lyon;Ventes\nRossi;Paris;Technique\nHaddad;Marseille;Support\nDubois;Lille;Ventes\nFIN\necho \"Réunion support : mardi\" > docs/reunion.txt\necho \"Ancien rapport du service Support\" > docs/anciens/rapport-2025.txt\ntouch docs/vide.txt journal/erreurs.log\n```\n\n## Chercher dans le contenu : `grep`\n\n`grep motif fichier` affiche les lignes qui **contiennent** le motif. C'est l'outil de base pour fouiller un journal :\n\n```bash\ncd ~/atelier\ngrep 401 journal/acces.log\n```\n\n```text\n2026-11-02 08:02:01 203.0.113.42 POST /login 401\n2026-11-02 08:02:03 203.0.113.42 POST /login 401\n2026-11-02 08:02:05 203.0.113.42 POST /login 401\n2026-11-02 08:12:40 192.0.2.10 POST /login 401\n```\n\n### Les options essentielles\n\n| Option | Effet |\n|---|---|\n| `-i` | ignore la casse (majuscules / minuscules) |\n| `-v` | inverse : affiche les lignes qui **ne** contiennent **pas** le motif |\n| `-c` | compte les lignes trouvées au lieu de les afficher |\n| `-n` | affiche le numéro de chaque ligne trouvée |\n| `-w` | le motif doit être un mot entier |\n| `-r` | cherche dans tous les fichiers d'un dossier, récursivement |\n| `-l` | affiche seulement le nom des fichiers qui contiennent le motif |\n\n```bash\ncd ~/atelier\ngrep -c 401 journal/acces.log\ngrep -n admin journal/acces.log\ngrep -i paris contacts.csv\n```\n\n```text\n4\n7:2026-11-02 08:05:09 198.51.100.7 GET /admin 403\nBenali;Paris;Support\nRossi;Paris;Technique\n```\n\n`-v` est précieux pour écarter le « bruit » : ici, toutes les requêtes qui n'ont **pas** réussi (le motif `\" 200\"` contient une espace, d'où les guillemets) :\n\n```bash\ncd ~/atelier\ngrep -v \" 200\" journal/acces.log\n```\n\n```text\n2026-11-02 08:02:01 203.0.113.42 POST /login 401\n2026-11-02 08:02:03 203.0.113.42 POST /login 401\n2026-11-02 08:02:05 203.0.113.42 POST /login 401\n2026-11-02 08:05:09 198.51.100.7 GET /admin 403\n2026-11-02 08:09:55 192.0.2.25 GET /page-inconnue 404\n2026-11-02 08:12:40 192.0.2.10 POST /login 401\n```\n\n`-r` explore un dossier entier ; combiné à `-i` et `-l`, il répond à la question « quels fichiers parlent du support ? » :\n\n```bash\ncd ~/atelier\ngrep -ril support .\n```\n\n```text\n./contacts.csv\n./docs/reunion.txt\n./docs/anciens/rapport-2025.txt\n```\n\n## Des motifs plus précis : les expressions régulières\n\nLe motif de `grep` est une **expression régulière** (*regular expression*, ou *regex*) : un petit langage pour décrire du texte.\n\n| Symbole | Signification | Exemple |\n|---|---|---|\n| `^` | début de ligne | `^Rossi` |\n| `$` | fin de ligne | `401$` |\n| `.` | n'importe quel caractère | `f.l` |\n| `[0-9]` | un caractère de l'intervalle | `4[0-9][0-9]$` |\n| `a\\|b` (avec `-E`) | `a` ou `b` | `-E \"403\\|404\"` |\n\nLe motif `4[0-9][0-9]$` désigne un code d'erreur client (400 à 499) **en fin de ligne** :\n\n```bash\ncd ~/atelier\ngrep \"4[0-9][0-9]$\" journal/acces.log\n```\n\n```text\n2026-11-02 08:02:01 203.0.113.42 POST /login 401\n2026-11-02 08:02:03 203.0.113.42 POST /login 401\n2026-11-02 08:02:05 203.0.113.42 POST /login 401\n2026-11-02 08:05:09 198.51.100.7 GET /admin 403\n2026-11-02 08:09:55 192.0.2.25 GET /page-inconnue 404\n2026-11-02 08:12:40 192.0.2.10 POST /login 401\n```\n\nAvec `-E` (*extended*), la barre verticale `|` signifie « ou » :\n\n```bash\ncd ~/atelier\ngrep -E \"403|404\" journal/acces.log\n```\n\n```text\n2026-11-02 08:05:09 198.51.100.7 GET /admin 403\n2026-11-02 08:09:55 192.0.2.25 GET /page-inconnue 404\n```\n\n> Entourez toujours le motif de guillemets dès qu'il contient des caractères spéciaux (`*`, `$`, `|`, espace) : sinon le shell risque de les interpréter avant `grep`.\n\n## Chercher des fichiers : `find`\n\n`grep` cherche **dans** les fichiers ; `find` cherche **des** fichiers, selon leur nom, leur type, leur taille ou leur date. Sa forme générale : `find dossier critères`.\n\n```bash\ncd ~/atelier\nfind . -name \"*.log\"\n```\n\n```text\n./journal/acces.log\n./journal/erreurs.log\n```\n\n| Critère | Signification |\n|---|---|\n| `-name \"motif\"` | nom correspondant au motif (`-iname` : sans tenir compte de la casse) |\n| `-type f` / `-type d` | fichiers ordinaires / dossiers |\n| `-size +10M` | taille supérieure à 10 Mio (`-size -1k` : moins de 1 Kio) |\n| `-mtime -7` | modifié il y a moins de 7 jours |\n| `-empty` | fichier ou dossier vide |\n| `-user sophie` | appartenant à l'utilisateur sophie |\n\nLes critères se cumulent (ils doivent tous être vrais) :\n\n```bash\ncd ~/atelier\nfind . -type d\nfind . -type f -empty\n```\n\n```text\n.\n./journal\n./docs\n./docs/anciens\n./journal/erreurs.log\n./docs/vide.txt\n```\n\n> L'ordre des lignes renvoyées par `find` dépend de l'organisation interne du disque : chez vous, il peut être différent. Ajoutez `| sort` pour obtenir un ordre alphabétique.\n\n### Agir sur les fichiers trouvés\n\nL'action `-exec commande {} \\;` exécute une commande pour chaque fichier trouvé ; `{}` est remplacé par son chemin. Remplacer `\\;` par `+` passe tous les fichiers en une seule fois :\n\n```bash\ncd ~/atelier\nfind . -name \"*.txt\" -exec wc -l {} + | sort\n```\n\n```text\n 0 ./docs/vide.txt\n 1 ./docs/anciens/rapport-2025.txt\n 1 ./docs/reunion.txt\n 2 total\n```\n\nIl existe aussi l'action `-delete`, qui supprime les fichiers trouvés : lancez toujours la commande **sans** `-delete` d'abord pour vérifier la liste.\n\n### Chercher sur tout le système\n\nEn parcourant des dossiers système, `find` rencontre des dossiers interdits et affiche des messages `Permission denied`. On les masque en redirigeant les erreurs vers `/dev/null`, une « poubelle » qui avale tout ce qu'on lui envoie (détails à la leçon suivante) :\n\n```bash\nfind /etc -name \"*.conf\" 2>/dev/null | head -n 3\n```\n\nLe résultat dépend des logiciels installés sur votre machine.\n\n## À retenir\n\n- `grep motif fichier` affiche les lignes qui contiennent le motif.\n- Options clés de `grep` : `-i`, `-v`, `-c`, `-n`, `-r`, `-l`, `-E`.\n- Dans une regex : `^` début, `$` fin, `.` un caractère, `[0-9]` un intervalle.\n- `find dossier -name … -type … -size … -mtime …` cherche des fichiers ; `-exec` agit sur chacun.\n- Vérifiez toujours une recherche avant d'y ajouter `-delete`.\n\n## Exercices\n\n### Exercice 1 — Les échecs de connexion\n\nCombien de tentatives de connexion ont échoué (requêtes `POST /login` avec le code `401`) ? Affichez-les avec leur numéro de ligne.\n\n```solution-bash\ncd ~/atelier\ngrep -n \"POST /login 401\" journal/acces.log\ngrep -c \"POST /login 401\" journal/acces.log\n# 4 : trois depuis 203.0.113.42 et une depuis 192.0.2.10.\n```\n\n### Exercice 2 — Le service Ventes\n\nAffichez les contacts du service Ventes, puis ceux qui ne sont **pas** à Paris (sans l'en-tête).\n\n```solution-bash\ncd ~/atelier\ngrep \";Ventes$\" contacts.csv\n# Martin;Lyon;Ventes et Dubois;Lille;Ventes\ngrep -v \";Paris;\" contacts.csv | grep -v \"^nom;\"\n# Martin, Haddad, Dubois\n```\n\n### Exercice 3 — Retrouver des fichiers\n\nTrouvez dans `~/atelier` tous les fichiers dont le nom contient « rapport » quelle que soit la casse, puis tous les fichiers vides.\n\n```solution-bash\ncd ~/atelier\nfind . -iname \"*rapport*\"\n# ./docs/anciens/rapport-2025.txt\nfind . -type f -empty\n# ./docs/vide.txt et ./journal/erreurs.log (ordre variable)\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "7ded3bd2-97ad-533b-af72-dd145a4080b3",
+     "slug": "redirections-pipes",
+     "title": "Redirections et pipes",
+     "summary": "stdin, stdout, stderr, |, sort, uniq, cut, tr, tee et analyse d'un journal.",
+     "content_md": "## Préparer le dossier d'exercice\n\n```bash\nrm -rf ~/atelier && mkdir -p ~/atelier/journal && cd ~/atelier\ncat > journal/acces.log <<'FIN'\n2026-11-02 08:01:12 192.0.2.10 GET /index.html 200\n2026-11-02 08:01:15 198.51.100.7 GET /contact.html 200\n2026-11-02 08:02:01 203.0.113.42 POST /login 401\n2026-11-02 08:02:03 203.0.113.42 POST /login 401\n2026-11-02 08:02:05 203.0.113.42 POST /login 401\n2026-11-02 08:03:44 192.0.2.10 GET /images/logo.png 200\n2026-11-02 08:05:09 198.51.100.7 GET /admin 403\n2026-11-02 08:06:30 192.0.2.25 GET /index.html 200\n2026-11-02 08:07:12 203.0.113.42 POST /login 200\n2026-11-02 08:09:55 192.0.2.25 GET /page-inconnue 404\n2026-11-02 08:10:02 198.51.100.7 GET /index.html 200\n2026-11-02 08:12:40 192.0.2.10 POST /login 401\nFIN\ncat > contacts.csv <<'FIN'\nnom;ville;service\nBenali;Paris;Support\nMartin;Lyon;Ventes\nRossi;Paris;Technique\nHaddad;Marseille;Support\nDubois;Lille;Ventes\nFIN\n```\n\n## Les trois flux d'une commande\n\nChaque commande dispose de trois canaux, appelés **flux** (*streams*), identifiés par un numéro :\n\n| Numéro | Nom | Rôle | Par défaut |\n|---|---|---|---|\n| 0 | entrée standard (*stdin*) | ce que la commande lit | le clavier |\n| 1 | sortie standard (*stdout*) | les résultats | l'écran |\n| 2 | sortie d'erreur (*stderr*) | les messages d'erreur | l'écran |\n\nLes résultats et les erreurs s'affichent tous deux à l'écran, mais ce sont deux flux distincts : on peut les rediriger séparément.\n\n## Rediriger les sorties\n\n| Écriture | Effet |\n|---|---|\n| `> fichier` | stdout vers le fichier (écrase) |\n| `>> fichier` | stdout ajoutée à la fin du fichier |\n| `2> fichier` | stderr vers le fichier |\n| `2>/dev/null` | stderr jetée |\n| `> fichier 2>&1` | stdout **et** stderr dans le même fichier |\n| `< fichier` | le fichier devient l'entrée standard |\n\nDémonstration avec un fichier qui existe et un autre qui n'existe pas :\n\n```bash\ncd ~/atelier\nls contacts.csv absent.txt\n```\n\n```text\nls: cannot access 'absent.txt': No such file or directory\ncontacts.csv\n```\n\n```bash\ncd ~/atelier\nls contacts.csv absent.txt > resultat.txt 2> erreurs.txt\ncat resultat.txt\ncat erreurs.txt\n```\n\n```text\ncontacts.csv\nls: cannot access 'absent.txt': No such file or directory\n```\n\nLe résultat et l'erreur ont été séparés. Pour tout garder dans un seul fichier, on écrit `2>&1` (« envoie le flux 2 là où va le flux 1 ») **après** la redirection de la sortie :\n\n```bash\ncd ~/atelier\nls contacts.csv absent.txt > tout.txt 2>&1\nwc -l tout.txt\n```\n\n```text\n2 tout.txt\n```\n\n`/dev/null` est un fichier spécial qui fait disparaître tout ce qu'on y écrit. `2>/dev/null` est très courant pour masquer des erreurs attendues, comme les `Permission denied` d'un `find` sur tout le système.\n\n## L'entrée standard et les « here documents »\n\n`<` fournit un fichier comme entrée. `wc -l < fichier` affiche le nombre seul, sans le nom du fichier :\n\n```bash\ncd ~/atelier\nwc -l < contacts.csv\n```\n\n```text\n6\n```\n\nLa syntaxe utilisée pour préparer l'atelier, `cat > fichier <<'FIN'`, est un **here document** : les lignes jusqu'au mot `FIN` deviennent l'entrée standard de `cat`, dont la sortie est redirigée vers le fichier. Les apostrophes autour de `FIN` empêchent le shell d'interpréter les caractères spéciaux du texte.\n\n## Enchaîner les commandes : le pipe `|`\n\nLe **pipe** (tube) `|` branche la sortie standard d'une commande sur l'entrée standard de la suivante. On construit ainsi des traitements puissants à partir de petites commandes spécialisées, sans fichier intermédiaire :\n\n```bash\ncd ~/atelier\ngrep 401 journal/acces.log | wc -l\n```\n\n```text\n4\n```\n\n## La boîte à outils du texte\n\n| Commande | Rôle |\n|---|---|\n| `sort` | trie les lignes (`-n` numérique, `-r` inverse, `-t` séparateur, `-k` colonne) |\n| `uniq` | supprime les doublons **consécutifs** (`-c` : les compte) |\n| `cut` | extrait des colonnes (`-d` séparateur, `-f` numéros de champs) |\n| `tr` | remplace ou supprime des caractères |\n| `head` / `tail` | gardent le début / la fin |\n| `tee` | écrit dans un fichier **et** transmet à la suite du pipe |\n\n`cut` extrait la 2ᵉ colonne du CSV (séparateur `;`), `tail -n +2` saute l'en-tête (il affiche à partir de la ligne 2), et `sort` trie :\n\n```bash\ncd ~/atelier\ncut -d \";\" -f 2 contacts.csv | tail -n +2 | sort\n```\n\n```text\nLille\nLyon\nMarseille\nParis\nParis\n```\n\n`uniq` ne supprime que les doublons **qui se suivent** : il faut donc trier avant. Avec `-c`, il compte les occurrences :\n\n```bash\ncd ~/atelier\ncut -d \";\" -f 2 contacts.csv | tail -n +2 | sort | uniq -c\n```\n\n```text\n      1 Lille\n      1 Lyon\n      1 Marseille\n      2 Paris\n```\n\n`tr` transforme les caractères un par un, par exemple pour passer en majuscules :\n\n```bash\ncd ~/atelier\nhead -n 2 contacts.csv | tr \"a-z\" \"A-Z\"\n```\n\n```text\nNOM;VILLE;SERVICE\nBENALI;PARIS;SUPPORT\n```\n\n## Un vrai cas d'analyse : qui interroge le serveur ?\n\nQuestion d'un responsable sécurité : « quelles adresses IP ont envoyé le plus de requêtes ? ». Construisons la réponse étape par étape, en ajoutant une commande à la fois.\n\n1. Extraire l'adresse IP, 3ᵉ champ séparé par des espaces :\n\n```bash\ncd ~/atelier\ncut -d \" \" -f 3 journal/acces.log | head -n 4\n```\n\n```text\n192.0.2.10\n198.51.100.7\n203.0.113.42\n203.0.113.42\n```\n\n2. Trier, compter les doublons, puis trier les compteurs du plus grand au plus petit (`sort -nr`) :\n\n```bash\ncd ~/atelier\ncut -d \" \" -f 3 journal/acces.log | sort | uniq -c | sort -nr\n```\n\n```text\n      4 203.0.113.42\n      3 198.51.100.7\n      3 192.0.2.10\n      2 192.0.2.25\n```\n\nMême démarche pour repérer une attaque par force brute (*brute force*, essais répétés de mots de passe) : on ne garde que les connexions refusées.\n\n```bash\ncd ~/atelier\ngrep \"POST /login 401\" journal/acces.log | cut -d \" \" -f 3 | sort | uniq -c | sort -nr\n```\n\n```text\n      3 203.0.113.42\n      1 192.0.2.10\n```\n\nL'adresse `203.0.113.42` a échoué trois fois de suite… puis a réussi à 08:07:12 (ligne `POST /login 200`). Dans un vrai journal, c'est exactement le type de séquence qui doit déclencher une enquête.\n\n`tee` permet d'enregistrer un résultat tout en l'affichant :\n\n```bash\ncd ~/atelier\ngrep -c \" 404$\" journal/acces.log | tee nb-404.txt\ncat nb-404.txt\n```\n\n```text\n1\n1\n```\n\n> Construisez un pipeline **progressivement** : exécutez la première commande, regardez le résultat, ajoutez la suivante. C'est la façon la plus sûre de trouver où un traitement se trompe.\n\n## Enchaîner selon le succès : `&&`, `||` et `;`\n\n| Opérateur | La seconde commande s'exécute… |\n|---|---|\n| `a ; b` | toujours |\n| `a && b` | seulement si `a` a réussi |\n| `a \\|\\| b` | seulement si `a` a échoué |\n\n```bash\ncd ~/atelier\nmkdir rapports && echo \"Dossier créé\"\nmkdir rapports && echo \"Dossier créé\"\ngrep -q 500 journal/acces.log || echo \"Aucune erreur serveur (500)\"\n```\n\n```text\nDossier créé\nmkdir: cannot create directory ‘rapports’: File exists\nAucune erreur serveur (500)\n```\n\nLe second `mkdir` échoue (le dossier existe déjà), donc `echo` ne s'exécute pas. L'option `-q` (*quiet*) de `grep` n'affiche rien : seul compte le succès ou l'échec de la recherche.\n\n## À retenir\n\n- Trois flux : stdin (0), stdout (1), stderr (2).\n- `>` écrase, `>>` ajoute, `2>` redirige les erreurs, `2>&1` regroupe les deux sorties, `2>/dev/null` masque les erreurs.\n- `|` envoie la sortie d'une commande vers l'entrée de la suivante.\n- `sort | uniq -c | sort -nr` est le pipeline classique pour compter et classer.\n- `&&` enchaîne en cas de succès, `||` en cas d'échec.\n\n## Exercices\n\n### Exercice 1 — Les pages les plus demandées\n\nAffichez les pages demandées (5ᵉ champ du journal) avec leur nombre de requêtes, de la plus demandée à la moins demandée.\n\n```solution-bash\ncd ~/atelier\ncut -d \" \" -f 5 journal/acces.log | sort | uniq -c | sort -nr\n# /login arrive en tête avec 5 requêtes, puis /index.html avec 3.\n```\n\n### Exercice 2 — Répartition par code de réponse\n\nComptez les requêtes par code de réponse (dernier champ, le 6ᵉ) et enregistrez le résultat dans `codes.txt` tout en l'affichant.\n\n```solution-bash\ncd ~/atelier\ncut -d \" \" -f 6 journal/acces.log | sort | uniq -c | tee codes.txt\n# 6 requêtes en 200, 4 en 401, 1 en 403, 1 en 404.\n```\n\n### Exercice 3 — Les services de l'entreprise\n\nÀ partir de `contacts.csv`, affichez la liste des services sans doublon, en majuscules, sans l'en-tête.\n\n```solution-bash\ncd ~/atelier\ntail -n +2 contacts.csv | cut -d \";\" -f 3 | sort -u | tr \"a-z\" \"A-Z\"\n# SUPPORT, TECHNIQUE, VENTES (sort -u trie et supprime les doublons en une seule commande)\n```",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "41a80cfd-3454-53ca-a00c-714c341f0079",
+    "title": "Quiz — Lire, chercher et enchaîner",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "57d8bcc0-009a-5d09-b35e-137807dc8e6a",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle commande affiche les 20 dernières lignes d'un journal ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "95ac8557-a3f0-54e2-89c8-5e256d71e45e",
+        "position": 1,
+        "label": "head -n 20 journal.log"
+       },
+       {
+        "id": "2fb7bd36-7238-53a7-9872-c6310c67f894",
+        "position": 2,
+        "label": "less -20 journal.log"
+       },
+       {
+        "id": "8f9c89b0-ca0e-5bb9-941b-6e968ff897be",
+        "position": 3,
+        "label": "cat -n 20 journal.log"
+       },
+       {
+        "id": "89ef6a8f-5144-526a-a38e-d07104e41a84",
+        "position": 4,
+        "label": "tail -n 20 journal.log"
+       }
+      ],
+      "correct": [
+       "89ef6a8f-5144-526a-a38e-d07104e41a84"
+      ],
+      "explanation": "tail affiche la fin d'un fichier et -n choisit le nombre de lignes. head affiche le début ; cat -n numérote toutes les lignes."
+     },
+     {
+      "id": "e4fa0b24-6e29-5ae8-9814-24943a4325ab",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle est la différence entre > et >> ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "63cc2c5c-1a97-5869-b9e0-79aaf13aeeca",
+        "position": 1,
+        "label": "Aucune"
+       },
+       {
+        "id": "9e59ace5-a5c1-58c4-a28d-609fa4a3f1e2",
+        "position": 2,
+        "label": "> ajoute à la fin, >> écrase"
+       },
+       {
+        "id": "cdf0378e-c485-5fe0-bf2a-87307c20b460",
+        "position": 3,
+        "label": "> écrase le fichier, >> ajoute à la fin"
+       },
+       {
+        "id": "fcfbce70-c6ca-5765-b601-a7d9b839528d",
+        "position": 4,
+        "label": ">> redirige les erreurs"
+       }
+      ],
+      "correct": [
+       "cdf0378e-c485-5fe0-bf2a-87307c20b460"
+      ],
+      "explanation": "> remplace tout le contenu du fichier par la sortie de la commande ; >> l'ajoute à la fin. Les erreurs se redirigent avec 2>."
+     },
+     {
+      "id": "dca89505-6f3b-5c53-bf86-1b742e3c9c87",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que fait grep -v \" 200\" acces.log ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b8e9ebd3-e8f2-56ce-8705-85e6a65f1002",
+        "position": 1,
+        "label": "Affiche les lignes contenant « 200 »"
+       },
+       {
+        "id": "6765da56-d73c-5d96-95d8-253b96c16316",
+        "position": 2,
+        "label": "Compte les lignes contenant « 200 »"
+       },
+       {
+        "id": "60f54258-66a3-557f-9528-b0c7111feeb8",
+        "position": 3,
+        "label": "Affiche les lignes ne contenant pas « 200 »"
+       },
+       {
+        "id": "a7dc559d-2235-57be-b049-bad8870875a4",
+        "position": 4,
+        "label": "Affiche la version de grep"
+       }
+      ],
+      "correct": [
+       "60f54258-66a3-557f-9528-b0c7111feeb8"
+      ],
+      "explanation": "-v inverse la sélection : seules les lignes qui ne contiennent pas le motif sont affichées. Pour compter, on utilise -c."
+     },
+     {
+      "id": "b00efe6e-d2f9-5271-9668-e98b72b30e06",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que désigne l'expression régulière ^root ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a16f17c6-2182-5921-86d9-9295108da84e",
+        "position": 1,
+        "label": "Les lignes qui se terminent par root"
+       },
+       {
+        "id": "c35b9ccc-3d60-5bd3-8007-23d1a039a214",
+        "position": 2,
+        "label": "Les lignes qui commencent par root"
+       },
+       {
+        "id": "23d59e1f-79fe-5564-b018-287875b6459d",
+        "position": 3,
+        "label": "Les lignes qui ne contiennent pas root"
+       },
+       {
+        "id": "2017c9b5-b987-5deb-9332-909a66f8a71f",
+        "position": 4,
+        "label": "Le mot root n'importe où"
+       }
+      ],
+      "correct": [
+       "c35b9ccc-3d60-5bd3-8007-23d1a039a214"
+      ],
+      "explanation": "^ ancre le motif au début de la ligne ; $ l'ancrerait à la fin. ^root trouve donc la ligne de root dans /etc/passwd sans attraper les autres lignes qui contiennent ce mot."
+     },
+     {
+      "id": "60ee0781-5d5b-5c2c-a78e-c156bdb3ab18",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Quelles commandes trouvent les fichiers .log du dossier courant et de ses sous-dossiers ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5a2f80db-df93-5f00-99a0-fc3dc2287e17",
+        "position": 1,
+        "label": "find . -name \"*.log\""
+       },
+       {
+        "id": "3028f3ef-b9d2-58cc-9f2a-bec678d02a2a",
+        "position": 2,
+        "label": "find . -type f -name \"*.log\""
+       },
+       {
+        "id": "daacb17b-6cc7-5f59-afae-19d26faefd16",
+        "position": 3,
+        "label": "grep -r .log"
+       },
+       {
+        "id": "797c90c2-9b50-5792-b9f1-1621b26ad655",
+        "position": 4,
+        "label": "find . -type d -name \"*.log\""
+       }
+      ],
+      "correct": [
+       "5a2f80db-df93-5f00-99a0-fc3dc2287e17",
+       "3028f3ef-b9d2-58cc-9f2a-bec678d02a2a"
+      ],
+      "explanation": "find . -name cherche par nom ; -type f restreint aux fichiers ordinaires. grep -r cherche dans le contenu, pas les noms ; -type d ne garderait que des dossiers."
+     },
+     {
+      "id": "9af041a5-d4cb-5e0c-ba91-21cf012c4d50",
+      "position": 6,
+      "kind": "single",
+      "prompt": "À quoi sert 2>/dev/null à la fin d'une commande ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cc844a83-ecf9-5a33-bbea-535cfcd29b76",
+        "position": 1,
+        "label": "À jeter la sortie d'erreur"
+       },
+       {
+        "id": "4f85efeb-77c5-5b4a-b5e6-06c6549a1dfe",
+        "position": 2,
+        "label": "À jeter tous les résultats"
+       },
+       {
+        "id": "f51a8bb4-004e-5b23-b2e3-4042eea7357b",
+        "position": 3,
+        "label": "À enregistrer les erreurs dans un fichier null"
+       },
+       {
+        "id": "f541f86a-f3f6-5c49-ba63-b4bae69e1d76",
+        "position": 4,
+        "label": "À exécuter la commande deux fois"
+       }
+      ],
+      "correct": [
+       "cc844a83-ecf9-5a33-bbea-535cfcd29b76"
+      ],
+      "explanation": "2 désigne le flux d'erreur et /dev/null fait disparaître ce qu'on y écrit : les messages d'erreur sont masqués, les résultats (flux 1) restent affichés."
+     },
+     {
+      "id": "3dc7d753-8f75-5880-88cf-a99f7c549c78",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Pourquoi faut-il trier avant d'utiliser uniq -c ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a51994ce-d1f6-59dc-9028-3b7e7a376b5e",
+        "position": 1,
+        "label": "uniq ne regroupe que les lignes identiques consécutives"
+       },
+       {
+        "id": "af51f9eb-5e97-54b4-9973-b34820455cc8",
+        "position": 2,
+        "label": "uniq ne fonctionne que sur des nombres"
+       },
+       {
+        "id": "c7c40a0a-ba32-52f7-8ac7-9574989892e8",
+        "position": 3,
+        "label": "sort supprime les lignes vides"
+       },
+       {
+        "id": "57b8df10-4386-551e-9b6c-35efeb4dd4b4",
+        "position": 4,
+        "label": "Ce n'est pas nécessaire"
+       }
+      ],
+      "correct": [
+       "a51994ce-d1f6-59dc-9028-3b7e7a376b5e"
+      ],
+      "explanation": "uniq compare chaque ligne à la précédente. Sans tri, deux occurrences séparées par une autre ligne seraient comptées séparément."
+     },
+     {
+      "id": "17751a6d-d004-5701-a0f9-03fc2b709e62",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que produit ce pipeline sur le journal de la leçon ?",
+      "code": "cut -d \" \" -f 3 acces.log | sort | uniq -c | sort -nr | head -n 1",
+      "points": 2,
+      "options": [
+       {
+        "id": "16f2ee29-0206-577a-a32f-49f4000440e2",
+        "position": 1,
+        "label": "La première ligne du journal"
+       },
+       {
+        "id": "e3cac669-1f8e-5426-b874-ef63a134b5f1",
+        "position": 2,
+        "label": "L'adresse IP la moins fréquente"
+       },
+       {
+        "id": "83c861b6-e56c-561b-ba83-209e04b0dd20",
+        "position": 3,
+        "label": "Le nombre total d'adresses IP"
+       },
+       {
+        "id": "1958dd6b-c52d-544b-aa44-15be3a56eb8d",
+        "position": 4,
+        "label": "L'adresse IP la plus fréquente avec son nombre de requêtes"
+       }
+      ],
+      "correct": [
+       "1958dd6b-c52d-544b-aa44-15be3a56eb8d"
+      ],
+      "explanation": "cut extrait l'IP, sort | uniq -c compte chaque adresse, sort -nr classe du plus grand compteur au plus petit et head -n 1 garde la première : 4 requêtes pour 203.0.113.42."
+     },
+     {
+      "id": "74173dca-6158-5767-afc0-459e3d3ccb71",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "Dans « mkdir rapports && echo OK », echo s'exécute même si mkdir échoue.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "66647422-d086-53b5-81a6-bfd8da23cdbc",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "80355ff1-40f0-568c-b041-966d66ec9e83",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "80355ff1-40f0-568c-b041-966d66ec9e83"
+      ],
+      "explanation": "&& n'exécute la seconde commande qu'en cas de succès de la première. Pour exécuter une commande en cas d'échec, on utilise || ; le ; exécute dans tous les cas."
+     },
+     {
+      "id": "85c0e63a-398d-5750-9e14-5f0cac79e8f8",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Quelle écriture envoie la sortie standard et les erreurs dans le même fichier ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7046c29d-456c-5c5f-82ba-a8a8e1f7aaca",
+        "position": 1,
+        "label": "commande 2>&1 > tout.txt"
+       },
+       {
+        "id": "4c14c60b-0123-55e0-bade-7a157d9a00b1",
+        "position": 2,
+        "label": "commande > tout.txt 2>&1"
+       },
+       {
+        "id": "1face665-4272-5de1-8197-4d0e0db888a6",
+        "position": 3,
+        "label": "commande | tout.txt"
+       },
+       {
+        "id": "9ed350fc-bb65-5c50-a560-fdb2c7c3da7f",
+        "position": 4,
+        "label": "commande 2> tout.txt"
+       }
+      ],
+      "correct": [
+       "4c14c60b-0123-55e0-bade-7a157d9a00b1"
+      ],
+      "explanation": "Les redirections s'appliquent de gauche à droite : > tout.txt oriente d'abord la sortie vers le fichier, puis 2>&1 envoie les erreurs au même endroit. Dans l'autre ordre, les erreurs resteraient à l'écran."
+     }
+    ]
+   }
+  },
+  {
+   "id": "10a6cc3e-e357-56a3-8ce4-4213e89aeb10",
+   "position": 3,
+   "title": "Utilisateurs, groupes et droits",
+   "description": "Comprendre les comptes et sudo, lire et modifier les permissions, appliquer le moindre privilège.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "9c02d74a-01f8-50d2-ad40-a072a1db58d4",
+     "slug": "utilisateurs-groupes-sudo",
+     "title": "Utilisateurs, groupes et sudo",
+     "summary": "root, /etc/passwd, /etc/group, sudo et la gestion des comptes.",
+     "content_md": "## Un système multi-utilisateurs\n\nLinux a été conçu dès l'origine pour que plusieurs personnes et plusieurs programmes partagent la même machine sans se gêner. Chaque fichier appartient à un **utilisateur** et à un **groupe**, et chaque programme s'exécute **au nom** d'un utilisateur. C'est la base de toute la sécurité du système.\n\nOn distingue trois sortes de comptes :\n\n| Type de compte | Exemple | Rôle |\n|---|---|---|\n| l'administrateur | `root` | tous les droits sur tout le système ; son identifiant numérique (UID) vaut 0 |\n| les comptes de service | `www-data`, `syslog` | utilisés par des programmes (serveur web, journalisation…) ; on ne s'y connecte pas |\n| les utilisateurs « humains » | `sophie` | les personnes ; sur Ubuntu, leurs UID commencent en général à 1000 |\n\n> Faire tourner chaque service sous son propre compte limite les dégâts en cas de faille : un serveur web piraté n'obtient que les droits de `www-data`, pas ceux de `root`. C'est le **principe du moindre privilège**.\n\n## Qui suis-je ?\n\n```bash\nwhoami\n```\n\n```text\nsophie\n```\n\nLa commande `id` donne plus de détails : votre UID, votre groupe principal et la liste de vos groupes. Sur un Ubuntu fraîchement installé, la sortie du premier utilisateur ressemble à ceci (extrait simplifié : les numéros et la liste exacte varient) :\n\n```text\nuid=1000(sophie) gid=1000(sophie) groups=1000(sophie),4(adm),27(sudo)\n```\n\nChaque utilisateur possède un **groupe principal** portant son nom, et peut appartenir à d'autres groupes. L'appartenance au groupe `sudo` autorise, sur Ubuntu, à exécuter des commandes d'administration ; le groupe `adm` permet de lire de nombreux journaux de `/var/log`. La commande `groups` affiche seulement la liste des groupes.\n\n## Le fichier /etc/passwd\n\nLes comptes sont décrits dans `/etc/passwd`, un fichier texte lisible par tous (il ne contient **pas** les mots de passe, malgré son nom) :\n\n```bash\nhead -n 3 /etc/passwd\n```\n\n```text\nroot:x:0:0:root:/root:/bin/bash\ndaemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin\nbin:x:2:2:bin:/bin:/usr/sbin/nologin\n```\n\nChaque ligne compte sept champs séparés par `:` :\n\n| N° | Champ | Exemple (`root`) |\n|---|---|---|\n| 1 | nom d'utilisateur | `root` |\n| 2 | mot de passe : `x` signifie « stocké ailleurs » | `x` |\n| 3 | UID | `0` |\n| 4 | GID du groupe principal | `0` |\n| 5 | description | `root` |\n| 6 | dossier personnel | `/root` |\n| 7 | shell de connexion | `/bin/bash` |\n\nLes comptes de service ont pour shell `/usr/sbin/nologin` : on ne peut pas ouvrir de session avec eux. Vous pouvez extraire des champs avec les outils du module 2 :\n\n```bash\ngrep \"^root:\" /etc/passwd | cut -d \":\" -f 1,3,7\n```\n\n```text\nroot:0:/bin/bash\n```\n\n## Les mots de passe : /etc/shadow\n\nLes empreintes des mots de passe (jamais les mots de passe en clair) sont rangées dans `/etc/shadow`, lisible seulement par `root` et le groupe `shadow` :\n\n```bash\nls -l /etc/passwd /etc/shadow\ncat /etc/shadow\n```\n\n```text\n-rw-r--r-- 1 root root   3389 Dec  2 10:44 /etc/passwd\n-rw-r----- 1 root shadow 1399 Dec  2 10:44 /etc/shadow\ncat: /etc/shadow: Permission denied\n```\n\nLes tailles et les dates varient d'une machine à l'autre. Remarquez la différence de droits (`-rw-r--r--` contre `-rw-r-----`) : vous apprendrez à les lire dans la leçon suivante. Le refus d'accès est le comportement attendu pour un utilisateur ordinaire.\n\n## Les groupes : /etc/group\n\n`/etc/group` décrit les groupes, sur le même principe : `nom:x:GID:membres`. Pour voir qui appartient au groupe `sudo` :\n\n```bash\ngrep \"^sudo:\" /etc/group\n```\n\nLa sortie ressemble à `sudo:x:27:sophie` : le quatrième champ liste les membres, séparés par des virgules. Sur votre machine, vous y verrez le nom du compte créé à l'installation.\n\n## Devenir administrateur le temps d'une commande : `sudo`\n\nTravailler en permanence sous `root` est dangereux : la moindre erreur touche tout le système. Sur Ubuntu, le compte `root` n'a d'ailleurs pas de mot de passe utilisable par défaut. On utilise **sudo** (*superuser do*) pour exécuter **une** commande avec les droits d'administration :\n\n```bash\nsudo cat /etc/shadow\n```\n\n`sudo` demande **votre** mot de passe (pas celui de `root`), le garde en mémoire quelques minutes, et enregistre chaque utilisation dans les journaux du système : on sait qui a fait quoi. Seuls les utilisateurs autorisés (membres du groupe `sudo` sur Ubuntu) peuvent l'utiliser.\n\n| Commande | Effet |\n|---|---|\n| `sudo commande` | exécute une commande en tant que `root` |\n| `sudo -l` | liste ce que vous avez le droit de faire avec sudo |\n| `sudo -i` | ouvre un shell `root` complet (à réserver aux longues interventions) |\n| `su - nom` | ouvre une session sous un autre compte (demande **son** mot de passe) |\n\n> Les commandes de cette leçon précédées de `sudo` modifient le système : exécutez-les uniquement sur une machine d'entraînement (machine virtuelle, WSL), jamais sur un serveur de production sans autorisation.\n\n## Gérer les comptes\n\nCes commandes demandent les droits d'administration. Sur Ubuntu et Debian, `adduser` est un assistant interactif (il crée le dossier personnel, demande le mot de passe) ; `useradd` est la commande de bas niveau, disponible sur toutes les distributions.\n\n```bash\nsudo adduser karim\nsudo useradd -m -s /bin/bash emma\nsudo passwd emma\n```\n\n`-m` crée le dossier personnel et `-s` choisit le shell. `passwd` (sans argument) change votre propre mot de passe ; avec un nom et `sudo`, celui d'un autre compte.\n\nPour les groupes :\n\n```bash\nsudo groupadd comptabilite\nsudo usermod -aG comptabilite karim\n```\n\n> Dans `usermod -aG`, le `-a` (*append*) est crucial : sans lui, `-G` **remplace** la liste des groupes secondaires, et l'utilisateur peut perdre, par exemple, son appartenance au groupe `sudo`. Le changement prend effet à la **prochaine connexion** de l'utilisateur.\n\nEnfin, pour supprimer un compte :\n\n```bash\nsudo deluser karim\nsudo userdel -r emma\n```\n\n`userdel -r` supprime aussi le dossier personnel : vérifiez d'abord qu'aucune donnée utile ne s'y trouve.\n\n## À retenir\n\n- Chaque fichier appartient à un utilisateur et à un groupe ; chaque programme s'exécute au nom d'un utilisateur.\n- `root` (UID 0) a tous les droits ; les comptes de service isolent les programmes.\n- `/etc/passwd` décrit les comptes (7 champs), `/etc/shadow` contient les empreintes de mots de passe, `/etc/group` les groupes.\n- `sudo` exécute une commande avec les droits d'administration, avec votre mot de passe, et laisse une trace.\n- `adduser`/`useradd`, `usermod -aG`, `passwd`, `deluser`/`userdel` gèrent les comptes ; n'oubliez jamais le `-a` de `usermod -aG`.\n\n## Exercices\n\n### Exercice 1 — Lire /etc/passwd\n\nAffichez, pour chaque compte de `/etc/passwd`, uniquement le nom et le shell de connexion, puis comptez les comptes dont le shell est `/usr/sbin/nologin`.\n\n```solution-bash\ncut -d \":\" -f 1,7 /etc/passwd\ngrep -c \":/usr/sbin/nologin$\" /etc/passwd\n# Le nombre dépend de votre machine : chaque logiciel installé peut ajouter son compte de service.\n```\n\n### Exercice 2 — Créer un compte de stagiaire\n\nÉcrivez (sans forcément les exécuter) les commandes qui créent l'utilisateur `stagiaire` avec un dossier personnel et le shell Bash, lui donnent un mot de passe, puis l'ajoutent au groupe existant `web` sans lui retirer ses autres groupes.\n\n```solution-text\nsudo useradd -m -s /bin/bash stagiaire\nsudo passwd stagiaire\nsudo usermod -aG web stagiaire\n\nSur Ubuntu, « sudo adduser stagiaire » remplace les deux premières commandes.\nLe -a de usermod conserve les groupes existants ; le stagiaire doit se reconnecter pour en bénéficier.\n```\n\n### Exercice 3 — Analyser une ligne\n\nQue vous apprend cette ligne de `/etc/passwd` ? `www-data:x:33:33:www-data:/var/www:/usr/sbin/nologin`\n\n```solution-text\n- Le compte s'appelle www-data, son UID et son GID valent 33.\n- Son dossier personnel est /var/www (le dossier habituel des sites web).\n- Son shell est /usr/sbin/nologin : c'est un compte de service, utilisé par le serveur web,\n  avec lequel personne ne peut ouvrir de session.\n- Le x indique que l'empreinte du mot de passe (s'il y en a une) est dans /etc/shadow.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "9ad3c54b-310b-54a5-9d61-392560e6cb60",
+     "slug": "permissions-rwx",
+     "title": "Les permissions rwx",
+     "summary": "Lire ls -l, chmod symbolique et octal, droits des dossiers, umask.",
+     "content_md": "## Préparer le dossier d'exercice\n\n```bash\nrm -rf ~/atelier && mkdir -p ~/atelier/partage && cd ~/atelier\necho \"Bilan confidentiel\" > bilan.txt\necho 'echo \"Sauvegarde lancée\"' > sauvegarde.sh\ntouch partage/planning.txt\n```\n\n## Lire les droits avec `ls -l`\n\n```bash\ncd ~/atelier\nls -l\n```\n\n```text\ntotal 12\n-rw-rw-r-- 1 sophie sophie   19 Dec  3 13:19 bilan.txt\ndrwxrwxr-x 2 sophie sophie 4096 Dec  3 13:19 partage\n-rw-rw-r-- 1 sophie sophie   26 Dec  3 13:19 sauvegarde.sh\n```\n\nLe premier bloc de dix caractères, par exemple `-rw-rw-r--`, se lit ainsi :\n\n| Position | Exemple | Signification |\n|---|---|---|\n| 1 | `-` | type : `-` fichier, `d` dossier, `l` lien |\n| 2 à 4 | `rw-` | droits du **propriétaire** (*user*, `u`) |\n| 5 à 7 | `rw-` | droits du **groupe** (*group*, `g`) |\n| 8 à 10 | `r--` | droits des **autres** (*others*, `o`) |\n\nViennent ensuite le nombre de liens, le **propriétaire** (`sophie`), le **groupe** (`sophie`), la taille, la date et le nom.\n\n## Les trois droits : r, w, x\n\nLeur sens diffère selon qu'ils s'appliquent à un fichier ou à un dossier :\n\n| Droit | Sur un fichier | Sur un dossier |\n|---|---|---|\n| `r` (*read*) | lire le contenu | lister les noms qu'il contient |\n| `w` (*write*) | modifier le contenu | créer, renommer, supprimer des fichiers dedans |\n| `x` (*execute*) | exécuter le fichier comme un programme | **entrer** dans le dossier (`cd`) et accéder à son contenu |\n| `-` | droit absent | droit absent |\n\nPour décider, Linux regarde **une seule** catégorie : si vous êtes le propriétaire, ce sont les droits du propriétaire qui s'appliquent ; sinon, si vous êtes membre du groupe, ceux du groupe ; sinon, ceux des autres.\n\n> Supprimer un fichier dépend des droits sur le **dossier** qui le contient (droit `w`), pas des droits du fichier lui-même.\n\n## Modifier les droits : `chmod` en mode symbolique\n\n`chmod` (*change mode*) modifie les droits. En mode symbolique, on indique **qui** (`u`, `g`, `o`, ou `a` pour tous), **l'opération** (`+` ajouter, `-` retirer, `=` fixer exactement) et **les droits** :\n\n```bash\ncd ~/atelier\nchmod u+x sauvegarde.sh\nchmod o-r bilan.txt\nchmod g=r bilan.txt\nls -l bilan.txt sauvegarde.sh\n```\n\n```text\n-rw-r----- 1 sophie sophie 19 Dec  3 13:19 bilan.txt\n-rwxrw-r-- 1 sophie sophie 26 Dec  3 13:19 sauvegarde.sh\n```\n\n- `u+x` rend le script exécutable par son propriétaire ;\n- `o-r` retire la lecture aux autres ;\n- `g=r` fixe les droits du groupe à « lecture seule ».\n\nPlusieurs changements peuvent se combiner avec une virgule : `chmod u+x,go-w fichier`.\n\n## Le mode octal\n\nChaque droit vaut un nombre : `r` = 4, `w` = 2, `x` = 1. On additionne pour chaque catégorie, ce qui donne trois chiffres (propriétaire, groupe, autres) :\n\n| Droits | Calcul | Chiffre |\n|---|---|---|\n| `rwx` | 4 + 2 + 1 | 7 |\n| `rw-` | 4 + 2 | 6 |\n| `r-x` | 4 + 1 | 5 |\n| `r--` | 4 | 4 |\n| `---` | 0 | 0 |\n\nLes combinaisons les plus courantes :\n\n| Octal | Droits | Usage typique |\n|---|---|---|\n| `644` | `rw-r--r--` | fichier ordinaire lisible par tous |\n| `600` | `rw-------` | fichier privé (clé SSH, mot de passe) |\n| `755` | `rwxr-xr-x` | script ou dossier accessible à tous, modifiable par le propriétaire |\n| `700` | `rwx------` | dossier privé |\n| `640` | `rw-r-----` | fichier lisible par le groupe seulement |\n\nLa commande `stat` affiche les droits sous les deux formes :\n\n```bash\ncd ~/atelier\nchmod 600 bilan.txt\nchmod 755 sauvegarde.sh\nstat -c \"%A %a %n\" bilan.txt sauvegarde.sh\n```\n\n```text\n-rw------- 600 bilan.txt\n-rwxr-xr-x 755 sauvegarde.sh\n```\n\n> N'utilisez jamais `chmod 777` (tout le monde peut tout faire) pour « régler » un problème d'accès : vous ouvrez le fichier à n'importe quel compte de la machine, y compris un service piraté. Cherchez plutôt quel utilisateur ou quel groupe a réellement besoin de l'accès.\n\n## Quand un droit manque\n\nVoici ce que voit un utilisateur à qui un droit manque. Retirons à nous-mêmes la lecture de `bilan.txt`, puis l'exécution du script :\n\n```bash\ncd ~/atelier\nchmod u-r bilan.txt\ncat bilan.txt\nchmod u-x sauvegarde.sh\n./sauvegarde.sh\nchmod u+rx bilan.txt sauvegarde.sh\n./sauvegarde.sh\n```\n\n```text\ncat: bilan.txt: Permission denied\nbash: ./sauvegarde.sh: Permission denied\nSauvegarde lancée\n```\n\n`./sauvegarde.sh` signifie « le programme `sauvegarde.sh` du dossier courant » : le module 5 y reviendra.\n\n> L'utilisateur `root` ignore la plupart de ces restrictions de lecture et d'écriture : c'est pour cela qu'on évite de travailler sous `root`.\n\n## Les droits sur un dossier\n\nSur un dossier, `x` permet d'y entrer et `w` d'y créer des fichiers :\n\n```bash\ncd ~/atelier\nchmod u-x partage\ncd partage\nchmod u+x,u-w partage\ntouch partage/notes.txt\nchmod u+w partage\ntouch partage/notes.txt\nls partage\n```\n\n```text\nbash: cd: partage: Permission denied\ntouch: cannot touch 'partage/notes.txt': Permission denied\nnotes.txt  planning.txt\n```\n\nSans `x`, impossible d'entrer dans le dossier ; sans `w`, impossible d'y créer un fichier. Une fois les droits rétablis, tout fonctionne.\n\n## Les droits par défaut : `umask`\n\nQuand vous créez un fichier, ses droits ne sont pas tirés au hasard : ils partent d'un maximum (`666` pour un fichier, `777` pour un dossier) auquel on retire le **masque** `umask`.\n\n```bash\numask\n```\n\n```text\n0002\n```\n\nAvec un masque de `0002` (valeur habituelle pour les utilisateurs d'Ubuntu), un nouveau fichier reçoit `664` (`rw-rw-r--`) et un nouveau dossier `775` (`rwxrwxr-x`), comme dans la sortie de `ls -l` du début de leçon. Avec `0022`, fréquent sur d'autres distributions et pour `root`, on obtiendrait `644` et `755`. La commande `umask 077` (valable jusqu'à la fermeture du terminal) rendrait les nouveaux fichiers privés.\n\n## À retenir\n\n- `ls -l` affiche le type puis trois triplets de droits : propriétaire, groupe, autres.\n- `r`, `w`, `x` : lire, écrire, exécuter (sur un dossier : lister, modifier le contenu, entrer).\n- `chmod u+x`, `g-w`, `o=r`… en mode symbolique ; `chmod 640` en octal (r = 4, w = 2, x = 1).\n- `644`/`755` pour les fichiers et scripts partagés, `600`/`700` pour le privé ; jamais `777`.\n- `umask` retire des droits aux fichiers nouvellement créés.\n\n## Exercices\n\n### Exercice 1 — Traduire des droits\n\nDonnez l'écriture octale de `rwxr-x---` et de `rw-r--r--`, puis l'écriture symbolique de `750` et `600`.\n\n```solution-text\n- rwxr-x--- = 7 (4+2+1), 5 (4+1), 0 → 750\n- rw-r--r-- = 6, 4, 4 → 644\n- 750 = rwxr-x--- (le propriétaire fait tout, le groupe lit et exécute, les autres rien)\n- 600 = rw------- (lecture et écriture pour le propriétaire seulement)\n```\n\n### Exercice 2 — Protéger un fichier sensible\n\nCréez `~/atelier/motdepasse-wifi.txt` et donnez-lui des droits tels que seul son propriétaire puisse le lire et le modifier. Vérifiez avec `stat`.\n\n```solution-bash\ncd ~/atelier\ntouch motdepasse-wifi.txt\nchmod 600 motdepasse-wifi.txt\nstat -c \"%A %a %n\" motdepasse-wifi.txt\n# -rw------- 600 motdepasse-wifi.txt\n# (Un vrai mot de passe se range plutôt dans un gestionnaire de mots de passe.)\n```\n\n### Exercice 3 — Diagnostic\n\nUn collègue n'arrive pas à faire `cd /srv/projet` alors que `ls -ld /srv/projet` affiche `drw-r--r-- 2 admin dev 4096 …` et qu'il est membre du groupe `dev`. Expliquez le problème et proposez une correction.\n\n```solution-text\nLe groupe dev a seulement le droit r (r--) sur le dossier : il peut lister les noms, mais sans x\nil ne peut pas y entrer ni accéder aux fichiers. Il manque aussi x au propriétaire.\nCorrection (par le propriétaire admin ou avec sudo) : chmod 750 /srv/projet\n→ drwxr-x--- : admin fait tout, le groupe dev peut entrer et lire, les autres n'ont aucun accès.\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "89f1697c-b950-5c76-8840-6780b99e3aa2",
+     "slug": "proprietaires-droits-speciaux",
+     "title": "Propriétaires, droits spéciaux et bonnes pratiques",
+     "summary": "chown, chgrp, setuid, setgid, sticky bit et audit des droits.",
+     "content_md": "## Préparer le dossier d'exercice\n\n```bash\nrm -rf ~/atelier && mkdir -p ~/atelier/site ~/atelier/cles && cd ~/atelier\necho \"<h1>Accueil</h1>\" > site/index.html\necho \"cle-de-demonstration\" > cles/serveur.key\nchmod 666 site/index.html\nchmod 644 cles/serveur.key\n```\n\n## Changer de propriétaire : `chown` et `chgrp`\n\nSeul `root` peut donner un fichier à un autre utilisateur : ces commandes s'utilisent donc avec `sudo`.\n\n```bash\nsudo chown karim rapport.txt\nsudo chown karim:comptabilite rapport.txt\nsudo chgrp www-data /var/www/site/index.html\nsudo chown -R www-data:www-data /var/www/site\n```\n\n| Commande | Effet |\n|---|---|\n| `chown utilisateur fichier` | change le propriétaire |\n| `chown utilisateur:groupe fichier` | change le propriétaire et le groupe |\n| `chgrp groupe fichier` | change seulement le groupe |\n| `-R` | applique le changement à tout le contenu d'un dossier |\n\n> `chown -R` et `chmod -R` agissent sur des milliers de fichiers d'un coup : une erreur de chemin (par exemple `/` au lieu de `./`) peut rendre un système inutilisable. Relisez la commande avant de valider.\n\nUn utilisateur ordinaire peut tout de même changer le groupe de **ses** fichiers vers un groupe dont il est membre, avec `chgrp`.\n\n## Partager un dossier avec un groupe\n\nCas classique : l'équipe `dev` doit pouvoir lire et modifier les fichiers de `/srv/projet`, et personne d'autre ne doit y accéder. La recette :\n\n```bash\nsudo groupadd dev\nsudo usermod -aG dev sophie\nsudo mkdir /srv/projet\nsudo chgrp dev /srv/projet\nsudo chmod 2770 /srv/projet\n```\n\nLe `2` en tête du mode active le **setgid** sur le dossier, expliqué ci-dessous : les fichiers créés dedans appartiendront au groupe `dev` et non au groupe principal de leur créateur.\n\n## Les droits spéciaux\n\nTrois droits supplémentaires complètent `rwx`. En octal, ils forment un quatrième chiffre placé **devant** les trois autres.\n\n| Droit | Octal | Sur un fichier exécutable | Sur un dossier | Affichage |\n|---|---|---|---|---|\n| setuid | 4000 | s'exécute avec les droits du **propriétaire** du fichier | (sans effet sous Linux) | `s` à la place du `x` du propriétaire |\n| setgid | 2000 | s'exécute avec les droits du **groupe** du fichier | les nouveaux fichiers héritent du groupe du dossier | `s` à la place du `x` du groupe |\n| sticky bit | 1000 | (sans effet) | seul le propriétaire d'un fichier peut le supprimer | `t` à la place du `x` des autres |\n\n### Le setuid : l'exemple de `passwd`\n\nComment un utilisateur ordinaire peut-il changer son mot de passe, alors que `/etc/shadow` n'est modifiable que par `root` ? Grâce au setuid de la commande `passwd` :\n\n```bash\nls -l /usr/bin/passwd\n```\n\n```text\n-rwsr-xr-x 1 root root 64152 May 30  2024 /usr/bin/passwd\n```\n\nLe `s` signale que le programme s'exécute avec les droits de son propriétaire, `root`. La taille et la date dépendent de la version installée.\n\n> Un programme setuid `root` mal écrit permet à n'importe qui de devenir administrateur : c'est une cible privilégiée des attaquants. Lors d'un audit, on liste ces fichiers et on vérifie que chacun est légitime.\n\n```bash\nfind /usr/bin -perm -4000 2>/dev/null | sort\n```\n\n```text\n/usr/bin/chfn\n/usr/bin/chsh\n/usr/bin/fusermount3\n/usr/bin/gpasswd\n/usr/bin/mount\n/usr/bin/newgrp\n/usr/bin/passwd\n/usr/bin/su\n/usr/bin/sudo\n/usr/bin/umount\n```\n\n`-perm -4000` signifie « au moins le bit setuid ». Cette liste a été obtenue sur un Ubuntu minimal : la vôtre dépend des logiciels installés.\n\n### Le sticky bit : l'exemple de `/tmp`\n\nTout le monde peut écrire dans `/tmp`, mais personne ne doit pouvoir y supprimer les fichiers des autres :\n\n```bash\nls -ld /tmp\n```\n\n```text\ndrwxrwxrwt 3601 root root 131072 Dec  3 13:17 /tmp\n```\n\nLe `t` final est le sticky bit. Le nombre de liens et la taille du dossier varient beaucoup d'une machine à l'autre.\n\n### Les poser vous-même\n\nVous pouvez poser ces droits sur vos propres dossiers :\n\n```bash\ncd ~/atelier\nmkdir equipe depot\nchmod 2775 equipe\nchmod 1777 depot\nls -ld equipe depot\n```\n\n```text\ndrwxrwxrwt 2 sophie sophie 4096 Dec  3 13:19 depot\ndrwxrwsr-x 2 sophie sophie 4096 Dec  3 13:19 equipe\n```\n\nOn retrouve le `s` dans le triplet du groupe de `equipe` et le `t` à la fin de `depot`. Si le droit `x` sous-jacent est absent, la lettre s'affiche en majuscule (`S`, `T`) : c'est généralement le signe d'une erreur de configuration.\n\n## Auditer les droits avec `find`\n\n`find -perm` repère les fichiers dont les droits posent problème. Deux formes à connaître :\n\n| Écriture | Sens |\n|---|---|\n| `-perm -o=w` (ou `-perm -002`) | **tous** les droits indiqués sont présents : ici, écriture pour les autres |\n| `-perm /g=r,o=r` (ou `-perm /044`) | **au moins un** des droits indiqués est présent |\n\nDans l'atelier, `site/index.html` est modifiable par tout le monde (`666`) et la clé `cles/serveur.key` est lisible par tous (`644`) : deux erreurs classiques.\n\n```bash\ncd ~/atelier\nfind . -type f -perm -o=w\nfind cles -name \"*.key\" -perm /g=r,o=r\n```\n\n```text\n./site/index.html\ncles/serveur.key\n```\n\nCorrigeons, puis vérifions que les deux recherches ne trouvent plus rien :\n\n```bash\ncd ~/atelier\nchmod 644 site/index.html\nchmod 600 cles/serveur.key\nfind . -type f -perm -o=w\nfind cles -name \"*.key\" -perm /g=r,o=r\nstat -c \"%A %n\" site/index.html cles/serveur.key\n```\n\n```text\n-rw-r--r-- site/index.html\n-rw------- cles/serveur.key\n```\n\n## La configuration de sudo\n\nLes autorisations de `sudo` sont définies dans `/etc/sudoers` et dans les fichiers de `/etc/sudoers.d/`. On ne les modifie **jamais** avec un éditeur ordinaire, mais avec `visudo`, qui vérifie la syntaxe avant d'enregistrer : une erreur dans ce fichier peut bloquer tout accès administrateur.\n\n```bash\nsudo visudo -f /etc/sudoers.d/sauvegarde\n```\n\nSur Ubuntu, la ligne `%sudo ALL=(ALL:ALL) ALL` du fichier `/etc/sudoers` donne tous les droits aux membres du groupe `sudo` (le `%` désigne un groupe). On peut accorder des droits beaucoup plus restreints, par exemple une seule commande à un seul utilisateur.\n\n## Les bonnes pratiques\n\n- **Moindre privilège** : donnez à chaque compte et à chaque service le minimum nécessaire.\n- Utilisez `sudo` commande par commande plutôt qu'une session `root` permanente.\n- Partagez par **groupes** (`chgrp` + `chmod 2770`) plutôt qu'en ouvrant les droits aux « autres ».\n- Fichiers secrets (clés, configurations avec mots de passe) en `600`, dossier `~/.ssh` en `700`.\n- Jamais de `chmod 777` ni de `chmod -R` lancé sans relecture.\n- Auditez régulièrement : fichiers modifiables par tous, programmes setuid, membres du groupe `sudo`.\n\n## À retenir\n\n- `chown utilisateur:groupe` et `chgrp` changent le propriétaire et le groupe (avec `sudo`).\n- setuid (`4000`, `s` chez le propriétaire) : le programme s'exécute avec les droits de son propriétaire.\n- setgid (`2000`) sur un dossier : les nouveaux fichiers héritent de son groupe.\n- sticky bit (`1000`, `t`) : dans un dossier partagé, chacun ne supprime que ses fichiers.\n- `find -perm` audite les droits ; `visudo` est le seul moyen sûr de modifier la configuration de sudo.\n\n## Exercices\n\n### Exercice 1 — Lire des droits spéciaux\n\nQue signifient `-rwsr-xr-x` sur un programme, `drwxrwsr-x` et `drwxrwxrwt` sur des dossiers ? Donnez le mode octal de chacun.\n\n```solution-text\n- -rwsr-xr-x (4755) : programme setuid, il s'exécute avec les droits de son propriétaire.\n- drwxrwsr-x (2775) : dossier setgid, les fichiers créés dedans héritent de son groupe.\n- drwxrwxrwt (1777) : dossier ouvert à tous avec sticky bit (comme /tmp) : chacun ne peut supprimer\n  que ses propres fichiers.\n```\n\n### Exercice 2 — Préparer un dossier d'équipe\n\nÉcrivez les commandes qui créent `/srv/compta`, le confient au groupe `comptabilite`, permettent aux membres du groupe de tout y faire en héritant du groupe, et interdisent tout accès aux autres.\n\n```solution-text\nsudo mkdir /srv/compta\nsudo chgrp comptabilite /srv/compta\nsudo chmod 2770 /srv/compta\n\n2 = setgid (héritage du groupe), 7 = rwx pour le propriétaire, 7 = rwx pour le groupe, 0 = rien pour les autres.\n```\n\n### Exercice 3 — Mini-audit\n\nDans `~/atelier`, créez un fichier `public.txt` en `666`, puis écrivez la commande qui retrouve tous les fichiers modifiables par les autres et corrigez-les en `644`.\n\n```solution-bash\ncd ~/atelier\ntouch public.txt\nchmod 666 public.txt\nfind . -type f -perm -o=w\n# ./public.txt\nfind . -type f -perm -o=w -exec chmod 644 {} +\nfind . -type f -perm -o=w\n# (plus aucun résultat)\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "adc395f6-d8a4-5c92-a47f-b1d3ee5b5ff0",
+    "title": "Quiz — Utilisateurs, groupes et droits",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "2edfc39b-af5a-50ef-be46-97c4cbdfbf1b",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel est l'UID de l'administrateur root ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4aa971c0-4298-56e6-b3b5-bb62735ea4e8",
+        "position": 1,
+        "label": "0"
+       },
+       {
+        "id": "5210d170-bed0-541d-9993-3e58ba2d8b85",
+        "position": 2,
+        "label": "1"
+       },
+       {
+        "id": "72d24308-1b96-56c8-b04b-8146715f59c0",
+        "position": 3,
+        "label": "1000"
+       },
+       {
+        "id": "c7e58704-612f-530b-a4db-020e7e011af8",
+        "position": 4,
+        "label": "65534"
+       }
+      ],
+      "correct": [
+       "4aa971c0-4298-56e6-b3b5-bb62735ea4e8"
+      ],
+      "explanation": "root a toujours l'UID 0 : c'est ce numéro, et non le nom, qui donne tous les droits. Sur Ubuntu, les comptes humains commencent en général à 1000."
+     },
+     {
+      "id": "957edc91-ae32-58a7-aa6c-2f65963baeb9",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que contient le fichier /etc/shadow ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5680c1f3-6a0a-5f21-a4e1-3b9248a09b7a",
+        "position": 1,
+        "label": "La liste des groupes"
+       },
+       {
+        "id": "0dc341c1-ea38-5551-bac3-3db2c7bfc535",
+        "position": 2,
+        "label": "Les clés SSH des utilisateurs"
+       },
+       {
+        "id": "a6e2dbd3-51a4-5448-8ea1-bf3ba6caa1be",
+        "position": 3,
+        "label": "Les mots de passe en clair"
+       },
+       {
+        "id": "2933a201-54dc-50f3-b0d7-9457059afbc6",
+        "position": 4,
+        "label": "Les empreintes des mots de passe"
+       }
+      ],
+      "correct": [
+       "2933a201-54dc-50f3-b0d7-9457059afbc6"
+      ],
+      "explanation": "/etc/shadow stocke les empreintes (hachages) des mots de passe, jamais les mots de passe en clair. Il n'est lisible que par root et le groupe shadow, contrairement à /etc/passwd."
+     },
+     {
+      "id": "ebe95e28-8c09-54f0-8636-438b32622bcc",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Pourquoi le -a est-il indispensable dans sudo usermod -aG docker sophie ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fc1108b6-0633-5f03-b1a6-a99520eb3141",
+        "position": 1,
+        "label": "Il ajoute le groupe sans retirer les groupes secondaires existants"
+       },
+       {
+        "id": "4bcbf6d3-f9f5-584d-85c4-2342b7e590cc",
+        "position": 2,
+        "label": "Il active immédiatement le groupe"
+       },
+       {
+        "id": "266333ce-4db1-51cb-91f4-213baa52cabc",
+        "position": 3,
+        "label": "Il crée le groupe s'il n'existe pas"
+       },
+       {
+        "id": "960a6ed0-53af-5c56-b30f-d73650e4f23b",
+        "position": 4,
+        "label": "Il applique la modification à tous les utilisateurs"
+       }
+      ],
+      "correct": [
+       "fc1108b6-0633-5f03-b1a6-a99520eb3141"
+      ],
+      "explanation": "Sans -a (append), -G remplace toute la liste des groupes secondaires : l'utilisateur pourrait perdre par exemple le groupe sudo. Le changement prend effet à la prochaine connexion."
+     },
+     {
+      "id": "18a9fbcf-b18d-5d5e-ba6d-124198abe4c2",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que signifient les droits -rw-r----- ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "32d9bef6-e9b9-5e53-9a5c-6b8d49bb640f",
+        "position": 1,
+        "label": "Tout le monde peut lire, le propriétaire peut écrire"
+       },
+       {
+        "id": "c7f4ce78-78fa-5147-91b4-73554f4e394f",
+        "position": 2,
+        "label": "Le propriétaire lit et écrit, le groupe lit, les autres n'ont aucun droit"
+       },
+       {
+        "id": "0d34bd11-ca80-5bc6-9ed1-9d188f190357",
+        "position": 3,
+        "label": "Le propriétaire lit, le groupe écrit"
+       },
+       {
+        "id": "507e0900-5cd5-5aef-8947-07603ac32cf4",
+        "position": 4,
+        "label": "Le fichier est exécutable par le groupe"
+       }
+      ],
+      "correct": [
+       "c7f4ce78-78fa-5147-91b4-73554f4e394f"
+      ],
+      "explanation": "Après le type (-), les triplets se lisent propriétaire (rw-), groupe (r--), autres (---). C'est le mode 640."
+     },
+     {
+      "id": "6554a46c-764e-50de-b12f-effd40508338",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quel mode octal correspond à rwxr-xr-x ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "10d77be4-e070-5b77-b580-b92e352a9604",
+        "position": 1,
+        "label": "644"
+       },
+       {
+        "id": "965a6f74-9712-5361-a8ea-720a0ad4a8c1",
+        "position": 2,
+        "label": "711"
+       },
+       {
+        "id": "df60662d-56e1-5b58-a87f-8fd9e16d311f",
+        "position": 3,
+        "label": "755"
+       },
+       {
+        "id": "c39ac081-3c21-56c8-b2d6-6767cfadad5c",
+        "position": 4,
+        "label": "775"
+       }
+      ],
+      "correct": [
+       "df60662d-56e1-5b58-a87f-8fd9e16d311f"
+      ],
+      "explanation": "r = 4, w = 2, x = 1 : rwx = 7, r-x = 5, r-x = 5, soit 755, le mode habituel des scripts et des dossiers partagés en lecture."
+     },
+     {
+      "id": "a77dbdac-9562-5b9b-8ff6-026d6ddf454a",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Sur un dossier, que permettent les droits suivants ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6b3ef534-1064-5f70-8a44-5af0ddbebd8f",
+        "position": 1,
+        "label": "x : entrer dans le dossier (cd) et accéder à son contenu"
+       },
+       {
+        "id": "23dab6d8-5ab2-5b60-a036-b7d40dda2afd",
+        "position": 2,
+        "label": "r : lister les noms des fichiers qu'il contient"
+       },
+       {
+        "id": "784719fb-9f12-50f8-a2b5-4cc62a94a7d7",
+        "position": 3,
+        "label": "w : créer, renommer ou supprimer des fichiers dedans"
+       },
+       {
+        "id": "7fe87871-ff9f-5286-a1fd-ce9f0330f135",
+        "position": 4,
+        "label": "x : exécuter tous les fichiers du dossier"
+       }
+      ],
+      "correct": [
+       "6b3ef534-1064-5f70-8a44-5af0ddbebd8f",
+       "23dab6d8-5ab2-5b60-a036-b7d40dda2afd",
+       "784719fb-9f12-50f8-a2b5-4cc62a94a7d7"
+      ],
+      "explanation": "Sur un dossier, r liste les noms, w modifie la liste des fichiers et x permet d'y entrer. Le droit x d'un dossier ne rend pas ses fichiers exécutables : chaque fichier a ses propres droits."
+     },
+     {
+      "id": "944c8af8-5704-5d3e-8f01-1d3abc45c4dc",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Un développeur propose chmod 777 pour régler un problème d'accès à un fichier de configuration. Que répondez-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "11b49e4c-1154-56eb-b0f8-af28a0ecbeb2",
+        "position": 1,
+        "label": "C'est la solution standard"
+       },
+       {
+        "id": "a37cf8b7-9380-5ac1-9a58-8e07c3e5a15f",
+        "position": 2,
+        "label": "Il suffit de renommer le fichier"
+       },
+       {
+        "id": "f3b8e11c-6335-543a-a45e-ca652ba0921f",
+        "position": 3,
+        "label": "Il faut plutôt utiliser chmod 000"
+       },
+       {
+        "id": "55b92aff-1424-5c0f-bf2c-4ed1b42d3143",
+        "position": 4,
+        "label": "Il vaut mieux identifier le compte ou le groupe qui a besoin de l'accès et lui donner seulement ce droit"
+       }
+      ],
+      "correct": [
+       "55b92aff-1424-5c0f-bf2c-4ed1b42d3143"
+      ],
+      "explanation": "777 donne tous les droits à tous les comptes de la machine, y compris un service compromis. Le principe du moindre privilège impose de cibler le bon propriétaire ou le bon groupe."
+     },
+     {
+      "id": "9e74ca88-447d-5856-82d3-65648ee7896d",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que permet le bit setuid sur /usr/bin/passwd ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "87debe06-0e1c-56e9-8d29-fcba3dcea1b1",
+        "position": 1,
+        "label": "D'empêcher sa suppression"
+       },
+       {
+        "id": "d445c2d4-ddbd-5044-8df6-37ab1f363a55",
+        "position": 2,
+        "label": "De le rendre invisible"
+       },
+       {
+        "id": "45b00d19-55a5-53ea-bebb-cfda20d1a5de",
+        "position": 3,
+        "label": "D'exécuter le programme avec les droits de son propriétaire, root"
+       },
+       {
+        "id": "c70a96ad-9d2e-5c69-bce8-d655e7ce9f97",
+        "position": 4,
+        "label": "De partager le fichier avec un groupe"
+       }
+      ],
+      "correct": [
+       "45b00d19-55a5-53ea-bebb-cfda20d1a5de"
+      ],
+      "explanation": "Le setuid (s à la place du x du propriétaire) fait tourner le programme avec les droits du propriétaire du fichier, root : c'est ainsi qu'un utilisateur peut modifier son mot de passe dans /etc/shadow."
+     },
+     {
+      "id": "f7916c83-21df-56af-a457-de8b7081677d",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "Dans /tmp (drwxrwxrwt), tout utilisateur peut supprimer les fichiers des autres.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f7fe7e0a-5f49-5990-aa29-712a224cd7fa",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "c90688d5-295f-5d03-bfb8-e872048a4e7b",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "c90688d5-295f-5d03-bfb8-e872048a4e7b"
+      ],
+      "explanation": "Le t final est le sticky bit : dans un dossier ouvert en écriture à tous, seul le propriétaire d'un fichier (ou root) peut le supprimer ou le renommer."
+     },
+     {
+      "id": "c2405450-e091-5f49-bd85-cfec498c2958",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Avec umask 0002, quels droits reçoit un nouveau fichier ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "87abce7e-134a-5633-b0af-a73350ced54f",
+        "position": 1,
+        "label": "rw-rw-r-- (664)"
+       },
+       {
+        "id": "baba511a-5d9a-5432-8e90-d90cdcaba6c3",
+        "position": 2,
+        "label": "rw-r--r-- (644)"
+       },
+       {
+        "id": "905324a1-4c8f-58b7-8ce2-179a7b052047",
+        "position": 3,
+        "label": "rwxrwxr-x (775)"
+       },
+       {
+        "id": "23bc5786-40d7-56d6-8d0b-4ec951ed21e1",
+        "position": 4,
+        "label": "rw------- (600)"
+       }
+      ],
+      "correct": [
+       "87abce7e-134a-5633-b0af-a73350ced54f"
+      ],
+      "explanation": "Un fichier part de 666 auquel on retire le masque 002 : 664. Un dossier part de 777 et reçoit 775. Avec 0022, on obtiendrait 644 et 755."
+     }
+    ]
+   }
+  },
+  {
+   "id": "576bf9ce-8092-5cc4-99a9-8fbc27c57417",
+   "position": 4,
+   "title": "Processus, paquets et système",
+   "description": "Surveiller les processus, installer des logiciels, gérer les services, le disque et le réseau.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "0a5fab65-64c0-5783-947c-cec6f603fbd3",
+     "slug": "processus-signaux",
+     "title": "Processus et signaux",
+     "summary": "ps, top, tâches de fond, jobs, kill et les principaux signaux.",
+     "content_md": "## Qu'est-ce qu'un processus ?\n\nUn **programme** est un fichier sur le disque (`/usr/bin/sleep`, par exemple). Lorsqu'on le lance, le système crée un **processus** : le programme en cours d'exécution, avec sa mémoire et son état. Le même programme peut tourner dans plusieurs processus à la fois.\n\nChaque processus possède :\n\n- un **PID** (*process identifier*), numéro unique tant qu'il tourne ;\n- un **PPID**, le PID de son processus **parent** (celui qui l'a lancé) : quand vous tapez une commande, le parent est votre shell ;\n- un **utilisateur** propriétaire, dont il a les droits ;\n- un **état** : en cours d'exécution, endormi, arrêté…\n\nAu démarrage, le noyau lance un premier processus (PID 1, `systemd` sur Ubuntu), ancêtre de tous les autres.\n\n## Lister les processus : `ps`\n\nSans option, `ps` affiche les processus lancés depuis votre terminal :\n\n```bash\nps\n```\n\n```text\n  PID TTY          TIME CMD\n26361 pts/0    00:00:00 bash\n26363 pts/0    00:00:00 ps\n```\n\nLes PID sont attribués par le système : les vôtres seront différents. On y voit le shell `bash` et la commande `ps` elle-même. L'option `-o` choisit les colonnes, et `$$` désigne le PID du shell courant :\n\n```bash\nps -o pid,ppid,stat,comm\necho $$\n```\n\n```text\n  PID  PPID STAT COMMAND\n26367 26366 Ss+  bash\n26370 26367 R+   ps\n26367\n```\n\nLe PPID de `ps` est bien le PID de `bash` : c'est le shell qui l'a lancé. Dans la colonne `STAT`, `S` signifie endormi (*sleeping*, en attente), `R` en cours d'exécution (*running*) ; d'autres lettres précisent l'état.\n\nPour voir **tous** les processus du système, on utilise `ps aux` (syntaxe héritée de BSD, sans tiret) :\n\n```bash\nps aux | head -n 5\nps aux | grep sshd\n```\n\n| Colonne | Sens |\n|---|---|\n| `USER` | propriétaire du processus |\n| `PID` | identifiant |\n| `%CPU`, `%MEM` | part du processeur et de la mémoire utilisés |\n| `STAT` | état |\n| `START`, `TIME` | heure de lancement, temps processeur consommé |\n| `COMMAND` | commande complète |\n\nLa sortie dépend entièrement de la machine. `pgrep nom` affiche directement les PID des processus dont le nom correspond.\n\n## Surveiller en direct : `top` et `htop`\n\n`top` affiche les processus en temps réel, triés par consommation du processeur, avec en en-tête la charge du système et l'utilisation de la mémoire. Touches utiles : `M` trie par mémoire, `P` par processeur, `k` envoie un signal à un processus, `q` quitte.\n\n```bash\ntop\n```\n\n`htop` offre la même chose en plus lisible (couleurs, souris) ; il s'installe avec `sudo apt install htop` (leçon suivante).\n\n## Premier plan et arrière-plan\n\nUne commande lancée normalement occupe le terminal jusqu'à sa fin : elle est au **premier plan** (*foreground*). Ajoutez `&` à la fin pour la lancer en **arrière-plan** (*background*) et garder la main :\n\n```bash\nsleep 300 &\njobs\n```\n\n```text\n[1]+  Running                 sleep 300 &\n```\n\nDans un terminal interactif, le shell affiche aussi, au lancement, une ligne du type `[1] 12345` : le numéro de **tâche** (*job*) entre crochets, puis le PID.\n\n| Commande | Effet |\n|---|---|\n| `commande &` | lance en arrière-plan |\n| `jobs` | liste les tâches du terminal |\n| `Ctrl` + `Z` | suspend la tâche au premier plan |\n| `bg %1` | relance la tâche 1 en arrière-plan |\n| `fg %1` | ramène la tâche 1 au premier plan |\n| `Ctrl` + `C` | interrompt la tâche au premier plan |\n\n> Les tâches d'arrière-plan sont liées au terminal : en le fermant, vous les arrêtez en général aussi. Pour un traitement long qui doit survivre à la déconnexion, on utilise `nohup commande &`, un multiplexeur comme `tmux`, ou mieux un service (leçon suivante).\n\n## Envoyer un signal : `kill`\n\nMalgré son nom, `kill` **envoie un signal** à un processus. Les plus importants :\n\n| Signal | Numéro | Effet |\n|---|---|---|\n| `SIGTERM` | 15 | demande poliment de s'arrêter (défaut de `kill`) ; le programme peut faire le ménage |\n| `SIGKILL` | 9 | arrêt immédiat et forcé par le noyau, impossible à ignorer |\n| `SIGINT` | 2 | interruption, envoyé par `Ctrl` + `C` |\n| `SIGHUP` | 1 | « fin de terminal » ; beaucoup de services l'utilisent pour relire leur configuration |\n| `SIGSTOP` / `SIGCONT` | 19 / 18 | suspendre / reprendre (sur Linux x86) |\n\n`kill -l` traduit un numéro en nom :\n\n```bash\nkill -l 15\nkill -l 9\n```\n\n```text\nTERM\nKILL\n```\n\nOn désigne la cible par son PID ou, dans le même terminal, par son numéro de tâche. Arrêtons la tâche `sleep 300` lancée plus haut ; `jobs -l` affiche aussi son PID (le vôtre sera différent) :\n\n```bash\njobs -l\nkill %1\nsleep 1\njobs\n```\n\n```text\n[1]+ 28456 Running                 sleep 300 &\n```\n\n`kill %1` a envoyé SIGTERM à la tâche 1, qui s'est terminée : le second `jobs` n'affiche plus rien. Dans un terminal interactif, le shell signale en outre la fin de la tâche juste avant l'invite suivante, par une ligne du type `[1]+  Terminated  sleep 300`. Avec un PID, on écrit `kill 12345` (SIGTERM), puis, si le processus ne répond pas, `kill -9 12345`.\n\n> Commencez toujours par `SIGTERM` : `SIGKILL` coupe le programme sans lui laisser le temps d'enregistrer ses données ni de fermer ses fichiers. Et vous ne pouvez envoyer un signal qu'à **vos** processus ; ceux des autres utilisateurs demandent `sudo`.\n\n`pkill nom` et `killall nom` envoient un signal à tous les processus portant ce nom : pratique mais risqué si le nom est trop général.\n\n## Priorités : `nice`\n\nChaque processus a une **priorité** réglable, la valeur *nice*, de -20 (le plus prioritaire) à 19 (le plus « gentil » envers les autres). Un utilisateur ordinaire peut seulement baisser la priorité de ses processus :\n\n```bash\nnice -n 10 tar czf ~/atelier.tar.gz -C ~ atelier\n```\n\nCette commande archive le dossier d'exercice avec une priorité abaissée : le reste du système reste fluide pendant la compression.\n\nLes valeurs négatives et `renice` sur les processus des autres demandent `sudo`.\n\n## À retenir\n\n- Un processus est un programme en cours d'exécution, identifié par son PID ; son parent est désigné par le PPID.\n- `ps` (votre terminal), `ps aux` (tout le système), `pgrep`, `top`/`htop` (temps réel).\n- `&` lance en arrière-plan ; `jobs`, `fg`, `bg` et `Ctrl` + `Z` gèrent les tâches du terminal.\n- `kill` envoie un signal : SIGTERM (15) d'abord, SIGKILL (9) en dernier recours.\n- `nice` abaisse la priorité d'un traitement lourd.\n\n## Exercices\n\n### Exercice 1 — Identifier son shell\n\nAffichez le PID de votre shell, puis lancez `ps -o pid,ppid,comm` et vérifiez que le PPID de `ps` correspond.\n\n```solution-bash\necho $$\nps -o pid,ppid,comm\n# Le PPID de la ligne ps est égal au nombre affiché par echo $$ : le shell a lancé ps.\n```\n\n### Exercice 2 — Gérer une tâche\n\nLancez `sleep 600` au premier plan, suspendez-le, relancez-le en arrière-plan, vérifiez avec `jobs`, puis arrêtez-le proprement.\n\n```solution-text\nsleep 600          (le terminal est occupé)\nCtrl + Z           → [1]+  Stopped   sleep 600\nbg %1              → la tâche repart en arrière-plan\njobs               → [1]+  Running   sleep 600 &\nkill %1            → envoie SIGTERM ; le shell signale ensuite Terminated\n```\n\n### Exercice 3 — Un processus récalcitrant\n\nUn programme `rapport` ne répond plus. Décrivez la démarche pour l'arrêter.\n\n```solution-text\n1. Trouver son PID : pgrep -l rapport (ou ps aux | grep rapport).\n2. Demander l'arrêt : kill PID (SIGTERM), puis attendre quelques secondes.\n3. Vérifier : pgrep rapport. S'il tourne encore : kill -9 PID (SIGKILL), en sachant\n   que les données non enregistrées seront perdues.\n4. Si le processus appartient à un autre utilisateur ou à un service : sudo kill PID,\n   ou mieux sudo systemctl restart <service> pour un service.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "a24ae19d-39d6-5a7f-ab39-97aaa1189ec1",
+     "slug": "paquets-services-journaux",
+     "title": "Paquets, services et journaux",
+     "summary": "apt, systemctl, journalctl et planification avec cron.",
+     "content_md": "## Installer des logiciels : les paquets\n\nSous Linux, on installe rarement un logiciel en téléchargeant un fichier sur un site web. On passe par le **gestionnaire de paquets** de la distribution. Un **paquet** contient le logiciel, ses fichiers de configuration et la liste de ses **dépendances** (les autres paquets dont il a besoin). Les paquets proviennent de **dépôts** (*repositories*) : des serveurs maintenus par la distribution, dont le contenu est signé numériquement.\n\n| Famille | Distributions | Gestionnaire | Format |\n|---|---|---|---|\n| Debian | Debian, Ubuntu, Mint, Kali | `apt` (et `dpkg` en bas niveau) | `.deb` |\n| Red Hat | Fedora, RHEL, Rocky Linux | `dnf` (et `rpm` en bas niveau) | `.rpm` |\n| Arch | Arch Linux | `pacman` | |\n\n> Installer depuis les dépôts officiels est aussi une mesure de sécurité : les paquets sont vérifiés et les mises à jour de sécurité arrivent par le même canal. Méfiez-vous des scripts d'installation trouvés en ligne, à copier-coller avec `sudo`.\n\nToutes les commandes `apt` de cette leçon qui modifient le système demandent `sudo`. Elles n'ont pas été exécutées pour préparer cette leçon (elles modifieraient la machine et demandent un accès réseau) : leur effet est décrit, sans reproduire de sortie.\n\n## Les commandes `apt` essentielles\n\n```bash\nsudo apt update\nsudo apt upgrade\n```\n\n- `apt update` **télécharge la liste** des paquets disponibles depuis les dépôts. Il n'installe rien.\n- `apt upgrade` **installe les nouvelles versions** des paquets déjà présents, d'après cette liste.\n\nOn les lance donc toujours dans cet ordre. Pour installer, supprimer ou chercher :\n\n```bash\nsudo apt install htop tree\nsudo apt remove tree\nsudo apt purge tree\nsudo apt autoremove\napt search \"disk usage\"\napt show htop\n```\n\n| Commande | Effet |\n|---|---|\n| `apt install paquet` | installe le paquet et ses dépendances (confirmation demandée) |\n| `apt remove paquet` | désinstalle en gardant les fichiers de configuration |\n| `apt purge paquet` | désinstalle **et** supprime la configuration |\n| `apt autoremove` | supprime les dépendances devenues inutiles |\n| `apt search mot` | cherche dans les noms et descriptions (sans `sudo`) |\n| `apt show paquet` | affiche la description, la version, les dépendances (sans `sudo`) |\n| `apt list --installed` | liste les paquets installés |\n\nPour savoir quel programme se cache derrière une commande, ou si elle est installée, `command -v` est un réflexe simple :\n\n```bash\ncommand -v bash\ncommand -v commande-inexistante || echo \"Non installée\"\n```\n\n```text\n/usr/bin/bash\nNon installée\n```\n\nEt pour connaître la distribution et sa version, lisez `/etc/os-release` :\n\n```bash\nhead -n 2 /etc/os-release\n```\n\n```text\nPRETTY_NAME=\"Ubuntu 24.04.5 LTS\"\nNAME=\"Ubuntu\"\n```\n\nCette sortie provient de la machine utilisée pour préparer la leçon ; la vôtre indique votre propre version.\n\n## Les services et `systemctl`\n\nUn **service** (ou *démon*, *daemon*) est un programme qui tourne en arrière-plan sans interface : serveur web, serveur SSH, planificateur de tâches… Sur Ubuntu comme sur la plupart des distributions actuelles, ils sont gérés par **systemd**, que l'on pilote avec `systemctl`.\n\n```bash\nsystemctl status ssh\nsudo systemctl restart ssh\nsudo systemctl enable --now nginx\nsystemctl list-units --type=service --state=running\n```\n\n| Commande | Effet |\n|---|---|\n| `systemctl status nom` | état du service (actif ou non, PID, dernières lignes de journal) |\n| `start` / `stop` | démarre / arrête maintenant |\n| `restart` | arrête puis redémarre (après une modification de configuration) |\n| `reload` | relit la configuration sans couper le service, si le service le permet |\n| `enable` / `disable` | active / désactive le démarrage automatique au boot |\n| `enable --now` | active au démarrage **et** démarre tout de suite |\n| `is-active nom` | répond simplement `active` ou `inactive` |\n\n> `start` et `enable` sont indépendants : un service démarré mais non activé ne redémarrera pas après un redémarrage de la machine ; un service activé mais non démarré ne tourne pas encore.\n\nLe nom exact d'un service dépend de la distribution : le serveur SSH s'appelle `ssh` sur Ubuntu et `sshd` sur Fedora, par exemple.\n\n## Les journaux : `journalctl` et `/var/log`\n\nsystemd centralise les messages des services dans un **journal**, consulté avec `journalctl` :\n\n```bash\njournalctl -u ssh\njournalctl -u ssh --since \"1 hour ago\"\njournalctl -p err -b\njournalctl -f\n```\n\n| Option | Effet |\n|---|---|\n| `-u nom` | messages d'un seul service (*unit*) |\n| `--since`, `--until` | fenêtre de temps (`\"2026-11-02 08:00\"`, `\"yesterday\"`, `\"1 hour ago\"`) |\n| `-p err` | seulement les messages de priorité « erreur » ou plus grave |\n| `-b` | depuis le dernier démarrage |\n| `-f` | suivi en direct, comme `tail -f` |\n| `-n 50` | les 50 dernières lignes |\n\nBeaucoup de journaux existent aussi sous forme de fichiers texte dans `/var/log`. Sur Ubuntu, on y trouve notamment `syslog` (messages généraux) et `auth.log` (connexions, utilisations de `sudo`), dont la lecture demande en général d'appartenir au groupe `adm` ou d'utiliser `sudo`. Tous les outils du module 2 s'y appliquent :\n\n```bash\nsudo grep \"Failed password\" /var/log/auth.log | tail -n 5\n```\n\nCette commande montre les derniers échecs de connexion SSH par mot de passe : un réflexe de base pour repérer une attaque par force brute.\n\n## Planifier des tâches : `cron`\n\nLe service **cron** exécute des commandes à heure fixe. Chaque utilisateur édite sa table de tâches avec `crontab -e` et la consulte avec `crontab -l`. Une ligne comporte cinq champs de date, puis la commande :\n\n```text\n# minute  heure  jour-du-mois  mois  jour-de-semaine  commande\n30 2 * * * /home/sophie/bin/sauvegarde.sh\n*/15 * * * * /home/sophie/bin/verifier.sh\n0 8 * * 1-5 /home/sophie/bin/rapport.sh\n```\n\n| Champ | Valeurs | Exemple |\n|---|---|---|\n| minute | 0–59 | `30` |\n| heure | 0–23 | `2` |\n| jour du mois | 1–31 | `*` (tous) |\n| mois | 1–12 | `*` |\n| jour de la semaine | 0–7 (0 et 7 = dimanche) | `1-5` (lundi à vendredi) |\n\nCes trois lignes signifient : chaque nuit à 2 h 30 ; toutes les 15 minutes ; à 8 h 00 du lundi au vendredi.\n\n> Une tâche cron s'exécute sans terminal et avec un environnement minimal : utilisez des **chemins absolus** et redirigez la sortie vers un fichier (`>> /home/sophie/cron.log 2>&1`) pour pouvoir diagnostiquer les erreurs.\n\nSur les systèmes récents, les **timers systemd** offrent une alternative à cron, mieux intégrée au journal ; cron reste très répandu et plus simple pour débuter.\n\n## À retenir\n\n- Les logiciels s'installent depuis les dépôts signés de la distribution, via le gestionnaire de paquets.\n- `apt update` (liste) puis `apt upgrade` (mises à jour) ; `install`, `remove`, `purge`, `autoremove`, `search`, `show`.\n- `systemctl status/start/stop/restart/enable` gère les services systemd ; `start` ≠ `enable`.\n- `journalctl -u service`, `-p err`, `--since`, `-f` ; les fichiers de `/var/log` complètent le journal.\n- `crontab -e` planifie des tâches : cinq champs de date, puis la commande avec des chemins absolus.\n\n## Exercices\n\n### Exercice 1 — Installer et vérifier\n\nÉcrivez la suite de commandes qui met à jour la liste des paquets, installe `htop`, vérifie que la commande est disponible, puis la désinstalle avec sa configuration.\n\n```solution-text\nsudo apt update\nsudo apt install htop\ncommand -v htop        → /usr/bin/htop si l'installation a réussi\nsudo apt purge htop\nsudo apt autoremove    (supprime les éventuelles dépendances devenues inutiles)\n```\n\n### Exercice 2 — Un service web\n\nVous venez d'installer le serveur web `nginx` et de modifier sa configuration. Quelles commandes permettent de l'activer au démarrage, de le démarrer immédiatement, de prendre en compte la nouvelle configuration et de consulter ses erreurs de la dernière heure ?\n\n```solution-text\nsudo systemctl enable --now nginx                  (activation au démarrage + démarrage)\nsudo systemctl reload nginx                        (relit la configuration sans coupure ; restart sinon)\nsystemctl status nginx                             (vérifier qu'il est active (running))\njournalctl -u nginx -p err --since \"1 hour ago\"    (erreurs de la dernière heure)\n```\n\n### Exercice 3 — Lire une crontab\n\nQue font ces lignes ? `0 3 * * 0 /opt/outils/nettoyage.sh` et `*/10 9-18 * * 1-5 /opt/outils/ping.sh`\n\n```solution-text\n- 0 3 * * 0 : tous les dimanches à 3 h 00, lance nettoyage.sh.\n- */10 9-18 * * 1-5 : toutes les 10 minutes, de 9 h à 18 h 59, du lundi au vendredi, lance ping.sh\n  (la plage d'heures 9-18 inclut toute l'heure 18 : 18:00, 18:10… 18:50).\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "702688dd-e856-5464-bc91-45524ce96a0c",
+     "slug": "disque-archives-reseau",
+     "title": "Disque, archives et réseau",
+     "summary": "df, du, tar, puis ip, ping, ss, ssh et pare-feu ufw.",
+     "content_md": "## Préparer le dossier d'exercice\n\n```bash\nrm -rf ~/atelier && mkdir -p ~/atelier/site/images ~/atelier/sauvegardes && cd ~/atelier\necho \"<h1>Accueil</h1>\" > site/index.html\necho \"<h1>Contact</h1>\" > site/contact.html\nhead -c 20000 /dev/zero > site/images/logo.png\n```\n\n`/dev/zero` est un fichier spécial qui produit des octets nuls à l'infini : `head -c 20000` en garde 20 000 pour simuler une image.\n\n## L'espace disque : `df` et `du`\n\n`df` (*disk free*) affiche l'espace occupé et disponible sur chaque système de fichiers monté ; `-h` donne des tailles lisibles :\n\n```bash\ndf -h\ndf -h /home\n```\n\nLa sortie dépend évidemment de votre machine. Les colonnes : `Size` (taille), `Used` (occupé), `Avail` (disponible), `Use%` (taux d'occupation) et `Mounted on` (point de montage). Un disque plein à 100 % provoque des pannes en cascade (journaux qui ne s'écrivent plus, bases de données bloquées) : c'est l'une des premières vérifications en cas d'incident.\n\n`du` (*disk usage*) mesure la place occupée par des fichiers et dossiers :\n\n```bash\ncd ~/atelier\ndu -sh site\ndu -h site\n```\n\n```text\n36K     site\n24K     site/images\n36K     site\n```\n\n`-s` donne seulement le total, `-h` des tailles lisibles. Les tailles affichées sont la place réellement occupée sur le disque, qui se compte par blocs (souvent 4 Kio) : un fichier de 17 octets occupe tout de même 4.0K. Les valeurs peuvent légèrement différer selon le système de fichiers.\n\nPour trouver ce qui remplit un disque, combinez `du` et `sort` :\n\n```bash\ndu -sh /var/* 2>/dev/null | sort -h | tail -n 5\n```\n\n`sort -h` sait trier les tailles lisibles (`4.0K` < `12M` < `2G`).\n\n## Les archives : `tar`\n\n`tar` regroupe des fichiers et dossiers dans une seule **archive**, souvent compressée avec gzip (extension `.tar.gz` ou `.tgz`). C'est l'outil standard des sauvegardes et des échanges de fichiers sous Linux.\n\n| Option | Sens |\n|---|---|\n| `c` | créer une archive (*create*) |\n| `t` | lister le contenu |\n| `x` | extraire (*extract*) |\n| `z` | compresser / décompresser avec gzip |\n| `f fichier` | nom de l'archive (toujours en dernier dans le groupe d'options) |\n| `v` | afficher les fichiers traités (*verbose*) |\n| `-C dossier` | se placer dans ce dossier avant d'agir |\n\nCréer une archive compressée du site :\n\n```bash\ncd ~/atelier\ntar czf sauvegardes/site.tar.gz site\nls sauvegardes\n```\n\n```text\nsite.tar.gz\n```\n\nLister son contenu sans l'extraire (`sort` rend l'ordre indépendant du système) :\n\n```bash\ncd ~/atelier\ntar tzf sauvegardes/site.tar.gz | sort\n```\n\n```text\nsite/\nsite/contact.html\nsite/images/\nsite/images/logo.png\nsite/index.html\n```\n\nLes 20 000 octets nuls de `logo.png` se compressent extrêmement bien : l'archive est beaucoup plus petite que les fichiers d'origine (vérifiez avec `ls -l sauvegardes`). Une vraie image, déjà compressée, ne gagnerait presque rien.\n\nRestaurer dans un autre dossier avec `-C` :\n\n```bash\ncd ~/atelier\nmkdir restauration\ntar xzf sauvegardes/site.tar.gz -C restauration\nls -R restauration\n```\n\n```text\nrestauration:\nsite\n\nrestauration/site:\ncontact.html  images  index.html\n\nrestauration/site/images:\nlogo.png\n```\n\n> Testez vos sauvegardes : une archive qui n'a jamais été restaurée n'est pas une sauvegarde fiable. Lister son contenu (`tar tzf`) ou la restaurer dans un dossier de test ne coûte que quelques secondes.\n\n`zip` et `unzip` existent aussi sous Linux, surtout pour échanger avec Windows ; ils ne sont pas toujours installés par défaut.\n\n## Les bases du réseau\n\nLes commandes de cette section interrogent ou modifient la configuration réseau ; elles n'ont pas été exécutées pour préparer la leçon et leur sortie dépend entièrement de votre machine.\n\n### Adresses et connectivité\n\n```bash\nip a\nip route\nping -c 4 exemple.fr\n```\n\n- `ip a` (*address*) liste les interfaces réseau et leurs adresses IP : `lo` est l'interface locale (`127.0.0.1`), les autres portent des noms comme `eth0`, `enp0s3` ou `wlp2s0`.\n- `ip route` affiche les routes, dont la **passerelle par défaut** (`default via …`), le routeur vers Internet.\n- `ping -c 4` envoie quatre paquets de test et mesure le temps de réponse. Sans `-c`, il tourne jusqu'à `Ctrl` + `C`. Certains serveurs ne répondent pas au ping par choix : une absence de réponse ne prouve pas qu'ils sont hors ligne.\n\nLes noms d'hôtes sont traduits en adresses par le DNS ; le fichier `/etc/hosts` permet de forcer localement une correspondance.\n\n### Qui écoute sur la machine ? `ss`\n\n```bash\nss -tuln\nsudo ss -tulnp\n```\n\n`ss` liste les connexions et les **ports en écoute** : `-t` TCP, `-u` UDP, `-l` en écoute (*listening*), `-n` numéros au lieu de noms, `-p` programme concerné (avec `sudo` pour tous les voir). Un port en écoute sur `0.0.0.0` ou `[::]` est accessible depuis le réseau ; sur `127.0.0.1`, seulement depuis la machine elle-même. Repérer un port ouvert inattendu est un réflexe de sécurité essentiel.\n\n### Récupérer une page : `curl`\n\n```bash\ncurl -I https://exemple.fr\ncurl -o page.html https://exemple.fr\n```\n\n`-I` affiche seulement les en-têtes de la réponse HTTP (code, type de contenu) ; `-o` enregistre la réponse dans un fichier.\n\n## Se connecter à distance : SSH\n\n**SSH** (*Secure Shell*) ouvre un terminal chiffré sur une machine distante. C'est ainsi qu'on administre la quasi-totalité des serveurs Linux.\n\n```bash\nssh sophie@203.0.113.10\nssh-keygen -t ed25519\nssh-copy-id sophie@203.0.113.10\nscp rapport.pdf sophie@203.0.113.10:/home/sophie/\n```\n\n- `ssh utilisateur@machine` se connecte (port 22 par défaut, `-p` pour un autre port). À la première connexion, SSH affiche l'**empreinte** de la clé du serveur : vérifiez-la auprès de l'administrateur avant d'accepter.\n- `ssh-keygen -t ed25519` crée une **paire de clés** : la clé privée (`~/.ssh/id_ed25519`, à garder secrète, en `600`, protégée par une phrase de passe) et la clé publique (`~/.ssh/id_ed25519.pub`, que l'on peut diffuser).\n- `ssh-copy-id` installe votre clé publique sur le serveur (dans `~/.ssh/authorized_keys`) : vous vous connectez ensuite sans mot de passe.\n- `scp` copie des fichiers à travers SSH (`rsync` fait de même, en ne transférant que les différences).\n\n> Sur un serveur exposé à Internet, la configuration recommandée est l'authentification par clés uniquement, sans connexion directe de `root` (réglages `PasswordAuthentication no` et `PermitRootLogin no` du fichier `/etc/ssh/sshd_config`). Gardez une session ouverte pendant que vous testez la nouvelle configuration, pour ne pas vous enfermer dehors.\n\n## Un pare-feu simple : `ufw`\n\nUbuntu fournit **ufw** (*Uncomplicated Firewall*), une interface simplifiée au pare-feu du noyau :\n\n```bash\nsudo ufw allow OpenSSH\nsudo ufw allow 443/tcp\nsudo ufw enable\nsudo ufw status verbose\n```\n\nL'ordre compte : autorisez **SSH avant d'activer** le pare-feu, sinon vous risquez de couper votre propre connexion à un serveur distant. La politique par défaut d'ufw bloque les connexions entrantes non autorisées et laisse passer les sortantes.\n\n## À retenir\n\n- `df -h` : place libre par système de fichiers ; `du -sh` : taille d'un dossier ; `sort -h` trie les tailles lisibles.\n- `tar czf` crée, `tar tzf` liste, `tar xzf … -C dossier` extrait une archive compressée.\n- `ip a`, `ip route`, `ping -c`, `ss -tuln` et `curl` pour diagnostiquer le réseau.\n- `ssh`, `ssh-keygen`, `ssh-copy-id`, `scp` : administration à distance, de préférence par clés.\n- `ufw allow` puis `ufw enable` : autorisez SSH avant d'activer le pare-feu.\n\n## Exercices\n\n### Exercice 1 — Archiver avec la date\n\nCréez dans `~/atelier/sauvegardes` une archive compressée du dossier `site` dont le nom contient la date du jour, par exemple `site-2026-11-02.tar.gz`, puis listez son contenu.\n\n```solution-bash\ncd ~/atelier\ntar czf \"sauvegardes/site-$(date +%F).tar.gz\" site\nls sauvegardes\ntar tzf \"sauvegardes/site-$(date +%F).tar.gz\"\n# $(date +%F) est remplacé par la date du jour au format AAAA-MM-JJ (module 5).\n```\n\n### Exercice 2 — Le disque est plein\n\nUn serveur signale « No space left on device ». Quelles commandes lancez-vous pour trouver la cause ?\n\n```solution-text\n1. df -h : quel système de fichiers est plein (Use% à 100 %) ?\n2. sudo du -sh /var/* 2>/dev/null | sort -h | tail : quel dossier est le plus gros ?\n   Recommencer dans le dossier trouvé (souvent /var/log, /var/lib, /home ou /tmp).\n3. Identifier les fichiers en cause (journaux qui ont grossi, vieilles sauvegardes),\n   puis les archiver ou les supprimer en connaissance de cause, jamais au hasard.\n```\n\n### Exercice 3 — Sécuriser un nouveau serveur\n\nListez, dans l'ordre, les étapes pour accéder à un nouveau serveur Ubuntu par clé SSH et n'y laisser ouverts que SSH et HTTPS.\n\n```solution-text\n1. Sur votre poste : ssh-keygen -t ed25519 (avec une phrase de passe).\n2. ssh-copy-id sophie@serveur, puis ssh sophie@serveur : la connexion se fait par clé.\n3. Sur le serveur : sudo ufw allow OpenSSH, puis sudo ufw allow 443/tcp.\n4. sudo ufw enable, puis sudo ufw status verbose pour vérifier.\n5. Désactiver l'authentification par mot de passe et la connexion root dans /etc/ssh/sshd_config,\n   redémarrer le service SSH, et tester depuis une seconde session avant de fermer la première.\n```",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "e108451a-f66f-5436-84f1-0780e5118073",
+    "title": "Quiz — Processus, paquets et système",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "9bd53212-a8c1-5aa5-a02e-92b53bec136c",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que désigne le PPID d'un processus ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3b668078-20a6-5d13-9319-41b625dc4318",
+        "position": 1,
+        "label": "Le PID de son processus parent"
+       },
+       {
+        "id": "630176aa-c5cc-573a-aea6-afad29fec2ff",
+        "position": 2,
+        "label": "Sa priorité"
+       },
+       {
+        "id": "2f4165a4-84b9-5a25-aaa8-77cc3b888318",
+        "position": 3,
+        "label": "Son propriétaire"
+       },
+       {
+        "id": "ab7c9fd8-1422-532c-810b-f6103609d6f2",
+        "position": 4,
+        "label": "Le temps processeur consommé"
+       }
+      ],
+      "correct": [
+       "3b668078-20a6-5d13-9319-41b625dc4318"
+      ],
+      "explanation": "Le PPID (parent process ID) est le PID du processus qui l'a lancé ; pour une commande tapée dans un terminal, c'est le shell."
+     },
+     {
+      "id": "e48a33c1-cd20-565b-9bf8-ba6a4856baed",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel signal kill envoie-t-il par défaut ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b6e3b4e0-c651-5b20-8b66-eae8cd1e9524",
+        "position": 1,
+        "label": "SIGKILL (9)"
+       },
+       {
+        "id": "c9c284fd-7a21-53f3-8ba2-85d36218fcff",
+        "position": 2,
+        "label": "SIGINT (2)"
+       },
+       {
+        "id": "39e2bc44-afe5-5da5-ac78-6b00609f1ae0",
+        "position": 3,
+        "label": "SIGTERM (15)"
+       },
+       {
+        "id": "046edb34-2bc8-5f55-8c5e-c461c32ff3da",
+        "position": 4,
+        "label": "SIGHUP (1)"
+       }
+      ],
+      "correct": [
+       "39e2bc44-afe5-5da5-ac78-6b00609f1ae0"
+      ],
+      "explanation": "Sans option, kill envoie SIGTERM, une demande d'arrêt que le programme peut traiter proprement. SIGKILL (kill -9) est réservé aux processus qui ne répondent pas."
+     },
+     {
+      "id": "e0731be8-0afa-5b60-aa63-5ac6939e7bf6",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quelles affirmations sur les tâches du terminal sont exactes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ec8813de-ab16-5dcc-bf7f-8d1ece6aaa75",
+        "position": 1,
+        "label": "Le & final lance une commande en arrière-plan"
+       },
+       {
+        "id": "a24508f1-9e6b-57cc-965a-9c59c5c7bfa9",
+        "position": 2,
+        "label": "Ctrl + Z suspend la tâche au premier plan"
+       },
+       {
+        "id": "594f4596-c377-5f67-b9d1-0733bd42711e",
+        "position": 3,
+        "label": "fg %1 ramène la tâche 1 au premier plan"
+       },
+       {
+        "id": "cb683f76-53f9-5a17-8a72-a7ecf180718f",
+        "position": 4,
+        "label": "jobs liste tous les processus du système"
+       }
+      ],
+      "correct": [
+       "ec8813de-ab16-5dcc-bf7f-8d1ece6aaa75",
+       "a24508f1-9e6b-57cc-965a-9c59c5c7bfa9",
+       "594f4596-c377-5f67-b9d1-0733bd42711e"
+      ],
+      "explanation": "&, Ctrl + Z, bg et fg gèrent les tâches d'un terminal ; jobs ne liste que les tâches de ce terminal. Pour tout le système, on utilise ps aux ou top."
+     },
+     {
+      "id": "9fc950e8-382d-5b36-917e-0a61780237f7",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle est la différence entre apt update et apt upgrade ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "87efb773-3cd2-5d1a-88fa-4d07967583d6",
+        "position": 1,
+        "label": "Aucune"
+       },
+       {
+        "id": "4a332438-6acd-5426-a145-b1b4f4f206d6",
+        "position": 2,
+        "label": "upgrade met à jour Ubuntu vers la version suivante"
+       },
+       {
+        "id": "30af6bd8-cc3a-5c74-8e5c-105462f4e5df",
+        "position": 3,
+        "label": "update installe les mises à jour de sécurité, upgrade celles des logiciels"
+       },
+       {
+        "id": "76e49ae9-c193-565e-831a-0b8330ef2e49",
+        "position": 4,
+        "label": "update met à jour la liste des paquets disponibles, upgrade installe les nouvelles versions"
+       }
+      ],
+      "correct": [
+       "76e49ae9-c193-565e-831a-0b8330ef2e49"
+      ],
+      "explanation": "apt update télécharge la liste des paquets depuis les dépôts sans rien installer ; apt upgrade installe ensuite les nouvelles versions des paquets présents. On les lance dans cet ordre."
+     },
+     {
+      "id": "b738d05c-36d5-5fd2-9357-e5ea278cd75c",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Un service doit démarrer automatiquement au prochain redémarrage. Quelle commande utiliser ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d632e380-a2ca-5f6a-a945-72061978a7a1",
+        "position": 1,
+        "label": "systemctl start nom"
+       },
+       {
+        "id": "ee28bd38-6317-5c13-8187-0900b7154107",
+        "position": 2,
+        "label": "systemctl enable nom"
+       },
+       {
+        "id": "ea86ad72-e53d-5fa1-aacb-a7af526405fe",
+        "position": 3,
+        "label": "systemctl status nom"
+       },
+       {
+        "id": "47771057-471d-5267-ab62-ea1a75990321",
+        "position": 4,
+        "label": "systemctl reload nom"
+       }
+      ],
+      "correct": [
+       "ee28bd38-6317-5c13-8187-0900b7154107"
+      ],
+      "explanation": "enable active le démarrage automatique au boot ; start démarre seulement maintenant. enable --now fait les deux."
+     },
+     {
+      "id": "b7300f12-3554-5a0f-80aa-5d116c507e6f",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quelle commande affiche les erreurs du service nginx depuis une heure ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1d4a0020-38e5-5e6b-8b6e-a8bc2b75e4cc",
+        "position": 1,
+        "label": "journalctl -u nginx -p err --since \"1 hour ago\""
+       },
+       {
+        "id": "143d36d7-15ae-5404-a2eb-be83fabcd5ac",
+        "position": 2,
+        "label": "systemctl errors nginx"
+       },
+       {
+        "id": "e71de7e9-1a83-5a3c-afb4-dbd74f275d0a",
+        "position": 3,
+        "label": "tail -f nginx"
+       },
+       {
+        "id": "3ab67d4b-832c-50ec-8fef-fe71120d0ffa",
+        "position": 4,
+        "label": "journalctl -f"
+       }
+      ],
+      "correct": [
+       "1d4a0020-38e5-5e6b-8b6e-a8bc2b75e4cc"
+      ],
+      "explanation": "-u filtre sur un service (unit), -p err garde les messages de priorité erreur ou plus grave, --since limite la période. journalctl -f suit tout le journal en direct."
+     },
+     {
+      "id": "75142f10-2643-5eb9-8baf-64d8a45bca1c",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que signifie la ligne de crontab suivante ?",
+      "code": "0 2 * * 1-5 /home/sophie/bin/sauvegarde.sh",
+      "points": 2,
+      "options": [
+       {
+        "id": "b38c420c-964d-530d-a6d8-2ef968579916",
+        "position": 1,
+        "label": "Toutes les 2 minutes"
+       },
+       {
+        "id": "0492eefd-6b60-5a9e-a902-bbec778a2ee3",
+        "position": 2,
+        "label": "Le 2 de chaque mois"
+       },
+       {
+        "id": "540cffcf-88f4-5781-a48a-993f890bec0c",
+        "position": 3,
+        "label": "À 2 h 00 du lundi au vendredi"
+       },
+       {
+        "id": "c6414f14-d1cd-56d8-bf0d-d9ac9e26fb14",
+        "position": 4,
+        "label": "À 0 h 02 chaque jour"
+       }
+      ],
+      "correct": [
+       "540cffcf-88f4-5781-a48a-993f890bec0c"
+      ],
+      "explanation": "Les champs sont minute (0), heure (2), jour du mois (*), mois (*), jour de la semaine (1-5, du lundi au vendredi)."
+     },
+     {
+      "id": "3b9f028d-8aa9-5b1b-b85d-e34d80b12d7b",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle commande crée une archive compressée du dossier site ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "91528a20-50b6-5730-a2d9-00a886571e21",
+        "position": 1,
+        "label": "tar xzf site.tar.gz site"
+       },
+       {
+        "id": "7ab7b913-f314-5216-82ee-39b241efce41",
+        "position": 2,
+        "label": "tar czf site.tar.gz site"
+       },
+       {
+        "id": "0dc717b7-c478-57d0-9377-0655c0b81e80",
+        "position": 3,
+        "label": "tar tzf site site.tar.gz"
+       },
+       {
+        "id": "da6d20fb-f162-52dd-baea-444012329ddb",
+        "position": 4,
+        "label": "gzip -r site"
+       }
+      ],
+      "correct": [
+       "7ab7b913-f314-5216-82ee-39b241efce41"
+      ],
+      "explanation": "c crée l'archive, z la compresse avec gzip, f indique son nom. x extrait et t liste le contenu ; gzip -r compresse les fichiers un par un sans les regrouper."
+     },
+     {
+      "id": "ce914fa8-5b6b-531c-9b9c-38c0ab921ed2",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quelles commandes aident à comprendre pourquoi un disque est plein ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2da3fdab-481b-526c-8c74-3e5e91ccd7c1",
+        "position": 1,
+        "label": "df -h"
+       },
+       {
+        "id": "70e50a4c-dede-5572-8055-8951e09e9f9f",
+        "position": 2,
+        "label": "du -sh /var/* | sort -h"
+       },
+       {
+        "id": "ce8f6ab1-e1f2-5775-b34b-654e50da21c1",
+        "position": 3,
+        "label": "free -h"
+       },
+       {
+        "id": "7a0a227e-c252-5461-81a6-d961ea415c3a",
+        "position": 4,
+        "label": "ip a"
+       }
+      ],
+      "correct": [
+       "2da3fdab-481b-526c-8c74-3e5e91ccd7c1",
+       "70e50a4c-dede-5572-8055-8951e09e9f9f"
+      ],
+      "explanation": "df -h montre quel système de fichiers est plein, du -sh mesure la taille des dossiers. free concerne la mémoire vive et ip a les interfaces réseau."
+     },
+     {
+      "id": "f586be20-cac5-5032-9dfb-de8c8659f9f4",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Avant d'activer ufw sur un serveur administré à distance, que faut-il faire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "507bdb1c-bff3-5191-bfd4-3a8c4e5d5dfd",
+        "position": 1,
+        "label": "Désinstaller SSH"
+       },
+       {
+        "id": "7c4d88d7-d7ea-55bc-97bb-19470799726b",
+        "position": 2,
+        "label": "Rien de particulier"
+       },
+       {
+        "id": "0848e8fe-d51a-5507-a209-47385eca2469",
+        "position": 3,
+        "label": "Redémarrer le serveur"
+       },
+       {
+        "id": "40ac42c0-7aee-5b2e-9f13-03e1a76e6cb5",
+        "position": 4,
+        "label": "Autoriser SSH (ufw allow OpenSSH)"
+       }
+      ],
+      "correct": [
+       "40ac42c0-7aee-5b2e-9f13-03e1a76e6cb5"
+      ],
+      "explanation": "La politique par défaut d'ufw bloque les connexions entrantes : sans règle autorisant SSH, l'activation couperait votre propre accès au serveur."
+     }
+    ]
+   }
+  },
+  {
+   "id": "03ddcf6a-011a-5d7d-82c0-052deaad80cd",
+   "position": 5,
+   "title": "Scripts Bash",
+   "description": "Automatiser avec des scripts : variables, arguments, conditions, boucles, fonctions et mini-projet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "ff461c9f-0934-5f52-90ac-9efe9d388181",
+     "slug": "premiers-scripts-bash",
+     "title": "Premiers scripts Bash",
+     "summary": "Shebang, exécution, variables, guillemets, arguments, read et codes de retour.",
+     "content_md": "## Pourquoi écrire des scripts ?\n\nUn **script** Bash est un fichier texte qui contient une suite de commandes, exécutées les unes après les autres comme si vous les tapiez. Dès qu'une tâche se répète (sauvegarde, analyse de journaux, création de comptes, vérifications de sécurité), l'écrire dans un script la rend rapide, reproductible et planifiable avec cron. Tout ce que vous avez appris jusqu'ici s'utilise tel quel dans un script.\n\n## Préparer le dossier d'exercice\n\n```bash\nrm -rf ~/atelier && mkdir -p ~/atelier/scripts ~/atelier/donnees && cd ~/atelier/scripts\ncat > ~/atelier/donnees/contacts.csv <<'FIN'\nnom;ville;service\nBenali;Paris;Support\nMartin;Lyon;Ventes\nRossi;Paris;Technique\nHaddad;Marseille;Support\nDubois;Lille;Ventes\nFIN\n```\n\n## Votre premier script\n\nOuvrez un nouveau fichier avec `nano ~/atelier/scripts/bonjour.sh` et saisissez :\n\n**Fichier `bonjour.sh`** :\n\n```bash\n#!/usr/bin/env bash\n# Mon premier script : il salue l'utilisateur.\necho \"Bonjour $USER !\"\necho \"Vous êtes dans le dossier : $(pwd)\"\n```\n\n- La première ligne, le **shebang** (`#!`), indique quel interpréteur doit exécuter le fichier. `#!/usr/bin/env bash` cherche `bash` dans le `PATH` ; `#!/bin/bash` est aussi très courant.\n- Les lignes commençant par `#` sont des **commentaires**, ignorés par Bash. Utilisez-les pour expliquer le rôle du script.\n- `$USER` contient votre nom d'utilisateur et `$(pwd)` est remplacé par le résultat de la commande `pwd` (nous y revenons plus bas).\n\n## Exécuter un script\n\nDeux façons de le lancer :\n\n```bash\ncd ~/atelier/scripts\nbash bonjour.sh\n./bonjour.sh\nchmod +x bonjour.sh\n./bonjour.sh\n```\n\n```text\nBonjour sophie !\nVous êtes dans le dossier : /home/sophie/atelier/scripts\nbash: ./bonjour.sh: Permission denied\nBonjour sophie !\nVous êtes dans le dossier : /home/sophie/atelier/scripts\n```\n\n- `bash bonjour.sh` demande explicitement à Bash de lire le fichier : aucun droit d'exécution n'est nécessaire.\n- `./bonjour.sh` exécute le fichier comme un programme : il faut d'abord le rendre exécutable avec `chmod +x` (module 3). Le `./` est indispensable, car par sécurité le shell ne cherche pas les commandes dans le dossier courant, seulement dans les dossiers listés par la variable `PATH`.\n\n> Écrivez vos scripts sous Linux, ou réglez votre éditeur sur des fins de ligne « LF ». Un fichier enregistré sous Windows (fins de ligne « CRLF ») provoque des erreurs déroutantes du type `$'\\r': command not found`.\n\n## Les variables\n\nOn crée une variable avec `nom=valeur`, **sans espace** autour du `=`, et on lit sa valeur avec `$nom` :\n\n```bash\nprenom=\"Sophie\"\nville=\"Lyon\"\necho \"Bonjour $prenom, vous habitez à $ville.\"\n```\n\n```text\nBonjour Sophie, vous habitez à Lyon.\n```\n\nAvec des espaces (`prenom = \"Sophie\"`), Bash croirait que vous lancez une commande nommée `prenom` et afficherait une erreur « command not found ».\n\nQuand le nom de la variable est collé à d'autres caractères, entourez-le d'accolades :\n\n```bash\nfichier=\"rapport\"\necho \"$fichier_2026.txt\"\necho \"${fichier}_2026.txt\"\n```\n\n```text\n.txt\nrapport_2026.txt\n```\n\nLa première ligne cherche une variable `fichier_2026`, qui n'existe pas : elle affiche seulement `.txt`. Une variable inexistante vaut une chaîne vide, sans erreur, ce qui peut avoir des conséquences graves (leçon suivante).\n\n## Guillemets doubles, simples et échappement\n\n| Écriture | Effet |\n|---|---|\n| `\"…\"` | les variables et `$(…)` sont remplacées ; les espaces sont préservés |\n| `'…'` | tout est pris **littéralement**, sans aucun remplacement |\n| `\\` | rend littéral le caractère suivant (`\\$`, `\\\"`) |\n\n```bash\nprenom=\"Sophie\"\necho \"Bonjour $prenom\"\necho 'Bonjour $prenom'\necho \"Le prix est de 10 \\$\"\n```\n\n```text\nBonjour Sophie\nBonjour $prenom\nLe prix est de 10 $\n```\n\n> Règle d'or : entourez **toujours** vos variables de guillemets doubles (`\"$fichier\"`). Sans eux, un nom de fichier contenant une espace est découpé en plusieurs mots, et un `rm $fichier` peut supprimer autre chose que prévu.\n\n## Récupérer le résultat d'une commande : `$(…)`\n\nLa **substitution de commande** `$(commande)` est remplacée par ce que la commande affiche. On peut la stocker dans une variable :\n\n```bash\ncd ~/atelier/donnees\nnb=$(tail -n +2 contacts.csv | wc -l)\necho \"Le fichier contient $nb contacts.\"\necho \"Le premier est : $(sed -n 2p contacts.csv | cut -d \";\" -f 1)\"\n```\n\n```text\nLe fichier contient 5 contacts.\nLe premier est : Benali\n```\n\n`sed -n 2p` affiche uniquement la 2ᵉ ligne d'un fichier. Une autre utilisation courante est de dater un fichier : `\"rapport-$(date +%F).txt\"` donne par exemple `rapport-2026-11-02.txt`.\n\n## Calculer : `$(( … ))`\n\nBash calcule sur des **nombres entiers** avec `$(( … ))`. À l'intérieur, le `$` devant les variables est facultatif :\n\n```bash\na=17\nb=5\necho \"Somme : $((a + b))\"\necho \"Produit : $((a * b))\"\necho \"Quotient entier : $((a / b)), reste : $((a % b))\"\n```\n\n```text\nSomme : 22\nProduit : 85\nQuotient entier : 3, reste : 2\n```\n\nLa division est **entière** : `17 / 5` donne `3`. Pour des calculs décimaux, on fait appel à d'autres outils (`awk`, `bc`, Python).\n\n## Les arguments d'un script\n\nLes mots tapés après le nom du script sont ses **arguments**, accessibles par des variables spéciales :\n\n| Variable | Contenu |\n|---|---|\n| `$0` | le nom du script tel qu'il a été appelé |\n| `$1`, `$2`… | le 1er, le 2ᵉ… argument |\n| `$#` | le nombre d'arguments |\n| `$@` | tous les arguments (à écrire `\"$@\"`) |\n\n**Fichier `args.sh`** :\n\n```bash\n#!/usr/bin/env bash\necho \"Script : $0\"\necho \"Nombre d'arguments : $#\"\necho \"Premier : $1\"\necho \"Deuxième : $2\"\necho \"Tous : $@\"\n```\n\n```bash\ncd ~/atelier/scripts\nchmod +x args.sh\n./args.sh rapport \"mon fichier.txt\" 42\n```\n\n```text\nScript : ./args.sh\nNombre d'arguments : 3\nPremier : rapport\nDeuxième : mon fichier.txt\nTous : rapport mon fichier.txt 42\n```\n\nLes guillemets autour de `\"mon fichier.txt\"` en font **un seul** argument, malgré l'espace.\n\n## Lire une saisie : `read`\n\n`read` lit une ligne sur l'entrée standard et la range dans une variable ; `-p` affiche une question et `-r` conserve les barres obliques inverses telles quelles (à mettre systématiquement) :\n\n**Fichier `question.sh`** :\n\n```bash\n#!/usr/bin/env bash\nread -r -p \"Votre prénom : \" prenom\necho \"Enchanté, $prenom !\"\n```\n\nLancé dans un terminal, le script affiche la question et attend votre saisie. On peut aussi lui fournir la réponse par un pipe, par exemple dans un test automatique ; la question n'est alors pas affichée, car `read -p` ne l'écrit que si l'entrée vient d'un terminal :\n\n```bash\ncd ~/atelier/scripts\necho \"Karim\" | bash question.sh\n```\n\n```text\nEnchanté, Karim !\n```\n\n## Le code de retour : `$?`\n\nToute commande se termine par un **code de retour** (*exit status*) : `0` signifie succès, toute autre valeur (1 à 255) un échec. La variable `$?` contient le code de la dernière commande :\n\n```bash\ncd ~/atelier/donnees\ngrep -q Lyon contacts.csv\necho \"Code de grep (trouvé) : $?\"\ngrep -q Nantes contacts.csv\necho \"Code de grep (non trouvé) : $?\"\nls fichier-absent 2>/dev/null\necho \"Code de ls : $?\"\n```\n\n```text\nCode de grep (trouvé) : 0\nCode de grep (non trouvé) : 1\nCode de ls : 2\n```\n\nCe sont ces codes qu'utilisent `&&` et `||` (module 2) et les conditions `if` (leçon suivante). Dans vos scripts, l'instruction `exit n` termine le script avec le code `n` : `exit 0` en cas de succès, `exit 1` (ou plus) en cas d'erreur.\n\n## À retenir\n\n- Un script commence par le shebang `#!/usr/bin/env bash` ; `chmod +x` puis `./script.sh` pour le lancer.\n- `nom=valeur` sans espace ; `\"$nom\"` toujours entre guillemets doubles ; `${nom}` quand il est collé à du texte.\n- `$(commande)` récupère une sortie, `$(( … ))` calcule sur des entiers.\n- `$1`, `$2`, `$#`, `\"$@\"` donnent accès aux arguments ; `read -r -p` lit une saisie.\n- `$?` contient le code de retour : 0 = succès ; `exit n` termine un script avec le code `n`.\n\n## Exercices\n\n### Exercice 1 — Carte de visite\n\nÉcrivez un script `carte.sh` qui reçoit un prénom et une ville en arguments et affiche « Sophie habite à Lyon. ». Testez-le.\n\n```solution-bash\ncd ~/atelier/scripts\ncat > carte.sh <<'FIN'\n#!/usr/bin/env bash\necho \"$1 habite à $2.\"\nFIN\nchmod +x carte.sh\n./carte.sh Sophie Lyon\n# Sophie habite à Lyon.\n```\n\n### Exercice 2 — Compter les lignes d'un fichier\n\nÉcrivez un script `compter.sh` qui affiche « FICHIER contient N lignes » pour le fichier passé en premier argument.\n\n```solution-bash\ncd ~/atelier/scripts\ncat > compter.sh <<'FIN'\n#!/usr/bin/env bash\nnb=$(wc -l < \"$1\")\necho \"$1 contient $nb lignes\"\nFIN\nchmod +x compter.sh\n./compter.sh ../donnees/contacts.csv\n# ../donnees/contacts.csv contient 6 lignes\n```\n\n### Exercice 3 — Convertir des minutes\n\nÉcrivez un script `duree.sh` qui reçoit un nombre de minutes et affiche la conversion en heures et minutes : `./duree.sh 135` doit afficher `135 minutes = 2 h 15 min`.\n\n```solution-bash\ncd ~/atelier/scripts\ncat > duree.sh <<'FIN'\n#!/usr/bin/env bash\nminutes=\"$1\"\necho \"$minutes minutes = $((minutes / 60)) h $((minutes % 60)) min\"\nFIN\nchmod +x duree.sh\n./duree.sh 135\n# 135 minutes = 2 h 15 min\n```",
+     "duration_minutes": 35,
+     "position": 1
+    },
+    {
+     "id": "1b130c73-805e-5d70-afac-881304bc2c9c",
+     "slug": "conditions-boucles-fonctions",
+     "title": "Conditions, boucles et fonctions",
+     "summary": "if, tests, case, for, while read, fonctions et mode strict.",
+     "content_md": "## Préparer le dossier d'exercice\n\n```bash\nrm -rf ~/atelier && mkdir -p ~/atelier/scripts ~/atelier/donnees && cd ~/atelier/scripts\ncat > ~/atelier/donnees/contacts.csv <<'FIN'\nnom;ville;service\nBenali;Paris;Support\nMartin;Lyon;Ventes\nRossi;Paris;Technique\nHaddad;Marseille;Support\nDubois;Lille;Ventes\nFIN\necho \"Ordre du jour\" > ~/atelier/donnees/reunion.txt\n```\n\n## Les conditions : `if`\n\n```text\nif condition; then\n    commandes si vrai\nelif autre_condition; then\n    commandes sinon, si l'autre condition est vraie\nelse\n    commandes sinon\nfi\n```\n\nLa « condition » est en réalité **une commande** : elle est considérée comme vraie si son code de retour vaut 0. On utilise le plus souvent la commande de test `[[ … ]]` (les espaces après `[[` et avant `]]` sont obligatoires) :\n\n```bash\ncd ~/atelier/donnees\nif grep -q Lyon contacts.csv; then\n    echo \"Nous avons un contact à Lyon\"\nfi\nnb=$(wc -l < contacts.csv)\nif [[ $nb -gt 5 ]]; then\n    echo \"Plus de 5 lignes ($nb)\"\nelse\n    echo \"5 lignes ou moins\"\nfi\n```\n\n```text\nNous avons un contact à Lyon\nPlus de 5 lignes (6)\n```\n\n## Les tests disponibles\n\n| Test | Vrai si… |\n|---|---|\n| `-e chemin` | le chemin existe |\n| `-f chemin` | c'est un fichier ordinaire |\n| `-d chemin` | c'est un dossier |\n| `-r` / `-w` / `-x chemin` | vous pouvez le lire / l'écrire / l'exécuter |\n| `-s chemin` | le fichier existe et n'est pas vide |\n| `-z \"$v\"` / `-n \"$v\"` | la chaîne est vide / non vide |\n| `\"$a\" == \"$b\"`, `\"$a\" != \"$b\"` | chaînes égales / différentes |\n| `$a -eq $b` | nombres égaux (`-ne`, `-lt` <, `-le` ≤, `-gt` >, `-ge` ≥) |\n| `! test` | inverse le test |\n| `test1 && test2`, `test1 \\|\\| test2` | et / ou |\n\n> Attention au piège : dans `[[ … ]]`, `<` et `>` comparent des **chaînes** dans l'ordre alphabétique (`\"10\" < \"9\"` est vrai !). Pour des nombres, utilisez `-lt`, `-gt`… ou la forme arithmétique `(( a > b ))`.\n\nUn script complet qui examine le chemin reçu en argument :\n\n**Fichier `verifier.sh`** :\n\n```bash\n#!/usr/bin/env bash\n# Indique si le chemin reçu est un dossier, un fichier ou s'il n'existe pas.\nif [[ $# -ne 1 ]]; then\n    echo \"Usage : $0 CHEMIN\" >&2\n    exit 1\nfi\n\nchemin=\"$1\"\nif [[ -d \"$chemin\" ]]; then\n    echo \"$chemin est un dossier\"\nelif [[ -f \"$chemin\" ]]; then\n    echo \"$chemin est un fichier de $(wc -c < \"$chemin\") octets\"\nelse\n    echo \"$chemin n'existe pas\" >&2\n    exit 2\nfi\n```\n\n```bash\ncd ~/atelier/scripts\nchmod +x verifier.sh\n./verifier.sh\necho \"Code : $?\"\n./verifier.sh ../donnees\n./verifier.sh ../donnees/reunion.txt\n./verifier.sh ../donnees/absent.txt\necho \"Code : $?\"\n```\n\n```text\nUsage : ./verifier.sh CHEMIN\nCode : 1\n../donnees est un dossier\n../donnees/reunion.txt est un fichier de 14 octets\n../donnees/absent.txt n'existe pas\nCode : 2\n```\n\nRemarquez deux bonnes pratiques : le script **vérifie ses arguments** et affiche un message d'usage, et il écrit ses erreurs sur la sortie d'erreur (`>&2`) avec un code de retour non nul, ce qui permet à d'autres scripts de réagir.\n\n## Choisir parmi plusieurs cas : `case`\n\nQuand une même variable doit être comparée à plusieurs valeurs, `case` est plus lisible qu'une série de `elif` :\n\n**Fichier `menu.sh`** :\n\n```bash\n#!/usr/bin/env bash\ncase \"$1\" in\n    start|demarrer)\n        echo \"Démarrage du service\" ;;\n    stop|arreter)\n        echo \"Arrêt du service\" ;;\n    *.log)\n        echo \"Analyse du journal $1\" ;;\n    *)\n        echo \"Usage : $0 {start|stop|FICHIER.log}\" >&2\n        exit 1 ;;\nesac\n```\n\n```bash\ncd ~/atelier/scripts\nchmod +x menu.sh\n./menu.sh demarrer\n./menu.sh acces.log\n./menu.sh pause\n```\n\n```text\nDémarrage du service\nAnalyse du journal acces.log\nUsage : ./menu.sh {start|stop|FICHIER.log}\n```\n\nChaque cas se termine par `;;`. Les motifs acceptent les jokers (`*.log`) et l'alternative `|` ; le cas `*` attrape tout le reste.\n\n## Les boucles `for`\n\n`for` répète des commandes pour chaque élément d'une liste :\n\n```bash\nfor ville in Paris Lyon Lille; do\n    echo \"Agence de $ville\"\ndone\nfor i in {1..3}; do\n    echo \"Essai n°$i\"\ndone\n```\n\n```text\nAgence de Paris\nAgence de Lyon\nAgence de Lille\nEssai n°1\nEssai n°2\nEssai n°3\n```\n\nLa liste peut venir d'un joker. Les fichiers sont alors traités un par un, même si leur nom contient des espaces (à condition de mettre `\"$f\"` entre guillemets) :\n\n```bash\ncd ~/atelier/donnees\nfor f in *.csv *.txt; do\n    echo \"$f : $(wc -l < \"$f\") ligne(s)\"\ndone\n```\n\n```text\ncontacts.csv : 6 ligne(s)\nreunion.txt : 1 ligne(s)\n```\n\n> N'écrivez pas `for f in $(ls)` : la sortie de `ls` est découpée à chaque espace et les noms de fichiers particuliers sont mal traités. Utilisez directement un joker (`for f in *.txt`).\n\n## Lire un fichier ligne par ligne : `while read`\n\n`while` répète tant qu'une condition est vraie. Combiné à `read`, c'est la façon standard de traiter un fichier ligne par ligne. Avec `IFS=\";\"`, `read` découpe chaque ligne aux points-virgules et range les morceaux dans plusieurs variables :\n\n```bash\ncd ~/atelier/donnees\ntail -n +2 contacts.csv | while IFS=\";\" read -r nom ville service; do\n    echo \"$nom travaille au service $service ($ville)\"\ndone\n```\n\n```text\nBenali travaille au service Support (Paris)\nMartin travaille au service Ventes (Lyon)\nRossi travaille au service Technique (Paris)\nHaddad travaille au service Support (Marseille)\nDubois travaille au service Ventes (Lille)\n```\n\n`IFS` (*Internal Field Separator*) est la variable qui définit les séparateurs ; la placer devant `read` ne la modifie que pour cette commande.\n\nUn `while` peut aussi servir de compteur :\n\n```bash\nn=3\nwhile [[ $n -gt 0 ]]; do\n    echo \"Décollage dans $n\"\n    n=$((n - 1))\ndone\necho \"Décollage !\"\n```\n\n```text\nDécollage dans 3\nDécollage dans 2\nDécollage dans 1\nDécollage !\n```\n\n`break` sort immédiatement d'une boucle et `continue` passe directement au tour suivant.\n\n## Les fonctions\n\nUne **fonction** regroupe des commandes sous un nom, pour les réutiliser. Elle reçoit ses arguments comme un script (`$1`, `$2`, `$#`) ; le mot-clé `local` limite une variable à la fonction :\n\n```bash\nsaluer() {\n    local nom=\"$1\"\n    echo \"Bonjour $nom\"\n}\n\nest_pair() {\n    (( $1 % 2 == 0 ))\n}\n\nsaluer Amina\nfor n in 4 7; do\n    if est_pair \"$n\"; then\n        echo \"$n est pair\"\n    else\n        echo \"$n est impair\"\n    fi\ndone\n```\n\n```text\nBonjour Amina\n4 est pair\n7 est impair\n```\n\nUne fonction « renvoie » un résultat de deux façons : en l'**affichant** (on le récupère avec `$(fonction)`), ou par son **code de retour** (`return n`, ou le code de sa dernière commande), utilisable directement dans un `if` comme `est_pair`.\n\n## Le mode strict : `set -euo pipefail`\n\nPar défaut, un script continue après une erreur, ce qui peut être dangereux. Beaucoup d'administrateurs placent cette ligne juste après le shebang de leurs scripts (et non dans leur terminal interactif, qui se fermerait à la première erreur) :\n\n```text\nset -euo pipefail\n```\n\n| Option | Effet |\n|---|---|\n| `-e` | arrête le script dès qu'une commande échoue |\n| `-u` | considère l'utilisation d'une variable non définie comme une erreur |\n| `-o pipefail` | un pipeline échoue si **l'une** de ses commandes échoue (et pas seulement la dernière) |\n\n**Fichier `strict.sh`** :\n\n```bash\n#!/usr/bin/env bash\nset -euo pipefail\necho \"Début\"\ncp fichier-absent.txt copie.txt\necho \"Cette ligne ne s'affiche jamais\"\n```\n\n```bash\ncd ~/atelier/scripts\nbash strict.sh\necho \"Code : $?\"\n```\n\n```text\nDébut\ncp: cannot stat 'fichier-absent.txt': No such file or directory\nCode : 1\n```\n\nLe `-u` évite une catastrophe classique : `rm -rf \"$dossier/\"*` avec une variable `dossier` mal orthographiée ou vide deviendrait `rm -rf /*`. Avec `set -u`, le script s'arrête avant.\n\n> `set -e` a des exceptions : il ne s'applique pas aux commandes testées par `if`, `while`, `&&` ou `||`. C'est un filet de sécurité, pas une dispense de vérifier vous-même les cas d'erreur importants.\n\n## À retenir\n\n- `if commande; then … elif … else … fi` : la condition est vraie si la commande renvoie 0.\n- `[[ -f … ]]`, `-d`, `-z`, `==`, `-eq`, `-lt`… ; `(( … ))` pour les comparaisons numériques.\n- `case \"$var\" in motif) … ;; esac` pour choisir parmi plusieurs valeurs.\n- `for x in liste`, `for f in *.txt`, `while IFS=\";\" read -r a b c` pour les boucles.\n- Les fonctions utilisent `$1`, `local` et un code de retour ; `set -euo pipefail` rend les scripts plus sûrs.\n\n## Exercices\n\n### Exercice 1 — Pair ou impair\n\nÉcrivez un script `parite.sh` qui affiche une erreur et renvoie le code 1 s'il ne reçoit pas exactement un argument, et sinon indique si le nombre est pair ou impair.\n\n```solution-bash\ncd ~/atelier/scripts\ncat > parite.sh <<'FIN'\n#!/usr/bin/env bash\nif [[ $# -ne 1 ]]; then\n    echo \"Usage : $0 NOMBRE\" >&2\n    exit 1\nfi\nif (( $1 % 2 == 0 )); then\n    echo \"$1 est pair\"\nelse\n    echo \"$1 est impair\"\nfi\nFIN\nchmod +x parite.sh\n./parite.sh 42\n./parite.sh 7\n# 42 est pair / 7 est impair\n```\n\n### Exercice 2 — Sauvegarder chaque fichier texte\n\nÉcrivez une boucle qui crée, dans `~/atelier/donnees`, une copie `.bak` de chaque fichier `.txt` et affiche « Copie de X ».\n\n```solution-bash\ncd ~/atelier/donnees\nfor f in *.txt; do\n    cp -- \"$f\" \"$f.bak\"\n    echo \"Copie de $f\"\ndone\nls\n# Le -- indique à cp que ce qui suit n'est pas une option, même si un nom commence par un tiret.\n```\n\n### Exercice 3 — Contacts par service\n\nÉcrivez une fonction `contacts_du_service` qui reçoit un nom de service et affiche les noms des contacts de ce service, à partir de `~/atelier/donnees/contacts.csv`. Appelez-la pour « Support ».\n\n```solution-bash\ncontacts_du_service() {\n    local recherche=\"$1\"\n    tail -n +2 ~/atelier/donnees/contacts.csv | while IFS=\";\" read -r nom ville service; do\n        if [[ \"$service\" == \"$recherche\" ]]; then\n            echo \"$nom\"\n        fi\n    done\n}\ncontacts_du_service Support\n# Benali\n# Haddad\n```",
+     "duration_minutes": 40,
+     "position": 2
+    },
+    {
+     "id": "49b4353f-8426-5103-af09-f969f03e0821",
+     "slug": "mini-projet-boite-a-outils",
+     "title": "Mini-projet : une boîte à outils d'administration",
+     "summary": "Analyse de journal, sauvegarde avec rotation et audit des droits en Bash.",
+     "content_md": "## Le projet\n\nVous êtes administrateur d'un petit serveur web. Chaque matin, vous voulez :\n\n1. **analyser le journal d'accès** : volume de requêtes, codes de réponse, adresses les plus actives et adresses qui accumulent les échecs de connexion ;\n2. **sauvegarder** le dossier des données dans une archive datée, en ne gardant que les plus récentes ;\n3. **auditer les droits** des fichiers pour repérer les erreurs de sécurité.\n\nVous allez écrire un script pour chaque tâche, dans `~/atelier/outils`. Ce mini-projet mobilise toute la formation : navigation et fichiers (module 1), filtres et pipes (module 2), droits (module 3), archives et planification (module 4), scripts (module 5).\n\n## Préparer l'environnement\n\n```bash\nrm -rf ~/atelier && mkdir -p ~/atelier/outils ~/atelier/donnees/site ~/atelier/donnees/cles ~/atelier/sauvegardes\ncd ~/atelier\ncat > donnees/acces.log <<'FIN'\n2026-11-02 08:01:12 192.0.2.10 GET /index.html 200\n2026-11-02 08:01:15 198.51.100.7 GET /contact.html 200\n2026-11-02 08:02:01 203.0.113.42 POST /login 401\n2026-11-02 08:02:03 203.0.113.42 POST /login 401\n2026-11-02 08:02:05 203.0.113.42 POST /login 401\n2026-11-02 08:03:44 192.0.2.10 GET /images/logo.png 200\n2026-11-02 08:05:09 198.51.100.7 GET /admin 403\n2026-11-02 08:06:30 192.0.2.25 GET /index.html 200\n2026-11-02 08:07:12 203.0.113.42 POST /login 200\n2026-11-02 08:09:55 192.0.2.25 GET /page-inconnue 404\n2026-11-02 08:10:02 198.51.100.7 GET /index.html 200\n2026-11-02 08:12:40 192.0.2.10 POST /login 401\nFIN\necho \"<h1>Accueil</h1>\" > donnees/site/index.html\necho \"cle-de-demonstration\" > donnees/cles/serveur.key\n```\n\n## Script 1 — Analyser le journal\n\nEnregistrez ce script sous `~/atelier/outils/analyse_log.sh` :\n\n**Fichier `outils/analyse_log.sh`** :\n\n```bash\n#!/usr/bin/env bash\n# Analyse un journal d'accès web : volume, codes de réponse, IP actives et échecs de connexion.\n# Usage : analyse_log.sh JOURNAL [SEUIL]   (SEUIL : nombre d'échecs déclenchant une alerte, 3 par défaut)\nset -euo pipefail\n\nif [[ $# -lt 1 || $# -gt 2 ]]; then\n    echo \"Usage : $0 JOURNAL [SEUIL]\" >&2\n    exit 1\nfi\n\njournal=\"$1\"\nseuil=\"${2:-3}\"\n\nif [[ ! -r \"$journal\" ]]; then\n    echo \"Erreur : impossible de lire $journal\" >&2\n    exit 2\nfi\nif [[ ! \"$seuil\" =~ ^[0-9]+$ ]]; then\n    echo \"Erreur : le seuil doit être un nombre entier\" >&2\n    exit 1\nfi\n\necho \"=== Rapport pour $journal ===\"\necho \"Requêtes : $(wc -l < \"$journal\")\"\n\necho \"--- Codes de réponse ---\"\ncut -d \" \" -f 6 \"$journal\" | sort | uniq -c | sort -nr\n\necho \"--- Top 3 des adresses IP ---\"\ncut -d \" \" -f 3 \"$journal\" | sort | uniq -c | sort -nr | head -n 3\n\necho \"--- Échecs de connexion (seuil : $seuil) ---\"\nalertes=0\nwhile read -r nombre ip; do\n    if (( nombre >= seuil )); then\n        echo \"ALERTE : $ip a échoué $nombre fois\"\n        alertes=$((alertes + 1))\n    fi\ndone < <(grep \"POST /login 401\" \"$journal\" | cut -d \" \" -f 3 | sort | uniq -c)\n\nif (( alertes == 0 )); then\n    echo \"Aucune adresse au-dessus du seuil.\"\nfi\n```\n\nTrois notions nouvelles :\n\n- `${2:-3}` vaut `$2` s'il est fourni et non vide, sinon `3` : c'est une **valeur par défaut**.\n- `[[ \"$seuil\" =~ ^[0-9]+$ ]]` teste la variable avec une **expression régulière** (module 2) : uniquement des chiffres.\n- `done < <(commande)` fournit à la boucle la sortie d'une commande (**substitution de processus**). On n'utilise pas `commande | while …` ici, car avec un pipe la boucle s'exécute dans un sous-shell : la variable `alertes`, modifiée dans la boucle, serait perdue à la sortie.\n\nVérifiez d'abord la syntaxe sans rien exécuter avec `bash -n`, puis testez avec le seuil par défaut, un seuil plus bas et une erreur :\n\n```bash\ncd ~/atelier\nchmod +x outils/analyse_log.sh\nbash -n outils/analyse_log.sh && echo \"Syntaxe correcte\"\n./outils/analyse_log.sh donnees/acces.log\n```\n\n```text\nSyntaxe correcte\n=== Rapport pour donnees/acces.log ===\nRequêtes : 12\n--- Codes de réponse ---\n      6 200\n      4 401\n      1 404\n      1 403\n--- Top 3 des adresses IP ---\n      4 203.0.113.42\n      3 198.51.100.7\n      3 192.0.2.10\n--- Échecs de connexion (seuil : 3) ---\nALERTE : 203.0.113.42 a échoué 3 fois\n```\n\n```bash\ncd ~/atelier\n./outils/analyse_log.sh donnees/acces.log 1 | tail -n 3\n./outils/analyse_log.sh donnees/absent.log\necho \"Code : $?\"\n./outils/analyse_log.sh donnees/acces.log beaucoup\necho \"Code : $?\"\n```\n\n```text\n--- Échecs de connexion (seuil : 1) ---\nALERTE : 192.0.2.10 a échoué 1 fois\nALERTE : 203.0.113.42 a échoué 3 fois\nErreur : impossible de lire donnees/absent.log\nCode : 2\nErreur : le seuil doit être un nombre entier\nCode : 1\n```\n\nAvec un seuil de 1, l'adresse `192.0.2.10` (un seul échec) apparaît aussi. Les erreurs de saisie sont détectées et signalées par un code de retour non nul.\n\n## Script 2 — Sauvegarder avec rotation\n\nCe script crée une archive datée d'un dossier puis supprime les plus anciennes pour n'en garder que `N`. Il utilise une notion nouvelle, le **tableau** (*array*) : `archives=(motif*)` range dans une liste tous les fichiers correspondant au joker, `${#archives[@]}` donne leur nombre et `${archives[i]}` l'élément n° `i` (on compte à partir de 0). Les noms contiennent la date au format `AAAA-MM-JJ_HH-MM-SS` : l'ordre alphabétique, celui du joker, est donc aussi l'ordre chronologique.\n\n**Fichier `outils/sauvegarde.sh`** :\n\n```bash\n#!/usr/bin/env bash\n# Sauvegarde un dossier dans une archive datée et ne conserve que les N plus récentes.\n# Usage : sauvegarde.sh SOURCE DESTINATION [NOMBRE_A_GARDER]   (5 par défaut)\nset -euo pipefail\n\nif [[ $# -lt 2 || $# -gt 3 ]]; then\n    echo \"Usage : $0 SOURCE DESTINATION [NOMBRE_A_GARDER]\" >&2\n    exit 1\nfi\n\nsource_dir=\"${1%/}\"\ndest_dir=\"$2\"\ngarder=\"${3:-5}\"\n\nif [[ ! -d \"$source_dir\" ]]; then\n    echo \"Erreur : $source_dir n'est pas un dossier\" >&2\n    exit 2\nfi\nif [[ ! \"$garder\" =~ ^[1-9][0-9]*$ ]]; then\n    echo \"Erreur : le nombre d'archives à garder doit être un entier positif\" >&2\n    exit 1\nfi\nmkdir -p \"$dest_dir\"\n\nnom=$(basename \"$source_dir\")\narchive=\"$dest_dir/sauvegarde-$nom-$(date +%F_%H-%M-%S).tar.gz\"\ntar czf \"$archive\" -C \"$(dirname \"$source_dir\")\" \"$nom\"\necho \"Archive créée : $archive ($(du -h \"$archive\" | cut -f 1))\"\n\narchives=(\"$dest_dir\"/sauvegarde-\"$nom\"-*.tar.gz)\ntotal=${#archives[@]}\nif (( total > garder )); then\n    for (( i = 0; i < total - garder; i++ )); do\n        rm -- \"${archives[i]}\"\n        echo \"Ancienne archive supprimée : ${archives[i]}\"\n    done\nfi\necho \"Archives conservées : $(( total > garder ? garder : total ))\"\n```\n\nQuelques détails : `${1%/}` retire une éventuelle barre oblique finale (`donnees/` devient `donnees`) ; `basename` et `dirname` découpent un chemin en nom final et dossier parent ; `tar -C` évite d'enregistrer le chemin complet dans l'archive ; `du -h … | cut -f 1` affiche la taille seule.\n\nPour tester la rotation sans attendre plusieurs jours, créons trois fausses archives plus anciennes (des fichiers vides suffisent), puis lançons le script en ne gardant que 3 archives :\n\n```bash\ncd ~/atelier\nchmod +x outils/sauvegarde.sh\nbash -n outils/sauvegarde.sh && echo \"Syntaxe correcte\"\ntouch sauvegardes/sauvegarde-donnees-2026-10-30_02-30-00.tar.gz\ntouch sauvegardes/sauvegarde-donnees-2026-10-31_02-30-00.tar.gz\ntouch sauvegardes/sauvegarde-donnees-2026-11-01_02-30-00.tar.gz\n./outils/sauvegarde.sh donnees/ sauvegardes 3\nls sauvegardes\n```\n\n```text\nSyntaxe correcte\nArchive créée : sauvegardes/sauvegarde-donnees-2026-12-03_13-25-30.tar.gz (4.0K)\nAncienne archive supprimée : sauvegardes/sauvegarde-donnees-2026-10-30_02-30-00.tar.gz\nArchives conservées : 3\nsauvegarde-donnees-2026-10-31_02-30-00.tar.gz\nsauvegarde-donnees-2026-11-01_02-30-00.tar.gz\nsauvegarde-donnees-2026-12-03_13-25-30.tar.gz\n```\n\nLa date et l'heure de l'archive créée sont évidemment celles de votre exécution, et sa taille peut légèrement varier. La plus ancienne archive a été supprimée. Vérifiez enfin que la nouvelle sauvegarde est exploitable :\n\n```bash\ncd ~/atelier\nderniere=$(ls sauvegardes | tail -n 1)\necho \"Contenu de $derniere :\"\ntar tzf \"sauvegardes/$derniere\" | sort\n```\n\n```text\nContenu de sauvegarde-donnees-2026-12-03_13-25-30.tar.gz :\ndonnees/\ndonnees/acces.log\ndonnees/cles/\ndonnees/cles/serveur.key\ndonnees/site/\ndonnees/site/index.html\n```\n\n`ls` trie les noms par ordre alphabétique, donc chronologique : `tail -n 1` désigne la plus récente. `sort` rend l'ordre du listing indépendant du système.\n\n## Script 3 — Auditer les droits\n\nLe troisième script réutilise les recherches `find -perm` du module 3, dans une fonction appelée une fois par type de problème. Il renvoie le code 0 si tout va bien et 3 si des problèmes sont trouvés, ce qui permet de l'enchaîner avec d'autres commandes.\n\n**Fichier `outils/audit_droits.sh`** :\n\n```bash\n#!/usr/bin/env bash\n# Signale les fichiers dont les droits posent un problème de sécurité.\n# Usage : audit_droits.sh [DOSSIER]   Code de retour : 0 = rien à signaler, 3 = problèmes trouvés.\nset -euo pipefail\n\ndossier=\"${1:-.}\"\nif [[ ! -d \"$dossier\" ]]; then\n    echo \"Erreur : $dossier n'est pas un dossier\" >&2\n    exit 2\nfi\n\nproblemes=0\n\n# signaler TITRE CRITÈRES_FIND… : affiche les fichiers trouvés et met à jour le compteur.\nsignaler() {\n    local titre=\"$1\"\n    shift\n    local resultats\n    resultats=$(find \"$dossier\" \"$@\" 2>/dev/null | sort)\n    if [[ -n \"$resultats\" ]]; then\n        echo \"[!] $titre\"\n        while IFS= read -r ligne; do\n            echo \"    $ligne\"\n        done <<< \"$resultats\"\n        problemes=$((problemes + $(wc -l <<< \"$resultats\")))\n    fi\n}\n\necho \"Audit des droits : $dossier\"\nsignaler \"Fichiers modifiables par tous\" -type f -perm -o=w\nsignaler \"Dossiers modifiables par tous sans sticky bit\" -type d -perm -o=w ! -perm -1000\nsignaler \"Programmes setuid ou setgid\" -type f -perm /6000\nsignaler \"Clés privées lisibles par d'autres\" -type f -name \"*.key\" -perm /044\n\nif (( problemes == 0 )); then\n    echo \"Aucun problème détecté.\"\n    exit 0\nfi\necho \"Total : $problemes élément(s) à corriger.\"\nexit 3\n```\n\nNouveautés : `shift` décale les arguments (`$2` devient `$1`…), ce qui permet de transmettre tous les critères restants à `find` avec `\"$@\"` ; `<<< \"$texte\"` (*here string*) fournit une chaîne comme entrée standard ; `-perm /6000` signifie « setuid **ou** setgid ».\n\nCréons volontairement quatre erreurs, puis lançons l'audit :\n\n```bash\ncd ~/atelier\nchmod +x outils/audit_droits.sh\nbash -n outils/audit_droits.sh && echo \"Syntaxe correcte\"\nchmod 666 donnees/site/index.html\nmkdir donnees/depot && chmod 777 donnees/depot\ncp outils/analyse_log.sh donnees/outil-suspect && chmod 4755 donnees/outil-suspect\nchmod 644 donnees/cles/serveur.key\n./outils/audit_droits.sh donnees\necho \"Code : $?\"\n```\n\n```text\nSyntaxe correcte\nAudit des droits : donnees\n[!] Fichiers modifiables par tous\n    donnees/site/index.html\n[!] Dossiers modifiables par tous sans sticky bit\n    donnees/depot\n[!] Programmes setuid ou setgid\n    donnees/outil-suspect\n[!] Clés privées lisibles par d'autres\n    donnees/cles/serveur.key\nTotal : 4 élément(s) à corriger.\nCode : 3\n```\n\nCorrigeons chaque problème avec les bonnes pratiques du module 3, puis relançons :\n\n```bash\ncd ~/atelier\nchmod 644 donnees/site/index.html\nchmod 1777 donnees/depot\nchmod 755 donnees/outil-suspect\nchmod 600 donnees/cles/serveur.key\n./outils/audit_droits.sh donnees && echo \"Audit réussi\"\n```\n\n```text\nAudit des droits : donnees\nAucun problème détecté.\nAudit réussi\n```\n\n> Comme le script s'exécute avec vos droits, il ne voit que ce que vous pouvez lire. Pour auditer tout un système, il faudrait le lancer avec `sudo` : relisez alors attentivement son code, car un script exécuté par `root` peut tout modifier.\n\n## Tout automatiser\n\nLes trois outils sont prêts. Pour les lancer chaque matin, on les ajoute à la crontab (`crontab -e`, module 4), avec des chemins absolus et la sortie redirigée vers un fichier de journal :\n\n```text\n15 6 * * * /home/sophie/atelier/outils/analyse_log.sh /home/sophie/atelier/donnees/acces.log >> /home/sophie/atelier/rapport.log 2>&1\n30 6 * * * /home/sophie/atelier/outils/sauvegarde.sh /home/sophie/atelier/donnees /home/sophie/atelier/sauvegardes 7 >> /home/sophie/atelier/rapport.log 2>&1\n45 6 * * 1 /home/sophie/atelier/outils/audit_droits.sh /home/sophie/atelier/donnees >> /home/sophie/atelier/rapport.log 2>&1\n```\n\nAnalyse à 6 h 15 et sauvegarde à 6 h 30 chaque jour (7 archives conservées, soit une semaine), audit le lundi à 6 h 45. Remplacez `/home/sophie` par votre propre dossier personnel.\n\n> Si l'outil **ShellCheck** est disponible sur votre machine (`sudo apt install shellcheck` sur Ubuntu), lancez `shellcheck outils/*.sh` : il repère les erreurs courantes (guillemets oubliés, variables mal utilisées) et explique comment les corriger. C'est l'équivalent, pour Bash, d'un relecteur attentif.\n\n## Pour aller plus loin\n\n- Ajoutez au script d'analyse une option qui écrit le rapport dans un fichier daté (`rapport-$(date +%F).txt`) en plus de l'afficher, avec `tee`.\n- Faites vérifier à `sauvegarde.sh` que l'archive créée est lisible (`tar tzf \"$archive\" > /dev/null`) avant de supprimer les anciennes.\n- Ajoutez à l'audit la recherche des fichiers sans propriétaire connu (`find … -nouser`) et des fichiers `id_*` (clés SSH) trop ouverts.\n- Écrivez un script `outils.sh` qui, avec un `case`, lance l'un des trois outils selon son premier argument (`analyse`, `sauvegarde`, `audit`).\n\n## À retenir\n\n- Un bon script d'administration vérifie ses arguments, affiche un usage clair, écrit ses erreurs sur stderr et renvoie un code de retour significatif.\n- `set -euo pipefail`, des guillemets autour de chaque variable et `bash -n` avant la première exécution évitent la plupart des accidents.\n- Testez sur des données jetables (fausses archives, erreurs volontaires) avant de lancer un script sur des données réelles.\n- Les pipes du module 2 (`cut | sort | uniq -c | sort -nr`) suffisent à produire des rapports utiles à partir d'un journal.\n- cron rend ces outils automatiques : chemins absolus et sortie redirigée vers un journal.",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "029736a1-dae3-5018-9f36-e51aad11ee67",
+    "title": "Quiz — Scripts Bash",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "ab5cd2a2-a5ab-50c3-9615-2b2a69ac5519",
+      "position": 1,
+      "kind": "single",
+      "prompt": "À quoi sert la première ligne #!/usr/bin/env bash d'un script ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2b7d79d9-72ef-5956-966a-81ca828aceba",
+        "position": 1,
+        "label": "Elle indique l'interpréteur qui doit exécuter le fichier"
+       },
+       {
+        "id": "973c895a-6979-53a8-8921-cbf5dbc66326",
+        "position": 2,
+        "label": "C'est un commentaire sans effet"
+       },
+       {
+        "id": "29f1f63c-0567-5c4b-ac01-c786dc3a99c3",
+        "position": 3,
+        "label": "Elle rend le fichier exécutable"
+       },
+       {
+        "id": "eaf036d5-922f-542f-a64e-46484b471f18",
+        "position": 4,
+        "label": "Elle active le mode strict"
+       }
+      ],
+      "correct": [
+       "2b7d79d9-72ef-5956-966a-81ca828aceba"
+      ],
+      "explanation": "Le shebang indique au système quel programme doit interpréter le script lancé avec ./script.sh. Le droit d'exécution, lui, se donne avec chmod +x."
+     },
+     {
+      "id": "2874d502-1efe-5db7-b160-c687a2b84a50",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle affectation est correcte en Bash ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "10f5d312-3cbe-5ef6-8b49-c4723ae10b1c",
+        "position": 1,
+        "label": "nom = \"Sophie\""
+       },
+       {
+        "id": "0e95b0ae-eceb-526b-81ea-20ea96f6fcfc",
+        "position": 2,
+        "label": "$nom=\"Sophie\""
+       },
+       {
+        "id": "9f57db30-125b-523f-9311-f7927456686c",
+        "position": 3,
+        "label": "nom=\"Sophie\""
+       },
+       {
+        "id": "37373288-7912-519a-a8a5-570d947b98b5",
+        "position": 4,
+        "label": "set nom \"Sophie\""
+       }
+      ],
+      "correct": [
+       "9f57db30-125b-523f-9311-f7927456686c"
+      ],
+      "explanation": "L'affectation s'écrit sans espace autour du = et sans $ devant le nom. Avec des espaces, Bash chercherait une commande nommée nom."
+     },
+     {
+      "id": "e33972e7-0128-5a9c-b31b-a7d103b38163",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Qu'affiche ce code ?",
+      "code": "prenom=\"Karim\"\necho 'Bonjour $prenom'",
+      "points": 2,
+      "options": [
+       {
+        "id": "e64d3fb8-36f8-5e94-9ab1-551b31dcd5f6",
+        "position": 1,
+        "label": "Bonjour $prenom"
+       },
+       {
+        "id": "c90857ec-825d-5fdb-aa4a-3392ec9876e6",
+        "position": 2,
+        "label": "Bonjour Karim"
+       },
+       {
+        "id": "4f5e113a-a50c-5b04-ac8a-ef274c9994cf",
+        "position": 3,
+        "label": "Bonjour"
+       },
+       {
+        "id": "7abc4a25-73b1-5b62-bc54-f16e2b65c3fe",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "e64d3fb8-36f8-5e94-9ab1-551b31dcd5f6"
+      ],
+      "explanation": "Entre apostrophes, rien n'est remplacé : la variable s'affiche littéralement. Avec des guillemets doubles, on obtiendrait Bonjour Karim."
+     },
+     {
+      "id": "cc636929-6b19-54d8-bd94-5bf06975e78a",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Le script est lancé par ./copie.sh a.txt \"b c.txt\". Que vaut $# ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "974d6c8a-c413-5721-8e82-beb30a0a1223",
+        "position": 1,
+        "label": "1"
+       },
+       {
+        "id": "5709422f-4176-50f3-83ab-78628ce5ea2a",
+        "position": 2,
+        "label": "2"
+       },
+       {
+        "id": "40b0598e-8c85-5dc0-aa3a-663976fb7e93",
+        "position": 3,
+        "label": "3"
+       },
+       {
+        "id": "b85f0ead-58b1-5159-89b6-1acc5cb40d8c",
+        "position": 4,
+        "label": "4"
+       }
+      ],
+      "correct": [
+       "5709422f-4176-50f3-83ab-78628ce5ea2a"
+      ],
+      "explanation": "Les guillemets font de \"b c.txt\" un seul argument : il y a donc 2 arguments, a.txt et b c.txt."
+     },
+     {
+      "id": "88d42d2e-ff4f-5d86-97a3-1a5481e08f89",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que vaut $? juste après une commande grep -q qui n'a rien trouvé ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "266cac4a-3b84-5773-9c37-793909401995",
+        "position": 1,
+        "label": "0"
+       },
+       {
+        "id": "d558db7a-7d47-528e-9e51-5ba90d959653",
+        "position": 2,
+        "label": "1"
+       },
+       {
+        "id": "ae104e9d-fb3c-5a29-bf41-7d40bcde1d7c",
+        "position": 3,
+        "label": "2"
+       },
+       {
+        "id": "63e53bfc-ff12-5212-a9f0-ed86102c7302",
+        "position": 4,
+        "label": "La ligne trouvée"
+       }
+      ],
+      "correct": [
+       "d558db7a-7d47-528e-9e51-5ba90d959653"
+      ],
+      "explanation": "grep renvoie 0 s'il trouve, 1 s'il ne trouve rien et 2 en cas d'erreur (fichier absent…). $? contient le code de retour de la dernière commande."
+     },
+     {
+      "id": "ff8352ba-9103-5e20-8ab6-7913313443e7",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quel test vérifie qu'un chemin est un dossier ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "52f84131-c158-5f97-8a7d-f7b7bed381ca",
+        "position": 1,
+        "label": "[[ -f \"$chemin\" ]]"
+       },
+       {
+        "id": "b3d9f60b-2654-5bb7-a8cc-a4fbaa4d7446",
+        "position": 2,
+        "label": "[[ -x \"$chemin\" ]]"
+       },
+       {
+        "id": "9a309a68-6746-586f-9f7d-569ab7e1c47e",
+        "position": 3,
+        "label": "[[ -z \"$chemin\" ]]"
+       },
+       {
+        "id": "aa03b556-371d-550b-be34-b058748de6de",
+        "position": 4,
+        "label": "[[ -d \"$chemin\" ]]"
+       }
+      ],
+      "correct": [
+       "aa03b556-371d-550b-be34-b058748de6de"
+      ],
+      "explanation": "-d teste un dossier, -f un fichier ordinaire, -z une chaîne vide et -x le droit d'exécution."
+     },
+     {
+      "id": "3fe1e554-619c-5375-b21d-4d8de414b70f",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Quelles boucles affichent chaque fichier .txt du dossier courant, même si son nom contient une espace ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cef2ce64-ab7c-54c2-8426-b9d1453a4d43",
+        "position": 1,
+        "label": "for f in *.txt; do echo \"$f\"; done"
+       },
+       {
+        "id": "a3186b43-8833-5ea7-9c75-b09da04740d2",
+        "position": 2,
+        "label": "for f in $(ls *.txt); do echo \"$f\"; done"
+       },
+       {
+        "id": "3376ba22-0488-5daa-ae8a-1acccf198cdd",
+        "position": 3,
+        "label": "find . -maxdepth 1 -name \"*.txt\" | while IFS= read -r f; do echo \"$f\"; done"
+       },
+       {
+        "id": "bbbee468-9869-50ed-9a53-2319872c2dc9",
+        "position": 4,
+        "label": "for f in \"*.txt\"; do echo $f; done"
+       }
+      ],
+      "correct": [
+       "cef2ce64-ab7c-54c2-8426-b9d1453a4d43",
+       "3376ba22-0488-5daa-ae8a-1acccf198cdd"
+      ],
+      "explanation": "Le joker non entouré de guillemets et la lecture ligne par ligne avec read -r préservent les espaces. $(ls) découpe les noms à chaque espace ; \"*.txt\" entre guillemets n'est pas développé en noms de fichiers."
+     },
+     {
+      "id": "6248f1d2-ae8a-5891-b9b9-10c4defe1fe9",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que fait set -u dans un script ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fcfe2d90-f289-5fa9-8416-8940182aa26e",
+        "position": 1,
+        "label": "Il exécute le script en tant que root"
+       },
+       {
+        "id": "f9d72c34-e49b-56ef-bf0c-2a07bc7db503",
+        "position": 2,
+        "label": "Il met les variables en majuscules"
+       },
+       {
+        "id": "79d42973-7e3f-5a9b-b327-80b64519426f",
+        "position": 3,
+        "label": "Il traite l'utilisation d'une variable non définie comme une erreur"
+       },
+       {
+        "id": "0375b340-d8c2-51c6-b9dd-55598df65d6d",
+        "position": 4,
+        "label": "Il ignore les erreurs"
+       }
+      ],
+      "correct": [
+       "79d42973-7e3f-5a9b-b327-80b64519426f"
+      ],
+      "explanation": "Avec -u, une variable non définie arrête le script au lieu de valoir une chaîne vide, ce qui évite par exemple qu'un rm -rf \"$dossier/\"* devienne rm -rf /*."
+     },
+     {
+      "id": "082057ee-50cf-5e65-a567-a1bd165d32b0",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "Dans « commande | while read … », une variable modifiée dans la boucle garde sa valeur après la boucle.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "feb36121-b8d8-5999-bf28-68dd186c3d47",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "53a78bb3-750d-55a9-8e0b-ab624e3bc48e",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "53a78bb3-750d-55a9-8e0b-ab624e3bc48e"
+      ],
+      "explanation": "Avec un pipe, la boucle s'exécute dans un sous-shell : ses modifications sont perdues à la sortie. On utilise done < fichier ou done < <(commande) pour conserver la variable."
+     },
+     {
+      "id": "a2377a21-f92d-5d02-9d9c-1f87a635b813",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Que vaut ${2:-5} si le script n'a reçu qu'un seul argument ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4cf1d7ed-e1a6-5f51-a23a-7c09be79960a",
+        "position": 1,
+        "label": "Une chaîne vide"
+       },
+       {
+        "id": "b8cdc519-b718-5427-8ea3-d791db9ef615",
+        "position": 2,
+        "label": "2"
+       },
+       {
+        "id": "dea7beb1-ef58-51e2-af38-32afa4046931",
+        "position": 3,
+        "label": "5"
+       },
+       {
+        "id": "92162d65-cab1-5429-b4af-c6ecc4386c5e",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "dea7beb1-ef58-51e2-af38-32afa4046931"
+      ],
+      "explanation": "${variable:-défaut} renvoie la valeur par défaut quand la variable est absente ou vide : ici $2 n'existe pas, le résultat vaut 5."
+     }
+    ]
+   }
+  }
+ ]
+}

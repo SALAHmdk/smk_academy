@@ -1,0 +1,17 @@
+# Linux — rapport de rédaction
+- Modules / leçons / questions : 5 / 15 / 50 (durée cumulée des leçons : 505 min pour 480 annoncées).
+- Contrôles : `validate_course.py` : OK. `check_code_blocks.py` : 0 bloc vérifié, 0 avertissement, 0 échec (ce script ne traite pas Bash). Vérification Bash faite avec un banc d'essai jetable hors dépôt (`/tmp`), décrit ci-dessous.
+- Code exécuté (Ubuntu 24.04.5, Bash 5.2.21, `LANG=C.UTF-8`, terminal simulé de 80 colonnes, utilisateur non privilégié `nobody`, umask 0002, dossier personnel jetable sous `/tmp`) : pour chaque bloc `bash` suivi d'une sortie, tous les blocs précédents de la leçon sont rejoués, puis la sortie réelle est comparée au bloc `text`.
+  - 105 sorties comparées : 101 identiques (dates et heures ignorées), 4 identiques aux nombres près (PID de `ps`, `ps -o`, `jobs -l` ; nombre de liens et taille de `/tmp`) ; 0 écart.
+  - 45 autres blocs exécutés sans sortie affichée (exercices corrigés, fragments) ; 179 blocs Bash passés à `bash -n` : 0 erreur.
+  - Mini-projet : `analyse_log.sh`, `sauvegarde.sh` et `audit_droits.sh` contrôlés avec `bash -n` puis exécutés sur des données jetables, cas d'erreur compris (fichier absent, seuil non numérique, rotation sur 3 fausses archives, 4 défauts de droits créés puis corrigés). **ShellCheck n'est pas installé : non passé.**
+- Sorties retouchées (de façon systématique) : nom d'utilisateur `nobody`/`nogroup` → `sophie`, dossier personnel → `/home/sophie`, préfixe d'erreur de script → `bash: ` (format du shell interactif), tabulations de `ls`/`du` converties en espaces. Les dates, tailles d'archive et PID varient ; la leçon le signale.
+- Non exécuté (modifie le système, interactif ou réseau) : 20 blocs, décrits sans sortie : `sudo`, `adduser`/`useradd`/`usermod`/`passwd`/`deluser`/`userdel`/`groupadd`, `chown`/`chgrp`, `visudo`, `apt`, `systemctl`, `journalctl`, `ufw`, `ssh`/`ssh-keygen`/`ssh-copy-id`/`scp`, `ip`, `ss`, `ping`, `curl`, `top`, `nano`, `tail -f`, crontab (syntaxe seulement). `id`, `grep "^sudo:" /etc/group`, `df -h` et `ps aux` ont tourné mais leur sortie n'est pas reproduite, car elle est propre à la machine.
+- Points d'attention pour la relecture :
+  - Sorties en anglais (LANG C.UTF-8) ; la leçon 1 prévient que les messages sont traduits sur un système en français. Les guillemets typographiques de `mkdir` (‘…’) sont réels dans cette locale.
+  - La sortie de `id` (M3 L1) est un exemple simplifié présenté comme tel, pas une sortie mesurée (uid 1000, groupes adm = 4 et sudo = 27 sur Debian/Ubuntu).
+  - umask 0002 présenté comme habituel pour les utilisateurs d'Ubuntu (pam_umask et groupes privés), à confirmer selon la version visée.
+  - Sorties propres à la machine de test, signalées comme telles : `/etc/os-release` (24.04.5), liste des binaires setuid de `/usr/bin`, taille de `/usr/bin/passwd`, `ls -ld /tmp`, taille de `/etc/passwd`, ligne `file /usr/bin/ls`.
+  - Comportements interactifs décrits sans pouvoir être capturés : ligne `[1] PID` au lancement d'une tâche, message `Terminated` après `kill`, affichage de la question de `read -p` (absent quand l'entrée vient d'un pipe, ce qui est dit).
+  - M5 L3 (mini-projet) fait environ 14 000 caractères, au-dessus des 11 000 recommandés (sous la limite de 16 000) ; il n'a pas d'exercices corrigés (le contrôle l'autorise) mais une section « Pour aller plus loin ».
+  - Adresses IP fictives tirées des plages réservées à la documentation (192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24) ; domaine d'exemple `exemple.fr`.
