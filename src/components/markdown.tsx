@@ -24,7 +24,7 @@ const SOLUTION_LANGUAGES: Record<string, string[]> = {
   r: ["r"],
   kotlin: ["kotlin", "kt"],
   swift: ["swift"],
-  bash: ["bash", "sh", "shell"],
+  bash: ["bash", "sh", "shell", "dockerfile"],
   json: ["json"],
   yaml: ["yaml", "yml"],
 };
@@ -37,6 +37,8 @@ const highlightAliases = Object.fromEntries(
 );
 // Blocs de code hors corrections dont highlight.js ne connaît pas le nom.
 highlightAliases.sql.push("plsql");
+// Pas de grammaire Dockerfile dans le jeu « common » : coloration proche de Bash (commentaires, chaînes).
+highlightAliases.bash.push("dockerfile");
 
 const components: Components = {
   // Les blocs ```solution (Python), ```solution-sql, ```solution-text deviennent une correction repliable.
