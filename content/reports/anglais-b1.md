@@ -1,0 +1,17 @@
+# Anglais B1 — rapport de rédaction
+- Modules / leçons / questions : 5 / 15 / 50 (chaque quiz : au moins 1 `multiple` et 1 `true_false`, bonne réponse à des positions variées, explication pour chaque question)
+- Code exécuté : aucun bloc exécutable (formation de langue : blocs `text` et `solution-text` uniquement). `check_code_blocks.py` : 0 bloc vérifié, 0 avertissement, 0 échec. `validate_course.py` : OK.
+- Non exécutable ici : sans objet ; tout l'anglais a été relu à la main.
+- Métadonnées : reprises telles quelles de la mission (slug `anglais-b1`, niveau `intermediaire`, 1 200 min, position 58, catégorie `langues`, objectifs et prérequis inchangés).
+- Durées : 15 leçons de 80 min = 1 200 min, comme annoncé (la mission autorise jusqu'à 80 min par leçon, au-delà de la fourchette générale de 20 à 45 min).
+- Longueur des leçons : de 7 266 à 9 973 caractères.
+- Variante d'anglais : **britannique**, cohérente avec A1 et A2 (organise, travelling, flat, petrol, pavement, car park, fill in, *at the weekend*, *Yours faithfully / sincerely*, *Mr / Ms* sans point). Variantes américaines signalées quand elles sont utiles.
+- Plan : M1 present perfect simple et continu (for / since / ago / during), past continuous et past perfect ; M2 futurs (dont future continuous en initiation), conditionnels 0-1-2, modaux de déduction et de conseil ; M3 passif (présent, passé), relatives, gérondif / infinitif ; M4 phrasal verbs, opinion et connecteurs, accord / désaccord + compréhension de dialogues ; M5 discours indirect, e-mail semi-formel et compte rendu, mini-projet (essai argumenté sur « Should cars be banned from city centres? » + échange oral simulé + compte rendu de l'échange au discours indirect + grille d'auto-évaluation).
+- Points d'attention pour la relecture :
+  - Quelques notions dépassent légèrement le B1 et sont présentées explicitement comme un aperçu : déduction au passé (*must have / might have / can't have*, M2 L3) et conditionnel de type 3 (M2 L2), annoncés pour le B2.
+  - Nuances d'usage simplifiées volontairement : *like* + -ing / + to en britannique, *ought to* « moins courant », *I was wondering if…* « très britannique », *Yours faithfully* présenté comme la formule britannique traditionnelle. À valider par un anglophone si possible.
+  - Aucun chiffre factuel ; les seules affirmations générales (l'eau bout à 100 degrés, l'anglais est parlé dans de nombreux pays, des rues piétonnisées dans de nombreuses villes européennes) restent volontairement vagues. Le mini-projet invite explicitement à ne pas inventer de statistiques.
+  - M4 L3 propose deux exercices (au lieu de trois) en plus de deux dialogues de compréhension corrigés.
+  - Le mini-projet (M5 L3) n'a pas de section « Exercices » (le contrôle l'autorise) : il est organisé en six étapes, avec des corrections en `solution-text`.
+  - La fin de la formation présente le niveau B2 comme l'étape suivante, sans affirmer qu'une formation B2 est déjà publiée.
+  - Tous les dialogues, personnages et textes sont originaux ; les noms d'entreprises (*Green Wheels*) et de lieux de dialogue (*Mill Street*) sont fictifs.

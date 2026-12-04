@@ -1,0 +1,1899 @@
+{
+ "course": {
+  "slug": "anglais-b1",
+  "title": "Anglais B1",
+  "subtitle": "Se débrouiller dans la plupart des situations.",
+  "description": "Passez du niveau A2 à un anglais autonome : raconter une expérience, parler de vos projets, faire des hypothèses, donner des conseils, exprimer et défendre une opinion avec nuance. La formation consolide les temps (present perfect, past perfect, futurs), les conditionnels, le passif, le discours indirect et les relatives, puis vous entraîne à comprendre l'essentiel d'un échange et à rédiger un e-mail semi-formel, un compte rendu et un court essai argumenté. Chaque leçon signale les pièges des francophones et se termine par des exercices corrigés ; un mini-projet final réunit un texte argumenté et un échange oral simulé.",
+  "level": "intermediaire",
+  "duration_minutes": 1200,
+  "objectives": [
+   "Exprimer une opinion argumentée",
+   "Comprendre l'essentiel d'un échange",
+   "Rédiger un texte simple et cohérent"
+  ],
+  "prerequisites": [
+   "Niveau A2"
+  ],
+  "is_premium": false,
+  "position": 58,
+  "status": "published",
+  "id": "77500336-1d1a-5971-b0d3-aaf94859da45",
+  "category_slug": "langues",
+  "topic": "Anglais",
+  "cover_label": "B1"
+ },
+ "modules": [
+  {
+   "id": "5896351c-e0a6-5d33-9efc-7e153a0718ad",
+   "position": 1,
+   "title": "Relier le passé et le présent, raconter",
+   "description": "Present perfect simple et continu avec for / since, past continuous et past perfect pour raconter.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "77a2543f-f4bb-585b-a539-f02d2078f202",
+     "slug": "present-perfect-for-since",
+     "title": "Le present perfect : expérience, résultat et « depuis »",
+     "summary": "Prétérit ou present perfect, for / since / ago / during, been ou gone.",
+     "content_md": "## Bienvenue au niveau B1\n\nLe niveau **B1** du CECRL (Cadre européen commun de référence pour les langues) est celui de l'**utilisateur indépendant** : vous vous débrouillez dans la plupart des situations de la vie courante, vous racontez une expérience, vous exprimez une opinion et vous la justifiez brièvement. Vous n'avez plus besoin qu'on vous parle lentement sur des sujets familiers.\n\nQuelques repères pour toute la formation :\n\n- **Anglais britannique**, comme dans les niveaux A1 et A2 de SMK Academy : *colour*, *organise*, *flat*, *holiday*, *at the weekend*. Les variantes américaines sont signalées quand elles sont utiles.\n- **Méthode.** Lisez les exemples **à voix haute** et réécrivez-les en changeant un élément (le sujet, le temps, la négation). C'est en manipulant les phrases qu'on les retient.\n- **Pièges.** Les encadrés « Piège » signalent les erreurs typiques des francophones. Ce sont souvent des traductions mot à mot.\n\nNous commençons par le temps qui pose le plus de problèmes aux francophones : le **present perfect**.\n\n## Rappel : la forme du present perfect\n\nLe present perfect se forme avec **have / has + participe passé** :\n\n| Forme | Exemple | Traduction |\n|---|---|---|\n| affirmative | *I've finished my report.* | J'ai fini mon rapport. |\n| négative | *She hasn't called yet.* | Elle n'a pas encore appelé. |\n| question | *Have you ever been to Scotland?* | Êtes-vous déjà allé(e) en Écosse ? |\n| réponse courte | *Yes, I have. / No, I haven't.* | Oui. / Non. |\n\nLes participes passés réguliers se terminent en **-ed** (*worked*, *visited*) ; les irréguliers sont à apprendre (*been, done, gone, seen, written, known, taken, made, found, lost…*). Le niveau A2 vous a présenté les plus courants.\n\n## Une idée clé : le lien avec le présent\n\nLe present perfect relie une action passée au **moment présent**. Le français utilise le passé composé à la fois pour ce lien et pour un passé daté ; l'anglais, lui, sépare les deux :\n\n| Situation | Temps anglais | Exemple |\n|---|---|---|\n| moment passé **précis** ou terminé | prétérit | *I **lost** my keys yesterday.* |\n| conséquence **actuelle**, moment non précisé | present perfect | *I**'ve lost** my keys.* (je ne les ai toujours pas) |\n\n> Piège : avec un marqueur de temps terminé (*yesterday, last week, in 2019, two days ago, when I was a child*), le present perfect est **impossible**. *I have seen him yesterday* est faux ; dites *I saw him yesterday*.\n\nLes questions en *When…?* appellent aussi le prétérit : *When **did** you **arrive**?* et non *When have you arrived?*\n\n## Trois emplois principaux\n\n**1. L'expérience de vie** (« déjà », « jamais ») avec *ever*, *never*, *before*, *once*, *twice*, *three times* :\n\n```text\nHave you ever tried Indian food?          Avez-vous déjà goûté la cuisine indienne ?\nI've never been to Wales.                 Je ne suis jamais allé(e) au pays de Galles.\nWe've seen that film twice.               Nous avons vu ce film deux fois.\n```\n\nDès que l'on donne des détails datés, on passe au prétérit : *I've been to Edinburgh. I **went** there **last summer** with my sister.*\n\n**2. Un passé récent avec un résultat** : *just* (à l'instant), *already* (déjà), *yet* (dans les questions et négations : déjà / encore).\n\n```text\nI've just sent you the file.              Je viens de vous envoyer le fichier.\nHave you finished yet? — Not yet.         Vous avez déjà fini ? — Pas encore.\nThey've already booked the hotel.         Ils ont déjà réservé l'hôtel.\n```\n\n*Just* et *already* se placent entre *have* et le participe ; *yet* se place en fin de phrase.\n\n**3. Une situation commencée dans le passé et qui dure encore**, avec *for* et *since*. C'est l'emploi qui piège le plus les francophones, car le français utilise le **présent** avec « depuis ».\n\n## « Depuis » : for, since et le present perfect\n\n```text\nI've lived in Lyon for six years.         J'habite à Lyon depuis six ans.\nShe's worked here since March.            Elle travaille ici depuis mars.\nWe've known each other since 2015.        Nous nous connaissons depuis 2015.\n```\n\n> Piège n° 1 des francophones : *I live in Lyon since six years* est doublement faux. Le verbe doit être au present perfect (la situation a commencé dans le passé et continue) et « depuis + durée » se dit *for*.\n\n| Mot | Suivi de | Exemples |\n|---|---|---|\n| *for* | une **durée** | for ten minutes, for three weeks, for a long time, for ages |\n| *since* | un **point de départ** | since Monday, since 9 o'clock, since 2020, since I was a child |\n\nPour demander la durée, on utilise *How long…?* :\n\n```text\nHow long have you had this car?           Depuis combien de temps avez-vous cette voiture ?\n— I've had it for two years. / Since 2024.\n```\n\nAttention : *since* peut introduire une proposition au **prétérit** pour donner le point de départ : *I've lived here **since I moved** to France.* (depuis que je suis arrivé(e) en France).\n\n## For, ago, during : ne pas les confondre\n\n| Mot | Sens | Temps habituel | Exemple |\n|---|---|---|---|\n| *for* | pendant / depuis (durée) | tous | *I stayed for a week.* / *I've been here for a week.* |\n| *ago* | il y a (moment passé) | prétérit | *I arrived a week ago.* |\n| *during* | pendant (au cours de) + nom | tous | *during the meeting, during the holidays* |\n\n*During* répond à « quand ? » et est suivi d'un **nom** d'événement ou de période (*during the film*) ; *for* répond à « combien de temps ? » et est suivi d'une durée. *During three hours* est donc faux : dites *for three hours*.\n\n## Le present perfect avec des périodes non terminées\n\nAvec *today, this morning, this week, this year, recently, lately, so far* (jusqu'ici), on emploie le present perfect si la période **n'est pas finie** :\n\n```text\nI've had three coffees today.             (la journée continue)\nWe haven't had much rain this month.\nSo far, we've sold 200 tickets.           Jusqu'ici, nous avons vendu 200 billets.\n```\n\nComparez : *I **had** three coffees **this morning*** se dit l'après-midi, quand la matinée est terminée.\n\n## Been ou gone ?\n\n- *She's **gone** to London.* : elle est partie à Londres et elle y est encore.\n- *She's **been** to London.* : elle est allée à Londres (et elle est revenue) ; c'est une expérience.\n\n## Repère de prononciation\n\nÀ l'oral, *have* et *has* se réduisent presque toujours : *I've* (« aïv »), *she's* (« chiz »), *we've* (« wiv »). Le *'s* de *she's* peut donc valoir *is* ou *has* : *She's working* (is), *She's worked* (has). C'est le participe passé qui vous indique qu'il s'agit de *has*.\n\n## À retenir\n\n- Present perfect = **have / has + participe passé** ; il relie le passé au présent.\n- Moment passé précis ou question en *When…?* → **prétérit**, jamais present perfect.\n- « Depuis » + situation qui continue → present perfect : *I've lived here **for** six years / **since** 2020.*\n- *for* + durée, *since* + point de départ, *ago* + prétérit, *during* + nom.\n- *just*, *already* entre l'auxiliaire et le participe ; *yet* en fin de phrase interrogative ou négative.\n- *been* = aller et revenir ; *gone* = parti et pas encore revenu.\n\n## Exercices\n\n### Exercice 1 — Prétérit ou present perfect ?\n\nMettez le verbe entre parenthèses au temps qui convient : (a) I ___ (meet) Sarah at a conference two years ago. (b) ___ you ever ___ (work) abroad? (c) We ___ (not / finish) the project yet. (d) When ___ you ___ (start) learning English? (e) My brother ___ (live) in Manchester since 2021.\n\n```solution-text\n(a) I met Sarah at a conference two years ago.        → « ago » : prétérit\n(b) Have you ever worked abroad?                      → expérience de vie\n(c) We haven't finished the project yet.              → « yet » : lien avec le présent\n(d) When did you start learning English?              → « When…? » : prétérit\n(e) My brother has lived in Manchester since 2021.    → situation qui continue\n```\n\n### Exercice 2 — For, since, ago ou during ?\n\nComplétez : (a) I've had this phone ___ last Christmas. (b) They moved to Bristol ten years ___. (c) She fell asleep ___ the film. (d) We've been friends ___ more than twenty years. (e) He hasn't called me ___ Tuesday.\n\n```solution-text\n(a) since last Christmas   → point de départ\n(b) ten years ago          → moment passé, avec le prétérit\n(c) during the film        → au cours de + nom\n(d) for more than twenty years → durée\n(e) since Tuesday          → point de départ\n```\n\n### Exercice 3 — Traduisez\n\n(a) J'apprends l'anglais depuis trois ans. (Utilisez *study*.) (b) Depuis combien de temps connaissez-vous Paul ? (c) Je ne suis jamais allé(e) en Irlande, mais ma sœur y est allée l'année dernière. (d) Elle est partie au Canada (elle y est encore).\n\n```solution-text\n(a) I've studied English for three years.  (On peut aussi dire : I've been studying English for three years — voir la leçon suivante.)\n(b) How long have you known Paul?          → « know » au present perfect, jamais « How long do you know »\n(c) I've never been to Ireland, but my sister went there last year.\n(d) She's gone to Canada.\n```",
+     "duration_minutes": 80,
+     "position": 1
+    },
+    {
+     "id": "3837f826-be1d-586b-8d63-75ce3e20f51a",
+     "slug": "present-perfect-continu",
+     "title": "Le present perfect continu",
+     "summary": "Durée d'une activité, traces d'une activité récente, simple ou continu.",
+     "content_md": "## Une action qui dure et qui continue\n\nDans la leçon précédente, vous avez vu *I've lived here for six years*. L'anglais possède une deuxième forme pour exprimer une activité commencée dans le passé et qui se poursuit (ou vient de s'arrêter) : le **present perfect continu** (*present perfect continuous*).\n\n```text\nI've been waiting for twenty minutes.     J'attends depuis vingt minutes.\nIt's been raining since this morning.     Il pleut depuis ce matin.\nHow long have you been learning English?  Depuis combien de temps apprenez-vous l'anglais ?\n```\n\n## La forme\n\n**have / has + been + verbe en -ing**\n\n| Forme | Exemple |\n|---|---|\n| affirmative | *She**'s been working** on this report all day.* |\n| négative | *I **haven't been sleeping** well lately.* |\n| question | ***Have** you **been waiting** long?* |\n| réponse courte | *Yes, I have. / No, I haven't.* |\n\nLe verbe *been* ne change jamais. Règles d'orthographe du -ing (déjà vues en A1 et A2) : *make → making*, *run → running*, *travel → travelling* (britannique ; *traveling* en américain).\n\n## Premier emploi : insister sur la durée d'une activité\n\nAvec *for*, *since* et *How long…?*, le present perfect continu met l'accent sur l'**activité qui se prolonge** :\n\n```text\nWe've been living in this flat since 2022.\nHe's been playing the guitar for ten years.\nHow long have they been going out together?   Depuis combien de temps sortent-ils ensemble ?\n```\n\nAvec les verbes *live*, *work*, *study*, *teach*, les deux formes sont souvent possibles et le sens change peu :\n\n```text\nI've worked here for five years.           (fait, situation stable)\nI've been working here for five years.     (activité vue dans sa durée)\n```\n\n> Piège : là encore, pas de présent simple. *I wait for twenty minutes* ou *I am waiting since twenty minutes* sont faux. Pensez « depuis = present perfect (continu) ».\n\n## Deuxième emploi : une activité récente qui explique la situation\n\nLe present perfect continu explique ce que l'on **voit** ou **ressent** maintenant, à cause d'une activité récente, même si elle vient de s'arrêter :\n\n```text\nYou look tired. — Yes, I've been running.          Tu as l'air fatigué. — Oui, j'ai couru.\nYour hands are dirty. Have you been gardening?\nSorry I'm late. Have you been waiting long?\nIt's been raining. The streets are wet.\n```\n\nL'activité n'est pas forcément terminée, et ce qui compte n'est pas son résultat mais ses **traces**.\n\n## Simple ou continu ? Le résultat ou l'activité\n\nC'est la distinction la plus utile au niveau B1 :\n\n| Present perfect simple | Present perfect continu |\n|---|---|\n| le **résultat**, ce qui est accompli | l'**activité**, sa durée |\n| répond à *How much? How many?* | répond à *How long?* |\n| *I've written five emails this morning.* | *I've been writing emails all morning.* |\n| *She's read the whole book.* (fini) | *She's been reading that book for weeks.* (pas fini) |\n| *I've painted the kitchen.* (c'est fait) | *I've been painting the kitchen.* (j'ai de la peinture partout, ce n'est peut-être pas fini) |\n\nDès qu'il y a un **nombre** ou une **quantité** (*three times, five emails, 200 kilometres*), on choisit le simple : *I've been calling you three times* est incorrect ; dites *I've called you three times*.\n\n## Les verbes d'état n'aiment pas la forme continue\n\nComme au présent (vu au niveau A2), les **verbes d'état** (*stative verbs*) ne se mettent normalement pas à la forme en -ing. Ils décrivent un état, une opinion, une possession, une perception, pas une action :\n\n| Catégorie | Verbes |\n|---|---|\n| connaissance, opinion | know, believe, understand, think (= penser que), agree, remember |\n| goûts | like, love, hate, prefer, want |\n| possession | have (= posséder), own, belong |\n| état | be, seem, exist, need |\n\n```text\nI've known Tom since we were at school.        (et non : I've been knowing)\nHow long have you had your dog?                (et non : have you been having)\nShe's always wanted to visit Japan.\n```\n\nRemarque : *have* au sens d'une activité (*have lunch, have a shower, have a good time*) accepte la forme continue : *We've been having problems with the printer.*\n\n## Comparer les trois temps\n\nVoici une même situation racontée de trois façons :\n\n```text\nLéa started working at the library in 2023.        → fait daté : prétérit\nLéa has worked at the library since 2023.          → situation stable qui continue\nLéa has been working at the library since 2023.    → même idée, l'accent est mis sur l'activité\n```\n\nEt pour un fait terminé : *Léa **worked** at the library **for** two years, then she moved to Nantes.* (elle n'y travaille plus : prétérit).\n\n> Repère : *for* + prétérit = durée terminée (« pendant »). *for* + present perfect = durée qui continue (« depuis »). *I lived in London for two years* : je n'y vis plus. *I've lived in London for two years* : j'y vis encore.\n\n## Expressions utiles pour parler d'une durée\n\n```text\nIt's been ages since I last saw you.       Ça fait une éternité que je ne t'ai pas vu.\nIt's two years since we moved.             Ça fait deux ans que nous avons déménagé.\nI haven't seen him for months.             Je ne l'ai pas vu depuis des mois.\nThis is the first time I've driven on the left.   C'est la première fois que je conduis à gauche.\n```\n\n> Piège : *It's the first time I drive on the left* est un calque du français. Après *It's the first / second time*, l'anglais utilise le **present perfect** : *It's the first time I've driven…*\n\n## Dialogue : retrouvailles\n\n```text\nOwen:  Léa! I haven't seen you for ages. How are you?\nLéa:   Owen! I'm fine, thanks. I've been really busy, actually.\nOwen:  Oh? What have you been doing?\nLéa:   I've been preparing for an exam. I've been studying every evening for two months.\nOwen:  Wow. Have you taken it yet?\nLéa:   Not yet, it's next Friday. And you? Are you still at the bank?\nOwen:  No, I left last year. I've started my own business. I've been working from home since January.\nLéa:   That's great! How's it going?\nOwen:  Well, I've found five clients so far, so I'm quite happy.\n```\n\nObservez : *I've been studying* (activité qui dure), *Have you taken it yet?* (résultat attendu), *I left last year* (moment précis), *I've found five clients so far* (quantité : simple).\n\n## À retenir\n\n- Present perfect continu = **have / has + been + -ing**.\n- Il insiste sur la **durée** d'une activité (*How long…? for, since*) ou explique une situation présente par une **activité récente** (*You look tired — I've been running*).\n- Simple = résultat, quantité (*How many?*) ; continu = activité, durée (*How long?*).\n- Les verbes d'état (*know, like, have* = posséder, *believe*) restent au present perfect simple.\n- *for* + prétérit = c'est fini ; *for* + present perfect = cela continue.\n- *It's the first time I've…* + present perfect.\n\n## Exercices\n\n### Exercice 1 — Simple ou continu ?\n\nChoisissez : (a) I ___ (read) three books this month. (b) She ___ (wait) for the bus for half an hour. (c) How long ___ you ___ (know) your best friend? (d) Your eyes are red. ___ you ___ (cry)? (e) We ___ (paint) the living room all weekend, and we still haven't finished.\n\n```solution-text\n(a) I've read three books this month.         → quantité : simple\n(b) She's been waiting for the bus for half an hour. → durée d'une activité\n(c) How long have you known your best friend? → « know » : verbe d'état\n(d) Have you been crying?                     → trace visible d'une activité récente\n(e) We've been painting the living room all weekend. → activité non terminée\n```\n\n### Exercice 2 — Repérez l'erreur\n\nChaque phrase contient une erreur : (a) *I'm learning English since September.* (b) *I've been calling you four times!* (c) *How long are you married?* (d) *It's the first time I eat sushi.*\n\n```solution-text\n(a) I've been learning English since September.   → « depuis » : present perfect continu\n(b) I've called you four times!                   → nombre de fois : simple\n(c) How long have you been married?               → « be » : verbe d'état, present perfect simple\n(d) It's the first time I've eaten sushi.          → « the first time » + present perfect\n```\n\n### Exercice 3 — Parlez de vous\n\nÉcrivez quatre phrases vraies pour vous : deux au present perfect continu avec *for* ou *since*, une au present perfect simple avec une quantité, une au prétérit avec *ago*.\n\n```solution-text\nExemple de réponse :\nI've been living in Toulouse since 2019.\nI've been learning English for about four years.\nI've visited London three times.\nI started a new job six months ago.\nVérifiez : « been + -ing » pour la durée, simple pour la quantité, prétérit avec « ago ».\n```",
+     "duration_minutes": 80,
+     "position": 2
+    },
+    {
+     "id": "bf187c3a-9ec5-5625-9f50-437825627500",
+     "slug": "raconter-au-passe",
+     "title": "Raconter : past continuous et past perfect",
+     "summary": "Décor, événements et retours en arrière, connecteurs du récit.",
+     "content_md": "## Raconter une histoire en anglais\n\nPour raconter un souvenir, un incident ou un voyage, l'anglais combine trois temps du passé. Vous connaissez déjà le **prétérit** (niveau A2). Nous ajoutons ici le **past continuous** (passé continu) et le **past perfect** (plus-que-parfait).\n\n| Temps | Rôle dans le récit | Exemple |\n|---|---|---|\n| prétérit | les **événements** principaux, dans l'ordre | *The phone rang. I answered it.* |\n| past continuous | le **décor**, l'action en cours | *It was raining. I was cooking.* |\n| past perfect | ce qui s'était passé **avant** | *The train had already left.* |\n\n## Le past continuous : forme\n\n**was / were + verbe en -ing**\n\n```text\nI was watching TV.            Je regardais la télé.\nThey were having dinner.      Ils dînaient.\nWas it snowing? — Yes, it was. / No, it wasn't.\nWhat were you doing at 8 o'clock last night?\n```\n\n*was* avec *I, he, she, it* ; *were* avec *you, we, they*.\n\n## Le past continuous : emplois\n\n**1. Une action en cours à un moment précis du passé.**\n\n```text\nAt 7 a.m. I was still sleeping.            À 7 h, je dormais encore.\nThis time last year we were living in Spain.\n```\n\n**2. Le décor d'une histoire** : ce qui se passait autour, l'ambiance.\n\n```text\nIt was a cold evening in December. The wind was blowing and people were hurrying home.\n```\n\n**3. Une action en cours interrompue par un événement plus court** : past continuous pour l'action longue, prétérit pour l'événement.\n\n```text\nI was cooking when the phone rang.         Je faisais la cuisine quand le téléphone a sonné.\nWhile we were walking in the park, we saw a fox.\n```\n\n**4. Deux actions longues simultanées**, souvent avec *while* :\n\n```text\nWhile I was washing up, my husband was putting the children to bed.\n```\n\n> Repère : *when* introduit plutôt l'événement court (prétérit), *while* l'action longue (past continuous). *I was reading **when** she arrived* / ***While** I was reading, she arrived.*\n\n## Imparfait français ≠ past continuous\n\nL'imparfait français ne se traduit **pas toujours** par le past continuous.\n\n- Pour une **habitude** passée, l'anglais utilise le prétérit ou *used to* (vu en A2) : *Quand j'étais petit, je jouais au foot le samedi* → *When I was little, I **played** / I **used to play** football on Saturdays.* Et non *I was playing*.\n- Pour un **état** (verbes d'état) : *Il était fatigué, il savait la vérité* → *He **was** tired, he **knew** the truth.* (et non *was knowing*).\n\nLe past continuous traduit l'imparfait seulement quand il s'agit d'une **action en cours** à un moment donné.\n\n## Le past perfect : forme\n\n**had + participe passé**, à toutes les personnes. À l'oral, *had* se contracte en *'d* :\n\n```text\nWhen we got to the cinema, the film had already started.\nQuand nous sommes arrivés au cinéma, le film avait déjà commencé.\n\nI didn't recognise him because he'd grown a beard.\nJe ne l'ai pas reconnu parce qu'il s'était laissé pousser la barbe.\n\nHad you ever flown before that trip? — No, I hadn't.\n```\n\nAttention : *he'd* peut aussi signifier *he would*. Le mot qui suit vous renseigne : participe passé → *had* (*he'd grown*), base verbale → *would* (*he'd grow*).\n\n## Le past perfect : emploi\n\nIl exprime une action **antérieure** à un autre moment du passé, le « passé du passé ». Comparez :\n\n```text\nWhen I arrived, Tom left.           → j'arrive, puis Tom part (deux actions successives)\nWhen I arrived, Tom had left.       → Tom était déjà parti quand je suis arrivé(e)\n```\n\nOn le trouve souvent avec *already*, *just*, *never… before*, *by the time* (le temps que, au moment où) et *after* :\n\n```text\nBy the time the ambulance arrived, the man had stood up and walked away.\nIt was the first time I had seen the sea.     C'était la première fois que je voyais la mer.\nAfter she had finished her degree, she travelled round Asia.\n```\n\n> Repère : n'abusez pas du past perfect. Si les événements sont racontés **dans l'ordre**, le prétérit suffit : *I got up, had a shower and left.* Le past perfect sert quand on **revient en arrière**. Avec *after* ou *before*, qui indiquent déjà l'ordre, le prétérit est souvent possible aussi : *After she finished her degree, she travelled…*\n\n## Les mots pour enchaîner un récit\n\n| Fonction | Expressions |\n|---|---|\n| commencer | *It all started when…*, *A few years ago…*, *One day…*, *Last summer…* |\n| enchaîner | *then*, *after that*, *next*, *later*, *a few minutes later* |\n| surprise | *suddenly*, *all of a sudden*, *to my surprise* |\n| simultanéité | *while*, *as*, *meanwhile* |\n| finir | *in the end* (finalement), *eventually* (au bout du compte), *finally* |\n| commenter | *luckily* (heureusement), *unfortunately* (malheureusement) |\n\n> Piège : *eventually* signifie « finalement, au bout du compte », jamais « éventuellement » (*possibly*). Et *at the end* veut dire « à la fin (de quelque chose) » : *at the end of the film*. Pour « finalement », dites *in the end*.\n\n## Un récit modèle\n\n```text\nA strange evening\n\nLast November, I was driving home from work. It was dark and it was raining heavily.\nI was listening to the radio when, suddenly, the engine stopped. I had filled the tank\nthat morning, so I knew it wasn't the petrol. I didn't have much signal on my phone,\nand I was starting to worry.\n\nA few minutes later, a car stopped behind me. A young woman got out and asked if I\nneeded help. Luckily, she was a mechanic! She looked at the engine and found that a\ncable had come loose. Ten minutes later, the car was working again. I had never met\nsuch a kind stranger before. In the end, I got home only half an hour late.\n```\n\nRepérez : le décor au past continuous (*was driving, was raining, was listening*), les événements au prétérit (*stopped, got out, found*), les retours en arrière au past perfect (*had filled, had come loose, had never met*), et les connecteurs (*suddenly, a few minutes later, luckily, in the end*).\n\nVocabulaire : *petrol* (essence, britannique ; *gas* en américain), *signal* (réseau), *come loose* (se desserrer, se détacher), *stranger* (inconnu, et non « étranger », qui se dit *foreigner*).\n\n## À retenir\n\n- **Prétérit** pour les événements, **past continuous** (*was / were + -ing*) pour le décor et l'action en cours, **past perfect** (*had + participe*) pour l'antériorité.\n- *I was cooking **when** the phone rang* : action longue interrompue par un événement court.\n- L'imparfait d'habitude se traduit par le prétérit ou *used to*, pas par le past continuous.\n- *When I arrived, he left* (ensuite) ≠ *When I arrived, he had left* (avant).\n- *In the end* = finalement ; *eventually* = au bout du compte ; *at the end of* = à la fin de.\n\n## Exercices\n\n### Exercice 1 — Past continuous ou prétérit ?\n\nMettez les verbes au bon temps : (a) While I ___ (walk) to work, I ___ (see) an accident. (b) What ___ you ___ (do) when the lights ___ (go) out? (c) She ___ (break) her leg while she ___ (ski) in the Alps. (d) When I was a child, I ___ (go) to my grandparents' every summer.\n\n```solution-text\n(a) While I was walking to work, I saw an accident.\n(b) What were you doing when the lights went out?\n(c) She broke her leg while she was skiing in the Alps.\n(d) When I was a child, I went (ou I used to go) to my grandparents' every summer.\n    → habitude passée : pas de past continuous\n```\n\n### Exercice 2 — Le past perfect\n\nReliez les deux phrases avec le mot indiqué en utilisant le past perfect pour l'action la plus ancienne : (a) The meeting finished. I arrived. (*when*) (b) I lost my wallet. I couldn't pay. (*because*) (c) We never tasted haggis. We went to Edinburgh. (*before*)\n\n```solution-text\n(a) When I arrived, the meeting had finished (ou had already finished).\n(b) I couldn't pay because I had lost my wallet.\n(c) We had never tasted haggis before we went to Edinburgh.\n```\n\n### Exercice 3 — Racontez\n\nEn six à huit phrases, racontez un petit incident (un retard, une rencontre, un objet perdu). Utilisez au moins deux verbes au past continuous, un au past perfect et trois connecteurs.\n\n```solution-text\nExemple de réponse :\nLast spring, I was waiting for my train at Lille station. I was reading a magazine and I wasn't paying attention to the announcements. Suddenly, I realised that the platform was empty: my train had left from another platform! I ran to the information desk. Luckily, there was another train an hour later. In the end, I arrived in Paris just in time for my sister's birthday dinner.\nVérifiez : décor au past continuous, événements au prétérit, retour en arrière au past perfect.\n```",
+     "duration_minutes": 80,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "8c35cb02-38a2-57e3-9d89-356722c7a123",
+    "title": "Quiz — Relier le passé et le présent, raconter",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "88c0b378-8b09-5376-a574-46fd0e90d98c",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Comment traduire « J'habite à Leeds depuis quatre ans » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a7a9b883-0940-5c8e-af41-3cdc6219c6d9",
+        "position": 1,
+        "label": "I live in Leeds since four years."
+       },
+       {
+        "id": "3dd469f1-ea07-5ebe-b36b-7f797e4b0725",
+        "position": 2,
+        "label": "I've lived in Leeds for four years."
+       },
+       {
+        "id": "c088ade6-3352-53b9-a07f-3e4fcec1210e",
+        "position": 3,
+        "label": "I'm living in Leeds for four years."
+       },
+       {
+        "id": "b7f17b1c-3dcf-5929-b5be-75d201dc9451",
+        "position": 4,
+        "label": "I lived in Leeds since four years."
+       }
+      ],
+      "correct": [
+       "3dd469f1-ea07-5ebe-b36b-7f797e4b0725"
+      ],
+      "explanation": "Une situation commencée dans le passé et qui continue se dit au present perfect, et « depuis + durée » se traduit par « for »."
+     },
+     {
+      "id": "b65f40a5-cafc-54ee-a3cd-3a2d9e115ec1",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Complétez : « I ___ him at a party last Saturday. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ba7c734b-bfb3-5b63-a931-742a27fcb740",
+        "position": 1,
+        "label": "have met"
+       },
+       {
+        "id": "2b86575e-7545-5f41-8c4e-b5dd4ac6f57f",
+        "position": 2,
+        "label": "met"
+       },
+       {
+        "id": "617a5dad-4121-5f19-874f-d11eea2e380a",
+        "position": 3,
+        "label": "have been meeting"
+       },
+       {
+        "id": "82b13a5c-c5c3-507c-b2d9-3cf38df06261",
+        "position": 4,
+        "label": "had been meet"
+       }
+      ],
+      "correct": [
+       "2b86575e-7545-5f41-8c4e-b5dd4ac6f57f"
+      ],
+      "explanation": "« last Saturday » est un moment passé précis et terminé : le prétérit est obligatoire, le present perfect est impossible."
+     },
+     {
+      "id": "c63ef5f6-3ae0-50af-ba24-cece8bd47072",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Complétez : « We've known each other ___ we were at school. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b8ef0f56-ea55-508f-a09c-0f40f316dd8f",
+        "position": 1,
+        "label": "for"
+       },
+       {
+        "id": "b7659b28-f1d5-5454-92fa-1a3bf3eeacfd",
+        "position": 2,
+        "label": "during"
+       },
+       {
+        "id": "e3a1d4dd-f1f6-545e-a82c-ff6e09c16344",
+        "position": 3,
+        "label": "since"
+       },
+       {
+        "id": "cbebeeff-5476-5b23-8a25-1936a247dd7f",
+        "position": 4,
+        "label": "ago"
+       }
+      ],
+      "correct": [
+       "e3a1d4dd-f1f6-545e-a82c-ff6e09c16344"
+      ],
+      "explanation": "« since » introduit un point de départ, ici une proposition au prétérit : since we were at school."
+     },
+     {
+      "id": "1ed3d1af-3a2b-5fd8-a876-a07510eafc16",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Vous êtes essoufflé et un ami vous demande pourquoi. Que répondez-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6eee32f1-7366-54bc-a176-d1122027d38e",
+        "position": 1,
+        "label": "I've run."
+       },
+       {
+        "id": "355e7d2a-1170-59c9-a5d6-849039b30943",
+        "position": 2,
+        "label": "I'm running since ten minutes."
+       },
+       {
+        "id": "d63f084f-f320-5b75-8a75-c95bccf25ed5",
+        "position": 3,
+        "label": "I ran for ten minutes ago."
+       },
+       {
+        "id": "f15c6eb0-a38a-5d9b-bd1a-5603eb8f72bf",
+        "position": 4,
+        "label": "I've been running."
+       }
+      ],
+      "correct": [
+       "f15c6eb0-a38a-5d9b-bd1a-5603eb8f72bf"
+      ],
+      "explanation": "Le present perfect continu explique une situation présente (l'essoufflement) par une activité récente."
+     },
+     {
+      "id": "0332f635-5ca3-50ed-b931-c44b9919688a",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quelle phrase est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "55f1f825-0815-5d7e-9077-96accd3e5538",
+        "position": 1,
+        "label": "I've written four emails this morning."
+       },
+       {
+        "id": "46861d4e-4de1-5ee6-ad47-1b2cc6f93d15",
+        "position": 2,
+        "label": "I've been writing four emails this morning."
+       },
+       {
+        "id": "091cfaf1-01e1-58a7-ab63-383f8486aa0f",
+        "position": 3,
+        "label": "I write four emails since this morning."
+       },
+       {
+        "id": "8ec2e11e-cab9-5ba3-837d-d2743594393e",
+        "position": 4,
+        "label": "I've been wrote four emails."
+       }
+      ],
+      "correct": [
+       "55f1f825-0815-5d7e-9077-96accd3e5538"
+      ],
+      "explanation": "Avec une quantité (four emails), on emploie le present perfect simple, qui insiste sur le résultat."
+     },
+     {
+      "id": "b26755c3-f761-5d71-a6ca-964b74b2100a",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Quelles phrases sont correctes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "21febd8f-4197-5ffe-9785-56b539ba6cc1",
+        "position": 1,
+        "label": "How long have you known Anna?"
+       },
+       {
+        "id": "6d6a7807-a128-515a-8afa-d5fc9594a999",
+        "position": 2,
+        "label": "How long have you been knowing Anna?"
+       },
+       {
+        "id": "db2ccfd1-73e7-5ca7-96fa-004480884baa",
+        "position": 3,
+        "label": "It's the first time I've been to Wales."
+       },
+       {
+        "id": "d03c7808-acf6-5d40-9fda-db1d3792a854",
+        "position": 4,
+        "label": "It's the first time I go to Wales."
+       }
+      ],
+      "correct": [
+       "21febd8f-4197-5ffe-9785-56b539ba6cc1",
+       "db2ccfd1-73e7-5ca7-96fa-004480884baa"
+      ],
+      "explanation": "« know » est un verbe d'état : pas de forme continue. Après « It's the first time », l'anglais emploie le present perfect."
+     },
+     {
+      "id": "01bf9aee-87ef-5cb9-aed8-8a0f17838019",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Complétez : « I was having a shower when the doorbell ___. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "89941a9b-831f-576f-860b-c5ec3d557a98",
+        "position": 1,
+        "label": "was ringing"
+       },
+       {
+        "id": "42245cbc-f7d9-5d0b-b4b0-b393b307fe5b",
+        "position": 2,
+        "label": "had rung"
+       },
+       {
+        "id": "8bdc212d-cd3b-5128-ab41-2db57ffe9584",
+        "position": 3,
+        "label": "rang"
+       },
+       {
+        "id": "f3530a28-3980-535b-93e9-581bd3a11194",
+        "position": 4,
+        "label": "rings"
+       }
+      ],
+      "correct": [
+       "8bdc212d-cd3b-5128-ab41-2db57ffe9584"
+      ],
+      "explanation": "Une action longue au past continuous (was having) est interrompue par un événement court au prétérit (rang)."
+     },
+     {
+      "id": "f09beb87-8b09-5883-9f80-c2f35162b7ca",
+      "position": 8,
+      "kind": "single",
+      "prompt": "« When we arrived at the station, the train had left. » Que s'est-il passé ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2774c7e9-0068-565c-947c-71776c13f75e",
+        "position": 1,
+        "label": "Le train est parti juste après notre arrivée."
+       },
+       {
+        "id": "278f9b4c-2f99-5ec9-ac46-92a244023e4b",
+        "position": 2,
+        "label": "Le train était déjà parti quand nous sommes arrivés."
+       },
+       {
+        "id": "2e91eac8-adb2-5455-87f9-e041f70cef68",
+        "position": 3,
+        "label": "Le train partait au moment où nous arrivions."
+       },
+       {
+        "id": "962bfcc2-a876-5bd0-ad5e-e31261449316",
+        "position": 4,
+        "label": "Le train n'est jamais parti."
+       }
+      ],
+      "correct": [
+       "278f9b4c-2f99-5ec9-ac46-92a244023e4b"
+      ],
+      "explanation": "Le past perfect (had left) indique une action antérieure à un autre moment passé : le train était parti avant notre arrivée."
+     },
+     {
+      "id": "072095b5-438b-5036-9475-b7926466e8d8",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment traduire « Quand j'étais enfant, je passais mes vacances en Bretagne » (habitude) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6b06300c-3ddb-51ce-8cfb-49d78d2671be",
+        "position": 1,
+        "label": "When I was a child, I was spending my holidays in Brittany."
+       },
+       {
+        "id": "8460a148-d8c7-54a3-a06a-fc7be4fdc5f5",
+        "position": 2,
+        "label": "When I was a child, I used to spend my holidays in Brittany."
+       },
+       {
+        "id": "77440dae-75ad-5e60-8ded-3e4fc7cc6cd6",
+        "position": 3,
+        "label": "When I was being a child, I spent my holidays in Brittany."
+       },
+       {
+        "id": "7ba6cff7-805b-5bc9-a229-525c32b60860",
+        "position": 4,
+        "label": "When I had been a child, I spent my holidays in Brittany."
+       }
+      ],
+      "correct": [
+       "8460a148-d8c7-54a3-a06a-fc7be4fdc5f5"
+      ],
+      "explanation": "Une habitude passée se dit avec « used to » ou le prétérit, pas avec le past continuous, réservé à une action en cours à un moment donné."
+     },
+     {
+      "id": "4c709487-ee75-57bc-afd2-eb577090be6f",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "« Eventually, we found a hotel » signifie « Finalement, au bout du compte, nous avons trouvé un hôtel ».",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4fa8a36d-ae51-52a0-b449-54dbc17892a2",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "b48fa263-8b3d-5b71-98a6-4a83d6ce1698",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "4fa8a36d-ae51-52a0-b449-54dbc17892a2"
+      ],
+      "explanation": "« eventually » signifie « finalement, au bout du compte » (après des difficultés). Ce n'est pas « éventuellement », qui se dit « possibly »."
+     }
+    ]
+   }
+  },
+  {
+   "id": "5b357e6b-6514-5267-94fb-e32bdab20786",
+   "position": 2,
+   "title": "Futur, hypothèses et conseils",
+   "description": "Les formes du futur, les conditionnels 0, 1 et 2, les modaux de déduction et de conseil.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "fc9bb4b4-311c-54fe-a89b-77b07864ce99",
+     "slug": "parler-du-futur",
+     "title": "Parler de l'avenir avec précision",
+     "summary": "will, be going to, présent continu, présent simple et future continuous.",
+     "content_md": "## Plusieurs façons de parler de l'avenir\n\nLe français a surtout le futur simple et le futur proche. L'anglais, lui, choisit sa forme selon **la manière dont on voit l'avenir** : décision du moment, projet, rendez-vous fixé, horaire officiel, prédiction. Le niveau A2 vous a présenté *will*, *be going to* et le présent continu ; nous les précisons ici et ajoutons le **future continuous**.\n\n## Will : décision immédiate, promesse, offre, prédiction\n\n**will + base verbale** (contraction *'ll*, négation *won't*) :\n\n| Emploi | Exemple | Traduction |\n|---|---|---|\n| décision prise **sur le moment** | *The phone's ringing. I'll get it.* | Je vais répondre. |\n| offre | *I'll help you with your bags.* | Je vais vous aider. |\n| promesse | *I won't tell anyone, I promise.* | Je ne le dirai à personne. |\n| prédiction, opinion | *I think it'll be a great party.* | Je pense que ce sera une super fête. |\n| fait futur | *I'll be thirty next year.* | J'aurai trente ans l'an prochain. |\n\nLes prédictions avec *will* s'accompagnent souvent de *I think*, *I'm sure*, *probably* (après *will*), *I don't think… will* :\n\n```text\nShe'll probably be late.            Elle sera probablement en retard.\nI don't think it'll rain.           Je ne pense pas qu'il pleuve.  (et non : I think it won't rain)\n```\n\n## Be going to : intention, prédiction fondée sur une preuve\n\n**am / is / are going to + base verbale**\n\n```text\nI'm going to look for a new job.             → intention, décidée avant\nWe're going to repaint the kitchen in May.\nLook at those clouds. It's going to rain.    → indice visible maintenant\nWatch out! You're going to fall!\n```\n\nComparez la décision du moment et l'intention déjà prise :\n\n```text\nA: We've run out of milk.\nB: Oh, I'll buy some on my way home.        → décision prise à l'instant\nA: Why have you got your coat on?\nB: I'm going to buy some milk.              → décision prise avant de parler\n```\n\n## Le présent continu : rendez-vous et arrangements\n\nPour un projet **organisé** avec d'autres personnes, une date et souvent un lieu (comme dans un agenda), on utilise le **présent continu** :\n\n```text\nI'm meeting Sarah for lunch on Friday.       Je déjeune avec Sarah vendredi.\nWe're flying to Dublin tomorrow morning.\nWhat are you doing at the weekend?           Que faites-vous ce week-end ?\n```\n\nLa différence avec *going to* est souvent mince : *going to* insiste sur l'intention, le présent continu sur l'organisation (billets achetés, rendez-vous pris).\n\n## Le présent simple : horaires et programmes\n\nPour un horaire officiel (transport, cours, spectacle), on emploie le **présent simple** :\n\n```text\nThe train leaves at 7.15.                    Le train part à 7 h 15.\nThe film starts at eight.\nTerm begins on 4 September.\n```\n\n## Après when, as soon as, before… : le présent, pas will\n\nC'est une erreur très fréquente des francophones, car le français met le futur après « quand » :\n\n```text\nWhen I get home, I'll call you.              Quand je rentrerai, je t'appellerai.\nI'll tell her as soon as she arrives.        Je le lui dirai dès qu'elle arrivera.\nDon't leave before I come back.\nWe'll wait until the rain stops.\n```\n\n> Piège : *When I will get home* est faux. Après *when, as soon as, before, after, until, once* (une fois que) dans une phrase au futur, l'anglais utilise le **présent**. Même règle après *if* (voir la leçon suivante).\n\n## Le future continuous : initiation\n\n**will be + verbe en -ing**. Il exprime une action **en cours à un moment précis du futur** :\n\n```text\nThis time tomorrow, I'll be flying to Edinburgh.\nDemain à la même heure, je serai en train de voler vers Édimbourg.\n\nDon't call me at 8 — we'll be having dinner.\nNe m'appelez pas à 20 h, nous serons en train de dîner.\n```\n\nIl sert aussi à poser une question **polie** sur les projets de quelqu'un, sans avoir l'air de demander un service :\n\n```text\nWill you be using the car this evening?      Comptez-vous utiliser la voiture ce soir ?\nWill you be staying for dinner?\n```\n\nC'est l'équivalent futur du past continuous (*At 8 p.m. yesterday I was having dinner*).\n\n## Tableau récapitulatif\n\n| Situation | Forme | Exemple |\n|---|---|---|\n| décision spontanée, offre, promesse | *will* | *I'll call you back.* |\n| prédiction (opinion) | *will* | *I think they'll win.* |\n| intention | *be going to* | *I'm going to learn to drive.* |\n| prédiction (indice visible) | *be going to* | *It's going to be a hot day.* |\n| rendez-vous organisé | présent continu | *I'm seeing the dentist on Monday.* |\n| horaire officiel | présent simple | *The bus leaves at 9.* |\n| action en cours dans le futur | *will be + -ing* | *I'll be working at 10.* |\n\n## Dialogue : organiser un week-end\n\n```text\nHannah: What are you doing this weekend?\nKarim:  I'm visiting my cousins in Brighton on Saturday. I'm taking the 9.30 train.\nHannah: Lovely! Are you going to stay the night?\nKarim:  No, I'm coming back on Saturday evening. My train leaves at 8.\nHannah: Then maybe we could do something on Sunday?\nKarim:  Good idea. I'll call you when I get up. But not too early!\nHannah: Don't worry, I'll be sleeping until ten anyway.\n```\n\nAnalyse : *I'm visiting*, *I'm taking* (arrangements) ; *Are you going to stay* (intention) ; *My train leaves* (horaire) ; *I'll call you when I get up* (décision + présent après *when*) ; *I'll be sleeping* (action en cours à un moment futur).\n\n## À retenir\n\n- *will* : décision du moment, offre, promesse, prédiction d'opinion.\n- *be going to* : intention déjà décidée, prédiction fondée sur un indice.\n- Présent continu : rendez-vous organisé ; présent simple : horaire officiel.\n- Après *when, as soon as, until, before, after* : **présent**, jamais *will*.\n- *will be + -ing* : action en cours à un moment du futur ; question polie sur les projets.\n\n## Exercices\n\n### Exercice 1 — Choisissez la forme\n\n(a) A: I'm cold. B: Wait, I ___ (close) the window. (b) I ___ (have) a party on Saturday; I've already invited twenty people. (c) The conference ___ (start) at 9 a.m. on Monday. (d) Look at that driver! He ___ (crash)! (e) I promise I ___ (not / be) late.\n\n```solution-text\n(a) I'll close the window.           → décision du moment / offre\n(b) I'm having a party (ou I'm going to have) → projet organisé\n(c) The conference starts at 9 a.m.  → programme officiel\n(d) He's going to crash!             → indice visible\n(e) I won't be late.                 → promesse\n```\n\n### Exercice 2 — Corrigez\n\n(a) *I will call you when I will arrive.* (b) *I think it won't be difficult.* (c) *What do you do tomorrow evening?* (d) *As soon as I will finish, I send you the file.*\n\n```solution-text\n(a) I'll call you when I arrive.\n(b) I don't think it'll be difficult.         → la négation porte sur « think »\n(c) What are you doing tomorrow evening?      → arrangement : présent continu\n(d) As soon as I finish, I'll send you the file.\n```\n\n### Exercice 3 — Future continuous\n\nTraduisez : (a) Demain à 10 h, je serai en train de passer mon examen. (b) Comptez-vous utiliser l'imprimante cet après-midi ? (c) N'appelez pas à midi, nous serons en train de déjeuner.\n\n```solution-text\n(a) At 10 tomorrow, I'll be taking my exam.   (en britannique : « take » ou « sit » an exam)\n(b) Will you be using the printer this afternoon?\n(c) Don't call at noon — we'll be having lunch.\n```",
+     "duration_minutes": 80,
+     "position": 1
+    },
+    {
+     "id": "96eb8a14-052d-5ef0-80d9-464efe76f0a6",
+     "slug": "conditionnels",
+     "title": "Les conditionnels 0, 1 et 2",
+     "summary": "Vérités générales, possibilités réelles, hypothèses ; unless et If I were you.",
+     "content_md": "## Exprimer des conditions et des hypothèses\n\nLes phrases avec *if* (si) permettent de parler de vérités générales, de possibilités réelles et de situations imaginaires. L'anglais les classe traditionnellement en « conditionnels » numérotés. Au niveau B1, vous devez maîtriser les types **0, 1 et 2**.\n\n| Type | Sens | Proposition *if* | Proposition principale |\n|---|---|---|---|\n| 0 | vérité générale | présent | présent |\n| 1 | futur possible, réel | présent | *will* + base |\n| 2 | hypothèse irréelle ou peu probable | prétérit | *would* + base |\n\nUne règle commune : **jamais de *will* ni de *would* juste après *if*** dans ces phrases.\n\n## Type 0 : ce qui est toujours vrai\n\n```text\nIf you heat water to 100 degrees, it boils.      Si on chauffe l'eau à 100 degrés, elle bout.\nIf I drink coffee after 6 p.m., I can't sleep.\nPlants die if they don't get enough water.\n```\n\n*If* a ici presque le sens de *when* (chaque fois que). On l'emploie pour les lois scientifiques, les règles, les habitudes et les modes d'emploi : *If the light flashes, press the reset button.*\n\n## Type 1 : une possibilité réelle dans le futur\n\n```text\nIf it rains tomorrow, we'll stay at home.        S'il pleut demain, nous resterons à la maison.\nIf you don't hurry, you'll miss the bus.\nI'll lend you the book if you want.\n```\n\nLa proposition principale peut aussi contenir un impératif ou un modal :\n\n```text\nIf you see Tom, tell him to call me.\nIf you're tired, you should go to bed.\nIf we leave now, we might catch the earlier train.\n```\n\n> Piège : *If it will rain, we will stay* est un calque du « s'il pleuvra » qui n'existe pas en français non plus ! Gardez le réflexe : **if + présent**, puis *will*.\n\n## Unless, as long as, in case\n\n```text\nI won't go unless you come with me.         Je n'irai pas à moins que tu viennes avec moi.\n                                            (= if you don't come with me)\nYou can borrow my bike as long as you bring it back tonight.\n                                            … à condition que tu le rapportes ce soir.\nTake an umbrella in case it rains.          Prends un parapluie au cas où il pleuvrait.\n```\n\n*Unless* contient déjà la négation : *unless you don't come* est donc faux. *In case* n'est pas une condition : on prend le parapluie de toute façon, par précaution.\n\n## Type 2 : l'hypothèse irréelle ou improbable\n\nOn imagine une situation **contraire à la réalité présente** ou **peu probable** dans le futur :\n\n```text\nIf I had more time, I would learn the piano.       Si j'avais plus de temps, j'apprendrais le piano.\n                                                   (en réalité, je n'ai pas le temps)\nIf I won the lottery, I'd buy a house by the sea.  Si je gagnais au loto…\nWhat would you do if you lost your job?\nShe wouldn't live in London if she didn't work there.\n```\n\nLe prétérit après *if* ne renvoie pas au passé : il marque l'**irréel**. C'est exactement comme l'imparfait français après « si ».\n\nLa contraction de *would* est *'d* : *I'd*, *you'd*, *we'd* ; la négation est *wouldn't*.\n\n## If I were you : donner un conseil\n\nAu type 2, le verbe *be* prend souvent la forme ***were*** à toutes les personnes, surtout dans un registre soigné :\n\n```text\nIf I were you, I'd talk to your manager.     À votre place, je parlerais à votre responsable.\nIf she were here, she'd know what to do.\n```\n\n*If I was…* est fréquent à l'oral courant, mais l'expression figée du conseil reste ***If I were you***.\n\n## Type 1 ou type 2 ? Une question de probabilité\n\nLe choix dépend de la manière dont vous voyez la situation :\n\n```text\nIf I get the job, I'll move to Leeds.      → j'ai passé l'entretien, c'est possible\nIf I got the job, I'd move to Leeds.       → je n'y crois pas trop / je n'ai pas postulé\n```\n\n```text\nIf you come to Paris, I'll show you around.     → la personne prévoit peut-être de venir\nIf you came to Paris, I'd show you around.      → hypothèse plus lointaine\n```\n\n## L'ordre des propositions\n\nLa proposition en *if* peut venir en premier ou en second. Quand elle est en premier, on met une **virgule** :\n\n```text\nIf you need help, call me.\nCall me if you need help.\n```\n\n## Au-delà du B1 : le type 3\n\nPour imaginer un passé différent (*Si j'avais su, je serais venu*), l'anglais utilise un troisième type : *If I had known, I would have come.* Il sera travaillé au niveau B2 ; il suffit pour l'instant de le **reconnaître**.\n\n## Dialogue : rêves et projets\n\n```text\nPriya: What would you do if you didn't have to work?\nTom:   I'd travel, definitely. If I had enough money, I'd go round South America.\nPriya: Really? I think I'd get bored if I travelled all the time.\nTom:   Maybe. And you? Are you still thinking about doing a master's?\nPriya: Yes. If they accept my application, I'll start in September.\nTom:   That's great. If you need someone to read your personal statement, let me know.\nPriya: Thanks! Unless I finish it this week, I'll miss the deadline, so I might ask you tomorrow.\n```\n\nObservez le passage du type 2 (rêve) au type 1 (projet réel), puis *unless*.\n\n## À retenir\n\n- Type 0 : *if* + présent, présent (vérité générale).\n- Type 1 : *if* + présent, *will* (possibilité réelle).\n- Type 2 : *if* + prétérit, *would* (hypothèse irréelle ou improbable).\n- Jamais de *will* ni de *would* juste après *if*.\n- *unless* = *if… not* ; *as long as* = à condition que ; *in case* = au cas où (précaution).\n- *If I were you, I'd…* pour conseiller.\n\n## Exercices\n\n### Exercice 1 — Type 0, 1 ou 2 ?\n\nMettez les verbes à la bonne forme : (a) If you ___ (mix) red and white, you ___ (get) pink. (b) If it ___ (be) sunny tomorrow, we ___ (have) a picnic. (c) If I ___ (be) taller, I ___ (play) basketball. (d) What ___ you ___ (do) if you ___ (find) a wallet in the street? (e) You ___ (not / pass) the exam unless you ___ (work) harder.\n\n```solution-text\n(a) If you mix red and white, you get pink.          → type 0\n(b) If it's sunny tomorrow, we'll have a picnic.     → type 1\n(c) If I were (ou was) taller, I'd play basketball.  → type 2, irréel\n(d) What would you do if you found a wallet in the street? → type 2, hypothèse\n(e) You won't pass the exam unless you work harder.   → type 1 avec « unless »\n```\n\n### Exercice 2 — Corrigez\n\n(a) *If I will see her, I will tell her.* (b) *If I would have a car, I would drive to work.* (c) *I won't come unless you don't invite me.* (d) *If I am you, I would accept.*\n\n```solution-text\n(a) If I see her, I'll tell her.\n(b) If I had a car, I'd drive to work.\n(c) I won't come unless you invite me.     → « unless » contient déjà la négation\n(d) If I were you, I'd accept.\n```\n\n### Exercice 3 — Conseils et hypothèses\n\nRépondez par une phrase complète : (a) Un ami hésite à accepter un emploi mieux payé mais loin de chez lui. Conseillez-le avec *If I were you*. (b) Que feriez-vous si vous pouviez vivre dans n'importe quel pays ? (c) Une collègue part à Londres demain : promettez-lui un service avec le type 1.\n\n```solution-text\nExemples de réponses :\n(a) If I were you, I'd accept the job and look for a flat nearer the office.\n(b) If I could live in any country, I'd choose New Zealand because I love nature.\n(c) If you send me your address, I'll post you the documents tomorrow.\nVérifiez : prétérit après « if » au type 2, présent après « if » au type 1.\n```",
+     "duration_minutes": 80,
+     "position": 2
+    },
+    {
+     "id": "056afee8-c1cd-5b5b-8c6f-d34259a81059",
+     "slug": "modaux-deduction-conseil",
+     "title": "Déduire et conseiller avec les modaux",
+     "summary": "must / might / can't, should, had better, suggest et recommend.",
+     "content_md": "## Deux grands usages des modaux\n\nLes verbes modaux (*must, can, could, may, might, should*) ont deux familles de sens :\n\n- un sens **d'obligation, de permission, de conseil** (ce qu'il faut ou ce qu'on peut faire) ;\n- un sens **de déduction, de probabilité** (ce qu'on pense être vrai).\n\nRappel de grammaire : un modal ne prend jamais de *-s* à la troisième personne, il est suivi de la **base verbale sans *to*** (sauf *ought to*), et il forme lui-même la négation et la question : *She should go*, *She shouldn't go*, *Should she go?*\n\n## La déduction au présent\n\nVous observez des indices et vous tirez une conclusion :\n\n| Degré de certitude | Modal | Exemple | Traduction |\n|---|---|---|---|\n| presque sûr que **oui** | *must* | *He must be tired. He's been working since 6 a.m.* | Il doit être fatigué. |\n| possible | *might / may / could* | *She might be in a meeting.* | Elle est peut-être en réunion. |\n| presque sûr que **non** | *can't* | *That can't be Tom. He's in Spain this week.* | Ça ne peut pas être Tom. |\n\n```text\nThe lights are on. They must be at home.\nI'm not sure where Hannah is. She may be at the gym, or she could be at her sister's.\nYou can't be hungry! You've just had a huge lunch.\n```\n\n> Piège : le contraire de *must* (déduction) est ***can't***, pas *mustn't*. *He mustn't be at home* signifie « il ne doit pas être à la maison » au sens d'une **interdiction**. Pour dire « il n'est sûrement pas chez lui », dites *He can't be at home*.\n\nPour une action en cours, on ajoute *be + -ing* : *They must be having dinner.* (Ils doivent être en train de dîner.)\n\n*Might*, *may* et *could* sont presque équivalents pour la possibilité ; *may* est un peu plus soutenu. Leur négation de possibilité est *might not* / *may not* : *He might not come* (il ne viendra peut-être pas). Attention : *couldn't* exprime plutôt une impossibilité (*It couldn't be him*, comme *can't*).\n\n## Aperçu : la déduction sur le passé\n\nPour une déduction sur un fait **passé**, on utilise **modal + have + participe passé** :\n\n```text\nShe isn't here. She must have missed the train.     Elle a dû rater le train.\nI can't find my keys. I might have left them at work.   Je les ai peut-être laissées au bureau.\nHe can't have seen us. He didn't say hello.         Il ne nous a sûrement pas vus.\n```\n\nCette structure sera approfondie au niveau B2 ; retenez pour l'instant ces trois modèles.\n\n## Donner un conseil\n\n| Force | Formule | Exemple |\n|---|---|---|\n| suggestion douce | *You could…* | *You could ask your neighbour for help.* |\n| suggestion | *Why don't you…?* | *Why don't you take a few days off?* |\n| suggestion | *Have you thought about + -ing?* | *Have you thought about changing jobs?* |\n| conseil | *You should / shouldn't…* | *You should see a doctor.* |\n| conseil soutenu | *You ought to…* | *You ought to apologise.* |\n| conseil personnel | *If I were you, I'd…* | *If I were you, I'd say no.* |\n| avertissement | *You'd better (not)…* | *You'd better leave now or you'll miss your train.* |\n\nQuelques précisions :\n\n- *Ought to* a le même sens que *should* mais il est moins courant, surtout dans les questions et les négations. Utilisez *should* par défaut.\n- ***Had better*** (*'d better*) est plus fort qu'un conseil : il sous-entend un problème si l'on ne le fait pas. Malgré le *had*, il parle du **présent ou du futur**. Négation : *You'd better **not** be late.* (et non *You hadn't better*).\n- *Why don't you…?* est une suggestion amicale, pas une vraie question.\n\n## Demander un conseil\n\n```text\nWhat should I do?                       Que devrais-je faire ?\nWhat would you do if you were me?       Que feriez-vous à ma place ?\nDo you think I should accept?           Pensez-vous que je devrais accepter ?\nHave you got any advice?                Avez-vous des conseils ?\n```\n\n> Piège : ***advice*** (le conseil, nom) est **indénombrable** : *some advice*, *a piece of advice*, jamais *an advice* ni *advices*. Le verbe s'écrit ***advise*** (avec un *s* prononcé « z ») : *I advise you to rest.*\n\n## Suggest et recommend : la construction\n\nCes deux verbes ne se construisent **pas** comme en français :\n\n```text\nI suggest taking the train.                       Je suggère de prendre le train.\nI suggest (that) you take the train.              Je vous suggère de prendre le train.\nThe doctor recommended that I rest for a week.\nI'd recommend booking in advance.\n```\n\n> Piège : *I suggest you to take* et *He suggested me to go* sont faux. Après *suggest* et *recommend* : **-ing** ou ***(that)* + sujet + verbe**.\n\n## L'obligation : rappel utile\n\nLe niveau A2 a présenté l'obligation. Retenez la différence essentielle à la forme négative :\n\n| Forme | Sens | Exemple |\n|---|---|---|\n| *must / have to* | il faut | *I have to leave early today.* |\n| *mustn't* | il ne faut pas, c'est interdit | *You mustn't smoke here.* |\n| *don't have to* | ce n'est pas nécessaire | *You don't have to come if you're busy.* |\n\n*You don't have to wear a tie* = vous n'êtes pas obligé ; *You mustn't wear a tie* = c'est interdit.\n\n## Dialogue : un problème, des conseils\n\n```text\nSam:   You look worried. What's wrong?\nLéa:   My landlord wants to increase my rent by a lot, and I can't really afford it.\nSam:   That can't be legal, can it? He must have a reason.\nLéa:   He says the flat's worth more now. I don't know what to do.\nSam:   Well, if I were you, I'd check your contract first. There might be a rule about rent increases.\nLéa:   Good idea. Should I talk to him directly?\nSam:   Yes, but you'd better put everything in writing too. And why don't you ask a housing advice service?\n       They could tell you what your rights are.\nLéa:   Thanks, that's really helpful advice.\n```\n\nRepérez : *can't be*, *must have* (déduction au présent ici : *have* = posséder), *might be*, *could tell* ; *If I were you*, *you'd better*, *Why don't you*.\n\nVocabulaire : *landlord* (propriétaire bailleur), *rent* (loyer), *afford* (avoir les moyens de), *housing* (logement).\n\n## À retenir\n\n- Déduction : *must* (sûrement), *might / may / could* (peut-être), *can't* (sûrement pas).\n- Le contraire de *must* (déduction) est *can't*, pas *mustn't*.\n- Conseil : *should*, *ought to*, *If I were you, I'd…*, *Why don't you…?*, *You could…* ; avertissement : *You'd better (not)…*\n- *advice* est indénombrable ; le verbe est *advise*.\n- *suggest / recommend* + **-ing** ou + *(that)* + sujet + verbe, jamais + *you to*.\n- *mustn't* = interdit ; *don't have to* = pas obligatoire.\n\n## Exercices\n\n### Exercice 1 — Déduisez\n\nComplétez avec *must*, *might* ou *can't* : (a) She's got a Spanish accent. She ___ be from Spain, or from Latin America. (b) He's been driving for nine hours. He ___ be exhausted. (c) That ___ be the right address. There's no house here. (d) Take a jumper. It ___ get cold later.\n\n```solution-text\n(a) might  → plusieurs possibilités\n(b) must   → déduction quasi certaine\n(c) can't  → impossibilité logique\n(d) might  → possibilité (« could » et « may » conviennent aussi)\n```\n\n### Exercice 2 — Corrigez\n\n(a) *Can you give me an advice?* (b) *I suggest you to visit the museum.* (c) *You hadn't better forget your passport.* (d) *He mustn't be at home: his car isn't there.*\n\n```solution-text\n(a) Can you give me some advice? / a piece of advice?\n(b) I suggest visiting the museum. / I suggest (that) you visit the museum.\n(c) You'd better not forget your passport.\n(d) He can't be at home: his car isn't there.     → déduction négative\n```\n\n### Exercice 3 — Conseillez\n\nVotre ami Ben dort mal depuis des semaines. Donnez-lui quatre conseils avec quatre structures différentes.\n\n```solution-text\nExemple de réponse :\nYou should stop drinking coffee after lunch.\nWhy don't you go for a walk every evening?\nIf I were you, I'd turn off my phone an hour before bed.\nYou'd better see a doctor if it doesn't get better.\n(Autres possibilités : You could try…, Have you thought about…?, I'd recommend…)\n```",
+     "duration_minutes": 80,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "78f15604-867f-5a74-9c99-f12c6cce95a6",
+    "title": "Quiz — Futur, hypothèses et conseils",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "746146c1-c3f4-5957-9698-3c7877334783",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Votre collègue dit : « This box is really heavy. » Vous proposez votre aide sur le moment :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a856738e-0077-588b-8fe9-aae068c91c4f",
+        "position": 1,
+        "label": "I'm going to help you."
+       },
+       {
+        "id": "a4d78155-250b-5707-911f-8c41e969d92d",
+        "position": 2,
+        "label": "I help you."
+       },
+       {
+        "id": "67f82e8a-7f10-5f2c-8438-16096791eb18",
+        "position": 3,
+        "label": "I'll help you."
+       },
+       {
+        "id": "4df8271e-25df-50ff-b554-821a58b14bed",
+        "position": 4,
+        "label": "I'm helping you tomorrow."
+       }
+      ],
+      "correct": [
+       "67f82e8a-7f10-5f2c-8438-16096791eb18"
+      ],
+      "explanation": "Une offre ou une décision prise sur le moment s'exprime avec « will » : I'll help you."
+     },
+     {
+      "id": "38f70d87-ad0d-525a-af12-e5fe39fa9d2a",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Complétez : « I'll phone you as soon as I ___ the results. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5b32364f-b4cf-51bc-a571-a42028a6b35f",
+        "position": 1,
+        "label": "will get"
+       },
+       {
+        "id": "70245bdd-c99a-536a-91b1-79daaa96026b",
+        "position": 2,
+        "label": "get"
+       },
+       {
+        "id": "28aa2c16-835b-577a-bc47-a373264f3275",
+        "position": 3,
+        "label": "would get"
+       },
+       {
+        "id": "8d2e71ee-0241-59b2-9562-dd034357e360",
+        "position": 4,
+        "label": "am going to get"
+       }
+      ],
+      "correct": [
+       "70245bdd-c99a-536a-91b1-79daaa96026b"
+      ],
+      "explanation": "Après « as soon as », « when », « until »… dans une phrase au futur, on emploie le présent, jamais « will »."
+     },
+     {
+      "id": "74df4b73-e806-5242-9239-e3b7b96d0418",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Vous avez rendez-vous chez le dentiste jeudi. Quelle phrase est la plus naturelle ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b7402d0b-2e66-5846-b527-e50dc1e8a3fd",
+        "position": 1,
+        "label": "I see the dentist on Thursday."
+       },
+       {
+        "id": "9b408a52-b08f-538a-b71a-23691eda0826",
+        "position": 2,
+        "label": "I'm seeing the dentist on Thursday."
+       },
+       {
+        "id": "10262f99-927f-5fec-829c-22ee0d27b07c",
+        "position": 3,
+        "label": "I'll see the dentist on Thursday, I decide."
+       },
+       {
+        "id": "5a700a8d-9779-5842-9f99-50997ac3eeec",
+        "position": 4,
+        "label": "I would see the dentist on Thursday."
+       }
+      ],
+      "correct": [
+       "9b408a52-b08f-538a-b71a-23691eda0826"
+      ],
+      "explanation": "Un rendez-vous organisé, avec une date fixée, se dit au présent continu."
+     },
+     {
+      "id": "95609d5b-de97-57b3-a686-94a3768c38f4",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que signifie « This time tomorrow, I'll be lying on a beach » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5ad3fb4d-9815-57b5-93c5-8ff394df16bc",
+        "position": 1,
+        "label": "Demain à la même heure, je serai allongé(e) sur une plage."
+       },
+       {
+        "id": "63d8e8b8-c207-5000-98ad-f39b70f9903d",
+        "position": 2,
+        "label": "Hier à la même heure, j'étais sur une plage."
+       },
+       {
+        "id": "b70fd4af-ba79-582d-9009-ca732a88811a",
+        "position": 3,
+        "label": "Je vais acheter une plage demain."
+       },
+       {
+        "id": "005d3af8-1b1a-587d-bed2-2bff8a9aafd3",
+        "position": 4,
+        "label": "Je mentais sur la plage demain."
+       }
+      ],
+      "correct": [
+       "5ad3fb4d-9815-57b5-93c5-8ff394df16bc"
+      ],
+      "explanation": "Le future continuous (will be + -ing) décrit une action en cours à un moment précis du futur."
+     },
+     {
+      "id": "355b87ce-0a7b-5e05-bf9f-24136d9c667a",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Complétez : « If it ___ tomorrow, we'll cancel the barbecue. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0238d3cd-bda5-50f2-8208-05e43138acab",
+        "position": 1,
+        "label": "will rain"
+       },
+       {
+        "id": "a0df5e9c-1b7d-56c9-b137-2b6b84d9ba94",
+        "position": 2,
+        "label": "would rain"
+       },
+       {
+        "id": "bf455818-fdf8-5cb2-85d6-7533fc04864b",
+        "position": 3,
+        "label": "rains"
+       },
+       {
+        "id": "57f9e870-a818-5211-bc4e-deeb9ae36650",
+        "position": 4,
+        "label": "rained"
+       }
+      ],
+      "correct": [
+       "bf455818-fdf8-5cb2-85d6-7533fc04864b"
+      ],
+      "explanation": "Conditionnel de type 1 : if + présent, puis will dans la proposition principale."
+     },
+     {
+      "id": "e440c53d-c535-5199-9c04-48574aa7fd66",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Complétez : « If I ___ more money, I would buy a bigger flat. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6f79f49a-1b5d-58c7-b812-8a38725cc625",
+        "position": 1,
+        "label": "have"
+       },
+       {
+        "id": "82cb48a9-2549-584b-a1ff-ece7c4457bc4",
+        "position": 2,
+        "label": "had"
+       },
+       {
+        "id": "18011d5c-5e62-57b1-bf00-30ace5266b32",
+        "position": 3,
+        "label": "would have"
+       },
+       {
+        "id": "d3e0d88c-2b45-5ef4-aaf9-dc5d6b7facf3",
+        "position": 4,
+        "label": "will have"
+       }
+      ],
+      "correct": [
+       "82cb48a9-2549-584b-a1ff-ece7c4457bc4"
+      ],
+      "explanation": "Conditionnel de type 2 (hypothèse irréelle) : if + prétérit, puis would + base verbale."
+     },
+     {
+      "id": "7c914e97-6170-5a0b-a95b-440fe2f109ac",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Quelles phrases ont le sens de « Je ne viendrai pas si tu ne m'appelles pas » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ca151cf0-2eb7-5f31-85df-2fc7a89c86d4",
+        "position": 1,
+        "label": "I won't come unless you call me."
+       },
+       {
+        "id": "8c3e4e05-1bfb-5f73-b256-23df5c7a6ef8",
+        "position": 2,
+        "label": "I won't come if you don't call me."
+       },
+       {
+        "id": "59842932-feca-57c3-8cd1-7156a65d762a",
+        "position": 3,
+        "label": "I won't come unless you don't call me."
+       },
+       {
+        "id": "4c324e87-7300-57a6-81ea-d8266f96bb20",
+        "position": 4,
+        "label": "I don't come if you won't call me."
+       }
+      ],
+      "correct": [
+       "ca151cf0-2eb7-5f31-85df-2fc7a89c86d4",
+       "8c3e4e05-1bfb-5f73-b256-23df5c7a6ef8"
+      ],
+      "explanation": "« unless » signifie « if… not » : il contient déjà la négation. Après « if », on emploie le présent et non « will »."
+     },
+     {
+      "id": "3ccbfa3d-38e9-5927-8247-c29c026909ff",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Les lumières sont éteintes et personne ne répond. Que dites-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8f3b00e4-765b-5777-8553-ccf3e84b4b7a",
+        "position": 1,
+        "label": "They mustn't be at home."
+       },
+       {
+        "id": "4c3b7cc1-d94b-5b27-b8ad-bc1f45ab9bf1",
+        "position": 2,
+        "label": "They can't be at home."
+       },
+       {
+        "id": "550ae735-c74d-5eb2-9221-8ac4d004087d",
+        "position": 3,
+        "label": "They shouldn't be at home."
+       },
+       {
+        "id": "057230b7-a55b-58f3-8f8a-8eb429f6a30d",
+        "position": 4,
+        "label": "They don't have to be at home."
+       }
+      ],
+      "correct": [
+       "4c3b7cc1-d94b-5b27-b8ad-bc1f45ab9bf1"
+      ],
+      "explanation": "La déduction négative quasi certaine se dit avec « can't ». « mustn't » exprime une interdiction."
+     },
+     {
+      "id": "988491e0-48e8-57ec-b633-8150511ef87e",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quelle phrase est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "70fdb40a-028e-5ff7-b05f-ae064b0e5e61",
+        "position": 1,
+        "label": "I suggest you to book early."
+       },
+       {
+        "id": "365e092b-c2f5-5dbe-8908-2c72fb1fbfa1",
+        "position": 2,
+        "label": "I suggest booking early."
+       },
+       {
+        "id": "17def7dd-c363-5898-aa68-5eb54ecc99ce",
+        "position": 3,
+        "label": "I suggest to book early."
+       },
+       {
+        "id": "4de8494f-ae48-50b0-9aae-ca04307699e0",
+        "position": 4,
+        "label": "I suggest you booking early."
+       }
+      ],
+      "correct": [
+       "365e092b-c2f5-5dbe-8908-2c72fb1fbfa1"
+      ],
+      "explanation": "« suggest » se construit avec -ing (I suggest booking) ou avec (that) + sujet + verbe (I suggest you book), jamais avec « you to »."
+     },
+     {
+      "id": "f67cefe9-ef85-5be3-8f7b-12300949526f",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "« You'd better leave now » exprime un conseil pressant pour le présent ou le futur, malgré la présence de « had ».",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "337e8ec7-17b8-5939-9baf-e82631080d31",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "a8bde043-7f65-58f1-b212-b186a4f2ad55",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "337e8ec7-17b8-5939-9baf-e82631080d31"
+      ],
+      "explanation": "« had better » ('d better) est un conseil fort, presque un avertissement, qui porte sur le présent ou le futur."
+     }
+    ]
+   }
+  },
+  {
+   "id": "e9339b4e-9825-525a-bad2-745b120bc646",
+   "position": 3,
+   "title": "Enrichir ses phrases",
+   "description": "La voix passive, les propositions relatives, le gérondif et l'infinitif après les verbes courants.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "032f1613-6a87-56e6-a221-b7061c5e870d",
+     "slug": "voix-passive",
+     "title": "La voix passive au présent et au passé",
+     "summary": "Former le passif, choisir de l'employer, traduire « on ».",
+     "content_md": "## Actif ou passif ?\n\nDans une phrase **active**, le sujet fait l'action. Dans une phrase **passive**, le sujet **subit** l'action :\n\n```text\nActive:   A local company built the new bridge.     Une entreprise locale a construit le nouveau pont.\nPassive:  The new bridge was built by a local company.   Le nouveau pont a été construit par une entreprise locale.\n```\n\nLe passif existe en français, mais l'anglais l'emploie **beaucoup plus souvent**, en particulier dans les informations, les textes techniques, les comptes rendus et les règlements. Il remplace aussi très souvent notre pronom **« on »**.\n\n## La forme : be + participe passé\n\nLe verbe *be* porte le temps ; le participe passé (*made, built, written, cleaned…*) ne change pas.\n\n| Temps | Actif | Passif |\n|---|---|---|\n| présent simple | *They clean the offices every day.* | *The offices **are cleaned** every day.* |\n| prétérit | *Someone stole my bike.* | *My bike **was stolen**.* |\n| présent continu | *They are repairing the road.* | *The road **is being repaired**.* |\n| present perfect | *They have cancelled the flight.* | *The flight **has been cancelled**.* |\n| avec un modal | *You must sign the form.* | *The form **must be signed**.* |\n| futur | *They will announce the results.* | *The results **will be announced**.* |\n\nAu niveau B1, concentrez-vous sur le **présent simple** et le **prétérit** ; les autres formes sont fréquentes à l'écrit et vous devez surtout savoir les reconnaître.\n\nNégation et question se forment avec *be*, comme d'habitude :\n\n```text\nThe bins aren't collected on Sundays.        Les poubelles ne sont pas ramassées le dimanche.\nWas the meeting recorded?                    La réunion a-t-elle été enregistrée ?\nWhere were these photos taken?               Où ces photos ont-elles été prises ?\n```\n\n## Le présent passif : faits, processus, règles\n\n```text\nEnglish is spoken in many countries.\nBreakfast is served from 7 to 10.            Le petit-déjeuner est servi de 7 h à 10 h.\nOur products are made in Portugal.\nSmoking is not allowed in the building.      Il est interdit de fumer dans le bâtiment.\n```\n\nLe passif est idéal pour décrire un **processus**, où ce qui compte est l'objet et non la personne :\n\n```text\nHow paper is recycled\nFirst, the paper is collected and taken to a recycling centre. There, it is sorted and\nmixed with water. The mixture is cleaned, and the ink is removed. Finally, the paper is\ndried and rolled into large sheets.\n```\n\n## Le prétérit passif : événements passés\n\n```text\nThe castle was built in the 13th century.\nI was born in Marseille.                     Je suis né(e) à Marseille.\nThe match was cancelled because of the storm.\nThree people were injured in the accident.   Trois personnes ont été blessées.\n```\n\n> Piège : « je suis né » se dit ***I was born*** (prétérit passif), jamais *I am born* ni *I am born in 1990*. Le présent *I am born* n'existe pas dans ce sens.\n\n## Quand utiliser le passif ?\n\n1. Quand on **ne sait pas** qui a fait l'action : *My car was stolen last night.*\n2. Quand ce n'est **pas important** ou évident : *The post is delivered at 10.* (par le facteur, évidemment)\n3. Quand on veut **mettre en avant** l'objet, souvent déjà mentionné : *This painting is famous. It was painted by a young artist in 1910.* (exemple fictif)\n4. Dans un style **impersonnel** ou administratif : *Applications must be sent before 30 June.*\n\n## Le complément d'agent : by\n\nPour dire **qui** fait l'action, on ajoute ***by*** :\n\n```text\nThe book was written by a retired teacher.\nThe decision was made by the committee.\n```\n\nOn ne mentionne l'agent que s'il apporte une information utile. *The road was repaired by workers* n'apporte rien : supprimez *by workers*.\n\nPour un instrument, on emploie plutôt *with* : *The door was opened with a key.*\n\n## Traduire « on » par le passif\n\nLe français utilise « on » là où l'anglais préfère souvent le passif (ou *people*, *you*, *they*, *we*) :\n\n| Français | Anglais naturel |\n|---|---|\n| On m'a volé mon portefeuille. | *My wallet **was stolen**.* / *Someone stole my wallet.* |\n| On parle anglais ici. | *English **is spoken** here.* |\n| On m'a dit que la réunion était annulée. | *I **was told** (that) the meeting was cancelled.* |\n| On nous a offert un café. | *We **were offered** a coffee.* |\n| On a construit l'école en 1960. | *The school **was built** in 1960.* |\n\nRemarquez *I was told*, *We were offered* : en anglais, la **personne** qui reçoit peut devenir le sujet du passif, ce qui est impossible en français (« je fus dit » n'existe pas).\n\n> Piège : *One stole my wallet* est incorrect. Le pronom *one* existe, mais il signifie « on » au sens général et soutenu (*One should always be polite*), jamais « quelqu'un ».\n\n## Les participes passés à surveiller\n\n| Base | Prétérit | Participe passé |\n|---|---|---|\n| build | built | built |\n| choose | chose | chosen |\n| forget | forgot | forgotten |\n| give | gave | given |\n| hold | held | held |\n| hurt | hurt | hurt |\n| pay | paid | paid |\n| send | sent | sent |\n| steal | stole | stolen |\n| take | took | taken |\n| write | wrote | written |\n\nN'utilisez pas le prétérit à la place du participe : *The letter was wrote* est faux ; dites *was written*.\n\n## Lire une courte information\n\n```text\nLocal news\n\nA new cycle path was opened in the town centre yesterday. The project was paid for by\nthe town council and was completed two months early. Cyclists are asked to use the path\ninstead of the pavement. More bike racks will be installed near the station next year.\n```\n\nQuestions : (1) Qui a financé la piste ? (2) A-t-elle été terminée en retard ? (3) Que demande-t-on aux cyclistes ?\n\n```solution-text\n(1) The town council (la mairie) : « was paid for by the town council ».\n(2) Non, deux mois en avance : « completed two months early ».\n(3) D'utiliser la piste plutôt que le trottoir (« pavement », britannique ; « sidewalk » en américain).\n```\n\n## À retenir\n\n- Passif = **be + participe passé** ; *be* porte le temps : *is made*, *was built*, *has been cancelled*.\n- On l'emploie quand l'auteur de l'action est inconnu, évident ou moins important que l'objet.\n- *by* introduit l'agent, seulement s'il est utile.\n- « on » se traduit souvent par un passif : *I was told*, *English is spoken here*.\n- « je suis né » = ***I was born***.\n\n## Exercices\n\n### Exercice 1 — Mettez au passif\n\n(a) They grow coffee in Colombia. (b) Somebody broke the window last night. (c) The manager signs all the contracts. (d) They didn't invite us to the wedding. (e) They are building a new hospital.\n\n```solution-text\n(a) Coffee is grown in Colombia.\n(b) The window was broken last night.            → « somebody » : agent inutile\n(c) All the contracts are signed by the manager. → agent utile\n(d) We weren't invited to the wedding.\n(e) A new hospital is being built.               → présent continu passif\n```\n\n### Exercice 2 — Traduisez « on »\n\n(a) On m'a proposé un nouveau poste. (b) Où a-t-on trouvé la voiture ? (c) On ne fume pas dans les trains. (d) On nous a demandé d'attendre.\n\n```solution-text\n(a) I was offered a new job.\n(b) Where was the car found?\n(c) Smoking isn't allowed on trains. / You can't smoke on trains.\n(d) We were asked to wait.\n```\n\n### Exercice 3 — Décrivez un processus\n\nEn quatre ou cinq phrases au présent passif, décrivez comment on prépare une tasse de thé ou un autre processus simple.\n\n```solution-text\nExemple de réponse :\nFirst, the water is boiled. Then a tea bag is put in a cup and the hot water is poured over it.\nThe tea is left for three or four minutes. Then the bag is removed, and milk is added if you like.\nVérifiez : « is / are » + participe passé ; les participes irréguliers (put, left).\n```",
+     "duration_minutes": 80,
+     "position": 1
+    },
+    {
+     "id": "a4a9b649-89f6-596a-9e1f-b34ccd829d0d",
+     "slug": "propositions-relatives",
+     "title": "Les propositions relatives",
+     "summary": "who, which, that, whose, where ; relatives déterminatives et explicatives.",
+     "content_md": "## À quoi servent les relatives ?\n\nUne proposition relative apporte une information sur un nom, comme en français avec « qui », « que », « dont », « où ». Elle permet de relier deux idées en une seule phrase, ce qui rend votre anglais plus fluide :\n\n```text\nI have a colleague. She speaks five languages.\n→ I have a colleague who speaks five languages.     J'ai une collègue qui parle cinq langues.\n```\n\n## Les pronoms relatifs\n\n| Pronom | Pour… | Exemple |\n|---|---|---|\n| *who* | une personne | *the woman **who** lives next door* |\n| *which* | une chose, un animal | *the train **which** leaves at 8* |\n| *that* | une personne ou une chose (relative déterminative) | *the book **that** I'm reading* |\n| *whose* | la possession (dont le / la / les) | *the man **whose** car was stolen* |\n| *where* | un lieu (où) | *the town **where** I grew up* |\n| *when* | un moment (où) | *the day **when** we met* |\n\n> Piège : le « où » temporel du français (« le jour où ») se traduit par *when* (ou rien) : *the day (when) we met*. *The day where we met* est une faute fréquente.\n\n## Who, which ou that ?\n\n*That* peut remplacer *who* ou *which* dans les relatives **déterminatives** (voir plus bas). Il est très courant à l'oral :\n\n```text\nThe people who / that work here are very friendly.\nI lost the umbrella which / that you gave me.\n```\n\n*Which* ne s'emploie **jamais** pour une personne : *the teacher which helped me* est faux.\n\n## Sujet ou complément : quand peut-on supprimer le pronom ?\n\nSi le pronom relatif est **complément** (il est suivi d'un autre sujet), on peut le **supprimer** dans une relative déterminative. C'est extrêmement fréquent en anglais :\n\n```text\nThe film (that) we watched last night was brilliant.     Le film que nous avons regardé…\nThe man (who) you met yesterday is my uncle.\nIs this the phone (which) you bought online?\n```\n\nSi le pronom est **sujet** (il est suivi directement du verbe), il est **obligatoire** :\n\n```text\nThe man who called you is my uncle.        (« who » est sujet de « called » : obligatoire)\n```\n\n> Repère : regardez le mot qui suit. Un **verbe** → pronom obligatoire. Un **sujet** (*I, you, we, the children…*) → pronom facultatif.\n\n## Les prépositions en fin de relative\n\nEn anglais courant, la préposition se place **à la fin** de la relative :\n\n```text\nThe person I spoke to was very helpful.          La personne à qui j'ai parlé…\nThat's the flat we're looking at tomorrow.       C'est l'appartement que nous visitons demain.\nThis is the project I told you about.            Voici le projet dont je vous ai parlé.\n```\n\nLe registre formel place la préposition avant *whom* ou *which* : *the person **to whom** I spoke*. C'est correct mais rare à l'oral.\n\n## Whose : la possession\n\n*Whose* remplace un possessif (*his, her, their, its*) :\n\n```text\nI know a woman. Her son plays for Arsenal.\n→ I know a woman whose son plays for Arsenal.    … dont le fils joue à Arsenal.\n\nWe stayed in a hotel whose owner was French.\n```\n\n> Piège : « dont » ne se traduit pas toujours par *whose*. *Le livre dont je parle* = *the book (that) I'm talking about* (pas de possession, préposition en fin de phrase). *Whose* ne sert que lorsque « dont » marque une **possession** (« dont le fils », « dont la voiture »).\n\n## Déterminatives et explicatives : la virgule change tout\n\nUne relative **déterminative** (*defining*) est indispensable : elle dit **de qui** ou **de quoi** on parle. Pas de virgule.\n\nUne relative **explicative** (*non-defining*) ajoute une information **supplémentaire** sur un nom déjà identifié. On la place entre **virgules**, on ne peut pas employer *that* et on ne peut pas supprimer le pronom.\n\n```text\nMy sister who lives in Canada is a nurse.\n→ sans virgules : j'ai plusieurs sœurs ; je parle de celle qui vit au Canada.\n\nMy sister, who lives in Canada, is a nurse.\n→ avec virgules : j'ai une seule sœur ; l'information sur le Canada est en plus.\n```\n\n```text\nOxford, which is not far from London, is famous for its university.\nMy boss, who is usually very calm, was furious this morning.\n```\n\nLes explicatives sont plus fréquentes à l'écrit. À l'oral, on fait souvent deux phrases.\n\n## Which pour reprendre toute une idée\n\n*Which* peut reprendre **toute la proposition précédente**, comme « ce qui » en français. Il est alors précédé d'une virgule :\n\n```text\nHe didn't call me back, which was really annoying.    … ce qui était vraiment agaçant.\nThe train was cancelled, which meant we had to take a taxi.\n```\n\n> Piège : « ce qui / ce que » en début de phrase ou après un verbe se traduit par ***what*** : *What I need is a holiday.* (Ce dont j'ai besoin, c'est de vacances.) *I don't understand what you mean.* (Je ne comprends pas ce que vous voulez dire.) Mais pour reprendre une phrase entière : *…, which*. *I don't understand which you mean* est faux.\n\n## Décrire avec des relatives\n\nLes relatives sont précieuses pour **définir** un mot que vous ne connaissez pas, une stratégie très utile à l'oral :\n\n```text\nI need the thing that you use to open bottles.       (a bottle opener)\nShe's the person who organises the events.\nIt's a place where you can borrow books for free.    (a library)\n```\n\n## À retenir\n\n- *who* (personnes), *which* (choses), *that* (les deux, sans virgule), *whose* (possession), *where* (lieu), *when* (moment).\n- Pronom **complément** dans une déterminative : on peut le supprimer (*the film we watched*).\n- Préposition en fin de relative : *the person I spoke to*, *the project I told you about*.\n- Avec virgules (explicative) : pas de *that*, pas de suppression.\n- *…, which* reprend toute une idée ; *what* = « ce que / ce qui » sans antécédent.\n\n## Exercices\n\n### Exercice 1 — Choisissez le pronom\n\n(a) This is the café ___ we first met. (b) Do you know anyone ___ speaks Japanese? (c) I've got a friend ___ brother is a pilot. (d) The bag ___ I bought last week is already broken. (e) I'll never forget the day ___ I passed my driving test.\n\n```solution-text\n(a) where                      → lieu\n(b) who (ou that)              → personne, pronom sujet\n(c) whose                      → possession : son frère\n(d) that / which, ou rien      → pronom complément, suppression possible\n(e) when, ou rien              → moment ; jamais « where »\n```\n\n### Exercice 2 — Reliez les phrases\n\n(a) The woman is a doctor. I sat next to her on the plane. (b) London is very expensive. My cousin lives there. (*explicative*) (c) I failed my exam. This upset my parents. (d) The hotel was lovely. We stayed in it.\n\n```solution-text\n(a) The woman I sat next to on the plane is a doctor.\n(b) London, where my cousin lives, is very expensive.\n(c) I failed my exam, which upset my parents.\n(d) The hotel we stayed in was lovely.          → préposition en fin de relative\n```\n\n### Exercice 3 — Corrigez\n\n(a) *The teacher which helped me was great.* (b) *I didn't understand that he said.* (c) *My brother, that lives in Nice, is an engineer.* (d) *The man who his car was stolen called the police.*\n\n```solution-text\n(a) The teacher who (ou that) helped me was great.\n(b) I didn't understand what he said.            → « ce que » sans antécédent\n(c) My brother, who lives in Nice, is an engineer. → pas de « that » entre virgules\n(d) The man whose car was stolen called the police.\n```",
+     "duration_minutes": 80,
+     "position": 2
+    },
+    {
+     "id": "146319aa-1cf3-50cb-9eca-92d2329fca07",
+     "slug": "gerondif-infinitif",
+     "title": "Gérondif ou infinitif ?",
+     "summary": "Verbes suivis de -ing ou de to, changements de sens, prépositions.",
+     "content_md": "## Le problème : deux verbes qui se suivent\n\nEn français, un verbe qui suit un autre verbe est presque toujours à l'**infinitif** : « j'aime nager », « j'ai décidé de partir », « j'ai arrêté de fumer ». En anglais, le second verbe peut prendre trois formes :\n\n- le **gérondif** (*gerund*), forme en **-ing** : *I enjoy swimming.*\n- l'**infinitif avec to** : *I decided to leave.*\n- la **base verbale** sans *to* : *She made me laugh.*\n\nLe choix dépend du **premier verbe**. Il n'y a pas de règle absolue : il faut apprendre les verbes les plus fréquents. Bonne nouvelle : une vingtaine suffit pour la plupart des situations.\n\n## Les verbes suivis de -ing\n\n| Verbe | Sens | Exemple |\n|---|---|---|\n| *enjoy* | aimer, apprécier | *I enjoy cooking for friends.* |\n| *finish* | finir de | *Have you finished reading the report?* |\n| *mind* | voir un inconvénient à | *Do you mind waiting a few minutes?* |\n| *avoid* | éviter de | *I avoid driving in the rush hour.* |\n| *suggest* | suggérer de | *She suggested meeting on Monday.* |\n| *keep* | continuer à, ne pas arrêter de | *He keeps interrupting me.* |\n| *consider* | envisager de | *We're considering moving to the coast.* |\n| *miss* | regretter l'absence de | *I miss living by the sea.* |\n| *practise* | s'entraîner à | *You should practise speaking every day.* |\n| *can't stand* | ne pas supporter de | *I can't stand waiting in queues.* |\n| *give up* | arrêter de, abandonner | *He gave up smoking last year.* |\n| *feel like* | avoir envie de | *I don't feel like going out tonight.* |\n\n> Piège : *I enjoy to swim* et *I suggest to go* sont faux. *Enjoy* demande en principe un complément : *I enjoyed it* / *Enjoy yourself!* (*I enjoyed* seul est incorrect ; *Enjoy!* ne s'entend qu'à l'oral familier, par exemple en servant un plat).\n\n## Les verbes suivis de to + base verbale\n\n| Verbe | Sens | Exemple |\n|---|---|---|\n| *want* | vouloir | *I want to change jobs.* |\n| *would like* | aimerait, voudrait | *I'd like to book a table.* |\n| *decide* | décider de | *They decided to sell the house.* |\n| *hope* | espérer | *We hope to see you soon.* |\n| *plan* | prévoir de | *I'm planning to visit Scotland.* |\n| *agree* | accepter de | *He agreed to help us.* |\n| *refuse* | refuser de | *She refused to answer.* |\n| *promise* | promettre de | *I promise to call you.* |\n| *manage* | réussir à | *Did you manage to fix the printer?* |\n| *afford* | avoir les moyens de | *We can't afford to go on holiday this year.* |\n| *offer* | proposer de | *My neighbour offered to water my plants.* |\n| *need* | avoir besoin de | *I need to talk to you.* |\n| *learn* | apprendre à | *I'm learning to drive.* |\n| *forget* (+ action à faire) | oublier de | *Don't forget to lock the door.* |\n\nCertains de ces verbes peuvent avoir un **complément de personne** avant *to* : *I want **you** to come*, *She asked **me** to help*, *They told **us** to wait*, *I'd like **you** to meet my wife*.\n\n> Piège : *I want that you come* est un calque du français « je veux que tu viennes ». En anglais : ***I want you to come***.\n\n## Les verbes qui acceptent les deux, sans vraie différence\n\n*like, love, hate, prefer, start, begin, continue* :\n\n```text\nIt started raining. / It started to rain.\nI love walking in the mountains. / I love to walk in the mountains.\n```\n\nEn anglais britannique, *like* + **-ing** exprime plutôt le plaisir (*I like swimming*) et *like* + **to** une habitude jugée utile (*I like to check my emails before breakfast*). Mais ***would like*** est toujours suivi de ***to*** : *I'd like to go* (et non *I'd like going*).\n\n## Les verbes qui changent de sens\n\n| Verbe | + -ing (action déjà faite / l'activité) | + to (action à faire / le but) |\n|---|---|---|\n| *remember* | *I remember locking the door.* Je me souviens d'avoir fermé la porte. | *Remember to lock the door.* Pensez à fermer la porte. |\n| *forget* | *I'll never forget meeting her.* Je n'oublierai jamais notre rencontre. | *I forgot to call him.* J'ai oublié de l'appeler. |\n| *stop* | *I stopped smoking.* J'ai arrêté de fumer. | *I stopped to smoke.* Je me suis arrêté pour fumer. |\n| *try* | *Try restarting the computer.* Essayez de redémarrer (pour voir si ça marche). | *I tried to open the window, but it was stuck.* J'ai essayé (effort). |\n\n## Après une préposition : toujours -ing\n\nToute préposition (*in, on, at, of, for, about, without, before, after, instead of, by…*) est suivie de la forme en **-ing** :\n\n```text\nI'm interested in learning Spanish.          Je suis intéressé(e) par l'apprentissage de l'espagnol.\nShe's good at solving problems.\nThank you for helping me.\nHe left without saying goodbye.              Il est parti sans dire au revoir.\nBefore leaving, check the windows.\nHow about going to the cinema?\n```\n\nC'est aussi le cas de *to* quand c'est une **préposition** : *I look forward to **seeing** you*, *I'm used to **getting up** early* (j'ai l'habitude de me lever tôt).\n\n> Piège : ne confondez pas *I'm used to getting up early* (j'ai l'habitude, maintenant) et *I used to get up early* (avant, je me levais tôt, ce n'est plus le cas, vu au niveau A2).\n\n## Le but : to, pas for\n\nPour exprimer le but (« pour + infinitif »), l'anglais utilise ***to*** :\n\n```text\nI went to the bank to get some money.        Je suis allé(e) à la banque pour retirer de l'argent.\nShe's saving money to buy a car.\n```\n\n*For to* n'existe pas. *For* + nom est possible : *I went out for a walk.* Et *for* + **-ing** sert à décrire la **fonction** d'un objet : *This knife is for cutting bread.*\n\n## Make, let et help\n\n- ***make*** + personne + **base verbale** (sans *to*) : obliger, faire faire. *My boss made me redo the report.*\n- ***let*** + personne + **base verbale** : laisser, permettre. *My parents let me stay up late.*\n- ***help*** + personne + base verbale **ou** *to* : *Can you help me (to) carry this?*\n\nAu passif, *make* reprend *to* : *I was made to wait for an hour.*\n\n## Le gérondif sujet\n\nLa forme en **-ing** peut être **sujet** de la phrase, là où le français emploie l'infinitif :\n\n```text\nSwimming is good for your back.              Nager est bon pour le dos.\nLearning a language takes time.\n```\n\n## À retenir\n\n- -ing après *enjoy, finish, mind, avoid, suggest, keep, consider, miss, can't stand, give up*.\n- *to* après *want, would like, decide, hope, plan, agree, refuse, manage, afford, offer, need*.\n- *want / ask / tell* + personne + *to* : *I want you to come*.\n- *remember, forget, stop, try* changent de sens selon -ing ou *to*.\n- Après une préposition (y compris *look forward to*, *be used to*) : -ing.\n- But = *to* + verbe ; *make / let* + personne + base verbale.\n\n## Exercices\n\n### Exercice 1 — -ing ou to ?\n\n(a) I can't afford ___ (buy) a new car. (b) Would you mind ___ (close) the door? (c) We've decided ___ (move) to Wales. (d) He keeps ___ (forget) his keys. (e) I'm looking forward to ___ (meet) you. (f) She managed ___ (find) a cheap flight.\n\n```solution-text\n(a) to buy          (b) closing        (c) to move\n(d) forgetting      (e) meeting  → « to » est ici une préposition\n(f) to find\n```\n\n### Exercice 2 — Le sens change\n\nTraduisez : (a) Pensez à acheter du pain. (b) Je me souviens d'avoir vu ce film enfant. (c) Nous nous sommes arrêtés pour prendre un café. (d) Il a arrêté de boire de l'alcool.\n\n```solution-text\n(a) Remember to buy some bread.\n(b) I remember seeing this film as a child.\n(c) We stopped to have a coffee.\n(d) He stopped drinking alcohol.\n```\n\n### Exercice 3 — Corrigez\n\n(a) *I want that you help me.* (b) *She made me to wait.* (c) *I went to London for to visit my aunt.* (d) *Thank you for to come.* (e) *I'm used to work at night.* (pour dire « j'ai l'habitude »)\n\n```solution-text\n(a) I want you to help me.\n(b) She made me wait.\n(c) I went to London to visit my aunt.\n(d) Thank you for coming.\n(e) I'm used to working at night.\n```",
+     "duration_minutes": 80,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "0d14afad-e05c-5d88-b2dd-0b5cebe916fb",
+    "title": "Quiz — Enrichir ses phrases",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "f28ae084-962d-5737-b247-ca61411d8c62",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Complétez : « The museum ___ in 1895. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4f9462eb-6324-575a-9a13-2a7fcca1eb24",
+        "position": 1,
+        "label": "built"
+       },
+       {
+        "id": "bf4a6383-1a1f-54b3-b99e-eba5ad465b42",
+        "position": 2,
+        "label": "was built"
+       },
+       {
+        "id": "b7c3b412-1f20-5c19-8e5d-6eb78e8fb784",
+        "position": 3,
+        "label": "has built"
+       },
+       {
+        "id": "2306faca-0ee7-59c4-aabf-b15750dd32de",
+        "position": 4,
+        "label": "is building"
+       }
+      ],
+      "correct": [
+       "bf4a6383-1a1f-54b3-b99e-eba5ad465b42"
+      ],
+      "explanation": "L'action est subie par le musée et datée (1895) : prétérit passif, was + participe passé."
+     },
+     {
+      "id": "e721e346-4278-523f-bdd0-fe1149c5f2ad",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment traduire « Je suis né(e) à Nantes » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1f80a88c-2d0d-59cf-9b63-720edb524087",
+        "position": 1,
+        "label": "I am born in Nantes."
+       },
+       {
+        "id": "11a31b70-c113-5aec-9231-5cafb3499ab9",
+        "position": 2,
+        "label": "I have been born in Nantes."
+       },
+       {
+        "id": "df0e3ba5-5668-552a-848c-02f7b85189a5",
+        "position": 3,
+        "label": "I'm born in Nantes."
+       },
+       {
+        "id": "3e25a5d7-91a8-5076-8f0b-31c7e247e947",
+        "position": 4,
+        "label": "I was born in Nantes."
+       }
+      ],
+      "correct": [
+       "3e25a5d7-91a8-5076-8f0b-31c7e247e947"
+      ],
+      "explanation": "« naître » se dit « be born » au prétérit passif : I was born. « I am born » n'existe pas dans ce sens."
+     },
+     {
+      "id": "593f8481-38b2-5bf6-bf7f-629d7f9d028a",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quelle est la traduction la plus naturelle de « On m'a proposé un poste à Londres » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "360c25a6-9b75-51fc-8b1a-e8b569a3c114",
+        "position": 1,
+        "label": "I was offered a job in London."
+       },
+       {
+        "id": "e1dfbcb9-c463-525a-a017-c2c9ba7aa780",
+        "position": 2,
+        "label": "One offered me a job in London."
+       },
+       {
+        "id": "e8e02c79-e462-5f77-bd61-b14423a35a88",
+        "position": 3,
+        "label": "It was offered me a job in London."
+       },
+       {
+        "id": "b0f53f00-45c6-548e-a231-4380dd0636f1",
+        "position": 4,
+        "label": "Me was offered a job in London."
+       }
+      ],
+      "correct": [
+       "360c25a6-9b75-51fc-8b1a-e8b569a3c114"
+      ],
+      "explanation": "L'anglais peut prendre la personne qui reçoit comme sujet du passif : I was offered… « One » ne signifie jamais « quelqu'un »."
+     },
+     {
+      "id": "858f0e65-aac4-5331-91ac-dfbaa33dca83",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Complétez : « The woman ___ car was stolen called the police. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b1081c9b-4626-506a-abd6-82180f7bc0f1",
+        "position": 1,
+        "label": "who"
+       },
+       {
+        "id": "112527c7-137e-5c02-a8bf-09ac5ebfc9b7",
+        "position": 2,
+        "label": "which"
+       },
+       {
+        "id": "f5087ed2-4892-5b0e-8986-7ca72dd3e856",
+        "position": 3,
+        "label": "whose"
+       },
+       {
+        "id": "5b2b61de-55bd-58ac-9ca1-4b6a954ad700",
+        "position": 4,
+        "label": "that"
+       }
+      ],
+      "correct": [
+       "f5087ed2-4892-5b0e-8986-7ca72dd3e856"
+      ],
+      "explanation": "« whose » exprime la possession (dont la voiture) : the woman whose car was stolen."
+     },
+     {
+      "id": "af4252bd-f792-548b-88d4-59b540634134",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Dans quelles phrases peut-on supprimer le pronom relatif ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0ae0b1f9-01b5-575c-952e-cc3d05c913b7",
+        "position": 1,
+        "label": "The film that we saw was great."
+       },
+       {
+        "id": "db7cb0f3-faad-5326-bdfd-843a41b48c51",
+        "position": 2,
+        "label": "The man who lives next door is a doctor."
+       },
+       {
+        "id": "bccd849f-e1ec-508d-bb8e-03b06b0c8465",
+        "position": 3,
+        "label": "The people who we met were friendly."
+       },
+       {
+        "id": "fb1a47bf-1667-542b-971f-8d7efe8fcb8f",
+        "position": 4,
+        "label": "My mother, who is 70, still works."
+       }
+      ],
+      "correct": [
+       "0ae0b1f9-01b5-575c-952e-cc3d05c913b7",
+       "bccd849f-e1ec-508d-bb8e-03b06b0c8465"
+      ],
+      "explanation": "On peut supprimer un pronom complément dans une relative déterminative (suivi d'un sujet : we). Un pronom sujet ou une relative entre virgules le gardent."
+     },
+     {
+      "id": "f45f6042-46bd-569c-a0d9-a2c37f2abcee",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment traduire « Le jour où nous nous sommes rencontrés » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "45138cea-8a87-5c83-910a-eb29669af7d5",
+        "position": 1,
+        "label": "the day where we met"
+       },
+       {
+        "id": "5268a005-8216-56ca-a0ee-627b53ce0b04",
+        "position": 2,
+        "label": "the day when we met"
+       },
+       {
+        "id": "3ec93264-cb45-523a-80ff-8c758d1131e2",
+        "position": 3,
+        "label": "the day which we met at"
+       },
+       {
+        "id": "c9849b96-0556-537e-9710-3fad67c63fc7",
+        "position": 4,
+        "label": "the day whose we met"
+       }
+      ],
+      "correct": [
+       "5268a005-8216-56ca-a0ee-627b53ce0b04"
+      ],
+      "explanation": "Le « où » temporel se traduit par « when » (ou rien) : the day (when) we met. « where » est réservé aux lieux."
+     },
+     {
+      "id": "46ee9c30-8bdc-5704-b390-8b7dabc78458",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Complétez : « He arrived two hours late, ___ annoyed everyone. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2450cd5e-6a0d-5e0d-b07e-3525c349cac9",
+        "position": 1,
+        "label": "what"
+       },
+       {
+        "id": "8ce7575d-9fd5-5a02-9b37-60479f25c3c4",
+        "position": 2,
+        "label": "that"
+       },
+       {
+        "id": "70432e99-9976-5406-8ca8-b572fa54b612",
+        "position": 3,
+        "label": "which"
+       },
+       {
+        "id": "aaad5bbb-afe9-5d7f-940d-1e94782b7bcb",
+        "position": 4,
+        "label": "who"
+       }
+      ],
+      "correct": [
+       "70432e99-9976-5406-8ca8-b572fa54b612"
+      ],
+      "explanation": "Pour reprendre toute la proposition précédente (« ce qui »), on emploie « , which »."
+     },
+     {
+      "id": "4f09a1ba-2151-5d45-9169-3576c9a7b80c",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Complétez : « I really enjoy ___ in the sea. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0d22a4c0-25d8-58d2-a2d5-0de6704bbfbb",
+        "position": 1,
+        "label": "to swim"
+       },
+       {
+        "id": "49ee07f4-108c-58b8-b944-537efd131641",
+        "position": 2,
+        "label": "swim"
+       },
+       {
+        "id": "0974efe5-da31-5997-b9bb-f44ada1326b2",
+        "position": 3,
+        "label": "swimming"
+       },
+       {
+        "id": "d2cd3efb-82d3-56e1-b658-18035f1597e5",
+        "position": 4,
+        "label": "to swimming"
+       }
+      ],
+      "correct": [
+       "0974efe5-da31-5997-b9bb-f44ada1326b2"
+      ],
+      "explanation": "« enjoy » est suivi de la forme en -ing : I enjoy swimming."
+     },
+     {
+      "id": "fb4ebfb7-1be9-5489-a2bb-18940bf57d4e",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que signifie « I stopped to buy a coffee » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "59db57dc-4f57-57af-b55e-b024cdc04e6c",
+        "position": 1,
+        "label": "J'ai arrêté d'acheter du café."
+       },
+       {
+        "id": "942c1f55-51a9-5aa6-9958-0bf6be937268",
+        "position": 2,
+        "label": "Je me suis arrêté(e) pour acheter un café."
+       },
+       {
+        "id": "9512707b-da0f-5493-9321-fb8ac91dc876",
+        "position": 3,
+        "label": "J'ai fini d'acheter du café."
+       },
+       {
+        "id": "e237042c-7064-5457-91f7-f82eb7e01ddb",
+        "position": 4,
+        "label": "J'ai essayé d'acheter un café."
+       }
+      ],
+      "correct": [
+       "942c1f55-51a9-5aa6-9958-0bf6be937268"
+      ],
+      "explanation": "« stop + to » exprime le but (s'arrêter pour faire quelque chose), « stop + -ing » signifie arrêter une activité."
+     },
+     {
+      "id": "d800236d-610d-5ccd-a6c2-e8b0d7605e60",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "« I want that you come with me » est une phrase correcte en anglais.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "997bde09-e77b-50a3-b171-58c6aaf2d68b",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "35c98022-901b-5436-9497-3db61cb0a787",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "35c98022-901b-5436-9497-3db61cb0a787"
+      ],
+      "explanation": "C'est un calque du français. « want » se construit avec personne + to + verbe : I want you to come with me."
+     }
+    ]
+   }
+  },
+  {
+   "id": "90e2e174-1999-59cb-b88b-882933407df3",
+   "position": 4,
+   "title": "Échanger et argumenter",
+   "description": "Phrasal verbs fréquents, exprimer et justifier une opinion, débattre poliment et comprendre un échange.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "7665d2d6-2ac2-5992-813a-92a540c87d32",
+     "slug": "phrasal-verbs",
+     "title": "Les phrasal verbs les plus utiles",
+     "summary": "Sens, place du complément et équivalents plus formels.",
+     "content_md": "## Qu'est-ce qu'un phrasal verb ?\n\nUn *phrasal verb* (verbe à particule) est un verbe suivi d'une ou deux petites particules (*up, down, on, off, out, in, back, over, away…*). L'ensemble forme un **nouveau sens**, souvent impossible à deviner à partir des mots séparés :\n\n```text\ngive         donner\ngive up      abandonner, arrêter\nlook         regarder\nlook after   s'occuper de\n```\n\nLes phrasal verbs sont **partout** dans l'anglais parlé et dans les e-mails informels. Les comprendre est indispensable pour suivre une conversation au niveau B1. Ne cherchez pas à tout apprendre : commencez par les plus fréquents, en contexte.\n\n> Méthode : notez chaque phrasal verb dans une **phrase complète** qui vous concerne (*I usually get up at 7*), plutôt que dans une liste de traductions.\n\n## La vie quotidienne\n\n| Phrasal verb | Sens | Exemple |\n|---|---|---|\n| *wake up* | se réveiller | *I woke up at 6 this morning.* |\n| *get up* | se lever | *What time do you get up?* |\n| *put on* | mettre (un vêtement) | *Put your coat on, it's cold.* |\n| *take off* | enlever ; décoller (avion) | *Please take off your shoes. / The plane took off late.* |\n| *turn on / off* | allumer / éteindre | *Can you turn off the lights?* |\n| *turn up / down* | monter / baisser (le son, le chauffage) | *Could you turn the music down?* |\n| *look for* | chercher | *I'm looking for my glasses.* |\n| *look after* | s'occuper de, garder | *My mum looks after the kids on Wednesdays.* |\n| *pick up* | ramasser ; aller chercher quelqu'un | *I'll pick you up at the station.* |\n| *fill in* | remplir (un formulaire) | *Please fill in this form.* (*fill out* en américain) |\n| *eat out* | manger au restaurant | *We eat out once a week.* |\n| *tidy up* | ranger | *Tidy up your room!* |\n\n## Le travail, les études et les projets\n\n| Phrasal verb | Sens | Exemple |\n|---|---|---|\n| *find out* | découvrir, apprendre (une information) | *I found out that the shop was closed.* |\n| *carry on* | continuer | *Carry on, I'm listening.* |\n| *give up* | abandonner, arrêter | *Don't give up! You're nearly there.* |\n| *put off* | reporter, repousser | *They've put off the meeting until Friday.* |\n| *set up* | créer, installer | *She set up her own company in 2022.* |\n| *come up with* | trouver, avoir (une idée) | *We need to come up with a solution.* |\n| *run out of* | ne plus avoir de, manquer de | *We've run out of paper.* |\n| *deal with* | s'occuper de, gérer | *I'll deal with it tomorrow.* |\n| *work out* | comprendre, calculer ; faire du sport | *I can't work out how this works. / I work out three times a week.* |\n| *call back* | rappeler | *Can I call you back in five minutes?* |\n| *turn down* | refuser (une offre) | *He turned down the job offer.* |\n| *take up* | se mettre à (une activité) | *I've taken up yoga.* |\n\n## Les relations et les sentiments\n\n| Phrasal verb | Sens | Exemple |\n|---|---|---|\n| *get on (well) with* | bien s'entendre avec | *I get on well with my colleagues.* |\n| *fall out (with)* | se brouiller (avec) | *They fell out over money.* |\n| *get over* | se remettre de | *It took her months to get over the break-up.* |\n| *look forward to* | avoir hâte de | *I'm looking forward to the holidays.* |\n| *put up with* | supporter, tolérer | *I can't put up with this noise any more.* |\n| *bring up* | élever (un enfant) ; aborder (un sujet) | *I was brought up in Brittany. / She brought up an interesting point.* |\n| *let down* | décevoir, laisser tomber | *I'm counting on you, don't let me down.* |\n| *calm down* | se calmer | *Calm down, it's not a big problem.* |\n\n## Où placer le complément ?\n\nC'est la grande difficulté grammaticale. Il existe trois cas.\n\n**1. Les verbes séparables** (*turn off, put on, pick up, fill in, turn down, put off, set up…*). Avec un **nom**, le complément peut se placer avant ou après la particule. Avec un **pronom** (*it, them, me, her…*), il se place **obligatoirement entre** le verbe et la particule :\n\n```text\nTurn off the TV.      Turn the TV off.      Turn it off.\n                                            (et jamais : Turn off it.)\nI'll pick up the children.   I'll pick the children up.   I'll pick them up.\n```\n\n**2. Les verbes inséparables** (*look after, look for, get over, deal with, come across*) : le complément, nom ou pronom, se place **toujours après** la particule :\n\n```text\nCan you look after my cat?     Can you look after it?     (et non : look it after)\n```\n\n**3. Les verbes à deux particules** (*run out of, come up with, get on with, look forward to, put up with*) : on ne les sépare **jamais**.\n\n```text\nWe've run out of milk.    I get on with her.    I can't put up with it.\n```\n\n**4. Les verbes sans complément** (*wake up, get up, eat out, carry on, calm down, take off* au sens de décoller) : rien à placer.\n\n> Repère pratique : si vous hésitez, utilisez un **nom** plutôt qu'un pronom après la particule (*Turn off the TV*) ; cette place est correcte pour presque tous les verbes, séparables ou non.\n\n## Registre : phrasal verb ou verbe d'origine latine ?\n\nLes phrasal verbs sont plutôt **familiers ou neutres**. Dans un écrit formel, on utilise souvent un verbe d'origine latine, plus proche du français :\n\n| Courant | Formel | Français |\n|---|---|---|\n| *put off* | *postpone* | reporter |\n| *carry on* | *continue* | continuer |\n| *find out* | *discover* | découvrir |\n| *put up with* | *tolerate* | tolérer |\n| *turn down* | *refuse, reject* | refuser |\n| *set up* | *establish* | créer |\n| *look into* | *investigate* | examiner |\n| *go up / go down* | *increase / decrease* | augmenter / diminuer |\n\n```text\nE-mail à un ami :  Sorry, we've had to put off the party until next month.\nE-mail formel :    We regret that the event has been postponed until next month.\n```\n\nLes deux registres sont utiles : les phrasal verbs pour comprendre et parler naturellement, les verbes formels pour vos e-mails et rapports.\n\n## Un échange plein de phrasal verbs\n\n```text\nMaya: How's the new job going?\nBen:  Really well. I get on well with my team, and my manager lets me come up with my own ideas.\nMaya: That's great. Weren't you thinking of giving up last month?\nBen:  Yes, I nearly did! The first weeks were hard. But I carried on, and things worked out.\nMaya: And are you still running in the mornings?\nBen:  No, I've given that up. I've taken up swimming instead. I go before work.\nMaya: So you get up at what, six?\nBen:  Half past five! Don't look at me like that. You'll find out it's not so bad.\n```\n\nQuestions : (1) Ben s'entend-il bien avec son équipe ? (2) Qu'a-t-il failli faire le mois dernier ? (3) Quelle activité a-t-il arrêtée, et laquelle a-t-il commencée ?\n\n```solution-text\n(1) Oui : « I get on well with my team ».\n(2) Démissionner, abandonner : « Weren't you thinking of giving up last month? — Yes, I nearly did! »\n(3) Il a arrêté la course à pied (« I've given that up ») et s'est mis à la natation (« I've taken up swimming »).\nNotez aussi « things worked out » : les choses se sont arrangées.\n```\n\n## À retenir\n\n- Un phrasal verb = verbe + particule(s), avec un **sens nouveau** à apprendre en contexte.\n- Séparable + pronom : le pronom va **au milieu** (*turn it off*, jamais *turn off it*).\n- Inséparables (*look after, deal with, get over*) et verbes à deux particules (*run out of, put up with*) : complément après.\n- Phrasal verbs = registre courant ; à l'écrit formel, préférez *postpone, continue, discover, tolerate*.\n- *fill in* (britannique) = *fill out* (américain) : remplir un formulaire.\n\n## Exercices\n\n### Exercice 1 — Complétez\n\nChoisissez parmi *put off, run out of, look after, find out, turn down, take up* (à la bonne forme) : (a) We've ___ coffee. Can you buy some? (b) She ___ the offer because the salary was too low. (c) Who's going to ___ your dog while you're away? (d) I'd like to ___ a new sport this year. (e) The match was ___ because of the snow. (f) Did you ___ why the train was late?\n\n```solution-text\n(a) run out of      (b) turned down     (c) look after\n(d) take up         (e) put off         (f) find out\n```\n\n### Exercice 2 — Remplacez le nom par un pronom\n\n(a) Turn off the radio. (b) I'll pick up your sister at 6. (c) Can you look after the children? (d) Please fill in the form. (e) We need to deal with this problem.\n\n```solution-text\n(a) Turn it off.                 → séparable : pronom au milieu\n(b) I'll pick her up at 6.\n(c) Can you look after them?     → inséparable : pronom après\n(d) Please fill it in.\n(e) We need to deal with it.     → inséparable\n```\n\n### Exercice 3 — Changez de registre\n\nRéécrivez ces phrases dans un style formel : (a) We've put off the launch. (b) The police are looking into the accident. (c) Prices have gone up by 5%.\n\n```solution-text\n(a) We have postponed the launch.\n(b) The police are investigating the accident.\n(c) Prices have increased by 5%.\n```",
+     "duration_minutes": 80,
+     "position": 1
+    },
+    {
+     "id": "af88d888-db51-5d4a-9a11-80925291399a",
+     "slug": "opinion-connecteurs",
+     "title": "Exprimer et justifier une opinion",
+     "summary": "Donner son avis, argumenter, connecteurs de contraste, de cause et de conséquence.",
+     "content_md": "## Donner son avis : au-delà de « I think »\n\n*I think* est parfait, mais un niveau B1 demande un peu de variété. Voici les principales formules, de la plus neutre à la plus affirmée :\n\n| Formule | Registre | Exemple |\n|---|---|---|\n| *I think (that)…* | neutre | *I think public transport should be free.* |\n| *In my opinion,…* / *In my view,…* | neutre, écrit et oral | *In my opinion, the town needs more parks.* |\n| *Personally, I feel that…* | personnel | *Personally, I feel that we work too much.* |\n| *As far as I'm concerned,…* | affirmé | *As far as I'm concerned, it's a waste of money.* |\n| *It seems to me that…* | prudent | *It seems to me that the plan is too expensive.* |\n| *I'm convinced that…* | très affirmé | *I'm convinced that it's the right decision.* |\n| *I'm not sure, but I'd say…* | nuancé | *I'm not sure, but I'd say it's a good idea overall.* |\n\n> Pièges : *According to me* n'existe pas (on dit *according to* + une autre personne ou une source : *according to the report*). *In my opinion, I think…* est redondant : choisissez l'un ou l'autre. Et « je suis d'accord » se dit ***I agree***, jamais *I am agree* (voir la leçon suivante).\n\n## Demander l'avis des autres\n\n```text\nWhat do you think about remote working?          Que pensez-vous du télétravail ?\nHow do you feel about the new timetable?\nWhat's your opinion on this?\nDo you think we should change the rules?\n```\n\n*What do you think **of / about**…?* (et non *What do you think on*).\n\n## Justifier : la cause\n\nUne opinion B1 est **justifiée**. Les mots de la cause :\n\n| Connecteur | Construction | Exemple |\n|---|---|---|\n| *because* | + proposition | *I prefer trains because they're more relaxing.* |\n| *because of* | + nom | *The flight was delayed because of the fog.* |\n| *as / since* | + proposition (souvent en début de phrase) | *As it was late, we took a taxi.* |\n| *due to* | + nom (plus formel) | *The event was cancelled due to bad weather.* |\n| *The reason is that…* | + proposition | *The main reason is that it saves time.* |\n\n> Piège : *since* signifie « depuis » **et** « puisque ». Le contexte tranche : *Since it's raining, let's stay in* (puisque).\n\n## Ajouter des arguments\n\n```text\nFirstly, … / First of all, …            Premièrement, …\nSecondly, … / Another point is that…    Deuxièmement, … / Un autre point…\nIn addition, … / Moreover, …            De plus, …\nWhat's more, …                          Qui plus est, … (plutôt oral)\nFinally, … / Last but not least, …      Enfin, …\n```\n\n*Moreover* et *furthermore* sont soutenus et se trouvent surtout à l'écrit ; à l'oral, *also*, *and another thing* ou *what's more* sont plus naturels.\n\n## Donner un exemple\n\n```text\nMany jobs can be done from home, for example / for instance, translation or programming.\nSome sports, such as swimming and cycling, are good for your joints.\n```\n\n*Such as* se place directement devant les exemples (pas de virgule après) ; *for example* peut se placer en début de phrase, suivi d'une virgule.\n\n## Opposer et nuancer : le contraste\n\nC'est la partie la plus délicate, car les connecteurs n'ont pas la même construction.\n\n| Connecteur | Construction | Exemple |\n|---|---|---|\n| *but* | relie deux propositions | *The flat is small, but it's very bright.* |\n| *although / even though* | + proposition | *Although the flat is small, it's very bright.* |\n| *however* | début de nouvelle phrase, suivi d'une virgule | *The flat is small. However, it's very bright.* |\n| *despite / in spite of* | + nom ou -ing | *Despite its size, the flat is very bright.* |\n| *on the other hand* | deuxième aspect d'une question | *Cities are exciting. On the other hand, they're noisy.* |\n| *whereas / while* | oppose deux faits comparables | *My sister loves cities, whereas I prefer the countryside.* |\n\nLes quatre premières phrases du tableau disent la même chose avec des constructions différentes. Comparez :\n\n```text\nAlthough it was raining, we went for a walk.\nEven though it was raining, we went for a walk.       (plus insistant)\nDespite the rain, we went for a walk.\nIn spite of the rain, we went for a walk.\nDespite being tired, she finished the report.\nIt was raining. However, we went for a walk.\n```\n\n> Pièges : *Despite of* est faux (*despite* **ou** *in spite of*). *Despite it was raining* est faux (*despite* + nom ou -ing ; avec une proposition, utilisez *although* ou *despite the fact that*). *However* ne relie pas deux propositions avec une simple virgule comme *but* : *It was cheap, however it was bad* est à éviter à l'écrit ; écrivez *It was cheap. However, it was bad.* ou *It was cheap; however, it was bad.*\n\n> Piège : *on the other hand* présente un **autre aspect** (« d'un autre côté »), il ne contredit pas. *On the contrary* (« au contraire ») rejette une idée qui vient d'être dite : *It wasn't boring. On the contrary, it was fascinating.*\n\n## Conclure : la conséquence\n\n| Connecteur | Exemple |\n|---|---|\n| *so* | *It was late, so we went home.* (oral et écrit) |\n| *therefore* | *The costs are too high. Therefore, we cannot continue.* (soutenu) |\n| *as a result* | *The trains were on strike. As a result, many people worked from home.* |\n| *that's why* | *I love languages. That's why I'm learning Italian.* |\n\n## Résumer et conclure un argument\n\n```text\nIn conclusion, …          Pour conclure, …\nTo sum up, …              En résumé, …\nAll in all, …             Tout bien considéré, …\nOn balance, …             Tout bien pesé, … (après avoir comparé le pour et le contre)\n```\n\n> Piège : *in conclusion* sert à conclure un texte ou un discours ; *finally* introduit le dernier élément d'une liste ou le dernier événement d'un récit.\n\n## Construire un paragraphe argumenté\n\nUn bon paragraphe suit souvent le schéma **Idée → Explication → Exemple** :\n\n```text\nIn my opinion, cities should create more cycle lanes. [idée]\nFirstly, cycling is cheap and healthy, and it doesn't pollute. [explication]\nFor example, in some cities, many people now cycle to work because the lanes are safe. [exemple]\nHowever, cycle lanes take space from cars, so some drivers are against them. [nuance]\nOn balance, I believe the advantages are greater than the disadvantages. [conclusion]\n```\n\nObservez la **nuance** : reconnaître l'argument opposé rend votre opinion plus convaincante, à l'écrit comme à l'oral.\n\n## À retenir\n\n- Variez : *In my opinion, Personally, As far as I'm concerned, It seems to me that*. Jamais *according to me* ni *I am agree*.\n- Cause : *because* + proposition, *because of / due to* + nom.\n- Contraste : *although* + proposition, *despite / in spite of* + nom ou -ing, *However,* en début de phrase.\n- *On the other hand* = autre aspect ; *on the contrary* = au contraire.\n- Conséquence : *so, therefore, as a result, that's why*.\n- Paragraphe : idée → explication → exemple → nuance → conclusion.\n\n## Exercices\n\n### Exercice 1 — Reformulez\n\nRéécrivez chaque phrase avec le connecteur indiqué : (a) It was expensive, but we bought it. (*although*) (b) She was ill, but she came to work. (*despite*) (c) The road was closed, so we took another route. (*as a result*) (d) He's very rich. He's not happy. (*however*)\n\n```solution-text\n(a) Although it was expensive, we bought it.\n(b) Despite being ill, she came to work. / Despite her illness, she came to work.\n(c) The road was closed. As a result, we took another route.\n(d) He's very rich. However, he's not happy.\n```\n\n### Exercice 2 — Corrigez\n\n(a) *According to me, it's a good idea.* (b) *Despite of the rain, we played.* (c) *Although the noise, I slept well.* (d) *I'm agree with you.* (e) *The match was cancelled because the snow.*\n\n```solution-text\n(a) In my opinion, it's a good idea.\n(b) Despite the rain, we played. / In spite of the rain, we played.\n(c) Despite the noise, I slept well.  (ou : Although it was noisy, I slept well.)\n(d) I agree with you.\n(e) The match was cancelled because of the snow.\n```\n\n### Exercice 3 — Votre paragraphe\n\nÉcrivez un paragraphe de 80 à 100 mots sur la question : *Should children have a mobile phone before the age of 12?* Suivez le schéma idée → explication → exemple → nuance → conclusion.\n\n```solution-text\nExemple de réponse :\nIn my view, children under 12 don't really need a smartphone. Firstly, they can easily spend too much time on screens instead of playing or reading. For instance, many parents say that their children find it hard to stop playing games. However, a simple phone can be useful for safety, because children can call their parents if there is a problem. On balance, I think a basic phone without internet is a good compromise until the age of 12.\n(Environ 80 mots. Vérifiez la variété des connecteurs et la présence d'une nuance.)\n```",
+     "duration_minutes": 80,
+     "position": 2
+    },
+    {
+     "id": "00fe23c0-0c1e-55fd-b52e-f6dcc2daf95b",
+     "slug": "accord-desaccord-comprehension",
+     "title": "Accord, désaccord et compréhension d'un échange",
+     "summary": "Réagir avec diplomatie et repérer l'essentiel d'une discussion.",
+     "content_md": "## Réagir à l'opinion des autres\n\nDans une discussion, il ne suffit pas de donner son avis : il faut **réagir** à celui des autres, avec diplomatie. Les anglophones, et particulièrement les Britanniques, **adoucissent** souvent leur désaccord. Un *No, you're wrong* direct peut paraître agressif.\n\n## Exprimer son accord\n\n| Degré | Formule |\n|---|---|\n| total | *I completely agree.* / *Absolutely.* / *Exactly!* / *I couldn't agree more.* |\n| simple | *I agree (with you).* / *You're right.* / *That's true.* / *Good point.* |\n| partiel | *I agree up to a point.* / *You may be right, but…* / *That's partly true.* |\n\n> Piège : ***I agree*** (je suis d'accord) se construit sans *be* : *I agree*, *I don't agree*, *Do you agree?* *I am agree* et *Are you agree?* sont des calques fautifs.\n\nPour reprendre une affirmation ou une négation : *So do I* (moi aussi) et *Neither do I* (moi non plus) :\n\n```text\nA: I love this kind of music.     B: So do I.\nA: I don't like horror films.     B: Neither do I. / Me neither.\nA: I can't swim very well.        B: Neither can I.\n```\n\nL'auxiliaire reprend celui de la première phrase : *I'm tired — So am I* ; *I went to the concert — So did I*.\n\n## Exprimer son désaccord poliment\n\nOn commence souvent par **reconnaître** le point de vue de l'autre, puis on introduit le désaccord avec *but* :\n\n```text\nI see what you mean, but…                Je vois ce que vous voulez dire, mais…\nI take your point, but…                  J'entends votre argument, mais…\nThat's a good point, but don't you think…?\nI'm not sure about that.                 Je n'en suis pas sûr(e).\nI'm afraid I don't agree.                Je crains de ne pas être d'accord.\nI see it a bit differently.\nI'm not so sure. What about…?\n```\n\nPlus direct, à réserver aux échanges détendus ou aux désaccords importants : *I don't think so.* / *I disagree.* / *That's not true.*\n\n> Conseil : les **questions négatives** sont un moyen très britannique de contredire en douceur : *Don't you think it's a bit expensive?* (« Vous ne trouvez pas que c'est un peu cher ? ») Même chose avec *Isn't it…?*, *Wouldn't it be better to…?*\n\n## Les adoucisseurs\n\nQuelques mots rendent une opinion moins catégorique :\n\n- *a bit*, *slightly*, *rather* : *It's a bit too long.* (au lieu de *It's too long*)\n- *I think*, *I feel*, *I'd say* : *I'd say it's not the best solution.*\n- *maybe*, *perhaps*, *probably* : *Perhaps we could try another approach.*\n- le conditionnel : *That might be difficult.* / *It would be better to wait.*\n- l'atténuation par la négation : *It's not very practical* (= c'est peu pratique) plutôt que *It's impractical*.\n\n## Gérer la discussion\n\n| Pour… | Formule |\n|---|---|\n| prendre la parole | *Can I just say something?* / *Could I add something here?* |\n| interrompre poliment | *Sorry to interrupt, but…* / *Sorry, can I just come in here?* |\n| reprendre après une interruption | *As I was saying,…* / *Anyway, to get back to my point,…* |\n| vérifier sa compréhension | *So what you're saying is…?* / *Do you mean that…?* |\n| demander une précision | *What do you mean by…?* / *Could you give me an example?* |\n| gagner du temps | *That's a good question.* / *Let me think.* / *Well,…* |\n| conclure un désaccord | *Let's agree to disagree.* (Restons-en là, chacun garde son avis.) |\n\n## Comprendre l'essentiel d'un échange\n\nDans une conversation réelle (ou un dialogue écrit), vous ne comprendrez pas chaque mot. Ce n'est **pas nécessaire**. Voici une méthode :\n\n1. **Lisez les questions d'abord**, pour savoir quoi chercher.\n2. **Identifiez le sujet et les personnes** : qui parle, de quoi, dans quelle situation ?\n3. **Repérez les mots d'opinion** : *I think, personally, I'm not sure, I agree, but, however*. Ce qui suit *but* est souvent l'idée importante.\n4. **Distinguez le sens global** (*gist*) et les **détails** (chiffres, noms, dates). Une question sur l'avis général ne se règle pas avec un seul mot.\n5. **Devinez les mots inconnus** grâce au contexte, sans vous bloquer.\n6. **Méfiez-vous des pièges** : un mot du texte repris dans une mauvaise réponse ; une personne qui **change d'avis** ; une opinion rapportée (*My boss thinks…*) qui n'est pas celle de la personne qui parle.\n\n## Dialogue 1 : une réunion de voisins\n\n```text\nChair:  So, the council has offered to turn the empty car park on Mill Street into a garden.\n        What do you all think?\nRita:   I think it's a brilliant idea. There's nowhere for children to play around here.\nGareth: I see what you mean, Rita, but where are people going to park? It's already hard\n        to find a space in the evening.\nRita:   That's true, but most people on our street have got a garage.\nGareth: Not all of us! I haven't, and neither has my neighbour.\nChair:  Gareth makes a good point. Could we keep a few parking spaces and use the rest\n        for the garden?\nGareth: Well, I'd accept that, as long as there are at least ten spaces.\nRita:   I'm not sure there's room for ten, to be honest. But I agree we should try.\nChair:  Right. I'll ask the council if that's possible and report back next month.\n```\n\nQuestions :\n\n1. Quel est le sujet de la réunion ?\n2. Quel argument Rita donne-t-elle en faveur du projet ?\n3. Pourquoi Gareth est-il réticent ?\n4. Quelle solution propose le président (*chair*) ?\n5. Vrai ou faux : à la fin, Rita est certaine qu'on peut garder dix places.\n6. Que va faire le président ?\n\n```solution-text\n1. Transformer un parking vide de Mill Street en jardin, sur proposition de la mairie (« the council »).\n2. Il n'y a aucun endroit où les enfants peuvent jouer dans le quartier.\n3. Il craint que les habitants ne puissent plus se garer ; lui-même n'a pas de garage.\n4. Garder quelques places de stationnement et faire un jardin sur le reste (un compromis).\n5. Faux : « I'm not sure there's room for ten » ; elle accepte toutefois d'essayer (« I agree we should try »).\n6. Demander à la mairie si c'est possible et en rendre compte le mois suivant (« report back next month »).\n```\n\n## Dialogue 2 : deux collègues et la semaine de quatre jours\n\n```text\nNina:  Have you read the email about the four-day week trial?\nJosh:  Yes! I think it's great. I'd have more time for my family.\nNina:  Me too, in theory. But we'd have to work longer days, wouldn't we?\nJosh:  Not necessarily. They said hours would be reduced, but we'd need to be more efficient.\nNina:  Hmm. I'm not convinced it would work in our department. We get calls every day.\nJosh:  They could organise a rota, so someone's always here.\nNina:  That's a good point, actually. OK, I'm willing to give it a try.\n```\n\nQuestions : (a) Quelle est l'opinion de Josh au début ? (b) Quelle inquiétude Nina exprime-t-elle d'abord, et laquelle ensuite ? (c) Quelle solution Josh propose-t-il ? (d) Nina change-t-elle d'avis ?\n\n```solution-text\n(a) Il est enthousiaste : il aurait plus de temps pour sa famille.\n(b) D'abord : devoir faire des journées plus longues. Ensuite : le service reçoit des appels tous les jours (il faut une présence).\n(c) Un roulement (« a rota ») pour qu'il y ait toujours quelqu'un.\n(d) Oui, en partie : elle reconnaît l'argument (« That's a good point, actually ») et accepte d'essayer (« I'm willing to give it a try »).\nRemarquez « wouldn't we? » (question négative pour exprimer un doute) et « actually » qui signale qu'elle change d'avis.\n```\n\n## À retenir\n\n- *I agree* sans *be* ; *So do I / Neither do I* avec l'auxiliaire adapté.\n- Désaccord poli : reconnaître (*I see what you mean / I take your point*), puis *but…*\n- Adoucir : *a bit, I'd say, perhaps, might*, questions négatives (*Don't you think…?*).\n- Pour comprendre un échange : questions d'abord, sujet et personnes, mots d'opinion, ce qui suit *but*, changements d'avis.\n\n## Exercices\n\n### Exercice 1 — Réagissez\n\nRépondez à chaque affirmation de la façon indiquée : (a) *Everyone should learn to cook at school.* (accord total) (b) *Cars should be banned from city centres.* (désaccord poli) (c) *Social media is bad for teenagers.* (accord partiel) (d) *I don't like flying.* (« moi non plus »)\n\n```solution-text\n(a) I couldn't agree more. / Absolutely, it's such a useful skill.\n(b) I see what you mean, but don't you think it would be difficult for elderly people and deliveries?\n(c) I agree up to a point. It can be harmful, but it also helps them stay in touch with friends.\n(d) Neither do I. / Me neither.\n```\n\n### Exercice 2 — Adoucissez\n\nRendez ces phrases plus diplomatiques : (a) *Your idea is bad.* (b) *That's wrong.* (c) *It's too expensive.* (d) *We must wait.*\n\n```solution-text\n(a) I'm not sure your idea would work. / I see it a bit differently.\n(b) I'm not sure that's quite right.\n(c) Don't you think it's a bit expensive?\n(d) Perhaps it would be better to wait.\n```",
+     "duration_minutes": 80,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "3726647c-7651-56bc-9944-e8e61e2f4200",
+    "title": "Quiz — Échanger et argumenter",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "4fcf72da-1533-5fb3-8175-d31666b340b7",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que signifie « They put off the meeting until next week » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "27b63dfb-d313-58e6-99a2-60191960e651",
+        "position": 1,
+        "label": "Ils ont annulé la réunion."
+       },
+       {
+        "id": "d95a9611-9444-5018-9969-1bc32873a054",
+        "position": 2,
+        "label": "Ils ont reporté la réunion à la semaine prochaine."
+       },
+       {
+        "id": "a0416b1d-7904-580e-b152-caa544957ea9",
+        "position": 3,
+        "label": "Ils ont avancé la réunion."
+       },
+       {
+        "id": "2d2a935b-4094-5d4a-9073-166044bb48df",
+        "position": 4,
+        "label": "Ils ont quitté la réunion."
+       }
+      ],
+      "correct": [
+       "d95a9611-9444-5018-9969-1bc32873a054"
+      ],
+      "explanation": "« put off » signifie reporter, repousser. Son équivalent formel est « postpone »."
+     },
+     {
+      "id": "9cec5184-da6a-5360-a18a-9e7b88650064",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Remplacez « the TV » par un pronom : « Turn off the TV. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ca85b6c3-1b56-579b-afb4-6a578c43fd10",
+        "position": 1,
+        "label": "Turn it off."
+       },
+       {
+        "id": "c061ec10-fe20-5ea4-a73f-11259d1b70e8",
+        "position": 2,
+        "label": "Turn off it."
+       },
+       {
+        "id": "322373cc-4053-5630-9b7b-732d9fc08258",
+        "position": 3,
+        "label": "It turn off."
+       },
+       {
+        "id": "538e63fc-2e1a-5226-9734-340827494a99",
+        "position": 4,
+        "label": "Turn off to it."
+       }
+      ],
+      "correct": [
+       "ca85b6c3-1b56-579b-afb4-6a578c43fd10"
+      ],
+      "explanation": "« turn off » est séparable : avec un pronom, celui-ci se place obligatoirement entre le verbe et la particule."
+     },
+     {
+      "id": "1cddaab5-0ad8-5f44-9136-4f9de2c1a2ed",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quelle phrase est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1c26c978-5d88-5663-bfec-912bf4603e2e",
+        "position": 1,
+        "label": "We've run out milk."
+       },
+       {
+        "id": "ecf1c6e9-5075-514f-a3c9-75f93000a377",
+        "position": 2,
+        "label": "We've run of out milk."
+       },
+       {
+        "id": "57c8afa0-017d-5f3c-8cca-fc292c2d2e97",
+        "position": 3,
+        "label": "We've run out of milk."
+       },
+       {
+        "id": "117e5d09-1ab3-51a7-b295-8b9f6f837d48",
+        "position": 4,
+        "label": "We've run milk out of."
+       }
+      ],
+      "correct": [
+       "57c8afa0-017d-5f3c-8cca-fc292c2d2e97"
+      ],
+      "explanation": "« run out of » est un verbe à deux particules, qui ne se sépare jamais : We've run out of milk."
+     },
+     {
+      "id": "4e4c9ee8-1643-5b21-be60-006d0ecf5bfa",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle phrase exprime correctement une opinion ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "67145128-4846-5e85-a3e0-a11360199331",
+        "position": 1,
+        "label": "According to me, it's too expensive."
+       },
+       {
+        "id": "07608a91-0e0a-567d-8227-d85d054674d5",
+        "position": 2,
+        "label": "In my opinion, it's too expensive."
+       },
+       {
+        "id": "1fd7e0f7-caf4-5c7a-b964-e5de5a9b2d68",
+        "position": 3,
+        "label": "In my opinion, I think it's too expensive."
+       },
+       {
+        "id": "c346ba2f-ad28-5714-82ae-f52132bb0ae0",
+        "position": 4,
+        "label": "For me opinion, it's too expensive."
+       }
+      ],
+      "correct": [
+       "07608a91-0e0a-567d-8227-d85d054674d5"
+      ],
+      "explanation": "« In my opinion » est correct ; « according to me » n'existe pas, et « In my opinion, I think » est redondant."
+     },
+     {
+      "id": "cb1c2f18-22f9-5638-ad0f-34888daa4dad",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Complétez : « ___ the bad weather, the concert went ahead. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "55f8ce64-e3e5-5109-8c1f-f47cfe9c595e",
+        "position": 1,
+        "label": "Although"
+       },
+       {
+        "id": "34aed060-a287-5d16-9846-c92c17c44cdc",
+        "position": 2,
+        "label": "Despite"
+       },
+       {
+        "id": "88575329-d242-5555-8442-609a8f175712",
+        "position": 3,
+        "label": "However"
+       },
+       {
+        "id": "bba94fa8-a47f-5f09-b9e8-601d58821ad7",
+        "position": 4,
+        "label": "Despite of"
+       }
+      ],
+      "correct": [
+       "34aed060-a287-5d16-9846-c92c17c44cdc"
+      ],
+      "explanation": "« despite » est suivi d'un nom (the bad weather). « Although » demande une proposition, et « despite of » est incorrect."
+     },
+     {
+      "id": "ea7b8c9c-ac46-5b9e-9c1e-e637b6f0c09f",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Quelles phrases sont correctement construites ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2ceb3f6d-11bc-5042-9524-dcb3b4e1da35",
+        "position": 1,
+        "label": "Although it was late, we stayed."
+       },
+       {
+        "id": "cfdcb83f-aeac-5189-87b8-bd3a9f2ac646",
+        "position": 2,
+        "label": "Despite it was late, we stayed."
+       },
+       {
+        "id": "18a0f33a-5b20-58c4-aff0-88c24c804beb",
+        "position": 3,
+        "label": "It was late. However, we stayed."
+       },
+       {
+        "id": "3eadb546-6c31-5808-8c07-d980896fa266",
+        "position": 4,
+        "label": "In spite of the late hour, we stayed."
+       }
+      ],
+      "correct": [
+       "2ceb3f6d-11bc-5042-9524-dcb3b4e1da35",
+       "18a0f33a-5b20-58c4-aff0-88c24c804beb",
+       "3eadb546-6c31-5808-8c07-d980896fa266"
+      ],
+      "explanation": "« although » + proposition, « However, » en début de phrase et « in spite of » + nom sont corrects. « despite » ne peut pas introduire une proposition."
+     },
+     {
+      "id": "758243b4-9c6f-55d4-b93f-97ef3dffb103",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quelle formule exprime un désaccord poli ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ddc49ac0-c106-5321-998b-b1ea570901ac",
+        "position": 1,
+        "label": "You're wrong."
+       },
+       {
+        "id": "9d1add85-2d70-5460-8c16-cab30afe0dcb",
+        "position": 2,
+        "label": "No way."
+       },
+       {
+        "id": "2da8e6dc-eb24-5621-8944-ead26754666c",
+        "position": 3,
+        "label": "That's stupid."
+       },
+       {
+        "id": "092ffbad-bbf5-5631-82fe-386ffdca7460",
+        "position": 4,
+        "label": "I see what you mean, but I'm not sure that's true."
+       }
+      ],
+      "correct": [
+       "092ffbad-bbf5-5631-82fe-386ffdca7460"
+      ],
+      "explanation": "On reconnaît d'abord le point de vue de l'autre (I see what you mean), puis on introduit le désaccord avec « but »."
+     },
+     {
+      "id": "fb684ce7-6e3e-50d3-aed8-bfe2f0367a99",
+      "position": 8,
+      "kind": "single",
+      "prompt": "A: « I don't like horror films. » B: « ___ »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5f765888-0615-5ba2-ac1c-b4e6274c1674",
+        "position": 1,
+        "label": "Neither do I."
+       },
+       {
+        "id": "85f09e91-dc5c-54d5-ba03-fe085ee914c7",
+        "position": 2,
+        "label": "So do I."
+       },
+       {
+        "id": "a9cd40cb-ed77-5bf9-bec0-9003beed6aef",
+        "position": 3,
+        "label": "So don't I."
+       },
+       {
+        "id": "481b7453-b9fa-5f62-aed8-86584a935e5e",
+        "position": 4,
+        "label": "Neither I like."
+       }
+      ],
+      "correct": [
+       "5f765888-0615-5ba2-ac1c-b4e6274c1674"
+      ],
+      "explanation": "Pour dire « moi non plus » après une phrase négative, on utilise « Neither + auxiliaire + sujet » : Neither do I."
+     },
+     {
+      "id": "a3158833-2813-51d3-b911-0347acd73f4d",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Dans une discussion, quelqu'un dit « That's a good point, actually. I'm willing to give it a try. » Que fait cette personne ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7a9bc2ed-4850-5840-aa1f-b611af415f4a",
+        "position": 1,
+        "label": "Elle refuse catégoriquement."
+       },
+       {
+        "id": "80a837ab-6c25-5349-8946-5fbe35e7ba98",
+        "position": 2,
+        "label": "Elle ne comprend pas."
+       },
+       {
+        "id": "462cac6c-7517-5221-aaf2-d4352a1a75d3",
+        "position": 3,
+        "label": "Elle change d'avis et accepte d'essayer."
+       },
+       {
+        "id": "a468b7f8-7323-50b0-8966-dcebecb5848f",
+        "position": 4,
+        "label": "Elle demande une précision."
+       }
+      ],
+      "correct": [
+       "462cac6c-7517-5221-aaf2-d4352a1a75d3"
+      ],
+      "explanation": "« actually » signale ici un changement de position et « I'm willing to give it a try » signifie « je suis prêt(e) à essayer »."
+     },
+     {
+      "id": "b31de066-00ed-5d15-9533-89020acd961d",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "« On the other hand » sert à rejeter complètement l'idée qui vient d'être exprimée, comme « au contraire ».",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "21561d64-a72c-5335-b9e2-67d016563555",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "2593c9ae-2547-56a2-a3ca-853c02251d9b",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "2593c9ae-2547-56a2-a3ca-853c02251d9b"
+      ],
+      "explanation": "« On the other hand » présente un autre aspect de la question (d'un autre côté). Pour rejeter une idée, on dit « on the contrary »."
+     }
+    ]
+   }
+  },
+  {
+   "id": "d24c0508-fe22-5fca-974e-06d4144d5093",
+   "position": 5,
+   "title": "Rapporter et rédiger",
+   "description": "Discours indirect, e-mail semi-formel, compte rendu, puis mini-projet : essai argumenté et échange oral.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "0f487a34-cdce-5028-b1a4-e8367b83da96",
+     "slug": "discours-indirect",
+     "title": "Rapporter des paroles : le discours indirect",
+     "summary": "say / tell, concordance des temps, questions et demandes rapportées.",
+     "content_md": "## Rapporter des paroles\n\nAu discours **direct**, on cite les mots exacts, entre guillemets. Au discours **indirect** (*reported speech*), on les rapporte en les intégrant à la phrase :\n\n```text\nDirect:    Anna said, \"I'm tired.\"\nReported:  Anna said (that) she was tired.        Anna a dit qu'elle était fatiguée.\n```\n\nOn l'utilise sans arrêt : pour raconter une conversation, transmettre un message, résumer une réunion. Le mot *that* est facultatif, surtout à l'oral.\n\n## Say ou tell ?\n\nC'est la première source d'erreurs :\n\n| Verbe | Construction | Exemple |\n|---|---|---|\n| *say* | *say (that)…* / *say something (to someone)* | *She said (that) she was busy.* / *He said hello to me.* |\n| *tell* | *tell **someone** (that)…* | *She told me (that) she was busy.* |\n\n> Piège : *tell* est presque toujours suivi de la **personne** ; *say* ne l'est jamais directement. *She said me* et *She told that* sont faux. Dites *She told me…* ou *She said (to me) that…*. Exceptions figées : *tell the truth*, *tell a lie*, *tell a story*, *tell a joke*.\n\n## La concordance des temps\n\nQuand le verbe introducteur est au **passé** (*said, told*), le verbe rapporté **recule** généralement d'un temps, exactement comme en français (« Il a dit qu'il était fatigué ») :\n\n| Discours direct | Discours indirect |\n|---|---|\n| présent simple : *\"I live in Leeds.\"* | prétérit : *He said he lived in Leeds.* |\n| présent continu : *\"I'm working.\"* | past continuous : *He said he was working.* |\n| present perfect : *\"I've finished.\"* | past perfect : *He said he had finished.* |\n| prétérit : *\"I saw her.\"* | past perfect : *He said he had seen her.* (ou *saw*, à l'oral) |\n| *will* : *\"I'll call you.\"* | *would* : *He said he would call me.* |\n| *can* : *\"I can help.\"* | *could* : *He said he could help.* |\n| *must* : *\"I must go.\"* | *had to* (ou *must*) : *He said he had to go.* |\n\n*Would, could, should, might* ne changent pas.\n\nSi ce qui est dit est **encore vrai** au moment où l'on parle, le recul est facultatif : *She told me she lives in York* (elle y vit toujours). Et si le verbe introducteur est au **présent** (*says, has said*), il n'y a pas de recul : *He says he's running late.*\n\n## Les autres changements : pronoms et repères\n\nComme en français, les pronoms et les repères de temps et de lieu s'adaptent au point de vue de la personne qui rapporte :\n\n| Direct | Indirect (si le moment ou le lieu a changé) |\n|---|---|\n| *today* | *that day* |\n| *tomorrow* | *the next day / the following day* |\n| *yesterday* | *the day before / the previous day* |\n| *next week* | *the following week* |\n| *last week* | *the week before / the previous week* |\n| *now* | *then / at that time* |\n| *here* | *there* |\n| *this* | *that* |\n\n```text\nDirect:    \"I'll see you here tomorrow,\" Mark said to me.\nReported:  Mark told me he would see me there the next day.\n```\n\nCes changements ne sont pas automatiques : si vous rapportez le jour même au même endroit, gardez *today* et *here*.\n\n## Rapporter une question\n\nUne question rapportée **n'est plus une question** : on reprend l'ordre **sujet + verbe**, sans *do / does / did*, sans point d'interrogation.\n\n**Questions ouvertes** (avec un mot interrogatif) : on garde le mot interrogatif.\n\n```text\n\"Where do you live?\"            → She asked me where I lived.\n\"What time is it?\"              → He asked what time it was.\n\"Why did you leave?\"            → They asked me why I had left.\n```\n\n**Questions fermées** (réponse oui / non) : on utilise ***if*** ou ***whether*** (si).\n\n```text\n\"Are you coming?\"               → He asked if I was coming.\n\"Have you seen my keys?\"        → She asked whether I had seen her keys.\n\"Can you help me?\"              → He asked me if I could help him.\n```\n\n> Piège : *She asked me where did I live* et *He asked me where was the station* sont faux. Dans une question indirecte, l'ordre est celui d'une phrase affirmative : *where I lived*, *where the station was*.\n\nLe même ordre s'applique aux **questions indirectes polies**, même sans discours rapporté : *Could you tell me where the station is?* / *Do you know what time the shop opens?* (et non *what time does the shop open*).\n\n## Rapporter un ordre ou une demande\n\nOn utilise ***tell*** (ordre, consigne) ou ***ask*** (demande) + personne + ***to*** + base verbale ; à la négative, ***not to*** :\n\n```text\n\"Sit down, please.\"             → The teacher told us to sit down.\n\"Could you close the door?\"     → She asked me to close the door.\n\"Don't be late!\"                → My boss told me not to be late.\n```\n\n## D'autres verbes pour rapporter\n\nPlutôt que *said* à chaque phrase, variez avec des verbes qui résument l'intention :\n\n| Verbe | Construction | Exemple |\n|---|---|---|\n| *explain* | *(that)…* | *He explained that the train had been cancelled.* |\n| *promise* | *to* + verbe / *(that)…* | *She promised to call me.* |\n| *offer* | *to* + verbe | *He offered to drive me home.* |\n| *refuse* | *to* + verbe | *They refused to pay.* |\n| *agree* | *to* + verbe | *She agreed to help us.* |\n| *suggest* | *-ing* / *(that)…* | *He suggested meeting on Friday.* |\n| *remind* | *someone to* + verbe | *She reminded me to send the invoice.* |\n| *admit* | *-ing* / *(that)…* | *He admitted making a mistake.* |\n| *warn* | *someone (not) to* + verbe | *They warned us not to swim there.* |\n\n## Compréhension et reformulation : un appel téléphonique\n\n```text\nAmy:  Hi Dan, it's Amy. Listen, I can't come to the cinema tonight. I've got a terrible cold.\nDan:  Oh no! Do you need anything?\nAmy:  No, I'm fine, thanks. I've already bought some medicine. Can you tell Sophie I'm sorry?\nDan:  Of course. Shall we go next week instead?\nAmy:  Yes, good idea. I'll text you when I'm feeling better.\n```\n\nQuestions : (1) Pourquoi Amy ne vient-elle pas ? (2) De quoi a-t-elle besoin ? (3) Que demande-t-elle à Dan ? (4) Que propose Dan ?\n\n```solution-text\n(1) Elle a un gros rhume (« a terrible cold »).\n(2) De rien : elle a déjà acheté des médicaments.\n(3) De dire à Sophie qu'elle est désolée.\n(4) D'y aller la semaine suivante.\n```\n\nLe lendemain, Dan raconte l'appel à Sophie. Voici sa version au discours indirect :\n\n```text\nAmy called me last night. She said she couldn't come to the cinema because she had a terrible cold.\nI asked her if she needed anything, but she said she had already bought some medicine.\nShe asked me to tell you she was sorry. I suggested going next week instead, and she\npromised to text me when she was feeling better.\n```\n\nRepérez : *can't → couldn't*, *have got → had*, *I've bought → had bought*, *Can you tell → asked me to tell*, *I'll text → promised to text*, *I'm feeling → was feeling*.\n\n## À retenir\n\n- *say (that)…* ; *tell **someone** (that)…*. Jamais *said me*.\n- Verbe introducteur au passé : le verbe recule (présent → prétérit, *will* → *would*, *can* → *could*, present perfect → past perfect).\n- Adaptez pronoms et repères (*tomorrow* → *the next day*) si le moment a changé.\n- Questions rapportées : ordre **sujet + verbe**, *if / whether* pour oui / non.\n- Ordres et demandes : *tell / ask someone (not) to* + verbe.\n\n## Exercices\n\n### Exercice 1 — Rapportez\n\nMettez au discours indirect avec *said* ou *told me* : (a) \"I'm hungry,\" said Tom. (b) \"We'll be late,\" they said. (c) \"I've lost my phone,\" she told me. (d) \"I can't swim,\" he said.\n\n```solution-text\n(a) Tom said (that) he was hungry.\n(b) They said (that) they would be late.\n(c) She told me (that) she had lost her phone.\n(d) He said (that) he couldn't swim.\n```\n\n### Exercice 2 — Questions et demandes\n\n(a) \"Where are you going?\" she asked me. (b) \"Do you like jazz?\" he asked me. (c) \"Please send me the file,\" my manager said to me. (d) \"Don't touch the screen,\" the guide told us.\n\n```solution-text\n(a) She asked me where I was going.\n(b) He asked me if (ou whether) I liked jazz.\n(c) My manager asked me to send him (ou her) the file.\n(d) The guide told us not to touch the screen.\n```\n\n### Exercice 3 — Corrigez\n\n(a) *She said me that she was tired.* (b) *He asked me where did I work.* (c) *They told that the shop was closed.* (d) *I asked him if he will come.*\n\n```solution-text\n(a) She told me (that) she was tired. / She said (that) she was tired.\n(b) He asked me where I worked.\n(c) They said that the shop was closed. / They told us that the shop was closed.\n(d) I asked him if he would come.\n```",
+     "duration_minutes": 80,
+     "position": 1
+    },
+    {
+     "id": "3a9e017a-f12d-5086-9525-755643ce0514",
+     "slug": "email-compte-rendu",
+     "title": "Rédiger un e-mail semi-formel et un compte rendu",
+     "summary": "Registre, structure, formules utiles et compte rendu de réunion.",
+     "content_md": "## Trois registres d'écrit\n\nAu niveau B1, on attend de vous que vous adaptiez votre style au destinataire :\n\n| Registre | Destinataire | Caractéristiques |\n|---|---|---|\n| informel | ami, famille, collègue proche | *Hi Tom,* ; contractions ; phrasal verbs ; *Love, / Cheers, / See you soon,* |\n| **semi-formel** | personne que l'on connaît un peu ou pas du tout, dans un cadre ordinaire : propriétaire, école de langue, organisateur, voisin, service client | *Dear Ms Hall,* ; phrases complètes ; demandes polies ; contractions limitées ; *Kind regards,* / *Best wishes,* |\n| formel | administration, candidature, réclamation officielle | *Dear Sir or Madam,* ; pas de contractions ; vocabulaire soutenu ; *Yours faithfully,* |\n\nLe registre **semi-formel** est le plus fréquent dans la vie courante : c'est celui qu'on travaille ici.\n\n## La structure d'un e-mail semi-formel\n\n1. **Objet** court et précis : *Enquiry about evening classes*, *Problem with my order no. 2817*.\n2. **Salutation** : *Dear Mr Patel,* / *Dear Ms Hall,* si vous connaissez le nom ; *Dear Sir or Madam,* sinon ; *Hello,* est aussi accepté pour un service client.\n3. **Ouverture** : la raison de votre message, dès la première phrase.\n4. **Corps** : un paragraphe par idée (deux ou trois paragraphes).\n5. **Clôture** : ce que vous attendez.\n6. **Formule finale** et nom.\n\n| Salutation | Formule finale (britannique) |\n|---|---|\n| *Dear Sir or Madam,* | *Yours faithfully,* |\n| *Dear Ms Hall,* | *Yours sincerely,* (formel) / *Kind regards,* (semi-formel) |\n| *Dear Laura,* | *Best wishes,* / *Kind regards,* |\n\nRappel : *Ms* est la forme neutre par défaut pour une femme ; pas de point après *Mr*, *Ms*, *Dr* en anglais britannique.\n\n## Les formules utiles\n\n**Ouvrir**\n\n```text\nI am writing to ask about / to enquire about your evening classes.\nI am writing in response to your advertisement in…\nThank you for your email of 3 March.\nI hope you are well.       (si vous connaissez déjà la personne)\n```\n\n**Demander poliment** (du plus simple au plus soutenu)\n\n```text\nCould you tell me whether the course is suitable for beginners?\nWould it be possible to change the date?\nI was wondering if you could send me more information.\nI would be grateful if you could reply by Friday.\n```\n\n*I was wondering if…* est une formule très britannique, polie sans être raide. Rappel : dans une question indirecte, l'ordre est **sujet + verbe** (*whether the course **is**…*).\n\n**Se plaindre avec mesure**\n\n```text\nI am afraid I have to complain about…\nUnfortunately, the item I received was damaged.\nI would appreciate it if you could replace it or refund my money.\n```\n\n**S'excuser**\n\n```text\nI am sorry for the late reply.\nI apologise for any inconvenience this may cause.\n```\n\n**Conclure**\n\n```text\nI look forward to hearing from you.\nPlease let me know if you need any further information.\nThank you in advance for your help.\n```\n\n> Piège : *I look forward to hear* est faux ; *to* est ici une préposition : ***I look forward to hearing from you***. Et *informations* n'existe pas : *information* est indénombrable (*some information*, *a piece of information*).\n\n## Un modèle commenté\n\n```text\nSubject: Enquiry about Spanish evening classes\n\nDear Sir or Madam,\n\nI am writing to enquire about the Spanish evening classes advertised on your website.\n\nI studied Spanish at school, but I haven't practised for several years, so I am not\nsure which level would suit me. Could you tell me whether you offer a placement test?\nI would also like to know how many students there are in each group.\n\nFinally, I work until 6 p.m. on weekdays. Would it be possible to join a class that\nstarts after 7 p.m.?\n\nI look forward to hearing from you.\n\nYours faithfully,\nClaire Dumont\n```\n\nObservez : l'objet précis, la raison dès la première phrase, un paragraphe par question, des demandes polies (*Could you tell me whether…*, *I would also like to know…*, *Would it be possible…*), une seule contraction (*haven't*, acceptable en semi-formel) et *Yours faithfully* après *Dear Sir or Madam*.\n\n## Rédiger un compte rendu\n\nUn compte rendu (*report* ou, pour une réunion, *minutes* / *summary*) informe de façon **claire, objective et organisée**. Il se distingue d'un e-mail par :\n\n- un **titre** et souvent des **intertitres** ;\n- un style **impersonnel** : passif, *it was agreed that…*, phrases neutres ;\n- des **temps du passé** pour ce qui a été dit ou fait, et des **recommandations** à la fin ;\n- l'absence de formules de politesse (sauf s'il est envoyé par e-mail).\n\n**Formules utiles**\n\n| Partie | Formules |\n|---|---|\n| introduction | *The aim / purpose of this report is to…* / *This report summarises…* |\n| constats | *Most participants said that…* / *It was pointed out that…* / *Several people complained about…* |\n| décisions | *It was agreed / decided that…* / *The committee agreed to…* |\n| recommandations | *I would recommend + -ing…* / *It would be a good idea to…* / *We suggest that…* |\n| conclusion | *Overall,…* / *In conclusion,…* |\n\n## Un compte rendu modèle\n\n```text\nSummary of the tenants' meeting – 12 March\n\nPurpose\nThe aim of the meeting was to discuss problems in the building and agree on next steps.\nEighteen tenants attended.\n\nMain points\n1. Heating: several tenants complained that the heating had not worked properly for two weeks.\n   It was pointed out that the landlord had already been informed in February.\n2. Bicycles: most people agreed that there was not enough space to store bikes safely.\n3. Noise: some tenants said that the noise from the car park late at night was a problem.\n\nDecisions\n- A letter will be sent to the landlord about the heating.\n- Mr Okafor offered to ask the council about installing bike racks.\n- The noise issue was postponed until the next meeting.\n\nRecommendation\nI would recommend organising a short meeting every three months so that problems can be\ndealt with more quickly.\n```\n\nRepérez : discours indirect (*complained that the heating had not worked*), passif (*had been informed*, *will be sent*, *was postponed*), *offered to*, *I would recommend + -ing*. Vocabulaire : *tenant* (locataire), *landlord* (propriétaire), *bike racks* (supports à vélos).\n\n## Relire son texte : liste de contrôle\n\n- Le **registre** est-il cohérent du début à la fin ?\n- La **raison** du message apparaît-elle dans la première phrase ?\n- Un paragraphe = une idée ?\n- Les **temps** sont-ils justes (present perfect, discours indirect) ?\n- Les questions indirectes ont-elles l'ordre sujet + verbe ?\n- Les pièges classiques sont-ils évités : *informations*, *advices*, *look forward to + -ing*, *I am agree* ?\n\n## À retenir\n\n- Semi-formel : *Dear Ms…*, phrases complètes, demandes polies, *Kind regards*.\n- *Dear Sir or Madam* → *Yours faithfully* ; nom connu → *Yours sincerely* ou *Kind regards*.\n- Demandes : *Could you tell me whether…?*, *Would it be possible to…?*, *I was wondering if…*, *I would be grateful if…*\n- Compte rendu : titre, intertitres, style impersonnel (passif, discours indirect), décisions et recommandations.\n- Relisez avec une liste de contrôle.\n\n## Exercices\n\n### Exercice 1 — Changez de registre\n\nRendez ces phrases semi-formelles : (a) *Send me the timetable.* (b) *Can I come on Tuesday instead?* (c) *The stuff you sent me is broken. Give me my money back.* (d) *Write back soon!*\n\n```solution-text\n(a) Could you send me the timetable, please?\n(b) Would it be possible to come on Tuesday instead?\n(c) Unfortunately, the item you sent me was damaged. I would appreciate it if you could refund my money.\n(d) I look forward to hearing from you.\n```\n\n### Exercice 2 — Un e-mail semi-formel\n\nVous avez loué un vélo pour une semaine auprès de *Green Wheels*. Le vélo avait un pneu crevé à la livraison et personne n'a répondu au téléphone. Écrivez un e-mail de 100 à 130 mots à Ms Harris, la responsable : expliquez le problème, demandez un remboursement partiel, restez poli(e).\n\n```solution-text\nSubject: Problem with bike rental (booking no. 4519)\n\nDear Ms Harris,\n\nI am writing about the bike I rented from Green Wheels from 2 to 9 May.\n\nUnfortunately, when the bike was delivered, one of the tyres was flat. I tried to call your office several times, but nobody answered, so I had to pay for a repair at a local shop. As a result, I could not use the bike on the first day of my holiday.\n\nI would be grateful if you could refund the cost of the repair and one day of rental. I can send you a copy of the receipt if necessary.\n\nI look forward to hearing from you.\n\nKind regards,\nThomas Leroy\n\n(Environ 110 mots. Vérifiez : objet précis, raison dès la première phrase, passé pour raconter, demande polie.)\n```\n\n### Exercice 3 — Un compte rendu\n\nVotre club de lecture s'est réuni. Notes : 9 présents ; tout le monde a aimé le roman du mois, sauf deux personnes qui l'ont trouvé trop long ; Sara propose de lire un roman policier le mois prochain ; décision : réunion déplacée au jeudi. Rédigez un court compte rendu (70 à 90 mots).\n\n```solution-text\nBook club meeting – summary\n\nPurpose\nThe aim of the meeting was to discuss this month's novel and plan the next session. Nine members attended.\n\nDiscussion\nMost members enjoyed the novel. However, two people said that they had found it too long.\n\nDecisions\n- Sara suggested reading a crime novel next month, and everyone agreed.\n- It was decided that meetings will take place on Thursdays from now on.\n\nRecommendation\nI would recommend choosing shorter books in the future so that everyone can finish them.\n```",
+     "duration_minutes": 80,
+     "position": 2
+    },
+    {
+     "id": "81c7f335-1c15-5007-96b8-b1f7160d81c6",
+     "slug": "mini-projet-argumenter",
+     "title": "Mini-projet : un essai argumenté et un échange oral",
+     "summary": "Rédiger un court essai sur un sujet de société puis simuler une discussion.",
+     "content_md": "## Le mini-projet\n\nCe dernier chapitre réunit tout ce que vous avez travaillé : les temps, les conditionnels, les modaux, le passif, les relatives, les connecteurs, l'expression de l'opinion et du désaccord. Vous allez :\n\n1. rédiger un **court essai argumenté** (180 à 220 mots) sur un sujet de société ;\n2. préparer puis simuler un **échange oral** avec une personne qui ne partage pas votre avis ;\n3. rapporter cet échange en quelques phrases.\n\nLe sujet :\n\n> ***Should cars be banned from city centres?*** (Faut-il interdire les voitures dans les centres-villes ?)\n\nIl n'y a pas de bonne réponse : ce qui compte, c'est la **clarté**, la **cohérence** et la **justification** de votre position. Évitez les chiffres que vous ne pouvez pas vérifier : un argument bien expliqué convainc mieux qu'une statistique inventée.\n\n## Étape 1 — Chercher des idées\n\nAvant d'écrire, notez les arguments **pour** et **contre** dans un tableau, en anglais, avec des mots simples.\n\n```text\nFOR a ban                                   AGAINST a ban\n- cleaner air, better health                - difficult for elderly / disabled people\n- less noise, safer streets                 - shops may lose customers\n- more space for pedestrians, bikes, trees  - deliveries and emergency services\n- encourages public transport               - public transport not good enough everywhere\n```\n\nChoisissez ensuite **votre position** : pour, contre, ou nuancée (*a partial ban*, par exemple certains jours ou certaines rues). Une position nuancée est souvent la plus facile à défendre.\n\n## Étape 2 — Le plan de l'essai\n\nUn court essai B1 compte en général **quatre paragraphes** :\n\n| Paragraphe | Contenu | Formules |\n|---|---|---|\n| 1. Introduction | présenter le sujet, annoncer la question | *Nowadays, many people…* / *Some people believe that…, while others…* |\n| 2. Arguments pour | deux arguments, expliqués et illustrés | *Firstly,… / In addition,… / For example,…* |\n| 3. Arguments contre | deux arguments, avec nuance | *On the other hand,… / However,… / Although…* |\n| 4. Conclusion | votre opinion, justifiée | *In conclusion,… / On balance, I believe that…* |\n\n> Conseil : l'opinion personnelle peut apparaître dès l'introduction ou seulement en conclusion, mais elle doit être **claire** à la fin. Évitez *I think* dans chaque phrase.\n\n## Étape 3 — Rédigez votre essai\n\nÉcrivez votre essai de 180 à 220 mots. Utilisez au moins : un conditionnel (type 1 ou 2), un passif, une relative, trois connecteurs de contraste ou de conséquence différents. Comparez ensuite avec le modèle.\n\n```solution-text\nShould cars be banned from city centres?\n\nNowadays, traffic is a serious problem in many cities. Some people believe that cars should be banned from city centres, while others think this would cause more problems than it solves.\n\nThere are strong arguments for a ban. Firstly, the air would be cleaner, which would be better for everyone's health, especially children's. In addition, streets without cars are quieter and safer, so people can walk, cycle and meet more easily. For example, in many European cities, streets that used to be full of traffic have been turned into pleasant pedestrian areas.\n\nOn the other hand, a complete ban could be difficult for some people. Elderly and disabled people, who often depend on cars, might find it hard to reach shops and services. Moreover, if public transport is not reliable, workers will have problems getting to their jobs. Although these difficulties are real, I believe they can be reduced.\n\nIn conclusion, I am in favour of limiting cars in city centres, but not of a total ban. If cities improved public transport first and allowed exceptions for residents, deliveries and disabled drivers, a car-free centre would benefit almost everyone.\n\n(Environ 190 mots.)\n```\n\nDans le modèle, repérez : la relative explicative *which would be better…*, la relative *who often depend on cars*, le passif *have been turned into*, les conditionnels de type 1 (*if public transport is not reliable, workers will…*) et de type 2 (*If cities improved…, a car-free centre would…*), et les connecteurs *Firstly, In addition, so, For example, On the other hand, Moreover, Although, In conclusion*.\n\n## Étape 4 — Préparer l'échange oral\n\nImaginez maintenant une discussion avec un ami, **Jamie**, qui habite en banlieue et va au travail en voiture. Il est **contre** toute limitation. Préparez quatre outils :\n\n- **une phrase d'ouverture** pour donner votre avis ;\n- **deux arguments** courts, avec un exemple ;\n- **deux formules** pour réagir poliment à ses objections (*I see what you mean, but…*) ;\n- **une proposition de compromis** au conditionnel.\n\nÀ l'oral, vos phrases doivent être **plus courtes** qu'à l'écrit, avec des mots de liaison simples (*but, so, because, actually, anyway*) et des contractions.\n\n## Étape 5 — Simulez l'échange\n\nVoici les répliques de Jamie. Écrivez vos réponses (B), puis lisez le dialogue **à voix haute**, en jouant les deux rôles. Si possible, enregistrez-vous avec votre téléphone et réécoutez-vous.\n\n```text\nJamie: Did you hear? The council wants to close the high street to cars. That's crazy!\nB:     …\nJamie: But how am I supposed to get to work? The buses from my village are terrible.\nB:     …\nJamie: And the shops will lose all their customers. Nobody will come.\nB:     …\nJamie: Hmm. So what would you do, then?\nB:     …\nJamie: Well, I suppose that might work, if they really improve the buses.\nB:     …\n```\n\n```solution-text\nExemple de réponses :\nJamie: Did you hear? The council wants to close the high street to cars. That's crazy!\nB:     Actually, I think it's a good idea, at least in part. The air in the centre is really bad, and the streets are so noisy.\nJamie: But how am I supposed to get to work? The buses from my village are terrible.\nB:     I see what you mean, and you're right about the buses. But that's a reason to improve them, isn't it? Not to keep all the cars.\nJamie: And the shops will lose all their customers. Nobody will come.\nB:     I'm not sure about that. If the street is quieter and nicer, people might stay longer and spend more. Don't you think?\nJamie: Hmm. So what would you do, then?\nB:     If I were in charge, I'd close the centre at weekends first, and I'd build a big car park with a free shuttle bus near the ring road.\nJamie: Well, I suppose that might work, if they really improve the buses.\nB:     Exactly. So we agree, more or less! Let's see what the council decides.\n\nPoints travaillés : avis nuancé (« at least in part »), accord partiel (« you're right about the buses. But… »), question négative de confirmation (« isn't it? », « Don't you think? »), désaccord poli (« I'm not sure about that »), conditionnel de type 1 (« If the street is quieter…, people might… ») et de type 2 (« If I were in charge, I'd… »).\n```\n\n## Étape 6 — Rapportez l'échange\n\nLe lendemain, vous racontez la discussion à une collègue en quatre ou cinq phrases au **discours indirect**.\n\n```solution-text\nExemple de réponse :\nI had an interesting discussion with Jamie yesterday. He said that closing the high street was crazy and asked me how he was supposed to get to work. I told him I understood, but I said that the buses should be improved. He also thought that the shops would lose their customers. In the end, I suggested closing the centre at weekends first, and he admitted that it might work.\nVérifiez : said / told me, recul des temps (was, would), question rapportée (how he was supposed to), suggested + -ing, admitted that.\n```\n\n## Grille d'auto-évaluation\n\nRelisez votre essai et votre dialogue, et cochez honnêtement :\n\n| Critère | Oui / À revoir | Leçon à revoir |\n|---|---|---|\n| Ma position est claire et justifiée. | | M4 L2 |\n| J'ai utilisé au moins quatre connecteurs différents, correctement construits (*although* + proposition, *despite* + nom). | | M4 L2 |\n| Mes conditionnels n'ont pas de *will* ni de *would* après *if*. | | M2 L2 |\n| J'ai réagi poliment au désaccord (*I see what you mean, but…*). | | M4 L3 |\n| J'ai employé au moins un passif et une relative corrects. | | M3 L1, M3 L2 |\n| Mes temps du passé et du present perfect sont justes. | | M1 L1 à L3 |\n| Mon discours indirect respecte *say / tell* et l'ordre sujet + verbe dans les questions. | | M5 L1 |\n| J'ai évité les calques : *I am agree, according to me, informations, I want that you*. | | M2 L3, M3 L3, M4 L2, M4 L3 |\n\nSi vous avez trois « à revoir » ou plus, reprenez les leçons indiquées puis réécrivez votre essai : la **réécriture** est l'un des exercices les plus efficaces pour progresser.\n\n## Et après ?\n\nVous avez désormais les outils du niveau B1 : raconter, projeter, faire des hypothèses, conseiller, argumenter et rédiger des textes simples et cohérents. Pour continuer à progresser :\n\n- **lisez** chaque semaine un court article en anglais simple sur un sujet qui vous intéresse et résumez-le en trois phrases ;\n- **écoutez** des podcasts ou des vidéos destinés aux apprenants de niveau intermédiaire, d'abord pour le sens global ;\n- **écrivez** régulièrement : un e-mail, un avis, un court essai, puis relisez-vous avec les listes de contrôle de cette formation ;\n- **parlez** dès que possible : échanges linguistiques, groupes de conversation, ou simplement à voix haute en décrivant votre journée.\n\nLe niveau suivant, **B2**, travaillera la nuance, les registres, le troisième conditionnel et les modaux au passé, ainsi que la compréhension de textes et d'échanges plus longs et plus complexes.\n\n## À retenir\n\n- Un essai B1 : introduction, arguments pour, arguments contre avec nuance, conclusion claire.\n- Justifiez chaque idée et illustrez-la ; une position nuancée est souvent la plus convaincante.\n- À l'oral : phrases courtes, accord partiel, désaccord poli, propositions au conditionnel.\n- Rapporter un échange mobilise le discours indirect et les verbes introducteurs (*suggest, admit, ask*).\n- Relisez-vous avec une grille et réécrivez : c'est ainsi que l'on progresse.",
+     "duration_minutes": 80,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "8846cd10-3145-5f3a-8eca-8b161b8351a7",
+    "title": "Quiz — Rapporter et rédiger",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "0f4dc91f-9079-508c-9d3e-805634f59543",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Complétez : « She ___ me that she was moving to Glasgow. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1cc4a16c-9cc3-571f-af34-a85022ca9ce5",
+        "position": 1,
+        "label": "said"
+       },
+       {
+        "id": "08fd1bde-11af-528c-b70b-188ca7b08d64",
+        "position": 2,
+        "label": "told"
+       },
+       {
+        "id": "fca0a2ef-4427-51d2-a092-7bdb4d6e1146",
+        "position": 3,
+        "label": "says"
+       },
+       {
+        "id": "a83469dd-02b9-5c3c-bada-2df8ddae0eac",
+        "position": 4,
+        "label": "talked"
+       }
+      ],
+      "correct": [
+       "08fd1bde-11af-528c-b70b-188ca7b08d64"
+      ],
+      "explanation": "« tell » est suivi de la personne (told me) ; « say » ne l'est jamais directement (said me est faux)."
+     },
+     {
+      "id": "08c80995-6e95-5d4f-9aae-1958cfcac532",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Discours direct : « I'll call you tomorrow, » he said. Discours indirect (le lendemain n'est pas aujourd'hui) :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c58cceac-ada2-5351-84fa-3a917cada483",
+        "position": 1,
+        "label": "He said he will call me tomorrow."
+       },
+       {
+        "id": "0f92c052-5454-5460-a736-9f6575df9b25",
+        "position": 2,
+        "label": "He said he would call me the next day."
+       },
+       {
+        "id": "f7d88562-4b44-5fcf-bc41-8be0a5357612",
+        "position": 3,
+        "label": "He told he would call me the next day."
+       },
+       {
+        "id": "e240492a-38bc-5a74-8f25-eba36f5d9173",
+        "position": 4,
+        "label": "He said me he would call tomorrow."
+       }
+      ],
+      "correct": [
+       "0f92c052-5454-5460-a736-9f6575df9b25"
+      ],
+      "explanation": "« will » devient « would » et « tomorrow » devient « the next day » quand le moment a changé ; « said » sans complément de personne."
+     },
+     {
+      "id": "eba0039f-0391-58ba-b894-4b5d6ae311be",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quelle question rapportée est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "58f11b1e-33f9-5797-8cf1-8d5ef06d103e",
+        "position": 1,
+        "label": "She asked me where did I live."
+       },
+       {
+        "id": "8a4fd3ac-1179-5eb1-a902-5013e841575d",
+        "position": 2,
+        "label": "She asked me where do I live."
+       },
+       {
+        "id": "facbceba-7abd-5de1-bf88-77a262afcf30",
+        "position": 3,
+        "label": "She asked me where I lived."
+       },
+       {
+        "id": "683fdc26-c203-5e58-804c-a2740e627161",
+        "position": 4,
+        "label": "She asked me where lived I?"
+       }
+      ],
+      "correct": [
+       "facbceba-7abd-5de1-bf88-77a262afcf30"
+      ],
+      "explanation": "Dans une question rapportée, on reprend l'ordre sujet + verbe, sans do / did ni point d'interrogation."
+     },
+     {
+      "id": "52ed66b4-2f9c-56f7-9f1c-38efaa3b8958",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Comment rapporter « Don't be late! » dit par votre responsable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "01f7c030-cf4d-5e36-b38a-512b122e2c8c",
+        "position": 1,
+        "label": "My manager told me not to be late."
+       },
+       {
+        "id": "d8968647-9c84-5496-8f54-071544159c5d",
+        "position": 2,
+        "label": "My manager told me don't be late."
+       },
+       {
+        "id": "53b5d16f-8172-5b50-87e9-1db8bd5d11f1",
+        "position": 3,
+        "label": "My manager said me to not be late."
+       },
+       {
+        "id": "92ec08e8-2071-5abe-a032-b09258778523",
+        "position": 4,
+        "label": "My manager asked that I don't be late."
+       }
+      ],
+      "correct": [
+       "01f7c030-cf4d-5e36-b38a-512b122e2c8c"
+      ],
+      "explanation": "Un ordre négatif se rapporte avec « tell someone not to + verbe »."
+     },
+     {
+      "id": "fba481bf-0d61-5353-be6e-6b881d945215",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Quelles demandes conviennent à un e-mail semi-formel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "91c0ef4d-eb20-528d-84c2-b1a0ca8093ba",
+        "position": 1,
+        "label": "Could you tell me whether the course is suitable for beginners?"
+       },
+       {
+        "id": "0d4c411b-119c-53ed-80e9-e8d50d2431d9",
+        "position": 2,
+        "label": "Tell me if the course is OK for beginners."
+       },
+       {
+        "id": "fef7e24b-d3ce-5913-905d-ab7d306085fe",
+        "position": 3,
+        "label": "I was wondering if you could send me more information."
+       },
+       {
+        "id": "0b88f709-5a7b-568d-9049-e7a359248ae3",
+        "position": 4,
+        "label": "I would be grateful if you could reply by Friday."
+       }
+      ],
+      "correct": [
+       "91c0ef4d-eb20-528d-84c2-b1a0ca8093ba",
+       "fef7e24b-d3ce-5913-905d-ab7d306085fe",
+       "0b88f709-5a7b-568d-9049-e7a359248ae3"
+      ],
+      "explanation": "Les questions indirectes polies et les formules « I was wondering if… » ou « I would be grateful if… » conviennent ; l'impératif seul est trop direct."
+     },
+     {
+      "id": "b217942d-866f-5451-8efc-1aed1d6f0cb2",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Vous commencez par « Dear Sir or Madam, ». Quelle formule finale choisir en anglais britannique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cacdaf30-ae5c-52e5-8c99-7d23f17fa7db",
+        "position": 1,
+        "label": "Love,"
+       },
+       {
+        "id": "c2e39c44-01f0-5054-a494-c97087e2f4f8",
+        "position": 2,
+        "label": "Cheers,"
+       },
+       {
+        "id": "4a7a34d0-2a73-5950-a7fa-c711837eb3ca",
+        "position": 3,
+        "label": "Yours sincerely,"
+       },
+       {
+        "id": "864ea5ab-09bf-5fcf-ad00-594e8f47f0cf",
+        "position": 4,
+        "label": "Yours faithfully,"
+       }
+      ],
+      "correct": [
+       "864ea5ab-09bf-5fcf-ad00-594e8f47f0cf"
+      ],
+      "explanation": "Quand on ne connaît pas le nom du destinataire, la formule britannique traditionnelle est « Yours faithfully, »."
+     },
+     {
+      "id": "94888f7a-0e2c-5e6f-9664-2bfc798b8b53",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quelle phrase est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "13f6db40-9947-5602-ae3f-0d8053a9f20d",
+        "position": 1,
+        "label": "Could you send me some informations?"
+       },
+       {
+        "id": "be6e34ba-0798-5cce-8666-8d8fd4f3d24f",
+        "position": 2,
+        "label": "Could you send me some information?"
+       },
+       {
+        "id": "ca4f6706-b13e-51b4-9317-8d65575bf92b",
+        "position": 3,
+        "label": "Could you send me an information?"
+       },
+       {
+        "id": "8a101bfb-2c80-5b33-a7b1-df6c7fb24f22",
+        "position": 4,
+        "label": "Could you send me informations?"
+       }
+      ],
+      "correct": [
+       "be6e34ba-0798-5cce-8666-8d8fd4f3d24f"
+      ],
+      "explanation": "« information » est indénombrable : pas de -s ni d'article « an ». On dit « some information » ou « a piece of information »."
+     },
+     {
+      "id": "e08e8818-7cd5-507c-9bff-417a870f4c24",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Dans un compte rendu, quelle phrase a le style impersonnel attendu ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f3c3a2df-86a4-55e6-8249-f6838863b770",
+        "position": 1,
+        "label": "We all said yes to the new rules, great!"
+       },
+       {
+        "id": "f4f5825d-5a55-55a1-a677-cc944a7990c9",
+        "position": 2,
+        "label": "It was agreed that the new rules would start in May."
+       },
+       {
+        "id": "c28b35e6-fea6-5bfe-893f-bec187eeb7fc",
+        "position": 3,
+        "label": "I think maybe the rules are OK."
+       },
+       {
+        "id": "efbc59f3-67bf-5097-99c9-2a1e1f56bb1e",
+        "position": 4,
+        "label": "Everybody was like, yes, fine."
+       }
+      ],
+      "correct": [
+       "f4f5825d-5a55-55a1-a677-cc944a7990c9"
+      ],
+      "explanation": "Le compte rendu privilégie un style neutre et impersonnel : passif et formule « It was agreed that… »."
+     },
+     {
+      "id": "b0775df3-341d-53bc-9b2c-a7fcd45dbc01",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Dans un essai argumenté, quel connecteur introduit la conclusion ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "625d50a0-7352-589b-ac0a-c503df78c6f2",
+        "position": 1,
+        "label": "Finally,"
+       },
+       {
+        "id": "c27ed6b7-f336-5ec1-a348-82062bf9cd83",
+        "position": 2,
+        "label": "Firstly,"
+       },
+       {
+        "id": "ec65f86a-5f87-5528-a839-ef0c9b385869",
+        "position": 3,
+        "label": "In conclusion,"
+       },
+       {
+        "id": "d6b6171b-f52c-5a3e-b44a-8760e4ced9fa",
+        "position": 4,
+        "label": "For example,"
+       }
+      ],
+      "correct": [
+       "ec65f86a-5f87-5528-a839-ef0c9b385869"
+      ],
+      "explanation": "« In conclusion » ou « To sum up » introduisent la conclusion. « Finally » introduit le dernier élément d'une liste."
+     },
+     {
+      "id": "4477cfa8-2591-5e8d-9c86-50a8e6b6a850",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Dans un essai B1, il vaut mieux expliquer un argument clairement que citer un chiffre dont on n'est pas sûr.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5aae180b-399c-5972-b33c-253d08e40741",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "183bf589-e064-57f1-9445-a5db94b2bbad",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "5aae180b-399c-5972-b33c-253d08e40741"
+      ],
+      "explanation": "Un argument expliqué et illustré convainc davantage qu'une statistique invérifiable, qui fragilise tout le texte si elle est fausse."
+     }
+    ]
+   }
+  }
+ ]
+}
