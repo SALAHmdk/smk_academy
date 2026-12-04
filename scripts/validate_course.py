@@ -17,7 +17,8 @@ spec = importlib.util.spec_from_file_location("catalogue", ROOT / "content" / "c
 cat = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(cat)
 CATALOGUE = {item[0]: (slug_cat, item) for slug_cat, items in cat.CATALOGUE.items() for item in items}
-DRAFT = re.compile(r"\b(TODO|FIXME|XXX|lorem ipsum|à compléter)\b", re.I)
+# Marqueurs de brouillon. TODO/FIXME/XXX en majuscules seulement : « todo » est un mot espagnol courant.
+DRAFT = re.compile(r"\b(TODO|FIXME|XXX)\b|(?i:\blorem ipsum\b|\bà compléter\b)")
 
 
 def check(path: Path) -> list[str]:

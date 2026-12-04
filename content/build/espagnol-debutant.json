@@ -1,0 +1,1902 @@
+{
+ "course": {
+  "slug": "espagnol-debutant",
+  "title": "Espagnol pour débutants",
+  "subtitle": "Les bases pour communiquer en espagnol.",
+  "description": "Commencez l'espagnol à partir de zéro : prononcer correctement, saluer, vous présenter, parler de votre famille et de votre quotidien, dire l'heure et la date, exprimer vos goûts, poser des questions, commander au restaurant, faire des achats, prendre les transports et demander votre chemin. Chaque leçon explique la grammaire en français, donne des exemples en espagnol d'Espagne traduits, des repères de prononciation, les différences avec l'Amérique latine et les faux amis à éviter. Des exercices corrigés, un quiz par module et un mini-projet final vous amènent à tenir un dialogue complet.",
+  "level": "debutant",
+  "duration_minutes": 900,
+  "objectives": [
+   "Se présenter",
+   "Comprendre des phrases courantes",
+   "Échanger dans des situations simples"
+  ],
+  "prerequisites": [
+   "Aucun prérequis"
+  ],
+  "is_premium": false,
+  "position": 61,
+  "status": "published",
+  "id": "788bd649-f64b-5e61-9415-63f5a866870e",
+  "category_slug": "langues",
+  "topic": "Espagnol",
+  "cover_label": "ES"
+ },
+ "modules": [
+  {
+   "id": "ba7a575d-5306-59d6-b441-1c98f4baa8f2",
+   "position": 1,
+   "title": "Premiers pas : prononcer, saluer, se présenter",
+   "description": "Les sons de l'espagnol, l'accent tonique, les salutations, « ser », « tener » et les nombres jusqu'à 100.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "404977cb-ab62-5d43-ac1c-cf4a9df33799",
+     "slug": "sons-et-prononciation",
+     "title": "Les sons de l'espagnol",
+     "summary": "Voyelles, jota, r et rr, ñ, ll, c et z, accent tonique, alphabet et différences Espagne / Amérique.",
+     "content_md": "## Bienvenue dans votre première leçon d'espagnol\n\nCette formation correspond au niveau **A1** du CECRL (Cadre européen commun de référence pour les langues), avec quelques ouvertures vers le niveau A2 : comprendre et utiliser des phrases simples de la vie quotidienne, vous présenter, poser des questions et vous débrouiller au restaurant, dans un magasin ou en voyage. Aucune connaissance préalable n'est nécessaire.\n\nQuelques repères valables pour toute la formation :\n\n- **Espagnol d'Espagne.** Les exemples suivent l'usage de l'Espagne (on parle aussi de « castillan », *castellano*). L'espagnol d'Amérique latine est tout aussi correct, et les hispanophones des deux côtés de l'Atlantique se comprennent sans difficulté. Les principales différences sont présentées ci-dessous, puis signalées au fil des leçons.\n- **Traductions.** Les exemples sont suivis de leur traduction en français.\n- **Prononciation.** Il n'y a pas d'audio : les sons sont décrits avec des repères français entre guillemets. La syllabe sur laquelle on appuie est écrite en MAJUSCULES : *hola* se dit « O-la ». Ce sont des **approximations** pour démarrer, pas une transcription exacte.\n- **Méthode.** Lisez chaque exemple **à voix haute**, plusieurs fois. C'est le moyen le plus rapide de progresser.\n\n## Espagne et Amérique latine : les différences à connaître\n\n| Point | Espagne | Amérique latine (la plupart des pays) |\n|---|---|---|\n| « vous » pluriel entre amis | *vosotros* : *¿Habláis español?* | *ustedes* : *¿Hablan español?* |\n| *c* devant e, i, et la lettre *z* | son du *th* anglais : *gracias* « GRA-thias » | son « s » : « GRA-ssias » (c'est le **seseo**) |\n| voiture | *el coche* | *el carro*, *el auto* |\n| téléphone portable | *el móvil* | *el celular* |\n| ordinateur | *el ordenador* | *la computadora* |\n| jus de fruits | *el zumo* | *el jugo* |\n| pomme de terre | *la patata* | *la papa* |\n| prendre (le bus) | *coger el autobús* | *tomar el autobús* |\n\n> Attention : le verbe *coger* (prendre, attraper) est tout à fait neutre en Espagne, mais il est grossier dans plusieurs pays d'Amérique latine. Là-bas, dites *tomar*.\n\nLe *seseo* existe aussi aux Canaries et dans une partie de l'Andalousie, et les Canariens emploient *ustedes* comme en Amérique. Dans certains pays (Argentine, Uruguay…), on utilise *vos* à la place de *tú* : vous le reconnaîtrez si vous l'entendez, mais nous ne l'utiliserons pas.\n\n## Une bonne nouvelle : l'espagnol se lit comme il s'écrit\n\nÀ de rares exceptions près, une lettre se prononce toujours de la même manière. Une fois les règles de cette leçon connues, vous pouvez lire à voix haute n'importe quel mot, même inconnu. Et toutes les lettres se prononcent, y compris en fin de mot (sauf le *h*).\n\n## Les cinq voyelles\n\n| Lettre | Son | Exemple | Repère |\n|---|---|---|---|\n| a | « a » | *casa* (maison) | « CA-ssa » |\n| e | « é », jamais muet | *leche* (lait) | « LÉ-tché » |\n| i | « i » | *sí* (oui) | « si » |\n| o | « o » | *foto* (photo) | « FO-to » |\n| u | « ou » | *luna* (lune) | « LOU-na » |\n\nTrois pièges pour les francophones :\n\n- Le **e final se prononce** : *noche* (nuit) « NO-tché », *grande* (grand) « GRAN-dé ».\n- Le **u se dit « ou »** : *mucho* (beaucoup) « MOU-tcho ».\n- Il n'y a **pas de voyelles nasales** : *un* se dit « oun », *pan* (pain) « pann », *bien* « biènn ». On entend bien le *n*.\n\nQuand deux voyelles se suivent, on prononce les deux : *auto* « AOU-to », *euro* « É-ou-ro », *bueno* (bon) « BOUÉ-no ».\n\n## Les consonnes qui diffèrent du français\n\n| Lettre | Son | Exemples |\n|---|---|---|\n| b et v | les deux se disent « b » | *vino* (vin) « BI-no », *bien* |\n| c + a, o, u | « k » | *café*, *cosa* (chose) |\n| c + e, i | *th* anglais (Espagne) ou « s » (Amérique) | *cena* (dîner), *cine* (cinéma) |\n| z | comme *c* + e, i | *zumo* (jus), *azul* (bleu) |\n| ch | « tch » | *chocolate*, *mucho* |\n| g + a, o, u | g dur, comme « gare » | *gato* (chat), *amigo* (ami) |\n| g + e, i | la *jota* (voir plus bas) | *gente* (les gens), *girar* (tourner) |\n| gu + e, i | g dur, le u ne se prononce pas | *guitarra*, *guerra* (guerre) |\n| gü + e, i | « gou » : le tréma fait prononcer le u | *pingüino* (pingouin) « pin-GOUI-no » |\n| h | toujours **muet** | *hola* « O-la », *hotel* « o-TÈL » |\n| j | la *jota* | *jamón* (jambon), *Juan* |\n| ll | « y » de « yeux » | *calle* (rue) « CA-yé », *llamar* (appeler) |\n| ñ | « gn » de « montagne » | *España* « es-PA-gna », *mañana* (demain) |\n| qu + e, i | « k », le u ne se prononce pas | *queso* (fromage) « KÉ-sso », *aquí* (ici) « a-KI » |\n| s | toujours « ss », jamais « z » | *casa* « CA-ssa », *mesa* (table) « MÉ-ssa » |\n| x | « ks » | *taxi*, *examen* |\n| y | comme *ll* ; seul, *y* (et) se dit « i » | *yo* (je) « yo » |\n\nLe *d* en fin de mot est très faible, presque muet : *Madrid*, *ciudad* (ville). Le nom *México* s'écrit avec un *x* mais se prononce avec la *jota* : « MÉ-ji-co ».\n\n> En Argentine et en Uruguay, *ll* et *y* se prononcent souvent comme le « ch » ou le « j » français : *calle* « CA-ché ». C'est normal, ce n'est pas une erreur.\n\n## La jota : un son nouveau\n\nLe son du *j* (et du *g* devant e, i) n'existe pas en français. Repère : c'est un souffle **rauque**, produit au fond de la gorge, proche du *ch* allemand de *Bach*, ou d'un « r » français très raclé et sans voix.\n\n```text\njamón       ja-MONN       jambon\ntrabajo     tra-BA-jo     travail\njoven       JO-bén        jeune\ngente       JÉN-té        les gens\nJorge       JOR-jé        (prénom)\n```\n\nEn Amérique latine et dans le sud de l'Espagne, la *jota* est souvent plus douce, proche d'un simple « h » expiré.\n\n## Le r simple et le r roulé\n\nL'espagnol a deux sons r, et ils distinguent des mots :\n\n- **r simple** (entre deux voyelles ou en fin de mot) : la pointe de la langue tape **une seule fois** derrière les dents du haut, très vite, un peu comme un « d » très bref. *pero* (mais), *caro* (cher), *hablar* (parler).\n- **r roulé** (écrit *rr*, ou *r* en début de mot, ou après *n*, *l*, *s*) : la pointe de la langue vibre plusieurs fois. *perro* (chien), *rojo* (rouge), *Roma*, *Enrique*.\n\n```text\npero  « PÉ-ro »   mais         perro  « PÉ-rro »  chien\ncaro  « CA-ro »   cher         carro  « CA-rro »  chariot (voiture en Amérique)\n```\n\n> Si vous n'arrivez pas encore à rouler le r, ce n'est pas grave : faites au moins un r court pour *pero* et un r plus long et plus appuyé pour *perro*. On vous comprendra.\n\n## L'accent tonique et les accents écrits\n\nDans chaque mot, une syllabe est prononcée **plus fort**. Trois règles permettent de la trouver :\n\n1. Le mot se termine par une **voyelle**, **n** ou **s** → on appuie sur l'**avant-dernière** syllabe : *CA-sa*, *HA-blan*, *LI-bros*.\n2. Le mot se termine par une **autre consonne** → on appuie sur la **dernière** syllabe : *ha-BLAR*, *ciu-DAD*, *es-pa-ÑOL*.\n3. Si le mot ne suit pas ces règles, un **accent écrit** (toujours aigu : á, é, í, ó, ú) indique la syllabe accentuée : *ca-FÉ*, *can-CIÓN*, *ÁR-bol*, *te-LÉ-fo-no*, *LÁ-piz* (crayon).\n\nL'accent écrit **ne change pas le son** de la voyelle : *é* se prononce comme *e*. Il indique seulement où appuyer. Il distingue aussi certains mots courts : *tú* (toi) / *tu* (ton), *él* (il) / *el* (le), *sí* (oui) / *si* (si), et les mots interrogatifs : *¿qué?* (quoi ?), *¿cómo?* (comment ?), *¿dónde?* (où ?).\n\n> L'accent écrit peut apparaître ou disparaître au pluriel pour respecter les règles : *canción* → *canciones*, *joven* → *jóvenes*. Il se garde sur les majuscules : *Álvaro*, *Ángela*.\n\n## Les signes ¿ et ¡\n\nL'espagnol ouvre les questions et les exclamations par un signe **à l'envers** :\n\n```text\n¿Cómo te llamas?          Comment t'appelles-tu ?\n¡Hola!                    Bonjour ! / Salut !\nY tú, ¿de dónde eres?     Et toi, d'où es-tu ?\n```\n\nLe signe d'ouverture se place là où commence réellement la question, parfois au milieu de la phrase.\n\n## L'alphabet : épeler son nom\n\nL'alphabet espagnol compte **27 lettres** : celles du français plus le *ñ*. Noms des lettres : a, be, ce, de, e, efe, ge, hache, i, jota, ka, ele, eme, ene, eñe, o, pe, cu, erre, ese, te, u, uve, uve doble (w), equis (x), ye (y), zeta. Attention : *e* se dit « é », *g* « jé » (avec la *jota*), *j* « JO-ta », *u* « ou ».\n\n```text\n— ¿Cómo se escribe tu apellido?     — Comment s'écrit ton nom de famille ?\n— Se escribe D-U-P-O-N-T.           — Ça s'écrit D-U-P-O-N-T.\n  « dé - ou - pé - o - éné - té »\n```\n\nEn Amérique latine, on entend souvent « be larga » pour *b*, « ve corta » pour *v* et « doble ve » ou « doble u » pour *w*.\n\n## À retenir\n\n- Exemples en espagnol d'Espagne ; en Amérique latine : *ustedes* au lieu de *vosotros*, *seseo*, et un vocabulaire parfois différent (*coche* / *carro*, *móvil* / *celular*).\n- Toutes les lettres se prononcent, sauf le *h* ; le *e* final se prononce ; le *u* se dit « ou » ; pas de voyelles nasales.\n- *j* et *g* + e, i = la *jota* ; *ll* = « y » ; *ñ* = « gn » ; *c* + e, i et *z* = *th* anglais en Espagne.\n- *r* simple (*pero*) et *r* roulé (*perro*, *rojo*) distinguent des mots.\n- Accent tonique : avant-dernière syllabe après voyelle, n, s ; dernière syllabe après une autre consonne ; sinon accent écrit.\n- Questions et exclamations s'ouvrent par ¿ et ¡.\n\n## Exercices\n\n### Exercice 1 — Où appuyer ?\n\nIndiquez la syllabe accentuée et la règle qui s'applique : (a) *hablar* (b) *mesa* (c) *ciudad* (d) *teléfono* (e) *examen* (f) *canción* (g) *lápiz* (h) *hablan*.\n\n```solution-text\n(a) ha-BLAR      → finit par r (consonne) : dernière syllabe\n(b) ME-sa        → finit par une voyelle : avant-dernière\n(c) ciu-DAD      → finit par d : dernière syllabe\n(d) te-LÉ-fo-no  → accent écrit\n(e) e-XA-men     → finit par n : avant-dernière (pas d'accent écrit)\n(f) can-CIÓN     → finit par n mais accentué à la fin : accent écrit obligatoire\n(g) LÁ-piz       → finit par z mais accentué avant : accent écrit obligatoire\n(h) HA-blan      → finit par n : avant-dernière\n```\n\n### Exercice 2 — Quel son ?\n\nClassez ces mots selon le son de leur *g* ou de leur *j* : g dur ou *jota* ? *gato*, *gente*, *jamón*, *guitarra*, *girar*, *amigo*, *joven*, *agua*.\n\n```solution-text\ng dur : gato, guitarra, amigo, agua   (g + a, o, u, ou gu + i)\njota  : gente, girar, jamón, joven    (g + e, i, ou j)\n```\n\n### Exercice 3 — Lisez à voix haute\n\nLisez ces mots en appliquant les règles, puis vérifiez avec les repères : *hola*, *España*, *calle*, *queso*, *perro*, *pero*, *zumo*, *noche*.\n\n```solution-text\nhola    « O-la »       (h muet)\nEspaña  « es-PA-gna »  (ñ = gn)\ncalle   « CA-yé »      (ll = y, e final prononcé)\nqueso   « KÉ-sso »     (qu = k, s = ss)\nperro   « PÉ-rro »     (r roulé)\npero    « PÉ-ro »      (r simple)\nzumo    « THOU-mo » en Espagne, « SOU-mo » en Amérique\nnoche   « NO-tché »    (ch = tch, e final prononcé)\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "3412fdd3-21e3-5224-913c-f7bf7dded840",
+     "slug": "saluer-se-presenter",
+     "title": "Saluer et se présenter",
+     "summary": "Bonjour et au revoir, tú et usted, dire son nom et sa nationalité, politesse.",
+     "content_md": "## Dire bonjour\n\n| Espagnol | Quand l'utiliser | Traduction |\n|---|---|---|\n| *¡Hola!* | à tout moment, très courant | Bonjour ! / Salut ! |\n| *Buenos días.* | le matin, jusqu'au déjeuner | Bonjour. |\n| *Buenas tardes.* | l'après-midi, jusqu'à la tombée du jour | Bonjour. |\n| *Buenas noches.* | le soir **et** la nuit | Bonsoir. / Bonne nuit. |\n\nRemarques utiles :\n\n- *¡Hola!* convient dans presque toutes les situations, même avec des inconnus. On le combine souvent : *¡Hola, buenos días!*\n- En Espagne, le déjeuner est tardif (souvent vers 14 h) : on dit donc *buenos días* plus longtemps qu'en France, et *buenas tardes* jusqu'au soir.\n- *Buenas noches* sert à la fois pour saluer en arrivant le soir et pour prendre congé avant d'aller dormir.\n- Remarquez l'accord : *buenos días* (masculin pluriel, car *día* est masculin) mais *buenas tardes*, *buenas noches* (féminin pluriel).\n\n## Dire au revoir\n\n```text\nAdiós.               Au revoir. / Adieu (sans valeur dramatique).\nHasta luego.         À plus tard. / Au revoir (très courant).\nHasta mañana.        À demain.\nHasta pronto.        À bientôt.\nNos vemos.           On se voit. / À plus.\n¡Que tengas un buen día!   Bonne journée ! (à quelqu'un que vous tutoyez)\n```\n\n> *Hasta luego* s'emploie même quand on ne compte pas revoir la personne le jour même : c'est la formule passe-partout pour quitter un commerçant ou un collègue.\n\n## Demander des nouvelles\n\n```text\n— ¡Hola, Lucía! ¿Qué tal?        — Salut, Lucía ! Ça va ?\n— Bien, gracias. ¿Y tú?          — Bien, merci. Et toi ?\n— Muy bien.                      — Très bien.\n```\n\n| Question | Registre |\n|---|---|\n| *¿Qué tal?* | courant, entre collègues ou amis |\n| *¿Cómo estás?* | « Comment vas-tu ? » (tutoiement) |\n| *¿Cómo está usted?* | « Comment allez-vous ? » (vouvoiement) |\n\n| Réponse | Traduction |\n|---|---|\n| *Muy bien, gracias.* | Très bien, merci. |\n| *Bien.* | Bien. |\n| *Regular.* / *Así así.* | Bof. / Comme ci comme ça. |\n| *Fatal.* | Très mal. (familier) |\n\nLe verbe utilisé ici est *estar* (être, pour un état) : *estoy bien*, je vais bien. Vous le verrez en détail au module 2.\n\n## Tú ou usted ? Vosotros ou ustedes ?\n\nL'espagnol distingue, comme le français, le tutoiement et le vouvoiement, mais avec **quatre** formes :\n\n| | Familier | Poli |\n|---|---|---|\n| une personne | *tú* | *usted* |\n| plusieurs personnes | *vosotros* / *vosotras* (Espagne) | *ustedes* |\n\nDeux points importants :\n\n- *Usted* et *ustedes* se conjuguent comme **il / elle** et **ils / elles** (3e personne) : *¿Cómo está usted?* (et non *estás*). À l'écrit, on les abrège souvent en *Ud.* et *Uds.*\n- En Espagne, on tutoie plus vite qu'en France : entre collègues, entre jeunes, souvent avec les commerçants. On garde *usted* avec les personnes âgées, dans un cadre officiel ou très formel. En Amérique latine, *ustedes* sert pour tous les pluriels, familiers ou polis, et *usted* est souvent plus fréquent qu'en Espagne.\n\n> Dans le doute, commencez par *usted* : personne ne vous le reprochera, et votre interlocuteur vous proposera vite de le tutoyer (*Puedes tutearme*, « Tu peux me tutoyer »).\n\n## Dire son nom\n\n```text\n— ¿Cómo te llamas?               — Comment t'appelles-tu ?\n— Me llamo Claire. ¿Y tú?        — Je m'appelle Claire. Et toi ?\n— Me llamo Javier. Encantado.    — Je m'appelle Javier. Enchanté.\n— Encantada.                     — Enchantée.\n```\n\n- *Me llamo…* : « je m'appelle… ». On peut aussi dire *Soy Claire* (« Je suis Claire »).\n- Version polie : *¿Cómo se llama usted?* — Comment vous appelez-vous ?\n- *Encantado* (si vous êtes un homme) / *Encantada* (si vous êtes une femme) : « enchanté(e) ». L'adjectif s'accorde avec **la personne qui parle**. *Mucho gusto* (« très heureux ») ne varie pas.\n- *el nombre* = le prénom ; *el apellido* = le nom de famille. En Espagne, chacun porte en général deux noms de famille : celui de son père et celui de sa mère (*Javier Ruiz Moreno*).\n\n> Faux ami : *el nombre* veut dire « le prénom » ou « le nom », pas « le nombre ». Le nombre se dit *el número*.\n\n## Dire d'où l'on vient\n\n```text\n— ¿De dónde eres?                — D'où es-tu ?\n— Soy de Francia, de Lyon.       — Je suis de France, de Lyon.\n— Entonces eres francesa.        — Alors tu es française.\n— Sí, soy francesa. ¿Y tú?       — Oui, je suis française. Et toi ?\n— Soy español, de Sevilla.       — Je suis espagnol, de Séville.\n```\n\n| Pays | Masculin | Féminin |\n|---|---|---|\n| Francia | francés | francesa |\n| España | español | española |\n| Bélgica | belga | belga |\n| Suiza | suizo | suiza |\n| Canadá | canadiense | canadiense |\n| Marruecos | marroquí | marroquí |\n| Argelia | argelino | argelina |\n| Alemania | alemán | alemana |\n| Inglaterra | inglés | inglesa |\n| Italia | italiano | italiana |\n| México | mexicano | mexicana |\n\nLes nationalités et les langues s'écrivent **sans majuscule**, comme en français : *soy francés*, *hablo español*. L'accent écrit disparaît au féminin, car le mot se termine alors par une voyelle : *francés* → *francesa*, *alemán* → *alemana*.\n\n## Les mots de politesse\n\n| Espagnol | Traduction | Usage |\n|---|---|---|\n| *por favor* | s'il vous plaît | pour demander |\n| *gracias* / *muchas gracias* | merci / merci beaucoup | |\n| *de nada* | de rien | réponse à *gracias* |\n| *perdón* / *perdone* | pardon / excusez-moi | pour s'excuser ou attirer l'attention (*perdone* : vouvoiement) |\n| *perdona* | excuse-moi | même chose en tutoyant |\n| *lo siento* | je suis désolé(e) | regret sincère |\n| *¿Cómo?* / *¿Perdón?* | Pardon ? Comment ? | pour faire répéter |\n\n```text\nPerdone, ¿dónde está la estación?   Excusez-moi, où est la gare ?\nLo siento, no hablo bien español.   Je suis désolé(e), je ne parle pas bien espagnol.\n¿Puede repetir, por favor?          Pouvez-vous répéter, s'il vous plaît ?\nMás despacio, por favor.            Plus lentement, s'il vous plaît.\n```\n\n## Un premier dialogue complet\n\n```text\nJavier: ¡Hola, buenas tardes!\nClaire: ¡Hola! ¿Qué tal?\nJavier: Muy bien. Me llamo Javier. ¿Y tú, cómo te llamas?\nClaire: Me llamo Claire. Encantada.\nJavier: Encantado. ¿De dónde eres, Claire?\nClaire: Soy francesa, de Lyon. ¿Y tú?\nJavier: Soy de Valencia. Bueno, hasta luego.\nClaire: ¡Hasta luego!\n```\n\nTraduction : « — Bonjour ! — Bonjour ! Ça va ? — Très bien. Je m'appelle Javier. Et toi, comment t'appelles-tu ? — Je m'appelle Claire. Enchantée. — Enchanté. D'où es-tu, Claire ? — Je suis française, de Lyon. Et toi ? — Je suis de Valence. Bon, à plus tard. — À plus tard ! »\n\n## À retenir\n\n- *¡Hola!* partout ; *buenos días*, *buenas tardes*, *buenas noches* (ce dernier sert aussi à dire bonsoir).\n- *Adiós*, *hasta luego* (le plus courant), *hasta mañana*, *hasta pronto*.\n- *¿Qué tal? / ¿Cómo estás?* — *Bien, gracias. ¿Y tú?*\n- *tú / usted* pour une personne ; *vosotros / ustedes* pour plusieurs ; *usted(es)* se conjugue à la 3e personne.\n- *Me llamo…*, *Soy de…*, *Encantado / Encantada*.\n- Nationalités et langues sans majuscule ; *francés* → *francesa*.\n\n## Exercices\n\n### Exercice 1 — Que dites-vous ?\n\nQue dites-vous dans chaque situation ? (a) Vous entrez dans une boulangerie à 10 h. (b) Vous quittez des amis à 23 h. (c) Vous rencontrez quelqu'un pour la première fois (vous êtes une femme). (d) Vous n'avez pas compris. (e) On vous dit *gracias*.\n\n```solution-text\n(a) ¡Hola, buenos días!\n(b) ¡Buenas noches! / ¡Hasta mañana!\n(c) Encantada. (ou Mucho gusto.)\n(d) ¿Cómo? / ¿Perdón? ¿Puede repetir, por favor?\n(e) De nada.\n```\n\n### Exercice 2 — Tutoiement ou vouvoiement\n\nTransformez ces questions au vouvoiement (*usted*) : (a) *¿Cómo te llamas?* (b) *¿De dónde eres?* (c) *¿Cómo estás?*\n\n```solution-text\n(a) ¿Cómo se llama usted?\n(b) ¿De dónde es usted?\n(c) ¿Cómo está usted?\nLe verbe passe à la 3e personne du singulier, comme avec « él » ou « ella ».\n```\n\n### Exercice 3 — Les nationalités\n\nComplétez : (a) Ana es de Madrid. Es ___. (b) Hans es de Berlín. Es ___. (c) Sophie es de Bruselas. Es ___. (d) Emma es de Londres. Es ___.\n\n```solution-text\n(a) española\n(b) alemán\n(c) belga (invariable)\n(d) inglesa (l'accent de « inglés » disparaît au féminin)\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "6a702401-ea77-5c91-872e-77ab7b0e1300",
+     "slug": "ser-tener-nombres",
+     "title": "Ser, tener et les nombres",
+     "summary": "Pronoms sujets, « ser » et « tener », profession, âge et nombres de 0 à 100.",
+     "content_md": "## Les pronoms sujets\n\n| Espagnol | Français |\n|---|---|\n| yo | je |\n| tú | tu |\n| él / ella / usted | il / elle / vous (poli, une personne) |\n| nosotros / nosotras | nous (masculin ou mixte / féminin) |\n| vosotros / vosotras | vous (familier, plusieurs personnes ; Espagne) |\n| ellos / ellas / ustedes | ils / elles / vous (poli, ou tout pluriel en Amérique) |\n\n**Le pronom sujet est le plus souvent omis.** La terminaison du verbe suffit à savoir qui parle : *soy francés* = « je suis français ». On ajoute le pronom seulement pour insister ou pour lever une ambiguïté : *Yo soy francés, y ella es belga* (« Moi, je suis français, et elle est belge »).\n\n> Un groupe mixte prend le masculin : *nosotros* pour un homme et une femme, *nosotras* seulement si le groupe est entièrement féminin.\n\n## Le verbe *ser* (être) au présent\n\n| Pronom | *ser* | Exemple |\n|---|---|---|\n| yo | soy | Soy Claire. — Je suis Claire. |\n| tú | eres | Eres muy simpático. — Tu es très sympathique. |\n| él / ella / usted | es | Es de Sevilla. — Il / Elle est de Séville. |\n| nosotros / nosotras | somos | Somos estudiantes. — Nous sommes étudiants. |\n| vosotros / vosotras | sois | ¿Sois franceses? — Vous êtes français ? |\n| ellos / ellas / ustedes | son | Son amigos. — Ce sont des amis. |\n\n*Ser* sert à dire **qui** l'on est : identité, nationalité, origine, profession, caractère. L'espagnol a un deuxième verbe « être », *estar*, pour les états et la localisation : la différence est expliquée au module 2.\n\n## Négation et question\n\nLa négation se forme avec **no** placé **devant le verbe** ; il n'y a pas de deuxième mot comme « pas ».\n\n```text\nNo soy español.            Je ne suis pas espagnol.\nNo es de Madrid.           Il n'est pas de Madrid.\n```\n\nPour poser une question fermée, on garde l'ordre des mots et on **monte l'intonation** en fin de phrase. À l'écrit, on encadre avec ¿ ?.\n\n```text\n¿Eres estudiante?          Tu es étudiant(e) ?\n— Sí, soy estudiante.      — Oui, je suis étudiant(e).\n— No, no soy estudiante.   — Non, je ne suis pas étudiant(e).\n```\n\nDans *No, no soy…*, le premier *no* répond « non », le second fait la négation du verbe.\n\n## Dire sa profession\n\nComme en français, on ne met **pas d'article** devant une profession après *ser* : *Soy profesora* (« Je suis professeure »).\n\n| Masculin | Féminin | Traduction |\n|---|---|---|\n| profesor | profesora | professeur |\n| médico | médica | médecin |\n| enfermero | enfermera | infirmier / infirmière |\n| ingeniero | ingeniera | ingénieur(e) |\n| camarero | camarera | serveur / serveuse |\n| abogado | abogada | avocat(e) |\n| estudiante | estudiante | étudiant(e) |\n| periodista | periodista | journaliste |\n\n```text\n— ¿A qué te dedicas?           — Qu'est-ce que tu fais dans la vie ?\n— Soy enfermera. ¿Y tú?        — Je suis infirmière. Et toi ?\n— Soy estudiante de Derecho.   — Je suis étudiant en droit.\n```\n\n*¿A qué te dedicas?* (littéralement « À quoi te consacres-tu ? ») est la manière la plus naturelle de demander le métier. Version polie : *¿A qué se dedica usted?*\n\n## Le verbe *tener* (avoir)\n\n| Pronom | *tener* |\n|---|---|\n| yo | tengo |\n| tú | tienes |\n| él / ella / usted | tiene |\n| nosotros / nosotras | tenemos |\n| vosotros / vosotras | tenéis |\n| ellos / ellas / ustedes | tienen |\n\n*Tener* est irrégulier : retenez *tengo* à la 1re personne, et le *ie* de *tienes, tiene, tienen*.\n\n```text\nTengo dos hermanos.            J'ai deux frères (ou frères et sœurs).\n¿Tienes coche?                 Tu as une voiture ?\nNo tenemos tiempo.             Nous n'avons pas le temps.\n```\n\n**L'âge se dit avec *tener*** : *Tengo treinta años* (« J'ai trente ans »). On ne peut pas omettre *años*.\n\n```text\n— ¿Cuántos años tienes?        — Quel âge as-tu ?\n— Tengo veinticinco años.      — J'ai vingt-cinq ans.\n```\n\n*Tener* sert aussi pour des sensations, comme en français : *tengo hambre* (j'ai faim), *tengo sed* (j'ai soif), *tengo frío* (j'ai froid), *tengo calor* (j'ai chaud), *tengo sueño* (j'ai sommeil). Pour insister, on ajoute *mucho / mucha* : *tengo mucha hambre*, *tengo mucho frío* (*hambre* est féminin, *frío* masculin).\n\n## Les nombres de 0 à 100\n\n| | | | |\n|---|---|---|---|\n| 0 cero | 6 seis | 12 doce | 18 dieciocho |\n| 1 uno | 7 siete | 13 trece | 19 diecinueve |\n| 2 dos | 8 ocho | 14 catorce | 20 veinte |\n| 3 tres | 9 nueve | 15 quince | 21 veintiuno |\n| 4 cuatro | 10 diez | 16 dieciséis | 22 veintidós |\n| 5 cinco | 11 once | 17 diecisiete | 23 veintitrés |\n\nDe 16 à 29, les nombres s'écrivent **en un seul mot** : *dieciséis*, *veinticuatro*, *veintiocho*. Attention aux accents écrits : *dieciséis*, *veintidós*, *veintitrés*, *veintiséis*.\n\n| Dizaines | |\n|---|---|\n| 30 treinta | 70 setenta |\n| 40 cuarenta | 80 ochenta |\n| 50 cincuenta | 90 noventa |\n| 60 sesenta | 100 cien |\n\nÀ partir de 31, on relie avec ***y*** (« et ») : *treinta y uno* (31), *cuarenta y cinco* (45), *noventa y nueve* (99). Contrairement au français, il n'y a pas de « soixante-dix » ni de « quatre-vingts » : *setenta* (70), *ochenta* (80), *noventa* (90) sont réguliers, comme le *septante* et le *nonante* de Belgique et de Suisse.\n\n> *Uno* devient *un* devant un nom masculin et *una* devant un nom féminin : *un hermano*, *una hermana*, *veintiún años* (avec accent écrit), *treinta y un años*, *veintiuna personas*.\n\n## Le numéro de téléphone\n\nEn Espagne, on dit souvent le numéro par **groupes** : chiffre par chiffre ou par paires.\n\n```text\n— ¿Cuál es tu número de teléfono?     — Quel est ton numéro de téléphone ?\n— Es el 612 48 30 75.                 — C'est le 612 48 30 75 (numéro fictif).\n  « seis, uno, dos – cuarenta y ocho – treinta – setenta y cinco »\n```\n\n## À retenir\n\n- Le pronom sujet est généralement omis : *soy*, *tengo*, *es*.\n- *ser* : soy, eres, es, somos, sois, son — identité, nationalité, profession.\n- Négation : *no* devant le verbe. Question fermée : même ordre, intonation montante.\n- Profession sans article : *Soy médico*.\n- *tener* : tengo, tienes, tiene, tenemos, tenéis, tienen — l'âge : *Tengo 30 años*.\n- 16 à 29 en un mot (*veintidós*) ; à partir de 31, *y* : *treinta y dos*. *Un* devant un nom masculin.\n\n## Exercices\n\n### Exercice 1 — *ser* ou *tener* ?\n\nComplétez avec la bonne forme : (a) Nosotros ___ franceses. (b) ¿Cuántos años ___ tú? (c) Ella ___ médica. (d) Yo ___ dos hijos. (e) ¿Vosotros ___ de Barcelona? (f) Mis amigos ___ mucha hambre.\n\n```solution-text\n(a) somos\n(b) tienes\n(c) es\n(d) tengo\n(e) sois\n(f) tienen\n```\n\n### Exercice 2 — Écrivez les nombres en lettres\n\n(a) 15 (b) 21 (c) 37 (d) 46 (e) 72 (f) 100 (g) 26\n\n```solution-text\n(a) quince\n(b) veintiuno\n(c) treinta y siete\n(d) cuarenta y seis\n(e) setenta y dos\n(f) cien\n(g) veintiséis\n```\n\n### Exercice 3 — Votre fiche\n\nRépondez par des phrases complètes : (a) ¿Cómo te llamas? (b) ¿De dónde eres? (c) ¿Cuántos años tienes? (d) ¿A qué te dedicas? (e) ¿Tienes hermanos?\n\n```solution-text\nExemple de réponse :\n(a) Me llamo Thomas.\n(b) Soy francés, de Nantes.\n(c) Tengo treinta y cuatro años.\n(d) Soy ingeniero.\n(e) Sí, tengo una hermana. / No, no tengo hermanos.\nVérifiez : pas de pronom « yo » obligatoire, « años » après l'âge, pas d'article devant le métier.\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "b9308b57-c7e3-59e5-b750-5a7221c6a94f",
+    "title": "Quiz — Premiers pas",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "cea5b57a-1959-52b2-8f95-6d5133c1f058",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Vous entrez dans un magasin en Espagne à 19 h. Quelle salutation convient le mieux ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8a0ad6da-438b-5819-b704-b3c2077da529",
+        "position": 1,
+        "label": "Buenos días."
+       },
+       {
+        "id": "b7761d4d-4d7e-5a7a-b0cb-5159dad140fd",
+        "position": 2,
+        "label": "Buenas tardes."
+       },
+       {
+        "id": "7b0c5741-43b3-5683-972d-bd80516d7f7e",
+        "position": 3,
+        "label": "Buenas noches, adiós."
+       },
+       {
+        "id": "82540294-dde5-5429-aa30-0f5fed7f0ec5",
+        "position": 4,
+        "label": "Hasta luego."
+       }
+      ],
+      "correct": [
+       "b7761d4d-4d7e-5a7a-b0cb-5159dad140fd"
+      ],
+      "explanation": "En Espagne, « buenas tardes » s'emploie l'après-midi et jusqu'au soir, car les horaires sont tardifs. « Hasta luego » sert à prendre congé, pas à saluer."
+     },
+     {
+      "id": "e57b6d51-2c88-5699-b51f-aff05d874d2a",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment se prononce le mot « hola » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e0fe8cfc-84b7-5250-bc69-f10b7a1d47f1",
+        "position": 1,
+        "label": "« HO-la », avec un h soufflé"
+       },
+       {
+        "id": "235730af-1e04-57bd-84de-83e2eecc6a62",
+        "position": 2,
+        "label": "« O-la », le h est muet"
+       },
+       {
+        "id": "00305061-ffd9-5cb6-bff4-7ba87daf1b9f",
+        "position": 3,
+        "label": "« JO-la », avec la jota"
+       },
+       {
+        "id": "8a0211db-68fe-5cfb-89ca-b372b7f31157",
+        "position": 4,
+        "label": "« ho-LA », accent sur la fin"
+       }
+      ],
+      "correct": [
+       "235730af-1e04-57bd-84de-83e2eecc6a62"
+      ],
+      "explanation": "En espagnol, le h est toujours muet. Le mot finit par une voyelle : on appuie sur l'avant-dernière syllabe, « O-la »."
+     },
+     {
+      "id": "a2569ddc-c548-5c99-85d2-9bfd6962f3b3",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Vous êtes une femme et vous rencontrez quelqu'un pour la première fois. Que dites-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "258f490e-cd98-5715-9c03-ae841c4c38a3",
+        "position": 1,
+        "label": "Encantado."
+       },
+       {
+        "id": "e789d1b4-523a-5c49-b21b-d6910a49cf16",
+        "position": 2,
+        "label": "De nada."
+       },
+       {
+        "id": "0eb6e205-2ecf-577d-8e33-166389b6edac",
+        "position": 3,
+        "label": "Encantada."
+       },
+       {
+        "id": "7ed8f08b-247c-54e8-ad9e-a64cd93d4b4e",
+        "position": 4,
+        "label": "Lo siento."
+       }
+      ],
+      "correct": [
+       "0eb6e205-2ecf-577d-8e33-166389b6edac"
+      ],
+      "explanation": "« Encantado / Encantada » s'accorde avec la personne qui parle : une femme dit « Encantada »."
+     },
+     {
+      "id": "9a341ff2-1958-5680-b9a1-6f58c4dab4c6",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Comment demander poliment son nom à une personne âgée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "602fc04b-3e27-5138-a693-6c7aa588ae6e",
+        "position": 1,
+        "label": "¿Cómo te llamas?"
+       },
+       {
+        "id": "81255066-e0c1-57b5-b905-ce03752842ef",
+        "position": 2,
+        "label": "¿Cómo se llama usted?"
+       },
+       {
+        "id": "f59bdcfc-340f-5a3a-bdaa-ace400de0dea",
+        "position": 3,
+        "label": "¿Cómo llamas tú?"
+       },
+       {
+        "id": "6f4b6659-2c3f-5166-91e8-dab779344f16",
+        "position": 4,
+        "label": "¿Cómo os llamáis?"
+       }
+      ],
+      "correct": [
+       "81255066-e0c1-57b5-b905-ce03752842ef"
+      ],
+      "explanation": "Au vouvoiement singulier, on emploie « usted », qui se conjugue à la 3e personne : « ¿Cómo se llama usted? »."
+     },
+     {
+      "id": "38081111-e14d-5957-8e53-bb55d6c612bf",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Complétez : « Mi hermana ___ veinte años. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3eb6e83d-342e-52b2-9ef8-af9d72fe3ebf",
+        "position": 1,
+        "label": "es"
+       },
+       {
+        "id": "4168d203-3a52-5701-9722-fafb34c2cbba",
+        "position": 2,
+        "label": "está"
+       },
+       {
+        "id": "e5c861f9-5044-579e-8024-2508253af53f",
+        "position": 3,
+        "label": "tiene"
+       },
+       {
+        "id": "d439051a-8531-5f92-b6db-3be4dc3e6995",
+        "position": 4,
+        "label": "hay"
+       }
+      ],
+      "correct": [
+       "e5c861f9-5044-579e-8024-2508253af53f"
+      ],
+      "explanation": "L'âge se dit avec « tener » : « Tiene veinte años » (elle a vingt ans)."
+     },
+     {
+      "id": "25ca5739-5077-55b6-82c6-cfa4c3979f03",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment écrit-on 22 en lettres ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "db0b2183-9dff-5c5f-977c-730d22e3f260",
+        "position": 1,
+        "label": "veinte y dos"
+       },
+       {
+        "id": "ac76e83d-12ec-5add-9d58-019344f2dc15",
+        "position": 2,
+        "label": "veintedós"
+       },
+       {
+        "id": "2f48ae3f-8a20-58b7-9bb9-8414b2e0d084",
+        "position": 3,
+        "label": "veintidos"
+       },
+       {
+        "id": "4b15cc2e-fe0a-52e0-a95b-e36c9ae7fac6",
+        "position": 4,
+        "label": "veintidós"
+       }
+      ],
+      "correct": [
+       "4b15cc2e-fe0a-52e0-a95b-e36c9ae7fac6"
+      ],
+      "explanation": "De 16 à 29, les nombres s'écrivent en un mot, et « veintidós » prend un accent écrit (il finit par s et est accentué sur la dernière syllabe)."
+     },
+     {
+      "id": "14066f1d-9853-53f1-973c-5c0d52bc98d1",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quelle phrase est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "14580ea7-44c1-5ea8-ad13-7617ea38dd97",
+        "position": 1,
+        "label": "Soy un profesor."
+       },
+       {
+        "id": "ec661ac4-25af-54d7-ad69-a9ae9e53bd71",
+        "position": 2,
+        "label": "Soy profesor."
+       },
+       {
+        "id": "2449d46b-1558-5560-a270-5a3f8bbd9235",
+        "position": 3,
+        "label": "Estoy profesor."
+       },
+       {
+        "id": "dd179152-94f3-531e-8e79-b08a56ec8431",
+        "position": 4,
+        "label": "Tengo profesor."
+       }
+      ],
+      "correct": [
+       "ec661ac4-25af-54d7-ad69-a9ae9e53bd71"
+      ],
+      "explanation": "La profession se dit avec « ser » et sans article : « Soy profesor »."
+     },
+     {
+      "id": "bae9505f-28bc-5775-87ec-72ebaa91da08",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quelles phrases sont correctes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9f5bbbe6-a5f1-5ca8-b098-175c4f5b161d",
+        "position": 1,
+        "label": "Soy francesa."
+       },
+       {
+        "id": "347aca3c-1f13-51de-869d-12e38dac581f",
+        "position": 2,
+        "label": "Soy Francesa."
+       },
+       {
+        "id": "47a3230e-7be9-568e-9da9-ede376de83e8",
+        "position": 3,
+        "label": "Ella es española."
+       },
+       {
+        "id": "58dd2886-6e97-53b6-8839-d9f07654fc91",
+        "position": 4,
+        "label": "Somos de Bélgica."
+       }
+      ],
+      "correct": [
+       "9f5bbbe6-a5f1-5ca8-b098-175c4f5b161d",
+       "47a3230e-7be9-568e-9da9-ede376de83e8",
+       "58dd2886-6e97-53b6-8839-d9f07654fc91"
+      ],
+      "explanation": "Les nationalités s'écrivent sans majuscule en espagnol. « De Bélgica » prend une majuscule car c'est le nom d'un pays."
+     },
+     {
+      "id": "ca3255ea-d4c6-5550-87ee-59fd32595efc",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Dans quel mot entend-on un r roulé ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "badf47c9-dbeb-5201-a733-d3d1d15e09f1",
+        "position": 1,
+        "label": "pero"
+       },
+       {
+        "id": "28ef3289-604e-5e29-bcd0-c73e8a25e64c",
+        "position": 2,
+        "label": "caro"
+       },
+       {
+        "id": "93ee42f6-ef0f-588b-a66b-2879efa087b2",
+        "position": 3,
+        "label": "perro"
+       },
+       {
+        "id": "c44af255-fb18-5342-aba9-7f374ef7eed3",
+        "position": 4,
+        "label": "hablar"
+       }
+      ],
+      "correct": [
+       "93ee42f6-ef0f-588b-a66b-2879efa087b2"
+      ],
+      "explanation": "Le double r (rr) est toujours roulé. Dans « pero », « caro » et « hablar », le r est simple : un seul battement de langue."
+     },
+     {
+      "id": "2ee94ef5-c942-5f4a-b056-67f749845d97",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "En Amérique latine, on utilise couramment « vosotros » pour s'adresser à un groupe d'amis.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "25559aad-56f2-5a33-9e04-c5e8772879f6",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "64007c73-c47a-58c9-9670-1f31d3733a19",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "64007c73-c47a-58c9-9670-1f31d3733a19"
+      ],
+      "explanation": "Faux : en Amérique latine, « ustedes » sert pour tous les pluriels, familiers ou polis. « Vosotros » est propre à l'Espagne (hors Canaries)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "5539d879-8d8c-56d6-82fa-f51f1d4ed141",
+   "position": 2,
+   "title": "Les mots et les descriptions",
+   "description": "Genre, articles, pluriels, adjectifs, « ser » et « estar », famille, possessifs et démonstratifs.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "06d583eb-cd5e-5d33-a901-91a2b8b21934",
+     "slug": "genre-articles-pluriels",
+     "title": "Genre, articles et pluriels",
+     "summary": "Masculin et féminin, articles, contractions al / del, pluriels et accord des adjectifs.",
+     "content_md": "## Masculin ou féminin ?\n\nComme en français, chaque nom espagnol a un genre : masculin ou féminin. Bonne nouvelle : la terminaison aide beaucoup.\n\n| Terminaison | Genre le plus fréquent | Exemples |\n|---|---|---|\n| -o | masculin | *el libro* (le livre), *el vaso* (le verre) |\n| -a | féminin | *la casa* (la maison), *la mesa* (la table) |\n| -ción, -sión | féminin | *la estación* (la gare), *la canción* (la chanson) |\n| -dad, -tad | féminin | *la ciudad* (la ville), *la amistad* (l'amitié) |\n| -or | masculin (souvent) | *el color* (la couleur), *el ordenador* (l'ordinateur) |\n| -e ou autre consonne | à apprendre avec le mot | *el coche* (la voiture), *la leche* (le lait), *el hotel* |\n\nQuelques exceptions très courantes à mémoriser :\n\n- masculins en -a : *el día* (le jour), *el mapa* (la carte), *el problema* (le problème), *el idioma* (la langue), *el sofá* ;\n- féminins en -o : *la mano* (la main), *la foto* (la photo), *la moto*, *la radio* ;\n- *la flor* (la fleur) est féminine malgré sa terminaison en -or.\n\n> Apprenez toujours un nom **avec son article** : *el coche*, *la leche*. C'est le meilleur moyen de retenir le genre.\n\n## Quand le genre diffère du français\n\nLe genre espagnol correspond souvent au français, mais pas toujours. Ces mots fréquents sont des pièges :\n\n| Espagnol | Français |\n|---|---|\n| *la leche* | le lait |\n| *la sal* | le sel |\n| *la miel* | le miel |\n| *la nariz* | le nez |\n| *la sangre* | le sang |\n| *el color* | la couleur |\n| *el coche* | la voiture |\n| *el equipo* | l'équipe |\n| *el dolor* | la douleur |\n| *el diente* | la dent |\n\n## Les articles\n\n| | Masculin | Féminin |\n|---|---|---|\n| défini singulier | *el* libro | *la* casa |\n| défini pluriel | *los* libros | *las* casas |\n| indéfini singulier | *un* libro | *una* casa |\n| indéfini pluriel | *unos* libros | *unas* casas |\n\nDeux contractions **obligatoires** : *a + el = al* et *de + el = del*. Il n'y en a pas avec *la*, *los*, *las*.\n\n```text\nVoy al mercado.            Je vais au marché.\nVengo del trabajo.         Je reviens du travail.\nVoy a la playa.            Je vais à la plage. (pas de contraction)\n```\n\nRemarque : *el* (article, sans accent) ne se confond pas avec *él* (pronom « il », avec accent).\n\n> Les noms féminins qui commencent par un *a* ou *ha* **accentués** prennent *el* au singulier, pour éviter deux « a » qui se suivent : *el agua* (l'eau), *el aula* (la salle de classe). Ils restent féminins : *el agua fría* (l'eau froide), *las aguas*.\n\nDifférences d'usage avec le français :\n\n- Avec *señor* / *señora*, on met l'article quand on parle **de** la personne, mais pas quand on s'adresse **à** elle : *El señor García es profesor* / *Buenos días, señor García*.\n- Pour les jours de la semaine : *el lunes* = « lundi » (ce lundi-là), *los lunes* = « le lundi » (tous les lundis).\n- Pour dire « je n'ai pas de… », on n'emploie pas d'article : *No tengo coche* (« Je n'ai pas de voiture »).\n\n## Former le pluriel\n\n| Règle | Singulier | Pluriel |\n|---|---|---|\n| voyelle → **+ s** | *la casa*, *el coche* | *las casas*, *los coches* |\n| consonne → **+ es** | *la ciudad*, *el hotel* | *las ciudades*, *los hoteles* |\n| **z → ces** | *el lápiz*, *la vez* | *los lápices*, *las veces* |\n| mot en -s non accentué à la fin → invariable | *el lunes*, *la crisis* | *los lunes*, *las crisis* |\n\nL'accent écrit peut changer au pluriel, car le mot gagne une syllabe : *la canción* → *las canciones*, *el inglés* → *los ingleses*, *el joven* → *los jóvenes*, *el examen* → *los exámenes*.\n\nLe masculin pluriel désigne aussi un groupe mixte : *los hermanos* = « les frères » ou « les frères et sœurs » ; *los padres* = « les pères » ou, le plus souvent, « les parents ».\n\n## Les adjectifs : accord et place\n\nL'adjectif s'accorde en genre et en nombre avec le nom.\n\n| Type | Masculin | Féminin | Pluriel |\n|---|---|---|---|\n| en -o | *alto* | *alta* | *altos*, *altas* |\n| en -e | *grande* | *grande* | *grandes* |\n| consonne | *azul*, *fácil* | *azul*, *fácil* | *azules*, *fáciles* |\n| nationalité en consonne | *español* | *española* | *españoles*, *españolas* |\n\nL'adjectif se place en général **après** le nom, comme souvent en français :\n\n```text\nun coche rojo              une voiture rouge\nuna casa grande            une grande maison\nunos libros interesantes   des livres intéressants\nlas ciudades españolas     les villes espagnoles\n```\n\nLes adjectifs *bueno* et *malo* peuvent se placer avant le nom et perdent alors leur *-o* au masculin singulier : *un buen día* (une bonne journée), *un mal momento* (un mauvais moment). *Grande* devient *gran* devant un nom singulier, avec le sens de « grand, important » : *una gran ciudad*.\n\n## Petit vocabulaire de la classe et de la maison\n\n| Espagnol | Français |\n|---|---|\n| *el libro* / *el cuaderno* | le livre / le cahier |\n| *el bolígrafo* (*el boli*) | le stylo |\n| *la mesa* / *la silla* | la table / la chaise |\n| *la puerta* / *la ventana* | la porte / la fenêtre |\n| *el móvil* | le téléphone portable (Amérique : *el celular*) |\n| *el ordenador* | l'ordinateur (Amérique : *la computadora*) |\n| *la llave* | la clé |\n| *el bolso* / *la mochila* | le sac à main / le sac à dos |\n\n```text\n¿Dónde están las llaves?        Où sont les clés ?\nTengo un ordenador nuevo.       J'ai un nouvel ordinateur.\nLa mochila es azul.             Le sac à dos est bleu.\n```\n\n## À retenir\n\n- -o masculin, -a féminin, -ción et -dad féminins ; exceptions : *el día*, *el problema*, *la mano*, *la foto*.\n- Articles : *el, la, los, las* ; *un, una, unos, unas*. Contractions : *al*, *del*.\n- *el agua* : article masculin mais nom féminin.\n- Pluriel : + s après voyelle, + es après consonne, z → ces ; attention aux accents (*canciones*, *jóvenes*).\n- L'adjectif s'accorde et se place généralement après le nom ; *buen*, *mal*, *gran* devant le nom.\n\n## Exercices\n\n### Exercice 1 — Le bon article\n\nAjoutez *el* ou *la* : (a) ___ problema (b) ___ ciudad (c) ___ leche (d) ___ mano (e) ___ coche (f) ___ canción (g) ___ día (h) ___ agua\n\n```solution-text\n(a) el problema   (b) la ciudad   (c) la leche   (d) la mano\n(e) el coche      (f) la canción  (g) el día     (h) el agua (nom féminin : el agua fría)\n```\n\n### Exercice 2 — Au pluriel\n\nMettez au pluriel : (a) el hotel (b) la vez (c) el lunes (d) la estación (e) un libro interesante (f) la mujer española\n\n```solution-text\n(a) los hoteles\n(b) las veces\n(c) los lunes (invariable)\n(d) las estaciones (l'accent écrit disparaît)\n(e) unos libros interesantes\n(f) las mujeres españolas\n```\n\n### Exercice 3 — Traduisez\n\n(a) Je vais au marché. (b) Je n'ai pas d'ordinateur. (c) Une grande ville. (d) Le lait est froid. (e) C'est un bon livre.\n\n```solution-text\n(a) Voy al mercado.\n(b) No tengo ordenador.   (pas d'article après la négation)\n(c) Una gran ciudad.      (ou : una ciudad grande, « une ville de grande taille »)\n(d) La leche está fría.   (« leche » est féminin ; « estar » pour un état, voir la leçon suivante)\n(e) Es un buen libro.\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "bf192f81-f296-5de6-b1cf-5e73e103d9ee",
+     "slug": "ser-et-estar",
+     "title": "Ser et estar : décrire",
+     "summary": "Les deux verbes « être », décrire une personne et premiers faux amis.",
+     "content_md": "## Deux verbes pour « être »\n\nL'espagnol utilise deux verbes là où le français n'en a qu'un : ***ser*** et ***estar***. C'est un point central de la langue. Au niveau débutant, une idée simple suffit pour la grande majorité des cas :\n\n- ***ser*** dit **ce qu'est** une personne ou une chose : son identité, sa nature, ses caractéristiques stables ;\n- ***estar*** dit **où** elle est et **comment** elle est en ce moment : localisation et état.\n\n## Rappel : *ser*, et la conjugaison d'*estar*\n\n| Pronom | *ser* | *estar* |\n|---|---|---|\n| yo | soy | estoy |\n| tú | eres | estás |\n| él / ella / usted | es | está |\n| nosotros / nosotras | somos | estamos |\n| vosotros / vosotras | sois | estáis |\n| ellos / ellas / ustedes | son | están |\n\nAttention aux accents écrits d'*estar* : *estás*, *está*, *estáis*, *están*. Sans accent, *esta* est un autre mot (« cette »).\n\n## Quand utiliser *ser*\n\n| Usage | Exemple | Traduction |\n|---|---|---|\n| identité | *Soy Marta.* | Je suis Marta. |\n| nationalité, origine | *Es italiano, es de Roma.* | Il est italien, il est de Rome. |\n| profession | *Somos profesores.* | Nous sommes professeurs. |\n| caractère, description stable | *Eres muy simpática.* | Tu es très sympathique. |\n| matière | *La mesa es de madera.* | La table est en bois. |\n| possession | *El libro es de Pablo.* | Le livre est à Pablo. |\n| heure, date | *Son las tres. Hoy es lunes.* | Il est trois heures. Aujourd'hui, c'est lundi. |\n\n## Quand utiliser *estar*\n\n| Usage | Exemple | Traduction |\n|---|---|---|\n| localisation | *Madrid está en el centro de España.* | Madrid est au centre de l'Espagne. |\n| état physique | *Estoy cansado.* | Je suis fatigué. |\n| humeur, émotion | *Ana está contenta.* | Ana est contente. |\n| santé | *¿Cómo estás? — Estoy bien.* | Comment vas-tu ? — Je vais bien. |\n| état d'une chose | *La puerta está abierta.* | La porte est ouverte. |\n| résultat temporaire | *El café está frío.* | Le café est froid. |\n\n```text\nPablo es alto y es muy simpático, pero hoy está cansado.\nPablo est grand et très sympathique, mais aujourd'hui il est fatigué.\n```\n\n> Astuce : si vous pouvez dire en français « il **se trouve** à… » ou « il est **en ce moment**… », pensez à *estar*. Si vous décrivez ce qu'est la personne, pensez à *ser*.\n\nUn cas particulier à retenir dès maintenant : un **événement** (fête, réunion, concert) se situe avec *ser* : *La fiesta es en mi casa* (« La fête a lieu chez moi »). En revanche, une personne ou un objet se situe avec *estar* : *Estoy en casa*.\n\n## Quand le sens change selon le verbe\n\nCertains adjectifs changent de sens selon le verbe :\n\n| Avec *ser* | Avec *estar* |\n|---|---|\n| *Es aburrido.* — Il est ennuyeux. | *Está aburrido.* — Il s'ennuie. |\n| *Es listo.* — Il est intelligent. | *Está listo.* — Il est prêt. |\n| *Es malo.* — Il est méchant / mauvais. | *Está malo.* — Il est malade (Espagne). / C'est mauvais (au goût). |\n| *Es rico.* — Il est riche. | *Está rico.* — C'est délicieux. |\n\n```text\nLa paella está muy rica.        La paella est délicieuse.\n¿Estás listo? Nos vamos.        Tu es prêt ? On y va.\n```\n\n## Décrire une personne\n\n**Le physique** (avec *ser*, ou *tener* pour les cheveux et les yeux) :\n\n| Espagnol | Français |\n|---|---|\n| *alto / alta* — *bajo / baja* | grand(e) — petit(e) |\n| *delgado / delgada* | mince |\n| *joven* — *mayor* | jeune — âgé(e) (plus poli que *viejo*) |\n| *guapo / guapa* | beau / belle |\n| *Tiene el pelo largo / corto / rizado.* | Il / Elle a les cheveux longs / courts / bouclés. |\n| *Tiene los ojos azules / verdes / marrones.* | Il / Elle a les yeux bleus / verts / marron. |\n| *Es moreno / rubio.* | Il est brun / blond. |\n\n**Le caractère** (avec *ser*) : *simpático / simpática* (sympathique), *amable* (aimable), *tímido / tímida* (timide), *trabajador / trabajadora* (travailleur, travailleuse), *divertido / divertida* (drôle, amusant), *serio / seria* (sérieux).\n\n**Les états** (avec *estar*) : *cansado* (fatigué), *contento* (content), *triste*, *nervioso* (nerveux), *enfermo* (malade), *ocupado* (occupé), *enfadado* (fâché ; en Amérique souvent *enojado*).\n\n```text\nMi amiga Laura es alta, morena y muy divertida. Tiene el pelo largo y los ojos verdes.\nHoy no está contenta: está enferma y tiene mucho trabajo.\nMon amie Laura est grande, brune et très drôle. Elle a les cheveux longs et les yeux verts.\nAujourd'hui, elle n'est pas contente : elle est malade et elle a beaucoup de travail.\n```\n\n## Les faux amis à connaître dès le début\n\nCertains mots espagnols ressemblent à des mots français mais n'ont **pas le même sens**. Voici les plus dangereux pour un débutant :\n\n| Espagnol | Signifie | Pour dire… | on dit |\n|---|---|---|---|\n| *embarazada* | enceinte | embarrassé(e), gêné(e) | *avergonzado / avergonzada* |\n| *constipado* | enrhumé | constipé | *estreñido* |\n| *largo* | long | large | *ancho* |\n| *el éxito* | le succès | la sortie | *la salida* |\n| *quitar* | enlever, retirer | quitter | *dejar*, *salir de* |\n| *contestar* | répondre | contester | *discutir*, *protestar* |\n| *la ropa* | les vêtements | la robe | *el vestido* |\n| *el vaso* | le verre (pour boire) | le vase | *el jarrón* |\n| *la firma* | la signature | la firme, l'entreprise | *la empresa* |\n| *subir* | monter | subir | *sufrir* |\n\n```text\nEstoy constipado.             Je suis enrhumé.\nLa película es muy larga.     Le film est très long.\nBusco la salida.              Je cherche la sortie.\n```\n\n> Le plus célèbre : *Estoy embarazada* signifie « je suis enceinte ». Pour dire que vous êtes gêné(e), dites *Me da vergüenza* ou *Estoy avergonzado / avergonzada*.\n\n## À retenir\n\n- *ser* (soy, eres, es, somos, sois, son) : identité, nationalité, profession, caractère, matière, heure.\n- *estar* (estoy, estás, está, estamos, estáis, están) : localisation et état du moment.\n- Un événement se situe avec *ser* : *La fiesta es en mi casa*.\n- Changements de sens : *ser / estar aburrido*, *listo*, *rico*, *malo*.\n- Faux amis : *embarazada*, *constipado*, *largo*, *éxito*, *quitar*, *contestar*, *ropa*.\n\n## Exercices\n\n### Exercice 1 — *ser* ou *estar* ?\n\nComplétez : (a) Yo ___ francés. (b) Barcelona ___ en Cataluña. (c) Hoy ___ muy cansada. (d) Mi hermano ___ médico. (e) La sopa ___ fría. (f) Vosotros ___ muy simpáticos. (g) ¿Dónde ___ los niños? (h) El concierto ___ en el teatro.\n\n```solution-text\n(a) soy       → nationalité\n(b) está      → localisation\n(c) estoy     → état du moment\n(d) es        → profession\n(e) está      → état temporaire\n(f) sois      → caractère\n(g) están     → localisation\n(h) es        → lieu d'un événement : « ser »\n```\n\n### Exercice 2 — Le bon sens\n\nTraduisez : (a) Le dîner est prêt. (b) Ce garçon est intelligent. (c) Les enfants s'ennuient. (d) Ce gâteau est délicieux.\n\n```solution-text\n(a) La cena está lista.\n(b) Este chico es listo.\n(c) Los niños están aburridos.\n(d) Este pastel está muy rico.\n```\n\n### Exercice 3 — Attention aux faux amis\n\nCorrigez le sens : un Français dit (a) *Estoy embarazado* pour dire qu'il est gêné ; (b) *Busco el éxito* pour chercher la sortie ; (c) *La calle es muy larga* pour dire que la rue est large.\n\n```solution-text\n(a) Me da vergüenza. / Estoy avergonzado.   (« embarazada » = enceinte)\n(b) Busco la salida.                          (« el éxito » = le succès)\n(c) La calle es muy ancha.                    (« larga » = longue)\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "88b28fe9-b335-57c1-a2c5-a75507b6e0e3",
+     "slug": "famille-possessifs-demonstratifs",
+     "title": "La famille, les possessifs et les démonstratifs",
+     "summary": "Membres de la famille, mi / tu / su, este / ese / aquel et présenter quelqu'un.",
+     "content_md": "## La famille\n\n| Masculin | Féminin | Traduction |\n|---|---|---|\n| *el padre* | *la madre* | le père / la mère |\n| *el hermano* | *la hermana* | le frère / la sœur |\n| *el hijo* | *la hija* | le fils / la fille |\n| *el abuelo* | *la abuela* | le grand-père / la grand-mère |\n| *el nieto* | *la nieta* | le petit-fils / la petite-fille |\n| *el tío* | *la tía* | l'oncle / la tante |\n| *el primo* | *la prima* | le cousin / la cousine |\n| *el sobrino* | *la sobrina* | le neveu / la nièce |\n| *el marido*, *el esposo* | *la mujer*, *la esposa* | le mari / la femme (épouse) |\n| *el novio* | *la novia* | le petit ami / la petite amie (ou le fiancé / la fiancée) |\n\nRappel : le masculin pluriel englobe les deux sexes.\n\n```text\nlos padres       les parents\nlos hermanos     les frères et sœurs\nlos hijos        les enfants (fils et filles)\nlos abuelos      les grands-parents\n```\n\n> Faux ami : *los parientes* signifie « les proches, la famille » au sens large, pas « les parents ». Les parents se disent *los padres*.\n\n*La pareja* désigne le ou la partenaire (de couple), quel que soit le genre. *Casado / casada* = marié(e), *soltero / soltera* = célibataire, *divorciado / divorciada* = divorcé(e) ; on les utilise avec *estar* (*estoy casado*) ou *ser* (*soy soltera*), les deux se rencontrent.\n\n## Les adjectifs possessifs\n\n| Possesseur | Un objet | Plusieurs objets |\n|---|---|---|\n| yo | *mi* hermano | *mis* hermanos |\n| tú | *tu* casa | *tus* casas |\n| él / ella / usted | *su* padre | *sus* padres |\n| nosotros / nosotras | *nuestro* tío / *nuestra* tía | *nuestros* tíos / *nuestras* tías |\n| vosotros / vosotras | *vuestro* coche / *vuestra* casa | *vuestros* coches / *vuestras* casas |\n| ellos / ellas / ustedes | *su* hijo | *sus* hijos |\n\nPoints clés :\n\n- *mi, tu, su* ne varient pas en genre : *mi padre*, *mi madre*. Ils prennent seulement un *-s* au pluriel : *mis padres*.\n- *nuestro* et *vuestro* s'accordent en genre **et** en nombre avec l'objet possédé : *nuestra madre*, *nuestros amigos*.\n- Le possessif *tu* (ton, ta) n'a **pas d'accent** ; le pronom *tú* (toi) en a un : *Tú y tu hermana*.\n\n> *su / sus* peut vouloir dire « son, sa, ses », « leur, leurs » ou « votre, vos » (pour *usted* et *ustedes*). Le contexte suffit en général. Pour préciser, on dit *el coche de él*, *el coche de ella*, *el coche de usted*.\n\nPour exprimer l'appartenance avec un nom, on utilise *de* : *el coche de Marta* (la voiture de Marta), *la casa de mis padres* (la maison de mes parents). L'espagnol n'a pas de forme comme le « 's » anglais.\n\n## Parler de sa famille\n\n```text\nMe llamo Marta. Tengo cuarenta y dos años y estoy casada. Mi marido se llama Andrés.\nTenemos dos hijos: nuestra hija Elena tiene doce años y nuestro hijo Diego tiene ocho.\nMis padres viven en Toledo. Mi hermano es profesor y su mujer es médica.\n\nJe m'appelle Marta. J'ai quarante-deux ans et je suis mariée. Mon mari s'appelle Andrés.\nNous avons deux enfants : notre fille Elena a douze ans et notre fils Diego en a huit.\nMes parents vivent à Tolède. Mon frère est professeur et sa femme est médecin.\n```\n\nQuestions utiles :\n\n```text\n¿Tienes hermanos?                   As-tu des frères et sœurs ?\n¿Cuántos hijos tiene usted?         Combien d'enfants avez-vous ?\n¿Cómo se llama tu madre?            Comment s'appelle ta mère ?\n¿Estás casado?                      Tu es marié ?\nSoy hijo único / hija única.        Je suis fils unique / fille unique.\n```\n\n## Les démonstratifs : *este*, *ese*, *aquel*\n\nLe français a « ce, cette, ces » (et parfois « -ci / -là »). L'espagnol distingue **trois distances** :\n\n| Distance | Masc. sing. | Fém. sing. | Masc. plur. | Fém. plur. |\n|---|---|---|---|---|\n| près de moi (ici) | *este* | *esta* | *estos* | *estas* |\n| près de vous (là) | *ese* | *esa* | *esos* | *esas* |\n| loin des deux (là-bas) | *aquel* | *aquella* | *aquellos* | *aquellas* |\n\nCes trois distances correspondent aux adverbes *aquí* (ici), *ahí* (là, près de vous) et *allí* (là-bas).\n\n```text\nEste libro es muy interesante.       Ce livre(-ci) est très intéressant.\n¿Esa chaqueta es nueva?              Cette veste(-là) est neuve ? (celle que vous portez)\nAquella casa es de mis abuelos.      Cette maison là-bas est à mes grands-parents.\nEstas manzanas son de Asturias.      Ces pommes viennent des Asturies.\n```\n\nLes mêmes formes servent de pronoms (« celui-ci, celle-là… ») : *Quiero este* (« Je veux celui-ci »). Depuis 2010, l'Académie royale espagnole (RAE) recommande de les écrire sans accent ; vous verrez encore parfois *éste* ou *ése* dans des textes plus anciens.\n\nPour désigner une chose sans la nommer, on utilise les formes **neutres** *esto*, *eso*, *aquello* (jamais devant un nom) :\n\n```text\n¿Qué es esto?        Qu'est-ce que c'est (ceci) ?\nEso es verdad.       C'est vrai. / Ça, c'est vrai.\n```\n\n> Piège : *esta* (cette) et *está* (il / elle est) ne se prononcent pas pareil. *ES-ta* appuie sur la première syllabe, *es-TÁ* sur la dernière.\n\n## Présenter quelqu'un\n\nPour présenter une personne, on utilise ***este es*** / ***esta es*** (« voici ») :\n\n```text\nMira, esta es mi hermana Carmen, y este es su novio, Luis.\nRegarde, voici ma sœur Carmen, et voici son petit ami, Luis.\n\n— Encantado, Carmen.\n— Igualmente.          — De même. / Moi aussi.\n```\n\nÀ l'oral et au vouvoiement, on dit aussi *Le presento a mi marido* (« Je vous présente mon mari ») : remarquez le *a* devant une personne complément d'objet, typique de l'espagnol.\n\n## À retenir\n\n- Famille : *padre, madre, hermano, hijo, abuelo, tío, primo* ; *los padres* = les parents ; *los parientes* = la famille élargie.\n- Possessifs : *mi(s), tu(s), su(s)* ; *nuestro/a/os/as*, *vuestro/a/os/as* s'accordent en genre.\n- *tu* (ton) sans accent, *tú* (toi) avec accent.\n- Démonstratifs selon la distance : *este* (ici), *ese* (là), *aquel* (là-bas) ; neutres *esto, eso, aquello*.\n- *Este es… / Esta es…* pour présenter quelqu'un ; réponse : *Encantado/a* — *Igualmente*.\n\n## Exercices\n\n### Exercice 1 — Les possessifs\n\nComplétez : (a) (yo) ___ padres viven en Lyon. (b) (nosotros) ___ casa es pequeña. (c) (tú) ¿Cómo se llama ___ hermana? (d) (vosotros) ___ hijos son muy simpáticos. (e) (ellos) ___ abuela tiene noventa años.\n\n```solution-text\n(a) Mis padres\n(b) Nuestra casa\n(c) tu hermana   (sans accent)\n(d) Vuestros hijos\n(e) Su abuela\n```\n\n### Exercice 2 — Les démonstratifs\n\nChoisissez la forme qui convient : (a) ___ (près de moi) zapatos son cómodos. (b) ¿Cuánto cuesta ___ (près de vous) bolso? (c) ___ (là-bas) montañas son muy altas. (d) ¿Qué es ___ ? (une chose inconnue que je tiens)\n\n```solution-text\n(a) Estos zapatos\n(b) ese bolso\n(c) Aquellas montañas\n(d) ¿Qué es esto?\n```\n\n### Exercice 3 — Votre famille\n\nÉcrivez quatre à cinq phrases pour présenter votre famille : nombre de frères et sœurs, prénoms, âges, professions.\n\n```solution-text\nExemple de réponse :\nTengo un hermano y una hermana. Mi hermano se llama Hugo y tiene veintiocho años: es informático.\nMi hermana se llama Inès; es estudiante. Mis padres viven en Burdeos. Nuestra abuela vive con ellos.\nVérifiez : « tener » pour l'âge, pas d'article devant la profession, « mis » au pluriel, « nuestra » accordé au féminin.\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "d148f151-62b8-572e-bb15-02d643825f29",
+    "title": "Quiz — Les mots et les descriptions",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "b2778c75-63bb-5ccd-990c-db45ce9a2702",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel article convient ? « ___ problema es difícil. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1d187dd6-2b22-58e4-89dd-493f8a8c0618",
+        "position": 1,
+        "label": "La"
+       },
+       {
+        "id": "58076ef0-a504-52a1-b476-ebe94536b22d",
+        "position": 2,
+        "label": "El"
+       },
+       {
+        "id": "e2ca7580-2e69-550a-bfe0-a7d6968f3136",
+        "position": 3,
+        "label": "Los"
+       },
+       {
+        "id": "3ebdf0ae-f768-53bd-80bb-df32d13504a5",
+        "position": 4,
+        "label": "Una"
+       }
+      ],
+      "correct": [
+       "58076ef0-a504-52a1-b476-ebe94536b22d"
+      ],
+      "explanation": "« problema » se termine par -a mais il est masculin : « el problema ». Comme « el día » ou « el mapa »."
+     },
+     {
+      "id": "d5347128-103e-521e-ab47-1979c1535221",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel est le pluriel de « la ciudad » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "36995a53-2e79-582f-8312-2de48aa53325",
+        "position": 1,
+        "label": "las ciudads"
+       },
+       {
+        "id": "fb6f693a-723b-5004-9e27-73e9bf1c39ba",
+        "position": 2,
+        "label": "las ciudades"
+       },
+       {
+        "id": "d0a1e109-a0e3-58d4-8c91-86362bb79b30",
+        "position": 3,
+        "label": "los ciudades"
+       },
+       {
+        "id": "41c26b1b-dab6-56be-a581-515cfbb29ff8",
+        "position": 4,
+        "label": "las ciudadez"
+       }
+      ],
+      "correct": [
+       "fb6f693a-723b-5004-9e27-73e9bf1c39ba"
+      ],
+      "explanation": "Un nom terminé par une consonne prend -es au pluriel, et « ciudad » est féminin : « las ciudades »."
+     },
+     {
+      "id": "2fcadeb9-30a9-5a70-8131-d8cd5c6dfe73",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Complétez : « Voy ___ mercado. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "87a0d68a-76d0-5000-9ca4-02d363c0a2c1",
+        "position": 1,
+        "label": "a el"
+       },
+       {
+        "id": "712e5547-8680-524e-b32a-2fa5c0b761c7",
+        "position": 2,
+        "label": "al"
+       },
+       {
+        "id": "d290a7c7-03e5-55ae-a1ec-24c5f0855039",
+        "position": 3,
+        "label": "en el"
+       },
+       {
+        "id": "b7312211-6f76-5421-a777-1a80c345131e",
+        "position": 4,
+        "label": "del"
+       }
+      ],
+      "correct": [
+       "712e5547-8680-524e-b32a-2fa5c0b761c7"
+      ],
+      "explanation": "La contraction « a + el = al » est obligatoire : « Voy al mercado »."
+     },
+     {
+      "id": "d12c4dbc-3232-5961-91ba-1c63fbbf44c4",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Complétez : « Hoy Pablo ___ muy cansado. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "88a6ed82-517c-5776-838e-16497ff82b4b",
+        "position": 1,
+        "label": "es"
+       },
+       {
+        "id": "0b7bde1c-7f13-50d7-9854-c752bea7cb61",
+        "position": 2,
+        "label": "está"
+       },
+       {
+        "id": "2380eb2b-a8f1-5374-a807-5be7da833eac",
+        "position": 3,
+        "label": "tiene"
+       },
+       {
+        "id": "51353d67-1b0e-5544-95c7-6e3e700f3834",
+        "position": 4,
+        "label": "son"
+       }
+      ],
+      "correct": [
+       "0b7bde1c-7f13-50d7-9854-c752bea7cb61"
+      ],
+      "explanation": "Un état passager (la fatigue d'aujourd'hui) se dit avec « estar » : « está cansado »."
+     },
+     {
+      "id": "d5bfb45a-7b30-50ca-b99b-239f74533023",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Complétez : « Madrid ___ en el centro de España. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1a0b43cc-2c88-57fb-a835-8ad9ca19aa8e",
+        "position": 1,
+        "label": "es"
+       },
+       {
+        "id": "397a73a9-0efa-504f-8aa7-feb999654645",
+        "position": 2,
+        "label": "son"
+       },
+       {
+        "id": "73c14255-da78-5863-b02b-b0d51c86c40d",
+        "position": 3,
+        "label": "está"
+       },
+       {
+        "id": "0a3f3788-a45d-54bb-8a15-a429f2e9583a",
+        "position": 4,
+        "label": "hay"
+       }
+      ],
+      "correct": [
+       "73c14255-da78-5863-b02b-b0d51c86c40d"
+      ],
+      "explanation": "La localisation d'un lieu, d'une personne ou d'un objet se dit avec « estar »."
+     },
+     {
+      "id": "e8364530-4370-5ba4-98cc-f61ef0faedc5",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que signifie « La paella está muy rica » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1608cbac-f919-5ade-b4fd-1339eec31cec",
+        "position": 1,
+        "label": "La paella est très chère."
+       },
+       {
+        "id": "b0a8e91d-ed74-54e2-a285-b7fef4c16f12",
+        "position": 2,
+        "label": "La paella est très riche en calories."
+       },
+       {
+        "id": "10ccaac2-f3f2-5e18-8b7c-1e3b1918a4f0",
+        "position": 3,
+        "label": "La paella est délicieuse."
+       },
+       {
+        "id": "321f6848-51c8-59ff-a726-19efae148943",
+        "position": 4,
+        "label": "La paella est prête."
+       }
+      ],
+      "correct": [
+       "10ccaac2-f3f2-5e18-8b7c-1e3b1918a4f0"
+      ],
+      "explanation": "« estar rico » se dit d'un plat délicieux. « ser rico » signifierait « être riche » pour une personne."
+     },
+     {
+      "id": "d079a0fb-255f-5b9b-ac67-de067aa3c803",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Une amie vous dit « Estoy constipada ». Que lui arrive-t-il ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4e60087c-f9ed-57f6-800c-96278c4d320b",
+        "position": 1,
+        "label": "Elle est enrhumée."
+       },
+       {
+        "id": "1a771db1-5a0b-5c1d-86af-f79dad147f62",
+        "position": 2,
+        "label": "Elle est constipée."
+       },
+       {
+        "id": "4fc54fc5-face-576f-88b2-6ec0cde055a1",
+        "position": 3,
+        "label": "Elle est enceinte."
+       },
+       {
+        "id": "ace238b6-9bb5-5f5d-8100-28273780787e",
+        "position": 4,
+        "label": "Elle est gênée."
+       }
+      ],
+      "correct": [
+       "4e60087c-f9ed-57f6-800c-96278c4d320b"
+      ],
+      "explanation": "Faux ami : « constipado/a » signifie « enrhumé(e) ». « Constipé » se dit « estreñido »."
+     },
+     {
+      "id": "64535252-eff1-50cd-ac96-caf1111a176a",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quelles formes sont correctes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f2962d1f-8f42-57b9-9584-5756fc84493b",
+        "position": 1,
+        "label": "nuestra madre"
+       },
+       {
+        "id": "1c572dce-8129-50ad-b555-30f0321d9a1c",
+        "position": 2,
+        "label": "nuestro casa"
+       },
+       {
+        "id": "36878b4c-00fe-5ca3-a371-3a5b6211b9ac",
+        "position": 3,
+        "label": "mis padres"
+       },
+       {
+        "id": "38bf6097-f590-5569-841a-04bf174709e3",
+        "position": 4,
+        "label": "vuestros amigos"
+       }
+      ],
+      "correct": [
+       "f2962d1f-8f42-57b9-9584-5756fc84493b",
+       "36878b4c-00fe-5ca3-a371-3a5b6211b9ac",
+       "38bf6097-f590-5569-841a-04bf174709e3"
+      ],
+      "explanation": "« nuestro » et « vuestro » s'accordent avec l'objet possédé : « casa » étant féminin, il faut « nuestra casa »."
+     },
+     {
+      "id": "0503599f-d51a-50b5-b893-ceb722248574",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Vous montrez une maison au loin, sur la colline. Que dites-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1d9cc14e-25e8-5774-888a-bfbb5b5e79fd",
+        "position": 1,
+        "label": "Esta casa es bonita."
+       },
+       {
+        "id": "20934628-9b28-5ca0-bc12-6255227b9163",
+        "position": 2,
+        "label": "Esa casa es bonita."
+       },
+       {
+        "id": "765dbd90-22a4-550d-b9cc-2b27740df32e",
+        "position": 3,
+        "label": "Esto casa es bonita."
+       },
+       {
+        "id": "c8d97624-3121-51bd-aab0-8102cf5ad507",
+        "position": 4,
+        "label": "Aquella casa es bonita."
+       }
+      ],
+      "correct": [
+       "c8d97624-3121-51bd-aab0-8102cf5ad507"
+      ],
+      "explanation": "« aquel / aquella » désigne ce qui est loin de celui qui parle et de celui qui écoute. « esto » ne s'emploie jamais devant un nom."
+     },
+     {
+      "id": "88ef3390-0dca-5f3d-8be7-a18aef1d758a",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "« Los padres » peut signifier « les parents » (le père et la mère).",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6928c8cd-6c7c-5205-bb67-c6cc3bb9272f",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "85a623a6-f69c-518a-868d-45e323d3e184",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "6928c8cd-6c7c-5205-bb67-c6cc3bb9272f"
+      ],
+      "explanation": "Vrai : le masculin pluriel englobe un groupe mixte. « Los padres » = les parents ; « los hermanos » = les frères et sœurs."
+     }
+    ]
+   }
+  },
+  {
+   "id": "3a6be9e0-a121-544d-850c-7649075669a6",
+   "position": 3,
+   "title": "Le présent et la vie quotidienne",
+   "description": "Verbes réguliers et irréguliers, futur proche, verbes à diphtongue et routine.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "b4bae243-9f44-5ceb-baf5-a26c303c54da",
+     "slug": "present-verbes-reguliers",
+     "title": "Le présent des verbes réguliers",
+     "summary": "Verbes en -ar, -er, -ir, négation, questions et verbes du quotidien.",
+     "content_md": "## Trois groupes de verbes\n\nÀ l'infinitif, tous les verbes espagnols se terminent par **-ar**, **-er** ou **-ir** : *hablar* (parler), *comer* (manger), *vivir* (vivre, habiter). Pour conjuguer un verbe régulier au présent, on enlève cette terminaison et on ajoute celle de la personne.\n\n| Pronom | *hablar* | *comer* | *vivir* |\n|---|---|---|---|\n| yo | habl**o** | com**o** | viv**o** |\n| tú | habl**as** | com**es** | viv**es** |\n| él / ella / usted | habl**a** | com**e** | viv**e** |\n| nosotros / nosotras | habl**amos** | com**emos** | viv**imos** |\n| vosotros / vosotras | habl**áis** | com**éis** | viv**ís** |\n| ellos / ellas / ustedes | habl**an** | com**en** | viv**en** |\n\nTrois observations pour mémoriser vite :\n\n- la 1re personne (*yo*) se termine toujours par **-o** ;\n- les verbes en **-er** et en **-ir** ne diffèrent qu'aux formes *nosotros* et *vosotros* : *comemos / vivimos*, *coméis / vivís* ;\n- toutes les terminaisons se prononcent : *hablan* « HA-blann », jamais « hable » muet comme en français.\n\n> Rappel de prononciation : on appuie sur l'avant-dernière syllabe (*HA-blo*, *ha-BLA-mos*), sauf à la forme *vosotros*, qui porte un accent écrit : *ha-BLÁIS*, *co-MÉIS*, *vi-VÍS*.\n\n## Des verbes réguliers pour le quotidien\n\n| En -ar | En -er | En -ir |\n|---|---|---|\n| *trabajar* (travailler) | *beber* (boire) | *escribir* (écrire) |\n| *estudiar* (étudier) | *leer* (lire) | *abrir* (ouvrir) |\n| *escuchar* (écouter) | *aprender* (apprendre) | *recibir* (recevoir) |\n| *mirar* (regarder) | *comprender* (comprendre) | *compartir* (partager) |\n| *comprar* (acheter) | *vender* (vendre) | *subir* (monter) |\n| *tomar* (prendre, boire) | *correr* (courir) | *decidir* (décider) |\n| *llegar* (arriver) | *deber* (devoir) | *vivir* (vivre, habiter) |\n| *necesitar* (avoir besoin de) | *creer* (croire) | *asistir a* (assister à) |\n| *cenar* (dîner) | *romper* (casser) | *permitir* (permettre) |\n\n```text\nTrabajo en un hospital.             Je travaille dans un hôpital.\n¿Dónde vives?                       Où habites-tu ?\nVivimos en Málaga.                  Nous habitons à Malaga.\nMis hijos estudian inglés.          Mes enfants étudient l'anglais.\n¿Bebéis café?                       Vous buvez du café ?\nLeo el periódico todos los días.    Je lis le journal tous les jours.\nNecesito ayuda.                     J'ai besoin d'aide.\n```\n\nRemarquez : *Vivo en Málaga* (« J'habite **à** Malaga ») — en espagnol, on est **en** une ville. *Tomar* sert aussi pour les boissons et la nourriture : *tomar un café* (prendre un café).\n\n## Les usages du présent\n\nComme en français, le présent espagnol sert :\n\n- pour les **habitudes** : *Ceno a las nueve* (« Je dîne à neuf heures ») ;\n- pour les **vérités générales** : *En España se cena tarde* (« En Espagne, on dîne tard ») ;\n- pour un **futur proche et programmé** : *Mañana trabajo* (« Demain, je travaille »).\n\nPour une action en train de se dérouler, le présent simple suffit souvent : *¿Qué haces? — Escucho música.* L'espagnol a aussi une forme proche de « être en train de » (*estoy escuchando*), que vous étudierez au niveau suivant.\n\n## Négation et questions\n\n**Négation** : *no* devant le verbe.\n\n```text\nNo hablo alemán.                Je ne parle pas allemand.\nAna no come carne.              Ana ne mange pas de viande.\n```\n\n**Question fermée** : on garde l'ordre des mots et on monte la voix, ou l'on place le sujet après le verbe.\n\n```text\n¿Hablas francés?                Tu parles français ?\n¿Trabaja usted aquí?            Vous travaillez ici ?\n¿Tu hermano vive en Madrid?     Ton frère habite à Madrid ?\n¿Vive tu hermano en Madrid?     (même sens)\n```\n\n## Les mots de fréquence\n\n| Espagnol | Français |\n|---|---|\n| *siempre* | toujours |\n| *normalmente*, *generalmente* | d'habitude |\n| *a menudo*, *muchas veces* | souvent |\n| *a veces* | parfois |\n| *casi nunca* | presque jamais |\n| *nunca* | jamais |\n| *todos los días* | tous les jours |\n| *una vez a la semana* | une fois par semaine |\n\n*Nunca* peut se placer avant le verbe, **sans** *no* : *Nunca bebo café*. S'il est placé après, il faut *no* devant le verbe : *No bebo nunca café*. Les deux phrases signifient « Je ne bois jamais de café ».\n\n## Le « a » devant une personne\n\nQuand le complément d'objet direct est une **personne** précise, l'espagnol ajoute *a* devant. C'est une particularité très fréquente :\n\n```text\nEscucho a la profesora.         J'écoute la professeure.\nLlamo a mi madre.               J'appelle ma mère.\nVisito a mis abuelos.           Je rends visite à mes grands-parents.\n```\n\nMais pas devant une chose : *Escucho la radio*, *Visito el museo*.\n\n> Attention aussi aux verbes qui se construisent sans préposition en espagnol : *buscar trabajo* (chercher du travail), *esperar el autobús* (attendre le bus), *mirar la tele* (regarder la télé). *Esperar* signifie à la fois « attendre » et « espérer ».\n\n## Une journée de Pablo\n\n```text\nPablo vive en Valencia y trabaja en una agencia de viajes. Normalmente llega a la oficina\na las nueve. Habla mucho por teléfono y contesta correos electrónicos. A las dos come con\nsus compañeros. Por la tarde estudia inglés y a veces corre por la playa. Nunca cena antes\nde las nueve.\n\nPablo habite à Valence et travaille dans une agence de voyages. D'habitude, il arrive au bureau\nà neuf heures. Il parle beaucoup au téléphone et répond à des e-mails. À deux heures, il déjeune\navec ses collègues. L'après-midi, il étudie l'anglais et il court parfois sur la plage. Il ne dîne\njamais avant neuf heures.\n```\n\nRemarquez *contesta* (de *contestar*, « répondre » — un faux ami vu au module 2) et *come* : en Espagne, *comer* veut dire « manger » mais aussi « déjeuner » (*la comida* = le repas de midi).\n\n## À retenir\n\n- Terminaisons -ar : o, as, a, amos, áis, an ; -er : o, es, e, emos, éis, en ; -ir : o, es, e, imos, ís, en.\n- Le présent exprime l'habitude, les vérités générales et un futur proche programmé.\n- Négation : *no* + verbe ; *Nunca bebo café* = *No bebo nunca café*.\n- Question : intonation montante, sujet avant ou après le verbe.\n- *a* devant une personne complément : *Llamo a Pablo* ; mais *Escucho la radio*.\n- *buscar*, *esperar*, *mirar* : sans préposition.\n\n## Exercices\n\n### Exercice 1 — Conjuguez\n\nMettez le verbe au présent : (a) Nosotros (vivir) ___ en Lille. (b) ¿Tú (trabajar) ___ los sábados? (c) Mis padres no (comer) ___ carne. (d) Vosotros (hablar) ___ muy bien español. (e) Yo (escribir) ___ un correo a mi jefe. (f) Usted (aprender) ___ rápido.\n\n```solution-text\n(a) vivimos\n(b) trabajas\n(c) comen\n(d) habláis\n(e) escribo\n(f) aprende\n```\n\n### Exercice 2 — Avec ou sans *a* ?\n\nComplétez avec *a* si nécessaire : (a) Visito ___ mi hermana los domingos. (b) Escucho ___ música por la noche. (c) Espero ___ autobús. (d) Llamo ___ mis padres todas las semanas.\n\n```solution-text\n(a) Visito a mi hermana       → une personne\n(b) Escucho música            → une chose : pas de « a »\n(c) Espero el autobús         → une chose : pas de « a »\n(d) Llamo a mis padres        → des personnes\n```\n\n### Exercice 3 — Votre semaine\n\nÉcrivez cinq phrases sur vos habitudes avec *siempre*, *a menudo*, *a veces* et *nunca*.\n\n```solution-text\nExemple de réponse :\nSiempre desayuno a las siete. A menudo trabajo desde casa. A veces ceno con mis amigos.\nLos sábados compro fruta en el mercado. Nunca miro la tele por la mañana.\nVérifiez : terminaison -o à la 1re personne, « nunca » sans « no » quand il est placé avant le verbe.\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "c42fe26d-880a-542b-a8fe-551eb0c620d2",
+     "slug": "verbes-irreguliers-futur-proche",
+     "title": "Verbes irréguliers fréquents et futur proche",
+     "summary": "ir, hacer, venir, salir, poner, decir, ver, saber, conocer, la météo et « ir a + infinitif ».",
+     "content_md": "## Pourquoi apprendre les irréguliers tout de suite ?\n\nLes verbes les plus utiles du quotidien sont justement irréguliers : aller, faire, venir, sortir, dire, savoir… Bonne nouvelle : beaucoup d'entre eux ne sont irréguliers **qu'à la première personne** (*yo*). Le reste se conjugue normalement.\n\n## Irréguliers seulement à la forme *yo*\n\n| Infinitif | *yo* | Reste de la conjugaison | Sens |\n|---|---|---|---|\n| *hacer* | **hago** | haces, hace, hacemos, hacéis, hacen | faire |\n| *poner* | **pongo** | pones, pone, ponemos, ponéis, ponen | mettre |\n| *salir* | **salgo** | sales, sale, salimos, salís, salen | sortir, partir |\n| *traer* | **traigo** | traes, trae, traemos, traéis, traen | apporter |\n| *saber* | **sé** | sabes, sabe, sabemos, sabéis, saben | savoir |\n| *conocer* | **conozco** | conoces, conoce, conocemos, conocéis, conocen | connaître |\n| *ver* | **veo** | ves, ve, vemos, veis, ven | voir |\n| *dar* | **doy** | das, da, damos, dais, dan | donner |\n\n```text\nHago deporte los lunes.             Je fais du sport le lundi.\nSalgo de casa a las ocho.           Je pars de chez moi à huit heures.\nNo sé.                              Je ne sais pas.\nConozco un restaurante muy bueno.   Je connais un très bon restaurant.\n```\n\n> *Sé* (je sais) porte un accent écrit qui le distingue de *se* (pronom, comme dans *se llama*).\n\n## Les grands irréguliers : *ir*, *venir*, *decir*\n\n| Pronom | *ir* (aller) | *venir* (venir) | *decir* (dire) |\n|---|---|---|---|\n| yo | voy | vengo | digo |\n| tú | vas | vienes | dices |\n| él / ella / usted | va | viene | dice |\n| nosotros / nosotras | vamos | venimos | decimos |\n| vosotros / vosotras | vais | venís | decís |\n| ellos / ellas / ustedes | van | vienen | dicen |\n\nN'oubliez pas *ser*, *estar* et *tener*, vus aux modules 1 et 2 : ce sont aussi de grands irréguliers.\n\n## Aller quelque part : *ir a*, *ir en*\n\n```text\nVoy al trabajo en metro.          Je vais au travail en métro.\nVamos a la playa.                 Nous allons à la plage. / Allons à la plage.\n¿Vienes al cine con nosotros?     Tu viens au cinéma avec nous ?\nMis padres van a Granada en tren. Mes parents vont à Grenade en train.\nVoy a pie. / Voy andando.         J'y vais à pied.\n```\n\n- *ir a* + lieu : la destination (*a + el = al*) ;\n- *ir en* + moyen de transport : *en coche*, *en autobús*, *en avión*, *en bici* ; mais **a pie** (à pied).\n- *venir* exprime le déplacement vers l'endroit où se trouve celui qui parle : *¿Vienes a mi casa?* (« Tu viens chez moi ? »).\n\n## *Hacer* : faire… et le temps qu'il fait\n\n*Hacer* est très fréquent : *hacer deporte* (faire du sport), *hacer la compra* (faire les courses, en Espagne), *hacer los deberes* (faire ses devoirs), *¿Qué haces?* (Qu'est-ce que tu fais ?).\n\nIl sert aussi pour la **météo** :\n\n| Espagnol | Français |\n|---|---|\n| *¿Qué tiempo hace?* | Quel temps fait-il ? |\n| *Hace calor.* / *Hace frío.* | Il fait chaud. / Il fait froid. |\n| *Hace sol.* / *Hace viento.* | Il y a du soleil. / Il y a du vent. |\n| *Hace buen tiempo.* / *Hace mal tiempo.* | Il fait beau. / Il fait mauvais. |\n| *Llueve.* / *Nieva.* | Il pleut. / Il neige. |\n| *Está nublado.* | Le ciel est nuageux. |\n| *Estamos a veinte grados.* | Il fait vingt degrés. |\n\n## *Saber* ou *conocer* ?\n\nLes deux se traduisent par « savoir » ou « connaître », mais ne s'emploient pas de la même façon :\n\n- ***saber*** : savoir une information, savoir faire quelque chose : *Sé nadar* (« Je sais nager »), *¿Sabes dónde está la estación?* (« Sais-tu où est la gare ? »).\n- ***conocer*** : connaître une personne, un lieu, une œuvre (avoir déjà rencontré, visité) : *Conozco Sevilla* (« Je connais Séville »), *¿Conoces a Lucía?* (« Tu connais Lucía ? » — avec le *a* devant une personne).\n\n## Le futur proche : *ir a* + infinitif\n\nPour parler de ce que l'on va faire, l'espagnol utilise exactement la même logique que le français, avec un *a* en plus :\n\n> ***ir*** **conjugué + *a* + infinitif**\n\n```text\nVoy a estudiar esta tarde.               Je vais étudier cet après-midi.\n¿Qué vas a hacer el fin de semana?       Qu'est-ce que tu vas faire ce week-end ?\nVamos a cenar en un restaurante.         Nous allons dîner au restaurant.\nVa a llover.                             Il va pleuvoir.\nNo voy a salir esta noche.               Je ne vais pas sortir ce soir.\n```\n\nN'oubliez jamais le *a* : *voy **a** comer* (et non *voy comer*).\n\nMarqueurs de temps utiles : *esta mañana* (ce matin), *esta tarde* (cet après-midi), *esta noche* (ce soir), *mañana* (demain), *pasado mañana* (après-demain), *el sábado* (samedi), *la semana que viene* ou *la próxima semana* (la semaine prochaine), *el año que viene* (l'année prochaine).\n\n> Attention : *mañana* signifie « demain », mais *la mañana* signifie « le matin ». *Mañana por la mañana* = « demain matin ».\n\n*Vamos a* + infinitif peut aussi vouloir dire « allons… » (une proposition) : *¡Vamos a comer!* (« Allons manger ! »).\n\n## Un dialogue : projets de week-end\n\n```text\n— ¿Qué vas a hacer este fin de semana?\n— El sábado voy a ir a la sierra con mis primos. Dicen que va a hacer buen tiempo.\n— ¡Qué bien! ¿Y el domingo?\n— El domingo no voy a salir: voy a hacer la compra y voy a descansar. ¿Y tú?\n— Yo voy a ver a mis padres. Viven en Segovia.\n\n— Qu'est-ce que tu vas faire ce week-end ?\n— Samedi, je vais aller à la montagne avec mes cousins. Ils disent qu'il va faire beau.\n— Super ! Et dimanche ?\n— Dimanche, je ne vais pas sortir : je vais faire les courses et me reposer. Et toi ?\n— Moi, je vais voir mes parents. Ils habitent à Ségovie.\n```\n\nRemarquez *ver a mis padres* : le *a* devant une personne, vu à la leçon précédente.\n\n## À retenir\n\n- Irréguliers à *yo* : *hago, pongo, salgo, traigo, sé, conozco, veo, doy*.\n- *ir* : voy, vas, va, vamos, vais, van ; *venir* : vengo, vienes… ; *decir* : digo, dices…\n- *ir a* + lieu, *ir en* + transport, *a pie*.\n- Météo : *hace calor / frío / sol / buen tiempo*, *llueve*, *nieva*.\n- *saber* (information, savoir-faire) / *conocer* (personne, lieu).\n- Futur proche : *ir a* + infinitif : *Voy a estudiar*.\n\n## Exercices\n\n### Exercice 1 — La forme *yo*\n\nDonnez la 1re personne du singulier : (a) hacer (b) salir (c) conocer (d) ir (e) saber (f) decir (g) venir (h) poner\n\n```solution-text\n(a) hago   (b) salgo   (c) conozco   (d) voy\n(e) sé     (f) digo    (g) vengo     (h) pongo\n```\n\n### Exercice 2 — *saber* ou *conocer* ?\n\nComplétez : (a) ¿___ (tú) a mi hermano? (b) No ___ (yo) cocinar. (c) ___ (nosotros) muy bien Barcelona. (d) ¿___ (usted) a qué hora abre el museo?\n\n```solution-text\n(a) ¿Conoces a mi hermano?           → une personne\n(b) No sé cocinar.                    → un savoir-faire\n(c) Conocemos muy bien Barcelona.     → un lieu\n(d) ¿Sabe usted a qué hora abre el museo?   → une information\n```\n\n### Exercice 3 — Vos projets\n\nRépondez avec *ir a* + infinitif : (a) ¿Qué vas a hacer esta noche? (b) ¿Qué vas a hacer el domingo? (c) ¿Qué tiempo va a hacer mañana?\n\n```solution-text\nExemple de réponse :\n(a) Esta noche voy a cenar con unos amigos.\n(b) El domingo voy a visitar a mis abuelos.\n(c) Mañana va a hacer sol, pero va a hacer frío.\nVérifiez la préposition « a » entre « ir » et l'infinitif, et le « a » devant une personne.\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "28320da7-e777-5721-97c8-21f1fe8f2130",
+     "slug": "diphtongues-routine",
+     "title": "Verbes à diphtongue et routine",
+     "summary": "querer, poder, pedir, jugar, verbes pronominaux et la journée type.",
+     "content_md": "## Des verbes qui changent de voyelle\n\nBeaucoup de verbes très courants ont des terminaisons régulières mais **changent la voyelle de leur radical** quand celle-ci est accentuée. On parle de verbes **à diphtongue** (une voyelle devient deux : *e → ie*, *o → ue*) ou à **alternance** (*e → i*).\n\nLe changement se produit à **toutes les personnes sauf *nosotros* et *vosotros***, où l'accent tombe sur la terminaison. Si vous dessinez le tableau de conjugaison, les formes qui changent forment une **botte** : c'est le moyen mnémotechnique classique.\n\n## *e → ie* : *querer*, *empezar*, *preferir*\n\n| Pronom | *querer* (vouloir, aimer) | *empezar* (commencer) | *preferir* (préférer) |\n|---|---|---|---|\n| yo | qu**ie**ro | emp**ie**zo | pref**ie**ro |\n| tú | qu**ie**res | emp**ie**zas | pref**ie**res |\n| él / ella / usted | qu**ie**re | emp**ie**za | pref**ie**re |\n| nosotros / nosotras | queremos | empezamos | preferimos |\n| vosotros / vosotras | queréis | empezáis | preferís |\n| ellos / ellas / ustedes | qu**ie**ren | emp**ie**zan | pref**ie**ren |\n\nAutres verbes du même type : *pensar* (penser : *pienso*), *cerrar* (fermer : *cierro*), *entender* (comprendre : *entiendo*), *despertarse* (se réveiller : *me despierto*).\n\n## *o → ue* et *u → ue* : *poder*, *volver*, *dormir*, *jugar*\n\n| Pronom | *poder* (pouvoir) | *volver* (revenir, rentrer) | *dormir* (dormir) | *jugar* (jouer) |\n|---|---|---|---|---|\n| yo | p**ue**do | v**ue**lvo | d**ue**rmo | j**ue**go |\n| tú | p**ue**des | v**ue**lves | d**ue**rmes | j**ue**gas |\n| él / ella / usted | p**ue**de | v**ue**lve | d**ue**rme | j**ue**ga |\n| nosotros / nosotras | podemos | volvemos | dormimos | jugamos |\n| vosotros / vosotras | podéis | volvéis | dormís | jugáis |\n| ellos / ellas / ustedes | p**ue**den | v**ue**lven | d**ue**rmen | j**ue**gan |\n\nAutres verbes de ce type : *costar* (coûter : *cuesta*, *cuestan*), *encontrar* (trouver : *encuentro*), *recordar* (se souvenir : *recuerdo*), *acostarse* (se coucher : *me acuesto*). *Jugar* est le seul verbe en *u → ue*. En Espagne, on dit *jugar al fútbol*, *jugar al tenis* (avec *a + el*).\n\n## *e → i* : *pedir*, *repetir*, *vestirse*\n\n| Pronom | *pedir* (demander, commander) | *repetir* (répéter) |\n|---|---|---|\n| yo | p**i**do | rep**i**to |\n| tú | p**i**des | rep**i**tes |\n| él / ella / usted | p**i**de | rep**i**te |\n| nosotros / nosotras | pedimos | repetimos |\n| vosotros / vosotras | pedís | repetís |\n| ellos / ellas / ustedes | p**i**den | rep**i**ten |\n\nMême modèle : *servir* (servir : *sirvo*), *vestirse* (s'habiller : *me visto*). *Pedir* sert à **commander** au restaurant : *¿Qué pides?* (« Qu'est-ce que tu prends ? »).\n\n> Ne confondez pas *pedir* (demander quelque chose, pour l'obtenir) et *preguntar* (poser une question) : *Pido la cuenta* (« Je demande l'addition ») ; *Pregunto la hora* (« Je demande l'heure »).\n\n## *Querer* et *poder* + infinitif\n\nCes deux verbes sont indispensables pour communiquer, car on les fait suivre directement d'un infinitif :\n\n```text\nQuiero aprender español.            Je veux apprendre l'espagnol.\n¿Quieres venir a cenar?             Tu veux venir dîner ?\n¿Puedo pagar con tarjeta?           Je peux payer par carte ?\n¿Puede repetir, por favor?          Pouvez-vous répéter, s'il vous plaît ?\nNo podemos venir el sábado.         Nous ne pouvons pas venir samedi.\n```\n\n*Querer* signifie aussi « aimer » quelqu'un : *Te quiero* (« Je t'aime »). Pour exprimer un souhait poli, on utilise la formule *quería* ou *quisiera* (« je voudrais ») : *Quería un café, por favor*. Vous les verrez au restaurant, au module 5.\n\n## Les verbes pronominaux\n\nComme en français (« je **me** lève »), certains verbes se conjuguent avec un pronom réfléchi :\n\n| Pronom sujet | Pronom réfléchi | *levantarse* (se lever) |\n|---|---|---|\n| yo | me | me levanto |\n| tú | te | te levantas |\n| él / ella / usted | se | se levanta |\n| nosotros / nosotras | nos | nos levantamos |\n| vosotros / vosotras | os | os levantáis |\n| ellos / ellas / ustedes | se | se levantan |\n\nLe pronom se place **devant le verbe conjugué**, ou **s'attache à l'infinitif** :\n\n```text\nMe ducho por la mañana.                  Je me douche le matin.\nMañana voy a levantarme a las seis.      Demain, je vais me lever à six heures.\nMañana me voy a levantar a las seis.     (même sens)\n```\n\nVous connaissez déjà le premier d'entre eux : *llamarse* (*me llamo*). Verbes de la routine : *despertarse* (se réveiller, *e → ie*), *levantarse* (se lever), *ducharse* (se doucher), *lavarse los dientes* (se brosser les dents), *vestirse* (s'habiller, *e → i*), *acostarse* (se coucher, *o → ue*).\n\n> En espagnol, on ne dit pas « mes dents » mais « **les** dents » avec un verbe pronominal : *Me lavo los dientes* (« Je me brosse les dents »).\n\n## La journée type de Lucía\n\nLes heures (*a las siete*, « à sept heures ») sont expliquées en détail au module suivant.\n\n```text\nLucía se despierta a las siete, pero se levanta a las siete y cuarto. Se ducha, se viste\ny desayuna un café con tostadas. Empieza a trabajar a las nueve. Vuelve a casa a las seis.\nPor la tarde juega al tenis o lee. Cena a las nueve y media y se acuesta a las once y media.\nDuerme siete horas, más o menos.\n\nLucía se réveille à sept heures, mais elle se lève à sept heures et quart. Elle se douche,\ns'habille et prend un café avec des tartines grillées au petit déjeuner. Elle commence\nà travailler à neuf heures. Elle rentre chez elle à six heures. Le soir, elle joue au tennis\nou elle lit. Elle dîne à neuf heures et demie et se couche à onze heures et demie.\nElle dort sept heures, environ.\n```\n\nRemarquez *empieza a trabajar* : *empezar* est suivi de *a* devant un infinitif.\n\n## À retenir\n\n- Verbes à diphtongue : la voyelle change partout **sauf** à *nosotros* et *vosotros* (la « botte »).\n- *e → ie* : *quiero, empiezo, prefiero, pienso* ; *o → ue* : *puedo, vuelvo, duermo, cuesta* ; *u → ue* : *juego*.\n- *e → i* : *pido, repito, me visto* ; *pedir* (demander pour obtenir) ≠ *preguntar* (poser une question).\n- *querer / poder* + infinitif : *¿Puedo pagar con tarjeta?*\n- Verbes pronominaux : *me, te, se, nos, os, se* devant le verbe ou attachés à l'infinitif.\n\n## Exercices\n\n### Exercice 1 — Conjuguez\n\nMettez au présent : (a) Yo (querer) ___ un café. (b) Nosotros (poder) ___ venir mañana. (c) ¿A qué hora (empezar) ___ la película? (d) Mis hijos (dormir) ___ mucho. (e) ¿Vosotros (jugar) ___ al fútbol? (f) Ella (pedir) ___ una ensalada. (g) ¿Cuánto (costar) ___ estos zapatos?\n\n```solution-text\n(a) quiero\n(b) podemos       (pas de diphtongue à « nosotros »)\n(c) empieza\n(d) duermen\n(e) jugáis        (pas de diphtongue à « vosotros »)\n(f) pide\n(g) cuestan       (pluriel : les chaussures)\n```\n\n### Exercice 2 — Votre routine\n\nConjuguez à la 1re personne : (a) despertarse a las siete (b) ducharse (c) vestirse (d) acostarse tarde\n\n```solution-text\n(a) Me despierto a las siete.\n(b) Me ducho.\n(c) Me visto.\n(d) Me acuesto tarde.\n```\n\n### Exercice 3 — *pedir* ou *preguntar* ?\n\nComplétez : (a) En el restaurante, ___ (yo) la carta. (b) ___ (yo) al camarero dónde está el baño. (c) Mi hija siempre ___ (ella) un helado.\n\n```solution-text\n(a) pido         → demander quelque chose pour l'obtenir\n(b) Pregunto     → poser une question\n(c) pide\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "61bcbc04-343e-5597-9075-034f5909ff77",
+    "title": "Quiz — Le présent et la vie quotidienne",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "c958881f-c195-586f-87ac-6caa60aeeb04",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Complétez : « Nosotros ___ en Sevilla. » (vivir)",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ab45a3aa-5085-5db2-aa8f-3371c1f724d7",
+        "position": 1,
+        "label": "vivemos"
+       },
+       {
+        "id": "dd6dcd71-f943-50ad-b272-4a3c9593db6a",
+        "position": 2,
+        "label": "vivimos"
+       },
+       {
+        "id": "ad495c73-7d92-5dda-82fe-5f820a2b6316",
+        "position": 3,
+        "label": "viven"
+       },
+       {
+        "id": "4f962dc7-1dc8-5f1d-9609-85eb0f45f02b",
+        "position": 4,
+        "label": "vivís"
+       }
+      ],
+      "correct": [
+       "dd6dcd71-f943-50ad-b272-4a3c9593db6a"
+      ],
+      "explanation": "Les verbes en -ir prennent -imos à la forme « nosotros » : vivimos. « vivemos » mélange avec les verbes en -er."
+     },
+     {
+      "id": "16e1b303-600d-58e9-821d-7d68594d920d",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment dit-on « Je ne parle pas allemand » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "422e2994-3c64-5e17-8054-89949e204960",
+        "position": 1,
+        "label": "Hablo no alemán."
+       },
+       {
+        "id": "e079e355-3334-5477-bac7-3881a019dfa1",
+        "position": 2,
+        "label": "No hablo pas alemán."
+       },
+       {
+        "id": "625b1243-b042-540f-9185-0edf8a7bc453",
+        "position": 3,
+        "label": "No hablo alemán."
+       },
+       {
+        "id": "715a2018-05da-550f-9578-bf9e78ac3346",
+        "position": 4,
+        "label": "Yo hablo no alemán."
+       }
+      ],
+      "correct": [
+       "625b1243-b042-540f-9185-0edf8a7bc453"
+      ],
+      "explanation": "La négation se fait avec « no » placé juste devant le verbe, sans second mot équivalent à « pas »."
+     },
+     {
+      "id": "7de2e1e6-9d16-531d-8776-affc4ae9ab49",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Complétez : « Visito ___ mis abuelos los domingos. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "17f0184b-376a-5c97-8b8c-2ecdbea11dd5",
+        "position": 1,
+        "label": "a"
+       },
+       {
+        "id": "964821f7-c951-5b7d-8c65-4c826eddffda",
+        "position": 2,
+        "label": "(aucun mot)"
+       },
+       {
+        "id": "7a22ec85-c023-5b58-a2bf-b97d4f79311b",
+        "position": 3,
+        "label": "de"
+       },
+       {
+        "id": "87b5b08e-646a-5fe7-a7f0-04c798c0baf7",
+        "position": 4,
+        "label": "en"
+       }
+      ],
+      "correct": [
+       "17f0184b-376a-5c97-8b8c-2ecdbea11dd5"
+      ],
+      "explanation": "Devant un complément d'objet direct qui désigne une personne, l'espagnol ajoute « a » : Visito a mis abuelos."
+     },
+     {
+      "id": "de21b006-eab7-504b-9d59-42c15c096019",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle est la forme « yo » du verbe « hacer » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f5362152-fbbc-5129-a5b8-63112fe72106",
+        "position": 1,
+        "label": "haco"
+       },
+       {
+        "id": "57015ea0-97c1-5552-8749-2785a11e8701",
+        "position": 2,
+        "label": "hazo"
+       },
+       {
+        "id": "7cb1baea-7b98-536d-8994-a643fbe2407b",
+        "position": 3,
+        "label": "hago"
+       },
+       {
+        "id": "3829e23d-00c9-5636-80ea-4aa39e74ab8a",
+        "position": 4,
+        "label": "hace"
+       }
+      ],
+      "correct": [
+       "7cb1baea-7b98-536d-8994-a643fbe2407b"
+      ],
+      "explanation": "« hacer » est irrégulier à la 1re personne : hago. Le reste est régulier : haces, hace, hacemos…"
+     },
+     {
+      "id": "6ee6143e-460a-503c-b535-f1fb1013dff4",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Comment dit-on « Je vais étudier ce soir » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "194e2937-07e0-537b-b3c9-9ef432568789",
+        "position": 1,
+        "label": "Voy estudiar esta noche."
+       },
+       {
+        "id": "5d06c406-a56f-5b19-a6e4-cf88d577d8f8",
+        "position": 2,
+        "label": "Voy a estudiar esta noche."
+       },
+       {
+        "id": "a50104de-4b40-5745-b61d-5e4834d36d1b",
+        "position": 3,
+        "label": "Voy de estudiar esta noche."
+       },
+       {
+        "id": "f4446b35-3343-523f-919c-49ad76808d78",
+        "position": 4,
+        "label": "Estudio a ir esta noche."
+       }
+      ],
+      "correct": [
+       "5d06c406-a56f-5b19-a6e4-cf88d577d8f8"
+      ],
+      "explanation": "Le futur proche se forme avec « ir » conjugué + « a » + infinitif. Le « a » est obligatoire."
+     },
+     {
+      "id": "2f3434b7-6aa8-528f-bcbb-1fd30f24cff7",
+      "position": 6,
+      "kind": "single",
+      "prompt": "« ¿___ a Lucía? » — Tu connais Lucía ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5c8c305d-69c4-5783-b291-38b1009ec0e9",
+        "position": 1,
+        "label": "Sabes"
+       },
+       {
+        "id": "eb9c3e8a-f312-5a1b-8c27-829d5f20183f",
+        "position": 2,
+        "label": "Conoces"
+       },
+       {
+        "id": "483ee80d-d7e3-53cf-8b69-1437387b7a65",
+        "position": 3,
+        "label": "Conoce tú"
+       },
+       {
+        "id": "bcaf0158-5ecf-50c6-ad73-60e7ca4bd4ee",
+        "position": 4,
+        "label": "Sabe"
+       }
+      ],
+      "correct": [
+       "eb9c3e8a-f312-5a1b-8c27-829d5f20183f"
+      ],
+      "explanation": "Pour une personne ou un lieu, on emploie « conocer » : ¿Conoces a Lucía? « saber » sert pour une information ou un savoir-faire."
+     },
+     {
+      "id": "72d28b85-c0a5-5976-a948-d84f8ecaadbc",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Complétez : « Mis hijos ___ nueve horas cada noche. » (dormir)",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "952fe58f-9cd1-5ffd-bea4-a0826c852723",
+        "position": 1,
+        "label": "dormen"
+       },
+       {
+        "id": "683dc8ea-0eb8-5b22-870d-7044d72e5eff",
+        "position": 2,
+        "label": "duermen"
+       },
+       {
+        "id": "0e1e3b24-b485-540e-b094-37e633fd725b",
+        "position": 3,
+        "label": "duerman"
+       },
+       {
+        "id": "c1d2a766-925f-51fd-a7e6-3c04c0548dac",
+        "position": 4,
+        "label": "dormimos"
+       }
+      ],
+      "correct": [
+       "683dc8ea-0eb8-5b22-870d-7044d72e5eff"
+      ],
+      "explanation": "« dormir » est un verbe à diphtongue o → ue, à toutes les personnes sauf nosotros et vosotros : duermen."
+     },
+     {
+      "id": "a8580312-47b0-52dd-9f8b-f975aa868cab",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quelles formes sont correctes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "155e6d08-b602-528c-a277-a7e19c561463",
+        "position": 1,
+        "label": "queremos"
+       },
+       {
+        "id": "42ba6a17-acf4-5396-9c03-39c6f3a2330f",
+        "position": 2,
+        "label": "puedo"
+       },
+       {
+        "id": "b8edd3aa-68e7-5d75-88e8-3523a1a2ecb1",
+        "position": 3,
+        "label": "quieremos"
+       },
+       {
+        "id": "3152c131-790b-51ea-8fc7-77280c276a0a",
+        "position": 4,
+        "label": "juego"
+       }
+      ],
+      "correct": [
+       "155e6d08-b602-528c-a277-a7e19c561463",
+       "42ba6a17-acf4-5396-9c03-39c6f3a2330f",
+       "3152c131-790b-51ea-8fc7-77280c276a0a"
+      ],
+      "explanation": "La diphtongue n'apparaît pas à la forme « nosotros » : on dit « queremos », pas « quieremos ». « puedo » et « juego » sont correctes."
+     },
+     {
+      "id": "52c8da5a-7f00-54e8-bd64-ab05755b77de",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Au restaurant, quel verbe utilisez-vous pour « commander » ou « demander l'addition » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "35bf5a99-675d-588a-a4be-88108da4424c",
+        "position": 1,
+        "label": "preguntar"
+       },
+       {
+        "id": "ee65405b-37fa-5252-a61b-96d80886d5d7",
+        "position": 2,
+        "label": "pedir"
+       },
+       {
+        "id": "999ec781-87f2-5e58-afc1-bab68cca2bf2",
+        "position": 3,
+        "label": "decir"
+       },
+       {
+        "id": "64963974-9afe-5d43-b1c2-094c18108ab5",
+        "position": 4,
+        "label": "poner"
+       }
+      ],
+      "correct": [
+       "ee65405b-37fa-5252-a61b-96d80886d5d7"
+      ],
+      "explanation": "« pedir » = demander quelque chose pour l'obtenir (pido la cuenta). « preguntar » = poser une question."
+     },
+     {
+      "id": "473df841-d5ed-5c84-aabe-c16956df8c4b",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "« Mañana me voy a levantar temprano » et « Mañana voy a levantarme temprano » sont toutes deux correctes.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "66a10ced-d706-5057-97b0-52c9402e3390",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "26b31316-2515-5307-bfe0-8d4a47084407",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "66a10ced-d706-5057-97b0-52c9402e3390"
+      ],
+      "explanation": "Vrai : le pronom réfléchi se place devant le verbe conjugué ou s'attache à la fin de l'infinitif. Les deux phrases ont le même sens."
+     }
+    ]
+   }
+  },
+  {
+   "id": "09031f81-37ec-5925-94ce-4f0b8fe4721e",
+   "position": 4,
+   "title": "Le temps, les goûts et les questions",
+   "description": "L'heure, les dates, les grands nombres, « gustar », la nourriture et les mots interrogatifs.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "bdd94c02-e0b4-5248-9940-c6ddbbe95c6f",
+     "slug": "heure-dates",
+     "title": "L'heure, les jours et les dates",
+     "summary": "Dire l'heure, horaires, jours, mois, dates et nombres jusqu'à l'année.",
+     "content_md": "## Demander et dire l'heure\n\n```text\n— ¿Qué hora es?          — Quelle heure est-il ?\n— Es la una.             — Il est une heure.\n— Son las tres.          — Il est trois heures.\n```\n\nOn utilise le verbe *ser* et l'article féminin (*la hora*, l'heure) : ***es la una*** (singulier), mais ***son las*** pour toutes les autres heures.\n\n| Heure | Espagnol |\n|---|---|\n| 3:00 | Son las tres **en punto**. |\n| 3:05 | Son las tres **y cinco**. |\n| 3:15 | Son las tres **y cuarto**. |\n| 3:30 | Son las tres **y media**. |\n| 3:40 | Son las cuatro **menos veinte**. |\n| 3:45 | Son las cuatro **menos cuarto**. |\n| 1:50 | Son las dos **menos diez**. |\n| 12:00 | Son las doce. / Es mediodía. — Es medianoche. |\n\nAprès la demie, on compte comme en français : l'heure suivante **moins** les minutes. En Amérique latine, on entend aussi d'autres tournures, par exemple au Mexique *un cuarto para las cuatro* (« quatre heures moins le quart »).\n\nPour préciser le moment de la journée : *de la mañana* (du matin), *de la tarde* (de l'après-midi, et jusqu'au début de soirée), *de la noche* (du soir, de la nuit), *de la madrugada* (du petit matin, entre minuit et l'aube).\n\n```text\nSon las ocho de la mañana.      Il est huit heures du matin.\nSon las cinco de la tarde.      Il est cinq heures de l'après-midi.\nSon las once de la noche.       Il est onze heures du soir.\n```\n\n## À quelle heure ? Les horaires\n\n```text\n— ¿A qué hora empieza la clase?        — À quelle heure commence le cours ?\n— A las seis y media.                  — À six heures et demie.\n— ¿A qué hora cierra la farmacia?      — À quelle heure ferme la pharmacie ?\n— A las nueve de la noche.             — À neuf heures du soir.\n```\n\nNotez la différence : ***Son** las dos* (« il est deux heures ») / ***A** las dos* (« à deux heures »).\n\nPour un horaire d'ouverture : *de… a…* ou *desde… hasta…* :\n\n```text\nEl museo abre de diez a dos.               Le musée est ouvert de dix heures à quatorze heures.\nTrabajo desde las nueve hasta las cinco.   Je travaille de neuf heures à dix-sept heures.\n```\n\nDans les gares, les aéroports et les annonces officielles, on utilise l'heure sur 24 heures : *El tren sale a las quince cuarenta* (« Le train part à 15 h 40 »). À l'oral courant, on préfère *a las cuatro menos veinte de la tarde*.\n\n## Les jours de la semaine\n\n| Espagnol | Français |\n|---|---|\n| lunes | lundi |\n| martes | mardi |\n| miércoles | mercredi |\n| jueves | jeudi |\n| viernes | vendredi |\n| sábado | samedi |\n| domingo | dimanche |\n\n- Les jours sont **masculins** et s'écrivent **sans majuscule**.\n- *el lunes* = « lundi » (ce lundi précis) ; *los lunes* = « le lundi » (tous les lundis). On ne met pas de préposition : *El sábado voy a la playa*.\n- *el fin de semana* = le week-end ; *de lunes a viernes* = du lundi au vendredi.\n\n```text\n— ¿Qué día es hoy?           — Quel jour sommes-nous ?\n— Hoy es miércoles.          — Aujourd'hui, c'est mercredi.\nLos domingos como con mi familia.    Le dimanche, je déjeune avec ma famille.\n```\n\n## Les mois et les saisons\n\n*enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre* — eux aussi **sans majuscule**. On voit parfois *setiembre*, variante admise.\n\nLes saisons : *la primavera* (le printemps), *el verano* (l'été), *el otoño* (l'automne), *el invierno* (l'hiver). *En verano* = en été ; *en agosto* = en août.\n\n## La date\n\nStructure : ***el* + jour + *de* + mois + *de* + année**.\n\n```text\nel 14 de febrero                le 14 février\nel 25 de julio de 2027          le 25 juillet 2027\n— ¿A cuántos estamos hoy?       — Le combien sommes-nous ?\n— Estamos a 3 de marzo.         — Nous sommes le 3 mars.\n— ¿Cuándo es tu cumpleaños?     — Quand est ton anniversaire ?\n— Es el 9 de octubre.           — C'est le 9 octobre.\n```\n\nPour le premier jour du mois, on dit en Espagne *el uno de mayo* ; en Amérique latine, *el primero de mayo* est très courant.\n\n> En espagnol comme en français, la date s'écrit jour / mois / année : *03/03/2027*. Pas de piège ici, contrairement à l'anglais américain.\n\n## Les nombres au-delà de 100\n\n| Nombre | Espagnol |\n|---|---|\n| 100 | cien |\n| 101 | ciento uno |\n| 150 | ciento cincuenta |\n| 200 | doscientos / doscientas |\n| 300 | trescientos / trescientas |\n| 400 | cuatrocientos / cuatrocientas |\n| 500 | **quinientos** / quinientas |\n| 600 | seiscientos / seiscientas |\n| 700 | **setecientos** / setecientas |\n| 800 | ochocientos / ochocientas |\n| 900 | **novecientos** / novecientas |\n| 1 000 | mil |\n| 2 000 | dos mil |\n| 1 000 000 | un millón |\n\nRègles et pièges :\n\n- *cien* s'emploie seul ou devant un nom ; dès qu'un autre nombre suit, on dit *ciento* : *cien euros*, mais *ciento veinte euros*.\n- Les centaines s'accordent avec un nom féminin : *doscientas personas*, *quinientas páginas*.\n- 500, 700 et 900 sont irréguliers : *quinientos*, *setecientos*, *novecientos*.\n- *mil* est invariable : *dos mil*, *tres mil*. *Millón* prend *de* devant un nom : *un millón de habitantes*.\n- On ne met **jamais** *y* entre les centaines et les dizaines : *ciento cincuenta* (et non *ciento y cincuenta*). Le *y* n'apparaît qu'entre dizaines et unités : *trescientos cuarenta y dos* (342).\n\n**Les années** se lisent comme des nombres ordinaires :\n\n```text\n1998   mil novecientos noventa y ocho\n2010   dos mil diez\n2026   dos mil veintiséis\n```\n\n## Les ordinaux\n\n*primero, segundo, tercero, cuarto, quinto, sexto, séptimo, octavo, noveno, décimo*. Ils s'accordent (*la primera calle*, la première rue) et *primero* / *tercero* deviennent *primer* / *tercer* devant un nom masculin : *el primer piso* (le premier étage), *el tercer día*. Au-delà de *décimo*, on utilise en général le nombre ordinaire : *el siglo veintiuno* (le vingt et unième siècle).\n\n## À retenir\n\n- *¿Qué hora es? — Es la una / Son las tres y cuarto / Son las cuatro menos cuarto.*\n- *Son las dos* (il est deux heures) ≠ *a las dos* (à deux heures).\n- Jours et mois sans majuscule ; *el lunes* (ce lundi), *los lunes* (tous les lundis).\n- Date : *el 14 de febrero de 2027* ; *¿A cuántos estamos?*\n- *cien / ciento*, *quinientos, setecientos, novecientos*, *doscientas personas*, *mil* invariable.\n- *primer piso*, *tercer día* devant un nom masculin.\n\n## Exercices\n\n### Exercice 1 — Quelle heure est-il ?\n\nÉcrivez en lettres : (a) 1:00 (b) 7:30 (c) 9:15 (d) 10:45 (e) 6:50 (f) 12:20\n\n```solution-text\n(a) Es la una.\n(b) Son las siete y media.\n(c) Son las nueve y cuarto.\n(d) Son las once menos cuarto.\n(e) Son las siete menos diez.\n(f) Son las doce y veinte.\n```\n\n### Exercice 2 — Les dates\n\nÉcrivez en lettres : (a) le 1er janvier (en Espagne) (b) votre anniversaire, par exemple le 23 avril (c) l'année 1987 (d) l'année 2035\n\n```solution-text\n(a) el uno de enero\n(b) Mi cumpleaños es el veintitrés de abril.\n(c) mil novecientos ochenta y siete\n(d) dos mil treinta y cinco\n```\n\n### Exercice 3 — Les grands nombres\n\nÉcrivez en lettres : (a) 100 personnes (b) 120 euros (c) 500 pages (d) 715 (e) 3 000 habitants\n\n```solution-text\n(a) cien personas\n(b) ciento veinte euros\n(c) quinientas páginas       (féminin : « la página »)\n(d) setecientos quince\n(e) tres mil habitantes      (« mil » invariable)\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "64c2ccaf-7afa-5f09-a194-acf1302994d8",
+     "slug": "gustar-nourriture",
+     "title": "Gustar : les goûts et la nourriture",
+     "summary": "me gusta / me gustan, también / tampoco, repas et aliments.",
+     "content_md": "## *Gustar* : une construction à l'envers\n\nPour dire « j'aime », l'espagnol utilise le verbe ***gustar***, qui fonctionne comme le français « **plaire** » : la chose aimée est le **sujet** du verbe, et la personne qui aime est un **complément**.\n\n```text\nMe gusta el chocolate.          J'aime le chocolat.   (littéralement : le chocolat me plaît)\nMe gustan los gatos.            J'aime les chats.     (les chats me plaisent)\n```\n\nConséquence : le verbe s'accorde avec **ce qui plaît**, pas avec la personne.\n\n| Ce qui plaît | Forme | Exemple |\n|---|---|---|\n| un nom singulier | **gusta** | *Me gusta el café.* |\n| un ou plusieurs infinitifs | **gusta** | *Me gusta leer y viajar.* |\n| un nom pluriel | **gustan** | *Me gustan las películas de acción.* |\n\n## Les pronoms\n\n| Personne | Pronom | Pour insister ou préciser |\n|---|---|---|\n| yo | **me** gusta | a mí |\n| tú | **te** gusta | a ti |\n| él / ella / usted | **le** gusta | a él, a ella, a usted, a Ana |\n| nosotros / nosotras | **nos** gusta | a nosotros / a nosotras |\n| vosotros / vosotras | **os** gusta | a vosotros / a vosotras |\n| ellos / ellas / ustedes | **les** gusta | a ellos, a ellas, a ustedes, a mis padres |\n\n```text\n¿Te gusta el fútbol?                 Tu aimes le football ?\nA Ana le gusta bailar.               Ana aime danser.\nA mis padres les gustan los museos.  Mes parents aiment les musées.\nNos gusta mucho esta ciudad.         Nous aimons beaucoup cette ville.\n¿Le gusta a usted la música clásica? Vous aimez la musique classique ?\n```\n\n> Avec un nom de personne, on garde le pronom : *A Ana **le** gusta*, *A mis padres **les** gustan*. Ce doublement est normal et obligatoire en espagnol.\n\n## Nuancer : beaucoup, pas du tout, adorer\n\n| Espagnol | Français |\n|---|---|\n| *Me encanta el mar.* | J'adore la mer. |\n| *Me gusta mucho.* | J'aime beaucoup. |\n| *Me gusta bastante.* | J'aime assez. |\n| *No me gusta mucho.* | Je n'aime pas trop. |\n| *No me gusta nada.* | Je n'aime pas du tout. |\n\n*Encantar* se construit exactement comme *gustar* : *me encantan las tapas*. On ne dit pas *me encanta mucho*, car *encantar* exprime déjà un goût très fort.\n\nPour une préférence : *preferir* (verbe à diphtongue, construction normale) : *Prefiero el té* (« Je préfère le thé »). Et pour l'amour envers une personne : *querer* (*te quiero*), pas *gustar*.\n\n## Réagir : *también*, *tampoco*, *a mí sí*, *a mí no*\n\nPour réagir à une phrase avec *gustar*, on utilise *a mí*, *a ti*, etc. :\n\n| On vous dit | Même goût | Goût différent |\n|---|---|---|\n| *Me gusta el cine.* | *A mí también.* (moi aussi) | *A mí no.* (moi non) |\n| *No me gusta el café.* | *A mí tampoco.* (moi non plus) | *A mí sí.* (moi si) |\n\nAvec un verbe ordinaire, on réagit avec *yo* : *Hablo inglés. — Yo también.* / *No fumo. — Yo tampoco.*\n\n## Les repas en Espagne\n\n| Repas | Espagnol | Moment (habitudes fréquentes) |\n|---|---|---|\n| petit déjeuner | *el desayuno* (*desayunar*) | le matin |\n| déjeuner | *la comida* (*comer*) | souvent vers 14 h |\n| goûter | *la merienda* (*merendar*) | en fin d'après-midi |\n| dîner | *la cena* (*cenar*) | souvent vers 21 h ou plus tard |\n\nEn Amérique latine, le déjeuner s'appelle le plus souvent *el almuerzo* (*almorzar*), et les horaires sont généralement moins tardifs qu'en Espagne. *La comida* veut aussi dire « la nourriture » en général.\n\n## Le vocabulaire de la nourriture\n\n| Catégorie | Mots |\n|---|---|\n| base | *el pan* (pain), *el arroz* (riz), *la pasta* (pâtes), *el aceite de oliva* (huile d'olive), *la sal* (sel) |\n| protéines | *la carne* (viande), *el pollo* (poulet), *el pescado* (poisson), *el jamón* (jambon), *los huevos* (œufs), *el queso* (fromage) |\n| légumes | *las verduras* (légumes), *el tomate*, *la lechuga* (salade, laitue), *la cebolla* (oignon), *las patatas* (pommes de terre) |\n| fruits | *la fruta*, *la manzana* (pomme), *la naranja* (orange), *el plátano* (banane), *las fresas* (fraises) |\n| boissons | *el agua* (eau), *el café*, *el té*, *el zumo* (jus), *la leche* (lait), *el vino* (vin), *la cerveza* (bière) |\n| desserts | *el postre*, *el helado* (glace), *el pastel* (gâteau), *el flan* |\n\nDifférences d'Amérique latine : *la papa* (pomme de terre), *el jugo* (jus), *la banana* ou *el banano* (banane) selon les pays.\n\n> Attention à *la tortilla* : en Espagne, c'est l'**omelette** (*tortilla de patatas*, omelette aux pommes de terre) ; au Mexique, c'est une **galette** de maïs ou de blé. Et *el pescado* est le poisson qu'on mange, alors que *el pez* est le poisson vivant.\n\nQuelques plats connus : *la paella* (riz cuisiné, d'origine valencienne), *el gazpacho* (soupe froide de tomates), *las croquetas* (croquettes), *las tapas* (petites portions servies au bar).\n\n## Un dialogue : les goûts de deux colocataires\n\n```text\n— ¿Qué te gusta desayunar?\n— Me encanta el pan con tomate y aceite. ¿Y a ti?\n— A mí no me gusta mucho el tomate por la mañana. Prefiero los cereales con leche.\n— ¿Te gusta el café?\n— No, no me gusta nada. Me gusta el té verde.\n— ¡A mí también!\n\n— Qu'est-ce que tu aimes manger au petit déjeuner ?\n— J'adore le pain à la tomate et à l'huile. Et toi ?\n— Moi, je n'aime pas trop la tomate le matin. Je préfère les céréales avec du lait.\n— Tu aimes le café ?\n— Non, je n'aime pas du tout ça. J'aime le thé vert.\n— Moi aussi !\n```\n\n## À retenir\n\n- *gustar* = « plaire » : *me gusta* + singulier ou infinitif, *me gustan* + pluriel.\n- Pronoms : *me, te, le, nos, os, les* ; *A Ana le gusta…* (doublement obligatoire).\n- *me encanta* (j'adore), *no me gusta nada* (je n'aime pas du tout).\n- Réactions : *a mí también / tampoco / sí / no* ; avec un verbe ordinaire, *yo también / tampoco*.\n- Repas : *desayuno, comida (almuerzo), merienda, cena* ; *tortilla* = omelette en Espagne.\n\n## Exercices\n\n### Exercice 1 — *gusta* ou *gustan* ?\n\nComplétez : (a) Me ___ las fresas. (b) ¿Te ___ cocinar? (c) A mi hermano le ___ el fútbol. (d) Nos ___ los restaurantes pequeños. (e) A mis amigos les ___ bailar.\n\n```solution-text\n(a) gustan   → « las fresas » (pluriel)\n(b) gusta    → infinitif\n(c) gusta    → « el fútbol » (singulier)\n(d) gustan   → « los restaurantes » (pluriel)\n(e) gusta    → infinitif (même si les personnes sont plusieurs)\n```\n\n### Exercice 2 — Réagissez\n\nRépondez en exprimant le même goût, puis un goût différent : (a) Me gusta el chocolate. (b) No me gustan los lunes. (c) Hablo francés.\n\n```solution-text\n(a) A mí también. / A mí no.\n(b) A mí tampoco. / A mí sí.\n(c) Yo también. / Yo no.     (verbe ordinaire : on réagit avec « yo »)\n```\n\n### Exercice 3 — Traduisez\n\n(a) Mes parents aiment le poisson. (b) Vous (*usted*) aimez le vin rouge ? (c) Nous adorons les tapas. (d) Elle n'aime pas du tout se lever tôt.\n\n```solution-text\n(a) A mis padres les gusta el pescado.\n(b) ¿Le gusta (a usted) el vino tinto?   (« vino tinto » : vin rouge ; on dit « tinto » plutôt que « rojo » pour le vin)\n(c) Nos encantan las tapas.\n(d) No le gusta nada levantarse temprano.\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "041acd46-126d-59af-82d5-e4284f237d02",
+     "slug": "poser-des-questions",
+     "title": "Poser des questions",
+     "summary": "qué, quién, dónde, cuándo, cuánto, cómo, cuál, por qué et demander une information.",
+     "content_md": "## Les mots interrogatifs\n\n| Espagnol | Français | Exemple |\n|---|---|---|\n| *¿Qué?* | Que ? Quoi ? Quel ? | *¿Qué quieres?* — Que veux-tu ? |\n| *¿Quién? / ¿Quiénes?* | Qui ? | *¿Quién es?* — Qui est-ce ? |\n| *¿Cuál? / ¿Cuáles?* | Lequel ? Quel ? | *¿Cuál prefieres?* — Lequel préfères-tu ? |\n| *¿Dónde?* | Où ? | *¿Dónde vives?* — Où habites-tu ? |\n| *¿Adónde?* | Où (direction) ? | *¿Adónde vas?* — Où vas-tu ? |\n| *¿De dónde?* | D'où ? | *¿De dónde eres?* — D'où es-tu ? |\n| *¿Cuándo?* | Quand ? | *¿Cuándo llegas?* — Quand arrives-tu ? |\n| *¿Cuánto?* | Combien ? | *¿Cuánto cuesta?* — Combien ça coûte ? |\n| *¿Cómo?* | Comment ? | *¿Cómo estás?* — Comment vas-tu ? |\n| *¿Por qué?* | Pourquoi ? | *¿Por qué estudias español?* |\n\nTrois règles d'écriture :\n\n- tous les mots interrogatifs portent un **accent écrit** : *qué, quién, cuál, dónde, cuándo, cuánto, cómo* ;\n- l'accent se garde dans une **question indirecte** : *No sé dónde vive* (« Je ne sais pas où il habite ») ;\n- *¿Por qué?* (pourquoi, en deux mots avec accent) ≠ *porque* (parce que, en un mot sans accent).\n\n```text\n— ¿Por qué estudias español?          — Pourquoi étudies-tu l'espagnol ?\n— Porque me gusta viajar.             — Parce que j'aime voyager.\n```\n\n## L'ordre des mots\n\nDans une question avec un mot interrogatif, le **verbe suit directement** ce mot, et le sujet (s'il est exprimé) vient **après** le verbe :\n\n```text\n¿Dónde vive tu hermano?           Où habite ton frère ?\n¿A qué hora llega el tren?        À quelle heure arrive le train ?\n¿Qué estudia Marta?               Qu'est-ce qu'étudie Marta ?\n```\n\nPas d'équivalent de « est-ce que » : on ne l'ajoute jamais.\n\n## La préposition se place devant\n\nEn espagnol, une préposition ne peut pas rester en fin de phrase : elle se place **devant** le mot interrogatif.\n\n```text\n¿De dónde eres?              D'où es-tu ?\n¿Con quién vives?            Avec qui habites-tu ?\n¿A quién llamas?             Qui appelles-tu ?   (le « a » devant une personne)\n¿Para qué sirve esto?        À quoi ça sert ?\n¿De qué hablas?              De quoi parles-tu ?\n¿Hasta cuándo te quedas?     Jusqu'à quand restes-tu ?\n```\n\n## *¿Cuánto?* s'accorde\n\n*Cuánto* devient un adjectif devant un nom et s'accorde avec lui :\n\n| Forme | Exemple | Traduction |\n|---|---|---|\n| *cuánto* | *¿Cuánto tiempo tienes?* | Combien de temps as-tu ? |\n| *cuánta* | *¿Cuánta agua bebes?* | Combien d'eau bois-tu ? |\n| *cuántos* | *¿Cuántos años tienes?* | Quel âge as-tu ? |\n| *cuántas* | *¿Cuántas personas hay?* | Combien de personnes y a-t-il ? |\n\nPas de *de* après *cuánto* : *¿Cuántos hermanos tienes?* (« Combien **de** frères as-tu ? »). Employé seul, *¿Cuánto?* reste invariable : *¿Cuánto es?* (« Combien je vous dois ? »).\n\n## *¿Qué?* ou *¿Cuál?*\n\nC'est un point délicat, car les deux peuvent se traduire par « quel ». Au niveau débutant, retenez :\n\n- ***qué*** + **nom** : *¿Qué libro lees?* (« Quel livre lis-tu ? »), *¿Qué hora es?* ;\n- ***qué*** seul, pour demander une définition ou une chose en général : *¿Qué es esto?*, *¿Qué quieres?* ;\n- ***cuál / cuáles*** + **verbe** (souvent *ser*), pour choisir ou identifier parmi plusieurs possibilités : *¿Cuál es tu número de teléfono?*, *¿Cuál es tu dirección?*, *¿Cuál prefieres, el rojo o el azul?*\n\n> Erreur typique des francophones : *¿Qué es tu nombre?* Il faut dire *¿Cuál es tu nombre?*, ou plus naturellement *¿Cómo te llamas?*\n\n## Les questions de survie\n\nCes phrases vous serviront dès vos premiers échanges :\n\n```text\n¿Cómo se dice « fourchette » en español?      Comment dit-on « fourchette » en espagnol ?\n— Se dice « tenedor ».                         — On dit « tenedor ».\n¿Qué significa « sobremesa »?                  Que signifie « sobremesa » ?\n— Es el tiempo de conversación después de comer.\n                                               — C'est le temps de conversation après le repas.\n¿Cómo se escribe?                              Comment ça s'écrit ?\n¿Habla usted francés?                          Vous parlez français ?\nNo entiendo. ¿Puede hablar más despacio?       Je ne comprends pas. Pouvez-vous parler plus lentement ?\n```\n\n## Demander poliment une information\n\nPour aborder un inconnu, on commence par une formule de politesse, puis on pose la question :\n\n```text\nPerdone, ¿sabe dónde está la estación?             Excusez-moi, savez-vous où est la gare ?\nDisculpe, ¿me puede decir qué hora es?             Excusez-moi, pouvez-vous me dire l'heure ?\nPerdona, ¿sabes a qué hora abre el supermercado?   Excuse-moi, tu sais à quelle heure ouvre le supermarché ?\n```\n\nRemarquez les accents dans ces questions indirectes : *dónde*, *qué*.\n\n## Un dialogue : faire connaissance\n\n```text\n— ¿Cómo te llamas?\n— Me llamo Inés. ¿Y tú?\n— Yo me llamo Samuel. ¿De dónde eres, Inés?\n— Soy de Bilbao, pero vivo en Madrid.\n— ¿Y qué haces en Madrid?\n— Trabajo en un banco. ¿Por qué aprendes español?\n— Porque mi pareja es colombiana y quiero hablar con su familia.\n— ¡Qué bonito! ¿Cuándo vas a ir a Colombia?\n— En agosto, para la boda de su hermana.\n\n— Comment t'appelles-tu ?\n— Je m'appelle Inés. Et toi ?\n— Moi, je m'appelle Samuel. D'où es-tu, Inés ?\n— Je suis de Bilbao, mais j'habite à Madrid.\n— Et qu'est-ce que tu fais à Madrid ?\n— Je travaille dans une banque. Pourquoi apprends-tu l'espagnol ?\n— Parce que ma compagne est colombienne et que je veux parler avec sa famille.\n— Comme c'est beau ! Quand vas-tu aller en Colombie ?\n— En août, pour le mariage de sa sœur.\n```\n\n*¡Qué bonito!* : *qué* + adjectif sert aussi à s'exclamer (« Que c'est beau ! »), toujours avec accent.\n\n## À retenir\n\n- *qué, quién, cuál, dónde, adónde, cuándo, cuánto, cómo, por qué* : toujours un accent, même dans une question indirecte.\n- *¿Por qué?* (pourquoi) / *porque* (parce que).\n- Mot interrogatif + verbe + sujet : *¿Dónde vive tu hermano?* ; pas de « est-ce que ».\n- Préposition devant : *¿De dónde…?*, *¿Con quién…?*\n- *cuánto / cuánta / cuántos / cuántas* + nom, sans *de*.\n- *qué* + nom ; *cuál* + verbe pour choisir ou identifier : *¿Cuál es tu dirección?*\n\n## Exercices\n\n### Exercice 1 — Le bon mot interrogatif\n\nComplétez : (a) ¿___ años tienes? (b) ¿___ vives? — En Lyon. (c) ¿___ es tu película favorita? (d) ¿___ es ese chico? — Es mi primo. (e) ¿___ vas a Madrid? — El lunes. (f) ¿___ estás? — Muy bien.\n\n```solution-text\n(a) ¿Cuántos años tienes?\n(b) ¿Dónde vives?\n(c) ¿Cuál es tu película favorita?   (« cuál » + ser)\n(d) ¿Quién es ese chico?\n(e) ¿Cuándo vas a Madrid?\n(f) ¿Cómo estás?\n```\n\n### Exercice 2 — Trouvez la question\n\nÉcrivez la question correspondant à la réponse (tutoiement) : (a) Soy de Marsella. (b) Vivo con mi novia. (c) Tengo dos hermanas. (d) Porque me encanta la cultura española. (e) Mi número es el 655 12 34 56.\n\n```solution-text\n(a) ¿De dónde eres?\n(b) ¿Con quién vives?\n(c) ¿Cuántas hermanas tienes? / ¿Tienes hermanos?\n(d) ¿Por qué estudias / aprendes español?\n(e) ¿Cuál es tu número de teléfono?\n```\n\n### Exercice 3 — Corrigez\n\nChaque question contient une erreur : (a) ¿Qué es tu dirección? (b) ¿Cuántos de hermanos tienes? (c) ¿Donde está el museo? (d) ¿Porqué no vienes?\n\n```solution-text\n(a) ¿Cuál es tu dirección?\n(b) ¿Cuántos hermanos tienes?   (pas de « de »)\n(c) ¿Dónde está el museo?       (accent obligatoire)\n(d) ¿Por qué no vienes?          (deux mots, avec accent)\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "e320958c-a5c7-5f58-b3d8-8fb32dea505a",
+    "title": "Quiz — Le temps, les goûts et les questions",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "c1dc1022-2eb5-5f7c-b0ee-e50797fb630f",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Il est 1 h 30. Que dites-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "33b73e8f-3b47-51df-9b45-fe18941d8343",
+        "position": 1,
+        "label": "Son las una y media."
+       },
+       {
+        "id": "0c51114d-c635-5139-b2de-70e9a8d1d2de",
+        "position": 2,
+        "label": "Es la una y media."
+       },
+       {
+        "id": "9056fe85-1e91-5a27-ac70-6bdf79dedb86",
+        "position": 3,
+        "label": "Es una y media."
+       },
+       {
+        "id": "27483352-f537-5060-a623-c60ae33125b9",
+        "position": 4,
+        "label": "Son la una y treinta."
+       }
+      ],
+      "correct": [
+       "0c51114d-c635-5139-b2de-70e9a8d1d2de"
+      ],
+      "explanation": "Pour une heure, on dit « es la una » au singulier. Toutes les autres heures prennent « son las »."
+     },
+     {
+      "id": "3dd78d36-3890-5e75-a6c0-567cce368732",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment dit-on « Il est cinq heures moins le quart » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "51cfe545-14ab-53a5-97fe-643f81f040bb",
+        "position": 1,
+        "label": "Son las cuatro y cuarto."
+       },
+       {
+        "id": "aa8e9e56-7ed3-5409-a2ab-cdb8c4173750",
+        "position": 2,
+        "label": "Son las cinco y cuarto."
+       },
+       {
+        "id": "008ce6a3-5581-5ed3-85ab-56f83ae72edb",
+        "position": 3,
+        "label": "Son las cinco menos cuarto."
+       },
+       {
+        "id": "6754afed-4a97-5a60-b874-6bfe8f1b9cb0",
+        "position": 4,
+        "label": "Son las cuatro menos cuarto."
+       }
+      ],
+      "correct": [
+       "008ce6a3-5581-5ed3-85ab-56f83ae72edb"
+      ],
+      "explanation": "Après la demie, on prend l'heure suivante moins les minutes : 4 h 45 = las cinco menos cuarto."
+     },
+     {
+      "id": "fbdfd9eb-6053-54fa-a369-04f9c15f243f",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Comment écrire correctement « lundi 3 mars » dans une phrase espagnole ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3a2ad087-3fe3-5198-9d04-5b32e1206107",
+        "position": 1,
+        "label": "Lunes 3 de Marzo"
+       },
+       {
+        "id": "5e5fd7ec-da15-5022-944b-36f5b56fc6f2",
+        "position": 2,
+        "label": "el lunes 3 de marzo"
+       },
+       {
+        "id": "66d571e4-3af7-5813-acf2-d029ccf07efe",
+        "position": 3,
+        "label": "el Lunes 3 Marzo"
+       },
+       {
+        "id": "454793e8-8c74-5d9d-b5ed-f0985cbc2c09",
+        "position": 4,
+        "label": "el lunes, 3, marzo"
+       }
+      ],
+      "correct": [
+       "5e5fd7ec-da15-5022-944b-36f5b56fc6f2"
+      ],
+      "explanation": "Les jours et les mois s'écrivent sans majuscule, et on relie le jour et le mois avec « de »."
+     },
+     {
+      "id": "f9a31db1-60f2-5683-a318-0983912c95b5",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Comment dit-on 500 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a3585a34-f471-5497-901a-bd5a6c7d3c70",
+        "position": 1,
+        "label": "cincocientos"
+       },
+       {
+        "id": "b84c7d7b-6711-5ae2-8598-ccaf8cae8abe",
+        "position": 2,
+        "label": "quinientos"
+       },
+       {
+        "id": "7fb48193-08f3-5e03-9155-d49241dfaa6a",
+        "position": 3,
+        "label": "cinco cientos"
+       },
+       {
+        "id": "e27e4fc0-499f-5d26-9b8b-890c41dfe183",
+        "position": 4,
+        "label": "quinentos"
+       }
+      ],
+      "correct": [
+       "b84c7d7b-6711-5ae2-8598-ccaf8cae8abe"
+      ],
+      "explanation": "500 est irrégulier : quinientos. Même chose pour 700 (setecientos) et 900 (novecientos)."
+     },
+     {
+      "id": "34144c17-0c75-5343-a24c-d7fa27129647",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Complétez : « Me ___ las películas de terror. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7276bcf4-de6d-5e9e-8663-2e7c1860d7f3",
+        "position": 1,
+        "label": "gusta"
+       },
+       {
+        "id": "28ea4291-4bae-5e0b-8931-21329fd5d61c",
+        "position": 2,
+        "label": "gusto"
+       },
+       {
+        "id": "54db8663-7489-52ba-afa7-948c35aa17bf",
+        "position": 3,
+        "label": "gustan"
+       },
+       {
+        "id": "bd868f36-a10b-5d57-8479-cd277291ad23",
+        "position": 4,
+        "label": "gustas"
+       }
+      ],
+      "correct": [
+       "54db8663-7489-52ba-afa7-948c35aa17bf"
+      ],
+      "explanation": "« gustar » s'accorde avec ce qui plaît : « las películas » est pluriel, donc « gustan »."
+     },
+     {
+      "id": "2c1ec46c-8696-5e2f-b688-8b6c9631ccb6",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Votre amie dit « No me gusta el café ». Vous non plus. Que répondez-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c86abd6d-cf2c-5d3f-a1f7-ec5148d192cb",
+        "position": 1,
+        "label": "A mí también."
+       },
+       {
+        "id": "7da85634-4250-59e4-bbab-c18ff221c7a1",
+        "position": 2,
+        "label": "Yo tampoco."
+       },
+       {
+        "id": "d8eebc37-1c0e-5e1d-bd0e-04183e7942e4",
+        "position": 3,
+        "label": "A mí tampoco."
+       },
+       {
+        "id": "8a5ba4ca-5e46-5d7a-aa3d-388382b122d8",
+        "position": 4,
+        "label": "A mí sí."
+       }
+      ],
+      "correct": [
+       "d8eebc37-1c0e-5e1d-bd0e-04183e7942e4"
+      ],
+      "explanation": "On réagit à « gustar » avec « a mí ». Pour partager un goût négatif, on dit « a mí tampoco » (moi non plus)."
+     },
+     {
+      "id": "e49229fe-a55e-5168-aeb2-a4838487bcd8",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Complétez : « A mis padres ___ gusta viajar. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6ee6b6f9-b32c-5aa1-8e4a-cead2e0c7a53",
+        "position": 1,
+        "label": "le"
+       },
+       {
+        "id": "5ee500d8-d680-5683-83c1-28ff4980d8df",
+        "position": 2,
+        "label": "les"
+       },
+       {
+        "id": "8456ab27-2f60-5569-8b38-1ba10af24ebc",
+        "position": 3,
+        "label": "se"
+       },
+       {
+        "id": "2ec0f8b6-a8e2-51f0-a62b-6542795726bf",
+        "position": 4,
+        "label": "lo"
+       }
+      ],
+      "correct": [
+       "5ee500d8-d680-5683-83c1-28ff4980d8df"
+      ],
+      "explanation": "Pour « ellos » (mis padres), le pronom est « les ». Le verbe reste au singulier car ce qui plaît est un infinitif."
+     },
+     {
+      "id": "40697e65-0d00-5130-80f3-56bf0c6a9779",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle question est correcte pour demander l'adresse de quelqu'un ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a7b3d56f-9d92-5f73-9817-339ad140a53c",
+        "position": 1,
+        "label": "¿Qué es tu dirección?"
+       },
+       {
+        "id": "014a6213-500a-5669-808e-e120151eca60",
+        "position": 2,
+        "label": "¿Cuál es tu dirección?"
+       },
+       {
+        "id": "80ffd0e5-4251-53f7-a82f-dd933dae7333",
+        "position": 3,
+        "label": "¿Cómo es tu dirección?"
+       },
+       {
+        "id": "15849e4a-8fd7-52e2-8e6d-b7477b058dda",
+        "position": 4,
+        "label": "¿Cual es tu dirección?"
+       }
+      ],
+      "correct": [
+       "014a6213-500a-5669-808e-e120151eca60"
+      ],
+      "explanation": "Pour identifier une information parmi d'autres avec « ser », on emploie « cuál », avec accent : ¿Cuál es tu dirección?"
+     },
+     {
+      "id": "f36289bf-a6ee-5a26-b24c-fdb644306417",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quelles questions sont correctement écrites ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ef1ee816-116d-5ce3-acec-dfdff6c998bb",
+        "position": 1,
+        "label": "¿Cuántos hermanos tienes?"
+       },
+       {
+        "id": "e8fe66a2-23db-58a0-be5c-208df45396ad",
+        "position": 2,
+        "label": "¿Con quién vives?"
+       },
+       {
+        "id": "b2003ad7-11d1-54d0-bbc7-71a09dd9a113",
+        "position": 3,
+        "label": "¿Porque estudias español?"
+       },
+       {
+        "id": "691e72b6-9abe-5b2b-a3ae-b9fe7dbba9e7",
+        "position": 4,
+        "label": "¿Dónde vive tu hermana?"
+       }
+      ],
+      "correct": [
+       "ef1ee816-116d-5ce3-acec-dfdff6c998bb",
+       "e8fe66a2-23db-58a0-be5c-208df45396ad",
+       "691e72b6-9abe-5b2b-a3ae-b9fe7dbba9e7"
+      ],
+      "explanation": "« ¿Por qué? » (pourquoi) s'écrit en deux mots avec accent ; « porque » (parce que) sert à répondre."
+     },
+     {
+      "id": "99a5f0b1-3dbe-579f-ac24-d3bc0f738131",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "En Espagne, « una tortilla » désigne le plus souvent une omelette.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2551fd92-7c51-55f0-a16a-eda9e477d0f5",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "cbbf5d92-e20d-5d31-b8ae-c5fd187087bd",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "2551fd92-7c51-55f0-a16a-eda9e477d0f5"
+      ],
+      "explanation": "Vrai : en Espagne, la « tortilla de patatas » est une omelette aux pommes de terre. Au Mexique, la tortilla est une galette de maïs ou de blé."
+     }
+    ]
+   }
+  },
+  {
+   "id": "d413b880-697f-57d0-9ca7-f8cd9e72e33a",
+   "position": 5,
+   "title": "En situation : restaurant, achats et voyage",
+   "description": "Commander, acheter, se repérer en ville, se déplacer, se loger, puis mini-projet de dialogue.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "c6a41f25-9e7a-5363-88ff-3fef083ebfa3",
+     "slug": "restaurant-achats",
+     "title": "Au restaurant et dans les magasins",
+     "summary": "Commander, demander l'addition, acheter, couleurs, tailles et prix.",
+     "content_md": "## Au bar et au restaurant : les mots clés\n\n| Espagnol | Français |\n|---|---|\n| *el camarero / la camarera* | le serveur / la serveuse |\n| *la carta* | la carte, le menu (liste des plats) |\n| *el menú del día* | le menu du jour (formule à prix fixe) |\n| *el primer plato* (*de primero*) | l'entrée, le premier plat |\n| *el segundo plato* (*de segundo*) | le plat principal |\n| *el postre* | le dessert |\n| *la bebida* | la boisson |\n| *la cuenta* | l'addition |\n| *la propina* | le pourboire |\n| *la tapa* / *la ración* | petite portion / portion plus grande à partager |\n\nEn Amérique latine, le serveur s'appelle selon les pays *el mesero* (Mexique, notamment) ou *el mozo* (Argentine, notamment).\n\n> Faux ami : *la carta* est la carte du restaurant (et aussi une lettre), mais une carte bancaire se dit *la tarjeta*. *El menú* désigne souvent, en Espagne, la formule du jour plutôt que la liste des plats.\n\nBeaucoup de restaurants espagnols proposent à midi un *menú del día* : un premier plat, un second plat, un dessert ou un café, avec pain et boisson, à prix fixe. Les tarifs varient beaucoup selon les lieux.\n\n## Réserver une table\n\n```text\n— Restaurante El Olivo, ¿dígame?\n— Hola, buenas tardes. Quería reservar una mesa para cuatro personas, para el sábado.\n— ¿A qué hora?\n— A las nueve y media, por favor.\n— ¿A nombre de quién?\n— A nombre de Martin.\n— Perfecto, señor Martin. Hasta el sábado.\n\n— Restaurant El Olivo, j'écoute ?\n— Bonjour. Je voudrais réserver une table pour quatre personnes, pour samedi.\n— À quelle heure ?\n— À neuf heures et demie, s'il vous plaît.\n— À quel nom ?\n— Au nom de Martin.\n— Parfait, monsieur Martin. À samedi.\n```\n\n*¿Dígame?* (littéralement « dites-moi ») est une façon courante de répondre au téléphone en Espagne. *Quería* (« je voulais ») s'utilise comme formule de politesse pour « je voudrais » ; *quisiera* a le même sens.\n\n## Commander\n\nLe serveur vous demande :\n\n```text\n¿Qué van a tomar?              Qu'est-ce que vous allez prendre ? (à plusieurs, vouvoiement)\n¿Qué le pongo?                 Qu'est-ce que je vous sers ? (au bar, en Espagne)\n¿Y de beber?                   Et comme boisson ?\n¿Algo más?                     Autre chose ?\n```\n\nVous répondez :\n\n```text\nDe primero, quiero una ensalada mixta.     En entrée, je voudrais une salade composée.\nDe segundo, pollo asado, por favor.        En plat, du poulet rôti, s'il vous plaît.\nPara mí, el pescado del día.               Pour moi, le poisson du jour.\n¿Me pone una caña, por favor?              Vous me servez une petite bière pression ? (Espagne)\nUn agua sin gas, por favor.                Une eau plate, s'il vous plaît.\nNada más, gracias.                         Rien d'autre, merci.\n```\n\n> *¿Me pone…?* (littéralement « Vous me mettez… ? ») est la formule typique des bars et des commerces en Espagne. Elle est polie et très naturelle. *Quiero…* (« je veux ») est correct à condition d'ajouter *por favor*.\n\nPour poser des questions sur un plat ou signaler un besoin :\n\n```text\n¿Qué lleva el gazpacho?                    Qu'y a-t-il dans le gazpacho ?\n¿Tienen platos vegetarianos?               Avez-vous des plats végétariens ?\nSoy alérgico / alérgica a los frutos secos.   Je suis allergique aux fruits à coque.\n¿Me trae otra botella de agua?             Vous m'apportez une autre bouteille d'eau ?\n```\n\n## Payer\n\n```text\nLa cuenta, por favor.                  L'addition, s'il vous plaît.\n¿Me trae la cuenta, por favor?         Vous m'apportez l'addition, s'il vous plaît ?\n¿Puedo pagar con tarjeta?              Je peux payer par carte ?\n— Sí, claro. / — Solo en efectivo.     — Oui, bien sûr. / — Seulement en espèces.\nInvito yo.                             C'est moi qui invite.\n```\n\n## Les commerces\n\n| Commerce | Ce qu'on y achète |\n|---|---|\n| *la panadería* | le pain (*una barra de pan*, une baguette) |\n| *la frutería* | les fruits et légumes |\n| *la carnicería* / *la pescadería* | la viande / le poisson |\n| *el supermercado*, *el mercado* | un peu de tout |\n| *la farmacia* | les médicaments |\n| *la tienda de ropa* | les vêtements |\n| *la zapatería* | les chaussures |\n\nLes quantités : *un kilo de naranjas*, *medio kilo de tomates*, *cien gramos de jamón*, *una docena de huevos*, *una botella de aceite*, *un paquete de arroz*, *una lata de atún* (une boîte de thon).\n\n```text\n— Hola, buenos días. ¿Qué le pongo?\n— Un kilo de tomates y medio kilo de fresas, por favor.\n— ¿Algo más?\n— No, nada más. ¿Cuánto es?\n— Son cuatro euros con ochenta.\n\n— Bonjour. Qu'est-ce que je vous sers ?\n— Un kilo de tomates et une livre de fraises, s'il vous plaît.\n— Autre chose ?\n— Non, rien d'autre. Combien je vous dois ?\n— Ça fait quatre euros quatre-vingts.\n```\n\nLes prix : *4,80 €* se dit *cuatro euros con ochenta* ou simplement *cuatro ochenta*. Comme en français, la virgule sépare les décimales. *¿Cuánto cuesta?* (un article), *¿Cuánto cuestan?* (plusieurs), *¿Cuánto es?* (le total). *Barato* = bon marché, *caro* = cher, *las rebajas* = les soldes.\n\n## Acheter des vêtements\n\n| Vêtement | | Couleur | |\n|---|---|---|---|\n| *la camisa* | la chemise | *blanco / blanca* | blanc |\n| *la camiseta* | le tee-shirt | *negro / negra* | noir |\n| *los pantalones* | le pantalon | *rojo / roja* | rouge |\n| *la falda* | la jupe | *azul* | bleu |\n| *el vestido* | la robe | *verde* | vert |\n| *la chaqueta* | la veste | *amarillo / amarilla* | jaune |\n| *el abrigo* | le manteau | *gris* | gris |\n| *los zapatos* | les chaussures | *marrón* | marron |\n\nLes couleurs s'accordent comme des adjectifs : *una camisa blanca*, *unos zapatos negros*, *unos pantalones grises*. *Rosa* et *naranja* sont le plus souvent invariables : *una falda rosa*, *unos calcetines naranja*.\n\n```text\n— ¿Puedo ayudarle?                          — Je peux vous aider ?\n— Sí, busco una chaqueta azul.              — Oui, je cherche une veste bleue.\n— ¿Qué talla tiene?                         — Quelle taille faites-vous ?\n— La 40. ¿Puedo probármela?                 — Du 40. Je peux l'essayer ?\n— Claro, los probadores están al fondo.     — Bien sûr, les cabines sont au fond.\n...\n— Me queda un poco pequeña. ¿Tiene una talla más grande?\n                                            — Elle est un peu petite pour moi. Vous avez la taille au-dessus ?\n— Sí, aquí tiene la 42.                     — Oui, voici le 42.\n— Perfecto, me la llevo.                    — Parfait, je la prends.\n```\n\n*La talla* sert pour les vêtements ; pour les chaussures, on parle de *número* : *¿Qué número calza?* (« Quelle pointure faites-vous ? »). *Me queda bien / grande / pequeño* (« ça me va bien / c'est trop grand / trop petit ») et *me lo llevo / me la llevo* (« je le / la prends ») sont des formules à retenir telles quelles.\n\n## À retenir\n\n- *la carta* (la carte), *el menú del día* (formule), *la cuenta* (l'addition), *la tarjeta* (carte bancaire).\n- Formules polies : *Quería / Quisiera…*, *¿Me pone…?*, *Para mí…*, *De primero… de segundo…*\n- *¿Cuánto cuesta / cuestan / es?* — *Son cuatro euros con ochenta.*\n- Quantités : *un kilo de*, *medio kilo de*, *una botella de*.\n- Vêtements : *la talla*, *el número* (chaussures), *¿Puedo probármelo/la?*, *me lo / me la llevo*.\n\n## Exercices\n\n### Exercice 1 — Au restaurant\n\nQue dites-vous ? (a) Vous voulez réserver une table pour deux à 21 h. (b) Vous commandez une soupe en entrée et du poisson en plat. (c) Vous demandez l'addition. (d) Vous demandez si on peut payer par carte.\n\n```solution-text\n(a) Quería reservar una mesa para dos personas a las nueve.\n(b) De primero, una sopa, y de segundo, pescado, por favor.\n(c) La cuenta, por favor. / ¿Me trae la cuenta, por favor?\n(d) ¿Puedo pagar con tarjeta?\n```\n\n### Exercice 2 — Au marché\n\nÉcrivez un petit dialogue : vous achetez un kilo d'oranges et une douzaine d'œufs, vous demandez le prix total, le vendeur répond 5,20 €.\n\n```solution-text\n— Hola, buenos días. ¿Qué le pongo?\n— Un kilo de naranjas y una docena de huevos, por favor.\n— ¿Algo más?\n— No, nada más, gracias. ¿Cuánto es?\n— Son cinco euros con veinte.\n```\n\n### Exercice 3 — Accordez la couleur\n\n(a) una camisa (blanco) (b) unos pantalones (negro) (c) una chaqueta (azul) (d) unas faldas (rojo) (e) un abrigo (gris)\n\n```solution-text\n(a) una camisa blanca\n(b) unos pantalones negros\n(c) una chaqueta azul      (invariable en genre)\n(d) unas faldas rojas\n(e) un abrigo gris\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "fae1a173-9784-52f3-806e-9c1266ef24cf",
+     "slug": "ville-transports-logement",
+     "title": "En ville : se repérer, se déplacer, se loger",
+     "summary": "hay / estar, prépositions de lieu, directions, transports, logement et hôtel.",
+     "content_md": "## La ville : vocabulaire de base\n\n| Espagnol | Français |\n|---|---|\n| *la calle* / *la avenida* / *la plaza* | la rue / l'avenue / la place |\n| *el barrio* / *el centro* | le quartier / le centre-ville |\n| *el banco* / *el cajero* | la banque / le distributeur de billets |\n| *el ayuntamiento* | la mairie |\n| *la oficina de turismo* | l'office de tourisme |\n| *la estación de tren* / *de autobuses* | la gare / la gare routière |\n| *la parada de autobús* | l'arrêt de bus |\n| *la esquina* | le coin (de la rue) |\n| *el semáforo* | le feu (de circulation) |\n\n## *Hay* ou *estar* ?\n\nDeux structures servent à situer les choses. Elles ne sont pas interchangeables :\n\n| | ***hay*** (il y a) | ***estar*** (être, se trouver) |\n|---|---|---|\n| sert à | dire qu'une chose **existe** quelque part | dire **où** se trouve une chose déjà identifiée |\n| suivi de | *un, una, unos, unas*, un nombre, ou un nom sans article | *el, la, los, las*, un nom propre, *mi, tu…* |\n| forme | invariable : *hay* | s'accorde : *está / están* |\n\n```text\n¿Hay una farmacia por aquí?                 Y a-t-il une pharmacie par ici ?\n— Sí, hay una en la calle Mayor.            — Oui, il y en a une rue Mayor.\nEn mi barrio hay dos supermercados.         Dans mon quartier, il y a deux supermarchés.\nNo hay agua caliente.                       Il n'y a pas d'eau chaude.\n\n¿Dónde está la farmacia Sol?                Où est la pharmacie Sol ?\n— Está al lado del banco.                   — Elle est à côté de la banque.\nLos servicios están al fondo.               Les toilettes sont au fond.\n```\n\n> Erreur à éviter : *Hay la estación cerca* est incorrect. Avec un article défini, il faut *estar* : *La estación está cerca*. *Hay* ne varie jamais : *hay un banco*, *hay tres bancos*.\n\n## Situer : les prépositions de lieu\n\n| Espagnol | Français |\n|---|---|\n| *cerca de* / *lejos de* | près de / loin de |\n| *al lado de* | à côté de |\n| *enfrente de* | en face de |\n| *delante de* / *detrás de* | devant / derrière |\n| *entre … y …* | entre … et … |\n| *a la derecha de* / *a la izquierda de* | à droite de / à gauche de |\n| *en la esquina* | au coin |\n| *encima de* / *debajo de* | sur, au-dessus de / sous |\n\nN'oubliez pas les contractions : *al lado **del** museo*, *enfrente **del** hotel*.\n\n```text\nEl hotel está enfrente de la estación, entre el banco y una cafetería.\nL'hôtel est en face de la gare, entre la banque et un café.\n```\n\n## Demander et indiquer le chemin\n\n```text\nPerdone, ¿para ir a la catedral?           Excusez-moi, pour aller à la cathédrale ?\n¿Dónde está la parada del autobús 12?      Où est l'arrêt du bus 12 ?\n¿Está lejos?                               C'est loin ?\n— No, está a cinco minutos andando.        — Non, c'est à cinq minutes à pied.\n```\n\nPour donner des indications, on utilise l'impératif. Retenez les formes suivantes comme des formules :\n\n| Vouvoiement (*usted*) | Tutoiement (*tú*) | Sens |\n|---|---|---|\n| *Siga (todo) recto.* | *Sigue (todo) recto.* | Continuez tout droit. |\n| *Gire a la derecha.* | *Gira a la derecha.* | Tournez à droite. |\n| *Tome la primera calle a la izquierda.* | *Toma la primera calle a la izquierda.* | Prenez la première rue à gauche. |\n| *Cruce la plaza.* | *Cruza la plaza.* | Traversez la place. |\n\nEn Espagne, on dit aussi *coja* / *coge* (« prenez / prends ») ; en Amérique latine, préférez *tome* / *toma*, et *derecho* au lieu de *recto* (*Siga derecho*).\n\n```text\n— Perdone, ¿hay un cajero cerca?\n— Sí. Siga recto hasta el semáforo y gire a la derecha. El cajero está\n  en la esquina, enfrente de la farmacia.\n— Muchas gracias.\n— De nada.\n\n— Excusez-moi, il y a un distributeur près d'ici ?\n— Oui. Continuez tout droit jusqu'au feu et tournez à droite. Le distributeur est\n  au coin, en face de la pharmacie.\n— Merci beaucoup.\n— De rien.\n```\n\n## Les transports\n\n| Espagnol | Français |\n|---|---|\n| *el tren*, *el metro*, *el autobús*, *el avión* | le train, le métro, le bus, l'avion |\n| *el billete* (Amérique : *el boleto*) | le billet, le ticket |\n| *de ida* / *de ida y vuelta* | aller simple / aller-retour |\n| *el andén* | le quai |\n| *la salida* / *la llegada* | le départ (ou la sortie) / l'arrivée |\n| *el retraso* | le retard |\n| *el aeropuerto* | l'aéroport |\n\n```text\nUn billete de ida y vuelta para Toledo, por favor.     Un aller-retour pour Tolède, s'il vous plaît.\n¿A qué hora sale el próximo tren?                      À quelle heure part le prochain train ?\n¿De qué andén sale?                                    De quel quai part-il ?\n¿Cuánto tarda el viaje?                                Combien de temps dure le trajet ?\n— Tarda una hora y media, más o menos.                 — Environ une heure et demie.\n¿Este autobús va al centro?                            Ce bus va au centre ?\n```\n\n> *Salir* (partir) et *llegar* (arriver) sont les deux verbes clés des horaires : *El avión sale a las diez y llega a las doce*. Rappel : *salgo* à la 1re personne.\n\n## Le logement\n\n| Espagnol | Français |\n|---|---|\n| *el piso* | l'appartement (Espagne) ; aussi l'étage |\n| *el apartamento* | l'appartement, souvent petit ou de vacances (Amérique : aussi *el departamento*) |\n| *la casa* | la maison |\n| *el salón* | le salon, la salle de séjour |\n| *la cocina* | la cuisine |\n| *el dormitorio*, *la habitación* | la chambre |\n| *el baño*, *el cuarto de baño* | la salle de bains, les toilettes |\n| *la terraza*, *el balcón* | la terrasse, le balcon |\n| *el ascensor* | l'ascenseur |\n| *la planta baja* | le rez-de-chaussée |\n\n```text\nVivo en un piso en el centro. Está en el tercer piso y no hay ascensor.\nTiene dos dormitorios, un salón, una cocina pequeña y un baño.\nJ'habite dans un appartement au centre-ville. Il est au troisième étage et il n'y a pas d'ascenseur.\nIl a deux chambres, un salon, une petite cuisine et une salle de bains.\n```\n\n## À l'hôtel\n\n```text\n— Buenas tardes. Tengo una reserva a nombre de Lefèvre.\n— Sí, una habitación doble para tres noches. ¿Me deja su pasaporte o su DNI, por favor?\n— Aquí tiene. ¿El desayuno está incluido?\n— Sí, el desayuno es de siete a diez, en la planta baja.\n— ¿Y la contraseña del wifi?\n— Está en la tarjeta, con la llave. Su habitación es la 305, en el tercer piso.\n\n— Bonjour. J'ai une réservation au nom de Lefèvre.\n— Oui, une chambre double pour trois nuits. Vous me laissez votre passeport ou votre pièce d'identité ?\n— Voici. Le petit déjeuner est compris ?\n— Oui, le petit déjeuner est servi de sept à dix heures, au rez-de-chaussée.\n— Et le mot de passe du wifi ?\n— Il est sur la carte, avec la clé. Votre chambre est la 305, au troisième étage.\n```\n\n*El DNI* est la carte nationale d'identité espagnole. *Una habitación individual / doble* = une chambre simple / double. Pour signaler un problème : *No funciona la ducha* (« La douche ne marche pas »), *Hay mucho ruido* (« Il y a beaucoup de bruit »), *No hay toallas* (« Il n'y a pas de serviettes »).\n\n## À retenir\n\n- *hay* + *un / una* / nombre / nom sans article (existence) ; *estar* + *el / la* / nom propre (localisation).\n- *cerca de, lejos de, al lado de, enfrente de, entre… y…* ; *al lado del banco*.\n- *Siga recto, gire a la derecha, tome la primera calle a la izquierda.*\n- *Un billete de ida y vuelta* ; *¿A qué hora sale…? ¿Cuánto tarda?*\n- *el piso* (appartement et étage), *la planta baja* ; *Tengo una reserva a nombre de…*\n\n## Exercices\n\n### Exercice 1 — *hay* ou *está / están* ?\n\nComplétez : (a) En mi calle ___ una panadería. (b) ¿Dónde ___ el museo del Prado? (c) ___ muchos turistas en verano. (d) Los baños ___ al fondo. (e) ¿___ un hospital cerca?\n\n```solution-text\n(a) hay      → existence, « una »\n(b) está     → nom propre / article défini\n(c) Hay      → existence, nom sans article\n(d) están    → article défini, pluriel\n(e) ¿Hay     → existence, « un »\n```\n\n### Exercice 2 — Indiquez le chemin\n\nUn touriste vous demande la gare. Expliquez-lui (vouvoiement) : tout droit, deuxième rue à droite, la gare est en face du parc.\n\n```solution-text\nSiga recto y tome la segunda calle a la derecha. La estación está enfrente del parque.\n(« del » = de + el ; en Espagne, « coja la segunda calle » est aussi possible)\n```\n\n### Exercice 3 — À la gare\n\nTraduisez : (a) Un aller simple pour Séville, s'il vous plaît. (b) À quelle heure arrive le train ? (c) Combien de temps dure le trajet ? (d) De quel quai part le train ?\n\n```solution-text\n(a) Un billete de ida para Sevilla, por favor.\n(b) ¿A qué hora llega el tren?\n(c) ¿Cuánto tarda el viaje?\n(d) ¿De qué andén sale el tren?\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "e228fb7d-a15d-587c-abab-d085b1122c74",
+     "slug": "mini-projet-dialogue",
+     "title": "Mini-projet : se présenter et tenir un dialogue",
+     "summary": "Présentation personnelle et dialogue complet de voyage : hôtel, rue et restaurant.",
+     "content_md": "## Le mini-projet\n\nCette dernière leçon rassemble tout ce que vous avez appris. Vous allez :\n\n1. remplir votre fiche d'identité ;\n2. rédiger et dire votre présentation personnelle ;\n3. jouer un voyage complet en Espagne en trois scènes : l'arrivée à l'hôtel, une demande de chemin, le dîner au restaurant ;\n4. vous évaluer avec une grille.\n\nChaque étape propose un modèle (une correction possible) : essayez d'abord seul, puis comparez. Il n'y a pas une seule bonne réponse ; ce qui compte, c'est que vos phrases soient correctes et compréhensibles.\n\n> Conseil : écrivez d'abord, puis lisez à voix haute, puis essayez de dire le texte **sans le regarder**. Si vous le pouvez, enregistrez-vous avec votre téléphone et réécoutez-vous en vérifiant la prononciation (*jota*, *r* roulé, accent tonique).\n\n## Étape 1 — Votre fiche d'identité\n\nRépondez par une phrase complète à chaque question.\n\n```text\n1. ¿Cómo te llamas?\n2. ¿De dónde eres? ¿Dónde vives?\n3. ¿Cuántos años tienes?\n4. ¿A qué te dedicas?\n5. ¿Cómo es tu familia?\n6. ¿Qué te gusta hacer en tu tiempo libre?\n7. ¿Por qué aprendes español?\n```\n\n```solution-text\nExemple (Sophie) :\n1. Me llamo Sophie Lambert.\n2. Soy francesa, de Rennes, pero vivo en Toulouse.\n3. Tengo treinta y un años.\n4. Soy enfermera. Trabajo en un hospital.\n5. Estoy casada y tengo un hijo de cuatro años. Mis padres viven en Bretaña.\n6. Me gusta leer, cocinar y nadar. Me encanta viajar.\n7. Porque quiero viajar por España y Latinoamérica, y porque me gusta mucho la lengua.\nPoints de contrôle : « tener » pour l'âge, « treinta y un años » (un devant un nom masculin),\npas d'article devant « enfermera », « me gusta » + infinitif.\n```\n\n## Étape 2 — Votre présentation personnelle\n\nTransformez votre fiche en un texte suivi de 8 à 10 phrases. Utilisez des liens simples : *y* (et), *pero* (mais), *porque* (parce que), *también* (aussi), *normalmente* (d'habitude). Ajoutez une phrase sur votre journée type et une sur un projet (*ir a* + infinitif).\n\n```solution-text\n¡Hola! Me llamo Sophie y soy francesa. Soy de Rennes, pero vivo en Toulouse desde hace\ncinco años. Tengo treinta y un años. Soy enfermera y trabajo en un hospital del centro.\nEstoy casada y tengo un hijo, Léo, que tiene cuatro años.\nNormalmente me levanto a las seis y media y empiezo a trabajar a las siete y media.\nPor la tarde juego con mi hijo y a veces voy a la piscina. Me encanta cocinar, pero no\nme gusta nada hacer la compra.\nEstudio español porque quiero viajar. Este verano voy a ir a Andalucía con mi familia.\n¡Hasta pronto!\n\nRemarques : « desde hace cinco años » = « depuis cinq ans » (formule utile) ;\n« empiezo » (diphtongue), « juego » (u → ue), « voy a ir » (futur proche).\n```\n\n## Étape 3 — Scène 1 : l'arrivée à l'hôtel\n\nSituation : vous arrivez à l'hôtel Mirador, à Granada (Grenade). Vous avez réservé une chambre double pour deux nuits. Vous voulez savoir si le petit déjeuner est compris et à quelle heure il est servi, et vous demandez le mot de passe du wifi. Écrivez le dialogue avec le réceptionniste (*el recepcionista*), au vouvoiement.\n\n```solution-text\nRecepcionista: Buenas tardes, bienvenida al hotel Mirador.\nSophie: Buenas tardes. Tengo una reserva a nombre de Lambert.\nRecepcionista: Un momento... Sí, una habitación doble para dos noches. ¿Me deja su pasaporte, por favor?\nSophie: Aquí tiene. ¿El desayuno está incluido?\nRecepcionista: Sí, está incluido. Es de siete y media a diez y media, en la planta baja.\nSophie: Perfecto. ¿Y cuál es la contraseña del wifi?\nRecepcionista: Está aquí, en la tarjeta. Su habitación es la 214, en el segundo piso. El ascensor está a la izquierda.\nSophie: Muchas gracias.\nRecepcionista: A usted. ¡Que disfrute de su estancia!\n\nPoints de contrôle : « a nombre de », « ¿cuál es…? » pour la contraseña, « estar » pour situer l'ascenseur.\n« ¡Que disfrute de su estancia! » (« Bon séjour ! ») est une formule toute faite.\n```\n\n## Étape 4 — Scène 2 : demander son chemin\n\nSituation : le lendemain, vous cherchez la cathédrale. Vous abordez une passante, vous demandez s'il y a une cathédrale près d'ici, si c'est loin, et elle vous explique le chemin. Vous remerciez.\n\n```solution-text\nSophie: Perdone, ¿la catedral está cerca de aquí?\nSeñora: Sí, está a diez minutos andando.\nSophie: ¿Me puede explicar cómo llegar?\nSeñora: Claro. Siga recto por esta calle hasta la plaza. Cruce la plaza y tome\n        la primera calle a la derecha. La catedral está al final de la calle, al lado\n        de una farmacia.\nSophie: ¿Hay también una oficina de turismo por aquí?\nSeñora: Sí, hay una enfrente de la catedral.\nSophie: Muchas gracias, muy amable.\nSeñora: De nada. ¡Buen día!\n\nPoints de contrôle : « está » pour la cathédrale (lieu identifié), « hay una » pour l'office de tourisme\n(existence), impératifs au vouvoiement (siga, cruce, tome), « al lado de », « enfrente de ».\n```\n\n## Étape 5 — Scène 3 : le dîner au restaurant\n\nSituation : le soir, vous dînez avec une amie espagnole, Carmen. Vous demandez une table pour deux, vous commandez une entrée, un plat, des boissons et un dessert, vous posez une question sur un plat, puis vous demandez l'addition et payez par carte. Intégrez au moins une phrase avec *gustar* et une question avec un mot interrogatif.\n\n```solution-text\nCamarero: Buenas noches. ¿Cuántas personas son?\nSophie: Somos dos. ¿Tienen una mesa en la terraza?\nCamarero: Sí, aquella mesa está libre. Aquí tienen la carta.\n...\nCamarero: ¿Qué van a tomar?\nCarmen: Yo, de primero, gazpacho, y de segundo, el pescado del día.\nSophie: ¿Qué lleva la ensalada de la casa?\nCamarero: Lleva lechuga, tomate, cebolla, atún y huevo.\nSophie: Muy bien. Para mí, de primero, la ensalada de la casa. De segundo, quería\n        el pollo asado, por favor.\nCamarero: ¿Y de beber?\nCarmen: Una botella de agua y dos copas de vino tinto, por favor.\n...\nCamarero: ¿Les gusta la comida?\nSophie: Sí, ¡la comida está muy rica! Me encanta el pollo.\nCamarero: ¿Van a tomar postre?\nCarmen: Yo no, gracias. Un café solo.\nSophie: Para mí, un flan, por favor.\n...\nSophie: ¿Nos trae la cuenta, por favor? ¿Puedo pagar con tarjeta?\nCamarero: Sí, claro.\nCarmen: ¡No, no! Invito yo.\nSophie: Bueno, gracias. La próxima vez invito yo.\n\nPoints de contrôle : « de primero / de segundo », « quería », « ¿Qué lleva…? »,\n« está muy rica » (estar + rico = délicieux), « les gusta » (ustedes), « aquella mesa »\n(démonstratif de la distance), « una copa de vino » (un verre à pied ; « un vaso » est un verre ordinaire).\n« un café solo » = un café noir, sans lait (Espagne).\n```\n\n## Étape 6 — L'oral\n\nChoisissez une des trois scènes et jouez-la à voix haute, si possible avec un partenaire (vous prenez les deux rôles sinon). Ensuite, présentez-vous oralement pendant une minute environ, sans lire. Vérifiez particulièrement :\n\n- l'accent tonique : *ha-BLAR*, *res-tau-RAN-te*, *ca-te-DRAL*, *ha-bi-ta-CIÓN* ;\n- les sons propres à l'espagnol : *jota* (*gente*, *Juan*), *r* roulé (*perro*, *rico*), *ñ* (*España*), *ll* (*calle*) ;\n- les *e* finaux bien prononcés : *noche*, *leche*, *grande*.\n\n## Grille d'auto-évaluation\n\n| Critère | Je sais faire | À revoir |\n|---|---|---|\n| Saluer, me présenter, dire mon âge et ma profession | | Module 1 |\n| Choisir entre *ser* et *estar* | | Module 2, leçon 2 |\n| Accorder articles, noms et adjectifs ; utiliser les possessifs | | Module 2 |\n| Conjuguer au présent les verbes réguliers et irréguliers fréquents | | Module 3 |\n| Parler d'un projet avec *ir a* + infinitif | | Module 3, leçon 2 |\n| Dire l'heure et la date | | Module 4, leçon 1 |\n| Exprimer mes goûts avec *gustar* | | Module 4, leçon 2 |\n| Poser des questions avec les mots interrogatifs | | Module 4, leçon 3 |\n| Commander, acheter, demander un prix | | Module 5, leçon 1 |\n| Demander et comprendre un chemin, utiliser *hay* / *estar* | | Module 5, leçon 2 |\n\nSi vous cochez « Je sais faire » pour la plupart des lignes, vous avez atteint les objectifs du niveau A1 visés par cette formation.\n\n## Et après ?\n\nL'étape suivante, le niveau **A2**, vous permettra de raconter des événements passés (le *pretérito perfecto* : *he comido*, « j'ai mangé », et le *pretérito indefinido* : *comí*), de donner des conseils et des instructions avec l'impératif, et d'utiliser les pronoms compléments (*lo, la, le*). En attendant, continuez à pratiquer : lisez des textes simples, écoutez des podcasts pour débutants, regardez des séries en espagnol avec sous-titres, et parlez dès que possible.\n\n## À retenir\n\n- Une présentation solide réutilise : *me llamo*, *soy de*, *tengo … años*, *soy* + profession, *me gusta*, *voy a* + infinitif.\n- Hôtel : *Tengo una reserva a nombre de…*, *¿El desayuno está incluido?*\n- Rue : *¿Hay … por aquí?*, *¿Dónde está…?*, *Siga recto, gire a la derecha.*\n- Restaurant : *De primero…, de segundo…*, *¿Qué lleva…?*, *La cuenta, por favor.*\n- Écrire, lire à voix haute, puis parler sans support : c'est ainsi que l'on progresse.",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "45be916b-05a4-58e1-8f6c-a0c5080e30e4",
+    "title": "Quiz — En situation",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "c0cf0e2c-b92d-5efa-b2fc-539b0cd7a39d",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Au bar, en Espagne, quelle formule est la plus naturelle pour commander ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2d0fdc7c-7ee9-5f42-9be2-a8a2467d36d1",
+        "position": 1,
+        "label": "¿Me pone un café con leche, por favor?"
+       },
+       {
+        "id": "c97d8e4f-71b7-5db2-85e6-8c411601d215",
+        "position": 2,
+        "label": "Dame café."
+       },
+       {
+        "id": "6753e5a9-75e9-5817-8d3a-cecaf3c74e7a",
+        "position": 3,
+        "label": "Yo quiero café ahora."
+       },
+       {
+        "id": "5008f9eb-0e33-59a2-afc2-4cd52b3225d1",
+        "position": 4,
+        "label": "¿Tiene usted un café para mí dar?"
+       }
+      ],
+      "correct": [
+       "2d0fdc7c-7ee9-5f42-9be2-a8a2467d36d1"
+      ],
+      "explanation": "« ¿Me pone…? » est la formule typique et polie des bars et commerces espagnols."
+     },
+     {
+      "id": "4c7de1d0-cba6-5011-895e-5e111df13af9",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que demandez-vous pour obtenir l'addition ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a11c1c88-cccd-5319-bfc3-31b0d35fe1a6",
+        "position": 1,
+        "label": "La carta, por favor."
+       },
+       {
+        "id": "83b9939a-6158-5513-8959-15216b818177",
+        "position": 2,
+        "label": "La cuenta, por favor."
+       },
+       {
+        "id": "c057e345-9289-5d0a-be1b-b24e07854b40",
+        "position": 3,
+        "label": "La tarjeta, por favor."
+       },
+       {
+        "id": "a835e93c-288f-5b29-ad6d-ac924f44c25c",
+        "position": 4,
+        "label": "La propina, por favor."
+       }
+      ],
+      "correct": [
+       "83b9939a-6158-5513-8959-15216b818177"
+      ],
+      "explanation": "« la cuenta » = l'addition. « la carta » est la carte des plats, « la tarjeta » la carte bancaire et « la propina » le pourboire."
+     },
+     {
+      "id": "59bb7650-56e8-5718-8cd3-4e29d7dbd33e",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Comment dit-on « 4,80 € » au marché ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "335ddab1-f136-5b23-ab9b-562a3887c089",
+        "position": 1,
+        "label": "cuatro euros y ochenta"
+       },
+       {
+        "id": "7b1924f0-fc8a-57d4-a1fd-9868cd4f2052",
+        "position": 2,
+        "label": "cuatro coma ochenta euros con"
+       },
+       {
+        "id": "baad02f2-43b5-568f-a38d-d23f5d682cee",
+        "position": 3,
+        "label": "cuatro euros con ochenta"
+       },
+       {
+        "id": "356f6aeb-d2b6-5ba8-83e2-9d684b16be6f",
+        "position": 4,
+        "label": "cuarenta y ocho euros"
+       }
+      ],
+      "correct": [
+       "baad02f2-43b5-568f-a38d-d23f5d682cee"
+      ],
+      "explanation": "On dit « cuatro euros con ochenta », ou simplement « cuatro ochenta »."
+     },
+     {
+      "id": "965ce0f2-1d42-518a-a623-1774a2766b59",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Complétez : « Busco unos pantalones ___. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c439868a-54f3-5bb5-b0e2-87f8560ad7d7",
+        "position": 1,
+        "label": "negro"
+       },
+       {
+        "id": "c3c519f1-2376-5b22-8558-19a509c00d6f",
+        "position": 2,
+        "label": "negra"
+       },
+       {
+        "id": "1745af6c-caf0-550d-aab3-7fe3c060adc8",
+        "position": 3,
+        "label": "negros"
+       },
+       {
+        "id": "05abc34a-d204-57f8-9a8b-9759f6e2d803",
+        "position": 4,
+        "label": "negras"
+       }
+      ],
+      "correct": [
+       "1745af6c-caf0-550d-aab3-7fe3c060adc8"
+      ],
+      "explanation": "La couleur s'accorde avec le nom : « los pantalones » est masculin pluriel, donc « negros »."
+     },
+     {
+      "id": "e551ceff-46aa-5396-ae13-c0b3b753106b",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Complétez : « ___ una farmacia en la calle Mayor. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e9b61c77-b31a-5c42-a7d1-6e172f6839d8",
+        "position": 1,
+        "label": "Está"
+       },
+       {
+        "id": "87f42d9a-1b2a-5115-989b-42578d6c1f46",
+        "position": 2,
+        "label": "Hay"
+       },
+       {
+        "id": "d4322843-7c22-51ee-b476-3bc2e718b8fc",
+        "position": 3,
+        "label": "Es"
+       },
+       {
+        "id": "ee3e73b4-70df-5ed3-b088-594958688ab4",
+        "position": 4,
+        "label": "Están"
+       }
+      ],
+      "correct": [
+       "87f42d9a-1b2a-5115-989b-42578d6c1f46"
+      ],
+      "explanation": "Pour dire qu'une chose existe quelque part, avec « una », on emploie « hay »."
+     },
+     {
+      "id": "1652b21c-503a-5304-bd2a-1edc66c5edab",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Complétez : « La estación ___ enfrente del parque. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7a9671f4-720e-57ab-a0eb-e2dce1547aa6",
+        "position": 1,
+        "label": "hay"
+       },
+       {
+        "id": "46228ee3-22c0-5f03-a6ee-a6f624775613",
+        "position": 2,
+        "label": "es"
+       },
+       {
+        "id": "bfd1fbfc-6d43-5899-b426-5d8689947144",
+        "position": 3,
+        "label": "está"
+       },
+       {
+        "id": "6bdff83d-390b-5d48-9b3c-9df19916e9db",
+        "position": 4,
+        "label": "tiene"
+       }
+      ],
+      "correct": [
+       "bfd1fbfc-6d43-5899-b426-5d8689947144"
+      ],
+      "explanation": "Pour situer une chose identifiée (article défini « la »), on emploie « estar » : la estación está…"
+     },
+     {
+      "id": "12cc4e8e-06b4-514d-966d-a8dc8dd67330",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que signifie « Siga recto y gire a la izquierda » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "813a3eb4-91ac-57f7-bf97-e12ba9b4c02f",
+        "position": 1,
+        "label": "Continuez tout droit et tournez à gauche."
+       },
+       {
+        "id": "3e1aeedb-8126-5cf9-abc4-4e6e079ac040",
+        "position": 2,
+        "label": "Continuez tout droit et tournez à droite."
+       },
+       {
+        "id": "3fbd1a49-fa0e-55b6-9f82-99376d1a2899",
+        "position": 3,
+        "label": "Traversez et prenez à gauche."
+       },
+       {
+        "id": "a7990bd3-beef-5a5f-9cd1-7b5d3b3f043f",
+        "position": 4,
+        "label": "Faites demi-tour à gauche."
+       }
+      ],
+      "correct": [
+       "813a3eb4-91ac-57f7-bf97-e12ba9b4c02f"
+      ],
+      "explanation": "« seguir recto » = continuer tout droit ; « la izquierda » = la gauche (la droite se dit « la derecha »)."
+     },
+     {
+      "id": "17258595-90a5-5e48-ad58-e212e12ad167",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Vous voulez un billet aller-retour. Que demandez-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "15d1f522-69d9-5fde-bc2e-f2c1ea7b72c1",
+        "position": 1,
+        "label": "Un billete de ida, por favor."
+       },
+       {
+        "id": "9c0f56cb-3cf4-5aed-93a9-63ee4303ec81",
+        "position": 2,
+        "label": "Un billete de vuelta solo, por favor."
+       },
+       {
+        "id": "03e12203-b93b-5efd-9b56-90d0e4215597",
+        "position": 3,
+        "label": "Una tarjeta de ida y vuelta, por favor."
+       },
+       {
+        "id": "149ba98f-68b6-56f0-ab9b-0c50412ed270",
+        "position": 4,
+        "label": "Un billete de ida y vuelta, por favor."
+       }
+      ],
+      "correct": [
+       "149ba98f-68b6-56f0-ab9b-0c50412ed270"
+      ],
+      "explanation": "« de ida y vuelta » = aller-retour ; « de ida » = aller simple. En Amérique latine, on dit souvent « boleto »."
+     },
+     {
+      "id": "9a049040-fe8c-5a30-876a-474007bd9d2c",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quelles phrases peut-on dire à la réception d'un hôtel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "14d2da31-0ae3-548b-9fc0-196441b14a2f",
+        "position": 1,
+        "label": "Tengo una reserva a nombre de Martin."
+       },
+       {
+        "id": "ef979ef0-6456-5ca4-a61e-3647a1f2bfc5",
+        "position": 2,
+        "label": "¿El desayuno está incluido?"
+       },
+       {
+        "id": "f244400b-88e8-5948-bb40-3e168acd270e",
+        "position": 3,
+        "label": "La cuenta del menú del día, por favor."
+       },
+       {
+        "id": "f2f44419-29ed-518b-bd18-db864bd9a6b9",
+        "position": 4,
+        "label": "¿Cuál es la contraseña del wifi?"
+       }
+      ],
+      "correct": [
+       "14d2da31-0ae3-548b-9fc0-196441b14a2f",
+       "ef979ef0-6456-5ca4-a61e-3647a1f2bfc5",
+       "f2f44419-29ed-518b-bd18-db864bd9a6b9"
+      ],
+      "explanation": "Les trois phrases retenues servent à l'arrivée à l'hôtel. « La cuenta del menú del día » n'a pas de sens à la réception."
+     },
+     {
+      "id": "f8b8ae80-4a50-57f3-9be3-f9ab431a71ac",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "En Amérique latine, il vaut mieux dire « tomar el autobús » plutôt que « coger el autobús ».",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2ad6b120-b50c-51df-ba99-049c0db4cc94",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "4e18f2c7-c424-5d3a-be90-21c4aaf9d901",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "2ad6b120-b50c-51df-ba99-049c0db4cc94"
+      ],
+      "explanation": "Vrai : « coger » est neutre en Espagne mais grossier dans plusieurs pays d'Amérique latine, où l'on dit « tomar »."
+     }
+    ]
+   }
+  }
+ ]
+}

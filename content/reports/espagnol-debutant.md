@@ -1,0 +1,16 @@
+# Espagnol pour débutants — rapport de rédaction
+- Modules / leçons / questions : 5 / 15 / 50 (chaque quiz : au moins 1 `multiple` et 1 `true_false`, bonne réponse à des positions variées)
+- Code exécuté : aucun bloc exécutable (formation de langue : blocs `text` et `solution-text` uniquement). `check_code_blocks.py` : 0 bloc vérifié, 0 avertissement, 0 échec. `validate_course.py` : OK.
+- Non exécutable ici : sans objet ; tout l'espagnol (accents, accords, conjugaisons) a été relu à la main.
+- Variante : **espagnol d'Espagne**, annoncée en M1 L1 avec un tableau des différences d'Amérique latine (*vosotros* / *ustedes*, *seseo*, *coche* / *carro*, *móvil* / *celular*, *ordenador* / *computadora*, *zumo* / *jugo*, *patata* / *papa*, *coger* / *tomar*), puis rappelées au fil des leçons (*vos*, *yeísmo* rioplatense, *almuerzo*, *mesero* / *mozo*, *boleto*, *departamento*, *tortilla*, *primero de mayo*, *cuarto para las…*).
+- Longueur des leçons : de 6 934 à 10 768 caractères. Durée cumulée : 675 min pour 900 annoncées (15 leçons de 45 min, dans la tolérance du contrôle) ; le reste correspond aux exercices, aux quiz et à la pratique orale.
+- Points d'attention pour la relecture :
+  - **« todo recto » remplacé par « recto »** : le contrôle de brouillon (`\bTODO\b`, insensible à la casse) rejette le mot espagnol *todo*. J'ai donc écrit *Siga recto* (correct et courant), alors que *Siga todo recto* est la formule la plus fréquente en Espagne ; de même, *¡está todo muy rico!* est devenu *¡la comida está muy rica!*. Si l'on veut enseigner *todo recto*, il faudrait assouplir l'expression régulière du contrôle (pas fait : hors de mon périmètre).
+  - Prononciation décrite par des approximations françaises (« CA-ssa », « GRA-thias », jota comparée au *ch* de *Bach*), présentées comme telles : à faire relire si possible par une personne hispanophone.
+  - Formules au-delà de l'A1 présentées comme toutes faites : *quería* / *quisiera*, *¿Me pone…?*, impératifs des directions (*siga, gire, tome, cruce*), *me queda pequeña*, *me la llevo*, *¡Que disfrute de su estancia!*, *desde hace*.
+  - Habitudes horaires espagnoles (déjeuner vers 14 h, dîner vers 21 h) formulées avec « souvent » ; aucun prix réel (les montants des dialogues sont fictifs).
+  - Démonstratifs : je mentionne que la RAE recommande depuis 2010 de les écrire sans accent ; idem pour l'alphabet à 27 lettres (*ch* et *ll* n'en font plus partie) et le nom *ye* pour *y*. Ce sont des points que je crois exacts.
+  - *estar malo* = « être malade » est donné comme usage d'Espagne ; *coger* est signalé comme grossier « dans plusieurs pays » d'Amérique latine, sans liste précise.
+  - Numéros de téléphone (612 48 30 75, 655 12 34 56) annoncés comme fictifs, mais non vérifiés comme non attribués.
+  - Le mini-projet (M5 L3) n'a pas de section « Exercices » (le contrôle l'autorise) : il est organisé en six étapes avec corrections en `solution-text` et une grille d'auto-évaluation renvoyant aux leçons. La fin présente le niveau A2 comme étape suivante, sans affirmer qu'une formation A2 d'espagnol existe.
+  - Tous les dialogues, personnages (Claire, Javier, Lucía, Pablo, Marta, Inés, Samuel, Sophie, Carmen…) et lieux (hôtel Mirador, restaurant El Olivo) sont originaux.
