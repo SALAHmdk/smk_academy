@@ -1,0 +1,15 @@
+# Anglais A1 — rapport de rédaction
+- Modules / leçons / questions : 5 / 15 / 50 (chaque quiz : au moins 1 `multiple`, 1 `true_false`, bonne réponse à des positions variées)
+- Code exécuté : aucun bloc exécutable (formation de langue : blocs `text` et `solution-text` uniquement). `check_code_blocks.py` : 0 bloc vérifié, 0 avertissement, 0 échec. `validate_course.py` : OK.
+- Non exécutable ici : sans objet ; tout l'anglais a été relu à la main.
+- Variante d'anglais : **britannique**, annoncée une fois (M1 L1) puis cohérente (colour, grey, favourite, neighbour, flat, mobile, maths, lift, take away, ground / first floor, *have got*, *at the weekend*, *Mr / Ms* sans point). Les variantes américaines sont signalées entre parenthèses quand elles sont utiles.
+- Longueur des leçons : de 6 234 à 9 312 caractères (dans la fourchette 6 000 à 11 000).
+- Points d'attention pour la relecture :
+  - Durée cumulée des leçons : 665 min pour 900 annoncées (leçons de 40 à 45 min, comme le demandent les consignes ; c'est dans la tolérance du contrôle). Le reste peut correspondre aux exercices, aux quiz et à la pratique orale.
+  - La prononciation est décrite par des approximations françaises (« hè-lo-ou », « kâânt »), présentées comme telles et sans alphabet phonétique. Elles restent forcément imprécises : à relire par une personne anglophone si possible.
+  - Les pourcentages des adverbes de fréquence (M3 L3) sont présentés explicitement comme un repère visuel, pas comme des valeurs exactes.
+  - Numéros de téléphone : j'ai choisi des plages britanniques que je crois réservées à la fiction (07700 900xxx, 01632 960xxx) ; c'est à confirmer, mais ils sont de toute façon présentés comme fictifs.
+  - Quelques expressions qui dépassent la grammaire A1 sont présentées comme des formules toutes faites : *I'd like*, *Could you…?*, *I'll take it*, *Here you are*.
+  - Le mini-projet (M5 L3) n'a pas de section « Exercices » (le contrôle l'autorise) : il est organisé en étapes, chacune avec sa correction en `solution-text`, et se termine par une grille d'auto-évaluation qui renvoie aux leçons.
+  - La fin de la formation présente le niveau A2 comme l'étape suivante, sans affirmer qu'une formation A2 est déjà publiée.
+  - Tous les dialogues, personnages (Léa Moreau, Tom Hughes, Priya, Daniel…) et textes sont originaux ; les adresses email utilisent `@exemple.fr`.

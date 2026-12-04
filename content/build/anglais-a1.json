@@ -1,0 +1,1903 @@
+{
+ "course": {
+  "slug": "anglais-a1",
+  "title": "Anglais A1",
+  "subtitle": "Comprendre et utiliser des expressions du quotidien.",
+  "description": "Faites vos premiers pas en anglais, même si vous partez de zéro : saluer, vous présenter, parler de votre famille et de votre journée, poser des questions simples, dire l'heure et la date, faire des achats et demander votre chemin. Chaque leçon explique la grammaire en français, donne des exemples traduits, des repères de prononciation et les pièges typiques des francophones. Des exercices corrigés, un quiz par module et un mini-projet final vous permettent de tenir une petite conversation complète.",
+  "level": "debutant",
+  "duration_minutes": 900,
+  "objectives": [
+   "Se présenter et présenter quelqu'un",
+   "Poser des questions simples",
+   "Comprendre des phrases courantes"
+  ],
+  "prerequisites": [
+   "Aucun prérequis"
+  ],
+  "is_premium": false,
+  "position": 56,
+  "status": "published",
+  "id": "2137d872-5fab-535a-8788-5246b575d199",
+  "category_slug": "langues",
+  "topic": "Anglais",
+  "cover_label": "A1"
+ },
+ "modules": [
+  {
+   "id": "bea08311-f85e-5056-a36f-ec26796fd649",
+   "position": 1,
+   "title": "Premiers pas : saluer et se présenter",
+   "description": "Saluer, se présenter, le verbe « to be », les pronoms, les possessifs et l'alphabet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "726a2afc-1e87-5559-874a-81a131ff8ada",
+     "slug": "saluer-se-presenter",
+     "title": "Saluer et se présenter",
+     "summary": "Bonjour, au revoir, nom, nouvelles, nationalités et mots de politesse.",
+     "content_md": "## Bienvenue dans votre première leçon d'anglais\n\nCette formation correspond au niveau **A1** du CECRL (Cadre européen commun de référence pour les langues), c'est-à-dire le tout premier niveau : comprendre et utiliser des phrases simples de la vie de tous les jours, se présenter, poser des questions faciles et y répondre. Vous n'avez besoin d'aucune connaissance préalable.\n\nQuelques repères pour toute la formation :\n\n- **Anglais britannique.** Nous utilisons l'orthographe et le vocabulaire du Royaume-Uni : *colour* (couleur), *favourite* (préféré), *centre* (centre), *flat* (appartement), *mobile* (téléphone portable). L'anglais américain écrit *color*, *favorite*, *center* et dit *apartment*, *cell phone*. Les deux sont corrects ; l'important est de rester cohérent. Nous signalerons les différences utiles.\n- **Prononciation.** Comme il n'y a pas d'audio, nous décrivons les sons avec des repères en français, entre guillemets : « hè-lo-ou ». Ce sont des **approximations** pour vous aider à démarrer, pas une transcription exacte.\n- **Méthode.** Lisez chaque exemple **à voix haute**, plusieurs fois. Parler, même seul, est le moyen le plus rapide de progresser.\n\n## Dire bonjour\n\n| Anglais | Quand l'utiliser | Traduction |\n|---|---|---|\n| *Hello!* | à tout moment, neutre | Bonjour ! |\n| *Hi!* | entre amis, collègues, familier | Salut ! |\n| *Good morning.* | le matin, jusqu'à midi environ | Bonjour. |\n| *Good afternoon.* | l'après-midi | Bonjour. |\n| *Good evening.* | le soir, en arrivant | Bonsoir. |\n\nPrononciation : *Hello* se dit à peu près « hè-lo-ou », avec un **h soufflé** au début, comme si vous faisiez de la buée sur une vitre. *Hi* se dit « haï ».\n\n> Piège : *Good night* ne sert **pas** à dire bonsoir. Il signifie « bonne nuit » et se dit en partant, tard le soir, ou avant d'aller dormir.\n\n## Dire au revoir\n\n```text\nGoodbye.              Au revoir.\nBye!                  Salut ! / Au revoir ! (familier)\nSee you later.        À plus tard.\nSee you tomorrow.     À demain.\nHave a nice day!      Bonne journée !\n```\n\n## Demander et dire son nom\n\n```text\n— Hello! What's your name?\n— My name's Léa. And you?\n— I'm Tom. Nice to meet you, Léa.\n— Nice to meet you too.\n```\n\nTraduction : « — Bonjour ! Comment vous appelez-vous ? — Je m'appelle Léa. Et vous ? — Je suis Tom. Enchanté, Léa. — Enchantée également. »\n\n- *What's your name?* : littéralement « Quel est votre nom ? ». *What's* est la contraction de *What is* et se prononce « wots ».\n- *My name's…* ou *I'm…* : les deux sont courants. *My name is…* (sans contraction) est un peu plus formel.\n- *Nice to meet you* : « Enchanté(e) », à la **première** rencontre seulement. On répond *Nice to meet you too*.\n- *first name* = prénom ; *surname* = nom de famille.\n\n> En anglais, *you* sert à la fois pour « tu » et pour « vous ». Il n'y a pas de différence de politesse dans le pronom : la politesse passe par le ton et par des mots comme *please* et *thank you*.\n\n## Demander des nouvelles\n\n```text\n— Hi, Tom! How are you?\n— I'm fine, thanks. And you?\n— Very well, thank you.\n```\n\n| Réponse | Sens |\n|---|---|\n| *I'm fine, thanks.* | Je vais bien, merci. |\n| *Very well, thank you.* | Très bien, merci. |\n| *Not bad.* | Pas mal. |\n| *I'm OK.* | Ça va. |\n\n> Piège : *How are you?* signifie « Comment allez-vous ? / Ça va ? ». C'est une question de politesse : on attend une réponse courte et positive, puis on renvoie la question avec *And you?*.\n\n## Dire d'où l'on vient\n\n```text\n— Where are you from?\n— I'm from France. I'm from Lyon.\n— Oh, so you're French!\n— Yes, I am.\n```\n\nTraduction : « — D'où venez-vous ? — Je viens de France. Je viens de Lyon. — Ah, donc vous êtes français(e) ! — Oui. »\n\n| Pays | Nationalité |\n|---|---|\n| France | French |\n| Belgium | Belgian |\n| Switzerland | Swiss |\n| Canada | Canadian |\n| Morocco | Moroccan |\n| Algeria | Algerian |\n| Spain | Spanish |\n| Italy | Italian |\n| Germany | German |\n| England / the UK | English / British |\n| the USA | American |\n\n> Piège : en anglais, les nationalités et les langues prennent **toujours une majuscule** : *I'm French*, *I speak English*. On écrit aussi *I'm French* sans article (et non *I'm a French*).\n\n## Les mots de politesse\n\n| Anglais | Traduction | Usage |\n|---|---|---|\n| *please* | s'il vous plaît | pour demander |\n| *thank you* / *thanks* | merci | *thanks* est plus familier |\n| *you're welcome* | de rien | pour répondre à *thank you* |\n| *excuse me* | excusez-moi | pour attirer l'attention de quelqu'un |\n| *sorry* | pardon, désolé(e) | pour s'excuser |\n| *Sorry?* | Pardon ? | pour faire répéter |\n\n```text\nExcuse me, where's the station?     Excusez-moi, où est la gare ?\nSorry, I'm late.                    Désolé(e), je suis en retard.\nSorry? Can you repeat that, please?    Pardon ? Pouvez-vous répéter, s'il vous plaît ?\n```\n\n## Prononciation : le « h » et le « th »\n\nDeux sons posent problème aux francophones dès la première leçon :\n\n- **Le h** se prononce presque toujours en anglais : on souffle légèrement, comme un soupir. *hello*, *hi*, *how*, *home*. Si vous ne le prononcez pas, *how* ressemble à un autre mot.\n- **Le th** n'existe pas en français. Placez le bout de la langue **entre les dents** et soufflez : *thank you*, *thanks*. Évitez « sank you » (avec un s) ou « fank you » (avec un f). Le *th* de *the*, *this* ou *they* est le même geste, mais avec la voix qui vibre.\n\n## À retenir\n\n- *Hello* (neutre), *Hi* (familier), *Good morning / afternoon / evening* ; *Good night* = bonne nuit.\n- *What's your name? — My name's… / I'm…* puis *Nice to meet you*.\n- *How are you? — I'm fine, thanks. And you?*\n- *Where are you from? — I'm from France. I'm French.* : majuscule aux nationalités.\n- *Excuse me* pour attirer l'attention, *sorry* pour s'excuser ou faire répéter.\n- Le h se souffle ; le th se prononce la langue entre les dents.\n\n## Exercices\n\n### Exercice 1 — Complétez le dialogue\n\nComplétez avec les mots qui manquent : *Hi, Sam! How ___ you? — I'm ___, thanks. And ___? — Very well. Sam, where are you ___? — I'm from Canada. I'm ___.*\n\n```solution-text\nHi, Sam! How are you? — I'm fine, thanks. And you? — Very well.\nSam, where are you from? — I'm from Canada. I'm Canadian.\n```\n\n### Exercice 2 — Que dites-vous ?\n\nQue dites-vous dans chaque situation ? (a) Vous rencontrez quelqu'un pour la première fois. (b) Vous voulez demander quelque chose à un passant. (c) Vous n'avez pas compris une phrase. (d) Vous quittez des amis à 23 h pour aller dormir. (e) On vous dit *thank you*.\n\n```solution-text\n(a) Nice to meet you.\n(b) Excuse me, …\n(c) Sorry? (Can you repeat that, please?)\n(d) Good night! (ou Bye! See you tomorrow.)\n(e) You're welcome.\n```\n\n### Exercice 3 — Votre première présentation\n\nÉcrivez quatre phrases : saluez, donnez votre nom, votre pays et votre ville, puis demandez le nom de votre interlocuteur.\n\n```solution-text\nExemple de réponse :\nHello! My name's Karim. I'm from Morocco. I'm from Rabat. What's your name?\nVérifiez : majuscule à « Morocco », contraction « name's », point d'interrogation à la question.\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "46bab8b3-d2fd-52e8-b781-3b468451846c",
+     "slug": "to-be-pronoms",
+     "title": "Les pronoms et le verbe « to be »",
+     "summary": "Pronoms sujets, « to be » affirmatif, négatif, interrogatif et réponses courtes.",
+     "content_md": "## Les pronoms personnels sujets\n\nAvant de construire des phrases, il faut savoir dire « je », « tu », « il »… En anglais, ce sont les **pronoms sujets** (*subject pronouns*) :\n\n| Anglais | Français | Remarque |\n|---|---|---|\n| *I* | je | toujours une **majuscule**, même au milieu d'une phrase |\n| *you* | tu / vous | singulier et pluriel, familier et poli |\n| *he* | il | pour un homme ou un garçon |\n| *she* | elle | pour une femme ou une fille |\n| *it* | il / elle | pour un objet, un animal, une idée |\n| *we* | nous | |\n| *they* | ils / elles | pour des personnes **et** pour des choses |\n\n```text\nTom is English. He is from Bristol.        Tom est anglais. Il est de Bristol.\nLéa is French. She is from Lyon.           Léa est française. Elle est de Lyon.\nThe table is big. It is new.               La table est grande. Elle est neuve.\nTom and Léa are friends. They are nice.    Tom et Léa sont amis. Ils sont gentils.\n```\n\n> Piège : en français, une table est « elle » et un livre est « il ». En anglais, les objets n'ont **pas de genre** : on dit toujours *it*. *The book? It's on the table.* (Le livre ? Il est sur la table.)\n\n## Le verbe *to be* (être) à la forme affirmative\n\n*To be* est le verbe le plus important de l'anglais. Au présent, il a trois formes : *am*, *is*, *are*.\n\n| Forme complète | Forme contractée | Prononciation approximative |\n|---|---|---|\n| I am | I'm | « aïm » |\n| you are | you're | « yor » |\n| he is | he's | « hiz » |\n| she is | she's | « chiz » |\n| it is | it's | « its » |\n| we are | we're | « wir » |\n| they are | they're | « zèr », avec le *th* langue entre les dents |\n\nÀ l'oral et dans les messages, on utilise presque toujours les **formes contractées**. L'apostrophe remplace la lettre qui disparaît : *I am* → *I'm*.\n\n```text\nI'm a student.              Je suis étudiant(e).\nYou're right.               Vous avez raison.\nShe's a nurse.              Elle est infirmière.\nIt's cold today.            Il fait froid aujourd'hui.\nWe're from Belgium.         Nous venons de Belgique.\nThey're my friends.         Ce sont mes amis.\n```\n\n## *To be* là où le français dit « avoir »\n\nC'est **le** piège classique des francophones. Pour l'âge et pour plusieurs sensations, l'anglais utilise *to be* et non *to have* :\n\n| Français | Anglais | À ne pas dire |\n|---|---|---|\n| J'ai 25 ans. | *I'm 25.* / *I'm 25 years old.* | ~~I have 25 years.~~ |\n| J'ai faim. | *I'm hungry.* | ~~I have hunger.~~ |\n| J'ai soif. | *I'm thirsty.* | |\n| J'ai froid. / J'ai chaud. | *I'm cold.* / *I'm hot.* | ~~I have cold.~~ |\n| J'ai raison. / J'ai tort. | *I'm right.* / *I'm wrong.* | |\n| Je suis en retard. | *I'm late.* | |\n| J'ai peur. | *I'm scared.* | |\n\n```text\n— How old are you?          Quel âge avez-vous ?\n— I'm 32. And you?          J'ai 32 ans. Et vous ?\n```\n\n> Retenez la question : *How old are you?* littéralement « Combien vieux êtes-vous ? ». La réponse suit la même logique : *I'm 32*.\n\n## La forme négative\n\nOn ajoute *not* après le verbe. À l'oral, on contracte :\n\n| Forme complète | Contraction courante | Autre contraction |\n|---|---|---|\n| I am not | I'm not | — |\n| you are not | you aren't | you're not |\n| he / she / it is not | he isn't | he's not |\n| we are not | we aren't | we're not |\n| they are not | they aren't | they're not |\n\n```text\nI'm not tired.              Je ne suis pas fatigué(e).\nShe isn't at home.          Elle n'est pas à la maison.\nWe aren't English.          Nous ne sommes pas anglais.\nIt isn't expensive.         Ce n'est pas cher.\n```\n\n> Piège : la forme *I amn't* n'existe pas. Avec *I*, on dit seulement *I'm not*.\n\n*Aren't* se prononce à peu près « ânt » en anglais britannique (le r ne se prononce pas), *isn't* se prononce « iz-ent ».\n\n## La forme interrogative et les réponses courtes\n\nPour poser une question, on **inverse** le sujet et le verbe :\n\n```text\nYou are French.     →   Are you French?        Êtes-vous français(e) ?\nShe is a teacher.   →   Is she a teacher?      Est-elle professeure ?\nThey are at work.   →   Are they at work?      Sont-ils au travail ?\n```\n\nOn répond rarement par *Yes* ou *No* tout seul, qui peut sembler sec. On utilise une **réponse courte** (*short answer*) qui reprend le verbe :\n\n| Question | Oui | Non |\n|---|---|---|\n| *Are you French?* | *Yes, I am.* | *No, I'm not.* |\n| *Is he tired?* | *Yes, he is.* | *No, he isn't.* |\n| *Is it far?* | *Yes, it is.* | *No, it isn't.* |\n| *Are they students?* | *Yes, they are.* | *No, they aren't.* |\n\n> Piège : dans une réponse courte affirmative, on **ne contracte pas** : *Yes, I am.* (et non ~~Yes, I'm.~~), *Yes, she is.* (et non ~~Yes, she's.~~).\n\n## Petit dialogue\n\n```text\n— Hi! Are you a new student?\n— Yes, I am. I'm Hugo. I'm from Switzerland.\n— Nice to meet you, Hugo. I'm Anna. Are you tired?\n— No, I'm not. But I'm hungry!\n— Me too. The café is open. It isn't expensive.\n```\n\nTraduction : « — Salut ! Tu es un nouvel étudiant ? — Oui. Je suis Hugo. Je viens de Suisse. — Enchantée, Hugo. Moi, c'est Anna. Tu es fatigué ? — Non. Mais j'ai faim ! — Moi aussi. Le café est ouvert. Ce n'est pas cher. »\n\n## À retenir\n\n- Pronoms : *I* (toujours en majuscule), *you*, *he*, *she*, *it* (objets, animaux), *we*, *they*.\n- *To be* : *I am*, *you / we / they are*, *he / she / it is* ; contractions à l'oral.\n- Âge, faim, soif, froid, chaud : *to be* en anglais (*I'm 25*, *I'm hungry*).\n- Négation : *I'm not*, *isn't*, *aren't*.\n- Question : inversion (*Are you…?*) ; réponse courte sans contraction au oui (*Yes, I am*).\n\n## Exercices\n\n### Exercice 1 — Choisissez am, is ou are\n\n(a) I ___ a teacher. (b) My sister ___ 19. (c) We ___ from Algeria. (d) The bus ___ late. (e) Tom and Léa ___ at the café.\n\n```solution-text\n(a) I am (I'm) a teacher.\n(b) My sister is 19.\n(c) We are (We're) from Algeria.\n(d) The bus is late.\n(e) Tom and Léa are at the café.\n```\n\n### Exercice 2 — Traduisez\n\n(a) J'ai 40 ans. (b) Elle a soif. (c) Nous n'avons pas froid. (d) Vous avez raison.\n\n```solution-text\n(a) I'm 40. / I'm 40 years old.\n(b) She's thirsty.\n(c) We aren't cold. / We're not cold.\n(d) You're right.\n```\n\n### Exercice 3 — Questions et réponses courtes\n\nTransformez en question, puis répondez selon l'indication : (a) *He is Italian.* (non) (b) *You are a student.* (oui) (c) *They are at home.* (non) (d) *It is far.* (oui)\n\n```solution-text\n(a) Is he Italian? — No, he isn't.\n(b) Are you a student? — Yes, I am.\n(c) Are they at home? — No, they aren't.\n(d) Is it far? — Yes, it is.\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "76849699-7661-5b59-a8d7-591bb27d0154",
+     "slug": "presenter-quelquun-alphabet",
+     "title": "Présenter quelqu'un et épeler",
+     "summary": "« This is… », possessifs, métiers, alphabet et adresses email.",
+     "content_md": "## Présenter quelqu'un\n\nPour présenter une personne, l'anglais utilise **This is…** (« Voici… », « Je vous présente… ») :\n\n```text\n— Anna, this is my friend Sam.\n— Hi, Sam. Nice to meet you.\n— Nice to meet you too.\n```\n\nTraduction : « — Anna, voici mon ami Sam. — Salut, Sam. Enchantée. — Enchanté également. »\n\nPour présenter plusieurs personnes, on dit **These are…** : *These are my parents.* (Voici mes parents.)\n\n> Piège : on ne dit pas ~~He is Sam~~ pour présenter quelqu'un. *This is Sam* est la formule naturelle, même si la personne est un homme ou une femme.\n\n## Les adjectifs possessifs\n\n| Pronom | Possessif | Français |\n|---|---|---|\n| I | *my* | mon, ma, mes |\n| you | *your* | ton, ta, tes / votre, vos |\n| he | *his* | son, sa, ses (à lui) |\n| she | *her* | son, sa, ses (à elle) |\n| it | *its* | son, sa, ses (objet, animal) |\n| we | *our* | notre, nos |\n| they | *their* | leur, leurs |\n\nBonne nouvelle : le possessif anglais **ne change pas** selon ce qui est possédé. *My brother*, *my sister*, *my friends* : toujours *my*.\n\n```text\nThis is my sister. Her name's Inès.      Voici ma sœur. Elle s'appelle Inès.\nThis is my brother. His name's Yanis.    Voici mon frère. Il s'appelle Yanis.\nWhat's your phone number?                Quel est votre numéro de téléphone ?\nOur flat is small.                       Notre appartement est petit.\n```\n\n> Piège important : en anglais, *his* ou *her* dépend du **possesseur**, pas de l'objet possédé. « Paul et sa sœur » se dit *Paul and **his** sister* (la sœur de Paul, un homme). « Marie et son frère » se dit *Marie and **her** brother* (le frère de Marie, une femme).\n\n> Autre piège : *its* (possessif, sans apostrophe) et *it's* (= *it is*) se prononcent de la même façon. *The cat is in its bed. It's very cute.* (Le chat est dans son panier. Il est très mignon.)\n\n## Dire son métier\n\n```text\n— What's your job?\n— I'm a nurse. And you?\n— I'm an engineer.\n```\n\nDevant un métier, l'article **a / an** est **obligatoire** en anglais : *I'm a teacher* (et non ~~I'm teacher~~). On utilise *an* devant un son de voyelle : *an engineer*, *an architect*.\n\n| Métier | Traduction |\n|---|---|\n| *a teacher* | un(e) enseignant(e) |\n| *a doctor* | un médecin |\n| *a nurse* | un(e) infirmier(ère) |\n| *a student* | un(e) étudiant(e) |\n| *a shop assistant* | un(e) vendeur(se) |\n| *a cook* | un(e) cuisinier(ère) |\n| *a driver* | un chauffeur |\n| *an engineer* | un ingénieur |\n\n## L'alphabet anglais\n\nPour épeler votre nom au téléphone, à l'hôtel ou au guichet, vous devez connaître l'alphabet. Voici une prononciation approximative de chaque lettre :\n\n| Lettre | Son | Lettre | Son | Lettre | Son |\n|---|---|---|---|---|---|\n| A | « eï » | J | « djeï » | S | « èss » |\n| B | « bi » | K | « keï » | T | « ti » |\n| C | « si » | L | « èl » | U | « you » |\n| D | « di » | M | « èm » | V | « vi » |\n| E | « i » | N | « èn » | W | « dabeul-you » |\n| F | « èf » | O | « o-ou » | X | « èks » |\n| G | « dji » | P | « pi » | Y | « waï » |\n| H | « eïtch » | Q | « kyou » | Z | « zèd » |\n| I | « aï » | R | « âr » | | |\n\nLes pièges pour un francophone :\n\n- **E** se dit « i » et **I** se dit « aï » : ce sont les lettres qu'on confond le plus.\n- **G** se dit « dji » et **J** se dit « djeï » : c'est presque l'inverse du français.\n- **A** se dit « eï », pas « a ». **R** se dit « âr », sans rouler.\n- **Z** se dit « zèd » au Royaume-Uni et « zi » aux États-Unis.\n\nPour deux lettres identiques, on dit **double** : *Anna* = « A, double N, A ».\n\n## Épeler son nom et son adresse email\n\n```text\n— What's your surname, please?\n— Moreau.\n— How do you spell that?\n— M-O-R-E-A-U.\n— Thank you. And what's your email address?\n— It's lea.moreau@exemple.fr. That's L-E-A dot M-O-R-E-A-U at exemple dot F-R.\n```\n\nTraduction : « — Quel est votre nom de famille, s'il vous plaît ? — Moreau. — Comment ça s'écrit ? — M-O-R-E-A-U. — Merci. Et quelle est votre adresse email ? — C'est lea.moreau@exemple.fr. »\n\n| Symbole | En anglais |\n|---|---|\n| @ | *at* |\n| . | *dot* |\n| - | *dash* ou *hyphen* |\n| _ | *underscore* |\n\n## Un dialogue complet\n\n```text\n— Good morning. Are you Ms Moreau?\n— Yes, I am. Good morning.\n— I'm Mr Davies. Welcome to the school. This is Priya. She's your teacher.\n— Hello, Priya. Nice to meet you.\n— Nice to meet you too, Léa. And this is Daniel. He's a student here. His family is from Spain.\n— Hi, Daniel!\n```\n\nTraduction : « — Bonjour. Vous êtes Mme Moreau ? — Oui. Bonjour. — Je suis M. Davies. Bienvenue à l'école. Voici Priya. C'est votre professeure. — Bonjour, Priya. Enchantée. — Enchantée également, Léa. Et voici Daniel. Il est étudiant ici. Sa famille vient d'Espagne. — Salut, Daniel ! »\n\n*Mr* (« mis-teur ») = Monsieur ; *Ms* (« miz ») = Madame, sans indiquer si la femme est mariée. En anglais britannique, on les écrit sans point.\n\n## À retenir\n\n- *This is…* pour présenter une personne, *These are…* pour plusieurs.\n- Possessifs : *my*, *your*, *his*, *her*, *its*, *our*, *their* ; *his / her* selon le possesseur.\n- Métier : *I'm a / an…*, l'article est obligatoire.\n- Alphabet : attention à E « i », I « aï », G « dji », J « djeï », A « eï ».\n- *How do you spell that?* ; *double* pour deux lettres identiques ; *at* et *dot* dans un email.\n\n## Exercices\n\n### Exercice 1 — His ou her ?\n\nComplétez : (a) This is Tom and ___ wife, Sarah. (b) This is Sarah and ___ husband, Tom. (c) Inès is with ___ brother. (d) Yanis is with ___ mother.\n\n```solution-text\n(a) his wife   → la femme de Tom (possesseur masculin)\n(b) her husband → le mari de Sarah (possesseur féminin)\n(c) her brother\n(d) his mother\n```\n\n### Exercice 2 — Corrigez\n\nChaque phrase contient une erreur : (a) *I'm teacher.* (b) *She is my friend Anna* (pour présenter Anna). (c) *It's bed is small* (le lit du chien). (d) *I'm a engineer.*\n\n```solution-text\n(a) I'm a teacher.\n(b) This is my friend Anna.\n(c) Its bed is small.     → possessif « its », sans apostrophe\n(d) I'm an engineer.      → « an » devant un son voyelle\n```\n\n### Exercice 3 — Épelez\n\nÉcrivez comment vous épelez à voix haute : (a) le prénom *Jérôme* (sans accents) (b) le nom *Ellis* (c) l'adresse *sam_g@exemple.fr*.\n\n```solution-text\n(a) J-E-R-O-M-E   → « djeï, i, âr, o-ou, èm, i »\n(b) E, double L, I, S\n(c) S-A-M underscore G at exemple dot F-R\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "33529853-b71a-535f-86fe-dc9ec3ac95d3",
+    "title": "Quiz — Saluer et se présenter",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "7f0638d6-e16d-592f-861f-693d345a784c",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Vous rencontrez quelqu'un pour la première fois. Que dites-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "29c9b032-5226-58a6-970d-f4d2938bef7e",
+        "position": 1,
+        "label": "Good night."
+       },
+       {
+        "id": "fab94362-d82c-5726-b33a-b6f4788fe991",
+        "position": 2,
+        "label": "See you later."
+       },
+       {
+        "id": "a2cceb58-490d-50c6-bd5d-9d8fd272e0e6",
+        "position": 3,
+        "label": "Nice to meet you."
+       },
+       {
+        "id": "cac2d4de-c860-506f-a191-a10324539550",
+        "position": 4,
+        "label": "You're welcome."
+       }
+      ],
+      "correct": [
+       "a2cceb58-490d-50c6-bd5d-9d8fd272e0e6"
+      ],
+      "explanation": "« Nice to meet you » signifie « Enchanté(e) » et se dit à la première rencontre. « Good night » veut dire « bonne nuit »."
+     },
+     {
+      "id": "bf0c0bac-c5da-55a4-b7e0-694c4b57b7aa",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment dit-on « J'ai 30 ans » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bd7f4f1c-7707-5c78-b17d-fb9598359940",
+        "position": 1,
+        "label": "I have 30 years."
+       },
+       {
+        "id": "9e7f51f9-36f6-5409-a8ef-400eac7a2580",
+        "position": 2,
+        "label": "I'm 30."
+       },
+       {
+        "id": "d3c9b7f0-a91d-578f-937c-5ce5d057078a",
+        "position": 3,
+        "label": "I have 30."
+       },
+       {
+        "id": "e72a54d0-f343-544b-b726-48d3afb44d34",
+        "position": 4,
+        "label": "I'm 30 years."
+       }
+      ],
+      "correct": [
+       "9e7f51f9-36f6-5409-a8ef-400eac7a2580"
+      ],
+      "explanation": "Pour l'âge, l'anglais utilise « to be » : I'm 30 ou I'm 30 years old. « years » seul, sans « old », n'est pas correct."
+     },
+     {
+      "id": "c424f5d8-5eee-5dda-b02d-bdb0ab8fde45",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Complétez : « Tom and Léa ___ my friends. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1c9099a5-9388-55b0-9ee3-0d985b02035f",
+        "position": 1,
+        "label": "is"
+       },
+       {
+        "id": "33bc5d69-877e-5a59-acf2-c82674898e32",
+        "position": 2,
+        "label": "am"
+       },
+       {
+        "id": "b5ed6075-e4a9-5535-829d-07daddbc705a",
+        "position": 3,
+        "label": "be"
+       },
+       {
+        "id": "750db79f-90b9-57d1-a77b-1aabaffd9c1f",
+        "position": 4,
+        "label": "are"
+       }
+      ],
+      "correct": [
+       "750db79f-90b9-57d1-a77b-1aabaffd9c1f"
+      ],
+      "explanation": "Tom and Léa = they, donc « are ». « is » s'emploie avec he, she, it et « am » seulement avec I."
+     },
+     {
+      "id": "2ffe2621-6a73-5d62-995a-31fcce236254",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle est la bonne réponse courte à « Are you French? » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "29af7a12-aa58-5a13-90da-5e122e462918",
+        "position": 1,
+        "label": "Yes, I am."
+       },
+       {
+        "id": "100d5c28-fe70-56af-8908-45cfe2717159",
+        "position": 2,
+        "label": "Yes, I'm."
+       },
+       {
+        "id": "89495e39-0f03-52e8-b553-62306d1fec2b",
+        "position": 3,
+        "label": "Yes, I is."
+       },
+       {
+        "id": "41ccd8bd-2f89-5b8a-934c-88d2f14cb9da",
+        "position": 4,
+        "label": "Yes, you are."
+       }
+      ],
+      "correct": [
+       "29af7a12-aa58-5a13-90da-5e122e462918"
+      ],
+      "explanation": "Dans une réponse courte affirmative, on ne contracte pas : Yes, I am. On répond avec « I », puisque la question est posée à « you »."
+     },
+     {
+      "id": "f4123fe6-01ec-5e3e-8ddc-aeb64af97765",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Comment présentez-vous votre amie Anna à Tom ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9d3a2ff2-a1f6-5379-8438-0dd4c0d4d6a5",
+        "position": 1,
+        "label": "Tom, she is Anna."
+       },
+       {
+        "id": "1e960b2d-c34d-5710-84a6-4d68b7343f07",
+        "position": 2,
+        "label": "Tom, it's Anna."
+       },
+       {
+        "id": "5be26977-0463-5e15-984f-f9279071b122",
+        "position": 3,
+        "label": "Tom, this is Anna."
+       },
+       {
+        "id": "e2723d13-e4e8-595f-ab68-87bd9e31a9ff",
+        "position": 4,
+        "label": "Tom, here Anna."
+       }
+      ],
+      "correct": [
+       "5be26977-0463-5e15-984f-f9279071b122"
+      ],
+      "explanation": "Pour présenter une personne, on dit « This is… »."
+     },
+     {
+      "id": "b7ce5dec-76b8-56c2-9b51-ae08d17402f0",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Complétez : « Marie is with ___ brother. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "edf04f4e-e37c-5643-be9c-1fb78d8d058b",
+        "position": 1,
+        "label": "his"
+       },
+       {
+        "id": "2f9ab494-c1bd-5869-b512-9e7930450094",
+        "position": 2,
+        "label": "her"
+       },
+       {
+        "id": "d9bba330-ec08-55a8-8b01-cbdcc4761352",
+        "position": 3,
+        "label": "its"
+       },
+       {
+        "id": "3352d1ee-e4f4-5fad-979e-080ce43df8f4",
+        "position": 4,
+        "label": "their"
+       }
+      ],
+      "correct": [
+       "2f9ab494-c1bd-5869-b512-9e7930450094"
+      ],
+      "explanation": "Le possessif dépend du possesseur : le frère de Marie (une femme) → her brother."
+     },
+     {
+      "id": "76833745-f9a9-5e37-a8fc-b8cd4308460e",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quelle phrase est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c5c9e630-e216-5291-a0c9-f465153cc469",
+        "position": 1,
+        "label": "I'm teacher."
+       },
+       {
+        "id": "4e7bc5fc-1f00-58ed-9de0-a720fc733f85",
+        "position": 2,
+        "label": "I'm a teacher."
+       },
+       {
+        "id": "cb2db9c4-b5b4-56e5-bb9d-91a1a482a8c9",
+        "position": 3,
+        "label": "I'm the teacher of."
+       },
+       {
+        "id": "5510f14c-631a-5cf0-917a-b63d6d74afa4",
+        "position": 4,
+        "label": "I teacher."
+       }
+      ],
+      "correct": [
+       "4e7bc5fc-1f00-58ed-9de0-a720fc733f85"
+      ],
+      "explanation": "Devant un métier, l'article « a / an » est obligatoire en anglais : I'm a teacher."
+     },
+     {
+      "id": "06caa4d4-a128-56f6-82c9-cf842f85325f",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quelles phrases sont correctes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a6c42b26-6f57-5203-a346-e4c2d08e44c7",
+        "position": 1,
+        "label": "She isn't at home."
+       },
+       {
+        "id": "38882045-e3be-5d39-9b5e-36ea87cbddbf",
+        "position": 2,
+        "label": "I amn't tired."
+       },
+       {
+        "id": "cda9b07e-d3c0-579a-8a20-ea1f7241b135",
+        "position": 3,
+        "label": "We aren't English."
+       },
+       {
+        "id": "620d4b5c-ea80-596a-a758-d84c6f09c0bf",
+        "position": 4,
+        "label": "They're not late."
+       }
+      ],
+      "correct": [
+       "a6c42b26-6f57-5203-a346-e4c2d08e44c7",
+       "cda9b07e-d3c0-579a-8a20-ea1f7241b135",
+       "620d4b5c-ea80-596a-a758-d84c6f09c0bf"
+      ],
+      "explanation": "« isn't », « aren't » et « 're not » sont des négations correctes. « I amn't » n'existe pas : on dit « I'm not »."
+     },
+     {
+      "id": "bb62ccbb-0697-5446-a0b4-fb239722c319",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment épelle-t-on à voix haute les lettres G et J ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b80a0015-274d-581e-abc0-f15d526a1b68",
+        "position": 1,
+        "label": "« ji » et « ji »"
+       },
+       {
+        "id": "12f4a44b-f122-54de-8bbf-cce64335d4e9",
+        "position": 2,
+        "label": "« dji » et « djeï »"
+       },
+       {
+        "id": "c8cf193c-42db-5b6c-bc59-6f08381c9aff",
+        "position": 3,
+        "label": "« djeï » et « dji »"
+       },
+       {
+        "id": "20b92346-70cb-5b53-81f9-623de32df3c3",
+        "position": 4,
+        "label": "« gué » et « ji »"
+       }
+      ],
+      "correct": [
+       "12f4a44b-f122-54de-8bbf-cce64335d4e9"
+      ],
+      "explanation": "En anglais, G se dit « dji » et J se dit « djeï » : c'est presque l'inverse du français, d'où des confusions fréquentes."
+     },
+     {
+      "id": "188c0cda-a99f-5c33-b34c-ad482e61fda2",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "En anglais, on écrit « I'm french » avec une minuscule, comme en français.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "63091a1a-83fa-54ba-b177-7c6ebcce1c1d",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "d3d39732-9392-5fc3-bd86-ada17c21a7ff",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "d3d39732-9392-5fc3-bd86-ada17c21a7ff"
+      ],
+      "explanation": "Faux : les nationalités et les langues prennent toujours une majuscule en anglais (I'm French, I speak English)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "cfcc84ed-c97f-564f-bdb8-c461923dcab8",
+   "position": 2,
+   "title": "Les choses, les nombres et le temps",
+   "description": "Articles, pluriels, adjectifs, nombres, prix, heure, jours, mois et dates.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "f1155737-70eb-554c-8614-abfb6efa7c30",
+     "slug": "articles-pluriels",
+     "title": "Articles, pluriels et démonstratifs",
+     "summary": "« a / an / the », pluriels réguliers et irréguliers, couleurs, « this / that ».",
+     "content_md": "## Les articles *a* et *an*\n\n*A* et *an* correspondent à « un » et « une ». Ils ne changent pas selon le genre, puisque les noms anglais n'ont pas de genre : *a bag* (un sac), *a car* (une voiture).\n\nOn choisit selon le **son** qui suit, pas selon la lettre :\n\n| Article | Devant… | Exemples |\n|---|---|---|\n| *a* | un son de consonne | *a book*, *a house*, *a university* (« you-ni… ») |\n| *an* | un son de voyelle | *an apple*, *an egg*, *an hour* (le h est muet) |\n\n```text\nI've got a cat and a dog.         J'ai un chat et un chien.\nShe's an English teacher.         Elle est professeure d'anglais.\nIt's an old house.                C'est une vieille maison.\n```\n\n> *A* se prononce généralement « eu », très bref, dans une phrase : *a cat* ≈ « eu kat ». On ne dit « eï » que si l'on insiste.\n\n## L'article *the*\n\n*The* correspond à « le », « la », « les ». Il est **invariable** : *the boy*, *the girl*, *the children*.\n\nOn l'utilise quand on parle d'une chose **précise**, déjà connue, ou unique :\n\n```text\nI've got a car. The car is red.        J'ai une voiture. La voiture est rouge.\nWhere's the station?                   Où est la gare ?\nThe sun is hot today.                  Le soleil est chaud aujourd'hui.\n```\n\nPrononciation : *the* se dit avec le *th* « vibrant », langue entre les dents, à peu près « zeu » avant une consonne (*the car*) et « zi » avant une voyelle (*the apple*).\n\n## Pas d'article pour parler en général\n\nVoici une grande différence avec le français. Quand on parle d'une chose **en général**, l'anglais n'utilise **pas d'article** :\n\n| Français | Anglais | Sens |\n|---|---|---|\n| J'aime **les** chats. | *I like cats.* | les chats en général |\n| **Le** café est bon pour moi. | *Coffee is good for me.* | le café en général |\n| **Les** enfants aiment le chocolat. | *Children like chocolate.* | tous les enfants |\n\n> Piège : *I like the cats* signifie « J'aime les chats » au sens de **ces** chats-là, des chats précis. Pour une préférence générale, dites *I like cats*.\n\n## Le pluriel des noms\n\nLa règle générale est simple : on ajoute **-s**.\n\n```text\na book → two books        a car → three cars        a friend → my friends\n```\n\nQuelques règles d'orthographe :\n\n| Terminaison du nom | Pluriel | Exemples |\n|---|---|---|\n| -s, -ss, -sh, -ch, -x | **-es** | *bus → buses*, *class → classes*, *dish → dishes*, *watch → watches*, *box → boxes* |\n| consonne + -y | **-ies** | *city → cities*, *baby → babies*, *family → families* |\n| voyelle + -y | **-s** | *day → days*, *boy → boys*, *key → keys* |\n| -f / -fe (souvent) | **-ves** | *knife → knives*, *wife → wives*, *shelf → shelves* |\n| -o (quelques mots) | **-es** | *tomato → tomatoes*, *potato → potatoes* (mais *photo → photos*) |\n\nEt quelques pluriels **irréguliers** très courants, à apprendre par cœur :\n\n| Singulier | Pluriel | Traduction |\n|---|---|---|\n| *man* | *men* | homme(s) |\n| *woman* | *women* | femme(s) |\n| *child* | *children* | enfant(s) |\n| *person* | *people* | personne(s), gens |\n| *foot* | *feet* | pied(s) |\n| *tooth* | *teeth* | dent(s) |\n| *mouse* | *mice* | souris |\n\n> Prononciation : *woman* se dit « wou-meunn », mais *women* se dit « wi-minn ». Le changement s'entend surtout dans la première syllabe.\n\n> Piège : *people* est un **pluriel**. On dit *People are nice here* (Les gens sont gentils ici), et non ~~People is nice~~.\n\n## Prononcer le -s du pluriel\n\nContrairement au français, le -s final **se prononce**. Il a trois sons possibles :\n\n| Son | Après… | Exemples |\n|---|---|---|\n| « s » | p, t, k, f | *cats*, *books*, *shops* |\n| « z » | la plupart des autres sons | *dogs*, *cars*, *days*, *friends* |\n| « iz » (une syllabe de plus) | s, z, ch, sh, x, ge | *buses*, *boxes*, *watches*, *oranges* |\n\n## L'adjectif : avant le nom et invariable\n\nL'adjectif anglais se place **avant** le nom et ne prend **jamais** de -s :\n\n```text\na red car                  une voiture rouge\ntwo red cars               deux voitures rouges      (et non « reds cars »)\nan old man                 un vieil homme\nbig houses                 de grandes maisons\n```\n\nQuelques couleurs (*colours*) : *red* (rouge), *blue* (bleu), *green* (vert), *yellow* (jaune), *black* (noir), *white* (blanc), *grey* (gris), *brown* (marron), *pink* (rose), *orange* (orange).\n\n## *This*, *that*, *these*, *those*\n\n| | Proche | Éloigné |\n|---|---|---|\n| Singulier | *this* (ce…ci) | *that* (ce…là) |\n| Pluriel | *these* (ces…ci) | *those* (ces…là) |\n\n```text\n— What's this?                   Qu'est-ce que c'est (ici) ?\n— It's a key.                    C'est une clé.\n— And what are those?            Et qu'est-ce que c'est (là-bas) ?\n— They're apples.                Ce sont des pommes.\nThis bag is blue. That bag is black.    Ce sac-ci est bleu. Ce sac-là est noir.\n```\n\n> Prononciation : *this* a un « i » **court** (« ziss ») ; *these* a un « i » **long** (« ziiiz »). Les confondre change le nombre !\n\n## À retenir\n\n- *a* devant un son consonne, *an* devant un son voyelle : *a university*, *an hour*.\n- *the* pour une chose précise ; **pas d'article** pour une généralité (*I like cats*).\n- Pluriel en -s, -es, -ies ; irréguliers : *men*, *women*, *children*, *people*, *feet*, *teeth*.\n- Le -s final se prononce (« s », « z » ou « iz »).\n- Adjectif avant le nom, invariable : *two red cars*.\n- *this / these* (proche), *that / those* (loin).\n\n## Exercices\n\n### Exercice 1 — A ou an ?\n\n(a) ___ orange (b) ___ hotel (c) ___ hour (d) ___ umbrella (e) ___ university (f) ___ egg\n\n```solution-text\n(a) an orange      (b) a hotel (h prononcé)     (c) an hour (h muet)\n(d) an umbrella    (e) a university (« you »)   (f) an egg\n```\n\n### Exercice 2 — Mettez au pluriel\n\n(a) a baby (b) a box (c) a man (d) a day (e) a knife (f) a child (g) a bus\n\n```solution-text\n(a) babies   (b) boxes   (c) men   (d) days   (e) knives   (f) children   (g) buses\n```\n\n### Exercice 3 — Traduisez\n\n(a) J'aime les chiens. (b) Les clés sont sur la table. (c) Ces voitures-là sont vertes. (d) Les gens sont gentils.\n\n```solution-text\n(a) I like dogs.                    → généralité, pas d'article\n(b) The keys are on the table.      → des clés précises\n(c) Those cars are green.           → adjectif invariable\n(d) People are nice.                → « people » est pluriel\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "a34765c6-549e-544f-b430-e720cdef443d",
+     "slug": "les-nombres",
+     "title": "Les nombres, les prix et le téléphone",
+     "summary": "Cardinaux, ordinaux, âge, prix en livres et numéros de téléphone.",
+     "content_md": "## Les nombres de 0 à 20\n\n| | | | |\n|---|---|---|---|\n| 0 *zero* | 1 *one* | 2 *two* | 3 *three* |\n| 4 *four* | 5 *five* | 6 *six* | 7 *seven* |\n| 8 *eight* | 9 *nine* | 10 *ten* | 11 *eleven* |\n| 12 *twelve* | 13 *thirteen* | 14 *fourteen* | 15 *fifteen* |\n| 16 *sixteen* | 17 *seventeen* | 18 *eighteen* | 19 *nineteen* |\n| 20 *twenty* | | | |\n\nRepères de prononciation : *one* se dit « wann » ; *two* « tou » ; *three* « thrii » (th langue entre les dents) ; *eight* « eït » ; *twelve* « twèlv ».\n\nDe 13 à 19, les nombres se terminent par **-teen**. Remarquez les formes un peu irrégulières : *thirteen* (et non « threeteen ») et *fifteen* (et non « fiveteen »).\n\n## Les dizaines et les nombres composés\n\n| | | |\n|---|---|---|\n| 20 *twenty* | 30 *thirty* | 40 *forty* |\n| 50 *fifty* | 60 *sixty* | 70 *seventy* |\n| 80 *eighty* | 90 *ninety* | 100 *a hundred* / *one hundred* |\n\nLes dizaines se terminent par **-ty**. Attention à l'orthographe de *forty* (sans « u », contrairement à *four*).\n\nPour les nombres composés, on relie la dizaine et l'unité par un **trait d'union** : *twenty-one* (21), *thirty-five* (35), *ninety-nine* (99).\n\n> Grande simplification par rapport au français : pas de « soixante-dix » ni de « quatre-vingts ». 70 = *seventy*, 80 = *eighty*, 97 = *ninety-seven*.\n\n## Ne pas confondre *-teen* et *-ty*\n\n*Thirteen* (13) et *thirty* (30) se ressemblent beaucoup. La différence est dans l'**accent tonique** (la syllabe que l'on prononce plus fort) :\n\n| Nombre | Accent | Repère |\n|---|---|---|\n| 13 *thirteen* | sur la fin : thir-**TEEN** | « teen » long et fort |\n| 30 *thirty* | sur le début : **THIR**-ty | fin courte, « ti » |\n| 14 *fourteen* / 40 *forty* | four-**TEEN** / **FOR**-ty | |\n| 15 *fifteen* / 50 *fifty* | fif-**TEEN** / **FIF**-ty | |\n\n> Conseil : si vous avez un doute, demandez *Sorry, is that one-three or three-zero?* (Pardon, c'est un-trois ou trois-zéro ?)\n\n## Au-delà de 100\n\n```text\n101    a hundred and one\n250    two hundred and fifty\n1,000  a thousand / one thousand\n2,600  two thousand six hundred\n```\n\n- En anglais britannique, on ajoute **and** entre les centaines et le reste : *two hundred **and** fifty*. L'anglais américain l'omet souvent.\n- *hundred* et *thousand* ne prennent **pas de -s** après un nombre : *three hundred* (et non ~~three hundreds~~).\n- Dans les chiffres, l'anglais sépare les milliers par une **virgule** : 2,600 (le français écrit 2 600).\n\n## Les nombres ordinaux\n\nLes ordinaux servent pour les dates, les étages, les classements : premier, deuxième…\n\n| | | |\n|---|---|---|\n| 1st *first* | 2nd *second* | 3rd *third* |\n| 4th *fourth* | 5th *fifth* | 6th *sixth* |\n| 7th *seventh* | 8th *eighth* | 9th *ninth* |\n| 10th *tenth* | 11th *eleventh* | 12th *twelfth* |\n| 20th *twentieth* | 21st *twenty-first* | 22nd *twenty-second* |\n| 23rd *twenty-third* | 30th *thirtieth* | 31st *thirty-first* |\n\nLa plupart prennent **-th** ; *first*, *second*, *third* sont irréguliers, et on les retrouve dans *twenty-first*, *thirty-second*, etc. Attention à l'orthographe de *fifth*, *ninth* et *twelfth*.\n\n```text\nIt's my first day.          C'est mon premier jour.\nOur flat is on the third floor.    Notre appartement est au troisième étage.\n```\n\n## Dire son âge et parler de prix\n\n```text\n— How old is your son?        Quel âge a votre fils ?\n— He's seven.                 Il a sept ans.\n\n— How much is this bag?       Combien coûte ce sac ?\n— It's twenty-five pounds.    Il coûte vingt-cinq livres.\n```\n\nAu Royaume-Uni, la monnaie est la **livre sterling** (*pound*, symbole £). Une livre vaut cent *pence* (abrégé *p*, prononcé « pi »).\n\n| Écrit | Oral |\n|---|---|\n| £1 | *one pound* |\n| £5 | *five pounds* |\n| 80p | *eighty p* ou *eighty pence* |\n| £3.50 | *three pounds fifty* ou *three fifty* |\n| €12 | *twelve euros* |\n\n> Remarquez : le symbole £ ou € s'écrit **avant** le nombre (£3.50), et la décimale est un **point**, pas une virgule.\n\n## Les numéros de téléphone\n\nOn lit un numéro de téléphone **chiffre par chiffre**, avec de petites pauses entre les groupes :\n\n- en anglais britannique, *0* se dit souvent « oh » (comme la lettre O) ;\n- deux chiffres identiques qui se suivent : *double* (*double five* = 55).\n\n```text\n— What's your phone number?\n— It's 07700 900418.\n   (oh seven seven double oh, nine double oh, four one eight)\n```\n\nTraduction : « — Quel est votre numéro de téléphone ? — C'est le 07700 900418. »\n\n> Ce numéro est fictif. En français, on lit souvent les numéros deux chiffres par deux chiffres (« zéro six, quarante-deux… ») ; en anglais, c'est presque toujours chiffre par chiffre.\n\n## Les nombres dans la vie courante\n\n```text\nI live at 42 Mill Street.          J'habite au 42, Mill Street.\nTake the number 8 bus.             Prenez le bus numéro 8 (« the number eight bus »).\nMy room is number 215.             Ma chambre porte le numéro 215 (« two one five »).\n```\n\n- Dans une adresse, le numéro se place **avant** le nom de la rue, sans virgule : *42 Mill Street* (« forty-two Mill Street »).\n- Les numéros de chambre, de bus ou de vol se lisent souvent chiffre par chiffre : *room 215* = « room two one five ».\n\n## À retenir\n\n- 13 à 19 en *-teen*, dizaines en *-ty* ; *thirteen*, *fifteen*, *forty* : orthographe à surveiller.\n- *-teen* accentué à la fin, *-ty* accentué au début.\n- *two hundred and fifty* ; jamais de -s à *hundred* ou *thousand* après un nombre ; virgule pour les milliers.\n- Ordinaux : *first*, *second*, *third*, puis *-th* (*fourth*, *fifth*, *twelfth*…).\n- *How old…?*, *How much…?* ; £3.50 = *three pounds fifty*.\n- Téléphone chiffre par chiffre, *oh* pour 0, *double* pour deux chiffres identiques.\n\n## Exercices\n\n### Exercice 1 — Écrivez en lettres\n\n(a) 14 (b) 40 (c) 72 (d) 99 (e) 365 (f) 1,200\n\n```solution-text\n(a) fourteen\n(b) forty\n(c) seventy-two\n(d) ninety-nine\n(e) three hundred and sixty-five\n(f) one thousand two hundred (ou a thousand two hundred)\n```\n\n### Exercice 2 — Les ordinaux\n\nÉcrivez en lettres : (a) 1st (b) 3rd (c) 5th (d) 12th (e) 21st (f) 30th\n\n```solution-text\n(a) first   (b) third   (c) fifth   (d) twelfth   (e) twenty-first   (f) thirtieth\n```\n\n### Exercice 3 — Lisez à voix haute\n\nÉcrivez comment vous lisez : (a) le prix £7.20 (b) le prix 60p (c) le numéro 01632 960455 (numéro fictif).\n\n```solution-text\n(a) seven pounds twenty (ou seven twenty)\n(b) sixty p (ou sixty pence)\n(c) oh one six three two, nine six oh, four double five\n```",
+     "duration_minutes": 40,
+     "position": 2
+    },
+    {
+     "id": "e2007cd1-d76d-500c-9071-83434ab80846",
+     "slug": "heure-dates",
+     "title": "L'heure, les jours et les dates",
+     "summary": "Dire l'heure, jours, mois, saisons, dates et « at / on / in ».",
+     "content_md": "## Demander et dire l'heure\n\n```text\n— Excuse me, what time is it?      Excusez-moi, quelle heure est-il ?\n— It's nine o'clock.               Il est neuf heures.\n```\n\nOn peut aussi demander *What's the time?*. La réponse commence toujours par **It's…** (et non ~~Is…~~ ni ~~There is…~~).\n\n## L'heure « traditionnelle »\n\nÀ l'oral, on utilise souvent *past* (après) et *to* (avant) :\n\n| Heure | En anglais | Traduction |\n|---|---|---|\n| 9:00 | *nine o'clock* | neuf heures |\n| 9:05 | *five past nine* | neuf heures cinq |\n| 9:15 | *quarter past nine* | neuf heures et quart |\n| 9:30 | *half past nine* | neuf heures et demie |\n| 9:40 | *twenty to ten* | dix heures moins vingt |\n| 9:45 | *quarter to ten* | dix heures moins le quart |\n\nOn dit aussi *a quarter past nine*, avec *a* : les deux formes existent.\n\n> Piège : *half past nine* = 9 h 30 (« la demie **après** neuf heures »). Avec *past*, on part de l'heure qui vient de passer ; avec *to*, on compte les minutes qui manquent avant l'heure suivante : *twenty to ten* = 9 h 40. Après la demie, on utilise *to*.\n\n## L'heure « digitale »\n\nOn peut aussi lire les chiffres simplement, comme sur un écran :\n\n```text\n9:15  → nine fifteen\n9:30  → nine thirty\n9:45  → nine forty-five\n7:05  → seven oh five\n```\n\nAu Royaume-Uni, dans la conversation, on compte en général sur **12 heures** :\n\n- *a.m.* = du matin (de minuit à midi) : *7 a.m.* = 7 h ;\n- *p.m.* = de l'après-midi ou du soir : *7 p.m.* = 19 h.\n- *midday* ou *noon* = midi ; *midnight* = minuit.\n\nLe système sur 24 heures existe (horaires de train, d'avion), mais on dit plus naturellement *seven p.m.* ou *seven in the evening* que « nineteen hundred ».\n\n## Les jours de la semaine\n\n| Anglais | Français | Prononciation approximative |\n|---|---|---|\n| *Monday* | lundi | « mann-deï » |\n| *Tuesday* | mardi | « tiouz-deï » |\n| *Wednesday* | mercredi | « wènz-deï » (le premier d ne se prononce pas) |\n| *Thursday* | jeudi | « theuz-deï », th langue entre les dents |\n| *Friday* | vendredi | « fraï-deï » |\n| *Saturday* | samedi | « sa-teu-deï » |\n| *Sunday* | dimanche | « sann-deï » |\n\n*The weekend* = le week-end (samedi et dimanche).\n\n> Piège : en anglais, les jours **et** les mois prennent **toujours une majuscule** : *Monday*, *May*.\n\n## Les mois et les saisons\n\n| | | |\n|---|---|---|\n| *January* — janvier | *February* — février | *March* — mars |\n| *April* — avril | *May* — mai | *June* — juin |\n| *July* — juillet | *August* — août | *September* — septembre |\n| *October* — octobre | *November* — novembre | *December* — décembre |\n\nLes saisons : *spring* (printemps), *summer* (été), *autumn* (automne ; en américain *fall*), *winter* (hiver). Elles s'écrivent **sans** majuscule.\n\n## Dire la date\n\nÀ l'écrit, en anglais britannique : *3 May* ou *3rd May*. À l'oral, on utilise l'**ordinal** :\n\n```text\n3 May      → the third of May\n21 June    → the twenty-first of June\n```\n\n> Attention : aux États-Unis, la date s'écrit *May 3* et se dit souvent « May third ». En chiffres, 04/05 signifie 4 mai au Royaume-Uni mais 5 avril aux États-Unis. Dans un message à l'étranger, écrivez le mois en lettres.\n\nLes années se lisent souvent par paires :\n\n```text\n1998 → nineteen ninety-eight\n2026 → twenty twenty-six\n2008 → two thousand and eight\n```\n\n```text\n— When's your birthday?               Quand est votre anniversaire ?\n— It's on the twelfth of October.     C'est le 12 octobre.\n— What's the date today?              Quelle est la date aujourd'hui ?\n— It's the fifth of March.            Nous sommes le 5 mars.\n```\n\n## Les prépositions de temps : *at*, *on*, *in*\n\n| Préposition | Devant… | Exemples |\n|---|---|---|\n| *at* | une heure précise, certains moments | *at 8 o'clock*, *at midday*, *at night*, *at the weekend* |\n| *on* | un jour, une date | *on Monday*, *on 3 May*, *on my birthday* |\n| *in* | un mois, une saison, une année, une partie de la journée | *in June*, *in summer*, *in 2026*, *in the morning*, *in the evening* |\n\n```text\nThe class is on Tuesday at 6 p.m.     Le cours est mardi à 18 h.\nMy birthday is in April.              Mon anniversaire est en avril.\nI'm at home in the evening.           Je suis à la maison le soir.\n```\n\nRetenez aussi :\n\n- **pas de préposition** devant *today* (aujourd'hui), *tomorrow* (demain), *tonight* (ce soir), *every day* (tous les jours), *this morning* (ce matin), *next week* (la semaine prochaine) ;\n- *from… to…* pour une durée : *The shop is open from 9 to 6.* (Le magasin est ouvert de 9 h à 18 h.)\n\n> Piège : on dit *on Monday* (et non ~~in Monday~~), et *on Mondays* pour « le lundi » au sens de « tous les lundis ».\n\n## Un rendez-vous\n\n```text\n— Are you free on Friday?\n— Yes, I am. What time?\n— At half past seven, at the café near the station?\n— OK! See you on Friday at seven thirty.\n```\n\nTraduction : « — Tu es libre vendredi ? — Oui. À quelle heure ? — À sept heures et demie, au café près de la gare ? — D'accord ! À vendredi, sept heures et demie. »\n\n## À retenir\n\n- *What time is it? — It's…* ; *past* (et), *to* (moins), *quarter*, *half past* (et demie).\n- *a.m.* le matin, *p.m.* l'après-midi et le soir ; *midday*, *midnight*.\n- Jours et mois avec majuscule ; saisons sans majuscule ; *autumn* (britannique) = *fall* (américain).\n- Date à l'oral : *the third of May* ; année : *twenty twenty-six*.\n- *at* + heure, *on* + jour ou date, *in* + mois, année, saison, partie de la journée.\n\n## Exercices\n\n### Exercice 1 — Quelle heure est-il ?\n\nÉcrivez en anglais « traditionnel » : (a) 4:00 (b) 6:15 (c) 11:30 (d) 2:45 (e) 8:50\n\n```solution-text\n(a) It's four o'clock.\n(b) It's (a) quarter past six.\n(c) It's half past eleven.\n(d) It's (a) quarter to three.\n(e) It's ten to nine.\n```\n\n### Exercice 2 — At, on ou in ?\n\n(a) ___ Sunday (b) ___ 7 p.m. (c) ___ July (d) ___ the morning (e) ___ 14 February (f) ___ winter\n\n```solution-text\n(a) on Sunday    (b) at 7 p.m.        (c) in July\n(d) in the morning   (e) on 14 February   (f) in winter\n```\n\n### Exercice 3 — Dates\n\nÉcrivez comment vous dites : (a) 1 January (b) 22 August (c) votre date d'anniversaire, dans une phrase complète.\n\n```solution-text\n(a) the first of January\n(b) the twenty-second of August\n(c) Exemple : My birthday is on the ninth of November.\n    Vérifiez : « on » devant la date, ordinal, majuscule au mois.\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "9dff277c-d71c-5cad-bc45-f20372f384c3",
+    "title": "Quiz — Les choses, les nombres et le temps",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "4876cabe-6990-5963-919b-c5f585d5f35f",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Complétez : « It's ___ hour. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "41d9992d-ad26-545f-91f3-2ff40d5bc68a",
+        "position": 1,
+        "label": "a"
+       },
+       {
+        "id": "111f0f69-708f-5a19-ba86-69dceabeb1d3",
+        "position": 2,
+        "label": "an"
+       },
+       {
+        "id": "75a774ee-cc42-5f97-94cf-b6ad38df72f1",
+        "position": 3,
+        "label": "the a"
+       },
+       {
+        "id": "ac7e4234-9988-5c7a-b9be-0af8ef0fdda5",
+        "position": 4,
+        "label": "one an"
+       }
+      ],
+      "correct": [
+       "111f0f69-708f-5a19-ba86-69dceabeb1d3"
+      ],
+      "explanation": "Le h de « hour » est muet : le mot commence par un son voyelle, donc « an hour »."
+     },
+     {
+      "id": "ccfce903-c243-5250-8dbb-509b854dc6bc",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment traduire « J'aime les chiens » (en général) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0e62ba86-4db3-53d8-b5ab-cf5547479d6d",
+        "position": 1,
+        "label": "I like the dogs."
+       },
+       {
+        "id": "f3c5c63e-e415-58b8-aac2-d368d59d221a",
+        "position": 2,
+        "label": "I like dog."
+       },
+       {
+        "id": "514841e5-95ad-5297-96c5-6bf1c7ad2900",
+        "position": 3,
+        "label": "I like dogs."
+       },
+       {
+        "id": "a82f8401-4438-5e12-9edf-07cbc57cf92a",
+        "position": 4,
+        "label": "I like a dogs."
+       }
+      ],
+      "correct": [
+       "514841e5-95ad-5297-96c5-6bf1c7ad2900"
+      ],
+      "explanation": "Pour une généralité, l'anglais n'utilise pas d'article : I like dogs. « the dogs » désigne des chiens précis."
+     },
+     {
+      "id": "b3b89700-4dc4-5fd7-823b-ba94071d2791",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quels pluriels sont corrects ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8440a58a-7d9c-5eed-a131-0eaab0d9ee1d",
+        "position": 1,
+        "label": "childs"
+       },
+       {
+        "id": "300489da-8c8c-5a4b-b78d-33b330c64e74",
+        "position": 2,
+        "label": "women"
+       },
+       {
+        "id": "86b82353-6cc3-5e5c-8d8a-91f660700f03",
+        "position": 3,
+        "label": "cities"
+       },
+       {
+        "id": "0e8a0091-4b59-5ccc-a97e-c36705614573",
+        "position": 4,
+        "label": "boxs"
+       }
+      ],
+      "correct": [
+       "300489da-8c8c-5a4b-b78d-33b330c64e74",
+       "86b82353-6cc3-5e5c-8d8a-91f660700f03"
+      ],
+      "explanation": "« women » (irrégulier) et « cities » (consonne + y → ies) sont corrects. On écrit « children » et « boxes »."
+     },
+     {
+      "id": "8b51f3aa-c2e1-59e7-b3c7-c3dd90ab3c95",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle phrase est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7b1271f1-a0f4-5421-bed6-c864798f1957",
+        "position": 1,
+        "label": "Two reds cars."
+       },
+       {
+        "id": "cfa95465-6bf7-5bfa-9d3f-8c19eab5e170",
+        "position": 2,
+        "label": "Two cars reds."
+       },
+       {
+        "id": "8cebdd0c-8a3a-5f8e-9bbd-d652acdd2576",
+        "position": 3,
+        "label": "Two red cars."
+       },
+       {
+        "id": "9329cca4-e799-57b1-af88-c1da728d8458",
+        "position": 4,
+        "label": "Two car red."
+       }
+      ],
+      "correct": [
+       "8cebdd0c-8a3a-5f8e-9bbd-d652acdd2576"
+      ],
+      "explanation": "L'adjectif se place avant le nom et reste invariable ; seul le nom prend la marque du pluriel."
+     },
+     {
+      "id": "c90c1af0-3f52-59e3-974f-9b04712d80dd",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Comment écrit-on 40 en lettres ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "36618c9c-e657-521e-b0aa-8000a0424518",
+        "position": 1,
+        "label": "fourty"
+       },
+       {
+        "id": "b81f8fc5-6a1f-5f27-aa64-772d9f8be322",
+        "position": 2,
+        "label": "forty"
+       },
+       {
+        "id": "d0d1de29-f35e-50f5-8885-4a855cbade60",
+        "position": 3,
+        "label": "fourteen"
+       },
+       {
+        "id": "9aa52f93-12ae-5dcc-9695-ecd4bbdb0e9b",
+        "position": 4,
+        "label": "fortee"
+       }
+      ],
+      "correct": [
+       "b81f8fc5-6a1f-5f27-aa64-772d9f8be322"
+      ],
+      "explanation": "40 s'écrit « forty », sans « u », même si 4 s'écrit « four ». « fourteen » vaut 14."
+     },
+     {
+      "id": "66c28377-518a-592f-854b-dcd035f28956",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Sur quelle syllabe porte l'accent dans « thirteen » (13) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d8c8fb75-5ac6-511f-8a57-2ce1b59872e1",
+        "position": 1,
+        "label": "Sur la fin : thir-TEEN"
+       },
+       {
+        "id": "d3ac25ad-124c-5165-8a74-06576c467837",
+        "position": 2,
+        "label": "Sur le début : THIR-teen"
+       },
+       {
+        "id": "550ba88a-c61d-54eb-b154-996aaf9ec799",
+        "position": 3,
+        "label": "Il n'y a pas d'accent"
+       },
+       {
+        "id": "5e402c65-2d91-5f67-b7ec-3976af59946e",
+        "position": 4,
+        "label": "Sur le « th » initial"
+       }
+      ],
+      "correct": [
+       "d8c8fb75-5ac6-511f-8a57-2ce1b59872e1"
+      ],
+      "explanation": "Les nombres en -teen sont accentués à la fin, ceux en -ty au début (THIR-ty), ce qui permet de distinguer 13 et 30."
+     },
+     {
+      "id": "61c52c22-0b2b-5670-8b30-86d01ce5c646",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que signifie « It's half past seven » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d42cba6b-37ab-522e-9b0c-23157c0970d6",
+        "position": 1,
+        "label": "Il est 6 h 30."
+       },
+       {
+        "id": "43979097-9944-5c9b-a9ac-e778e817c405",
+        "position": 2,
+        "label": "Il est 7 h 15."
+       },
+       {
+        "id": "998547d5-aaea-5c07-a57b-592e49c78d36",
+        "position": 3,
+        "label": "Il est 7 h 30."
+       },
+       {
+        "id": "8c48bb5c-17d5-5014-8f1b-8d3f677ba33a",
+        "position": 4,
+        "label": "Il est 7 h 45."
+       }
+      ],
+      "correct": [
+       "998547d5-aaea-5c07-a57b-592e49c78d36"
+      ],
+      "explanation": "« half past seven » = la moitié après sept heures, donc 7 h 30."
+     },
+     {
+      "id": "dd2a76fc-6744-54f3-8f54-d0cb1f1029ba",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Complétez : « My birthday is ___ the fourth of July. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3ffb931e-e706-5885-b575-6f93fd15d7e5",
+        "position": 1,
+        "label": "in"
+       },
+       {
+        "id": "77068150-5817-5717-bdba-86bc62736adc",
+        "position": 2,
+        "label": "at"
+       },
+       {
+        "id": "e4896eab-ddcc-511a-8768-305775f30568",
+        "position": 3,
+        "label": "on"
+       },
+       {
+        "id": "9f788d01-54c1-5c9e-8fc3-6d03861308a9",
+        "position": 4,
+        "label": "—"
+       }
+      ],
+      "correct": [
+       "e4896eab-ddcc-511a-8768-305775f30568"
+      ],
+      "explanation": "On utilise « on » devant une date ou un jour, « in » devant un mois seul et « at » devant une heure."
+     },
+     {
+      "id": "810e29f7-f334-5c2f-92ce-4da0c11682b4",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quelles phrases sont correctes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c6308dd7-1fc6-5b69-94fe-f2525092cec7",
+        "position": 1,
+        "label": "The class is on Monday."
+       },
+       {
+        "id": "76da8f09-9b90-59d9-942d-15d0cf56c111",
+        "position": 2,
+        "label": "I'm at home in the evening."
+       },
+       {
+        "id": "a61c5561-07e9-5510-96d4-4f63a0725be7",
+        "position": 3,
+        "label": "See you in Friday."
+       },
+       {
+        "id": "224b4f74-4f9d-5812-adf6-f3dbe70d57ad",
+        "position": 4,
+        "label": "The film is at 8 p.m."
+       }
+      ],
+      "correct": [
+       "c6308dd7-1fc6-5b69-94fe-f2525092cec7",
+       "76da8f09-9b90-59d9-942d-15d0cf56c111",
+       "224b4f74-4f9d-5812-adf6-f3dbe70d57ad"
+      ],
+      "explanation": "« on » + jour, « in the evening », « at » + heure. « in Friday » est incorrect : on dit « on Friday »."
+     },
+     {
+      "id": "039ce218-1354-504a-b965-cb16c86c59f2",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Au Royaume-Uni, on dit souvent « oh » pour le chiffre 0 dans un numéro de téléphone.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e683ed03-6219-5be6-8353-43ba8e06f840",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "435fb5cb-edd8-513e-b250-bc62c4eb13b0",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "e683ed03-6219-5be6-8353-43ba8e06f840"
+      ],
+      "explanation": "Vrai : en anglais britannique, on lit les numéros chiffre par chiffre et 0 se dit souvent « oh », comme la lettre O."
+     }
+    ]
+   }
+  },
+  {
+   "id": "775468be-faee-5ad4-b8e6-e8f8ff35d4c9",
+   "position": 3,
+   "title": "Ma famille et mon quotidien",
+   "description": "La famille, « have got », le présent simple, les questions avec do / does et la fréquence.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "2923a505-548d-5d00-b9aa-57f6df859aea",
+     "slug": "famille-have-got",
+     "title": "La famille et « have got »",
+     "summary": "Membres de la famille, génitif « 's », « have got » et « have », décrire quelqu'un.",
+     "content_md": "## Les membres de la famille\n\n| Anglais | Français | Anglais | Français |\n|---|---|---|---|\n| *mother* / *mum* | mère / maman | *father* / *dad* | père / papa |\n| *parents* | parents | *children* | enfants |\n| *son* | fils | *daughter* | fille (enfant de) |\n| *brother* | frère | *sister* | sœur |\n| *husband* | mari | *wife* | femme (épouse) |\n| *grandmother* / *grandma* | grand-mère | *grandfather* / *grandad* | grand-père |\n| *uncle* | oncle | *aunt* | tante |\n| *cousin* | cousin(e) | *partner* | compagnon, compagne |\n\n*Mum* est l'orthographe britannique ; les Américains écrivent *mom*.\n\n> Piège : en français, « fille » a deux sens. En anglais, *daughter* = la fille de quelqu'un (*my daughter*), *girl* = une fille, une jeune personne (*a little girl*). De même, « femme » se dit *wife* (épouse) ou *woman* (une femme en général).\n\nPrononciation : *daughter* se dit à peu près « dô-teu » (le *gh* est muet) ; *mother*, *father* et *brother* contiennent le *th* « vibrant », langue entre les dents.\n\n## Le génitif : *Tom's sister*\n\nPour dire « la sœur de Tom », l'anglais n'utilise pas *of*. Il place le **possesseur en premier**, suivi de **'s** :\n\n```text\nTom's sister            la sœur de Tom\nmy mother's name        le prénom de ma mère\nLéa's flat              l'appartement de Léa\n```\n\nSi le possesseur est un pluriel en -s, on ajoute seulement l'apostrophe : *my parents' house* (la maison de mes parents).\n\n> Piège : ~~the sister of Tom~~ est compréhensible mais pas naturel. Pensez « Tom-sa-sœur » : *Tom's sister*.\n\n## *Have got* : avoir, posséder\n\nEn anglais britannique, on utilise très souvent **have got** pour dire « avoir » (famille, objets, apparence) :\n\n| Affirmation | Négation | Question |\n|---|---|---|\n| I've got | I haven't got | Have I got…? |\n| you've got | you haven't got | Have you got…? |\n| he / she / it's got | he hasn't got | Has she got…? |\n| we've got | we haven't got | Have we got…? |\n| they've got | they haven't got | Have they got…? |\n\n```text\nI've got two brothers.              J'ai deux frères.\nShe's got a new phone.              Elle a un nouveau téléphone.\nWe haven't got a car.               Nous n'avons pas de voiture.\n— Have you got any children?        Avez-vous des enfants ?\n— Yes, I have. I've got a son.      Oui. J'ai un fils.\n— Has he got a sister?              A-t-il une sœur ?\n— No, he hasn't.                    Non.\n```\n\n- À la 3e personne (*he, she, it*), on utilise **has got** : *she has got* → *she's got*.\n- Dans les réponses courtes, on ne garde pas *got* : *Yes, I have.* / *No, he hasn't.*\n\n> Piège : dans *She's got*, le **'s** veut dire **has**, pas *is*. *She's got a cat* = *She has got a cat* (Elle a un chat). Le mot *got* qui suit vous l'indique.\n\n## *Have* : l'autre façon de dire « avoir »\n\nOn peut aussi dire simplement **have** (*he / she / it* → **has**). C'est la forme la plus utilisée en anglais américain, et elle est aussi courante au Royaume-Uni :\n\n```text\nI have two brothers.                = I've got two brothers.\nShe has a new phone.                = She's got a new phone.\n```\n\nMais attention : avec *have* seul, la négation et la question se font avec **do / does** (vous verrez ce mécanisme en détail dans les deux leçons suivantes) :\n\n| *have got* | *have* |\n|---|---|\n| *I haven't got a car.* | *I don't have a car.* |\n| *Have you got a pen?* | *Do you have a pen?* |\n| *She hasn't got a dog.* | *She doesn't have a dog.* |\n\n> Ne mélangez pas les deux systèmes : ~~I haven't a car~~ ou ~~Do you have got…?~~ sont incorrects.\n\n**Have** (et non *have got*) sert aussi dans des expressions d'action : *have breakfast* (prendre le petit-déjeuner), *have a shower* (prendre une douche), *have lunch* (déjeuner).\n\n## Décrire une personne\n\n```text\nMy brother is tall. He's got short dark hair and brown eyes.\nMon frère est grand. Il a les cheveux courts et bruns et les yeux marron.\n\nMy grandmother is small. She's got long grey hair and blue eyes.\nMa grand-mère est petite. Elle a de longs cheveux gris et les yeux bleus.\n```\n\n| Pour décrire… | Vocabulaire |\n|---|---|\n| la taille | *tall* (grand), *short* (petit), *small* (petit) |\n| l'âge | *young* (jeune), *old* (âgé, vieux) |\n| les cheveux (*hair*) | *long*, *short*, *dark* (bruns), *fair* / *blonde* (blonds), *grey* (gris), *curly* (bouclés) |\n| les yeux (*eyes*) | *blue*, *green*, *brown*, *grey* |\n\n> Piège : *hair* (les cheveux) est un nom **sans pluriel** : *Her hair is long* (Ses cheveux sont longs), et non ~~her hairs are long~~. On dit *he's got short hair*, sans *the* : l'anglais n'utilise pas « les » ici.\n\n## Parler de sa famille : les questions utiles\n\n```text\n— Have you got any brothers or sisters?     Avez-vous des frères et sœurs ?\n— Yes, I've got one brother.                Oui, j'ai un frère.\n— What's his name?                          Comment s'appelle-t-il ?\n— His name's Yanis.                         Il s'appelle Yanis.\n— How old is he?                            Quel âge a-t-il ?\n— He's 24.                                  Il a 24 ans.\n— Are you married?                          Êtes-vous marié(e) ?\n— No, I'm not. I'm single.                  Non, je suis célibataire.\n```\n\n> *any* s'emploie dans la question (*Have you got any brothers?*) : il correspond ici à « des ». Si vous n'avez ni frère ni sœur, dites *I'm an only child* (je suis enfant unique).\n\n## Un dialogue\n\n```text\n— Is this a photo of your family?\n— Yes, it is. This is my mum and this is my dad.\n— And who's this?\n— That's my sister, Chloé. She's 17. She's got a cat, Biscuit!\n— Have you got any brothers?\n— No, I haven't. But I've got three cousins.\n```\n\nTraduction : « — C'est une photo de ta famille ? — Oui. Voici ma mère et voici mon père. — Et qui est-ce ? — C'est ma sœur, Chloé. Elle a 17 ans. Elle a un chat, Biscuit ! — Tu as des frères ? — Non. Mais j'ai trois cousins. »\n\n## À retenir\n\n- Famille : *mother / mum*, *father / dad*, *son*, *daughter*, *brother*, *sister*, *husband*, *wife*…\n- Génitif : *Tom's sister*, *my parents' house*.\n- *have got* : *I've got*, *she's got*, *haven't got*, *Have you got…? — Yes, I have.*\n- *have* : *I have*, *she has*, *I don't have*, *Do you have…?* : ne mélangez pas les deux.\n- Description : *She's tall. She's got long hair and green eyes.* (*hair* sans -s.)\n\n## Exercices\n\n### Exercice 1 — Le génitif\n\nRéécrivez avec 's : (a) the car of my father (b) the name of the teacher (c) the bedroom of Chloé (d) the house of my parents\n\n```solution-text\n(a) my father's car\n(b) the teacher's name\n(c) Chloé's bedroom\n(d) my parents' house   → pluriel en -s : apostrophe seule\n```\n\n### Exercice 2 — Have got\n\nComplétez avec la bonne forme de *have got* : (a) I ___ a sister. (b) ___ she ___ a bike? — No, she ___. (c) They ___ (négation) a garden. (d) My uncle ___ three children.\n\n```solution-text\n(a) I've got (I have got) a sister.\n(b) Has she got a bike? — No, she hasn't.\n(c) They haven't got a garden.\n(d) My uncle has got (has / 's got) three children.\n```\n\n### Exercice 3 — Décrivez\n\nDécrivez en trois phrases un membre de votre famille : qui c'est, son âge, son apparence.\n\n```solution-text\nExemple : This is my aunt, Sophie. She's 45. She's tall and she's got short fair hair and green eyes.\nVérifiez : « she's got » (= has got), « hair » sans -s, adjectifs avant le nom.\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "669c73d2-c437-576b-aa29-64801e2ad32c",
+     "slug": "present-simple",
+     "title": "Le présent simple : ma journée",
+     "summary": "Affirmation, -s de la 3e personne, négation et verbes de la routine.",
+     "content_md": "## À quoi sert le présent simple ?\n\nLe **présent simple** (*present simple*) sert à parler :\n\n- des **habitudes** et de la routine : *I get up at 7.* (Je me lève à 7 h.)\n- des **faits** qui sont vrais en général : *Léa lives in Bristol.* (Léa habite à Bristol.)\n- du **travail** et des activités régulières : *My father works in a bank.* (Mon père travaille dans une banque.)\n\nPour ce qui se passe **en ce moment précis**, l'anglais utilise un autre temps, le présent continu, que vous verrez au module 5.\n\n## La forme affirmative\n\nLe présent simple est très facile : on prend le verbe **tel quel**, sauf à la 3e personne du singulier (*he, she, it*), où l'on ajoute **-s**.\n\n| Sujet | *work* (travailler) | *live* (habiter) |\n|---|---|---|\n| I | work | live |\n| you | work | live |\n| he / she / it | work**s** | live**s** |\n| we | work | live |\n| they | work | live |\n\n```text\nI live in a small flat.              J'habite dans un petit appartement.\nYou speak English very well.         Vous parlez très bien anglais.\nShe works in a hospital.             Elle travaille dans un hôpital.\nWe start at nine.                    Nous commençons à neuf heures.\nMy parents live in Marseille.        Mes parents habitent à Marseille.\n```\n\n> Piège n° 1 des francophones : oublier le **-s** de la 3e personne. *He work* est une faute ; dites *He works*. Pensez « he, she, it : le s est là ! ».\n\n## L'orthographe de la 3e personne\n\n| Verbe terminé par… | Règle | Exemples |\n|---|---|---|\n| -s, -sh, -ch, -x, -o | **-es** | *watch → watches*, *wash → washes*, *go → goes*, *do → does*, *fix → fixes* |\n| consonne + -y | **-ies** | *study → studies*, *try → tries* |\n| voyelle + -y | **-s** | *play → plays*, *buy → buys* |\n| *have* | irrégulier | *have → has* |\n\nPrononciation : le -s se prononce comme celui du pluriel, « s » (*works*, *gets*), « z » (*lives*, *plays*) ou « iz » (*watches*, *washes*). Attention : *does* se dit « daz » et *says* se dit « sèz ».\n\n## Les verbes de la routine quotidienne\n\n| Anglais | Français |\n|---|---|\n| *wake up* | se réveiller |\n| *get up* | se lever |\n| *have a shower* | prendre une douche |\n| *get dressed* | s'habiller |\n| *have breakfast* | prendre le petit-déjeuner |\n| *go to work* / *go to school* | aller au travail / à l'école |\n| *start work* / *finish work* | commencer / finir le travail |\n| *have lunch* / *have dinner* | déjeuner / dîner |\n| *go home* | rentrer à la maison |\n| *cook* | cuisiner |\n| *watch TV* | regarder la télévision |\n| *read* | lire |\n| *go to bed* | aller se coucher |\n\n> Remarquez : *go home* sans *to* (on ne dit pas ~~go to home~~), mais *go to work*, *go to school*, *go to bed*.\n\n## La journée de Léa\n\n```text\nLéa is a nurse. She lives in Bristol. She gets up at half past six.\nShe has a shower and she has breakfast: tea and toast.\nShe goes to work by bus. She starts work at eight o'clock.\nShe has lunch at the hospital. She finishes work at four.\nIn the evening, she cooks dinner, she reads and she goes to bed at eleven.\n```\n\nTraduction : « Léa est infirmière. Elle habite à Bristol. Elle se lève à six heures et demie. Elle prend une douche et elle prend son petit-déjeuner : du thé et des toasts. Elle va au travail en bus. Elle commence le travail à huit heures. Elle déjeune à l'hôpital. Elle finit le travail à quatre heures. Le soir, elle prépare le dîner, elle lit et elle va se coucher à onze heures. »\n\nRemarquez tous les -s : *lives*, *gets*, *has*, *goes*, *starts*, *finishes*, *cooks*, *reads*. *By bus* = en bus (*by car*, *by train*, mais *on foot* = à pied).\n\n## La forme négative : *don't* / *doesn't*\n\nPour la négation, on utilise l'auxiliaire **do** : *do not* → **don't**, et à la 3e personne *does not* → **doesn't**. Le verbe principal reste à la **forme de base**.\n\n| Sujet | Négation |\n|---|---|\n| I / you / we / they | **don't** + verbe |\n| he / she / it | **doesn't** + verbe (sans -s) |\n\n```text\nI don't work on Saturdays.          Je ne travaille pas le samedi.\nWe don't watch TV.                  Nous ne regardons pas la télévision.\nShe doesn't eat meat.               Elle ne mange pas de viande.\nMy brother doesn't live here.       Mon frère n'habite pas ici.\n```\n\n> Piège : le -s passe sur *does*, il ne reste donc **pas** sur le verbe. ~~She doesn't works~~ est faux ; dites *She doesn't work*.\n\nPrononciation : *don't* se dit « dô-ount », avec un « o » qui glisse vers « ou » ; *doesn't* se dit « daz-ent ».\n\n> Attention : pour *to be*, on n'utilise jamais *don't* : *I'm not tired* (et non ~~I don't tired~~ ni ~~I don't am tired~~). *Don't / doesn't* sert pour **tous les autres verbes**.\n\n## Les expressions de temps\n\nElles se placent en général en fin de phrase :\n\n```text\nevery day / every morning        tous les jours / tous les matins\non Mondays                       le lundi (tous les lundis)\nin the morning / in the evening  le matin / le soir\nat the weekend                   le week-end\nat night                         la nuit\n```\n\n```text\nI go to the gym on Tuesdays.        Je vais à la salle de sport le mardi.\nHe reads the news every morning.    Il lit les informations tous les matins.\n```\n\n## À retenir\n\n- Présent simple : habitudes, faits généraux, travail.\n- Verbe de base, sauf *he / she / it* : **-s** (*works*, *goes*, *watches*, *studies*, *has*).\n- Négation : *don't* / *doesn't* + verbe de base (*She doesn't work*).\n- *to be* ne prend jamais *do* : *I'm not…*\n- *go home* sans *to* ; *by bus* ; *on Mondays*, *every day*, *at the weekend*.\n\n## Exercices\n\n### Exercice 1 — Conjuguez\n\nMettez le verbe au présent simple : (a) My sister ___ (live) in Leeds. (b) I ___ (get up) at 7. (c) He ___ (watch) TV in the evening. (d) Tom ___ (study) English. (e) She ___ (go) to work by train. (f) We ___ (have) lunch at one.\n\n```solution-text\n(a) lives   (b) get up   (c) watches   (d) studies   (e) goes   (f) have\n```\n\n### Exercice 2 — Mettez à la forme négative\n\n(a) I like coffee. (b) She works on Sundays. (c) They live in London. (d) He has breakfast.\n\n```solution-text\n(a) I don't like coffee.\n(b) She doesn't work on Sundays.\n(c) They don't live in London.\n(d) He doesn't have breakfast.     → « has » redevient « have » après doesn't\n```\n\n### Exercice 3 — Votre journée\n\nDécrivez votre journée en cinq phrases, puis réécrivez-les comme si vous parliez d'une autre personne (*he* ou *she*).\n\n```solution-text\nExemple :\nI get up at seven. I have breakfast. I go to work by car. I finish work at five. I go to bed at eleven.\n→ She gets up at seven. She has breakfast. She goes to work by car. She finishes work at five. She goes to bed at eleven.\nVérifiez chaque -s à la 3e personne : gets, has, goes, finishes.\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "5b851f62-d613-5818-8877-80eb7a60beec",
+     "slug": "questions-frequence",
+     "title": "Questions avec do / does et fréquence",
+     "summary": "Questions fermées, réponses courtes, adverbes de fréquence et goûts.",
+     "content_md": "## Poser une question au présent simple\n\nEn français, on peut dire « Vous habitez à Lyon ? » en changeant seulement l'intonation. En anglais, pour les verbes autres que *to be*, il faut **ajouter l'auxiliaire *do*** au début de la question :\n\n| Sujet | Question |\n|---|---|\n| I / you / we / they | **Do** + sujet + verbe de base…? |\n| he / she / it | **Does** + sujet + verbe de base…? |\n\n```text\nDo you live in Bristol?           Vous habitez à Bristol ?\nDo they speak French?             Ils parlent français ?\nDoes she work in a hospital?      Elle travaille dans un hôpital ?\nDoes your brother like football?  Votre frère aime le football ?\n```\n\n> Piège : comme pour la négation, le -s passe sur *does*. ~~Does she works…?~~ est faux ; dites *Does she work…?*.\n\n> Autre piège : n'oubliez pas *do*. ~~You live in Bristol?~~ se comprend à l'oral avec une intonation montante, mais ce n'est pas la forme correcte d'une question.\n\n## Les réponses courtes\n\nOn répond en reprenant **do / does** (ou *don't / doesn't*), sans répéter le verbe :\n\n| Question | Oui | Non |\n|---|---|---|\n| *Do you like tea?* | *Yes, I do.* | *No, I don't.* |\n| *Does he drive?* | *Yes, he does.* | *No, he doesn't.* |\n| *Do they live here?* | *Yes, they do.* | *No, they don't.* |\n\n> Piège typique : ~~Yes, I like~~ est incorrect. La réponse courte est *Yes, I do* (on peut ensuite compléter : *Yes, I do. I love tea!*).\n\nNe confondez pas les deux systèmes de question :\n\n| Verbe *to be* | Autres verbes |\n|---|---|\n| *Are you French? — Yes, I am.* | *Do you speak French? — Yes, I do.* |\n| *Is she tired? — No, she isn't.* | *Does she work? — No, she doesn't.* |\n\n## Questions avec un mot interrogatif\n\nOn peut placer un mot interrogatif devant *do / does* (vous les étudierez en détail au module 4) :\n\n```text\nWhere do you live?                   Où habitez-vous ?\nWhat time does the film start?       À quelle heure commence le film ?\nWhat do you do?                      Que faites-vous (dans la vie) ?\n```\n\n> *What do you do?* signifie « Quel est votre métier ? ». Le premier *do* est l'auxiliaire de la question, le second est le verbe « faire ». Réponse : *I'm a nurse.*\n\n## Les adverbes de fréquence\n\nPour dire **à quelle fréquence** on fait quelque chose :\n\n| Adverbe | Sens | Fréquence |\n|---|---|---|\n| *always* | toujours | 100 % |\n| *usually* | d'habitude, généralement | ≈ 90 % |\n| *often* | souvent | ≈ 70 % |\n| *sometimes* | parfois | ≈ 50 % |\n| *rarely* | rarement | ≈ 10 % |\n| *never* | jamais | 0 % |\n\nLes pourcentages ne sont qu'un repère pour visualiser l'ordre : ce ne sont pas des valeurs précises.\n\n**Place de l'adverbe** — c'est là que les francophones se trompent :\n\n- **avant** le verbe principal : *I **often** drink tea.* (et non ~~I drink often tea~~) ;\n- mais **après** le verbe *to be* : *She is **always** late.*\n\n```text\nI always get up at seven.           Je me lève toujours à sept heures.\nWe sometimes eat at the café.       Nous mangeons parfois au café.\nHe never watches TV.                Il ne regarde jamais la télévision.\nThey're usually at home on Sundays. Ils sont généralement à la maison le dimanche.\n```\n\n> Piège : *never* est déjà négatif. On dit *He never watches TV*, et non ~~He doesn't never watch TV~~.\n\nPrononciation : *often* se dit « o-feun » (le *t* est généralement muet) ; *usually* se dit à peu près « you-jeu-li ».\n\n## *How often…?* et les fréquences précises\n\n```text\n— How often do you go to the gym?     Vous allez à la salle de sport tous les combien ?\n— Twice a week.                       Deux fois par semaine.\n```\n\n| Expression | Sens |\n|---|---|\n| *every day* | tous les jours |\n| *once a week* | une fois par semaine |\n| *twice a month* | deux fois par mois |\n| *three times a year* | trois fois par an |\n\nCes expressions se placent en **fin de phrase** : *I call my mum every day.*\n\n## Dire ce que l'on aime\n\n| Anglais | Français |\n|---|---|\n| *I love…* | J'adore… |\n| *I like…* | J'aime… |\n| *I don't like…* | Je n'aime pas… |\n| *I hate…* | Je déteste… |\n\nOn peut les faire suivre d'un **nom** ou d'un **verbe en -ing** :\n\n```text\nI like music.                    J'aime la musique.\nI love cooking.                  J'adore cuisiner.\nShe doesn't like running.        Elle n'aime pas courir.\n— Do you like pizza?             Vous aimez la pizza ?\n— Yes, I do. I love it!          Oui. J'adore ça !\n```\n\n> Rappel : pas d'article pour une préférence générale : *I like music*, *I love dogs*.\n\n## Une petite interview\n\n```text\n— Do you live near here?\n— Yes, I do. I live in Park Road.\n— Do you work?\n— Yes, I do. I'm a shop assistant. I usually start at nine.\n— Does your shop open on Sundays?\n— No, it doesn't. On Sundays, I often visit my parents.\n— And do you like your job?\n— Yes, I do. I really like it.\n```\n\nTraduction : « — Vous habitez près d'ici ? — Oui. J'habite dans Park Road. — Vous travaillez ? — Oui. Je suis vendeur. Je commence généralement à neuf heures. — Votre magasin ouvre-t-il le dimanche ? — Non. Le dimanche, je rends souvent visite à mes parents. — Et vous aimez votre travail ? — Oui. Je l'aime vraiment bien. »\n\n## À retenir\n\n- Question : *Do / Does* + sujet + verbe de base (*Does she work…?*).\n- Réponse courte : *Yes, I do. / No, she doesn't.* (jamais ~~Yes, I like~~).\n- *to be* fonctionne seul : *Are you…? — Yes, I am.*\n- Adverbe de fréquence avant le verbe, après *be* ; *never* est déjà négatif.\n- *How often…? — once / twice a week*, en fin de phrase.\n- *like / love / hate* + nom ou verbe en -ing.\n\n## Exercices\n\n### Exercice 1 — Posez la question\n\nTransformez en question : (a) You speak Spanish. (b) She lives in Leeds. (c) They like football. (d) He works on Saturdays.\n\n```solution-text\n(a) Do you speak Spanish?\n(b) Does she live in Leeds?\n(c) Do they like football?\n(d) Does he work on Saturdays?\n```\n\n### Exercice 2 — Placez l'adverbe\n\n(a) *I / late / am / never* (b) *drinks / she / coffee / often* (c) *usually / we / at home / are / in the evening* (d) *sometimes / cook / I / dinner*\n\n```solution-text\n(a) I am never late.                        → après « be »\n(b) She often drinks coffee.                → avant le verbe\n(c) We are usually at home in the evening.\n(d) I sometimes cook dinner.\n```\n\n### Exercice 3 — Répondez\n\nRépondez par une réponse courte qui correspond à votre situation, puis ajoutez une phrase : (a) Do you like tea? (b) Do you live in a flat? (c) Are you a student?\n\n```solution-text\nExemples :\n(a) Yes, I do. I drink tea every morning.  /  No, I don't. I prefer coffee.\n(b) Yes, I do. It's small but nice.        /  No, I don't. I live in a house.\n(c) Yes, I am. I study English.            /  No, I'm not. I work in a shop.\n→ « do » pour « like » et « live », « am » pour « be ».\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "658fe9c1-c586-5d92-a13a-3642ab7ff4bd",
+    "title": "Quiz — Ma famille et mon quotidien",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "a5094fa7-3a7d-5468-a649-f9ec241b12d6",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Comment dit-on « la sœur de Tom » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "50d8d467-d7ee-5eaa-849a-fd492cfc4812",
+        "position": 1,
+        "label": "the sister Tom"
+       },
+       {
+        "id": "be31b585-25ea-54fa-88a4-ea88081b3aa7",
+        "position": 2,
+        "label": "Tom sister"
+       },
+       {
+        "id": "012289e3-0af5-5acf-b2fb-ccdf7fc99138",
+        "position": 3,
+        "label": "Tom's sister"
+       },
+       {
+        "id": "c930ed6c-aad2-54a9-a149-2061676a6ae3",
+        "position": 4,
+        "label": "sister's Tom"
+       }
+      ],
+      "correct": [
+       "012289e3-0af5-5acf-b2fb-ccdf7fc99138"
+      ],
+      "explanation": "Le génitif place le possesseur en premier, suivi de 's : Tom's sister."
+     },
+     {
+      "id": "85a09552-aa2e-5346-a8ab-10cc0fc64010",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que signifie « She's got two brothers » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "72f785aa-9ffc-5a58-a071-71752024742e",
+        "position": 1,
+        "label": "Elle est deux frères."
+       },
+       {
+        "id": "faf2fb42-5d77-5ef3-989c-eb901395bd29",
+        "position": 2,
+        "label": "Elle a deux frères."
+       },
+       {
+        "id": "f307a6fe-5ade-5089-b875-32d348f7f21c",
+        "position": 3,
+        "label": "Elle va voir deux frères."
+       },
+       {
+        "id": "239e1284-5e59-5e79-a6eb-ecdf5a815d64",
+        "position": 4,
+        "label": "Ses deux frères sont partis."
+       }
+      ],
+      "correct": [
+       "faf2fb42-5d77-5ef3-989c-eb901395bd29"
+      ],
+      "explanation": "Dans « She's got », 's = has : She has got two brothers, « Elle a deux frères »."
+     },
+     {
+      "id": "b1cd650e-a0da-5339-ad95-6b99aee41c74",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quelle est la bonne réponse courte à « Have you got a car? » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "dfe0c311-5f55-528c-9f2a-32574ac2d9e0",
+        "position": 1,
+        "label": "No, I haven't."
+       },
+       {
+        "id": "ebf3dc7d-d545-5a04-8359-236ddfd3dacf",
+        "position": 2,
+        "label": "No, I don't."
+       },
+       {
+        "id": "dd01963d-511d-52fb-8d44-632f5f8a997f",
+        "position": 3,
+        "label": "No, I haven't got."
+       },
+       {
+        "id": "bcb89dcf-6cd1-5442-83c7-ee7edc69a8fd",
+        "position": 4,
+        "label": "No, I'm not."
+       }
+      ],
+      "correct": [
+       "dfe0c311-5f55-528c-9f2a-32574ac2d9e0"
+      ],
+      "explanation": "Avec « have got », la réponse courte reprend « have » sans « got » : Yes, I have / No, I haven't."
+     },
+     {
+      "id": "05e0ce0e-a307-5bcd-9872-7c452be4e758",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Complétez : « My father ___ in a bank. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "74951662-cd53-5bc6-a5e8-cd658cb83a58",
+        "position": 1,
+        "label": "work"
+       },
+       {
+        "id": "e3ad0b6f-9ada-5c50-aa1b-7ff74d97a0f7",
+        "position": 2,
+        "label": "working"
+       },
+       {
+        "id": "137b9b04-0d86-56ad-b22a-89f2f203165c",
+        "position": 3,
+        "label": "works"
+       },
+       {
+        "id": "9912b68c-1c66-51a9-bb6b-48a464ba37b6",
+        "position": 4,
+        "label": "is work"
+       }
+      ],
+      "correct": [
+       "137b9b04-0d86-56ad-b22a-89f2f203165c"
+      ],
+      "explanation": "Au présent simple, la 3e personne du singulier (he, she, it) prend un -s : my father works."
+     },
+     {
+      "id": "094ece29-3c16-592c-962b-21a6d24a531a",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quelle phrase négative est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "93f0254e-5a9f-59f3-b154-cf0e46282343",
+        "position": 1,
+        "label": "She don't like tea."
+       },
+       {
+        "id": "20d79263-1fdb-5a19-b46b-74c86be25703",
+        "position": 2,
+        "label": "She doesn't likes tea."
+       },
+       {
+        "id": "e0beb47b-0af5-5702-be67-473bf4ca70a5",
+        "position": 3,
+        "label": "She not likes tea."
+       },
+       {
+        "id": "a034a28a-75cd-5095-b858-2f2623cab582",
+        "position": 4,
+        "label": "She doesn't like tea."
+       }
+      ],
+      "correct": [
+       "a034a28a-75cd-5095-b858-2f2623cab582"
+      ],
+      "explanation": "Avec he / she / it : doesn't + verbe de base. Le -s passe sur « does », pas sur le verbe."
+     },
+     {
+      "id": "37f0c19f-55c6-54ee-a2fb-ba850751c826",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quelle question est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "04df6ba5-6f9b-57d9-bbff-74a74d69832a",
+        "position": 1,
+        "label": "Does she work on Sundays?"
+       },
+       {
+        "id": "1c65d96f-0327-5ec8-8217-58238efcbcfe",
+        "position": 2,
+        "label": "Does she works on Sundays?"
+       },
+       {
+        "id": "70b815ce-f123-58a2-91e4-33b3ccb3bca1",
+        "position": 3,
+        "label": "Do she work on Sundays?"
+       },
+       {
+        "id": "53e29fe0-d222-5a9c-99b5-88b690689738",
+        "position": 4,
+        "label": "She works on Sundays does?"
+       }
+      ],
+      "correct": [
+       "04df6ba5-6f9b-57d9-bbff-74a74d69832a"
+      ],
+      "explanation": "Question au présent simple : Does + sujet + verbe de base pour he / she / it."
+     },
+     {
+      "id": "a8fa885b-9043-56e8-8723-5bd58c2b7047",
+      "position": 7,
+      "kind": "single",
+      "prompt": "On vous demande « Do you like cats? ». Quelle réponse est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "52e282ce-5d2a-5666-a263-180816c488f7",
+        "position": 1,
+        "label": "Yes, I like."
+       },
+       {
+        "id": "1e5b042c-5400-52a1-befd-1d11ced3542d",
+        "position": 2,
+        "label": "Yes, I am."
+       },
+       {
+        "id": "72f1a26e-513d-5534-a6a3-5c087e4b8419",
+        "position": 3,
+        "label": "Yes, I do."
+       },
+       {
+        "id": "c610e894-0017-5584-a385-d778cfc5dade",
+        "position": 4,
+        "label": "Yes, I does."
+       }
+      ],
+      "correct": [
+       "72f1a26e-513d-5534-a6a3-5c087e4b8419"
+      ],
+      "explanation": "La réponse courte reprend l'auxiliaire de la question : Do you…? → Yes, I do."
+     },
+     {
+      "id": "8f85be18-eaa2-5c8d-b056-79e7e477b13a",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quelles phrases placent correctement l'adverbe de fréquence ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8e5fcb61-b889-5d27-afdf-903ea98610fb",
+        "position": 1,
+        "label": "I often drink tea."
+       },
+       {
+        "id": "bb9d4269-179b-578c-93f1-d75b619114b7",
+        "position": 2,
+        "label": "She is always late."
+       },
+       {
+        "id": "dbf1c0bb-24af-5c04-bbb4-ecaa7178e2dd",
+        "position": 3,
+        "label": "We go never to the cinema."
+       },
+       {
+        "id": "c5b0fa95-4e07-5373-a5c7-91778f21f81d",
+        "position": 4,
+        "label": "He usually gets up at seven."
+       }
+      ],
+      "correct": [
+       "8e5fcb61-b889-5d27-afdf-903ea98610fb",
+       "bb9d4269-179b-578c-93f1-d75b619114b7",
+       "c5b0fa95-4e07-5373-a5c7-91778f21f81d"
+      ],
+      "explanation": "L'adverbe se place avant le verbe principal (I often drink, he usually gets up) mais après « be » (she is always). On dit « We never go »."
+     },
+     {
+      "id": "60f8122e-903e-5f16-b98b-2563115e6dd3",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que signifie « How often do you go swimming? » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1b249e68-c3e0-5b32-8e4a-46aca5d0c33f",
+        "position": 1,
+        "label": "Où allez-vous nager ?"
+       },
+       {
+        "id": "e6dc0d16-8112-5839-a706-4bd0feaac607",
+        "position": 2,
+        "label": "À quelle fréquence allez-vous nager ?"
+       },
+       {
+        "id": "53a671b2-a7a7-53d9-921a-431a1928ebee",
+        "position": 3,
+        "label": "Avec qui allez-vous nager ?"
+       },
+       {
+        "id": "6f162e52-0631-52f5-b346-54b71a8dac3b",
+        "position": 4,
+        "label": "Savez-vous nager ?"
+       }
+      ],
+      "correct": [
+       "e6dc0d16-8112-5839-a706-4bd0feaac607"
+      ],
+      "explanation": "« How often » demande la fréquence ; on répond par exemple « Twice a week »."
+     },
+     {
+      "id": "93aaf4d9-4a74-5452-ad53-8d66e0a2d3c6",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "« I love cooking » est une phrase correcte pour dire « J'adore cuisiner ».",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f4ab18fe-ceb5-5800-9713-82c137b9e744",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "de3eff31-d53b-57f4-b199-f3684965c276",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "f4ab18fe-ceb5-5800-9713-82c137b9e744"
+      ],
+      "explanation": "Vrai : like, love et hate peuvent être suivis d'un verbe en -ing pour parler d'une activité."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bba849bc-d203-5216-9787-b5e01b9dbdb8",
+   "position": 4,
+   "title": "Autour de moi : lieux, questions et capacités",
+   "description": "La maison, « there is / there are », les prépositions de lieu, les questions en wh- et « can ».",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "03aa6915-8d63-590a-bfdb-2aba22b9e7a3",
+     "slug": "maison-there-is",
+     "title": "La maison, « there is » et les prépositions de lieu",
+     "summary": "Pièces, meubles, « there is / there are », « some / any » et prépositions de lieu.",
+     "content_md": "## La maison et l'appartement\n\n| Anglais | Français |\n|---|---|\n| *a house* | une maison |\n| *a flat* | un appartement (américain : *apartment*) |\n| *a living room* | un salon, une salle de séjour |\n| *a kitchen* | une cuisine |\n| *a bedroom* | une chambre |\n| *a bathroom* | une salle de bains |\n| *a toilet* | des toilettes |\n| *a hall* | une entrée |\n| *a garden* | un jardin |\n| *the stairs* | l'escalier |\n\nLes meubles et objets courants : *a bed* (un lit), *a sofa* (un canapé), *a table*, *a chair* (une chaise), *a wardrobe* (une armoire), *a shelf* (une étagère), *a lamp* (une lampe), *a fridge* (un réfrigérateur), *a cooker* (une cuisinière), *a shower* (une douche), *a window* (une fenêtre), *a door* (une porte).\n\n> Piège britannique : *the ground floor* = le **rez-de-chaussée**, *the first floor* = le **premier étage**. Aux États-Unis, le *first floor* est le rez-de-chaussée !\n\n## *There is* / *There are* : « il y a »\n\nPour dire qu'une chose **existe** ou se **trouve** quelque part, l'anglais utilise **there is** (singulier) et **there are** (pluriel) :\n\n```text\nThere is a sofa in the living room.        Il y a un canapé dans le salon.\nThere's a big window in the kitchen.       Il y a une grande fenêtre dans la cuisine.\nThere are two bedrooms.                    Il y a deux chambres.\nThere are some books on the shelf.         Il y a des livres sur l'étagère.\n```\n\n*There is* se contracte en **there's** ; *there are* ne se contracte généralement pas à l'écrit.\n\n> Piège : on ne traduit pas « il y a » mot à mot. ~~It has a sofa~~ ou ~~He has two bedrooms~~ sont faux. Pensez « là est / là sont » : *there is*, *there are*.\n\n## Négation et questions\n\n| | Singulier | Pluriel |\n|---|---|---|\n| Affirmation | *There's a garden.* | *There are some chairs.* |\n| Négation | *There isn't a garden.* | *There aren't any chairs.* |\n| Question | *Is there a garden?* | *Are there any chairs?* |\n| Réponse courte | *Yes, there is. / No, there isn't.* | *Yes, there are. / No, there aren't.* |\n\n```text\n— Is there a lift in the building?         Y a-t-il un ascenseur dans l'immeuble ?\n— No, there isn't. But there are stairs.   Non. Mais il y a des escaliers.\n— How many rooms are there?                Combien de pièces y a-t-il ?\n— There are four.                          Il y en a quatre.\n```\n\n*Lift* (ascenseur) est britannique ; l'américain dit *elevator*.\n\n## *Some* et *any* (première approche)\n\nDevant un nom pluriel, « des » se traduit en général par :\n\n- **some** dans une phrase affirmative : *There are some cups in the kitchen.* (Il y a des tasses.)\n- **any** dans une phrase négative ou une question : *There aren't any cups.* (Il n'y a pas de tasses.) / *Are there any cups?* (Y a-t-il des tasses ?)\n\n> On peut aussi omettre *some* : *There are cups in the kitchen* est correct. En revanche, n'utilisez pas *some* après *not* à ce stade : dites *There aren't any…*.\n\n## Les prépositions de lieu\n\n| Préposition | Sens | Exemple |\n|---|---|---|\n| *in* | dans | *The keys are in the bag.* |\n| *on* | sur | *The phone is on the table.* |\n| *under* | sous | *The cat is under the bed.* |\n| *next to* | à côté de | *The lamp is next to the sofa.* |\n| *behind* | derrière | *The garden is behind the house.* |\n| *in front of* | devant | *The car is in front of the house.* |\n| *between* | entre | *The bathroom is between the two bedrooms.* |\n| *opposite* | en face de | *The bank is opposite the station.* |\n| *near* | près de | *We live near the park.* |\n\n> Piège : *in front of* = **devant** (et non « en face de », qui se dit *opposite*). Et *near* s'emploie sans *of* : *near the park* (et non ~~near of the park~~).\n\nQuelques expressions fixes : *at home* (à la maison), *at work* (au travail), *at school* (à l'école), *in the kitchen* (dans la cuisine), *on the first floor* (au premier étage), *in Bristol* (à Bristol).\n\n## La description d'un appartement\n\n```text\nMy flat is on the second floor. It isn't big, but it's nice.\nThere's a small hall, a living room, a kitchen, a bedroom and a bathroom.\nIn the living room, there's a grey sofa and a table. The TV is opposite the sofa.\nThere are two windows. There isn't a garden, but there's a park near the building.\nMy bedroom is next to the bathroom. There's a big wardrobe behind the door.\n```\n\nTraduction : « Mon appartement est au deuxième étage. Il n'est pas grand, mais il est agréable. Il y a une petite entrée, un salon, une cuisine, une chambre et une salle de bains. Dans le salon, il y a un canapé gris et une table. La télé est en face du canapé. Il y a deux fenêtres. Il n'y a pas de jardin, mais il y a un parc près de l'immeuble. Ma chambre est à côté de la salle de bains. Il y a une grande armoire derrière la porte. »\n\n## Une visite\n\n```text\n— Is there a washing machine?\n— Yes, there is. It's in the kitchen, under the window.\n— And are there any shops near here?\n— Yes, there are. There's a supermarket opposite the bus stop.\n```\n\nTraduction : « — Y a-t-il une machine à laver ? — Oui. Elle est dans la cuisine, sous la fenêtre. — Et y a-t-il des magasins près d'ici ? — Oui. Il y a un supermarché en face de l'arrêt de bus. »\n\n## À retenir\n\n- Pièces : *living room*, *kitchen*, *bedroom*, *bathroom* ; *flat* (britannique) = *apartment* (américain).\n- *ground floor* = rez-de-chaussée, *first floor* = premier étage (au Royaume-Uni).\n- *There is / there's* + singulier, *there are* + pluriel ; *Is there…? Are there any…?*\n- *some* à l'affirmatif, *any* à la négation et à la question.\n- *in, on, under, next to, behind, in front of* (devant), *between, opposite* (en face de), *near*.\n\n## Exercices\n\n### Exercice 1 — There is ou there are ?\n\n(a) ___ a lamp on the table. (b) ___ three chairs in the kitchen. (c) ___ any shops near here? (d) ___ (négation) a garden. (e) ___ a bathroom upstairs?\n\n```solution-text\n(a) There's (There is) a lamp on the table.\n(b) There are three chairs in the kitchen.\n(c) Are there any shops near here?\n(d) There isn't a garden.\n(e) Is there a bathroom upstairs?\n```\n\n### Exercice 2 — Prépositions\n\nTraduisez : (a) Le chat est sous la table. (b) La banque est en face de la gare. (c) La voiture est devant la maison. (d) J'habite près du parc.\n\n```solution-text\n(a) The cat is under the table.\n(b) The bank is opposite the station.\n(c) The car is in front of the house.     → « in front of » = devant\n(d) I live near the park.                 → pas de « of » après near\n```\n\n### Exercice 3 — Votre logement\n\nDécrivez votre logement en quatre ou cinq phrases avec *there is*, *there are* et au moins deux prépositions de lieu.\n\n```solution-text\nExemple : I live in a house. There are three bedrooms and there's a big kitchen. There's a garden behind the house. In my bedroom, there's a desk next to the window. There isn't a garage.\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "829b2fe9-ae6a-5099-8160-6ce675007a77",
+     "slug": "questions-wh",
+     "title": "Poser des questions en wh-",
+     "summary": "What, where, when, who, why, how… et l'ordre des mots dans la question.",
+     "content_md": "## Les mots interrogatifs\n\nLes **questions en wh-** (*wh- questions*) commencent par un mot interrogatif, dont la plupart commencent par *wh* :\n\n| Mot | Sens | Exemple |\n|---|---|---|\n| *What* | que, quoi, quel(le) | *What's your name?* |\n| *Where* | où | *Where are you from?* |\n| *When* | quand | *When is your birthday?* |\n| *Who* | qui | *Who's that man?* |\n| *Why* | pourquoi | *Why are you tired?* |\n| *Which* | lequel, quel (parmi un choix) | *Which bus goes to the centre?* |\n| *How* | comment | *How are you?* |\n\nEt avec *how*, de nombreuses combinaisons :\n\n| Mot | Sens | Exemple |\n|---|---|---|\n| *How old* | quel âge | *How old is your son?* |\n| *How much* | combien (prix, quantité non comptable) | *How much is this?* |\n| *How many* | combien (nombre, avec un pluriel) | *How many brothers have you got?* |\n| *How often* | à quelle fréquence | *How often do you swim?* |\n| *What time* | à quelle heure | *What time is it?* |\n\nPrononciation : dans *what*, *where*, *when*, *why*, *which*, le *h* ne se prononce pas : « wot », « wèr », « wènn », « waï ». Mais dans *who* et *whose*, c'est le **w** qui est muet : *who* se dit « hou ».\n\n> Piège : *Who* (qui) et *How* (comment) utilisent les mêmes lettres dans un ordre différent ; *Where* (où) et *When* (quand) commencent de la même façon. Relisez bien avant d'écrire.\n\n## L'ordre des mots : trois modèles\n\nLa place des mots dépend du verbe de la phrase. Il y a trois modèles à connaître au niveau A1.\n\n**1. Avec *to be*** : mot interrogatif + *be* + sujet.\n\n```text\nWhere is the station?             Où est la gare ?\nHow old are your children?        Quel âge ont vos enfants ?\nWhy are you late?                 Pourquoi êtes-vous en retard ?\n```\n\n**2. Avec les autres verbes au présent simple** : mot interrogatif + *do / does* + sujet + verbe de base.\n\n```text\nWhere do you live?                Où habitez-vous ?\nWhat time does the shop open?     À quelle heure ouvre le magasin ?\nWhat do you have for breakfast?   Que prenez-vous au petit-déjeuner ?\n```\n\n**3. Avec *can*** (vu dans la leçon suivante) : mot interrogatif + *can* + sujet + verbe de base.\n\n```text\nWhere can I buy a ticket?         Où puis-je acheter un billet ?\n```\n\n> Piège : ~~Where you live?~~ ou ~~Where lives your sister?~~ sont incorrects. Dites *Where do you live?* et *Where does your sister live?*.\n\n## *Who* sujet : pas de *do*\n\nQuand *who* ou *what* est **le sujet** de la phrase (on demande « qui fait… ? »), on n'utilise pas *do / does*, et le verbe prend le **-s** de la 3e personne :\n\n```text\nWho lives here?                   Qui habite ici ?\nWho speaks French?                Qui parle français ?\n```\n\nComparez : *Who do you know here?* (Qui connaissez-vous ici ? — *who* est le complément) et *Who knows the answer?* (Qui connaît la réponse ? — *who* est le sujet).\n\n## *Why…?* — *Because…*\n\n```text\n— Why do you study English?            Pourquoi étudiez-vous l'anglais ?\n— Because I work with English people.  Parce que je travaille avec des Anglais.\n```\n\n*Because* (« bi-koz ») = parce que. Dans la conversation, on répond souvent en commençant directement par *Because…*.\n\n## *How much* ou *How many* ?\n\n- **How many** + nom **pluriel** (ce que l'on peut compter) : *How many rooms are there?* *How many children have you got?*\n- **How much** + nom **non comptable** (que l'on ne compte pas un par un) : *How much milk do you want?* *How much time have we got?*\n- **How much** pour un **prix** : *How much is it?* / *How much are these shoes?*\n\n## L'intonation des questions\n\n- Les **questions en wh-** ont en général une intonation **descendante** à la fin : *Where do you live? ↘*\n- Les **questions fermées** (réponse oui / non) montent souvent à la fin : *Do you live here? ↗*\n\nÉcoutez-vous : si vous montez la voix à la fin d'une question en wh-, elle peut sembler surprise ou insistante.\n\n## Faire connaissance : une conversation\n\n```text\n— Hi! I'm Daniel. What's your name?\n— I'm Léa. Nice to meet you.\n— Where are you from, Léa?\n— I'm from France, from Lyon.\n— Oh, nice! And where do you live now?\n— In Bristol, near the station.\n— What do you do?\n— I'm a nurse. I work at the city hospital.\n— Why do you study English?\n— Because I speak English at work every day.\n— How often do you come to this class?\n— Twice a week, on Mondays and Thursdays.\n```\n\nTraduction : « — Salut ! Je suis Daniel. Comment t'appelles-tu ? — Je suis Léa. Enchantée. — D'où viens-tu, Léa ? — Je viens de France, de Lyon. — Ah, sympa ! Et où habites-tu maintenant ? — À Bristol, près de la gare. — Que fais-tu dans la vie ? — Je suis infirmière. Je travaille à l'hôpital de la ville. — Pourquoi étudies-tu l'anglais ? — Parce que je parle anglais au travail tous les jours. — Tu viens à ce cours tous les combien ? — Deux fois par semaine, le lundi et le jeudi. »\n\n## À retenir\n\n- *What, where, when, who, why, which, how* ; *how old, how much, how many, how often, what time*.\n- Avec *be* : *Where is…?* ; avec les autres verbes : *Where do / does + sujet + verbe?*\n- *Who* sujet : pas de *do* (*Who lives here?*).\n- *Why…? — Because…*\n- *How many* + pluriel, *How much* + non comptable ou prix.\n- Intonation descendante pour les questions en wh-.\n\n## Exercices\n\n### Exercice 1 — Choisissez le mot interrogatif\n\n(a) ___ is your birthday? — In May. (b) ___ is your teacher? — Priya. (c) ___ do you live? — In Leeds. (d) ___ are you sad? — Because my cat is ill. (e) ___ sisters have you got? — Two. (f) ___ is this T-shirt? — £12.\n\n```solution-text\n(a) When   (b) Who   (c) Where   (d) Why   (e) How many   (f) How much\n```\n\n### Exercice 2 — Remettez dans l'ordre\n\n(a) *you / where / work / do* (b) *time / the / what / does / start / class* (c) *old / your / is / how / brother* (d) *does / what / for breakfast / she / have*\n\n```solution-text\n(a) Where do you work?\n(b) What time does the class start?\n(c) How old is your brother?\n(d) What does she have for breakfast?\n```\n\n### Exercice 3 — Trouvez la question\n\nÉcrivez la question qui correspond à la réponse en gras : (a) I live **in Manchester**. (b) She's **29**. (c) The shop opens **at 9 a.m.** (d) I go swimming **twice a week**.\n\n```solution-text\n(a) Where do you live?\n(b) How old is she?\n(c) What time does the shop open?\n(d) How often do you go swimming?\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "f1652004-364c-595c-b614-efe1ee7b0f01",
+     "slug": "can",
+     "title": "Can : capacités et demandes",
+     "summary": "Dire ce que l'on sait faire, demander un service ou une permission.",
+     "content_md": "## *Can* : savoir, pouvoir\n\n*Can* est un verbe très pratique. Il sert à dire :\n\n- ce que l'on **sait faire** (capacité) : *I can swim.* (Je sais nager.)\n- ce qui est **possible** : *You can buy tickets online.* (Vous pouvez acheter des billets en ligne.)\n- et à **demander** quelque chose ou une **permission** : *Can I open the window?* (Puis-je ouvrir la fenêtre ?)\n\n> En français, on distingue « savoir » (nager) et « pouvoir » (venir). En anglais, *can* couvre les deux sens au présent.\n\n## La forme : la même pour tous\n\n*Can* est **invariable** et toujours suivi du **verbe de base, sans *to*** :\n\n| Affirmation | Négation | Question |\n|---|---|---|\n| I can swim | I can't swim | Can I swim? |\n| you can swim | you can't swim | Can you swim? |\n| he / she / it can swim | he can't swim | Can she swim? |\n| we / they can swim | they can't swim | Can they swim? |\n\nLa négation complète s'écrit en **un seul mot** : *cannot*. À l'oral et dans la plupart des écrits, on dit **can't**.\n\n```text\nI can speak French and English.     Je sais parler français et anglais.\nMy son can ride a bike.             Mon fils sait faire du vélo.\nShe can't drive.                    Elle ne sait pas conduire.\nWe can't come on Friday.            Nous ne pouvons pas venir vendredi.\n```\n\n> Trois pièges en une ligne : ~~She cans~~ (pas de -s), ~~I can to swim~~ (pas de *to*), ~~Do you can…?~~ (pas de *do* : *Can you…?*).\n\n## Questions et réponses courtes\n\n```text\n— Can you cook?             Savez-vous cuisiner ?\n— Yes, I can.               Oui.\n— Can your brother swim?    Votre frère sait nager ?\n— No, he can't.             Non.\n— What can you play?        De quoi savez-vous jouer ?\n— I can play the guitar.    Je sais jouer de la guitare.\n```\n\nPour nuancer : *I can swim **very well**.* (très bien) / *I can cook **a little**.* (un peu) / *I can't swim **at all**.* (pas du tout).\n\n## Prononcer *can* et *can't*\n\nC'est une vraie difficulté, car la différence s'entend parfois mal :\n\n- Dans une phrase affirmative, *can* est **faible et court**, à peu près « keun » : *I can swim* ≈ « aï keun swim ». L'accent tombe sur le verbe qui suit.\n- *Can't* est **fort et accentué**. En anglais britannique, il se dit « kâânt », avec un « a » long comme dans « âne ». (En anglais américain, il ressemble à « kènt ».)\n- Dans une réponse courte, *can* est accentué : *Yes, I **can**.* ≈ « yès, aï kann ».\n\n> Conseil : si vous ne savez pas si vous avez entendu *can* ou *can't*, demandez simplement : *Sorry, can or can't?*\n\n## Les activités et les loisirs\n\n| Verbe | Sens | Verbe | Sens |\n|---|---|---|---|\n| *swim* | nager | *drive* | conduire |\n| *cook* | cuisiner | *dance* | danser |\n| *sing* | chanter | *draw* | dessiner |\n| *ride a bike* | faire du vélo | *ride a horse* | monter à cheval |\n| *play football* | jouer au football | *play tennis* | jouer au tennis |\n| *play the piano* | jouer du piano | *play the guitar* | jouer de la guitare |\n| *speak Spanish* | parler espagnol | *use a computer* | utiliser un ordinateur |\n\n> Remarquez : pour un **sport**, pas d'article (*play football*, *play tennis*) ; pour un **instrument**, on met *the* (*play the piano*, *play the guitar*).\n\n## Demander un service ou une permission\n\n*Can* est la façon la plus simple de demander poliment, surtout avec *please* :\n\n| Pour… | Exemple | Traduction |\n|---|---|---|\n| demander de l'aide | *Can you help me, please?* | Pouvez-vous m'aider, s'il vous plaît ? |\n| faire répéter | *Can you repeat that, please?* | Pouvez-vous répéter, s'il vous plaît ? |\n| demander plus lentement | *Can you speak slowly, please?* | Pouvez-vous parler lentement, s'il vous plaît ? |\n| demander une permission | *Can I sit here?* | Je peux m'asseoir ici ? |\n| demander un objet | *Can I have a glass of water, please?* | Je peux avoir un verre d'eau, s'il vous plaît ? |\n\nRéponses possibles : *Yes, of course.* (Oui, bien sûr.) / *Sure.* (Bien sûr.) / *Sorry, I can't.* (Désolé, je ne peux pas.)\n\n> *Could you…?* est une variante un peu plus polie de *Can you…?*. Au niveau A1, retenez-la comme une **expression toute faite** : *Could you help me, please?*\n\n## Un dialogue au club de sport\n\n```text\n— Hello. Can I help you?\n— Yes, please. Can I join the swimming class?\n— Of course. Can you swim?\n— Yes, I can, but not very well.\n— No problem. The beginners' class is on Wednesdays at six.\n— Great. Can I pay by card?\n— Yes, you can.\n```\n\nTraduction : « — Bonjour. Je peux vous aider ? — Oui, s'il vous plaît. Est-ce que je peux m'inscrire au cours de natation ? — Bien sûr. Vous savez nager ? — Oui, mais pas très bien. — Pas de problème. Le cours pour débutants a lieu le mercredi à 18 h. — Parfait. Je peux payer par carte ? — Oui. »\n\n## À retenir\n\n- *can* = savoir faire, pouvoir ; même forme pour tous ; + verbe de base sans *to*.\n- Négation : *can't* (ou *cannot*, en un mot) ; question : *Can you…?* (jamais *do*).\n- Réponses courtes : *Yes, I can. / No, I can't.*\n- *can* faible (« keun »), *can't* long et accentué (« kâânt » en britannique).\n- *play football* (sport, sans article), *play the guitar* (instrument, avec *the*).\n- *Can you help me, please? / Can I have…, please?*\n\n## Exercices\n\n### Exercice 1 — Corrigez\n\n(a) *She cans speak German.* (b) *I can to drive.* (c) *Do you can swim?* (d) *He can't plays the piano.*\n\n```solution-text\n(a) She can speak German.        → can est invariable\n(b) I can drive.                 → pas de « to »\n(c) Can you swim?                → pas de « do »\n(d) He can't play the piano.     → verbe de base après can't\n```\n\n### Exercice 2 — Demandez poliment\n\nQue dites-vous pour : (a) demander à quelqu'un de parler plus lentement ; (b) demander si vous pouvez ouvrir la fenêtre ; (c) demander un café ; (d) demander de l'aide à un passant.\n\n```solution-text\n(a) Can you speak slowly, please?\n(b) Can I open the window?\n(c) Can I have a coffee, please?\n(d) Excuse me, can you help me, please?\n```\n\n### Exercice 3 — Ce que vous savez faire\n\nÉcrivez quatre phrases sur vous : deux choses que vous savez faire, deux que vous ne savez pas faire. Utilisez *very well*, *a little* ou *at all*.\n\n```solution-text\nExemple : I can cook very well. I can speak a little English. I can't play the piano. I can't ski at all.\nVérifiez : verbe de base après can / can't, « the » devant un instrument.\n```",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "71529f6d-6d18-54cd-a844-ac70a7b6626a",
+    "title": "Quiz — Autour de moi",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "4c70da01-3f75-5ec6-a370-56f315846c8b",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Comment dit-on « Il y a deux chambres » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d4fa6347-a02f-5f20-ab28-38a88ee3e6b4",
+        "position": 1,
+        "label": "It has two bedrooms."
+       },
+       {
+        "id": "e974ca7c-89b5-5bed-8f30-a5d15c88ff04",
+        "position": 2,
+        "label": "There is two bedrooms."
+       },
+       {
+        "id": "f35be631-4f1a-54a2-976c-ee06fd4bac48",
+        "position": 3,
+        "label": "There are two bedrooms."
+       },
+       {
+        "id": "ff25046f-722c-5541-b49b-e890b5fcc0dc",
+        "position": 4,
+        "label": "They are two bedrooms."
+       }
+      ],
+      "correct": [
+       "f35be631-4f1a-54a2-976c-ee06fd4bac48"
+      ],
+      "explanation": "« Il y a » se traduit par there is (singulier) ou there are (pluriel). Deux chambres = pluriel : There are."
+     },
+     {
+      "id": "8ecc64a6-7444-5b52-9ca7-2fe64cea7ff8",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Complétez : « Are there ___ shops near here? »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ca51d1b2-4a6e-57c5-b59e-8fbf4527bf64",
+        "position": 1,
+        "label": "some"
+       },
+       {
+        "id": "33b5107d-eddc-5e66-a39e-e5476721ce20",
+        "position": 2,
+        "label": "any"
+       },
+       {
+        "id": "fb96e51c-0b3f-56df-a391-720adb6d9f15",
+        "position": 3,
+        "label": "a"
+       },
+       {
+        "id": "4c45fa66-32de-5206-87f2-7c3eeca05dbf",
+        "position": 4,
+        "label": "much"
+       }
+      ],
+      "correct": [
+       "33b5107d-eddc-5e66-a39e-e5476721ce20"
+      ],
+      "explanation": "Dans une question ou une négation, « des » se traduit en général par any ; some s'emploie à l'affirmatif."
+     },
+     {
+      "id": "d951b349-932e-5a1c-ae4e-4d1d38f3236f",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que signifie « The bank is opposite the station » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d61dd394-4eda-573b-a9f5-217e3e66dd6e",
+        "position": 1,
+        "label": "La banque est devant la gare."
+       },
+       {
+        "id": "a71af101-6e0d-5417-8862-978e1c5b7000",
+        "position": 2,
+        "label": "La banque est en face de la gare."
+       },
+       {
+        "id": "ce55c95a-9b46-57d7-bc8f-f121ddee0b7b",
+        "position": 3,
+        "label": "La banque est derrière la gare."
+       },
+       {
+        "id": "8e5c6f69-9f5b-5619-9277-2463ba8a11d3",
+        "position": 4,
+        "label": "La banque est dans la gare."
+       }
+      ],
+      "correct": [
+       "a71af101-6e0d-5417-8862-978e1c5b7000"
+      ],
+      "explanation": "opposite = en face de. « Devant » se dit in front of, « derrière » behind."
+     },
+     {
+      "id": "a3f9391f-59dd-5c56-b2dc-05d00a01cdf5",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Au Royaume-Uni, à quoi correspond « the first floor » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "12668995-73f0-5eb0-b344-da75d0badfa9",
+        "position": 1,
+        "label": "Au rez-de-chaussée"
+       },
+       {
+        "id": "1dc4f49e-d24d-5a5d-9a85-dea11f9ac824",
+        "position": 2,
+        "label": "Au sous-sol"
+       },
+       {
+        "id": "77f20706-7764-5787-9bef-b5ab5f6c05f4",
+        "position": 3,
+        "label": "Au premier étage"
+       },
+       {
+        "id": "a314f9dd-05f3-5db1-8acf-7540bf061c6b",
+        "position": 4,
+        "label": "Au dernier étage"
+       }
+      ],
+      "correct": [
+       "77f20706-7764-5787-9bef-b5ab5f6c05f4"
+      ],
+      "explanation": "En anglais britannique, ground floor = rez-de-chaussée et first floor = premier étage (aux États-Unis, first floor = rez-de-chaussée)."
+     },
+     {
+      "id": "a7dcb7d6-bb2a-56e5-9030-b08078410bf1",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quelle question est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "388e6734-dbcf-5977-949e-0c7552565d35",
+        "position": 1,
+        "label": "Where you live?"
+       },
+       {
+        "id": "6d28ae90-a240-5551-8c16-eb1a2c5da497",
+        "position": 2,
+        "label": "Where do you live?"
+       },
+       {
+        "id": "e2a709bb-8965-5620-8610-fbbe9db473d9",
+        "position": 3,
+        "label": "Where lives you?"
+       },
+       {
+        "id": "77d9a6c9-d07c-5156-b3e2-eb6c475e85bb",
+        "position": 4,
+        "label": "Where are you live?"
+       }
+      ],
+      "correct": [
+       "6d28ae90-a240-5551-8c16-eb1a2c5da497"
+      ],
+      "explanation": "Avec un verbe autre que « be », la question suit l'ordre : mot interrogatif + do / does + sujet + verbe de base."
+     },
+     {
+      "id": "ca43172f-9c1f-57c6-8030-5fece3392cc9",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quelle question correspond à la réponse « She's 29 » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "89786adc-9335-59ce-8725-d52b64e849b4",
+        "position": 1,
+        "label": "How many is she?"
+       },
+       {
+        "id": "e4d40bbb-24b8-5845-a3fc-c7aed68eeeeb",
+        "position": 2,
+        "label": "What age she is?"
+       },
+       {
+        "id": "9db238a1-007d-5f03-9dd5-ab3f87a30e87",
+        "position": 3,
+        "label": "How old is she?"
+       },
+       {
+        "id": "d40a857a-c3a0-5701-9201-c592075e332d",
+        "position": 4,
+        "label": "How much old is she?"
+       }
+      ],
+      "correct": [
+       "9db238a1-007d-5f03-9dd5-ab3f87a30e87"
+      ],
+      "explanation": "Pour demander l'âge, on dit « How old + be + sujet? » : How old is she?"
+     },
+     {
+      "id": "c1cbaa38-82cb-5640-9641-1e9869f041e2",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Quelles questions sont correctes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "663960d4-bd7b-5938-952f-7acd647b768b",
+        "position": 1,
+        "label": "How many brothers have you got?"
+       },
+       {
+        "id": "ba24af0a-65a4-5d6f-9e3b-df8517ed09f3",
+        "position": 2,
+        "label": "How much is this bag?"
+       },
+       {
+        "id": "46de1ccb-cadd-55cc-9955-3b3b8828e072",
+        "position": 3,
+        "label": "How much apples do you want?"
+       },
+       {
+        "id": "dc696460-d2f9-5986-8dd4-eff0c097e1b8",
+        "position": 4,
+        "label": "Who lives here?"
+       }
+      ],
+      "correct": [
+       "663960d4-bd7b-5938-952f-7acd647b768b",
+       "ba24af0a-65a4-5d6f-9e3b-df8517ed09f3",
+       "dc696460-d2f9-5986-8dd4-eff0c097e1b8"
+      ],
+      "explanation": "How many + pluriel comptable, How much pour un prix. « apples » est comptable : How many apples. « Who » sujet n'utilise pas « do » : Who lives here?"
+     },
+     {
+      "id": "d3b183db-4067-5397-aa12-6dfd227b494e",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle phrase est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "61505382-ebc5-58cb-ac79-a9191be88cb7",
+        "position": 1,
+        "label": "She cans swim."
+       },
+       {
+        "id": "07f6a4b7-814c-58d1-ab32-a3bc00833a7e",
+        "position": 2,
+        "label": "She can to swim."
+       },
+       {
+        "id": "fca08b93-cb2c-586f-b690-74b37c42fda9",
+        "position": 3,
+        "label": "She can swim."
+       },
+       {
+        "id": "73cbd4be-eb86-5ee9-b478-ac3c5bec89ed",
+        "position": 4,
+        "label": "She can swims."
+       }
+      ],
+      "correct": [
+       "fca08b93-cb2c-586f-b690-74b37c42fda9"
+      ],
+      "explanation": "Can est invariable (pas de -s) et suivi du verbe de base sans « to »."
+     },
+     {
+      "id": "46449529-3dcc-592d-94de-14a98b38ecea",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment demander poliment à quelqu'un de parler plus lentement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c356a472-eb83-5eb7-88fa-9b11a91d9ccf",
+        "position": 1,
+        "label": "Speak slowly!"
+       },
+       {
+        "id": "53081bdb-8d34-5359-9a23-b297568fd95c",
+        "position": 2,
+        "label": "Can you speak slowly, please?"
+       },
+       {
+        "id": "2ac493f8-b248-5884-8e86-2df92e8dbc78",
+        "position": 3,
+        "label": "Do you can speak slowly?"
+       },
+       {
+        "id": "0fa9e7e0-5341-5855-ace0-c682b8ac3b4b",
+        "position": 4,
+        "label": "You speak slow."
+       }
+      ],
+      "correct": [
+       "53081bdb-8d34-5359-9a23-b297568fd95c"
+      ],
+      "explanation": "« Can you…, please? » est la façon simple et polie de demander un service. On ne met jamais « do » devant « can »."
+     },
+     {
+      "id": "54412cc7-f5ce-56cb-8a1b-8cc344c43f6b",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "On dit « play the guitar » mais « play football » (sans article).",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f224d3b0-0ad2-5628-8f02-a15b4ea691d6",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "36b7a4fe-5f5c-56ac-8c30-870136f65879",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "f224d3b0-0ad2-5628-8f02-a15b4ea691d6"
+      ],
+      "explanation": "Vrai : on met « the » devant un instrument de musique, mais pas devant un sport."
+     }
+    ]
+   }
+  },
+  {
+   "id": "75ac4ed1-b4bd-5e43-ac50-43d7a128bf98",
+   "position": 5,
+   "title": "En ville et en situation",
+   "description": "Le présent continu, la nourriture, les achats, les directions et un mini-projet de dialogue.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "0ce825af-19d5-5c5b-818f-d63406dcf231",
+     "slug": "present-continu",
+     "title": "Le présent continu : ce qui se passe maintenant",
+     "summary": "be + -ing, orthographe, questions et contraste avec le présent simple.",
+     "content_md": "## Deux présents en anglais\n\nLe français n'a qu'un présent : « je travaille » peut vouloir dire « je travaille tous les jours » ou « je suis en train de travailler ». L'anglais distingue les deux :\n\n| Temps | Usage | Exemple |\n|---|---|---|\n| Présent simple | habitude, fait général | *I work in a hospital.* (Je travaille dans un hôpital.) |\n| Présent continu | action **en cours**, maintenant | *I'm working now.* (Je suis en train de travailler.) |\n\n## La forme du présent continu\n\nLe présent continu (*present continuous*) se forme avec **be** + **verbe en -ing** :\n\n| Sujet | *be* | Verbe + -ing |\n|---|---|---|\n| I | am ('m) | working |\n| you / we / they | are ('re) | working |\n| he / she / it | is ('s) | working |\n\n```text\nI'm reading a book.                  Je lis un livre (en ce moment).\nShe's cooking dinner.                Elle prépare le dîner.\nWe're waiting for the bus.           Nous attendons le bus.\nThey're playing in the garden.       Ils jouent dans le jardin.\nIt's raining.                        Il pleut.\n```\n\n> Piège : n'oubliez pas le verbe *be*. ~~I working~~ ou ~~She cooking~~ sont incorrects : *I'm working*, *She's cooking*.\n\n## L'orthographe du -ing\n\n| Verbe | Règle | Exemples |\n|---|---|---|\n| la plupart des verbes | + **-ing** | *read → reading*, *play → playing*, *eat → eating* |\n| terminé par un **-e** muet | on enlève le -e | *make → making*, *write → writing*, *come → coming*, *dance → dancing* |\n| une syllabe, consonne + voyelle + consonne | on **double** la dernière consonne | *sit → sitting*, *run → running*, *swim → swimming*, *get → getting*, *stop → stopping* |\n\nExceptions utiles : on ne double pas *w*, *x* ou *y* : *snow → snowing*, *fix → fixing*, *play → playing*.\n\nPrononciation : la terminaison *-ing* se dit « ing », avec un son nasal proche de la fin de « parking » en français. Le *g* final s'entend à peine.\n\n## Négation et questions\n\n```text\nI'm not working today.              Je ne travaille pas aujourd'hui.\nHe isn't sleeping.                  Il ne dort pas.\nThey aren't listening.              Ils n'écoutent pas.\n\n— Are you watching TV?              Tu regardes la télé ?\n— Yes, I am. / No, I'm not.         Oui. / Non.\n— Is it raining?                    Il pleut ?\n— No, it isn't.                     Non.\n— What are you doing?               Qu'est-ce que tu fais ?\n— I'm making a cake.                Je fais un gâteau.\n```\n\nLe présent continu fonctionne comme *to be* : **pas de *do*** dans la question et la négation.\n\n> Piège : ~~Do you watching TV?~~ mélange les deux présents. Dites *Are you watching TV?* (maintenant) ou *Do you watch TV?* (en général).\n\n## Les marqueurs de temps\n\n| Présent continu | Présent simple |\n|---|---|\n| *now* (maintenant) | *every day* (tous les jours) |\n| *at the moment* (en ce moment) | *usually*, *often*, *never* |\n| *today* (aujourd'hui) | *on Mondays* (le lundi) |\n| *Look!* / *Listen!* (Regardez ! / Écoutez !) | *in the morning* (le matin, en général) |\n\n```text\nI usually go to work by bus, but today I'm walking.\nD'habitude, je vais au travail en bus, mais aujourd'hui je marche.\n\nTom works in a bank. At the moment, he's on holiday. He's swimming in the sea.\nTom travaille dans une banque. En ce moment, il est en vacances. Il nage dans la mer.\n```\n\n## Les verbes qui ne se mettent pas au continu\n\nCertains verbes expriment un **état** (un goût, une pensée, une possession) et non une action. Ils restent en général au **présent simple**, même pour « maintenant » :\n\n| Verbe | Exemple correct | À éviter |\n|---|---|---|\n| *like / love / hate* | *I like this song.* | ~~I'm liking this song.~~ |\n| *want* | *I want a coffee.* | ~~I'm wanting a coffee.~~ |\n| *know* | *I know the answer.* | ~~I'm knowing the answer.~~ |\n| *understand* | *Do you understand?* | ~~Are you understanding?~~ |\n| *have (got)* = posséder | *She has a car.* | ~~She's having a car.~~ |\n\n> En revanche, *have* d'action se met au continu : *We're having lunch.* (Nous sommes en train de déjeuner.)\n\n## Au téléphone\n\n```text\n— Hi, Léa! It's Tom. Are you busy?\n— Hi, Tom! Well, I'm cooking. My sister is here. We're making pizza.\n— Oh, nice! What's Chloé doing?\n— She's sitting on the sofa. She's watching a film.\n— Ha! She isn't helping you!\n— No, she isn't! Can I call you later?\n— Sure. Bye!\n```\n\nTraduction : « — Salut, Léa ! C'est Tom. Tu es occupée ? — Salut, Tom ! Eh bien, je cuisine. Ma sœur est là. Nous faisons une pizza. — Ah, sympa ! Que fait Chloé ? — Elle est assise sur le canapé. Elle regarde un film. — Ha ! Elle ne t'aide pas ! — Non ! Je peux te rappeler plus tard ? — Bien sûr. Salut ! »\n\nRemarquez *It's Tom* au téléphone (et non ~~I'm Tom~~) pour dire qui appelle à quelqu'un qui vous connaît.\n\n## À retenir\n\n- Présent continu = *be* + verbe en **-ing** : action en cours, maintenant.\n- Orthographe : *make → making*, *sit → sitting*, *play → playing*.\n- Question et négation avec *be* : *Are you working? — No, I'm not.*\n- Présent simple pour les habitudes, présent continu pour maintenant : *I usually…, but today I'm…*\n- Pas de continu pour *like, want, know, understand, have* (posséder).\n\n## Exercices\n\n### Exercice 1 — Écrivez la forme en -ing\n\n(a) eat (b) write (c) run (d) play (e) come (f) swim (g) read\n\n```solution-text\n(a) eating   (b) writing   (c) running   (d) playing   (e) coming   (f) swimming   (g) reading\n```\n\n### Exercice 2 — Simple ou continu ?\n\nChoisissez : (a) Look! It *snows / is snowing*. (b) I *work / am working* in a school. (c) She *doesn't eat / isn't eating* meat. (d) Shh! The baby *sleeps / is sleeping*. (e) I *want / am wanting* a sandwich.\n\n```solution-text\n(a) is snowing        → « Look! » : maintenant\n(b) work              → fait général\n(c) doesn't eat       → habitude\n(d) is sleeping       → maintenant\n(e) want              → verbe d'état, pas de continu\n```\n\n### Exercice 3 — Que font-ils ?\n\nIl est 20 h chez vous. Écrivez quatre phrases pour décrire ce que font les membres de votre foyer (ou des personnes imaginaires) en ce moment.\n\n```solution-text\nExemple : It's eight o'clock. My husband is cooking dinner. My daughter is doing her homework. The cat is sleeping on the sofa. I'm writing this exercise!\nVérifiez : be + -ing à chaque phrase, orthographe du -ing.\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "4aaf8c42-4521-5da7-94e3-04735f9096dc",
+     "slug": "courses-directions",
+     "title": "Au café, dans les magasins et dans la rue",
+     "summary": "Nourriture, commander, demander un prix et demander son chemin.",
+     "content_md": "## La nourriture et les boissons\n\n| Anglais | Français | Anglais | Français |\n|---|---|---|---|\n| *bread* | pain | *butter* | beurre |\n| *cheese* | fromage | *milk* | lait |\n| *an egg* | un œuf | *rice* | riz |\n| *pasta* | pâtes | *meat* | viande |\n| *chicken* | poulet | *fish* | poisson |\n| *vegetables* | légumes | *fruit* | fruits |\n| *an apple* | une pomme | *a banana* | une banane |\n| *potatoes* | pommes de terre | *tomatoes* | tomates |\n| *water* | eau | *juice* | jus |\n| *tea* | thé | *coffee* | café |\n\nLes repas : *breakfast* (petit-déjeuner), *lunch* (déjeuner), *dinner* (dîner). On dit *have breakfast*, *have lunch* (et non ~~take breakfast~~).\n\n> Au Royaume-Uni : *chips* = frites, et *crisps* = chips. Aux États-Unis, les frites s'appellent *French fries* et les chips *chips*.\n\n## Comptable ou non comptable ?\n\nCertains noms se **comptent** (*an apple, two apples*) ; d'autres **ne se comptent pas** un par un (*water, bread, rice, milk, cheese*) : ils n'ont pas de pluriel et ne prennent pas *a / an*.\n\n| | Comptable | Non comptable |\n|---|---|---|\n| Singulier | *an apple*, *an egg* | *bread*, *milk* (sans *a*) |\n| « des », « du », « de la » | *some apples*, *some eggs* | *some bread*, *some milk* |\n| Négation | *There aren't any eggs.* | *There isn't any milk.* |\n| Question | *Have we got any eggs?* | *Have we got any milk?* |\n| Combien ? | *How many apples?* | *How much milk?* |\n\nPour compter une chose non comptable, on utilise un contenant ou une portion : *a cup of tea* (une tasse de thé), *a glass of water* (un verre d'eau), *a bottle of milk* (une bouteille de lait), *a piece of cake* (un morceau de gâteau), *a slice of bread* (une tranche de pain).\n\n> Piège : ~~a bread~~ ou ~~breads~~ ne se disent pas pour « du pain ». Dites *some bread* ou *a loaf of bread* (une miche de pain).\n\n## Au café : commander\n\n```text\n— Hi! What can I get you?\n— Can I have a cup of tea, please?\n— Sure. Milk and sugar?\n— Just milk, please. And I'd like a cheese sandwich.\n— Anything else?\n— No, that's all, thanks. How much is that?\n— That's six pounds forty, please.\n— Here you are.\n— Thank you. Eat in or take away?\n— Take away, please.\n```\n\nTraduction : « — Bonjour ! Qu'est-ce que je vous sers ? — Je peux avoir une tasse de thé, s'il vous plaît ? — Bien sûr. Lait et sucre ? — Juste du lait, s'il vous plaît. Et je voudrais un sandwich au fromage. — Autre chose ? — Non, ce sera tout, merci. Combien est-ce que je vous dois ? — Ça fait six livres quarante, s'il vous plaît. — Voici. — Merci. Sur place ou à emporter ? — À emporter, s'il vous plaît. »\n\n- *Can I have…, please?* : la façon la plus simple de commander.\n- *I'd like…* (= *I would like*) : « je voudrais ». Retenez-la comme une expression toute faite, polie et très courante.\n- *Here you are.* : « Voici. », en tendant quelque chose.\n- *take away* (britannique) = à emporter ; l'américain dit *to go*.\n\n> Piège : *I want a coffee* est grammaticalement correct mais peut sembler brusque quand on commande. Préférez *Can I have…?* ou *I'd like…*.\n\n## Dans un magasin\n\n```text\n— Excuse me, have you got this T-shirt in blue?\n— Yes, we have. What size?\n— Medium, please.\n— Here you are.\n— Thanks. How much is it?\n— It's fifteen pounds.\n— OK. Can I pay by card?\n— Of course.\n```\n\nTraduction : « — Excusez-moi, vous avez ce tee-shirt en bleu ? — Oui. Quelle taille ? — Medium, s'il vous plaît. — Voici. — Merci. Combien coûte-t-il ? — Il coûte quinze livres. — D'accord. Je peux payer par carte ? — Bien sûr. »\n\n| Expression | Sens |\n|---|---|\n| *How much is it? / How much are they?* | Combien ça coûte ? (singulier / pluriel) |\n| *It's too big / too small / too expensive.* | C'est trop grand / petit / cher. |\n| *Can I try it on?* | Je peux l'essayer ? |\n| *I'll take it.* | Je le prends. (expression toute faite) |\n| *pay by card / pay in cash* | payer par carte / en espèces |\n\n## Demander son chemin\n\nPour aborder quelqu'un dans la rue, commencez toujours par **Excuse me** :\n\n```text\nExcuse me, where's the station?                 Excusez-moi, où est la gare ?\nExcuse me, is there a bank near here?           Excusez-moi, y a-t-il une banque près d'ici ?\nHow can I get to the museum?                    Comment puis-je aller au musée ?\n```\n\nPour **donner** des directions, on utilise l'**impératif** : le verbe de base, sans sujet, comme en français « tournez », « allez ».\n\n| Anglais | Français |\n|---|---|\n| *Go straight on.* | Allez tout droit. |\n| *Turn left. / Turn right.* | Tournez à gauche. / à droite. |\n| *Take the first road on the left.* | Prenez la première rue à gauche. |\n| *Take the second road on the right.* | Prenez la deuxième rue à droite. |\n| *Go past the church.* | Passez devant l'église. |\n| *Cross the road.* | Traversez la rue. |\n| *It's on the left / on the right.* | C'est sur la gauche / sur la droite. |\n| *It's on the corner.* | C'est au coin de la rue. |\n| *It's opposite the park / next to the bank.* | C'est en face du parc / à côté de la banque. |\n\nL'impératif négatif se forme avec **Don't** : *Don't turn left.* (Ne tournez pas à gauche.)\n\n> Piège de prononciation : *left* (gauche) et *right* (droite) commencent par des sons difficiles. Le *r* anglais ne se roule pas et ne se racle pas : la langue recule sans toucher le palais. *Right* ≈ « raït ».\n\n## Un dialogue dans la rue\n\n```text\n— Excuse me. Is there a pharmacy near here?\n— Yes, there is. Go straight on and take the second road on the left.\n  The pharmacy is on the right, next to the post office.\n— The second road on the left… Is it far?\n— No, it isn't. It's about five minutes on foot.\n— Thank you very much.\n— You're welcome.\n```\n\nTraduction : « — Excusez-moi. Y a-t-il une pharmacie près d'ici ? — Oui. Allez tout droit et prenez la deuxième rue à gauche. La pharmacie est sur la droite, à côté de la poste. — La deuxième rue à gauche… C'est loin ? — Non. C'est à environ cinq minutes à pied. — Merci beaucoup. — De rien. »\n\n*Pharmacy* est courant ; les Britanniques disent aussi *chemist's*.\n\n## À retenir\n\n- Noms comptables (*an apple, apples*) et non comptables (*bread, milk*, sans *a* ni pluriel).\n- *How many* + comptable, *How much* + non comptable ; *a cup of*, *a glass of*, *a slice of*.\n- Commander : *Can I have…, please? / I'd like…* ; *Here you are* ; *take away*.\n- Magasin : *How much is it? / Can I pay by card? / Have you got… in blue?*\n- Chemin : *Excuse me, where's…? / Is there a… near here?* ; *go straight on, turn left, take the first road on the right, it's opposite…*\n\n## Exercices\n\n### Exercice 1 — Some, any, much, many\n\n(a) There's ___ milk in the fridge. (b) Have we got ___ eggs? (c) How ___ bread do you want? (d) How ___ apples are there? (e) There isn't ___ cheese.\n\n```solution-text\n(a) some      → affirmatif\n(b) any       → question\n(c) much      → bread est non comptable\n(d) many      → apples est comptable\n(e) any       → négation\n```\n\n### Exercice 2 — Au café\n\nVous voulez un café avec du lait et une part de gâteau, à emporter. Écrivez vos trois répliques.\n\n```solution-text\nCan I have a coffee with milk, please?   (ou : I'd like a coffee with milk, please.)\nAnd a piece of cake, please.\nTake away, please. How much is that?\n```\n\n### Exercice 3 — Donnez le chemin\n\nUn touriste cherche la gare. Elle est tout droit, puis la première rue à droite, en face du parc. Écrivez vos explications.\n\n```solution-text\nGo straight on and take the first road on the right. The station is opposite the park.\n(Variante : Go straight on, then turn right. It's on the first road on the right, opposite the park.)\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "a29902ac-333b-562b-a110-f3ac34dc1851",
+     "slug": "mini-projet-dialogue",
+     "title": "Mini-projet : se présenter et tenir un dialogue",
+     "summary": "Fiche d'identité, présentation écrite et dialogue complet avec un voisin.",
+     "content_md": "## Le mini-projet\n\nCe mini-projet réunit tout ce que vous avez appris. Vous allez préparer, puis jouer à voix haute, une **présentation** et un **dialogue complet** avec une personne que vous rencontrez pour la première fois.\n\nLe contexte : vous venez d'emménager dans une ville anglaise (Bristol, par exemple, ou la ville de votre choix). Vous rencontrez votre voisin(e), **Tom Hughes**, dans l'escalier de l'immeuble. Vous bavardez, vous allez boire un thé ensemble au café du coin, puis vous lui demandez le chemin d'un magasin.\n\nTravaillez **par étapes**. Pour chaque étape, écrivez d'abord votre texte, puis comparez avec la proposition de correction. Les corrections sont des **exemples** : votre version peut être différente et tout aussi juste.\n\n## Étape 1 — Votre fiche d'identité\n\nRemplissez cette fiche en anglais, en phrases complètes :\n\n| Information | Question correspondante |\n|---|---|\n| Nom et prénom | *What's your name?* |\n| Épellation du nom de famille | *How do you spell your surname?* |\n| Pays, ville, nationalité | *Where are you from?* |\n| Âge | *How old are you?* |\n| Métier | *What do you do?* |\n| Numéro de téléphone (fictif) | *What's your phone number?* |\n| Date d'anniversaire | *When's your birthday?* |\n\n```solution-text\nMy name's Léa Moreau. My surname is Moreau: M-O-R-E-A-U.\nI'm from France. I'm from Lyon. I'm French.\nI'm 31.\nI'm a nurse.\nMy phone number is 07700 900256. (oh seven seven double oh, nine double oh, two five six)\nMy birthday is on the fourteenth of February.\n```\n\nPoints de contrôle : majuscules (*French*, *February*), *I'm 31* (et non *I have 31 years*), article devant le métier, ordinal pour la date.\n\n## Étape 2 — Votre présentation écrite\n\nRédigez une présentation de **8 à 10 phrases** sur vous. Utilisez au moins une fois :\n\n- le verbe *to be* ;\n- *have got* (votre famille) ;\n- le présent simple avec un **-s** à la 3e personne (une phrase sur un proche) ;\n- un adverbe de fréquence bien placé ;\n- *like* ou *love* + nom ou -ing ;\n- *can* et *can't* ;\n- *there is* ou *there are* (votre logement ou votre quartier).\n\n```solution-text\nHello! My name's Léa and I'm from Lyon, in France. I'm 31 and I'm a nurse.\nI live in a small flat in Bristol. There are two rooms and there's a balcony.\nI've got a sister, Chloé. She's 17 and she lives in Lyon with my parents.\nI work at the city hospital. I usually start at eight o'clock.\nI love cooking and I often make pizza at the weekend.\nI can swim, but I can't drive.\nI study English twice a week because I speak English at work every day.\n```\n\nRelisez-vous avec cette liste : *She lives* (-s), *I usually start* (adverbe avant le verbe), *twice a week* (en fin de phrase), *can't drive* (verbe de base).\n\n## Étape 3 — Présenter quelqu'un\n\nPrésentez en **quatre phrases** une personne de votre entourage à Tom, comme si elle était à côté de vous : *This is…*, son lien avec vous, son métier ou ses études, une activité qu'elle aime.\n\n```solution-text\nTom, this is my sister, Chloé. She's a student in Lyon.\nShe's here on holiday this week.\nShe loves music and she can play the guitar very well.\n```\n\nPoints de contrôle : *This is…* (et non *She is…*) pour présenter, *her* ou *his* selon la personne, -s à la 3e personne (*loves*).\n\n## Étape 4 — Le dialogue complet\n\nÉcrivez maintenant le dialogue entre vous (**You**) et Tom. Il doit comporter **six moments** :\n\n1. **Saluer et se présenter** dans l'escalier ; demander des nouvelles.\n2. **Faire connaissance** : origine, travail, famille, au présent seulement ; au moins **trois questions en wh-** et **deux questions fermées** avec réponses courtes.\n3. **Dire ce que l'on fait** : Tom vous demande ce que vous faites (présent continu).\n4. **Au café** : commander une boisson et quelque chose à manger, demander le prix.\n5. **Demander le chemin** d'un magasin (un supermarché, une pharmacie…).\n6. **Fixer un rendez-vous** (jour et heure) et **prendre congé**.\n\nComptez entre 25 et 35 répliques au total. Voici une proposition de correction ; lisez-la seulement après avoir écrit votre propre version.\n\n```solution-text\n1. Dans l'escalier\nTOM: Hi! Are you the new neighbour?\nYOU: Yes, I am. I'm Léa. I live on the second floor.\nTOM: Nice to meet you, Léa. I'm Tom. I live on the third floor.\nYOU: Nice to meet you too. How are you?\nTOM: I'm fine, thanks. And you?\nYOU: Very well, thank you.\n\n2. Faire connaissance\nTOM: Where are you from, Léa?\nYOU: I'm from France, from Lyon.\nTOM: Oh, I love Lyon! What do you do?\nYOU: I'm a nurse. I work at the city hospital. And you?\nTOM: I'm a teacher. I teach maths at a school near here.\nYOU: Do you like your job?\nTOM: Yes, I do. The children are great. Have you got any children?\nYOU: No, I haven't. But I've got a little sister.\n\n3. Maintenant\nTOM: What are you doing now? Are you going to work?\nYOU: No, I'm not. I'm not working today. I'm looking for a café.\nTOM: There's a nice café on the corner. Can I come with you?\nYOU: Yes, of course!\n\n4. Au café\nWAITER: Hi! What can I get you?\nYOU: Can I have a cup of tea with milk, please? And a piece of chocolate cake.\nTOM: I'd like a coffee, please.\nWAITER: Anything else?\nYOU: No, that's all, thanks. How much is that?\nWAITER: That's seven pounds twenty, please.\nYOU: Can I pay by card?\nWAITER: Yes, of course.\n\n5. Demander le chemin\nYOU: Tom, is there a supermarket near here?\nTOM: Yes, there is. Go straight on and take the first road on the right.\n     The supermarket is on the left, opposite the bank.\nYOU: The first road on the right… Is it far?\nTOM: No, it isn't. It's about five minutes on foot.\n\n6. Rendez-vous et au revoir\nTOM: Are you free on Saturday? There's a market in the park.\nYOU: Yes, I am. What time?\nTOM: At ten o'clock? In front of the building.\nYOU: Great! See you on Saturday at ten.\nTOM: See you! Have a nice day.\nYOU: Thanks, you too. Bye!\n```\n\nTraduction de quelques répliques clés : *Are you the new neighbour?* (Vous êtes la nouvelle voisine ?) ; *I teach maths* (J'enseigne les maths) ; *I'm looking for a café* (Je cherche un café) ; *Can I come with you?* (Je peux venir avec vous ?) ; *There's a market in the park* (Il y a un marché dans le parc).\n\n*Neighbour* est l'orthographe britannique (américain : *neighbor*) ; *maths* est britannique (américain : *math*).\n\n## Étape 5 — L'oral\n\nUn dialogue écrit ne suffit pas : il faut le **dire**.\n\n1. Lisez votre dialogue à voix haute trois fois, en jouant les deux rôles.\n2. Enregistrez-vous avec votre téléphone, puis réécoutez-vous en vérifiant les points de prononciation de la grille ci-dessous.\n3. Si possible, jouez-le avec une autre personne, en improvisant un peu : changez l'heure du rendez-vous, le magasin cherché ou la commande au café.\n\n## Grille d'auto-évaluation\n\nCochez chaque point que vous maîtrisez. S'il en manque, revenez à la leçon indiquée.\n\n| Je sais… | Leçon |\n|---|---|\n| saluer, me présenter et prendre congé | Module 1, leçon 1 |\n| utiliser *to be* : *I'm 31*, *I'm hungry*, *Yes, I am* | Module 1, leçon 2 |\n| présenter quelqu'un avec *This is…* ; choisir *his* / *her* | Module 1, leçon 3 |\n| épeler mon nom et donner mon email | Module 1, leçon 3 |\n| utiliser *a / an / the* et les pluriels courants | Module 2, leçon 1 |\n| dire un prix, mon âge, mon numéro de téléphone | Module 2, leçon 2 |\n| dire l'heure et une date, avec *at / on / in* | Module 2, leçon 3 |\n| parler de ma famille avec *have got* | Module 3, leçon 1 |\n| décrire ma journée avec le -s de la 3e personne | Module 3, leçon 2 |\n| poser des questions avec *do / does* et y répondre | Module 3, leçon 3 |\n| décrire mon logement avec *there is / there are* | Module 4, leçon 1 |\n| poser des questions en wh- dans le bon ordre | Module 4, leçon 2 |\n| dire ce que je sais faire et demander un service avec *can* | Module 4, leçon 3 |\n| dire ce que je fais maintenant avec le présent continu | Module 5, leçon 1 |\n| commander, demander un prix et demander mon chemin | Module 5, leçon 2 |\n\nEt pour la prononciation : *h* soufflé (*hello*, *how*), *th* langue entre les dents (*thank you*, *three*), -s final prononcé (*works*, *buses*), accent de *thirteen* / *thirty*.\n\n## Et après ?\n\nVous savez maintenant vous présenter, parler de votre quotidien, poser des questions simples et vous débrouiller au café, dans un magasin et dans la rue. Pour continuer à progresser :\n\n- **un peu chaque jour** vaut mieux que beaucoup une fois par semaine : dix minutes de lecture à voix haute ou d'écoute suffisent ;\n- **réutilisez** les phrases de cette formation dans vos propres situations : décrivez votre journée en anglais, dans votre tête, en marchant ;\n- écoutez de l'anglais simple (vidéos pour apprenants, chansons lentes) en acceptant de ne pas tout comprendre.\n\nL'étape suivante est le niveau **A2**, qui ajoute notamment le passé, le futur et des échanges plus longs sur des sujets familiers.\n\n## À retenir\n\n- Une conversation simple suit un fil : saluer → se présenter → poser des questions → agir (commander, demander) → fixer un rendez-vous → prendre congé.\n- Les questions sont le moteur du dialogue : *wh-* + *be* / *do* / *can*, et des réponses courtes (*Yes, I do. / No, I'm not.*).\n- Relisez-vous toujours en vérifiant le -s de la 3e personne, l'article devant le métier et la place de l'adverbe.\n- Préparer à l'écrit puis s'entraîner à voix haute : c'est la méthode qui fait progresser.",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "0db2c5c9-0e01-5b2f-814d-326c6fa65224",
+    "title": "Quiz — En ville et en situation",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "a0dfb75e-85b0-51ea-ab38-f11f5f23b170",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Complétez : « Shh! The baby ___. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b3691870-c180-56e6-a4e4-dbd71548bd36",
+        "position": 1,
+        "label": "sleeps"
+       },
+       {
+        "id": "a563103e-fee6-5552-ae1a-dfd53960b98e",
+        "position": 2,
+        "label": "is sleeping"
+       },
+       {
+        "id": "148314e4-7576-5e4e-ab14-d6813ffae1d8",
+        "position": 3,
+        "label": "sleeping"
+       },
+       {
+        "id": "8591b906-072f-58bd-83e7-acd3b5d20fb3",
+        "position": 4,
+        "label": "does sleep"
+       }
+      ],
+      "correct": [
+       "a563103e-fee6-5552-ae1a-dfd53960b98e"
+      ],
+      "explanation": "« Shh! » indique une action en cours : présent continu, be + -ing → is sleeping."
+     },
+     {
+      "id": "4e29b0c7-afd2-5a6b-86be-40912ddf2918",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle est la forme en -ing de « swim » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6338adcb-336a-5246-9cdb-8faf88a331e4",
+        "position": 1,
+        "label": "swiming"
+       },
+       {
+        "id": "d684479f-ce29-5abd-b4db-9fc7f8470f43",
+        "position": 2,
+        "label": "swimming"
+       },
+       {
+        "id": "e5925502-782f-5edd-980f-d7a3100180ef",
+        "position": 3,
+        "label": "swimeing"
+       },
+       {
+        "id": "3f8b81dc-1d5d-5a2e-8936-8ea0532b272b",
+        "position": 4,
+        "label": "swimmming"
+       }
+      ],
+      "correct": [
+       "d684479f-ce29-5abd-b4db-9fc7f8470f43"
+      ],
+      "explanation": "Verbe d'une syllabe terminé par consonne + voyelle + consonne : on double la consonne finale → swimming."
+     },
+     {
+      "id": "be7b7413-085d-54a7-b934-a0da27eee4d1",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quelle question est correcte pour « Qu'est-ce que tu fais (en ce moment) ? » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "aa52bbd6-bcb5-520c-b410-83ead688eba5",
+        "position": 1,
+        "label": "What do you doing?"
+       },
+       {
+        "id": "355c49cc-d93b-52dc-9b6d-1cc449e137c6",
+        "position": 2,
+        "label": "What you are doing?"
+       },
+       {
+        "id": "9a5d3588-9a67-5a3b-8b28-1392cfbfa2a9",
+        "position": 3,
+        "label": "What are you doing?"
+       },
+       {
+        "id": "27715851-245b-54a8-ad72-f2abeda701d1",
+        "position": 4,
+        "label": "What are you do?"
+       }
+      ],
+      "correct": [
+       "9a5d3588-9a67-5a3b-8b28-1392cfbfa2a9"
+      ],
+      "explanation": "Présent continu en question : mot interrogatif + be + sujet + verbe en -ing."
+     },
+     {
+      "id": "0a0803d0-bd2a-575e-a677-1dff667195cc",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Quelles phrases sont correctes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "38a13cd2-49e0-57e2-a6af-3de2493c2ffd",
+        "position": 1,
+        "label": "I want a coffee."
+       },
+       {
+        "id": "e004f4e8-42c2-5385-86ee-9fb82a2f5dae",
+        "position": 2,
+        "label": "I'm knowing the answer."
+       },
+       {
+        "id": "f44cbc05-14cf-58a4-affd-91ba97097a4f",
+        "position": 3,
+        "label": "We're having lunch."
+       },
+       {
+        "id": "867ad005-0144-5fb5-b803-7c716b87eaca",
+        "position": 4,
+        "label": "Do you understand?"
+       }
+      ],
+      "correct": [
+       "38a13cd2-49e0-57e2-a6af-3de2493c2ffd",
+       "f44cbc05-14cf-58a4-affd-91ba97097a4f",
+       "867ad005-0144-5fb5-b803-7c716b87eaca"
+      ],
+      "explanation": "want, know et understand sont des verbes d'état : on ne les met pas au continu. « having lunch » est correct, car « have » désigne ici une action."
+     },
+     {
+      "id": "1463ec4d-a4af-5710-bbf5-05ef6f1c3bb7",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Choisissez la bonne phrase : « D'habitude je prends le bus, mais aujourd'hui je marche. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fca9df28-1b0d-5244-b1ec-896f917bb5b7",
+        "position": 1,
+        "label": "I usually take the bus, but today I'm walking."
+       },
+       {
+        "id": "497016d6-d151-54bf-ad19-8653e17c9f5e",
+        "position": 2,
+        "label": "I'm usually taking the bus, but today I walk."
+       },
+       {
+        "id": "6cd83e64-e9d3-5c86-892e-6a642dfa68d0",
+        "position": 3,
+        "label": "I usually am taking the bus, but today I walking."
+       },
+       {
+        "id": "76358093-127a-5219-a13c-61095db1c404",
+        "position": 4,
+        "label": "I take usually the bus, but today I walk."
+       }
+      ],
+      "correct": [
+       "fca9df28-1b0d-5244-b1ec-896f917bb5b7"
+      ],
+      "explanation": "Habitude → présent simple (usually take) ; action d'aujourd'hui, en cours → présent continu (I'm walking)."
+     },
+     {
+      "id": "7579b793-45b7-50d0-9d8a-1173b174c07a",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment dit-on « du pain » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2fe73e1a-2a7c-5f23-8c81-eb62b7f3f1bf",
+        "position": 1,
+        "label": "a bread"
+       },
+       {
+        "id": "45d1accf-b184-5755-b409-373c596c7ec2",
+        "position": 2,
+        "label": "breads"
+       },
+       {
+        "id": "207f7833-866f-526f-8372-ff1fbbf1ea9c",
+        "position": 3,
+        "label": "some bread"
+       },
+       {
+        "id": "6e8a337c-d71b-53e1-8d95-ae58805f0195",
+        "position": 4,
+        "label": "a breads"
+       }
+      ],
+      "correct": [
+       "207f7833-866f-526f-8372-ff1fbbf1ea9c"
+      ],
+      "explanation": "bread est non comptable : pas de « a », pas de pluriel. « Du pain » se dit some bread."
+     },
+     {
+      "id": "acfb3fa4-ef5d-5697-92fc-4d61bffb2a3e",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Complétez : « How ___ milk do you want? »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f4685e72-d897-578b-b562-2c531d09ce07",
+        "position": 1,
+        "label": "many"
+       },
+       {
+        "id": "3fd1c70e-45fc-56a4-a457-1e76bc5525f7",
+        "position": 2,
+        "label": "much"
+       },
+       {
+        "id": "ec52e476-51aa-5caf-9c66-89b83c46afc0",
+        "position": 3,
+        "label": "often"
+       },
+       {
+        "id": "c3d2db9a-7376-5e27-b324-cbc45aef9250",
+        "position": 4,
+        "label": "old"
+       }
+      ],
+      "correct": [
+       "3fd1c70e-45fc-56a4-a457-1e76bc5525f7"
+      ],
+      "explanation": "milk est non comptable : on utilise How much. How many s'emploie avec un pluriel comptable."
+     },
+     {
+      "id": "2f8a7e32-2200-5886-b47c-a5162b022e3e",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Au café, quelle phrase est la plus naturelle pour commander ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fafc5350-3591-512e-8114-65a50cf62388",
+        "position": 1,
+        "label": "Give me a tea."
+       },
+       {
+        "id": "e09d8d61-a346-5e40-a82c-92aaed803a07",
+        "position": 2,
+        "label": "I take a tea."
+       },
+       {
+        "id": "6da0a753-7889-52a2-9abe-ed29445d25b4",
+        "position": 3,
+        "label": "Can I have a tea, please?"
+       },
+       {
+        "id": "9d6ea07b-71c1-55ba-9b27-539fbb79c8ff",
+        "position": 4,
+        "label": "A tea for me now."
+       }
+      ],
+      "correct": [
+       "6da0a753-7889-52a2-9abe-ed29445d25b4"
+      ],
+      "explanation": "« Can I have…, please? » ou « I'd like… » sont les formules simples et polies pour commander."
+     },
+     {
+      "id": "1f5c5e0b-9e0e-5a77-a7c7-63949a68fdb0",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que signifie « Take the second road on the left » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "606f6111-9239-53c9-a737-93bc1c1e59b5",
+        "position": 1,
+        "label": "Prenez la deuxième rue à gauche."
+       },
+       {
+        "id": "84898486-ac0e-59a0-9a03-ce91b16e83af",
+        "position": 2,
+        "label": "Prenez la deuxième rue à droite."
+       },
+       {
+        "id": "e6f05765-b4a2-5ceb-83fb-62ef57dd3237",
+        "position": 3,
+        "label": "Laissez la deuxième rue à gauche."
+       },
+       {
+        "id": "bf5f1ac8-bbb4-5ecd-b0c8-05fa90c6ded6",
+        "position": 4,
+        "label": "Tournez deux fois à gauche."
+       }
+      ],
+      "correct": [
+       "606f6111-9239-53c9-a737-93bc1c1e59b5"
+      ],
+      "explanation": "take = prendre, the second road = la deuxième rue, on the left = à gauche."
+     },
+     {
+      "id": "7bf8ef6e-accb-5844-b109-6d98ee893ebc",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Pour aborder un passant et lui demander votre chemin, on commence par « Excuse me ».",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2b07913a-9ead-5dfa-8419-92d99bb452f6",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "1defcaac-0c5d-59c0-aeb5-5c275332f33d",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "2b07913a-9ead-5dfa-8419-92d99bb452f6"
+      ],
+      "explanation": "Vrai : « Excuse me » sert à attirer poliment l'attention de quelqu'un ; « Sorry » sert plutôt à s'excuser ou à faire répéter."
+     }
+    ]
+   }
+  }
+ ]
+}
