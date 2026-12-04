@@ -1,0 +1,1902 @@
+{
+ "course": {
+  "slug": "allemand-debutant",
+  "title": "Allemand pour débutants",
+  "subtitle": "Les bases pour communiquer en allemand.",
+  "description": "Commencez l'allemand à partir de zéro : saluer, vous présenter, compter, dire l'heure, parler de votre famille et de votre journée, commander au café, faire des achats, demander votre chemin et parler de votre logement et de votre travail. Chaque leçon explique la grammaire en français (genres, cas, place du verbe), donne des exemples traduits, des repères de prononciation et les pièges typiques des francophones. Des exercices corrigés, un quiz par module et un mini-projet final vous permettent de tenir un dialogue complet au café ou en voyage.",
+  "level": "debutant",
+  "duration_minutes": 900,
+  "objectives": [
+   "Se présenter",
+   "Comprendre des phrases courantes",
+   "Échanger dans des situations simples"
+  ],
+  "prerequisites": [
+   "Aucun prérequis"
+  ],
+  "is_premium": false,
+  "position": 62,
+  "status": "published",
+  "id": "5e4ac107-da59-5e6b-8892-da3979a50458",
+  "category_slug": "langues",
+  "topic": "Allemand",
+  "cover_label": "DE"
+ },
+ "modules": [
+  {
+   "id": "beb09689-9d18-545e-b79f-86a56ef0758e",
+   "position": 1,
+   "title": "Premiers contacts",
+   "description": "Saluer, tutoyer ou vouvoyer, prononcer et épeler, se présenter avec « sein » et « haben ».",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "7245bfef-24ae-5448-a2bd-43eda8682baf",
+     "slug": "saluer-prendre-conge",
+     "title": "Saluer et prendre congé",
+     "summary": "Bonjour, au revoir, « du » ou « Sie », nouvelles et mots de politesse.",
+     "content_md": "## Bienvenue dans votre première leçon d'allemand\n\nCette formation correspond au niveau **A1** du CECRL (Cadre européen commun de référence pour les langues), le tout premier niveau : comprendre et utiliser des phrases simples du quotidien, vous présenter, poser des questions faciles et y répondre. Vous n'avez besoin d'aucune connaissance préalable.\n\nQuelques repères valables pour toute la formation :\n\n- **Allemand standard d'Allemagne.** Nous utilisons l'allemand standard (*Hochdeutsch*) tel qu'on le parle en Allemagne. L'Autriche et la Suisse ont leurs propres mots et habitudes ; nous signalerons les différences les plus utiles.\n- **Orthographe actuelle.** L'orthographe allemande a été réformée en 1996, puis ajustée en 2006. Nous écrivons donc *dass* (que), *muss* (doit) ou *Fluss* (fleuve). Dans des livres anciens, vous verrez *daß* ou *muß* : c'est l'ancienne orthographe.\n- **Majuscules.** En allemand, **tous les noms communs** prennent une majuscule : *der Tag* (le jour), *die Frau* (la femme), *das Haus* (la maison). Ce n'est pas une faute de frappe !\n- **Prononciation.** Comme il n'y a pas d'audio, nous décrivons les sons avec des repères en français, entre guillemets : *Guten Tag* ≈ « goû-tenn taak ». Ce sont des **approximations** pour démarrer, pas une transcription exacte.\n- **Méthode.** Lisez chaque exemple **à voix haute**, plusieurs fois. Parler, même seul, est le moyen le plus rapide de progresser.\n\n## Dire bonjour\n\n| Allemand | Quand l'utiliser | Traduction |\n|---|---|---|\n| *Guten Morgen!* | le matin | Bonjour ! |\n| *Guten Tag!* | dans la journée, neutre ou formel | Bonjour ! |\n| *Guten Abend!* | le soir, en arrivant | Bonsoir ! |\n| *Hallo!* | à tout moment, neutre ou familier, très courant | Bonjour ! / Salut ! |\n| *Hi!* | entre amis, très familier | Salut ! |\n\nPrononciation : *Guten Morgen* ≈ « goû-tenn mor-guenn » (le **g** est toujours dur, comme dans « gare ») ; *Guten Abend* ≈ « goû-tenn aa-bent » ; *Hallo* ≈ « ha-lo », avec un **h soufflé**, comme si vous faisiez de la buée sur une vitre.\n\nSelon la région, vous entendrez aussi d'autres salutations. Il est utile de les reconnaître, même si vous ne les employez pas tout de suite :\n\n| Salutation | Où ? |\n|---|---|\n| *Moin!* | dans le nord de l'Allemagne (Hambourg, Brême…), à toute heure |\n| *Grüß Gott!* | en Bavière et en Autriche |\n| *Servus!* | dans le sud et en Autriche, entre proches ; sert aussi à dire au revoir |\n| *Grüezi!* | en Suisse alémanique |\n\n> Conseil : *Guten Tag* et *Hallo* fonctionnent partout. Commencez par eux.\n\n## Dire au revoir\n\n```text\nAuf Wiedersehen!       Au revoir ! (formel)\nTschüss!               Salut ! / Au revoir ! (familier, très courant)\nBis später!            À plus tard !\nBis morgen!            À demain !\nBis bald!              À bientôt !\nSchönen Tag noch!      Bonne journée !\nSchönes Wochenende!    Bon week-end !\nGute Nacht!            Bonne nuit !\n```\n\nPrononciation : *Auf Wiedersehen* ≈ « aof vii-da-zé-enn » ; *Tschüss* ≈ « tchuss », avec le **u** français de « tu » ; *Bis* ≈ « biss ».\n\n- *Tschüss* s'écrit aussi *Tschüs* : les deux orthographes sont admises.\n- Au téléphone, on ne dit pas *Auf Wiedersehen* (« au revoir » = « jusqu'à se revoir ») mais *Auf Wiederhören* (« jusqu'à s'entendre à nouveau »).\n- À *Schönen Tag noch!*, on répond souvent *Danke, gleichfalls!* (Merci, pareillement !) ou *Danke, Ihnen auch!* (Merci, à vous aussi !).\n\n> Piège : *Gute Nacht* ne sert **pas** à dire bonsoir. On le dit en partant tard le soir ou avant d'aller dormir. En arrivant le soir, dites *Guten Abend*.\n\n## Tu ou vous : *du* ou *Sie* ?\n\nL'allemand distingue, comme le français, le tutoiement et le vouvoiement :\n\n| Pronom | Équivalent | Emploi |\n|---|---|---|\n| *du* | tu | une personne, relation familière |\n| *ihr* | vous (pluriel familier) | plusieurs personnes que l'on tutoie |\n| *Sie* | vous (politesse) | une ou plusieurs personnes que l'on vouvoie |\n\nLe *Sie* de politesse s'écrit **toujours avec une majuscule**, même au milieu d'une phrase. C'est ce qui le distingue de *sie* (elle, ou ils/elles).\n\nQuand utiliser *Sie* ? Avec les adultes que vous ne connaissez pas, dans les magasins, les administrations, et par défaut au travail. Quand utiliser *du* ? Avec la famille, les amis, les enfants, et souvent entre jeunes ou entre collègues dans les entreprises qui en ont l'habitude.\n\n- Avec *Sie*, on utilise *Herr* (Monsieur) ou *Frau* (Madame) + le **nom de famille** : *Guten Tag, Herr Becker!*, *Guten Tag, Frau Schneider!*\n- *Frau* s'emploie pour toutes les femmes adultes, mariées ou non. Le mot *Fräulein* (mademoiselle) est désuet : évitez-le.\n- Les verbes *duzen* (tutoyer) et *siezen* (vouvoyer) sont très courants. Pour proposer le tutoiement : *Wollen wir uns duzen?* (On se tutoie ?). En général, c'est la personne la plus âgée ou la plus haut placée qui le propose.\n\n> Conseil : dans le doute, vouvoyez. On vous proposera le *du* si c'est l'usage.\n\n## Demander des nouvelles\n\nAvec *Sie* (formel) :\n\n```text\n— Guten Tag, Frau Schneider! Wie geht es Ihnen?\n— Danke, gut. Und Ihnen?\n— Auch gut, danke.\n```\n\nTraduction : « — Bonjour, Madame Schneider ! Comment allez-vous ? — Bien, merci. Et vous ? — Bien aussi, merci. »\n\nAvec *du* (familier) :\n\n```text\n— Hallo, Jonas! Wie geht's?\n— Gut, danke. Und dir?\n— Super!\n```\n\nTraduction : « — Salut, Jonas ! Ça va ? — Bien, merci. Et toi ? — Super ! »\n\n*Wie geht's?* est la forme courte de *Wie geht es dir?* (Comment vas-tu ?). On renvoie la question avec *Und dir?* (tutoiement) ou *Und Ihnen?* (vouvoiement).\n\n| Réponse | Sens |\n|---|---|\n| *Sehr gut, danke.* | Très bien, merci. |\n| *Gut, danke.* | Bien, merci. |\n| *Es geht.* | Comme ci, comme ça. |\n| *Nicht so gut.* | Pas très bien. |\n\nPrononciation : *Wie geht's* ≈ « vii guéts » (le **w** allemand se prononce comme un **v** français).\n\n## Les mots de politesse\n\n| Allemand | Traduction | Usage |\n|---|---|---|\n| *bitte* | s'il vous plaît | pour demander : *Ein Wasser, bitte.* |\n| *danke* / *danke schön* / *vielen Dank* | merci / merci beaucoup | du plus simple au plus appuyé |\n| *bitte* / *bitte schön* / *gern geschehen* | de rien / je vous en prie | pour répondre à un remerciement |\n| *Entschuldigung!* | Excusez-moi ! / Pardon ! | pour attirer l'attention ou s'excuser |\n| *Entschuldigen Sie!* | Excusez-moi ! | plus formel |\n| *Es tut mir leid.* | Je suis désolé(e). | pour s'excuser vraiment |\n| *Wie bitte?* | Pardon ? Comment ? | pour faire répéter |\n| *ja* / *nein* | oui / non | |\n\nLe petit mot *bitte* sert donc à la fois à demander (« s'il vous plaît »), à répondre à un merci (« de rien ») et à faire répéter (*Wie bitte?*). Prononciation : *bitte* ≈ « bi-te », *danke* ≈ « dann-ke », *Entschuldigung* ≈ « ènt-choul-di-goung ».\n\n> Piège : le **e** final se prononce toujours en allemand, faiblement, comme le « e » de « le » : *danke*, *bitte*, *Name*. Ne le supprimez pas comme en français.\n\n## Deux dialogues complets\n\nÀ la réception d'un hôtel (formel) :\n\n```text\n— Guten Abend!\n— Guten Abend! Ich bin Camille Martin.\n— Ah, Frau Martin! Willkommen! Wie geht es Ihnen?\n— Danke, gut. Und Ihnen?\n— Sehr gut, danke. Hier ist Ihr Schlüssel. Zimmer 12.\n— Vielen Dank!\n— Bitte schön. Gute Nacht, Frau Martin!\n— Gute Nacht!\n```\n\nTraduction : « — Bonsoir ! — Bonsoir ! Je suis Camille Martin. — Ah, Madame Martin ! Bienvenue ! Comment allez-vous ? — Bien, merci. Et vous ? — Très bien, merci. Voici votre clé. Chambre 12. — Merci beaucoup ! — Je vous en prie. Bonne nuit, Madame Martin ! — Bonne nuit ! »\n\nEntre deux étudiants (familier) :\n\n```text\n— Hallo, Jonas!\n— Hi, Camille! Wie geht's?\n— Gut, danke. Und dir?\n— Es geht. Ich bin müde.\n— Oh! Bis später?\n— Ja, bis später! Tschüss!\n```\n\nTraduction : « — Salut, Jonas ! — Salut, Camille ! Ça va ? — Bien, merci. Et toi ? — Comme ci, comme ça. Je suis fatigué. — Oh ! À plus tard ? — Oui, à plus tard ! Salut ! »\n\n## À retenir\n\n- *Guten Morgen / Guten Tag / Guten Abend* (formel), *Hallo* (partout) ; *Gute Nacht* = bonne nuit.\n- *Auf Wiedersehen* (formel), *Tschüss* (familier), *Bis später / Bis morgen / Bis bald*.\n- *du* pour tutoyer, *ihr* pour plusieurs personnes tutoyées, *Sie* (majuscule) pour vouvoyer ; dans le doute, *Sie*.\n- *Wie geht es Ihnen?* (formel) / *Wie geht's?* (familier) → *Gut, danke. Und Ihnen? / Und dir?*\n- *bitte* = s'il vous plaît, de rien ; *danke* = merci ; *Entschuldigung* = pardon ; *Wie bitte?* = pardon ?\n- Tous les noms communs prennent une majuscule ; le **e** final se prononce.\n\n## Exercices\n\n### Exercice 1 — *du* ou *Sie* ?\n\nChoisissez *du* ou *Sie* pour vous adresser à chaque personne : (a) votre petite sœur ; (b) la pharmacienne ; (c) un ami de votre âge ; (d) un policier ; (e) le directeur d'une entreprise lors d'un premier rendez-vous ; (f) un enfant de huit ans.\n\n```solution-text\n(a) du — famille\n(b) Sie — commerce, adulte inconnue\n(c) du — ami\n(d) Sie — adulte inconnu, situation officielle\n(e) Sie — relation professionnelle, premier contact\n(f) du — on tutoie les enfants\n```\n\n### Exercice 2 — Complétez le dialogue\n\nComplétez : *— Guten ___, Herr Wagner! Wie geht es ___? — Danke, gut. Und ___? — Auch gut, danke. … — Auf ___, Herr Wagner! — Auf Wiedersehen! Schönen Tag ___!*\n\n```solution-text\n— Guten Tag (ou Morgen / Abend), Herr Wagner! Wie geht es Ihnen?\n— Danke, gut. Und Ihnen?\n— Auch gut, danke. …\n— Auf Wiedersehen, Herr Wagner!\n— Auf Wiedersehen! Schönen Tag noch!\nOn vouvoie Herr Wagner : « Ihnen » et non « dir ».\n```\n\n### Exercice 3 — Que dites-vous ?\n\nQue dites-vous dans chaque situation ? (a) Vous entrez dans une boulangerie à 8 heures du matin. (b) Vous n'avez pas compris ce que dit la vendeuse. (c) Vous bousculez quelqu'un. (d) On vous dit *Danke schön!* (e) Vous quittez des amis à 23 heures pour aller dormir. (f) Vous raccrochez le téléphone après un appel formel.\n\n```solution-text\n(a) Guten Morgen!\n(b) Wie bitte?\n(c) Entschuldigung! (ou Entschuldigen Sie! / Es tut mir leid.)\n(d) Bitte schön! (ou Gern geschehen!)\n(e) Gute Nacht! (ou Tschüss! Bis morgen!)\n(f) Auf Wiederhören!\n```",
+     "duration_minutes": 40,
+     "position": 1
+    },
+    {
+     "id": "cea55a4f-e4a6-5c08-a19b-8ffb9d516993",
+     "slug": "prononciation-alphabet",
+     "title": "Prononcer et épeler",
+     "summary": "Umlaute, ei / ie, ch, sch, r, consonnes finales, ß, accent de mot et alphabet.",
+     "content_md": "## L'allemand se lit comme il s'écrit… presque\n\nBonne nouvelle : l'allemand est beaucoup plus régulier que le français ou l'anglais. Une fois que vous connaissez une quinzaine de règles, vous pouvez lire à voix haute presque n'importe quel mot. Deux principes généraux :\n\n- **Toutes les lettres se prononcent**, y compris le **e** final (*Name* ≈ « naa-me ») et la plupart des consonnes finales.\n- L'**accent** tombe le plus souvent sur la **première syllabe** du mot, alors qu'en français on accentue la dernière. Nous y revenons en fin de leçon.\n\nRappel : les repères entre guillemets sont des **approximations** en français.\n\n## Les voyelles et les Umlaute\n\nLes **Umlaute** sont les voyelles surmontées de deux points : **ä, ö, ü**. Ce sont des lettres à part entière, qui changent le sens des mots.\n\n| Lettre | Repère | Exemples |\n|---|---|---|\n| a | « a » | *Mann* (homme), *Name* (nom) |\n| e | « é » ou « è » ; « e » faible en fin de mot | *See* (lac), *Bett* (lit), *Name* |\n| i | « i » | *Kind* (enfant), *wir* (nous) |\n| o | « o » | *Sohn* (fils), *kommen* (venir) |\n| u | « ou » | *gut* (bien), *Mutter* (mère) |\n| ä | « è » | *Käse* (fromage), *Männer* (hommes) |\n| ö | « eu » | *schön* (beau), *zwölf* (douze) |\n| ü | « u » français, comme dans « tu » | *fünf* (cinq), *müde* (fatigué), *Tür* (porte) |\n\n> Piège : le **u** allemand se prononce « ou » (*gut* ≈ « goût »), et c'est le **ü** qui se prononce comme le « u » français. *Mutter* (mère) et *Mütter* (mères) sont deux mots différents.\n\nSans clavier allemand, on remplace parfois les Umlaute par **ae, oe, ue** : *Mueller* pour *Müller*. C'est admis dans les adresses email ou les noms de fichiers, mais dans un texte, écrivez les vraies lettres.\n\n## Les diphtongues\n\nUne diphtongue est une suite de deux voyelles prononcées d'un seul élan.\n\n| Graphie | Repère | Exemples |\n|---|---|---|\n| ei, ai | « aï » | *drei* (trois), *mein* (mon), *Mai* (mai) |\n| ie | « i » long | *vier* (quatre), *Bier* (bière), *sie* (elle) |\n| eu, äu | « oï » | *neu* (nouveau), *heute* (aujourd'hui), *Häuser* (maisons) |\n| au | « aou » | *Haus* (maison), *Frau* (femme), *auch* (aussi) |\n\n> Piège : **ei** et **ie** sont faciles à confondre. *Wein* ≈ « vaïn » signifie « vin », *Wien* ≈ « viin » signifie « Vienne ». Lisez toujours la **deuxième** lettre avec attention.\n\n## Les consonnes qui surprennent\n\n| Graphie | Repère | Exemples |\n|---|---|---|\n| w | « v » | *Wasser* (eau), *wie* (comment), *Wein* |\n| v | « f » (le plus souvent) | *Vater* (père), *vier*, *viel* (beaucoup) |\n| z, tz | « ts » | *Zeit* (temps), *zehn* (dix), *Platz* (place) |\n| j | « y » | *ja* (oui), *Juli* (juillet), *jung* (jeune) |\n| s + voyelle | « z » | *Sonne* (soleil), *sieben* (sept), *Käse* |\n| ss, ß | « s » | *Wasser*, *Straße* (rue), *heißen* (s'appeler) |\n| sch | « ch » français | *Schule* (école), *Tisch* (table) |\n| sp-, st- en début de mot | « chp », « cht » | *Sport*, *Straße*, *Stadt* (ville), *verstehen* (comprendre) |\n| g | toujours dur, « gu » | *gut*, *Geld* (argent), *Gemüse* (légumes) |\n| h en début de mot | soufflé | *Haus*, *heute*, *Hallo* |\n| h après une voyelle | muet, allonge la voyelle | *Uhr* (heure), *Jahr* (année), *Sohn* |\n| qu | « kv » | *Qualität* (qualité) |\n\nQuelques précisions :\n\n- Le **v** se prononce « v » dans certains mots d'origine étrangère : *Video*, *Vase*, *Klavier* (piano).\n- **sp** et **st** se prononcent « chp » et « cht » au début d'un mot ou d'une partie de mot (*Bahnhofstraße*, la rue de la gare, se dit « …hof-chtraa-sse »). Ailleurs, on dit « st » : *ist*, *Fenster* (fenêtre).\n- Dans quelques mots empruntés au français, le **g** garde le son français : *Garage*, *Ingenieur* (ingénieur).\n\n## Le *ch* : deux sons à apprendre\n\nLe **ch** allemand ne se prononce jamais comme le « ch » de « chat ». Il a deux prononciations, selon la voyelle qui précède.\n\n**Après a, o, u, au** : un son **raclé** au fond de la gorge, proche de la *jota* espagnole, ou d'un « r » français que l'on soufflerait sans voix.\n\n```text\nacht      huit\nBuch      livre\nnoch      encore\nauch      aussi\nNacht     nuit\n```\n\n**Partout ailleurs** (après e, i, ä, ö, ü, ei, eu, après l, n, r, et dans la terminaison *-chen*) : un son **doux**, soufflé à l'avant de la bouche. Placez la langue comme pour dire « i », puis soufflez sans voix, un peu comme un chat qui feule doucement.\n\n```text\nich        je\nnicht      ne… pas\nMilch      lait\nMünchen    Munich\nMädchen    fille\nsprechen   parler\n```\n\nDeux cas particuliers :\n\n- **chs** se prononce « ks » : *sechs* (six) ≈ « zèks ».\n- La terminaison **-ig** se prononce comme *ich* en allemand standard : *zwanzig* (vingt) ≈ « tsvan-tsich ». Dans le sud de l'Allemagne, en Autriche et en Suisse, on entend souvent « tsvan-tsik ».\n\n> Piège : ne dites ni « ich » avec le « ch » de « chat », ni « ik ». Entraînez-vous sur la paire *ich* / *acht* jusqu'à sentir la différence.\n\n## Le *r* et les consonnes finales\n\n**Le r.** En début de syllabe, il ressemble au « r » français, produit au fond de la gorge : *rot* (rouge), *Brot* (pain), *drei*. En fin de syllabe, après une voyelle, il s'affaiblit en un léger « a » : *vier* ≈ « fia », *hier* (ici) ≈ « hia », *Uhr* ≈ « oua ». La terminaison **-er** se prononce donc comme un « a » bref : *Vater* ≈ « faa-ta », *Lehrer* (professeur) ≈ « lé-ra ». Dans le sud et en Autriche, beaucoup de gens roulent le r : c'est tout aussi correct.\n\n**Les consonnes finales s'assourdissent.** En fin de mot ou de syllabe, **b, d, g** se prononcent **p, t, k** :\n\n```text\nhalb     ≈ « halp »     demi\nund      ≈ « ount »     et\nTag      ≈ « taak »     jour\nAbend    ≈ « aa-bent »  soir\n```\n\nMais au pluriel, la consonne retrouve sa voix, car elle n'est plus en fin de syllabe : *Tage* (jours) ≈ « taa-gue ».\n\n## Voyelles longues et courtes, *ß* et *ss*\n\nLa longueur des voyelles change le sens des mots. Repères simples :\n\n- **Voyelle longue** devant une seule consonne (*Name*, *Tag*), devant un **h** muet (*Uhr*, *Sohn*), quand elle est doublée (*Tee*, *Boot*), et pour **ie**.\n- **Voyelle courte** devant une consonne doublée ou plusieurs consonnes (*Bett*, *Mann*, *kommen*, *Stadt*).\n\nPaires utiles : *Staat* (État, long) / *Stadt* (ville, court) ; *Miete* (loyer, long) / *Mitte* (milieu, court).\n\nCette règle explique l'emploi de **ß** (appelé *Eszett* ou « s dur ») :\n\n| Après une voyelle longue ou une diphtongue : **ß** | Après une voyelle courte : **ss** |\n|---|---|\n| *Straße* (rue), *groß* (grand), *Fuß* (pied) | *Wasser* (eau), *essen* (manger), *Fluss* (fleuve) |\n| *heißen* (s'appeler), *weiß* (blanc ; je sais) | *dass* (que), *muss* (doit), *Kuss* (baiser) |\n\n- Le **ß** n'existe pas en Suisse, où l'on écrit toujours *ss* (*Strasse*).\n- En majuscules, on écrit traditionnellement **SS** (*STRASSE*) ; il existe aussi une majuscule **ẞ**, plus rare.\n\n## L'accent de mot\n\nEn allemand, une syllabe est nettement plus forte que les autres. En règle générale, c'est la **première syllabe** du radical (ici en majuscules) : *VA-ter*, *AR-bei-ten* (travailler), *SPRE-chen*, *MOR-gen*. Les mots composés sont accentués sur leur premier élément : *BAHN-hof* (gare).\n\nExceptions courantes :\n\n- Les préfixes **be-, ge-, ver-, er-, ent-** ne sont jamais accentués : *be-ZAH-len* (payer), *ver-STE-hen* (comprendre), *Ge-MÜ-se*.\n- Beaucoup de mots d'origine étrangère sont accentués à la fin : *Stu-DENT*, *Mu-SIK*, *Ho-TEL*, *Bü-RO*, *U-ni-ver-si-TÄT*.\n\n## L'alphabet et l'épellation\n\n| Lettre | Nom ≈ | Lettre | Nom ≈ | Lettre | Nom ≈ |\n|---|---|---|---|---|---|\n| A | a | K | ka | U | ou |\n| B | bé | L | èl | V | faou |\n| C | tsé | M | èm | W | vé |\n| D | dé | N | èn | X | iks |\n| E | é | O | o | Y | upsilonne |\n| F | èf | P | pé | Z | tsètt |\n| G | gué | Q | kou | Ä | è |\n| H | ha | R | èr | Ö | eu |\n| I | i | S | ès | Ü | u |\n| J | yott | T | té | ß | ès-tsètt |\n\nPour épeler, on dit aussi *a Umlaut*, *o Umlaut*, *u Umlaut*, et *Doppel-* devant une lettre doublée.\n\n```text\n— Wie heißen Sie?\n— Müller.\n— Wie schreibt man das?\n— M – U Umlaut – Doppel-L – E – R.\n```\n\nTraduction : « — Comment vous appelez-vous ? — Müller. — Comment ça s'écrit ? — M, U tréma, deux L, E, R. »\n\n> Piège : les lettres **E** (« é ») et **I** (« i »), **J** (« yott »), **V** (« faou ») et **W** (« vé ») sont les plus souvent confondues par les francophones au téléphone.\n\n## À retenir\n\n- Tout se prononce, y compris le **e** final ; l'accent tombe en général sur la première syllabe.\n- **u** = « ou », **ü** = « u » ; **ö** = « eu » ; **ä** = « è » ; **ei** = « aï », **ie** = « i », **eu/äu** = « oï ».\n- **w** = « v », **v** = « f », **z** = « ts », **j** = « y », **sch** = « ch », **sp/st** initiaux = « chp/cht ».\n- **ch** raclé après a, o, u, au (*acht*) ; doux ailleurs (*ich*) ; **-ig** final ≈ *ich*.\n- **b, d, g** finaux se prononcent **p, t, k** ; le **r** final s'affaiblit en « a ».\n- **ß** après une voyelle longue ou une diphtongue (*Straße*), **ss** après une voyelle courte (*dass*).\n\n## Exercices\n\n### Exercice 1 — Quel *ch* ?\n\nClassez ces mots selon leur *ch* : raclé (comme *acht*) ou doux (comme *ich*) : *Buch, Milch, Nacht, Küche, auch, sprechen, Mädchen, noch, nicht, Kuchen*.\n\n```solution-text\nRaclé (après a, o, u, au) : Buch, Nacht, auch, noch, Kuchen\nDoux (ailleurs) : Milch, Küche, sprechen, Mädchen, nicht\nKuchen (gâteau) : « ch » après « u » → raclé ; Küche (cuisine) : après « ü » → doux.\n```\n\n### Exercice 2 — *ß* ou *ss* ?\n\nComplétez avec *ß* ou *ss*, en vous aidant de la longueur de la voyelle indiquée : (a) *gro_* (voyelle longue) ; (b) *e_en* (courte) ; (c) *Stra_e* (longue) ; (d) *da_* (courte) ; (e) *hei_en* (diphtongue) ; (f) *Wa_er* (courte).\n\n```solution-text\n(a) groß   (b) essen   (c) Straße   (d) dass   (e) heißen   (f) Wasser\nRègle : ß après une voyelle longue ou une diphtongue, ss après une voyelle courte.\n```\n\n### Exercice 3 — Lire et épeler\n\n1. Comment prononce-t-on approximativement *Wein*, *Wien*, *vier*, *zehn* et *Tag* ?\n2. Épelez à l'allemande le nom de famille *Schröder*.\n\n```solution-text\n1. Wein ≈ « vaïn » (vin) ; Wien ≈ « viin » (Vienne) ; vier ≈ « fia » (quatre) ;\n   zehn ≈ « tséén » (dix) ; Tag ≈ « taak » (jour).\n2. S – C – H – R – O Umlaut – D – E – R\n   ≈ « ès – tsé – ha – èr – o Umlaut – dé – é – èr »\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "9fe14eed-5d8b-5482-ae5d-05c43428d8a8",
+     "slug": "se-presenter",
+     "title": "Se présenter",
+     "summary": "Pronoms sujets, « sein », « haben », verbes réguliers, pays et nationalités.",
+     "content_md": "## Se présenter en trois phrases\n\nVoici comment quelqu'un se présente dans un cours de langue :\n\n```text\nHallo! Ich heiße Camille Martin.\nIch komme aus Frankreich, aus Lyon.\nIch wohne jetzt in Hamburg.\n```\n\nTraduction : « Bonjour ! Je m'appelle Camille Martin. Je viens de France, de Lyon. J'habite maintenant à Hambourg. »\n\nLes questions correspondantes :\n\n| Formel (*Sie*) | Familier (*du*) | Sens |\n|---|---|---|\n| *Wie heißen Sie?* | *Wie heißt du?* | Comment vous appelez-vous ? |\n| *Woher kommen Sie?* | *Woher kommst du?* | D'où venez-vous ? |\n| *Wo wohnen Sie?* | *Wo wohnst du?* | Où habitez-vous ? |\n\nOn peut aussi dire *Mein Name ist Martin* (Mon nom est Martin), un peu plus formel, ou simplement *Ich bin Camille* (Je suis Camille).\n\n> Piège : *wo* signifie « où » (lieu) et *woher* « d'où » (origine). *Wer* signifie « qui » : *Wer ist das?* (Qui est-ce ?). Ne confondez pas *wer* (qui) et *wo* (où).\n\n## Les pronoms personnels sujets\n\n| Allemand | Français |\n|---|---|\n| *ich* | je |\n| *du* | tu |\n| *er* / *sie* / *es* | il / elle / « il » neutre |\n| *wir* | nous |\n| *ihr* | vous (pluriel familier) |\n| *sie* | ils, elles |\n| *Sie* | vous (politesse, singulier ou pluriel) |\n\n- *ich* ne prend pas de majuscule, sauf en début de phrase (contrairement au *I* anglais).\n- *es* est le pronom **neutre**, un troisième genre que le français n'a pas. Nous le verrons au module 2.\n- *sie* a trois sens : *sie* (elle), *sie* (ils/elles) et *Sie* (vous). La majuscule et la terminaison du verbe permettent de les distinguer.\n\n## Le verbe *sein* (être)\n\n*Sein* est irrégulier : apprenez-le par cœur.\n\n| | *sein* |\n|---|---|\n| *ich* | *bin* |\n| *du* | *bist* |\n| *er / sie / es* | *ist* |\n| *wir* | *sind* |\n| *ihr* | *seid* |\n| *sie / Sie* | *sind* |\n\n```text\nIch bin Camille.               Je suis Camille.\nBist du Studentin?             Es-tu étudiante ?\nJonas ist Student.             Jonas est étudiant.\nWir sind müde.                 Nous sommes fatigués.\nSeid ihr aus Berlin?           Êtes-vous (pluriel) de Berlin ?\nSind Sie Frau Schneider?       Êtes-vous Madame Schneider ?\n```\n\n> Piège : ne confondez pas *seid* (vous êtes, avec un **d**) et *seit* (depuis, avec un **t**). Ils se prononcent de la même façon.\n\n**Le métier sans article.** Pour dire son métier avec *sein*, l'allemand n'utilise **pas d'article**, comme le français : *Ich bin Lehrerin.* (Je suis professeure.) *Er ist Koch.* (Il est cuisinier.)\n\nLa plupart des noms de métiers ont une forme féminine en **-in** :\n\n| Masculin | Féminin | Sens |\n|---|---|---|\n| *der Lehrer* | *die Lehrerin* | professeur |\n| *der Student* | *die Studentin* | étudiant(e) |\n| *der Informatiker* | *die Informatikerin* | informaticien(ne) |\n| *der Ingenieur* | *die Ingenieurin* | ingénieur(e) |\n| *der Arzt* | *die Ärztin* | médecin |\n| *der Koch* | *die Köchin* | cuisinier, cuisinière |\n\nPour demander le métier : *Was sind Sie von Beruf?* / *Was bist du von Beruf?* (Quel est votre / ton métier ?)\n\n## Le verbe *haben* (avoir)\n\n| | *haben* |\n|---|---|\n| *ich* | *habe* |\n| *du* | *hast* |\n| *er / sie / es* | *hat* |\n| *wir* | *haben* |\n| *ihr* | *habt* |\n| *sie / Sie* | *haben* |\n\n```text\nIch habe Zeit.                 J'ai le temps.\nHast du Hunger?                As-tu faim ?\nSie hat eine Schwester.        Elle a une sœur.\nWir haben Durst.               Nous avons soif.\nHaben Sie eine Frage?          Avez-vous une question ?\n```\n\nComme en français, on dit *Hunger haben* (avoir faim) et *Durst haben* (avoir soif). Mais l'**âge** se dit avec *sein* : *Ich bin 28 Jahre alt.* (J'ai 28 ans ; littéralement « je suis 28 ans vieux ».)\n\n> Piège : ne dites jamais *Ich habe 28 Jahre*. Dites *Ich bin 28* ou *Ich bin 28 Jahre alt*.\n\n## Les verbes réguliers : *kommen*, *wohnen*, *heißen*\n\nLa plupart des verbes allemands se terminent par **-en** à l'infinitif. On enlève **-en** pour obtenir le radical, puis on ajoute les terminaisons :\n\n| | *kommen* (venir) | *wohnen* (habiter) | *heißen* (s'appeler) |\n|---|---|---|---|\n| *ich* | *komme* | *wohne* | *heiße* |\n| *du* | *kommst* | *wohnst* | *heißt* |\n| *er / sie / es* | *kommt* | *wohnt* | *heißt* |\n| *wir* | *kommen* | *wohnen* | *heißen* |\n| *ihr* | *kommt* | *wohnt* | *heißt* |\n| *sie / Sie* | *kommen* | *wohnen* | *heißen* |\n\nLes terminaisons à retenir : **-e, -st, -t, -en, -t, -en**. Avec *heißen*, le radical se termine déjà par un son « s » (**ß**) : on ajoute seulement **-t** à la 2e personne (*du heißt*, et non *du heißst*).\n\n- *kommen aus* + pays ou ville : *Ich komme aus Frankreich.* (Je viens de France.)\n- *wohnen in* + ville ou pays : *Ich wohne in Lyon.* (J'habite à Lyon.)\n\nLe verbe *sprechen* (parler) change de voyelle à certaines personnes : *ich spreche, du sprichst, er spricht, wir sprechen, Sie sprechen*. Nous verrons ce phénomène au module 3 ; pour l'instant, retenez ces formes.\n\n## Pays, nationalités et langues\n\n| Pays | Il est… | Elle est… | Langue |\n|---|---|---|---|\n| *Frankreich* | *Franzose* | *Französin* | *Französisch* |\n| *Belgien* | *Belgier* | *Belgierin* | *Französisch, Niederländisch…* |\n| *die Schweiz* | *Schweizer* | *Schweizerin* | *Deutsch, Französisch…* |\n| *Kanada* | *Kanadier* | *Kanadierin* | *Englisch, Französisch* |\n| *Marokko* | *Marokkaner* | *Marokkanerin* | *Arabisch…* |\n| *Algerien* | *Algerier* | *Algerierin* | *Arabisch…* |\n| *Deutschland* | *Deutscher* | *Deutsche* | *Deutsch* |\n| *Österreich* | *Österreicher* | *Österreicherin* | *Deutsch* |\n| *Spanien* | *Spanier* | *Spanierin* | *Spanisch* |\n\n```text\nIch bin Französin. Ich komme aus Frankreich.      Je suis française. Je viens de France.\nEr ist Kanadier. Er kommt aus Kanada.              Il est canadien. Il vient du Canada.\nIch spreche Französisch und ein bisschen Deutsch.  Je parle français et un peu allemand.\n```\n\n- La plupart des pays s'emploient **sans article** : *aus Frankreich*, *in Deutschland*. Quelques-uns ont un article, comme *die Schweiz* : *Ich komme aus der Schweiz. Ich wohne in der Schweiz.* Retenez ces formes telles quelles ; l'explication viendra au module 5.\n- Les noms de langues sont des noms : ils prennent une majuscule (*Ich spreche Deutsch*).\n\n## Poser une question avec un mot interrogatif\n\nDans une question qui commence par un mot interrogatif (*wie, wo, woher, was, wer*), le **verbe conjugué vient en deuxième position**, juste après le mot interrogatif, puis le sujet :\n\n```text\nWie      heißen    Sie?\nWoher    kommst    du?\nWas      sind      Sie von Beruf?\n```\n\n## Un dialogue complet\n\nAu premier jour d'un cours d'allemand à Hambourg :\n\n```text\n— Guten Morgen! Ich heiße Anna Weber. Ich bin Ihre Lehrerin. Wie heißen Sie?\n— Ich heiße Camille Martin.\n— Woher kommen Sie, Frau Martin?\n— Ich komme aus Frankreich, aus Lyon.\n— Und wo wohnen Sie jetzt?\n— Ich wohne jetzt in Hamburg.\n— Was sind Sie von Beruf?\n— Ich bin Informatikerin.\n— Welche Sprachen sprechen Sie?\n— Ich spreche Französisch, Englisch und ein bisschen Deutsch.\n```\n\nTraduction : « — Bonjour ! Je m'appelle Anna Weber. Je suis votre professeure. Comment vous appelez-vous ? — Je m'appelle Camille Martin. — D'où venez-vous, Madame Martin ? — Je viens de France, de Lyon. — Et où habitez-vous maintenant ? — J'habite maintenant à Hambourg. — Quel est votre métier ? — Je suis informaticienne. — Quelles langues parlez-vous ? — Je parle français, anglais et un peu allemand. »\n\n## À retenir\n\n- *Wie heißen Sie? — Ich heiße… / Woher kommen Sie? — Ich komme aus… / Wo wohnen Sie? — Ich wohne in…*\n- *sein* : *bin, bist, ist, sind, seid, sind* ; *haben* : *habe, hast, hat, haben, habt, haben*.\n- Verbes réguliers : terminaisons **-e, -st, -t, -en, -t, -en** (*ich komme, du kommst, er kommt…*).\n- Métier sans article : *Ich bin Lehrerin* ; féminin en **-in**.\n- L'âge se dit avec *sein* : *Ich bin 28 (Jahre alt)*.\n- Dans une question avec *wie, wo, woher, was, wer*, le verbe est en 2e position.\n\n## Exercices\n\n### Exercice 1 — *sein* ou *haben* ?\n\nComplétez avec la bonne forme de *sein* ou de *haben* : (a) *Ich ___ Camille.* (b) *___ du Hunger?* (c) *Jonas ___ 24 Jahre alt.* (d) *Wir ___ Zeit.* (e) *___ ihr aus Köln?* (f) *Frau Weber ___ Lehrerin.* (g) *___ Sie eine Frage?*\n\n```solution-text\n(a) Ich bin Camille.\n(b) Hast du Hunger?\n(c) Jonas ist 24 Jahre alt.     (l'âge avec « sein »)\n(d) Wir haben Zeit.\n(e) Seid ihr aus Köln?\n(f) Frau Weber ist Lehrerin.    (métier sans article)\n(g) Haben Sie eine Frage?\n```\n\n### Exercice 2 — Conjuguez\n\nComplétez avec le verbe entre parenthèses : (a) *Woher ___ du?* (kommen) (b) *Er ___ in Wien.* (wohnen) (c) *Wie ___ du?* (heißen) (d) *Wir ___ aus Belgien.* (kommen) (e) *Paul ___ Französisch und Deutsch.* (sprechen)\n\n```solution-text\n(a) Woher kommst du?\n(b) Er wohnt in Wien.\n(c) Wie heißt du?             (et non « heißst »)\n(d) Wir kommen aus Belgien.\n(e) Paul spricht Französisch und Deutsch.\n```\n\n### Exercice 3 — Votre présentation\n\nÉcrivez cinq phrases pour vous présenter : nom, pays et ville d'origine, ville où vous habitez, métier, langues parlées. Puis écrivez les cinq questions correspondantes au vouvoiement.\n\n```solution-text\nExemple de réponse :\nIch heiße Karim Benali. Ich komme aus Marokko, aus Rabat.\nIch wohne in Marseille. Ich bin Ingenieur.\nIch spreche Arabisch, Französisch und ein bisschen Deutsch.\n\nQuestions :\nWie heißen Sie? Woher kommen Sie? Wo wohnen Sie?\nWas sind Sie von Beruf? Welche Sprachen sprechen Sie?\nVérifiez : pas d'article devant le métier, majuscule aux langues, verbe en 2e position.\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "d4ce2ce2-ecc2-5705-b3a4-1851cc7547cb",
+    "title": "Quiz — Premiers contacts",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "3291e600-e5a6-5e48-b016-67489bcb96f9",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Vous entrez dans une pharmacie à 15 heures. Que dites-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0a0e8c5c-506b-5cc4-94e1-8a4bf9dfd8db",
+        "position": 1,
+        "label": "Gute Nacht!"
+       },
+       {
+        "id": "4f39da6f-9aaa-5662-af0e-dd39b747b691",
+        "position": 2,
+        "label": "Guten Tag!"
+       },
+       {
+        "id": "2547b204-b9c6-5b91-bac6-1b5bce4cc49d",
+        "position": 3,
+        "label": "Tschüss!"
+       },
+       {
+        "id": "aa4991dc-3863-50e7-8f93-dc3d91002446",
+        "position": 4,
+        "label": "Auf Wiederhören!"
+       }
+      ],
+      "correct": [
+       "4f39da6f-9aaa-5662-af0e-dd39b747b691"
+      ],
+      "explanation": "« Guten Tag » est la salutation neutre de la journée. « Gute Nacht » signifie « bonne nuit », « Tschüss » sert à partir et « Auf Wiederhören » s'emploie au téléphone."
+     },
+     {
+      "id": "b5ef3b6f-6e83-54cf-8ecb-59ccb003ae8f",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Vous demandez à Madame Schneider, que vous vouvoyez, comment elle va. Quelle phrase est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "51ff00b3-929b-5336-ad97-cea0372ad5fc",
+        "position": 1,
+        "label": "Wie geht's dir, Frau Schneider?"
+       },
+       {
+        "id": "0e4b3168-9900-5fd3-800a-8191d8d9dc45",
+        "position": 2,
+        "label": "Wie heißt du, Frau Schneider?"
+       },
+       {
+        "id": "be2bbb0b-f99a-5170-b403-b97ed0375a1a",
+        "position": 3,
+        "label": "Wie geht es Ihnen, Frau Schneider?"
+       },
+       {
+        "id": "29e8aebd-f00f-5bc9-934a-e19ac959c745",
+        "position": 4,
+        "label": "Wie geht es sie, Frau Schneider?"
+       }
+      ],
+      "correct": [
+       "be2bbb0b-f99a-5170-b403-b97ed0375a1a"
+      ],
+      "explanation": "Avec « Frau » + nom de famille, on vouvoie : « Wie geht es Ihnen? ». « dir » correspond au tutoiement, et « Wie heißt du? » demande le prénom."
+     },
+     {
+      "id": "59a2d4f2-cfb6-5a04-9bf4-f8e92e9a8527",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quelles formules servent à prendre congé ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8e246704-231b-5ee1-b756-1ed1f0d228a1",
+        "position": 1,
+        "label": "Auf Wiedersehen!"
+       },
+       {
+        "id": "5863bb77-48f3-53fd-b6f6-8eeeafa05e54",
+        "position": 2,
+        "label": "Grüß Gott!"
+       },
+       {
+        "id": "7b3b7c97-ae10-5629-9ea0-64e8e07b7098",
+        "position": 3,
+        "label": "Bis morgen!"
+       },
+       {
+        "id": "63bdf1df-546f-555d-ab11-db6ec6538c17",
+        "position": 4,
+        "label": "Tschüss!"
+       }
+      ],
+      "correct": [
+       "8e246704-231b-5ee1-b756-1ed1f0d228a1",
+       "7b3b7c97-ae10-5629-9ea0-64e8e07b7098",
+       "63bdf1df-546f-555d-ab11-db6ec6538c17"
+      ],
+      "explanation": "« Auf Wiedersehen » (formel), « Bis morgen » (à demain) et « Tschüss » (familier) servent à dire au revoir. « Grüß Gott » est une salutation d'arrivée, en Bavière et en Autriche."
+     },
+     {
+      "id": "c204d3e6-9e9e-5346-b92a-fa86b8bd2f26",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Comment se prononce le « w » de « Wasser » ou de « wie » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4e86f725-335e-579d-bb61-7d9dddfe9d20",
+        "position": 1,
+        "label": "Comme un « v » français"
+       },
+       {
+        "id": "815f6eaf-7db1-5595-9470-af6a329c356d",
+        "position": 2,
+        "label": "Comme le « w » anglais (« ou »)"
+       },
+       {
+        "id": "3cceb37b-bdbb-5fc6-87f4-3f1a2433732e",
+        "position": 3,
+        "label": "Comme un « f »"
+       },
+       {
+        "id": "e99008a7-81af-5989-8a9a-bb2d94b60ffb",
+        "position": 4,
+        "label": "Il ne se prononce pas"
+       }
+      ],
+      "correct": [
+       "4e86f725-335e-579d-bb61-7d9dddfe9d20"
+      ],
+      "explanation": "En allemand, la lettre w se prononce « v » : Wasser ≈ « va-ssa », wie ≈ « vii ». C'est la lettre v qui se prononce le plus souvent « f » (vier, Vater)."
+     },
+     {
+      "id": "c99656af-92d2-5493-afa5-31dd0c6092ca",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Dans quel mot le « ch » se prononce-t-il raclé, au fond de la gorge, comme dans « acht » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c1e623a3-7348-5e30-970a-e0743e673c13",
+        "position": 1,
+        "label": "ich"
+       },
+       {
+        "id": "87a1a2bb-6042-596f-9441-4f1fdd17b818",
+        "position": 2,
+        "label": "Milch"
+       },
+       {
+        "id": "b6084fe2-ea83-57ac-bee8-6d7469ff7e7e",
+        "position": 3,
+        "label": "Buch"
+       },
+       {
+        "id": "0cc3a7c2-c845-5346-9e67-637d87d5a3e3",
+        "position": 4,
+        "label": "Mädchen"
+       }
+      ],
+      "correct": [
+       "b6084fe2-ea83-57ac-bee8-6d7469ff7e7e"
+      ],
+      "explanation": "Le ch est raclé après a, o, u et au : Buch (après u). Dans ich, Milch et Mädchen, il suit i, l ou se trouve dans -chen : c'est le ch doux."
+     },
+     {
+      "id": "c305f644-fbcf-5923-9500-b6432d0f08e4",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Complétez : « Wie ___ du? »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f734a63e-41f5-56de-b7e0-372926b50655",
+        "position": 1,
+        "label": "heißst"
+       },
+       {
+        "id": "76dea208-5d1a-509d-bc51-0e536107ddee",
+        "position": 2,
+        "label": "heißt"
+       },
+       {
+        "id": "91b034f5-c0fc-5046-aeff-e4b78bedc771",
+        "position": 3,
+        "label": "heiße"
+       },
+       {
+        "id": "68fed0e0-3ebd-5133-9448-b4cb7ed44ac9",
+        "position": 4,
+        "label": "heißen"
+       }
+      ],
+      "correct": [
+       "76dea208-5d1a-509d-bc51-0e536107ddee"
+      ],
+      "explanation": "La 2e personne prend normalement -st, mais le radical de heißen finit déjà par un son « s » (ß) : on ajoute seulement -t, d'où « du heißt »."
+     },
+     {
+      "id": "40df1263-7839-5cab-ab0f-d4407a8a4037",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment dites-vous « J'ai 30 ans » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4cd118b5-16f9-5264-8b1a-a9a601b45d11",
+        "position": 1,
+        "label": "Ich habe 30 Jahre."
+       },
+       {
+        "id": "8f525b03-2925-50ad-a26a-1b0dd074cf0e",
+        "position": 2,
+        "label": "Ich habe 30 alt."
+       },
+       {
+        "id": "6e1f43a4-ca1f-54d6-b665-f8a19d993418",
+        "position": 3,
+        "label": "Mein Alter hat 30."
+       },
+       {
+        "id": "588fa277-fc47-56d4-91d0-d840dbe7fe68",
+        "position": 4,
+        "label": "Ich bin 30 Jahre alt."
+       }
+      ],
+      "correct": [
+       "588fa277-fc47-56d4-91d0-d840dbe7fe68"
+      ],
+      "explanation": "L'âge se dit avec le verbe sein : « Ich bin 30 Jahre alt » ou simplement « Ich bin 30 ». « Ich habe 30 Jahre » est un calque du français, incorrect en allemand."
+     },
+     {
+      "id": "dc0c2e92-c50b-56fd-8ac2-5eb18e3e3d25",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle phrase est la plus naturelle pour dire « Elle est ingénieure » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9d6184c3-b60c-5635-a758-b3f82f3cf3e6",
+        "position": 1,
+        "label": "Sie ist eine Ingenieurin."
+       },
+       {
+        "id": "0ab6783c-ac3a-54a5-82c2-e38f5b21739b",
+        "position": 2,
+        "label": "Es ist Ingenieurin."
+       },
+       {
+        "id": "358d9785-8644-5bd6-a90d-fbecf508ad32",
+        "position": 3,
+        "label": "Sie hat Ingenieurin."
+       },
+       {
+        "id": "1e5c252e-d227-5f68-be8c-e5b994bd1adf",
+        "position": 4,
+        "label": "Sie ist Ingenieurin."
+       }
+      ],
+      "correct": [
+       "1e5c252e-d227-5f68-be8c-e5b994bd1adf"
+      ],
+      "explanation": "Pour indiquer un métier avec sein, l'allemand n'emploie pas d'article : « Sie ist Ingenieurin », avec la forme féminine en -in."
+     },
+     {
+      "id": "fd4827a0-05e0-580c-a4b7-6dc61c364437",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "On écrit « ß » après une voyelle courte, comme dans « dass ».",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a8b36cfd-56b5-5141-87bf-0eb1afee3358",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "e57c775c-29ec-5715-8f5d-b034a1d3dfa8",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "e57c775c-29ec-5715-8f5d-b034a1d3dfa8"
+      ],
+      "explanation": "C'est l'inverse : ß s'écrit après une voyelle longue ou une diphtongue (Straße, heißen), et ss après une voyelle courte (dass, Wasser, muss)."
+     },
+     {
+      "id": "58c9da34-50e5-5e10-af83-e7972f72df5d",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Que signifie « Woher kommen Sie? » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "191d6e74-82e2-59ae-b9bc-7632ade058e9",
+        "position": 1,
+        "label": "Où habitez-vous ?"
+       },
+       {
+        "id": "19574003-32d6-5c36-b181-56b452909d20",
+        "position": 2,
+        "label": "Qui êtes-vous ?"
+       },
+       {
+        "id": "647cec62-bc60-58e1-b05d-cd73781d5d63",
+        "position": 3,
+        "label": "Quand venez-vous ?"
+       },
+       {
+        "id": "accffbcb-269e-5758-9772-531b4d39d084",
+        "position": 4,
+        "label": "D'où venez-vous ?"
+       }
+      ],
+      "correct": [
+       "accffbcb-269e-5758-9772-531b4d39d084"
+      ],
+      "explanation": "« woher » signifie « d'où » ; avec « kommen », on demande l'origine. « Où habitez-vous ? » se dit « Wo wohnen Sie? » et « Qui êtes-vous ? » « Wer sind Sie? »."
+     }
+    ]
+   }
+  },
+  {
+   "id": "74e26641-4b1c-5380-9e51-4b676de5f367",
+   "position": 2,
+   "title": "Les mots, les nombres et le temps",
+   "description": "Genres et articles, pluriel, nombres et prix, heure, jours, mois et dates.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "f9c31821-73ea-5b55-b2bb-9c69bc057528",
+     "slug": "genre-articles-pluriel",
+     "title": "Genre, articles et pluriel",
+     "summary": "« der / die / das », « ein / eine », noms composés, pronoms et pluriels courants.",
+     "content_md": "## Trois genres : *der*, *die*, *das*\n\nEn français, un nom est masculin ou féminin. En allemand, il peut être **masculin**, **féminin** ou **neutre**, et chaque genre a son article défini :\n\n| Genre | Article défini | Exemples |\n|---|---|---|\n| masculin | *der* | *der Tisch* (la table), *der Stuhl* (la chaise), *der Mann* (l'homme) |\n| féminin | *die* | *die Lampe* (la lampe), *die Tür* (la porte), *die Frau* (la femme) |\n| neutre | *das* | *das Buch* (le livre), *das Fenster* (la fenêtre), *das Kind* (l'enfant) |\n\nLe genre allemand ne correspond **pas** au genre français : *die Sonne* (le soleil) est féminin, *der Mond* (la lune) est masculin, et *das Mädchen* (la jeune fille) est neutre. Pour les personnes, le genre suit souvent le sexe (*der Mann*, *die Frau*), mais pas toujours (*das Kind*, *das Mädchen*).\n\n> Conseil : apprenez **toujours un nom avec son article**, jamais seul. Notez *der Tisch*, pas *Tisch*. Beaucoup d'apprenants utilisent trois couleurs dans leur carnet : une pour *der*, une pour *die*, une pour *das*.\n\n## Des indices pour deviner le genre\n\nIl n'existe pas de règle absolue, mais certaines terminaisons sont très fiables :\n\n| Genre | Indice | Exemples |\n|---|---|---|\n| *die* | **-ung, -heit, -keit, -schaft, -tät, -ion** | *die Wohnung* (l'appartement), *die Gesundheit* (la santé), *die Möglichkeit* (la possibilité), *die Mannschaft* (l'équipe), *die Universität*, *die Information* |\n| *die* | femmes en **-in** | *die Lehrerin*, *die Ärztin* |\n| *das* | **-chen, -lein** (diminutifs) | *das Mädchen*, *das Brötchen* (le petit pain) |\n| *das* | **-um** | *das Museum*, *das Zentrum* (le centre) |\n| *das* | infinitif employé comme nom | *das Essen* (le repas), *das Leben* (la vie) |\n| *der* | jours, mois, saisons | *der Montag*, *der Mai*, *der Sommer* |\n| *der* | personnes en **-er** | *der Lehrer*, *der Bäcker* (le boulanger) |\n\n## Les noms composés\n\nL'allemand aime fabriquer de longs mots en collant plusieurs noms. Le mot composé s'écrit **en un seul mot**, et il prend **le genre du dernier élément** :\n\n```text\ndas Haus + die Tür          → die Haustür        la porte d'entrée\ndie Hand + der Schuh        → der Handschuh      le gant\ndie Kartoffel + der Salat   → der Kartoffelsalat la salade de pommes de terre\ndie Bahn + der Hof          → der Bahnhof        la gare\n```\n\nPour comprendre un mot composé, lisez-le **de droite à gauche** : *der Kartoffelsalat* est une salade (*Salat*) de pommes de terre (*Kartoffel*).\n\n## L'article indéfini : *ein*, *eine*\n\n| Genre | Défini | Indéfini |\n|---|---|---|\n| masculin | *der Tisch* | *ein Tisch* |\n| féminin | *die Lampe* | *eine Lampe* |\n| neutre | *das Buch* | *ein Buch* |\n| pluriel | *die Bücher* | *Bücher* (pas d'article) |\n\nL'article indéfini n'a **pas de pluriel** : là où le français dit « des livres », l'allemand dit simplement *Bücher*.\n\n```text\nWas ist das?                      Qu'est-ce que c'est ?\nDas ist ein Stuhl.                C'est une chaise.\nDas ist eine Tasche.              C'est un sac.\nDas ist ein Handy.                C'est un téléphone portable.\nDas sind Stühle.                  Ce sont des chaises.\n```\n\nDans *Das ist… / Das sind…*, le mot *das* signifie « ce, cela » : il ne change pas, quel que soit le genre du nom qui suit.\n\n## *Er*, *sie*, *es* pour les choses\n\nUn pronom remplace un nom **du même genre grammatical**, même si c'est un objet :\n\n```text\nWo ist der Schlüssel? — Er ist hier.         Où est la clé ? — Elle est ici.\nWie ist die Wohnung? — Sie ist schön.        Comment est l'appartement ? — Il est beau.\nIst das Auto neu? — Ja, es ist neu.          La voiture est-elle neuve ? — Oui, elle est neuve.\n```\n\nAttention : *der Schlüssel* (la clé) est masculin, donc on dit *er* ; *die Wohnung* est féminin, donc *sie* ; *das Auto* est neutre, donc *es*. Pensez au genre **allemand**, pas au genre français.\n\n## Le pluriel\n\nBonne nouvelle : au pluriel, l'article défini est **toujours *die***, quel que soit le genre. Moins bonne nouvelle : il existe plusieurs façons de former le pluriel.\n\n| Marque | Exemples |\n|---|---|\n| **-e** (parfois avec Umlaut) | *der Tag → die Tage*, *der Tisch → die Tische*, *der Stuhl → die Stühle*, *die Stadt → die Städte* |\n| **-er** (avec Umlaut si possible) | *das Kind → die Kinder*, *das Buch → die Bücher*, *das Haus → die Häuser*, *der Mann → die Männer* |\n| **-n / -en** | *die Frau → die Frauen*, *die Tasche → die Taschen*, *die Lampe → die Lampen* |\n| **-nen** (féminins en -in) | *die Lehrerin → die Lehrerinnen*, *die Freundin → die Freundinnen* |\n| **-s** | *das Auto → die Autos*, *das Hotel → die Hotels*, *das Handy → die Handys* |\n| **aucune** (parfois Umlaut) | *der Lehrer → die Lehrer*, *das Zimmer → die Zimmer*, *der Apfel → die Äpfel*, *die Mutter → die Mütter* |\n\nQuelques tendances aident à mémoriser :\n\n- La plupart des noms **féminins** prennent **-n** ou **-en**.\n- Les masculins et neutres en **-er, -el, -en** ne changent souvent pas (*der Lehrer, das Zimmer, der Kuchen*), mais peuvent prendre un Umlaut (*der Apfel → die Äpfel*).\n- Le **-s** concerne surtout les mots étrangers et ceux qui finissent par une voyelle autre que **-e** (*Autos, Kinos, Hotels*).\n\nDans un dictionnaire, le pluriel est indiqué après le nom : *Tisch, der, -e* signifie « *der Tisch*, pluriel *die Tische* ».\n\n> Piège : *die* peut donc être un article féminin singulier **ou** l'article pluriel. *Die Frau* = la femme ; *die Frauen* = les femmes. Regardez la forme du nom et du verbe : *Die Frau ist hier.* / *Die Frauen sind hier.*\n\n## L'adjectif après *sein* ne s'accorde pas\n\nQuand l'adjectif suit le verbe *sein*, il reste **invariable**, contrairement au français :\n\n```text\nDer Tisch ist neu.            La table est neuve.\nDie Lampe ist neu.            La lampe est neuve.\nDas Buch ist neu.             Le livre est neuf.\nDie Stühle sind neu.          Les chaises sont neuves.\n```\n\nAdjectifs utiles : *neu* (neuf) / *alt* (vieux), *groß* (grand) / *klein* (petit), *teuer* (cher) / *günstig* (bon marché), *schön* (beau), *gut* (bon) / *schlecht* (mauvais). Couleurs : *rot* (rouge), *blau* (bleu), *grün* (vert), *gelb* (jaune), *schwarz* (noir), *weiß* (blanc), *grau* (gris), *braun* (marron).\n\n## À retenir\n\n- Trois genres : *der* (masculin), *die* (féminin), *das* (neutre) ; apprenez chaque nom avec son article.\n- Indices : *-ung, -heit, -keit, -tät, -ion* → *die* ; *-chen, -lein* → *das* ; jours, mois, saisons → *der*.\n- Un mot composé prend le genre de son **dernier** élément : *die Haustür*.\n- *ein / eine / ein* ; pas d'article indéfini au pluriel.\n- *er / sie / es* remplacent un nom selon son genre allemand, même pour les objets.\n- Pluriel : article *die* pour tous ; formes variées (-e, -er, -(e)n, -s, rien) à apprendre avec le nom.\n\n## Exercices\n\n### Exercice 1 — Devinez l'article\n\nDonnez l'article défini de ces noms à l'aide des indices de la leçon : *Zeitung* (journal), *Brötchen*, *Freiheit* (liberté), *Dienstag* (mardi), *Museum*, *Ärztin*, *Station*, *Kinderzimmer* (*das Kind* + *das Zimmer*), *Hausnummer* (*das Haus* + *die Nummer*).\n\n```solution-text\ndie Zeitung (-ung)        das Brötchen (-chen)      die Freiheit (-heit)\nder Dienstag (jour)       das Museum (-um)          die Ärztin (-in)\ndie Station (-ion)        das Kinderzimmer (dernier élément : das Zimmer)\ndie Hausnummer (dernier élément : die Nummer — le numéro de la maison)\n```\n\n### Exercice 2 — Mettez au pluriel\n\nMettez au pluriel, avec l'article : *der Tag, das Kind, die Frau, das Auto, der Lehrer, die Lehrerin, das Buch, der Stuhl*.\n\n```solution-text\ndie Tage, die Kinder, die Frauen, die Autos,\ndie Lehrer, die Lehrerinnen, die Bücher, die Stühle\n```\n\n### Exercice 3 — *er*, *sie* ou *es* ?\n\nRépondez avec le bon pronom : (a) *Wo ist die Tasche?* — ___ *ist hier.* (b) *Ist der Kaffee gut?* — *Ja,* ___ *ist sehr gut.* (c) *Wie ist das Hotel?* — ___ *ist klein, aber schön.* (d) *Wo sind die Schlüssel?* — ___ *sind im Auto.*\n\n```solution-text\n(a) Sie ist hier.             (die Tasche → sie)\n(b) Ja, er ist sehr gut.      (der Kaffee → er)\n(c) Es ist klein, aber schön. (das Hotel → es)\n(d) Sie sind im Auto.         (pluriel → sie + sind)\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "4b136b9b-d3cf-5c5a-915d-a6f2bbc7e24a",
+     "slug": "nombres-prix",
+     "title": "Les nombres, l'âge et les prix",
+     "summary": "De 0 à un million, années, âge, prix, téléphone et adresse.",
+     "content_md": "## De 0 à 12\n\n| Chiffre | Allemand | Repère | Chiffre | Allemand | Repère |\n|---|---|---|---|---|---|\n| 0 | *null* | « noul » | 7 | *sieben* | « zii-benn » |\n| 1 | *eins* | « aïns » | 8 | *acht* | « art » (ch raclé) |\n| 2 | *zwei* | « tsvaï » | 9 | *neun* | « noïn » |\n| 3 | *drei* | « draï » | 10 | *zehn* | « tséén » |\n| 4 | *vier* | « fia » | 11 | *elf* | « èlf » |\n| 5 | *fünf* | « funf » | 12 | *zwölf* | « tsveulf » |\n| 6 | *sechs* | « zèks » | | | |\n\n> Piège : *zehn* (10) se prononce « tséén », avec un **z** = « ts ». Ne dites pas « zène ». Et *sechs* se dit « zèks » : **chs** = « ks ».\n\n## De 13 à 19\n\nOn ajoute **-zehn** (dix) à l'unité : *dreizehn* (13), *vierzehn* (14), *fünfzehn* (15), *achtzehn* (18), *neunzehn* (19).\n\nDeux formes perdent une partie de l'unité :\n\n- **16** : *sechzehn* (sans le **s** de *sechs*) ;\n- **17** : *siebzehn* (sans le **-en** de *sieben*).\n\n## Les dizaines\n\n| | | | |\n|---|---|---|---|\n| 20 *zwanzig* | 30 *dreißig* | 40 *vierzig* | 50 *fünfzig* |\n| 60 *sechzig* | 70 *siebzig* | 80 *achtzig* | 90 *neunzig* |\n\n- *dreißig* s'écrit avec **ß** (et non *-zig*).\n- *sechzig* et *siebzig* perdent les mêmes lettres que 16 et 17.\n- Pas de « soixante-dix » ni de « quatre-vingts » : 70 = *siebzig* (sept-dizaines), 80 = *achtzig*, 90 = *neunzig*. Comme en Belgique et en Suisse !\n\n## De 21 à 99 : l'unité d'abord\n\nC'est la grande particularité de l'allemand : on dit **l'unité, puis *und*, puis la dizaine**, le tout en un seul mot.\n\n```text\n21   einundzwanzig      « un-et-vingt »\n25   fünfundzwanzig     « cinq-et-vingt »\n37   siebenunddreißig   « sept-et-trente »\n48   achtundvierzig     « huit-et-quarante »\n99   neunundneunzig     « neuf-et-quatre-vingt-dix »\n```\n\n> Conseil : quand on vous dicte un nombre, écrivez d'abord l'**unité** en laissant une place vide à gauche, puis la dizaine. Pour *dreiundsechzig*, notez « _3 », puis « 63 ».\n\n**eins ou ein ?** On dit *eins* quand on compte (*eins, zwei, drei*) et à la fin d'un nombre (*hunderteins*, 101). Mais devant *und*, on dit *ein* : *einundzwanzig*. Devant *Uhr* aussi : *ein Uhr* (une heure).\n\n## Centaines, milliers, années\n\n```text\n100      (ein)hundert\n200      zweihundert\n365      dreihundertfünfundsechzig\n1 000    (ein)tausend\n2 500    zweitausendfünfhundert\n1 000 000  eine Million\n```\n\nLes nombres en dessous du million s'écrivent en **un seul mot** : *dreihundertfünfundsechzig*. En pratique, on les écrit surtout en chiffres.\n\n**Les années** jusqu'à 1999 se disent en centaines : 1989 = *neunzehnhundertneunundachtzig* (« dix-neuf cent quatre-vingt-neuf »). À partir de 2000 : 2026 = *zweitausendsechsundzwanzig*.\n\nPour situer un événement, on dit simplement l'année, ou *im Jahr* + l'année : *Ich bin 1995 geboren.* (Je suis né(e) en 1995.) *Im Jahr 2020 …* (En 2020 …). L'expression *in 2020*, calquée sur l'anglais, est considérée comme un anglicisme : évitez-la.\n\n**L'écriture.** Comme en français, la virgule sert de séparateur décimal (*3,50*). Pour les milliers, on utilise un point ou une espace : *1.000* ou *1 000*.\n\n## Dire son âge\n\n```text\n— Wie alt sind Sie?             — Quel âge avez-vous ?\n— Ich bin 34 (Jahre alt).       — J'ai 34 ans.\n— Wie alt ist dein Sohn?        — Quel âge a ton fils ?\n— Er ist ein Jahr alt.          — Il a un an.\n```\n\nRappel : l'âge se dit avec ***sein***, jamais avec *haben*.\n\n## Les prix\n\nPour demander un prix : *Was kostet das?* ou *Wie viel kostet das?* (Combien ça coûte ?). Au pluriel : *Was kosten die Äpfel?*\n\n```text\n1,00 €     ein Euro\n2,80 €     zwei Euro achtzig\n0,50 €     fünfzig Cent\n12,99 €    zwölf Euro neunundneunzig\n```\n\n- *Euro* ne prend pas de **-s** au pluriel : *zehn Euro*.\n- On ne dit pas « virgule » : 2,80 € se dit *zwei Euro achtzig*.\n- À la caisse, vous entendrez souvent *Das macht…* (Ça fait…) : *Das macht sieben Euro zwanzig.*\n\n*Wie viel* (combien) s'écrit en deux mots. Devant un nom au pluriel, on dit *wie viele* : *Wie viele Kinder haben Sie?* (Combien d'enfants avez-vous ?)\n\n## Téléphone et adresse\n\n```text\n— Wie ist Ihre Telefonnummer?\n— Null – eins – sieben – drei, vier – fünf – sechs …\n```\n\n- Les numéros se disent chiffre par chiffre ou par paires (*dreiundvierzig*).\n- Au téléphone, on dit souvent ***zwo*** au lieu de *zwei*, pour éviter la confusion avec *drei*.\n- Dans une adresse, le numéro vient **après** le nom de la rue, et le code postal (cinq chiffres) **avant** la ville : *Lindenstraße 14, 12345 Musterstadt* (*Musterstadt*, « ville modèle », est le nom fictif habituel des exemples).\n- *Ich wohne in der Lindenstraße 14.* (J'habite 14, rue des Tilleuls.)\n\n## Compter et calculer\n\n```text\nDrei plus vier ist sieben.          3 + 4 = 7\nZehn minus zwei ist acht.           10 − 2 = 8\nFünf mal sechs ist dreißig.         5 × 6 = 30\nZwanzig durch vier ist fünf.        20 : 4 = 5\n```\n\n## Un dialogue à la boulangerie\n\n```text\n— Guten Morgen! Was darf es sein?\n— Guten Morgen! Vier Brötchen, bitte.\n— Sonst noch etwas?\n— Ja, ein Stück Kuchen. Was kostet das?\n— Das macht zusammen fünf Euro sechzig.\n— Hier sind sechs Euro.\n— Danke, und vierzig Cent zurück. Schönen Tag noch!\n— Danke, gleichfalls!\n```\n\nTraduction : « — Bonjour ! Qu'est-ce que je vous sers ? — Bonjour ! Quatre petits pains, s'il vous plaît. — Autre chose ? — Oui, une part de gâteau. Combien ça coûte ? — Ça fait cinq euros soixante en tout. — Voici six euros. — Merci, et quarante centimes de monnaie. Bonne journée ! — Merci, à vous aussi ! »\n\n*Was darf es sein?* (littéralement « Que peut-il être ? ») est la question habituelle des vendeurs : retenez-la comme une formule.\n\n## À retenir\n\n- 16 = *sechzehn*, 17 = *siebzehn*, 30 = *dreißig*, 60 = *sechzig*, 70 = *siebzig*.\n- De 21 à 99 : unité + *und* + dizaine, en un seul mot : *fünfundzwanzig*.\n- *eins* pour compter, *ein* devant *und* et devant *Uhr*.\n- Années : *neunzehnhundert…* jusqu'à 1999, puis *zweitausend…* ; pas de *in* devant l'année seule.\n- Prix : *Was kostet das? — Das kostet zwei Euro achtzig.* ; *Euro* sans -s.\n- *zwo* au téléphone ; *wie viel* (deux mots), *wie viele* + pluriel.\n\n## Exercices\n\n### Exercice 1 — Écrivez en lettres\n\nÉcrivez en lettres : 13, 16, 17, 21, 34, 58, 67, 99, 101, 1989, 2026.\n\n```solution-text\n13 dreizehn                16 sechzehn               17 siebzehn\n21 einundzwanzig           34 vierunddreißig         58 achtundfünfzig\n67 siebenundsechzig        99 neunundneunzig         101 hunderteins (ou einhunderteins)\n1989 neunzehnhundertneunundachtzig\n2026 zweitausendsechsundzwanzig\n```\n\n### Exercice 2 — Quel nombre entendez-vous ?\n\nÉcrivez en chiffres : *dreiundsiebzig, fünfundvierzig, sechsundachtzig, zweiundneunzig, achtzehn, achtzig*.\n\n```solution-text\ndreiundsiebzig = 73          fünfundvierzig = 45\nsechsundachtzig = 86         zweiundneunzig = 92\nachtzehn = 18                achtzig = 80\nAttention à la différence entre achtzehn (8 + 10 = 18) et achtzig (8 × 10 = 80).\n```\n\n### Exercice 3 — À la caisse\n\nLisez ces prix à voix haute, puis écrivez-les en lettres : 3,20 € ; 0,90 € ; 15,50 € ; 49,99 €. Puis écrivez la question pour demander le prix de *die Tasche* et celle pour demander le prix de *die Bananen*.\n\n```solution-text\n3,20 €  drei Euro zwanzig\n0,90 €  neunzig Cent\n15,50 € fünfzehn Euro fünfzig\n49,99 € neunundvierzig Euro neunundneunzig\n\nWas kostet die Tasche? (ou Wie viel kostet die Tasche?)\nWas kosten die Bananen? (pluriel : kosten)\n```",
+     "duration_minutes": 40,
+     "position": 2
+    },
+    {
+     "id": "0ac79b7d-5b4f-5c85-b78d-2728b9253078",
+     "slug": "heure-dates",
+     "title": "L'heure, les jours et les dates",
+     "summary": "Heure officielle et courante, « um / am / im », jours, mois et ordinaux.",
+     "content_md": "## Demander l'heure\n\nDeux questions équivalentes :\n\n```text\nWie spät ist es?          Quelle heure est-il ? (littéralement : « À quel point est-il tard ? »)\nWie viel Uhr ist es?      Quelle heure est-il ?\n```\n\nLa réponse commence par *Es ist…* (Il est…). Il existe deux façons de dire l'heure : l'heure **officielle** (sur 24 heures) et l'heure **courante** (sur 12 heures).\n\n## L'heure officielle\n\nOn l'entend dans les gares, à la radio, dans les horaires et les rendez-vous professionnels. On dit l'heure, puis le mot *Uhr*, puis les minutes :\n\n```text\n8:05     acht Uhr fünf\n14:30    vierzehn Uhr dreißig\n19:45    neunzehn Uhr fünfundvierzig\n0:15     null Uhr fünfzehn\n```\n\nÀ l'écrit, on note *8:05 Uhr* ou *8.05 Uhr*.\n\n## L'heure courante\n\nÀ l'oral, entre amis ou en famille, on utilise *nach* (après), *vor* (avant), *Viertel* (quart) et *halb* (demi) :\n\n| Heure | Allemand | Mot à mot |\n|---|---|---|\n| 3:00 | *drei (Uhr)* | trois heures |\n| 3:05 | *fünf nach drei* | cinq après trois |\n| 3:10 | *zehn nach drei* | dix après trois |\n| 3:15 | *Viertel nach drei* | quart après trois |\n| 3:20 | *zwanzig nach drei* | vingt après trois |\n| 3:30 | ***halb vier*** | demi **quatre** |\n| 3:40 | *zwanzig vor vier* | vingt avant quatre |\n| 3:45 | *Viertel vor vier* | quart avant quatre |\n| 3:50 | *zehn vor vier* | dix avant quatre |\n\n> Piège n° 1 des francophones : ***halb vier*** signifie **3 h 30**, et non 4 h 30. L'allemand dit « à moitié vers quatre heures ». Pensez : *halb* + l'heure **suivante**.\n\nVous entendrez aussi *fünf vor halb vier* (3 h 25 : « cinq avant la demie de quatre ») et *fünf nach halb vier* (3 h 35). Dans certaines régions (en partie dans l'est et le sud de l'Allemagne, et en Autriche), on dit *Viertel vier* pour 3 h 15 et *drei viertel vier* pour 3 h 45 : il suffit de les reconnaître.\n\nPour une heure pile, on peut dire *Es ist eins* ou *Es ist ein Uhr* (et non *eins Uhr*), *Es ist zwölf* ou *Es ist Mittag* (midi), *Es ist Mitternacht* (minuit).\n\n## À quelle heure ?\n\n```text\n— Um wie viel Uhr beginnt der Kurs?    — À quelle heure commence le cours ?\n— Um neun Uhr.                          — À neuf heures.\n— Wann ist das Büro offen?              — Quand le bureau est-il ouvert ?\n— Von acht bis siebzehn Uhr.            — De huit à dix-sept heures.\n— Wann kommst du?                       — Quand viens-tu ?\n— Gegen sieben.                         — Vers sept heures.\n```\n\n- *um* + heure précise ; *von … bis …* (de … à …) ; *gegen* + heure approximative.\n- *Wann?* (Quand ?) est la question générale.\n\n> Piège : *Uhr* sert pour l'heure qu'il est (*Es ist zehn Uhr*) ; ***Stunde*** sert pour une **durée** (*Der Film dauert zwei Stunden* : le film dure deux heures). Une demi-heure se dit *eine halbe Stunde*, un quart d'heure *eine Viertelstunde*.\n\n## Les moments de la journée\n\n| Moment | « le … » | Habitude (« le … », chaque jour) |\n|---|---|---|\n| *der Morgen* (le matin) | *am Morgen* | *morgens* |\n| *der Vormittag* (la matinée) | *am Vormittag* | *vormittags* |\n| *der Mittag* (midi) | *am Mittag* | *mittags* |\n| *der Nachmittag* (l'après-midi) | *am Nachmittag* | *nachmittags* |\n| *der Abend* (le soir) | *am Abend* | *abends* |\n| *die Nacht* (la nuit) | *in der Nacht* | *nachts* |\n\nCombinés avec *heute* (aujourd'hui), *gestern* (hier) et *morgen* (demain), les noms gardent leur majuscule : *heute Morgen* (ce matin), *heute Abend* (ce soir), *gestern Abend* (hier soir), *morgen Nachmittag* (demain après-midi). Exception à retenir : *morgen früh* (demain matin).\n\n> Piège : *morgen* (minuscule) signifie « demain » ; *der Morgen* (majuscule) signifie « le matin ». *Morgen früh* = demain matin.\n\n## Les jours de la semaine\n\n| Allemand | Français |\n|---|---|\n| *der Montag* | lundi |\n| *der Dienstag* | mardi |\n| *der Mittwoch* | mercredi |\n| *der Donnerstag* | jeudi |\n| *der Freitag* | vendredi |\n| *der Samstag* | samedi (dans le nord et l'est : aussi *der Sonnabend*) |\n| *der Sonntag* | dimanche |\n\nLes jours sont **masculins**. *Am Montag* = lundi (ce lundi-là) ; *montags* = le lundi (chaque lundi). *Das Wochenende* = le week-end ; *am Wochenende* = ce week-end / le week-end.\n\n## Les mois et les saisons\n\n*Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember*. En Autriche, janvier se dit souvent *Jänner*.\n\nLes saisons : *der Frühling* (le printemps), *der Sommer* (l'été), *der Herbst* (l'automne), *der Winter* (l'hiver).\n\nMois et saisons sont **masculins**. Prononciation : *Juni* ≈ « you-ni », *Juli* ≈ « you-li » (j = « y »), *März* ≈ « mèrts ».\n\n## *um*, *am*, *im* : quelle préposition ?\n\n| Préposition | Avec… | Exemples |\n|---|---|---|\n| *um* | une heure | *um acht Uhr*, *um halb zehn* |\n| *am* | un jour, un moment de la journée, une date | *am Montag*, *am Abend*, *am 3. Mai*, *am Wochenende* |\n| *im* | un mois, une saison | *im Mai*, *im Sommer* |\n| *in der* | la nuit | *in der Nacht* |\n\n```text\nAm Montag um neun Uhr beginnt der Kurs.        Lundi à neuf heures commence le cours.\nIm August sind wir in Berlin.                  En août, nous sommes à Berlin.\n```\n\n## Les dates\n\nPour les dates, on utilise les **nombres ordinaux** (premier, deuxième…). À l'écrit, on met simplement un **point** après le chiffre : *der 3. Mai* (le 3 mai).\n\n| | | |\n|---|---|---|\n| 1. *der erste* | 2. *der zweite* | 3. *der dritte* |\n| 4. *der vierte* | 5. *der fünfte* | 6. *der sechste* |\n| 7. *der siebte* | 8. *der achte* | 10. *der zehnte* |\n| 19. *der neunzehnte* | 20. *der zwanzigste* | 31. *der einunddreißigste* |\n\nLa règle : de 1 à 19, on ajoute **-te** ; à partir de 20, **-ste**. Trois formes irrégulières : *erste*, *dritte*, *siebte* (et *achte* ne prend qu'un seul **t**).\n\n```text\n— Welches Datum ist heute?           — Quelle est la date aujourd'hui ?\n— Heute ist der vierte Dezember.     — Aujourd'hui, nous sommes le 4 décembre.\n```\n\nAprès *am*, l'ordinal se termine par **-ten** ou **-sten** :\n\n```text\n— Wann hast du Geburtstag?             — Quand est ton anniversaire ?\n— Am vierzehnten Februar.              — Le 14 février.\n— Wann ist der Termin?                 — Quand est le rendez-vous ?\n— Am einundzwanzigsten Juni.           — Le 21 juin.\n```\n\nRetenez ces deux moules : *Heute ist der dritte Mai.* / *Am dritten Mai …* Les terminaisons s'expliquent par les cas, que nous découvrirons peu à peu.\n\nÀ l'écrit, une date complète se note jour, mois, année, séparés par des points : *04.12.2026*. En tête de lettre : *Hamburg, 4. Dezember 2026*.\n\n## Un dialogue : fixer un rendez-vous\n\n```text\n— Hast du am Samstag Zeit?\n— Am Samstag? Ja. Um wie viel Uhr?\n— Um halb drei? Im Café Linde.\n— Halb drei, also vierzehn Uhr dreißig. Gut, bis Samstag!\n— Bis Samstag! Tschüss!\n```\n\nTraduction : « — Tu as le temps samedi ? — Samedi ? Oui. À quelle heure ? — À deux heures et demie ? Au café Linde. — Deux heures et demie, donc quatorze heures trente. D'accord, à samedi ! — À samedi ! Salut ! »\n\n## À retenir\n\n- *Wie spät ist es? / Wie viel Uhr ist es? — Es ist…*\n- Heure officielle : *vierzehn Uhr dreißig* ; heure courante : *Viertel nach, Viertel vor*, ***halb vier* = 3 h 30**.\n- *Uhr* = l'heure qu'il est ; *Stunde* = une durée.\n- *um* + heure, *am* + jour / moment / date, *im* + mois / saison.\n- Jours, mois et saisons sont masculins ; *morgen* = demain, *der Morgen* = le matin.\n- Dates : *Heute ist der dritte Mai* ; *am dritten Mai* ; écrit *3. Mai*.\n\n## Exercices\n\n### Exercice 1 — L'heure courante\n\nÉcrivez ces heures en allemand courant : 7:15, 9:30, 11:45, 12:30, 6:20, 4:50.\n\n```solution-text\n7:15  Viertel nach sieben\n9:30  halb zehn                 (et non « halb neun »)\n11:45 Viertel vor zwölf\n12:30 halb eins\n6:20  zwanzig nach sechs\n4:50  zehn vor fünf\n```\n\n### Exercice 2 — *um*, *am* ou *im* ?\n\nComplétez : (a) *Der Kurs beginnt ___ acht Uhr.* (b) *___ Dienstag habe ich Zeit.* (c) *___ Juli sind wir in Wien.* (d) *Ich arbeite ___ Abend.* (e) *___ Winter ist es kalt.* (f) *Mein Geburtstag ist ___ 2. April.*\n\n```solution-text\n(a) um acht Uhr     (heure)\n(b) Am Dienstag     (jour)\n(c) Im Juli         (mois)\n(d) am Abend        (moment de la journée)\n(e) Im Winter       (saison)\n(f) am 2. April     (date ; à lire : am zweiten April)\n```\n\n### Exercice 3 — Les dates\n\nÉcrivez en toutes lettres : (a) *Heute ist der 1. März.* (b) *Ich habe am 7. Oktober Geburtstag.* (c) *Der Termin ist am 23. Juni.*\n\n```solution-text\n(a) Heute ist der erste März.\n(b) Ich habe am siebten Oktober Geburtstag.\n(c) Der Termin ist am dreiundzwanzigsten Juni.\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "97397959-6441-50c6-a511-4f5deb4edc6f",
+    "title": "Quiz — Les mots, les nombres et le temps",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "d9bbe208-60ec-57fb-b060-6de3784e01ea",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel est l'article de « Zeitung » (journal) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "63cea6a0-4d2a-52d0-a894-6a5575ac671a",
+        "position": 1,
+        "label": "der"
+       },
+       {
+        "id": "188d0a9c-a758-5f72-a926-1500fd07444d",
+        "position": 2,
+        "label": "das"
+       },
+       {
+        "id": "b5749e2e-4625-562f-b021-c48b754db7d5",
+        "position": 3,
+        "label": "die"
+       },
+       {
+        "id": "ac2255da-26e6-5df5-87fc-5556974e24ae",
+        "position": 4,
+        "label": "den"
+       }
+      ],
+      "correct": [
+       "b5749e2e-4625-562f-b021-c48b754db7d5"
+      ],
+      "explanation": "Les noms en -ung sont toujours féminins : die Zeitung, die Wohnung, die Rechnung."
+     },
+     {
+      "id": "6d600950-5f97-5e6d-b727-7b28d4dfdece",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel est le genre de « Haustür » (das Haus + die Tür) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "91bbdde3-bc8b-54b4-ba53-29ba329b4d3e",
+        "position": 1,
+        "label": "Féminin : die Haustür"
+       },
+       {
+        "id": "4a7c939f-a571-5d13-a54d-7a72c487adb3",
+        "position": 2,
+        "label": "Neutre : das Haustür"
+       },
+       {
+        "id": "ba88b9e8-7af1-5ed1-9cc6-b5f790edb87b",
+        "position": 3,
+        "label": "Masculin : der Haustür"
+       },
+       {
+        "id": "6741606b-aaa8-5098-a4e1-9b884a8fd645",
+        "position": 4,
+        "label": "Cela dépend du contexte"
+       }
+      ],
+      "correct": [
+       "91bbdde3-bc8b-54b4-ba53-29ba329b4d3e"
+      ],
+      "explanation": "Un nom composé prend le genre de son dernier élément. Le dernier élément est « die Tür », donc « die Haustür »."
+     },
+     {
+      "id": "5cced440-4bde-5eba-9292-53aa70cee087",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quel est le pluriel de « das Kind » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c8d6f28b-b52c-56db-a427-2f7621605366",
+        "position": 1,
+        "label": "die Kinds"
+       },
+       {
+        "id": "57e53330-32b4-56c1-95bf-24e0d10b89f1",
+        "position": 2,
+        "label": "die Kinder"
+       },
+       {
+        "id": "de5f23be-eec2-5fc5-83f6-4ae5cee3339b",
+        "position": 3,
+        "label": "die Kinde"
+       },
+       {
+        "id": "8cf43eae-7cd2-590b-893c-d7dcd6edc938",
+        "position": 4,
+        "label": "die Kindern"
+       }
+      ],
+      "correct": [
+       "57e53330-32b4-56c1-95bf-24e0d10b89f1"
+      ],
+      "explanation": "« das Kind » fait « die Kinder » (pluriel en -er). Au pluriel, l'article est toujours « die »."
+     },
+     {
+      "id": "64552074-cad4-5aa5-b05d-d0eedf2c5c7d",
+      "position": 4,
+      "kind": "single",
+      "prompt": "« Wo ist der Schlüssel? » — « ___ ist hier. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "17b71e98-5b7f-54be-804b-6a94479f89ec",
+        "position": 1,
+        "label": "Sie"
+       },
+       {
+        "id": "3b57875f-99d0-51e2-8c17-4a046fa09e70",
+        "position": 2,
+        "label": "Es"
+       },
+       {
+        "id": "7cd005f6-d75e-5824-bb77-2170f83295c4",
+        "position": 3,
+        "label": "Ihr"
+       },
+       {
+        "id": "967c6533-c564-5d2a-ad53-691b744e4702",
+        "position": 4,
+        "label": "Er"
+       }
+      ],
+      "correct": [
+       "967c6533-c564-5d2a-ad53-691b744e4702"
+      ],
+      "explanation": "« der Schlüssel » est masculin en allemand : on le remplace par « er », même si « clé » est féminin en français."
+     },
+     {
+      "id": "437f6729-040c-54d5-8d11-f679d55644eb",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Comment dit-on 47 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d7f77b8d-0110-58ed-b56d-db94eb64e896",
+        "position": 1,
+        "label": "vierzigsieben"
+       },
+       {
+        "id": "d412b676-3625-51d9-8e88-4021e606c22c",
+        "position": 2,
+        "label": "siebzigvier"
+       },
+       {
+        "id": "3abe1c2e-1e8d-5564-a128-03350ec75369",
+        "position": 3,
+        "label": "siebenundvierzig"
+       },
+       {
+        "id": "30526d73-5597-54cd-bafd-053d9ba5788d",
+        "position": 4,
+        "label": "viersiebzig"
+       }
+      ],
+      "correct": [
+       "3abe1c2e-1e8d-5564-a128-03350ec75369"
+      ],
+      "explanation": "De 21 à 99, on dit l'unité, puis « und », puis la dizaine, en un seul mot : sieben-und-vierzig."
+     },
+     {
+      "id": "75a04180-23ca-53de-ba3d-6b34860e4535",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Votre amie vous propose de vous retrouver « um halb neun ». À quelle heure arrivez-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e5ca007d-bc03-5d1c-8ed1-0bc87491e2e2",
+        "position": 1,
+        "label": "8 h 30"
+       },
+       {
+        "id": "d679cbe8-88d6-5347-b441-b232a0662ad0",
+        "position": 2,
+        "label": "9 h 30"
+       },
+       {
+        "id": "34654eb1-87ec-5d21-b46e-8a32f71a1add",
+        "position": 3,
+        "label": "8 h 50"
+       },
+       {
+        "id": "bc369d76-02ea-5913-bf5c-46fca33a321b",
+        "position": 4,
+        "label": "9 h 15"
+       }
+      ],
+      "correct": [
+       "e5ca007d-bc03-5d1c-8ed1-0bc87491e2e2"
+      ],
+      "explanation": "« halb neun » signifie « à moitié vers neuf heures », soit 8 h 30. Avec « halb », on pense toujours à l'heure suivante."
+     },
+     {
+      "id": "1118ffb2-0e89-5a97-8b1c-4f1134482c51",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Quelles expressions sont correctes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c6004929-d942-5236-8eeb-b0bc4c871198",
+        "position": 1,
+        "label": "im Mai"
+       },
+       {
+        "id": "bfdb765b-a477-55d4-81d3-0eed16272008",
+        "position": 2,
+        "label": "am Montag"
+       },
+       {
+        "id": "59b26ea1-9854-5e7a-814b-240f001223bd",
+        "position": 3,
+        "label": "um acht Uhr"
+       },
+       {
+        "id": "fcf02b02-29e7-5ece-a514-a04d97e64ce6",
+        "position": 4,
+        "label": "im Montag"
+       }
+      ],
+      "correct": [
+       "c6004929-d942-5236-8eeb-b0bc4c871198",
+       "bfdb765b-a477-55d4-81d3-0eed16272008",
+       "59b26ea1-9854-5e7a-814b-240f001223bd"
+      ],
+      "explanation": "On dit « im » + mois ou saison, « am » + jour et « um » + heure. Un jour de la semaine se construit avec « am » : « am Montag », jamais « im Montag »."
+     },
+     {
+      "id": "e8f3a5fd-8ec3-5567-92d8-6b272b13ad24",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Comment traduire « Le film dure deux heures » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "db1a67e3-5fa3-53a6-85e0-d32b305977ce",
+        "position": 1,
+        "label": "Der Film dauert zwei Uhr."
+       },
+       {
+        "id": "cf55f73e-c155-5223-b9e3-3eea1d6db636",
+        "position": 2,
+        "label": "Der Film ist zwei Uhr."
+       },
+       {
+        "id": "7b9fa20c-1e13-58f3-b127-2a62b08e4d50",
+        "position": 3,
+        "label": "Der Film dauert um zwei."
+       },
+       {
+        "id": "e23ac3ca-4311-5597-8e5d-8d21447fa7b8",
+        "position": 4,
+        "label": "Der Film dauert zwei Stunden."
+       }
+      ],
+      "correct": [
+       "e23ac3ca-4311-5597-8e5d-8d21447fa7b8"
+      ],
+      "explanation": "Une durée s'exprime avec « Stunde » (pluriel « Stunden »). « Uhr » sert uniquement à dire l'heure qu'il est : « Es ist zwei Uhr »."
+     },
+     {
+      "id": "f6b960be-418c-5f48-9ca6-c735e53c89a7",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "Après le verbe « sein », l'adjectif s'accorde : on dit « Die Stühle sind neue ».",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5284495b-20d4-57eb-b9ed-d2f65f45b179",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "5efb677c-bf6c-5192-9069-3e340bb9fc3c",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "5efb677c-bf6c-5192-9069-3e340bb9fc3c"
+      ],
+      "explanation": "Après sein, l'adjectif attribut reste invariable : « Der Tisch ist neu », « Die Lampe ist neu », « Die Stühle sind neu »."
+     },
+     {
+      "id": "b720c631-53a0-56fc-b361-f8147aad4c24",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Comment lit-on « am 3. Mai » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "52c1f2f5-322d-54ea-a010-06b3fe873cc3",
+        "position": 1,
+        "label": "am drei Mai"
+       },
+       {
+        "id": "86c952d0-43bf-52a0-a2d7-79d9fa9c7151",
+        "position": 2,
+        "label": "am dritten Mai"
+       },
+       {
+        "id": "c84ebd3d-0770-5783-a7fa-fb9bc443a922",
+        "position": 3,
+        "label": "am dritte Mai"
+       },
+       {
+        "id": "1c774b60-d541-5052-ad39-be85895bc20a",
+        "position": 4,
+        "label": "am dreiten Mai"
+       }
+      ],
+      "correct": [
+       "86c952d0-43bf-52a0-a2d7-79d9fa9c7151"
+      ],
+      "explanation": "Le point indique un nombre ordinal. 3. = « dritte » (forme irrégulière), et après « am » l'ordinal prend -ten : « am dritten Mai »."
+     }
+    ]
+   }
+  },
+  {
+   "id": "164b0658-9c42-56e4-a452-357a91c727f0",
+   "position": 3,
+   "title": "Le quotidien et la famille",
+   "description": "Présent des verbes, place du verbe dans la phrase, famille, possessifs et accusatif.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "cc56f33a-6225-58da-ae8e-6063a7150515",
+     "slug": "present-des-verbes",
+     "title": "Le présent des verbes",
+     "summary": "Verbes réguliers, changements de voyelle, « wissen », « mögen » et « gern ».",
+     "content_md": "## Un seul présent pour deux sens\n\nL'allemand n'a qu'un présent, là où l'anglais en a deux. *Ich lerne Deutsch* signifie à la fois « j'apprends l'allemand » (en général) et « je suis en train d'apprendre l'allemand » (en ce moment). Pour insister sur le moment présent, on ajoute simplement *gerade* (justement, en ce moment) : *Ich koche gerade.* (Je suis en train de cuisiner.)\n\nLe présent sert aussi très souvent pour le **futur proche**, avec une indication de temps : *Morgen fahre ich nach Köln.* (Demain, je vais à Cologne.)\n\n> Piège : avec *seit* (depuis), l'allemand utilise le **présent**, comme le français : *Ich lerne seit zwei Monaten Deutsch.* (J'apprends l'allemand depuis deux mois.) Retenez *seit zwei Monaten*, *seit einem Jahr*, *seit zwei Jahren* comme des formules : le **-n** final s'explique par le datif, vu au module 5.\n\n## Les verbes réguliers : rappel\n\n| | *lernen* (apprendre) | *spielen* (jouer) | *kaufen* (acheter) |\n|---|---|---|---|\n| *ich* | *lerne* | *spiele* | *kaufe* |\n| *du* | *lernst* | *spielst* | *kaufst* |\n| *er / sie / es* | *lernt* | *spielt* | *kauft* |\n| *wir* | *lernen* | *spielen* | *kaufen* |\n| *ihr* | *lernt* | *spielt* | *kauft* |\n| *sie / Sie* | *lernen* | *spielen* | *kaufen* |\n\nAutres verbes réguliers utiles : *machen* (faire), *kochen* (cuisiner), *hören* (écouter), *trinken* (boire), *gehen* (aller à pied), *brauchen* (avoir besoin de), *suchen* (chercher), *studieren* (faire des études), *frühstücken* (prendre le petit déjeuner).\n\n## Deux petites adaptations\n\n**Radical en -t ou -d** (*arbeiten*, *finden*, *warten*) : on ajoute un **-e-** pour pouvoir prononcer la terminaison.\n\n| | *arbeiten* (travailler) | *finden* (trouver) |\n|---|---|---|\n| *ich* | *arbeite* | *finde* |\n| *du* | *arbeitest* | *findest* |\n| *er / sie / es* | *arbeitet* | *findet* |\n| *wir* | *arbeiten* | *finden* |\n| *ihr* | *arbeitet* | *findet* |\n| *sie / Sie* | *arbeiten* | *finden* |\n\n**Radical en -s, -ß, -z** (*heißen*, *tanzen*, *reisen*) : à la 2e personne, on ajoute seulement **-t** : *du heißt*, *du tanzt* (tu danses), *du reist* (tu voyages).\n\n## Les verbes qui changent de voyelle\n\nBeaucoup de verbes très fréquents changent de voyelle, mais **seulement aux personnes *du* et *er / sie / es***. Les autres personnes restent régulières.\n\n| Changement | Infinitif | *ich* | *du* | *er / sie / es* |\n|---|---|---|---|---|\n| e → i | *sprechen* (parler) | *spreche* | *sprichst* | *spricht* |\n| e → i | *essen* (manger) | *esse* | *isst* | *isst* |\n| e → i | *geben* (donner) | *gebe* | *gibst* | *gibt* |\n| e → i | *nehmen* (prendre) | *nehme* | *nimmst* | *nimmt* |\n| e → i | *helfen* (aider) | *helfe* | *hilfst* | *hilft* |\n| e → i | *treffen* (rencontrer) | *treffe* | *triffst* | *trifft* |\n| e → ie | *lesen* (lire) | *lese* | *liest* | *liest* |\n| e → ie | *sehen* (voir) | *sehe* | *siehst* | *sieht* |\n| a → ä | *fahren* (aller en véhicule) | *fahre* | *fährst* | *fährt* |\n| a → ä | *schlafen* (dormir) | *schlafe* | *schläfst* | *schläft* |\n| a → ä | *tragen* (porter) | *trage* | *trägst* | *trägt* |\n| au → äu | *laufen* (courir, marcher) | *laufe* | *läufst* | *läuft* |\n\nLa conjugaison complète de *fahren* : *ich fahre, du fährst, er fährt, wir fahren, ihr fahrt, sie fahren*. Notez : *ihr fahrt*, sans Umlaut.\n\nQuelques remarques :\n\n- *essen* : *du isst* (le radical finit déjà par **ss**, on n'ajoute que **-t**).\n- *nehmen* : *du nimmst, er nimmt* (le **h** disparaît, le **m** est doublé).\n- Dans un dictionnaire, ces verbes sont signalés ainsi : *fahren (fährt)*, *lesen (liest)*.\n\n> Conseil : apprenez ces verbes avec leur forme *er* : « *fahren – fährt* », « *essen – isst* », « *lesen – liest* ». C'est la forme que vous utiliserez le plus pour parler des autres.\n\n## Trois verbes particuliers : *wissen*, *mögen* et *kennen*\n\n| | *wissen* (savoir) | *mögen* (aimer bien) |\n|---|---|---|\n| *ich* | *weiß* | *mag* |\n| *du* | *weißt* | *magst* |\n| *er / sie / es* | *weiß* | *mag* |\n| *wir* | *wissen* | *mögen* |\n| *ihr* | *wisst* | *mögt* |\n| *sie / Sie* | *wissen* | *mögen* |\n\nRemarquez : avec ces verbes, la forme *ich* et la forme *er* sont identiques (*ich weiß, er weiß*).\n\n**wissen ou kennen ?** Les deux se traduisent par « savoir » ou « connaître », mais :\n\n- *wissen* = savoir une **information** : *Ich weiß nicht.* (Je ne sais pas.) *Weißt du, wo Jonas wohnt?* (Sais-tu où habite Jonas ?)\n- *kennen* (régulier) = connaître une **personne, un lieu, une chose** : *Ich kenne Jonas.* (Je connais Jonas.) *Kennst du Hamburg?* (Connais-tu Hambourg ?)\n\n**mögen** exprime un goût, surtout devant un nom : *Ich mag Kaffee.* (J'aime le café.) *Magst du Jazz?* (Tu aimes le jazz ?)\n\n## Dire ce qu'on aime faire : *gern*\n\nPour dire qu'on aime **faire** quelque chose, l'allemand utilise le verbe de l'activité + ***gern*** (volontiers) :\n\n```text\nIch koche gern.                 J'aime cuisiner.\nLena liest gern.                Lena aime lire.\nWir spielen gern Fußball.       Nous aimons jouer au football.\nIch tanze nicht gern.           Je n'aime pas danser.\nIch trinke lieber Tee.          Je préfère boire du thé.\n```\n\n*lieber* (plutôt, de préférence) exprime la préférence. On entend aussi *gerne* à la place de *gern* : les deux sont corrects.\n\n> Piège : ne traduisez pas « j'aime cuisiner » par *Ich mag kochen* : c'est possible mais peu naturel. Dites *Ich koche gern*.\n\n## Une journée de Camille\n\n```text\nCamille wohnt seit drei Monaten in Hamburg. Sie arbeitet als Informatikerin.\nMorgens trinkt sie Kaffee und liest die Zeitung.\nSie arbeitet von neun bis fünf. Mittags isst sie oft Salat.\nAbends kocht sie gern oder sie trifft Freunde.\nAm Wochenende schläft sie lange. Am Sonntag läuft sie im Park.\nSie spricht schon ein bisschen Deutsch, aber sie lernt jeden Tag.\n```\n\nTraduction : « Camille habite à Hambourg depuis trois mois. Elle travaille comme informaticienne. Le matin, elle boit du café et lit le journal. Elle travaille de neuf à cinq heures. Le midi, elle mange souvent une salade. Le soir, elle aime cuisiner ou elle retrouve des amis. Le week-end, elle dort longtemps. Le dimanche, elle court dans le parc. Elle parle déjà un peu allemand, mais elle apprend tous les jours. »\n\nRepérez les formes à changement de voyelle (*liest, isst, trifft, schläft, läuft, spricht*) et l'emploi de *als* devant un métier (*als Informatikerin* : comme informaticienne). Vous remarquez aussi que, lorsque la phrase commence par *Morgens* ou *Abends*, le sujet *sie* passe **après** le verbe : c'est le sujet de la leçon suivante.\n\n## À retenir\n\n- Un seul présent : *Ich lerne* = j'apprends / je suis en train d'apprendre ; il sert aussi pour le futur proche.\n- Terminaisons : **-e, -st, -t, -en, -t, -en** ; **-e-** ajouté après un radical en -t/-d (*du arbeitest*).\n- Changement de voyelle à *du* et *er* seulement : *sprechen → spricht*, *lesen → liest*, *fahren → fährt*.\n- *wissen* (une information) : *ich weiß, du weißt, er weiß* ; *kennen* (une personne, un lieu).\n- Aimer faire = verbe + *gern* : *Ich koche gern* ; préférer = *lieber*.\n- *seit* + présent : *Ich wohne seit drei Monaten hier*.\n\n## Exercices\n\n### Exercice 1 — Conjuguez\n\nComplétez : (a) *Du ___ (arbeiten) viel.* (b) *Er ___ (fahren) nach Berlin.* (c) *___ (sprechen) du Englisch?* (d) *Sie ___ (lesen) ein Buch.* (e) *Ihr ___ (fahren) mit dem Zug.* (f) *Was ___ (essen) du gern?* (g) *Er ___ (nehmen) einen Tee.*\n\n```solution-text\n(a) Du arbeitest viel.          (-e- après le radical en -t)\n(b) Er fährt nach Berlin.        (a → ä)\n(c) Sprichst du Englisch?        (e → i)\n(d) Sie liest ein Buch.          (e → ie)\n(e) Ihr fahrt mit dem Zug.       (pas d'Umlaut avec « ihr »)\n(f) Was isst du gern?            (e → i, et seulement -t)\n(g) Er nimmt einen Tee.          (nehmen → nimmt)\n```\n\n### Exercice 2 — *wissen* ou *kennen* ?\n\nComplétez avec la bonne forme : (a) *___ du, wie spät es ist?* (b) *Ich ___ Frau Weber.* (c) *Wir ___ das nicht.* (d) *___ Sie München?* (e) *Er ___, wo der Bahnhof ist.*\n\n```solution-text\n(a) Weißt du, wie spät es ist?   (une information)\n(b) Ich kenne Frau Weber.        (une personne)\n(c) Wir wissen das nicht.        (une information)\n(d) Kennen Sie München?          (un lieu)\n(e) Er weiß, wo der Bahnhof ist. (une information)\n```\n\n### Exercice 3 — Vos goûts\n\nÉcrivez cinq phrases sur ce que vous aimez ou n'aimez pas faire, avec *gern*, *nicht gern* et *lieber*, en utilisant au moins deux verbes à changement de voyelle.\n\n```solution-text\nExemple de réponse :\nIch lese gern. Ich koche gern, aber ich esse lieber im Restaurant.\nIch fahre gern Fahrrad. Ich schlafe am Sonntag gern lange.\nIch tanze nicht gern.\nAvec « er / sie », les verbes changent de voyelle :\nMeine Schwester liest gern. Sie fährt gern Fahrrad.\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "8c8f96f2-62da-5f10-b16c-20d5db462b49",
+     "slug": "place-du-verbe",
+     "title": "La place du verbe",
+     "summary": "Verbe en 2e position, questions fermées, « doch », « weil » et « dass ».",
+     "content_md": "## La règle d'or : le verbe en deuxième position\n\nDans une phrase déclarative allemande, le **verbe conjugué occupe toujours la deuxième position**. La première position peut être occupée par le sujet, mais aussi par un complément de temps, de lieu, un objet… Dans ce cas, **le sujet passe juste après le verbe**.\n\n| Position 1 | Position 2 : verbe | Suite |\n|---|---|---|\n| *Ich* | *trinke* | *morgens Kaffee.* |\n| *Morgens* | *trinke* | *ich Kaffee.* |\n| *Kaffee* | *trinke* | *ich morgens.* (on insiste sur le café) |\n| *Heute* | *arbeitet* | *Jonas zu Hause.* |\n| *In Hamburg* | *wohnen* | *meine Eltern.* |\n\nLes trois premières phrases signifient « Je bois du café le matin » ; seule l'insistance change.\n\n> Piège : le francophone dit spontanément *Morgens ich trinke Kaffee*, sur le modèle de « Le matin, je bois du café ». C'est **faux** en allemand : il faut *Morgens trinke ich Kaffee*. Comptez les positions !\n\nLa position 1 contient **un seul élément**, mais cet élément peut être un groupe de plusieurs mots : *Meine Schwester und ich* | *wohnen* | *in Lyon.* — *Am Samstagabend* | *gehen* | *wir ins Kino.*\n\n## L'ordre des compléments\n\nQuand une phrase contient plusieurs compléments, l'ordre le plus fréquent est **temps – manière – lieu** (« quand ? – comment ? – où ? ») :\n\n```text\nIch fahre   morgen   mit dem Zug   nach Berlin.\n            (quand)  (comment)     (où)\n```\n\nTraduction : « Demain, je vais à Berlin en train. » C'est une tendance, pas une loi absolue, mais elle vous permettra de construire des phrases naturelles.\n\n## Les petits mots qui ne comptent pas : *und*, *aber*, *oder*, *denn*, *sondern*\n\nCes conjonctions relient deux phrases **sans changer l'ordre des mots** : elles se placent en position « zéro », avant la position 1.\n\n```text\nIch bin müde, aber ich arbeite noch.          Je suis fatigué, mais je travaille encore.\nKommst du mit oder bleibst du hier?           Tu viens ou tu restes ici ?\nIch bleibe zu Hause, denn ich bin krank.      Je reste à la maison, car je suis malade.\nIch komme nicht aus Wien, sondern aus Graz.   Je ne viens pas de Vienne, mais de Graz.\n```\n\n- *denn* = car ; *sondern* = mais (après une négation, pour corriger).\n- On met une virgule devant *aber*, *denn* et *sondern*, mais en général pas devant *und* et *oder*.\n\n## Les questions fermées : le verbe en premier\n\nUne question à laquelle on répond par oui ou par non commence **par le verbe conjugué**, suivi du sujet. La voix monte à la fin.\n\n```text\nKommst du aus Berlin?           Tu viens de Berlin ?\nSprechen Sie Englisch?          Parlez-vous anglais ?\nArbeitet Lena heute?            Lena travaille-t-elle aujourd'hui ?\nHabt ihr Zeit?                  Avez-vous le temps ?\n```\n\nPour répondre :\n\n- *Ja* (oui) et *Nein* (non), comme en français.\n- ***Doch*** pour répondre **oui** à une question **négative**, exactement comme le « si » français :\n\n```text\n— Kommst du heute nicht?        — Tu ne viens pas aujourd'hui ?\n— Doch, ich komme um acht.      — Si, je viens à huit heures.\n— Bist du nicht müde?           — Tu n'es pas fatigué ?\n— Doch, sehr!                   — Si, très !\n```\n\n## Les questions ouvertes : le mot interrogatif, puis le verbe\n\n| Mot | Sens | Exemple |\n|---|---|---|\n| *wer* | qui | *Wer ist das?* |\n| *was* | quoi, que | *Was machst du?* |\n| *wo* | où (lieu) | *Wo wohnst du?* |\n| *woher* | d'où | *Woher kommen Sie?* |\n| *wohin* | où (direction) | *Wohin fährst du?* |\n| *wann* | quand | *Wann beginnt der Kurs?* |\n| *wie* | comment | *Wie heißt du?* |\n| *wie viel / wie viele* | combien | *Wie viel kostet das?* |\n| *warum* | pourquoi | *Warum lernst du Deutsch?* |\n| *welcher, welche, welches* | quel(le) | *Welche Sprachen sprechen Sie?* |\n\nLe mot interrogatif occupe la position 1, le verbe la position 2 : c'est la règle d'or.\n\n> Piège : *wo* (où se trouve-t-on ?) et *wohin* (où va-t-on ?) ne sont pas interchangeables. *Wo bist du?* (Où es-tu ?) mais *Wohin fährst du?* (Où vas-tu ?). Réponse type : *Nach Berlin.* (À Berlin.)\n\n## Le verbe à la fin : *weil* et *dass* (initiation)\n\nCertaines conjonctions introduisent une **subordonnée**, et dans une subordonnée, le **verbe conjugué part à la fin**. Les deux plus fréquentes :\n\n- ***weil*** = parce que ;\n- ***dass*** = que.\n\n```text\nIch lerne Deutsch, weil ich in Hamburg wohne.\nJ'apprends l'allemand parce que j'habite à Hambourg.\n\nIch bin müde, weil ich viel arbeite.\nJe suis fatigué parce que je travaille beaucoup.\n\nIch glaube, dass der Zug um zehn Uhr kommt.\nJe crois que le train arrive à dix heures.\n\nIch weiß, dass du müde bist.\nJe sais que tu es fatigué.\n```\n\n- La subordonnée est **toujours précédée d'une virgule**.\n- Le sujet suit directement *weil* ou *dass* ; le verbe conjugué ferme la phrase.\n\nPour répondre à *Warum?* (Pourquoi ?), on peut commencer directement par *weil* : *— Warum lernst du Deutsch? — Weil meine Freundin aus Berlin kommt.*\n\n**Comparez *weil* et *denn*** : même sens, ordre différent.\n\n```text\nIch bleibe zu Hause, weil ich krank bin.     (verbe à la fin)\nIch bleibe zu Hause, denn ich bin krank.     (ordre normal)\n```\n\nÀ l'oral, beaucoup d'Allemands construisent *weil* avec l'ordre normal (*weil ich bin krank*). C'est fréquent, mais ce n'est pas la norme écrite : à l'écrit, mettez le verbe à la fin.\n\n> Orthographe : la conjonction ***dass*** (que) s'écrit avec **ss** ; l'article et pronom ***das*** (le, cela) avec un seul **s**. *Ich weiß, dass das gut ist.* (Je sais que c'est bien.)\n\nSi la subordonnée vient en tête, elle occupe toute la position 1, et le verbe principal vient juste après : *Weil ich krank bin, bleibe ich zu Hause.* Vous verrez souvent cette construction « verbe, virgule, verbe ».\n\n## Résumé : trois places pour le verbe\n\n| Type de phrase | Place du verbe conjugué | Exemple |\n|---|---|---|\n| Déclarative, question avec mot interrogatif | 2e position | *Heute arbeite ich.* / *Wann arbeitest du?* |\n| Question fermée | 1re position | *Arbeitest du heute?* |\n| Subordonnée (*weil*, *dass*) | dernière position | *…, weil ich heute arbeite.* |\n\n## À retenir\n\n- Le verbe conjugué est en **2e position** ; si la phrase ne commence pas par le sujet, le sujet suit le verbe : *Morgens trinke ich Kaffee*.\n- Ordre fréquent des compléments : **temps – manière – lieu**.\n- *und, aber, oder, denn, sondern* ne changent pas l'ordre des mots.\n- Question fermée : verbe en tête (*Kommst du?*) ; *doch* = « si » après une question négative.\n- Après *weil* et *dass*, le verbe conjugué va **à la fin** ; virgule obligatoire.\n- *dass* (conjonction) ≠ *das* (article, pronom).\n\n## Exercices\n\n### Exercice 1 — Commencez autrement\n\nRéécrivez chaque phrase en commençant par l'élément souligné entre crochets : (a) *Ich gehe [heute] ins Kino.* (b) *Wir wohnen [in Lyon].* (c) *Lena spielt [am Samstag] Tennis.* (d) *Ich lerne [jeden Abend] Deutsch.*\n\n```solution-text\n(a) Heute gehe ich ins Kino.\n(b) In Lyon wohnen wir.\n(c) Am Samstag spielt Lena Tennis.\n(d) Jeden Abend lerne ich Deutsch.\nLe verbe reste en 2e position, le sujet passe derrière lui.\n```\n\n### Exercice 2 — Posez la question\n\nPosez la question fermée, puis la question avec le mot interrogatif indiqué : (a) *Du wohnst in Köln.* (*wo*) (b) *Sie arbeitet heute.* (*wann*) (c) *Ihr fahrt nach Wien.* (*wohin*)\n\n```solution-text\n(a) Wohnst du in Köln?   — Wo wohnst du?\n(b) Arbeitet sie heute?  — Wann arbeitet sie?\n(c) Fahrt ihr nach Wien? — Wohin fahrt ihr?\n```\n\n### Exercice 3 — Avec *weil* et *dass*\n\nReliez les deux phrases avec la conjonction indiquée : (a) *Ich trinke Kaffee. Ich bin müde.* (*weil*) (b) *Ich weiß. Du sprichst gut Deutsch.* (*dass*) (c) *Jonas bleibt zu Hause. Er ist krank.* (*weil*, puis *denn*)\n\n```solution-text\n(a) Ich trinke Kaffee, weil ich müde bin.\n(b) Ich weiß, dass du gut Deutsch sprichst.\n(c) Jonas bleibt zu Hause, weil er krank ist.\n    Jonas bleibt zu Hause, denn er ist krank.\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "7f338540-543e-57de-9c5e-cdebba8cdcbd",
+     "slug": "famille-accusatif",
+     "title": "La famille et l'accusatif",
+     "summary": "Membres de la famille, possessifs, accusatif et pronoms compléments.",
+     "content_md": "## La famille\n\n| Allemand | Français |\n|---|---|\n| *der Vater* / *die Mutter* | le père / la mère |\n| *die Eltern* (pluriel) | les parents |\n| *der Sohn* / *die Tochter* | le fils / la fille |\n| *das Kind*, *die Kinder* | l'enfant, les enfants |\n| *der Bruder* / *die Schwester* | le frère / la sœur |\n| *die Geschwister* (pluriel) | les frères et sœurs |\n| *der Großvater (Opa)* / *die Großmutter (Oma)* | le grand-père / la grand-mère |\n| *die Großeltern* (pluriel) | les grands-parents |\n| *der Onkel* / *die Tante* | l'oncle / la tante |\n| *der Cousin* / *die Cousine* | le cousin / la cousine |\n| *der Mann* / *die Frau* | le mari / la femme (épouse) |\n| *der Partner* / *die Partnerin* | le compagnon / la compagne |\n\nSituation familiale : *ledig* (célibataire), *verheiratet* (marié·e), *geschieden* (divorcé·e). *Ich bin Einzelkind.* (Je suis enfant unique.)\n\n- *die Geschwister* n'a pas d'équivalent en un mot en français : *Hast du Geschwister?* = As-tu des frères et sœurs ?\n- *der Mann* et *die Frau* signifient aussi « l'homme » et « la femme » ; *mein Mann* = mon mari, *meine Frau* = ma femme.\n- *mein Freund / meine Freundin* désigne souvent le **petit ami / la petite amie**. Pour un simple ami, on dit plutôt *ein Freund von mir* (un ami à moi).\n\n## Les possessifs\n\n| Possesseur | m. / n. | f. / pluriel |\n|---|---|---|\n| *ich* | *mein* | *meine* |\n| *du* | *dein* | *deine* |\n| *er / es* | *sein* | *seine* |\n| *sie* (elle) | *ihr* | *ihre* |\n| *wir* | *unser* | *unsere* |\n| *ihr* | *euer* | *eure* |\n| *sie* (ils) | *ihr* | *ihre* |\n| *Sie* | *Ihr* | *Ihre* |\n\n```text\nmein Vater, meine Mutter, mein Kind, meine Eltern\nIst das Ihre Tasche?            Est-ce votre sac ?\n```\n\n> Piège : en français, « son frère » peut être le frère d'un homme ou d'une femme. En allemand, on choisit selon le **possesseur** : *Jonas und sein Bruder* (Jonas et son frère), *Camille und ihr Bruder* (Camille et son frère). Puis la terminaison s'accorde avec l'objet possédé : *ihr Bruder*, *ihre Schwester*.\n\n## L'accusatif : le complément d'objet direct\n\nL'allemand marque la fonction des noms dans la phrase par des **cas**. Jusqu'ici, vous avez utilisé le **nominatif**, le cas du sujet. Le complément d'objet direct (ce que l'on a, voit, cherche, achète…) se met à l'**accusatif**.\n\nBonne nouvelle : à l'accusatif, **seul le masculin singulier change**.\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| nominatif | *der / ein / mein* | *die / eine / meine* | *das / ein / mein* | *die / – / meine* |\n| accusatif | ***den / einen / meinen*** | *die / eine / meine* | *das / ein / mein* | *die / – / meine* |\n\n```text\nDer Bruder ist nett.                  Le frère est gentil.   (sujet : nominatif)\nIch habe einen Bruder.                J'ai un frère.         (objet : accusatif)\nIch besuche meinen Opa.               Je rends visite à mon grand-père.\nIch habe eine Schwester.              J'ai une sœur.         (féminin : pas de changement)\nWir haben ein Kind.                   Nous avons un enfant.  (neutre : pas de changement)\nSiehst du den Bus?                    Tu vois le bus ?\n```\n\nVerbes fréquents suivis de l'accusatif : *haben*, *brauchen* (avoir besoin de), *suchen* (chercher), *kaufen*, *nehmen*, *sehen*, *besuchen* (rendre visite à), *kennen*, *lieben* (aimer d'amour), *fragen* (demander à quelqu'un), et l'expression *es gibt* (il y a) : *Es gibt einen Park.* (Il y a un parc.)\n\n> Piège : *besuchen* et *fragen* sont suivis d'un **accusatif** en allemand, alors qu'on dit « rendre visite **à** » et « demander **à** » en français : *Ich besuche meinen Opa. Ich frage den Lehrer.*\n\nQuelques masculins prennent aussi un **-n** à l'accusatif : *der Herr → den Herrn*, *der Kollege → den Kollegen*, *der Student → den Studenten*, *der Junge → den Jungen* (le garçon). *Kennen Sie Herrn Becker?* (Connaissez-vous Monsieur Becker ?)\n\n**Wer ou wen ?** Pour interroger sur une personne sujet, on dit *wer* ; sur une personne objet, *wen* :\n\n```text\nWer besucht dich?       — Mein Bruder.        Qui te rend visite ?\nWen besuchst du?        — Meinen Bruder.      Qui (à qui) rends-tu visite ?\n```\n\n## Les pronoms à l'accusatif\n\n| Nominatif | *ich* | *du* | *er* | *sie* | *es* | *wir* | *ihr* | *sie* | *Sie* |\n|---|---|---|---|---|---|---|---|---|---|\n| Accusatif | *mich* | *dich* | ***ihn*** | *sie* | *es* | *uns* | *euch* | *sie* | *Sie* |\n\n```text\nIch liebe dich.                          Je t'aime.\nKennst du Jonas? — Ja, ich kenne ihn.    Tu connais Jonas ? — Oui, je le connais.\nWo ist meine Tasche? Ich suche sie.      Où est mon sac ? Je le cherche.\nVerstehen Sie mich?                      Vous me comprenez ?\n```\n\nAttention : le pronom remplace un nom selon son genre allemand. *Der Pullover* (masculin) → *Ich nehme ihn.* (Je le prends.)\n\n## Les prépositions suivies de l'accusatif\n\nQuelques prépositions sont **toujours** suivies de l'accusatif : *für* (pour), *ohne* (sans), *durch* (à travers), *gegen* (contre), *um* (autour de ; à + heure).\n\n```text\nDas Geschenk ist für meinen Vater.      Le cadeau est pour mon père.\nIch trinke Kaffee ohne Zucker.          Je bois mon café sans sucre.\nWir gehen durch den Park.               Nous traversons le parc.\n```\n\n## Un dialogue : la photo de famille\n\n```text\n— Wer ist das?\n— Das ist meine Familie. Das sind meine Eltern. Mein Vater heißt Pierre und meine Mutter heißt Sophie.\n— Und wer ist der Junge?\n— Das ist mein Bruder Lucas. Er ist 19 und studiert in Lyon.\n— Hast du auch eine Schwester?\n— Ja, ich habe eine Schwester, Léa. Sie ist verheiratet und hat einen Sohn. Ich besuche sie oft.\n— Und deine Großeltern?\n— Meine Oma wohnt in Marseille. Ich liebe sie sehr! Und du? Hast du Geschwister?\n— Nein, ich bin Einzelkind. Aber ich habe viele Cousins und Cousinen.\n```\n\nTraduction : « — Qui est-ce ? — C'est ma famille. Ce sont mes parents. Mon père s'appelle Pierre et ma mère s'appelle Sophie. — Et qui est le garçon ? — C'est mon frère Lucas. Il a 19 ans et fait ses études à Lyon. — Tu as aussi une sœur ? — Oui, j'ai une sœur, Léa. Elle est mariée et elle a un fils. Je lui rends souvent visite. — Et tes grands-parents ? — Ma grand-mère habite à Marseille. Je l'aime beaucoup ! Et toi ? Tu as des frères et sœurs ? — Non, je suis enfant unique. Mais j'ai beaucoup de cousins et de cousines. »\n\n## À retenir\n\n- *die Eltern*, *die Geschwister*, *die Großeltern* sont des pluriels ; *mein Mann / meine Frau* = mon mari / ma femme.\n- Possessifs : *mein, dein, sein, ihr, unser, euer, ihr, Ihr* (+ **-e** au féminin et au pluriel) ; *sein* pour un possesseur masculin, *ihr* pour un possesseur féminin.\n- L'accusatif marque le complément d'objet direct ; **seul le masculin singulier change** : *den, einen, meinen*.\n- *wer* (sujet) / *wen* (objet) ; pronoms *mich, dich, ihn, sie, es, uns, euch, sie, Sie*.\n- *für, ohne, durch, gegen, um* + accusatif.\n\n## Exercices\n\n### Exercice 1 — *sein* ou *ihr* ?\n\nComplétez avec le bon possessif : (a) *Jonas besucht ___ Mutter.* (b) *Camille sucht ___ Handy.* (c) *Lena und ___ Bruder spielen Tennis.* (d) *Herr Becker sucht ___ Schlüssel.* (e) *Die Kinder lieben ___ Hund.* (*der Hund* : le chien)\n\n```solution-text\n(a) Jonas besucht seine Mutter.            (possesseur masculin, die Mutter → seine)\n(b) Camille sucht ihr Handy.                (possesseur féminin, das Handy → ihr)\n(c) Lena und ihr Bruder spielen Tennis.    (possesseur féminin, der Bruder sujet → ihr)\n(d) Herr Becker sucht seinen Schlüssel.    (accusatif masculin → seinen)\n(e) Die Kinder lieben ihren Hund.          (possesseur pluriel → ihr- ; accusatif masculin → ihren)\n```\n\n### Exercice 2 — Nominatif ou accusatif ?\n\nComplétez avec *der/den*, *ein/einen* ou *mein/meinen* : (a) *Ich habe ___ Bruder und eine Schwester.* (b) *___ Bus kommt um acht.* (c) *Ich nehme ___ Salat.* (d) *Ich besuche ___ Großvater.* (e) *Gibt es hier ___ Supermarkt?*\n\n```solution-text\n(a) Ich habe einen Bruder und eine Schwester.   (objet)\n(b) Der Bus kommt um acht.                       (sujet)\n(c) Ich nehme den Salat.                         (objet)\n(d) Ich besuche meinen Großvater.                (objet de besuchen)\n(e) Gibt es hier einen Supermarkt?               (es gibt + accusatif)\n```\n\n### Exercice 3 — Remplacez par un pronom\n\nRemplacez le groupe souligné entre crochets par un pronom : (a) *Ich kenne [den Lehrer].* (b) *Wir besuchen [unsere Großeltern].* (c) *Er liebt [seine Frau].* (d) *Ich kaufe [das Buch].* (e) *Hörst du [mich und Jonas]?*\n\n```solution-text\n(a) Ich kenne ihn.\n(b) Wir besuchen sie.\n(c) Er liebt sie.\n(d) Ich kaufe es.\n(e) Hörst du uns?\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "eadf3182-c1f6-5745-a410-9462e69cad41",
+    "title": "Quiz — Le quotidien et la famille",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "c5b791a7-4340-5381-86dd-f517f147c89c",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Complétez : « Du ___ morgen nach Berlin. » (fahren)",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4966c540-3785-5080-8e3c-7f9cb37e002c",
+        "position": 1,
+        "label": "fahrst"
+       },
+       {
+        "id": "ca634633-607b-5699-8a46-53db6ba2c999",
+        "position": 2,
+        "label": "fährst"
+       },
+       {
+        "id": "07a766e6-283d-5350-ab46-b0cb1ab13d65",
+        "position": 3,
+        "label": "fährt"
+       },
+       {
+        "id": "4283188f-76ca-5fb3-a941-b9c1cdeeb96f",
+        "position": 4,
+        "label": "fahren"
+       }
+      ],
+      "correct": [
+       "ca634633-607b-5699-8a46-53db6ba2c999"
+      ],
+      "explanation": "fahren change de voyelle (a → ä) aux personnes du et er/sie/es : du fährst, er fährt. La terminaison de du est -st."
+     },
+     {
+      "id": "d2d99fc9-69e9-5d55-ac8f-96061b7e8d0b",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Complétez : « Er ___ gern Pizza. » (essen)",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "45dde4e5-9642-5e16-8622-66094b04881c",
+        "position": 1,
+        "label": "esst"
+       },
+       {
+        "id": "589f3570-642d-560e-96ea-638cfa4f1a39",
+        "position": 2,
+        "label": "ist"
+       },
+       {
+        "id": "2eb4f2e0-9e67-5866-924e-745d175aca24",
+        "position": 3,
+        "label": "essen"
+       },
+       {
+        "id": "f61cb0e8-50a5-5a74-b1fb-6b0842c7b4ed",
+        "position": 4,
+        "label": "isst"
+       }
+      ],
+      "correct": [
+       "f61cb0e8-50a5-5a74-b1fb-6b0842c7b4ed"
+      ],
+      "explanation": "essen change de voyelle (e → i) : er isst. Comme le radical finit par ss, on ajoute seulement -t. « ist » est une forme de sein (être)."
+     },
+     {
+      "id": "503710c7-b4f6-569d-a354-ca0ca0d199f4",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quelle phrase est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "826acfed-919d-5063-88dd-7757a760e57c",
+        "position": 1,
+        "label": "Morgen fahre ich nach Köln."
+       },
+       {
+        "id": "aca85619-0d30-5931-b972-62a64c155984",
+        "position": 2,
+        "label": "Morgen ich fahre nach Köln."
+       },
+       {
+        "id": "1e8630c3-89af-51ac-82d8-2e9e6461b970",
+        "position": 3,
+        "label": "Morgen fahre nach Köln ich."
+       },
+       {
+        "id": "a249bfb6-3daa-5b01-ab60-fc313fccd77d",
+        "position": 4,
+        "label": "Ich morgen fahre nach Köln."
+       }
+      ],
+      "correct": [
+       "826acfed-919d-5063-88dd-7757a760e57c"
+      ],
+      "explanation": "Le verbe conjugué est toujours en 2e position. Si la phrase commence par « Morgen », le sujet « ich » se place juste après le verbe."
+     },
+     {
+      "id": "9e85f50a-3683-5528-8f6f-ddbef32ade23",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle phrase est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "75a9e21e-e311-51cd-b240-c5e873b7841c",
+        "position": 1,
+        "label": "Ich lerne Deutsch, weil ich arbeite in Wien."
+       },
+       {
+        "id": "6260a74e-7500-5f92-a367-939063f94462",
+        "position": 2,
+        "label": "Ich lerne Deutsch, weil arbeite ich in Wien."
+       },
+       {
+        "id": "1e4888f5-cb47-51d5-bb8c-e3887dee3617",
+        "position": 3,
+        "label": "Ich lerne Deutsch, weil ich in Wien arbeite."
+       },
+       {
+        "id": "8a968758-f183-5eeb-8282-e024f42091fa",
+        "position": 4,
+        "label": "Ich lerne Deutsch, weil in Wien ich arbeite."
+       }
+      ],
+      "correct": [
+       "1e4888f5-cb47-51d5-bb8c-e3887dee3617"
+      ],
+      "explanation": "Après « weil » (parce que), le verbe conjugué se place à la fin de la subordonnée : « weil ich in Wien arbeite »."
+     },
+     {
+      "id": "d0e893ef-283c-531e-ba6b-1adb82a31ddb",
+      "position": 5,
+      "kind": "single",
+      "prompt": "On vous demande « Kommst du heute nicht? ». Vous voulez répondre « Si, je viens ». Que dites-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "978ffdbb-ed3e-502c-9aab-903c2c8f32b1",
+        "position": 1,
+        "label": "Ja, ich komme."
+       },
+       {
+        "id": "9ae4b536-87a0-5eb5-9bc5-5fb675fef284",
+        "position": 2,
+        "label": "Doch, ich komme."
+       },
+       {
+        "id": "a5c0397c-5089-59ab-980e-efd5ba545150",
+        "position": 3,
+        "label": "Nein, ich komme."
+       },
+       {
+        "id": "ef8f0463-ff9f-5113-b15b-9175d5322cdc",
+        "position": 4,
+        "label": "Nicht, ich komme."
+       }
+      ],
+      "correct": [
+       "9ae4b536-87a0-5eb5-9bc5-5fb675fef284"
+      ],
+      "explanation": "Pour répondre oui à une question négative, l'allemand utilise « doch », comme le « si » français."
+     },
+     {
+      "id": "cdc488ca-a6ce-5a70-b7b9-4bbded3377d5",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Quelles phrases sont correctes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c5a03b0c-2c74-597c-994d-d1322f4f589e",
+        "position": 1,
+        "label": "Ich habe einen Bruder."
+       },
+       {
+        "id": "10ab28ba-12b7-5fad-b670-8f666e8c2608",
+        "position": 2,
+        "label": "Ich habe ein Bruder."
+       },
+       {
+        "id": "05ee4308-9522-5042-aab8-bc5596b91d59",
+        "position": 3,
+        "label": "Ich besuche meinen Opa."
+       },
+       {
+        "id": "adae8125-4725-5d58-b2f7-b63d16593945",
+        "position": 4,
+        "label": "Ich habe eine Schwester."
+       }
+      ],
+      "correct": [
+       "c5a03b0c-2c74-597c-994d-d1322f4f589e",
+       "05ee4308-9522-5042-aab8-bc5596b91d59",
+       "adae8125-4725-5d58-b2f7-b63d16593945"
+      ],
+      "explanation": "Le complément d'objet direct est à l'accusatif. Au masculin, ein devient einen et mein devient meinen ; le féminin (eine) ne change pas. « ein Bruder » est donc incorrect ici."
+     },
+     {
+      "id": "94716ce1-9911-539b-bda8-bfddbc4e5dba",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment dire « Camille et son frère » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "21165194-0a04-502d-9149-2f7d0c2272a3",
+        "position": 1,
+        "label": "Camille und sein Bruder"
+       },
+       {
+        "id": "39f85529-6da3-53fa-b9d3-015be46db3ac",
+        "position": 2,
+        "label": "Camille und ihr Bruder"
+       },
+       {
+        "id": "a161376f-e215-5875-b9be-9427703826df",
+        "position": 3,
+        "label": "Camille und ihre Bruder"
+       },
+       {
+        "id": "c9a0f01e-d16f-508f-99e9-4da1fe0ea719",
+        "position": 4,
+        "label": "Camille und seine Bruder"
+       }
+      ],
+      "correct": [
+       "39f85529-6da3-53fa-b9d3-015be46db3ac"
+      ],
+      "explanation": "Le possessif dépend du possesseur : Camille est une femme, donc « ihr ». Bruder est masculin et sujet : pas de terminaison, « ihr Bruder »."
+     },
+     {
+      "id": "c24ad5c7-cb5b-5a30-b059-ba1aa7dc0ef8",
+      "position": 8,
+      "kind": "single",
+      "prompt": "« Kennst du Jonas? » — « Ja, ich kenne ___ gut. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5ffbaed2-9272-5aca-bf94-cd11ac7207f9",
+        "position": 1,
+        "label": "ihn"
+       },
+       {
+        "id": "ccc01264-aa16-5420-ba78-3a1f80f4e273",
+        "position": 2,
+        "label": "er"
+       },
+       {
+        "id": "c945423b-e560-563f-b1fc-0f1ec0def895",
+        "position": 3,
+        "label": "ihm"
+       },
+       {
+        "id": "5f2e0683-caad-530d-8d79-b3d5158453f0",
+        "position": 4,
+        "label": "sein"
+       }
+      ],
+      "correct": [
+       "5ffbaed2-9272-5aca-bf94-cd11ac7207f9"
+      ],
+      "explanation": "Jonas est complément d'objet direct de kennen : on emploie le pronom masculin à l'accusatif, « ihn »."
+     },
+     {
+      "id": "bce0044d-5ac3-5194-ad2d-2e330bf5a3d6",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "« wissen » et « kennen » sont interchangeables : on peut dire « Ich weiß Berlin ».",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "aa633db9-8e5a-585a-9696-12c6cbc242b9",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "a34b0b5f-a1b5-54b1-bf19-2f9fc8312ad1",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "a34b0b5f-a1b5-54b1-bf19-2f9fc8312ad1"
+      ],
+      "explanation": "wissen s'emploie pour une information (Ich weiß, wo er wohnt) ; pour connaître une personne ou un lieu, on dit kennen : « Ich kenne Berlin »."
+     },
+     {
+      "id": "f34ed975-ae2a-5205-99f9-acb028cf9dac",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Comment traduire « J'habite à Lyon depuis deux ans » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0034b2c5-af3f-56fe-8616-609c12dce53d",
+        "position": 1,
+        "label": "Ich wohne in Lyon für zwei Jahre."
+       },
+       {
+        "id": "19048f78-11ce-55cf-9ade-a118f24eeef4",
+        "position": 2,
+        "label": "Ich wohne seit zwei Jahre in Lyon."
+       },
+       {
+        "id": "8ca57561-d32c-5a5b-94dd-1e0ad55c6cba",
+        "position": 3,
+        "label": "Ich wohne seit zwei Jahren in Lyon."
+       },
+       {
+        "id": "94d076f0-f45e-5d7d-9ee3-cd4b82241e17",
+        "position": 4,
+        "label": "Ich bin seit zwei Jahren in Lyon wohnen."
+       }
+      ],
+      "correct": [
+       "8ca57561-d32c-5a5b-94dd-1e0ad55c6cba"
+      ],
+      "explanation": "Avec seit (depuis), on emploie le présent, et seit est suivi du datif : au pluriel, le nom prend -n, d'où « seit zwei Jahren »."
+     }
+    ]
+   }
+  },
+  {
+   "id": "7dcf23b6-3ea3-59d2-9d37-bfbeb16107de",
+   "position": 4,
+   "title": "Au café, dans les magasins, au fil de la journée",
+   "description": "Commander et payer, dire non avec « nicht » et « kein », verbes de modalité et verbes à particule.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "f8938feb-df45-5fee-9959-e7ebe2b6ce6c",
+     "slug": "cafe-restaurant",
+     "title": "Au café et au restaurant",
+     "summary": "Nourriture et boissons, commander, payer, « nicht » et « kein ».",
+     "content_md": "## Boissons et plats\n\n**Les boissons** (*die Getränke*) :\n\n| Allemand | Français |\n|---|---|\n| *der Kaffee*, *der Tee* | le café, le thé |\n| *das Wasser* / *das Mineralwasser* | l'eau / l'eau minérale |\n| *die Milch* | le lait |\n| *der Saft* (*der Orangensaft*, *der Apfelsaft*) | le jus (d'orange, de pomme) |\n| *die Apfelschorle* | jus de pomme allongé d'eau gazeuse, très populaire |\n| *das Bier*, *der Wein* (*der Rotwein*, *der Weißwein*) | la bière, le vin (rouge, blanc) |\n\nPour l'eau, on précise souvent *mit Kohlensäure* (gazeuse) ou *still* / *ohne Kohlensäure* (plate). *Leitungswasser* est l'eau du robinet.\n\n**Les repas et les plats** :\n\n| Allemand | Français |\n|---|---|\n| *das Frühstück*, *das Mittagessen*, *das Abendessen* | le petit déjeuner, le déjeuner, le dîner |\n| *das Brot*, *das Brötchen*, *die Butter* | le pain, le petit pain, le beurre |\n| *der Käse*, *die Wurst*, *der Schinken*, *das Ei* | le fromage, la saucisse / la charcuterie, le jambon, l'œuf |\n| *die Suppe*, *der Salat* | la soupe, la salade |\n| *das Fleisch*, *das Hähnchen*, *der Fisch* | la viande, le poulet, le poisson |\n| *das Gemüse*, *die Kartoffeln*, *die Nudeln*, *der Reis* | les légumes, les pommes de terre, les pâtes, le riz |\n| *die Pommes* (pluriel) | les frites |\n| *der Kuchen*, *das Eis* | le gâteau, la glace |\n| *das Obst*, *der Apfel*, *die Banane* | les fruits, la pomme, la banane |\n\n*Das Gemüse* et *das Obst* sont des singuliers collectifs : *Das Gemüse ist frisch.* (Les légumes sont frais.)\n\n## S'installer\n\n```text\n— Entschuldigung, ist hier noch frei?       — Excusez-moi, cette place est libre ?\n— Ja, bitte.                                 — Oui, je vous en prie.\n— Einen Tisch für zwei Personen, bitte.     — Une table pour deux personnes, s'il vous plaît.\n— Haben Sie reserviert?                      — Avez-vous réservé ?\n— Die Speisekarte, bitte.                    — La carte, s'il vous plaît.\n```\n\n*Die Speisekarte* (ou simplement *die Karte*) est le menu ; *das Menü* désigne plutôt une formule à plusieurs plats.\n\n## Commander\n\nLe serveur (*der Kellner*) ou la serveuse (*die Kellnerin*) demande :\n\n```text\nWas möchten Sie?                      Que désirez-vous ?\nWas möchten Sie trinken?              Que voulez-vous boire ?\nWas bekommen Sie?                     Qu'est-ce que je vous sers ?\n```\n\nPour commander, trois formules très courantes, suivies de l'**accusatif** :\n\n```text\nIch möchte einen Kaffee, bitte.       Je voudrais un café, s'il vous plaît.\nIch hätte gern eine Apfelschorle.     J'aimerais une Apfelschorle.\nIch nehme den Salat.                  Je prends la salade.\nFür mich ein Wasser, bitte.           Pour moi, une eau, s'il vous plaît.\n```\n\n- *Ich hätte gern…* (littéralement « j'aurais volontiers ») est la formule la plus polie et la plus fréquente. Retenez-la telle quelle.\n- On commande *einen Kaffee*, *ein Bier*, *ein Wasser* : « un café » = une tasse, « une bière » = un verre.\n- Après *für* (pour), l'accusatif : *für mich*, *für meinen Mann*.\n\n> Piège : *bekommen* signifie **recevoir**, pas « devenir ». *Ich bekomme einen Kaffee* = « je vais prendre un café » (littéralement « je reçois un café »). C'est une manière tout à fait correcte de commander.\n\nÀ table : *Guten Appetit!* (Bon appétit !), *Prost!* ou *Zum Wohl!* (Santé !), *Das schmeckt gut!* (C'est bon !), *Lecker!* (Délicieux ! — familier). Pour dire que vous n'avez plus faim : *Ich bin satt.*\n\n> Piège : ne dites pas *Ich bin voll* pour « je n'ai plus faim » : en langage familier, cela signifie « je suis ivre ».\n\n## Payer\n\n```text\n— Die Rechnung, bitte! / Zahlen, bitte!     — L'addition, s'il vous plaît !\n— Zusammen oder getrennt?                   — Ensemble ou séparément ?\n— Getrennt, bitte.                          — Séparément, s'il vous plaît.\n— Das macht vierzehn Euro sechzig.          — Ça fait quatorze euros soixante.\n— Sechzehn, bitte. / Stimmt so.             — Seize, s'il vous plaît. / Gardez la monnaie.\n— Kann ich mit Karte zahlen?                — Je peux payer par carte ?\n— Nein, leider nur bar.                     — Non, malheureusement seulement en espèces.\n```\n\n- Payer séparément (*getrennt*) est très courant en Allemagne, même à deux.\n- Le pourboire (*das Trinkgeld*) se donne souvent **au moment de payer** : on annonce directement la somme arrondie (*Sechzehn, bitte*) au lieu de laisser la monnaie sur la table.\n- Certains cafés et restaurants n'acceptent pas la carte : demandez avant de commander.\n\n## Dire non : *kein*\n\nPour nier un nom précédé de *ein* ou employé **sans article**, on utilise ***kein*** (aucun, pas de). Il se décline comme *ein* :\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| nominatif | *kein* | *keine* | *kein* | *keine* |\n| accusatif | ***keinen*** | *keine* | *kein* | *keine* |\n\n```text\nIch habe ein Auto.          → Ich habe kein Auto.          Je n'ai pas de voiture.\nIch trinke Kaffee.          → Ich trinke keinen Kaffee.    Je ne bois pas de café.\nIch esse Fleisch.           → Ich esse kein Fleisch.       Je ne mange pas de viande.\nIch habe Zeit.              → Ich habe keine Zeit.         Je n'ai pas le temps.\nDas ist ein Problem.        → Das ist kein Problem.        Ce n'est pas un problème.\nWir haben Kinder.           → Wir haben keine Kinder.      Nous n'avons pas d'enfants.\n```\n\n## Dire non : *nicht*\n\nOn utilise ***nicht*** dans tous les autres cas : pour nier un verbe, un adjectif, un adverbe, un nom avec article défini ou possessif, un nom propre.\n\n**Position de *nicht*.** Pour nier toute la phrase, *nicht* se place **à la fin** (après les compléments d'objet et de temps) :\n\n```text\nIch komme heute nicht.               Je ne viens pas aujourd'hui.\nIch kenne den Mann nicht.            Je ne connais pas cet homme.\nJonas arbeitet am Montag nicht.      Jonas ne travaille pas lundi.\n```\n\nMais *nicht* se place **devant** :\n\n- un adjectif ou un nom attribut : *Die Suppe ist nicht warm.* (La soupe n'est pas chaude.)\n- un complément de lieu : *Ich wohne nicht in Berlin.* (Je n'habite pas à Berlin.)\n- un adverbe de manière : *Ich koche nicht gern.* (Je n'aime pas cuisiner.)\n- l'infinitif ou la particule en fin de phrase (modules suivants) : *Ich kann nicht kommen.*\n\n> Règle pratique : *ein* + nom ou nom sans article → ***kein*** ; tout le reste → ***nicht***. *Ich trinke keinen Kaffee* mais *Ich trinke den Kaffee nicht* (je ne bois pas **ce** café).\n\nExpressions utiles : *nichts* (rien) : *Ich esse nichts.* ; *noch nicht* (pas encore) ; *nicht mehr* (ne… plus) ; *kein… mehr* : *Ich habe keine Zeit mehr.* (Je n'ai plus le temps.) Pour corriger : *Ich trinke keinen Kaffee, sondern Tee.* (Je ne bois pas de café, mais du thé.)\n\nRappel : pour répondre **oui** à une question négative, on dit *doch* : *— Trinkst du keinen Kaffee? — Doch!* (— Tu ne bois pas de café ? — Si !)\n\n## Un dialogue complet au café\n\n```text\nCAMILLE:    Entschuldigung, ist hier noch frei?\nJONAS:      Ja, klar.\nKELLNERIN:  Guten Tag! Was möchten Sie trinken?\nCAMILLE:    Ich hätte gern einen Cappuccino.\nKELLNERIN:  Und für Sie?\nJONAS:      Für mich eine Apfelschorle, bitte.\nKELLNERIN:  Möchten Sie auch etwas essen?\nCAMILLE:    Ja. Was ist die Tagessuppe?\nKELLNERIN:  Heute haben wir Kartoffelsuppe.\nCAMILLE:    Ist die Suppe vegetarisch?\nKELLNERIN:  Nein, leider nicht. Da ist Speck drin.\nCAMILLE:    Dann nehme ich keine Suppe. Ich esse kein Fleisch. Ich nehme den Käsekuchen.\nJONAS:      Und ich nehme einen Apfelkuchen.\n…\nJONAS:      Zahlen, bitte!\nKELLNERIN:  Zusammen oder getrennt?\nJONAS:      Zusammen. Kann ich mit Karte zahlen?\nKELLNERIN:  Ja, natürlich. Das macht vierzehn Euro sechzig.\nJONAS:      Sechzehn, bitte.\nKELLNERIN:  Vielen Dank! Schönen Tag noch!\n```\n\nTraduction : « — Excusez-moi, c'est libre ? — Oui, bien sûr. — Bonjour ! Que voulez-vous boire ? — J'aimerais un cappuccino. — Et pour vous ? — Pour moi, une Apfelschorle, s'il vous plaît. — Voulez-vous aussi manger quelque chose ? — Oui. Quelle est la soupe du jour ? — Aujourd'hui, nous avons une soupe de pommes de terre. — La soupe est-elle végétarienne ? — Non, malheureusement. Il y a des lardons dedans. — Alors je ne prends pas de soupe. Je ne mange pas de viande. Je prends le gâteau au fromage blanc. — Et moi, je prends un gâteau aux pommes. … — L'addition, s'il vous plaît ! — Ensemble ou séparément ? — Ensemble. Je peux payer par carte ? — Oui, bien sûr. Ça fait quatorze euros soixante. — Seize, s'il vous plaît. — Merci beaucoup ! Bonne journée ! »\n\n## À retenir\n\n- Commander : *Ich möchte… / Ich hätte gern… / Ich nehme…* + accusatif (*einen Kaffee*).\n- Payer : *Zahlen, bitte! — Zusammen oder getrennt? — Das macht… — Stimmt so.*\n- *bekommen* = recevoir ; *Ich bin satt* = je n'ai plus faim.\n- ***kein*** devant un nom avec *ein* ou sans article : *kein Fleisch, keine Zeit, keinen Kaffee*.\n- ***nicht*** pour le reste ; en fin de phrase pour nier toute la phrase, devant un adjectif, un lieu ou un adverbe.\n- *nichts* = rien ; *noch nicht* = pas encore ; *nicht mehr / kein… mehr* = ne… plus.\n\n## Exercices\n\n### Exercice 1 — *nicht* ou *kein* ?\n\nMettez à la forme négative : (a) *Ich habe Hunger.* (b) *Das Restaurant ist teuer.* (c) *Wir trinken Wein.* (d) *Ich nehme einen Salat.* (e) *Er kommt heute.* (f) *Ich kenne die Kellnerin.* (g) *Sie hat eine Schwester.*\n\n```solution-text\n(a) Ich habe keinen Hunger.          (der Hunger, sans article → keinen)\n(b) Das Restaurant ist nicht teuer.  (adjectif)\n(c) Wir trinken keinen Wein.         (der Wein, sans article → keinen)\n(d) Ich nehme keinen Salat.          (einen → keinen)\n(e) Er kommt heute nicht.            (verbe, nicht en fin de phrase)\n(f) Ich kenne die Kellnerin nicht.   (article défini → nicht)\n(g) Sie hat keine Schwester.         (eine → keine)\n```\n\n### Exercice 2 — Commandez\n\nVous êtes au restaurant avec un ami. Écrivez ce que vous dites pour : (a) demander si une table est libre ; (b) commander une eau gazeuse pour vous et un thé pour votre ami ; (c) dire que vous ne mangez pas de poisson ; (d) demander l'addition ; (e) payer séparément.\n\n```solution-text\n(a) Entschuldigung, ist hier noch frei? (ou : Haben Sie einen Tisch für zwei Personen?)\n(b) Ich hätte gern ein Wasser mit Kohlensäure, und für meinen Freund einen Tee, bitte.\n(c) Ich esse keinen Fisch.\n(d) Die Rechnung, bitte! (ou : Zahlen, bitte!)\n(e) Getrennt, bitte.\n```\n\n### Exercice 3 — Répondez\n\nRépondez par une phrase complète : (a) *Trinken Sie Kaffee?* (non) (b) *Ist die Suppe gut?* (non) (c) *Haben Sie keinen Hunger?* (si) (d) *Essen Sie Fleisch?* (non, du poisson)\n\n```solution-text\n(a) Nein, ich trinke keinen Kaffee.\n(b) Nein, die Suppe ist nicht gut.\n(c) Doch, ich habe Hunger.\n(d) Nein, ich esse kein Fleisch, sondern Fisch.\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "9f0c7ca8-3c0b-5e0f-b251-d3459fc76059",
+     "slug": "achats-verbes-modalite",
+     "title": "Faire des achats",
+     "summary": "Magasins, vêtements, quantités et verbes « können, müssen, wollen, möchten ».",
+     "content_md": "## Les magasins\n\n| Allemand | Français |\n|---|---|\n| *die Bäckerei* | la boulangerie |\n| *die Metzgerei* | la boucherie-charcuterie |\n| *der Supermarkt* | le supermarché |\n| *der Markt* | le marché |\n| *die Apotheke* | la pharmacie (médicaments) |\n| *die Drogerie* | la droguerie (hygiène, cosmétiques, produits ménagers) |\n| *das Kaufhaus* | le grand magasin |\n| *die Buchhandlung* | la librairie |\n| *der Kiosk* | le kiosque (journaux, boissons, en-cas) |\n\n> Piège : on achète les médicaments à l'*Apotheke*. La *Drogerie* vend du dentifrice, du shampoing ou des produits ménagers, mais pas de médicaments sur ordonnance.\n\nEn Allemagne, la plupart des magasins sont **fermés le dimanche**, avec des exceptions (par exemple certains commerces des grandes gares). Prévoyez vos courses le samedi.\n\n## Les quantités\n\nEntre une quantité et le produit, l'allemand ne met **pas** de « de » :\n\n```text\nein Kilo Tomaten               un kilo de tomates\nein Pfund Kirschen             une livre (500 g) de cerises\nzweihundert Gramm Käse         deux cents grammes de fromage\nein Liter Milch                un litre de lait\neine Flasche Wasser            une bouteille d'eau\neine Packung Nudeln            un paquet de pâtes\nein Stück Kuchen               une part de gâteau\n```\n\nÀ la caisse : *Brauchen Sie eine Tüte?* (Vous avez besoin d'un sac ?) — *Nein, danke.* Et le vendeur au marché : *Sonst noch etwas?* (Autre chose ?) — *Nein, danke, das ist alles.* (Non, merci, c'est tout.)\n\n## Les vêtements\n\n| Allemand | Français |\n|---|---|\n| *die Hose* | le pantalon |\n| *die Jeans* | le jean |\n| *das Hemd* | la chemise |\n| *die Bluse* | le chemisier |\n| *das T-Shirt* | le tee-shirt |\n| *der Pullover* (*der Pulli*) | le pull |\n| *die Jacke* / *der Mantel* | la veste / le manteau |\n| *das Kleid* / *der Rock* | la robe / la jupe |\n| *die Schuhe* (pluriel) | les chaussures |\n\n*die Größe* = la taille ; *die Farbe* = la couleur ; *zu* + adjectif = trop : *zu groß* (trop grand), *zu klein*, *zu teuer*.\n\n## Dans un magasin de vêtements\n\n```text\nVERKÄUFERIN:  Guten Tag! Kann ich Ihnen helfen?\nKUNDE:        Ja, ich suche einen Pullover.\nVERKÄUFERIN:  Welche Größe brauchen Sie?\nKUNDE:        Größe M.\nVERKÄUFERIN:  Und welche Farbe?\nKUNDE:        Blau oder grau.\nVERKÄUFERIN:  Hier, bitte. Dieser Pullover ist sehr schön.\nKUNDE:        Kann ich ihn anprobieren?\nVERKÄUFERIN:  Ja, natürlich. Die Umkleidekabine ist da hinten.\n…\nKUNDE:        Er ist ein bisschen zu klein. Haben Sie ihn auch in L?\nVERKÄUFERIN:  Ja, hier.\nKUNDE:        Der passt. Was kostet er?\nVERKÄUFERIN:  Neununddreißig Euro neunzig.\nKUNDE:        Gut, ich nehme ihn. Kann ich mit Karte zahlen?\nVERKÄUFERIN:  Ja, gern.\n```\n\nTraduction : « — Bonjour ! Je peux vous aider ? — Oui, je cherche un pull. — Quelle taille vous faut-il ? — Taille M. — Et quelle couleur ? — Bleu ou gris. — Voici. Ce pull est très beau. — Je peux l'essayer ? — Oui, bien sûr. La cabine d'essayage est là-bas au fond. … — Il est un peu trop petit. Vous l'avez aussi en L ? — Oui, voici. — Celui-là me va. Combien coûte-t-il ? — Trente-neuf euros quatre-vingt-dix. — Bien, je le prends. Je peux payer par carte ? — Oui, volontiers. »\n\n*Der Pullover* est masculin : on le reprend par *ihn* (accusatif) et *er* (sujet). *Kann ich Ihnen helfen?* contient *Ihnen*, une forme que vous découvrirez au module 5 : retenez la phrase entière.\n\n## Les verbes de modalité\n\nLes verbes de modalité expriment la capacité, l'obligation, la volonté ou le souhait. Quatre sont indispensables :\n\n| | *können* (pouvoir) | *müssen* (devoir) | *wollen* (vouloir) | *möchten* (voudrais) |\n|---|---|---|---|---|\n| *ich* | *kann* | *muss* | *will* | *möchte* |\n| *du* | *kannst* | *musst* | *willst* | *möchtest* |\n| *er / sie / es* | *kann* | *muss* | *will* | *möchte* |\n| *wir* | *können* | *müssen* | *wollen* | *möchten* |\n| *ihr* | *könnt* | *müsst* | *wollt* | *möchtet* |\n| *sie / Sie* | *können* | *müssen* | *wollen* | *möchten* |\n\nDeux particularités : la forme *ich* et la forme *er* sont **identiques** (*ich kann, er kann* : pas de -t) ; et *können, müssen, wollen* changent de voyelle **au singulier**.\n\n## La construction : verbe en 2e position, infinitif à la fin\n\nLe verbe de modalité est conjugué et se place en 2e position ; le verbe principal reste **à l'infinitif** et part **à la fin de la phrase**. Ces deux verbes forment comme une parenthèse autour du reste de la phrase.\n\n```text\nIch      kann     heute nicht            kommen.\nWir      müssen   noch Brot              kaufen.\nEr       will     ein neues Handy        kaufen.\nIch      möchte   einen Tisch            reservieren.\nKann     ich      mit Karte              zahlen?\nWas      möchten  Sie                    trinken?\n```\n\nTraductions : « Je ne peux pas venir aujourd'hui. Nous devons encore acheter du pain. Il veut acheter un nouveau portable. Je voudrais réserver une table. Je peux payer par carte ? Que voulez-vous boire ? »\n\n- *nicht* se place **devant l'infinitif** : *Ich kann heute nicht kommen.*\n- Dans une subordonnée avec *weil* ou *dass*, le verbe de modalité conjugué va tout à la fin, après l'infinitif : *…, weil ich arbeiten muss.*\n- Quand le sens est évident, l'infinitif peut disparaître : *Ich muss nach Hause.* (Je dois rentrer.) *Ich kann Deutsch.* (Je sais parler allemand.)\n\n## Le sens de chaque verbe\n\n**können** : la capacité, la possibilité, et la permission dans une question.\n\n```text\nIch kann schwimmen.             Je sais nager.\nHier kann man gut essen.        Ici, on mange bien. (man = on)\nKann ich Ihnen helfen?          Je peux vous aider ?\n```\n\n**müssen** : l'obligation, la nécessité.\n\n```text\nIch muss morgen arbeiten.       Je dois travailler demain.\nDu musst nicht kommen.          Tu n'es pas obligé de venir.\n```\n\n> Piège important : *nicht müssen* signifie « **ne pas être obligé** », et non « ne pas devoir ». Pour une interdiction, l'allemand utilise un autre verbe de modalité, *dürfen* (avoir le droit) : *Hier darf man nicht rauchen.* (Ici, il est interdit de fumer.) Retenez cette phrase comme modèle.\n\n**wollen** : une volonté ferme, un projet.\n\n```text\nIch will Deutsch lernen.        Je veux apprendre l'allemand.\nWir wollen im Sommer nach Wien fahren.   Nous voulons aller à Vienne cet été.\n```\n\n**möchten** : un souhait poli, l'équivalent de « je voudrais ». Il peut aussi s'employer directement avec un nom : *Ich möchte einen Kaffee.*\n\n> Piège : dans un magasin ou un restaurant, *Ich will…* sonne **brusque**, comme « je veux ! ». Préférez *Ich möchte…* ou *Ich hätte gern…*. Et ne confondez pas *will* avec le *will* anglais du futur : *Ich will kommen* = je **veux** venir.\n\n## À retenir\n\n- *die Apotheke* (médicaments) ≠ *die Drogerie* ; quantités sans « de » : *ein Kilo Tomaten*.\n- *Kann ich Ihnen helfen? — Ich suche… — Kann ich ihn anprobieren? — Ich nehme ihn.*\n- *können, müssen, wollen, möchten* : *ich* = *er* (*ich kann, er kann*).\n- Verbe de modalité conjugué en 2e position, **infinitif à la fin** ; *nicht* devant l'infinitif.\n- *nicht müssen* = ne pas être obligé ; interdiction : *nicht dürfen*.\n- *möchten* (poli) plutôt que *wollen* (direct) pour demander.\n\n## Exercices\n\n### Exercice 1 — Conjuguez\n\nComplétez : (a) *___ du schwimmen?* (können) (b) *Er ___ heute arbeiten.* (müssen) (c) *Wir ___ einen Kaffee.* (möchten) (d) *Lena ___ Ärztin werden.* (wollen) (e) *___ ihr morgen kommen?* (können) (f) *Ich ___ noch einkaufen.* (müssen)\n\n```solution-text\n(a) Kannst du schwimmen?\n(b) Er muss heute arbeiten.\n(c) Wir möchten einen Kaffee.\n(d) Lena will Ärztin werden.     (werden = devenir)\n(e) Könnt ihr morgen kommen?\n(f) Ich muss noch einkaufen.     (ich muss, sans -t)\n```\n\n### Exercice 2 — Construisez la phrase\n\nRemettez dans l'ordre : (a) *kann / ich / mit Karte / zahlen / ?* (b) *müssen / wir / Brot / kaufen / noch* (c) *nicht / heute / kommen / kann / ich* (d) *möchte / ich / anprobieren / die Jacke*\n\n```solution-text\n(a) Kann ich mit Karte zahlen?\n(b) Wir müssen noch Brot kaufen.\n(c) Ich kann heute nicht kommen.\n(d) Ich möchte die Jacke anprobieren.\nL'infinitif est toujours à la fin ; nicht se place devant lui.\n```\n\n### Exercice 3 — Quel verbe ?\n\nTraduisez : (a) Je voudrais un kilo de pommes. (b) Tu n'es pas obligé de payer. (c) Ici, on ne peut pas payer par carte. (d) Nous voulons acheter une voiture. (e) Je sais parler un peu allemand.\n\n```solution-text\n(a) Ich möchte ein Kilo Äpfel. (ou : Ich hätte gern ein Kilo Äpfel.)\n(b) Du musst nicht bezahlen.\n(c) Hier kann man nicht mit Karte zahlen.\n(d) Wir wollen ein Auto kaufen.\n(e) Ich kann ein bisschen Deutsch sprechen. (ou : Ich spreche ein bisschen Deutsch.)\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "bf54a73f-7cf0-5a53-8328-945a502873d7",
+     "slug": "verbes-separables",
+     "title": "Les verbes à particule séparable",
+     "summary": "« aufstehen, anrufen, einkaufen… », journée type et préfixes inséparables.",
+     "content_md": "## Des verbes en deux morceaux\n\nBeaucoup de verbes allemands très courants sont formés d'une **particule** (souvent une préposition) et d'un verbe de base. Au présent, dans une phrase principale, la particule **se détache et part à la fin de la phrase**.\n\n```text\naufstehen (se lever)    → Ich stehe um sieben Uhr auf.\nanrufen (téléphoner)    → Ich rufe meine Mutter an.\neinkaufen (faire les courses) → Wir kaufen am Samstag ein.\n```\n\nTraductions : « Je me lève à sept heures. J'appelle ma mère. Nous faisons les courses samedi. »\n\nLe verbe de base se conjugue normalement, avec ses éventuels changements de voyelle : *fernsehen → er sieht fern* ; *anfangen → er fängt an*.\n\n## Les verbes séparables les plus utiles\n\n| Infinitif | Sens | Exemple |\n|---|---|---|\n| *aufstehen* | se lever | *Ich stehe früh auf.* |\n| *anrufen* | téléphoner à | *Ich rufe dich morgen an.* |\n| *einkaufen* | faire les courses | *Er kauft im Supermarkt ein.* |\n| *fernsehen* | regarder la télévision | *Sie sieht abends fern.* |\n| *anfangen* | commencer | *Der Film fängt um acht an.* |\n| *aufhören* | arrêter, finir | *Wir hören um fünf auf.* |\n| *mitkommen* | venir avec | *Kommst du mit?* |\n| *einladen* | inviter | *Ich lade dich ein.* (*er lädt ein*) |\n| *abholen* | aller chercher | *Ich hole dich am Bahnhof ab.* |\n| *ankommen* | arriver | *Der Zug kommt um 10 Uhr an.* |\n| *abfahren* | partir (véhicule) | *Der Bus fährt um 9 Uhr ab.* (*er fährt ab*) |\n| *mitbringen* | apporter | *Ich bringe Brot mit.* |\n| *aufräumen* | ranger | *Ich räume mein Zimmer auf.* |\n| *aufmachen* / *zumachen* | ouvrir / fermer | *Machst du bitte das Fenster auf?* |\n\n> Piège : *anrufen* est suivi de l'**accusatif** : *Ich rufe dich an*, *Ich rufe meinen Bruder an* (j'appelle **mon** frère), alors que le français dit « téléphoner **à** quelqu'un ».\n\n**Prononciation** : la particule séparable porte **toujours l'accent** : *AUF-stehen*, *AN-rufen*, *EIN-kaufen*, *FERN-sehen*.\n\n## Où va la particule ?\n\n| Type de phrase | Exemple |\n|---|---|\n| Déclarative | *Ich stehe um sieben Uhr **auf**.* |\n| Question fermée | *Kommst du **mit**?* |\n| Question avec mot interrogatif | *Wann fängt der Film **an**?* |\n| Négation | *Ich rufe dich heute nicht **an**.* (*nicht* devant la particule) |\n| Avec un verbe de modalité | *Ich muss morgen früh **aufstehen**.* (infinitif entier, en un mot, à la fin) |\n| Après *weil* / *dass* | *…, weil ich früh **aufstehe**.* (verbe reformé, à la fin) |\n| Impératif poli | *Rufen Sie mich bitte **an**!* |\n\nRetenez le principe : **verbe conjugué en 2e position, particule tout à la fin** ; mais à l'infinitif et dans une subordonnée, le verbe se **ressoude** en un seul mot.\n\n## Les préfixes inséparables\n\nCertains préfixes ne se séparent **jamais** du verbe et ne sont **jamais accentués** : ***be-, ver-, er-, ent-, emp-, ge-, zer-, miss-***.\n\n| Infinitif | Sens | Exemple |\n|---|---|---|\n| *bezahlen* | payer | *Ich bezahle die Rechnung.* |\n| *besuchen* | rendre visite à | *Wir besuchen unsere Oma.* |\n| *bekommen* | recevoir | *Ich bekomme viele E-Mails.* |\n| *verstehen* | comprendre | *Ich verstehe dich nicht.* |\n| *verkaufen* | vendre | *Er verkauft sein Auto.* |\n| *erklären* | expliquer | *Können Sie das erklären?* |\n| *empfehlen* | recommander | *Was empfehlen Sie?* (*er empfiehlt*) |\n\n> Piège : un préfixe peut changer complètement le sens. *kaufen* = acheter ; *einkaufen* = faire les courses (séparable) ; *verkaufen* = vendre (inséparable).\n\n## La journée de Jonas\n\n```text\nJonas steht um halb sieben auf. Er frühstückt schnell und fährt um Viertel nach sieben los.\nDie Arbeit fängt um acht Uhr an. Mittags ruft er seine Mutter an.\nUm fünf hört er auf. Dann kauft er im Supermarkt ein.\nAbends holt er seine Freundin ab. Manchmal lädt er Freunde ein und kocht für sie.\nUm elf sieht er noch ein bisschen fern, und um Mitternacht schläft er ein.\n```\n\nTraduction : « Jonas se lève à six heures et demie. Il prend rapidement son petit déjeuner et part à sept heures et quart. Le travail commence à huit heures. Le midi, il appelle sa mère. À cinq heures, il arrête. Ensuite, il fait les courses au supermarché. Le soir, il va chercher sa copine. Parfois, il invite des amis et cuisine pour eux. À onze heures, il regarde encore un peu la télévision, et à minuit il s'endort. »\n\nDeux nouveaux verbes séparables : *losfahren* (partir, démarrer) et *einschlafen* (s'endormir). Notez aussi *halb sieben* = 6 h 30 : le piège de l'heure du module 2 !\n\n## Un dialogue : une invitation\n\n```text\nJONAS:    Hallo Camille, hier ist Jonas. Was machst du heute Abend?\nCAMILLE:  Noch nichts. Warum?\nJONAS:    Ich koche für ein paar Freunde. Ich lade dich ein!\nCAMILLE:  Oh, gern! Wann fängt das Essen an?\nJONAS:    Um sieben. Kannst du Brot mitbringen?\nCAMILLE:  Klar! Ich kaufe nach der Arbeit ein.\nJONAS:    Super. Danach gehen wir vielleicht ins Kino. Kommst du mit?\nCAMILLE:  Mal sehen. Ich muss morgen früh aufstehen.\nJONAS:    Kein Problem. Bis heute Abend!\nCAMILLE:  Bis dann! Tschüss!\n```\n\nTraduction : « — Salut Camille, c'est Jonas. Qu'est-ce que tu fais ce soir ? — Rien encore. Pourquoi ? — Je fais à manger pour quelques amis. Je t'invite ! — Oh, avec plaisir ! À quelle heure commence le repas ? — À sept heures. Tu peux apporter du pain ? — Bien sûr ! Je fais les courses après le travail. — Super. Après, on ira peut-être au cinéma. Tu viens avec nous ? — On verra. Je dois me lever tôt demain. — Pas de problème. À ce soir ! — À tout à l'heure ! Salut ! »\n\nAu téléphone, on se présente avec *Hier ist…* (Ici…, c'est…). *Ins Kino* (au cinéma) et *nach der Arbeit* (après le travail) sont à retenir comme des formules.\n\n## À retenir\n\n- Verbes séparables : la particule part **à la fin** de la phrase principale : *Ich stehe um sieben auf.*\n- Avec un verbe de modalité ou après *weil / dass*, le verbe se **ressoude** à la fin : *Ich muss aufstehen* ; *…, weil ich aufstehe*.\n- *nicht* se place devant la particule : *Ich rufe dich nicht an.*\n- La particule séparable est accentuée (*AN-rufen*) ; les préfixes *be-, ver-, er-, ent-, emp-, ge-, zer-, miss-* sont inséparables et non accentués.\n- *anrufen* + accusatif : *Ich rufe dich an.*\n- *kaufen* / *einkaufen* / *verkaufen* : un préfixe change le sens.\n\n## Exercices\n\n### Exercice 1 — Placez la particule\n\nFaites une phrase au présent avec les éléments donnés : (a) *ich / aufstehen / um sechs Uhr* (b) *der Zug / ankommen / um 14 Uhr* (c) *er / fernsehen / abends* (d) *wir / einkaufen / am Samstag* (e) *wann / anfangen / der Kurs / ?*\n\n```solution-text\n(a) Ich stehe um sechs Uhr auf.\n(b) Der Zug kommt um 14 Uhr an.\n(c) Er sieht abends fern.          (ou : Abends sieht er fern.)\n(d) Wir kaufen am Samstag ein.     (ou : Am Samstag kaufen wir ein.)\n(e) Wann fängt der Kurs an?        (anfangen → fängt an)\n```\n\n### Exercice 2 — Avec un verbe de modalité\n\nTransformez avec le verbe indiqué : (a) *Ich rufe meine Mutter an.* (müssen) (b) *Kommst du mit?* (wollen) (c) *Er holt seine Tochter ab.* (können) (d) *Wir laden Lena ein.* (möchten)\n\n```solution-text\n(a) Ich muss meine Mutter anrufen.\n(b) Willst du mitkommen?\n(c) Er kann seine Tochter abholen.\n(d) Wir möchten Lena einladen.\n```\n\n### Exercice 3 — Avec *weil*\n\nComplétez avec une subordonnée en *weil* : (a) *Ich bin müde, weil ich jeden Tag um fünf Uhr … (aufstehen).* (b) *Ich kann nicht kommen, weil ich noch … (einkaufen / müssen).* (c) *Camille ist froh, weil Jonas sie … (einladen).*\n\n```solution-text\n(a) Ich bin müde, weil ich jeden Tag um fünf Uhr aufstehe.\n(b) Ich kann nicht kommen, weil ich noch einkaufen muss.\n(c) Camille ist froh, weil Jonas sie einlädt.\nDans la subordonnée, le verbe se ressoude et se place à la fin.\n```",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "ec42f669-212a-57d0-91e2-49b65737a225",
+    "title": "Quiz — Au café, dans les magasins, au fil de la journée",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "0b192374-9514-5573-9444-c038aca2c14c",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle est la façon la plus polie de commander un café ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f3c6c597-c48c-5cc0-ad85-d5c139836138",
+        "position": 1,
+        "label": "Ich will Kaffee!"
+       },
+       {
+        "id": "e937012c-dc38-522d-98bd-9f1434d1b1ef",
+        "position": 2,
+        "label": "Ich hätte gern einen Kaffee."
+       },
+       {
+        "id": "44fdfe8d-f7df-5455-a829-a42458cfe4c7",
+        "position": 3,
+        "label": "Gib mir Kaffee."
+       },
+       {
+        "id": "0d0528d3-996a-53df-be0c-cf0888af9187",
+        "position": 4,
+        "label": "Ich bin ein Kaffee."
+       }
+      ],
+      "correct": [
+       "e937012c-dc38-522d-98bd-9f1434d1b1ef"
+      ],
+      "explanation": "« Ich hätte gern… » (ou « Ich möchte… ») est la formule polie habituelle. « Ich will » sonne brusque, et « Gib mir » est un ordre familier."
+     },
+     {
+      "id": "ec0704eb-c8ae-5e02-94c0-93799b8afa63",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment dire « Je ne mange pas de viande » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5a801bf3-bfce-52e2-a3d1-c165cf786dea",
+        "position": 1,
+        "label": "Ich esse nicht Fleisch."
+       },
+       {
+        "id": "e9ab9081-2ac0-5a58-957a-343d801f6df3",
+        "position": 2,
+        "label": "Ich nicht esse Fleisch."
+       },
+       {
+        "id": "79afa2e1-f527-5312-8571-d6ab313ebe19",
+        "position": 3,
+        "label": "Ich esse keinen Fleisch."
+       },
+       {
+        "id": "e1e0d5dd-6d84-554f-b29f-a11516eafc67",
+        "position": 4,
+        "label": "Ich esse kein Fleisch."
+       }
+      ],
+      "correct": [
+       "e1e0d5dd-6d84-554f-b29f-a11516eafc67"
+      ],
+      "explanation": "Un nom employé sans article se nie avec kein. Fleisch est neutre (das Fleisch) : à l'accusatif, kein ne prend pas de terminaison."
+     },
+     {
+      "id": "ae10c8c3-6ab2-5a50-861e-6a61a3df7156",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Complétez à la forme négative : « Ich trinke ___ Kaffee. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "18f74d28-e6b9-59b7-8c45-100e7c4a9a75",
+        "position": 1,
+        "label": "kein"
+       },
+       {
+        "id": "e3b60a1c-9a55-5450-8c93-cd13b8b720a5",
+        "position": 2,
+        "label": "keine"
+       },
+       {
+        "id": "8317a6f4-cada-5783-bb79-4503adafe926",
+        "position": 3,
+        "label": "keinen"
+       },
+       {
+        "id": "c2ff9643-bd4d-5574-af19-68b1a68d7dc4",
+        "position": 4,
+        "label": "nicht"
+       }
+      ],
+      "correct": [
+       "8317a6f4-cada-5783-bb79-4503adafe926"
+      ],
+      "explanation": "der Kaffee est masculin et complément d'objet direct : à l'accusatif masculin, kein devient « keinen »."
+     },
+     {
+      "id": "4abfecb7-5259-50f3-b6a1-23014d09fd77",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Comment dire « Je ne viens pas aujourd'hui » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b51b5ec3-2b27-5df9-8e1c-b7147738c6e8",
+        "position": 1,
+        "label": "Ich komme heute nicht."
+       },
+       {
+        "id": "338492c5-b903-568e-96f2-536ed3c2c18f",
+        "position": 2,
+        "label": "Ich nicht komme heute."
+       },
+       {
+        "id": "170967f8-cc52-5170-9a96-a12fafe0c545",
+        "position": 3,
+        "label": "Nicht komme ich heute."
+       },
+       {
+        "id": "98f0ef2a-cd80-564f-86c1-2ab906c39e35",
+        "position": 4,
+        "label": "Ich heute komme nicht."
+       }
+      ],
+      "correct": [
+       "b51b5ec3-2b27-5df9-8e1c-b7147738c6e8"
+      ],
+      "explanation": "Pour nier toute la phrase, nicht se place à la fin, après le complément de temps, et le verbe reste en 2e position."
+     },
+     {
+      "id": "619999e1-4f5f-520e-8b99-af1ec1f80eaf",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Quelles phrases sont correctes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fd90250f-5934-5bcf-9f0e-88c9d170edb4",
+        "position": 1,
+        "label": "Ich kann heute nicht kommen."
+       },
+       {
+        "id": "ce1fb008-155a-5baa-bfea-9ca100048e4b",
+        "position": 2,
+        "label": "Ich kann kommen heute nicht."
+       },
+       {
+        "id": "4c28b126-29b7-54e6-a805-c3c988b068eb",
+        "position": 3,
+        "label": "Wir müssen morgen früh aufstehen."
+       },
+       {
+        "id": "55543976-b3f1-55db-9248-06e14c4025da",
+        "position": 4,
+        "label": "Er will ein neues Handy kaufen."
+       }
+      ],
+      "correct": [
+       "fd90250f-5934-5bcf-9f0e-88c9d170edb4",
+       "4c28b126-29b7-54e6-a805-c3c988b068eb",
+       "55543976-b3f1-55db-9248-06e14c4025da"
+      ],
+      "explanation": "Avec un verbe de modalité, le verbe conjugué est en 2e position et l'infinitif à la fin ; nicht se place devant l'infinitif. « Ich kann kommen heute nicht » ne respecte pas cette règle."
+     },
+     {
+      "id": "7e25e943-8534-52bd-97a6-301ce4ec4868",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que signifie « Du musst nicht kommen » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0755a6e0-86d5-50a1-b555-6b9a8933af3a",
+        "position": 1,
+        "label": "Tu n'as pas le droit de venir."
+       },
+       {
+        "id": "9176e400-4a5f-5513-94a5-497bcb5b2e69",
+        "position": 2,
+        "label": "Tu n'es pas obligé de venir."
+       },
+       {
+        "id": "7746c0cf-52e0-5e2e-821c-30afd62d41c4",
+        "position": 3,
+        "label": "Tu ne peux pas venir."
+       },
+       {
+        "id": "4c8fe10c-045e-5f27-a030-516bf31e1d5e",
+        "position": 4,
+        "label": "Tu ne veux pas venir."
+       }
+      ],
+      "correct": [
+       "9176e400-4a5f-5513-94a5-497bcb5b2e69"
+      ],
+      "explanation": "nicht müssen signifie « ne pas être obligé ». Une interdiction s'exprime avec nicht dürfen : « Du darfst nicht kommen »."
+     },
+     {
+      "id": "051ced3e-6f60-55be-a668-63f98bbc089d",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Complétez : « Er ___ gut schwimmen. » (können)",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "603b7d9d-1cff-5600-8d15-ecf9182e2a70",
+        "position": 1,
+        "label": "kannt"
+       },
+       {
+        "id": "087f438f-da41-54d0-9bf8-90c91bdec55a",
+        "position": 2,
+        "label": "könnt"
+       },
+       {
+        "id": "234cb3be-77cc-59db-a6d4-572a727b6ca8",
+        "position": 3,
+        "label": "kann"
+       },
+       {
+        "id": "a28012de-fca0-5b88-a9ff-0b78b09f89ef",
+        "position": 4,
+        "label": "kannst"
+       }
+      ],
+      "correct": [
+       "234cb3be-77cc-59db-a6d4-572a727b6ca8"
+      ],
+      "explanation": "Pour les verbes de modalité, la forme de er est identique à celle de ich, sans -t : ich kann, er kann."
+     },
+     {
+      "id": "d8c65f90-462d-583a-ab3a-866429c95dc8",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Comment dire « Je me lève à sept heures » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "35a91ebc-1b0f-50c2-a5bb-23a851f93ba6",
+        "position": 1,
+        "label": "Ich stehe um sieben Uhr auf."
+       },
+       {
+        "id": "89c51158-3f44-537e-a960-95993fafa4d2",
+        "position": 2,
+        "label": "Ich aufstehe um sieben Uhr."
+       },
+       {
+        "id": "103c8be3-66e0-52dc-bd5f-c4a8177e0e50",
+        "position": 3,
+        "label": "Ich stehe auf um sieben Uhr."
+       },
+       {
+        "id": "b7e0c327-039e-52eb-bae2-57264ca7d90b",
+        "position": 4,
+        "label": "Um sieben Uhr ich stehe auf."
+       }
+      ],
+      "correct": [
+       "35a91ebc-1b0f-50c2-a5bb-23a851f93ba6"
+      ],
+      "explanation": "aufstehen est un verbe séparable : le verbe conjugué « stehe » est en 2e position et la particule « auf » part tout à la fin de la phrase."
+     },
+     {
+      "id": "4e5db215-9ffb-5cc9-b3d0-05bb20faca57",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "Le verbe « bekommen » signifie « devenir ».",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bf476c55-bf91-506a-9eb7-8c525c0bceeb",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "d0a35988-9b47-5c2a-b2a4-8e00975134be",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "d0a35988-9b47-5c2a-b2a4-8e00975134be"
+      ],
+      "explanation": "bekommen signifie « recevoir » (Ich bekomme einen Kaffee : on va me servir un café). « Devenir » se dit werden."
+     },
+     {
+      "id": "d2dde003-f183-50ed-95ad-e7a39b2a0fc4",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Complétez : « Ich gehe früh ins Bett, weil ich morgen früh ___. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7bb12053-77f0-5a01-8b8c-28755727d0a8",
+        "position": 1,
+        "label": "muss aufstehen"
+       },
+       {
+        "id": "a68ef5cd-494f-538b-bfa8-3a3fa49ca148",
+        "position": 2,
+        "label": "stehe auf muss"
+       },
+       {
+        "id": "72955f2f-6f70-53a9-9ad5-857be14d3d8d",
+        "position": 3,
+        "label": "aufstehe muss"
+       },
+       {
+        "id": "5511f0c1-b2a7-5b48-b7a4-3785ddbd4788",
+        "position": 4,
+        "label": "aufstehen muss"
+       }
+      ],
+      "correct": [
+       "5511f0c1-b2a7-5b48-b7a4-3785ddbd4788"
+      ],
+      "explanation": "Dans une subordonnée avec weil, le verbe conjugué (muss) va à la fin, après l'infinitif ; le verbe séparable reste soudé à l'infinitif : « aufstehen muss »."
+     }
+    ]
+   }
+  },
+  {
+   "id": "37061021-7585-5a43-b99e-8259280d9608",
+   "position": 5,
+   "title": "En ville, chez soi, au travail",
+   "description": "Transports et directions avec le datif, logement, travail, puis mini-projet de dialogue complet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "75388c0c-bb08-5b3e-846c-4bff11ddfe81",
+     "slug": "transports-directions",
+     "title": "Transports et directions",
+     "summary": "Billets, gare, demander son chemin, datif et prépositions fréquentes.",
+     "content_md": "## Les moyens de transport\n\n| Allemand | Français |\n|---|---|\n| *der Zug* | le train |\n| *der Bus* | le bus |\n| *die U-Bahn* | le métro |\n| *die S-Bahn* | le train de banlieue (RER) |\n| *die Straßenbahn* | le tramway |\n| *das Auto* | la voiture |\n| *das Fahrrad* (*das Rad*) | le vélo |\n| *das Taxi* | le taxi |\n| *das Flugzeug* | l'avion |\n| *zu Fuß* | à pied |\n\nPour dire comment on se déplace, on utilise ***mit*** + **datif** (un nouveau cas, expliqué ci-dessous) :\n\n```text\nIch fahre mit dem Zug.            Je prends le train.\nSie fährt mit der U-Bahn.         Elle prend le métro.\nWir fahren mit dem Fahrrad.       Nous y allons à vélo.\nIch gehe zu Fuß.                  J'y vais à pied.\n```\n\n> Piège : *gehen* signifie aller **à pied**. Dès qu'il y a un véhicule, on dit ***fahren*** : *Ich fahre mit dem Bus* (et non *Ich gehe mit dem Bus*).\n\n## Le datif : initiation\n\nLe **datif** est le troisième cas de l'allemand. Il sert notamment pour le complément d'attribution (« à qui ? ») et **après certaines prépositions**. À ce niveau, retenez surtout les formes de l'article :\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| nominatif | *der / ein* | *die / eine* | *das / ein* | *die* |\n| accusatif | *den / einen* | *die / eine* | *das / ein* | *die* |\n| **datif** | ***dem / einem*** | ***der / einer*** | ***dem / einem*** | ***den*** + nom en **-n** |\n\n- Les possessifs et *kein* suivent *ein* : *meinem*, *meiner*, *keinem*…\n- Au pluriel, le nom prend un **-n**, sauf s'il finit déjà par **-n** ou par **-s** : *mit den Kindern*, *mit den Freunden*, mais *mit den Autos*. C'est ce qui explique *seit zwei Jahren* (module 3).\n\n**Les pronoms au datif** : *mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen*. Vous les connaissez déjà dans des formules : *Wie geht es dir / Ihnen?* ; *Kann ich Ihnen helfen?* ; *Das schmeckt mir.* (Ça me plaît, c'est bon) ; *Das gefällt mir.* (Ça me plaît.)\n\n## Les prépositions toujours suivies du datif\n\nSept prépositions sont **toujours** suivies du datif : ***aus, bei, mit, nach, seit, von, zu***. Les apprenants allemands les récitent dans cet ordre, comme une comptine : retenez-les de la même façon.\n\n| Préposition | Sens | Exemple |\n|---|---|---|\n| *aus* | de (origine), hors de | *Er kommt aus der Schweiz.* |\n| *bei* | chez, près de | *Ich wohne bei meiner Tante.* |\n| *mit* | avec, en (moyen) | *Ich fahre mit dem Bus.* |\n| *nach* | après ; vers (ville, pays) | *nach dem Essen* ; *nach Berlin* |\n| *seit* | depuis | *seit einem Jahr* |\n| *von* | de (provenance), de la part de | *Ich komme von der Arbeit.* |\n| *zu* | chez, vers (personne, lieu précis) | *Ich gehe zu meiner Oma.* |\n\n*Gegenüber* (en face de) est aussi suivi du datif : *gegenüber dem Bahnhof*.\n\n**Contractions** très fréquentes :\n\n```text\nzu + dem  → zum      zum Bahnhof (à la gare)\nzu + der  → zur      zur Post (à la poste)\nbei + dem → beim     beim Arzt (chez le médecin)\nvon + dem → vom      vom Bahnhof (de la gare)\nin + dem  → im       im Hotel (à l'hôtel)\nan + dem  → am       am Bahnhof (à la gare, devant la gare)\n```\n\n## Aller quelque part : *nach*, *zu* ou *in* ?\n\n| Destination | Préposition | Exemples |\n|---|---|---|\n| ville, pays **sans article** | *nach* | *nach Berlin*, *nach Frankreich*, *nach Österreich* |\n| la maison | *nach Hause* | *Ich gehe nach Hause.* (Je rentre.) |\n| une personne, un lieu précis | *zu* + datif | *zum Arzt*, *zur Bank*, *zu meinen Eltern* |\n| pays avec article | *in* + accusatif | *in die Schweiz* (en Suisse) |\n| cinéma, ville (le centre) | *in* + accusatif | *ins Kino*, *in die Stadt* |\n\n> Piège : *nach Hause* = **à** la maison, avec mouvement (je rentre) ; *zu Hause* = **à** la maison, sans mouvement (je suis chez moi). *Ich gehe nach Hause. Ich bin zu Hause.*\n\n## Situer un lieu : *Wo?*\n\nPour dire **où se trouve** quelque chose, les prépositions *in, an, auf, neben, vor, hinter, über, unter, zwischen* sont suivies du **datif** :\n\n```text\nDie Apotheke ist neben dem Kino.             La pharmacie est à côté du cinéma.\nDas Hotel ist hinter der Kirche.             L'hôtel est derrière l'église.\nDer Bus hält vor dem Rathaus.                Le bus s'arrête devant la mairie.\nDie Bank ist zwischen der Post und dem Café. La banque est entre la poste et le café.\nIch warte im Bahnhof.                        J'attends dans la gare.\n```\n\nCes mêmes prépositions prennent l'**accusatif** quand elles indiquent une **direction** (*Wohin?*) : *Ich gehe ins Kino* (*in das*). Nous nous limitons ici à quelques formules ; vous approfondirez cette distinction au niveau suivant.\n\n## Demander son chemin\n\n```text\nEntschuldigung, wo ist der Bahnhof?                Excusez-moi, où est la gare ?\nWie komme ich zum Bahnhof?                         Comment aller à la gare ?\nWie komme ich zur Post?                            Comment aller à la poste ?\nGibt es hier in der Nähe eine Apotheke?            Y a-t-il une pharmacie près d'ici ?\nIst das weit?                                      C'est loin ?\n```\n\nLes réponses utilisent l'**impératif de politesse** : le verbe en tête, suivi de *Sie*.\n\n```text\nGehen Sie geradeaus.                           Allez tout droit.\nGehen Sie die erste Straße links.              Prenez la première rue à gauche.\nNehmen Sie die zweite Straße rechts.           Prenez la deuxième rue à droite.\nAn der Ampel gehen Sie rechts.                 Aux feux, allez à droite.\nGehen Sie über die Brücke.                     Traversez le pont.\nDer Bahnhof ist auf der linken Seite.          La gare est sur la gauche.\nDas ist nicht weit, etwa fünf Minuten zu Fuß.  Ce n'est pas loin, environ cinq minutes à pied.\nNehmen Sie den Bus Nummer 5.                   Prenez le bus numéro 5.\nSteigen Sie am Rathaus aus.                    Descendez à la mairie.\n```\n\nVocabulaire utile : *links* (à gauche), *rechts* (à droite), *geradeaus* (tout droit), *die Ampel* (le feu tricolore), *die Kreuzung* (le carrefour), *die Ecke* (le coin), *die Haltestelle* (l'arrêt), *in der Nähe* (à proximité). Les verbes *einsteigen* (monter), *aussteigen* (descendre) et *umsteigen* (changer) sont séparables.\n\n## À la gare\n\n```text\n— Guten Tag! Eine Fahrkarte nach München, bitte.\n— Einfach oder hin und zurück?\n— Hin und zurück, bitte. Zweite Klasse.\n— Wann möchten Sie fahren?\n— Morgen früh. Wann fährt der Zug ab?\n— Um 8:17 Uhr, von Gleis 4.\n— Muss ich umsteigen?\n— Nein, der Zug fährt direkt.\n— Danke schön!\n```\n\nTraduction : « — Bonjour ! Un billet pour Munich, s'il vous plaît. — Aller simple ou aller-retour ? — Aller-retour, s'il vous plaît. Deuxième classe. — Quand voulez-vous partir ? — Demain matin. À quelle heure part le train ? — À 8 h 17, voie 4. — Est-ce que je dois changer ? — Non, le train est direct. — Merci beaucoup ! »\n\nOn achète aussi souvent son billet au distributeur (*der Fahrkartenautomat*) ou en ligne. Sur les panneaux et dans les annonces, vous lirez *die Abfahrt* (le départ), *die Ankunft* (l'arrivée), *das Gleis* (la voie) et *Der Zug hat zehn Minuten Verspätung* (Le train a dix minutes de retard).\n\n## Un dialogue dans la rue\n\n```text\nTOURISTE:  Entschuldigung! Wie komme ich zum Hotel Linde?\nPASSANTE:  Zum Hotel Linde? Gehen Sie hier geradeaus bis zur Kreuzung.\n           Dann gehen Sie links. Das Hotel ist neben dem Museum.\nTOURISTE:  Ist das weit?\nPASSANTE:  Nein, etwa zehn Minuten zu Fuß. Oder Sie nehmen die Straßenbahn,\n           Linie 3, und steigen am Museum aus.\nTOURISTE:  Vielen Dank!\nPASSANTE:  Gern geschehen!\n```\n\nTraduction : « — Excusez-moi ! Comment aller à l'hôtel Linde ? — À l'hôtel Linde ? Allez tout droit jusqu'au carrefour. Ensuite, prenez à gauche. L'hôtel est à côté du musée. — C'est loin ? — Non, environ dix minutes à pied. Ou bien vous prenez le tram, ligne 3, et vous descendez au musée. — Merci beaucoup ! — Je vous en prie ! »\n\n## À retenir\n\n- *mit dem Zug / Bus / Auto*, *mit der U-Bahn / Straßenbahn*, *zu Fuß* ; véhicule → *fahren*.\n- Datif : *dem / einem* (m. et n.), *der / einer* (f.), *den* + **-n** (pl.).\n- *aus, bei, mit, nach, seit, von, zu* (+ *gegenüber*) sont toujours suivis du datif ; *zum, zur, beim, vom, im, am*.\n- *nach* + ville ou pays sans article ; *zu* + personne ou lieu précis ; *nach Hause* (direction) / *zu Hause* (lieu).\n- *Wie komme ich zum… / zur…?* — *Gehen Sie geradeaus, dann links / rechts.*\n- Gare : *eine Fahrkarte nach…, einfach / hin und zurück, Gleis, umsteigen, Verspätung*.\n\n## Exercices\n\n### Exercice 1 — *zum* ou *zur* ?\n\nComplétez : *Wie komme ich ___ …?* (a) *der Bahnhof* (b) *die Post* (c) *das Rathaus* (d) *die Apotheke* (e) *der Flughafen* (l'aéroport) (f) *die Universität*\n\n```solution-text\n(a) zum Bahnhof      (der → zu dem → zum)\n(b) zur Post         (die → zu der → zur)\n(c) zum Rathaus      (das → zu dem → zum)\n(d) zur Apotheke\n(e) zum Flughafen\n(f) zur Universität\n```\n\n### Exercice 2 — Le bon datif\n\nComplétez avec l'article au datif : (a) *Ich fahre mit ___ Fahrrad.* (b) *Die Bank ist neben ___ Post.* (c) *Ich wohne bei ___ Eltern* (meine). (d) *Er kommt aus ___ Türkei.* (e) *Wir sprechen mit ___ Lehrer.* (f) *Sie spielt mit ___ Kindern.*\n\n```solution-text\n(a) mit dem Fahrrad        (das → dem)\n(b) neben der Post         (die → der ; question « Wo? »)\n(c) bei meinen Eltern      (pluriel → meinen ; Eltern finit déjà par -n)\n(d) aus der Türkei         (pays féminin avec article)\n(e) mit dem Lehrer         (der → dem)\n(f) mit den Kindern        (pluriel → den, et -n au nom)\n```\n\n### Exercice 3 — Indiquez le chemin\n\nUn touriste vous demande : *Wie komme ich zum Bahnhof?* Le chemin : tout droit, puis la deuxième rue à droite ; la gare est en face de la poste ; environ cinq minutes à pied. Écrivez votre réponse.\n\n```solution-text\nGehen Sie geradeaus und dann die zweite Straße rechts.\nDer Bahnhof ist gegenüber der Post.\nDas ist nicht weit, etwa fünf Minuten zu Fuß.\n```",
+     "duration_minutes": 45,
+     "position": 1
+    },
+    {
+     "id": "312abd21-970f-5ec6-9e4e-f55081e0496c",
+     "slug": "logement-travail",
+     "title": "Le logement et le travail",
+     "summary": "Décrire son logement, « es gibt », parler de son métier et de ses horaires.",
+     "content_md": "## Où habitez-vous ?\n\n```text\nIch wohne in einer Wohnung.          J'habite dans un appartement.\nIch wohne in einem Haus.             J'habite dans une maison.\nIch wohne in einer WG.               J'habite en colocation.\nIch wohne im Studentenwohnheim.      J'habite en résidence universitaire.\n```\n\n*Die WG* (prononcé « vé-gué ») est l'abréviation de *die Wohngemeinschaft*, la colocation, très répandue chez les étudiants et les jeunes actifs. Après *in*, pour dire où l'on se trouve, on emploie le **datif** : *in einer Wohnung*, *in einem Haus*.\n\n## Les pièces\n\n| Allemand | Français |\n|---|---|\n| *das Zimmer* | la pièce, la chambre |\n| *das Wohnzimmer* | le salon, la salle de séjour |\n| *das Schlafzimmer* | la chambre à coucher |\n| *das Arbeitszimmer* | le bureau (pièce) |\n| *die Küche* | la cuisine |\n| *das Bad* (*das Badezimmer*) | la salle de bains |\n| *die Toilette* | les toilettes |\n| *der Flur* | le couloir, l'entrée |\n| *der Balkon*, *der Garten*, *der Keller* | le balcon, le jardin, la cave |\n| *der Aufzug* | l'ascenseur |\n\nLes étages : *das Erdgeschoss* (le rez-de-chaussée), *der erste Stock* (le premier étage). *Die Wohnung liegt im dritten Stock.* (L'appartement est au troisième étage.)\n\nDans les annonces, on compte les *Zimmer* **sans** la cuisine ni la salle de bains : une *2-Zimmer-Wohnung* (« appartement de deux pièces ») a un salon et une chambre, plus une cuisine et une salle de bains, comme un deux-pièces en France.\n\n## Décrire son logement : *es gibt* et *haben*\n\n```text\nDie Wohnung hat drei Zimmer.                L'appartement a trois pièces.\nEs gibt eine Küche und ein Bad.             Il y a une cuisine et une salle de bains.\nIn der Wohnung gibt es einen Balkon.        Dans l'appartement, il y a un balcon.\nGibt es einen Aufzug?                       Y a-t-il un ascenseur ?\nNein, es gibt keinen Aufzug.                Non, il n'y a pas d'ascenseur.\n```\n\n***Es gibt*** (il y a) est toujours suivi de l'**accusatif** : *einen Balkon*, *keinen Aufzug*. Le verbe reste au singulier, même devant un pluriel : *Es gibt zwei Schlafzimmer.*\n\nAdjectifs utiles : *groß / klein*, *hell* (lumineux) / *dunkel* (sombre), *ruhig* (calme) / *laut* (bruyant), *modern / alt*, *teuer / günstig*, *zentral* (central), *gemütlich* (chaleureux, où l'on se sent bien — un mot très allemand !).\n\n```text\n— Wie ist deine Wohnung?\n— Sie ist klein, aber hell und sehr gemütlich.\n```\n\nRappel : après *sein*, l'adjectif est invariable.\n\n## Le loyer\n\n| Allemand | Français |\n|---|---|\n| *die Miete* | le loyer |\n| *die Kaltmiete* | le loyer « froid » : sans le chauffage ni les charges |\n| *die Nebenkosten* (pluriel) | les charges |\n| *die Warmmiete* | le loyer « chaud » : charges et chauffage compris |\n| *die Kaution* | le dépôt de garantie |\n| *der Vermieter* / *die Vermieterin* | le / la propriétaire (bailleur) |\n| *der Mieter* / *die Mieterin* | le / la locataire |\n\n> Conseil : quand on vous annonce un loyer, demandez toujours s'il s'agit de la *Kaltmiete* ou de la *Warmmiete* : *Ist das warm oder kalt?* La différence peut être importante.\n\nVoici une petite annonce fictive, comme on en trouve en ligne :\n\n```text\nHelle 2-Zimmer-Wohnung, 55 m², 3. Stock, Balkon, Einbauküche.\nRuhige Lage, 5 Minuten zur U-Bahn. 780 € warm. Frei ab 1. März.\n```\n\nTraduction : « Deux-pièces lumineux, 55 m², 3e étage, balcon, cuisine équipée. Quartier calme, à 5 minutes du métro. 780 € charges comprises. Libre à partir du 1er mars. » (*m²* se lit *Quadratmeter*.) Les adjectifs placés **devant** un nom prennent des terminaisons (*helle*, *ruhige*) : vous les étudierez au niveau suivant.\n\n## Parler de son travail\n\n```text\nWas sind Sie von Beruf?           Quel est votre métier ?\nWas machen Sie beruflich?         Que faites-vous dans la vie ?\nIch bin Verkäuferin.              Je suis vendeuse.\nIch arbeite als Koch.             Je travaille comme cuisinier.\nIch arbeite bei Nordlicht.        Je travaille chez Nordlicht.\nIch arbeite in einem Krankenhaus. Je travaille dans un hôpital.\n```\n\n- *bei* + nom de l'entreprise (*bei Nordlicht*, entreprise fictive) ; *in* + datif pour le lieu (*in einer Bank*, *in einem Restaurant*, *in einer Schule*, *im Büro*).\n- *als* + métier, sans article : *Ich arbeite als Lehrerin.*\n- *Ich arbeite zu Hause / im Homeoffice.* (Je travaille de chez moi.) Le mot *Homeoffice* est courant en allemand.\n- *Ich bin selbstständig.* (Je suis indépendant·e.) *Ich bin in Rente.* (Je suis à la retraite.) *Ich suche Arbeit.* (Je cherche du travail.)\n\nMétiers courants (masculin / féminin) : *Verkäufer / Verkäuferin* (vendeur), *Kellner / Kellnerin* (serveur), *Koch / Köchin*, *Arzt / Ärztin*, *Lehrer / Lehrerin*, *Ingenieur / Ingenieurin*, *Informatiker / Informatikerin*, *Buchhalter / Buchhalterin* (comptable), *Mechaniker / Mechanikerin*, *Friseur / Friseurin* (coiffeur), *Architekt / Architektin*.\n\n**Les études et la formation** :\n\n```text\nIch bin Student / Studentin.      Je suis étudiant(e).\nIch studiere Informatik.          J'étudie l'informatique (à l'université).\nIch mache eine Ausbildung.        Je suis une formation professionnelle.\n```\n\n> Piège : ***studieren*** se dit pour des études supérieures ; pour apprendre en général, on dit ***lernen*** : *Ich studiere Medizin*, mais *Ich lerne Deutsch* (dans un cours de langue).\n\n**Les horaires et les collègues** :\n\n```text\nIch arbeite Vollzeit / Teilzeit.                 Je travaille à temps plein / à temps partiel.\nIch arbeite von Montag bis Freitag.              Je travaille du lundi au vendredi.\nIch fange um acht an und höre um vier auf.       Je commence à huit heures et je finis à seize heures.\nMeine Kollegen sind sehr nett.                   Mes collègues sont très sympathiques.\nIch gehe mit meiner Kollegin zum Mittagessen.    Je vais déjeuner avec ma collègue.\n```\n\n*der Kollege / die Kollegin* (le / la collègue), *der Chef / die Chefin* (le / la chef). Rappel : *der Kollege* prend un **-n** à l'accusatif et au datif (*meinen Kollegen*, *mit meinem Kollegen*).\n\n## Un dialogue : la visite d'un appartement\n\n```text\nCAMILLE:      Guten Tag! Mein Name ist Martin. Wir haben um fünf Uhr einen Termin.\nFRAU KRÜGER:  Ah, Frau Martin! Kommen Sie herein.\nCAMILLE:      Danke. Oh, die Wohnung ist schön hell!\nFRAU KRÜGER:  Ja. Sie hat zwei Zimmer, eine Küche und ein Bad. Und hier gibt es einen Balkon.\nCAMILLE:      Wie hoch ist die Miete?\nFRAU KRÜGER:  780 Euro warm.\nCAMILLE:      Gibt es einen Aufzug?\nFRAU KRÜGER:  Nein, leider nicht. Die Wohnung liegt im dritten Stock.\nCAMILLE:      Kein Problem. Ab wann ist die Wohnung frei?\nFRAU KRÜGER:  Ab dem ersten März. Was machen Sie beruflich, Frau Martin?\nCAMILLE:      Ich bin Informatikerin. Ich arbeite bei einer Firma im Zentrum.\nFRAU KRÜGER:  Sehr gut. Haben Sie noch Fragen?\nCAMILLE:      Ja: Ist die Wohnung ruhig?\nFRAU KRÜGER:  Ja, sehr. Das Schlafzimmer liegt zum Hof.\n```\n\nTraduction : « — Bonjour ! Je m'appelle Martin. Nous avons rendez-vous à cinq heures. — Ah, Madame Martin ! Entrez. — Merci. Oh, l'appartement est bien lumineux ! — Oui. Il a deux pièces, une cuisine et une salle de bains. Et ici, il y a un balcon. — À combien s'élève le loyer ? — 780 euros charges comprises. — Y a-t-il un ascenseur ? — Non, malheureusement. L'appartement est au troisième étage. — Ce n'est pas un problème. À partir de quand l'appartement est-il libre ? — À partir du 1er mars. Que faites-vous dans la vie, Madame Martin ? — Je suis informaticienne. Je travaille dans une entreprise du centre-ville. — Très bien. Avez-vous d'autres questions ? — Oui : l'appartement est-il calme ? — Oui, très. La chambre donne sur la cour. »\n\n## À retenir\n\n- *Ich wohne in einer Wohnung / in einem Haus / in einer WG* (datif après *in* pour le lieu).\n- *Die Wohnung hat drei Zimmer* ; *Es gibt* + accusatif : *einen Balkon*, *keinen Aufzug*.\n- *Kaltmiete* (sans charges) / *Warmmiete* (charges comprises) ; *im dritten Stock*.\n- *Was sind Sie von Beruf? — Ich bin… / Ich arbeite als… bei… / in einem…*\n- *studieren* (université) ≠ *lernen* (apprendre en général).\n- Horaires : *von … bis …*, *Ich fange um … an und höre um … auf.*\n\n## Exercices\n\n### Exercice 1 — Décrivez le logement\n\nÀ partir de ces informations, écrivez quatre phrases : appartement de 3 pièces, au 2e étage, une cuisine, une salle de bains, un balcon, pas d'ascenseur, calme et lumineux.\n\n```solution-text\nDie Wohnung hat drei Zimmer und liegt im zweiten Stock.\nEs gibt eine Küche, ein Bad und einen Balkon.\nEs gibt keinen Aufzug.\nDie Wohnung ist ruhig und hell.\n```\n\n### Exercice 2 — Le travail\n\nRépondez à la question *Was machen Sie beruflich?* pour chaque personne : (a) Paul, cuisinier dans un restaurant ; (b) Sophie, comptable chez « Nordlicht » ; (c) Karim, étudiant en informatique à Lyon ; (d) Lena, professeure dans une école, à temps partiel.\n\n```solution-text\n(a) Ich bin Koch. Ich arbeite in einem Restaurant.\n(b) Ich bin Buchhalterin. Ich arbeite bei Nordlicht.\n(c) Ich bin Student. Ich studiere Informatik in Lyon.\n(d) Ich bin Lehrerin. Ich arbeite Teilzeit in einer Schule.\n```\n\n### Exercice 3 — Posez les questions\n\nVous visitez un appartement. Écrivez cinq questions pour demander : le loyer ; si c'est charges comprises ; s'il y a un ascenseur ; à quel étage il se trouve ; à partir de quand il est libre.\n\n```solution-text\nWie hoch ist die Miete? (ou : Was kostet die Wohnung?)\nIst das warm oder kalt?\nGibt es einen Aufzug?\nIn welchem Stock liegt die Wohnung?\nAb wann ist die Wohnung frei?\n```",
+     "duration_minutes": 45,
+     "position": 2
+    },
+    {
+     "id": "3e2b5497-ff2c-5d23-9519-db3064107179",
+     "slug": "mini-projet-dialogue",
+     "title": "Mini-projet : en voyage et au café",
+     "summary": "Se présenter et tenir un dialogue complet, de la gare au café.",
+     "content_md": "## Le mini-projet\n\nCe mini-projet réunit tout ce que vous avez appris. Vous allez préparer, puis jouer à voix haute, une **présentation** et un **dialogue complet** en situation de voyage.\n\nLe contexte : vous partez quelques jours à Munich (*München*) pour rendre visite à une amie allemande, **Lena Hoffmann**. Vous achetez votre billet à Hambourg, demandez votre chemin à Munich, puis retrouvez au café Lena et son amie **Sabine**, que vous ne connaissez pas encore : vous faites connaissance, commandez, payez et fixez le programme du lendemain.\n\nTravaillez **par étapes**. Pour chaque étape, écrivez d'abord votre texte, puis comparez avec la proposition de correction. Les corrections sont des **exemples** : votre version peut être différente et tout aussi juste.\n\n## Étape 1 — Votre fiche d'identité\n\nRépondez en phrases complètes, en allemand, à ces questions (au vouvoiement) :\n\n| Question | Notion |\n|---|---|\n| *Wie heißen Sie? Wie schreibt man das?* | M1 : se présenter, épeler |\n| *Woher kommen Sie? Wo wohnen Sie?* | M1 : *kommen aus*, *wohnen in* |\n| *Wie alt sind Sie?* | M2 : nombres, âge avec *sein* |\n| *Was sind Sie von Beruf?* | M1 et M5 : métier sans article |\n| *Haben Sie Geschwister?* | M3 : famille, accusatif |\n| *Wann haben Sie Geburtstag?* | M2 : dates |\n\n```solution-text\nIch heiße Camille Martin. Martin schreibt man M – A – R – T – I – N.\nIch komme aus Frankreich, aus Lyon. Ich wohne jetzt in Hamburg.\nIch bin 29 Jahre alt.\nIch bin Informatikerin. Ich arbeite bei einer Firma in Hamburg.\nIch habe einen Bruder und eine Schwester.\nIch habe am vierzehnten Februar Geburtstag.\n```\n\nPoints de contrôle : *Ich bin 29* (et non *Ich habe 29 Jahre*), pas d'article devant le métier, *einen Bruder* (accusatif), *am vierzehnten* (date).\n\n## Étape 2 — Votre présentation écrite\n\nRédigez une présentation de **8 à 10 phrases**. Utilisez au moins une fois :\n\n- *sein* et *haben* ;\n- un verbe à changement de voyelle (*fährt, liest, spricht, isst…*) ;\n- une phrase qui commence par un complément de temps (verbe en 2e position) ;\n- *gern* ou *nicht gern* ;\n- un verbe de modalité avec l'infinitif à la fin ;\n- un verbe séparable ;\n- une subordonnée avec *weil* ;\n- *nicht* et *kein*.\n\n```solution-text\nHallo! Ich heiße Camille und ich komme aus Lyon.\nIch bin 29 Jahre alt und ich wohne seit einem Jahr in Hamburg.\nIch bin Informatikerin. Ich arbeite von Montag bis Freitag.\nMorgens stehe ich um sieben Uhr auf und fahre mit dem Fahrrad zur Arbeit.\nMein Bruder wohnt in Lyon. Er spricht kein Deutsch, aber er liest gern.\nIch koche gern, aber ich esse kein Fleisch.\nAm Wochenende kann ich lange schlafen.\nIch lerne Deutsch, weil ich in Deutschland arbeite.\nIch spreche noch nicht perfekt, aber ich lerne jeden Tag.\n```\n\nRelisez-vous : *Morgens stehe ich … auf* (inversion et particule à la fin), *er spricht* (e → i), *kann … schlafen* (infinitif à la fin), *weil ich … arbeite* (verbe à la fin), *kein Deutsch* / *kein Fleisch* (nom sans article), *nicht perfekt* (adjectif).\n\n## Étape 3 — À la gare de Hambourg\n\nÉcrivez le dialogue au guichet (6 à 8 répliques). Vous voulez un **aller-retour** pour Munich, en **deuxième classe**, pour **demain matin** ; vous demandez l'heure de départ, la voie, s'il faut changer et si vous pouvez payer par carte.\n\n```solution-text\nSIE:       Guten Tag! Eine Fahrkarte nach München, bitte.\nMITARBEITER: Einfach oder hin und zurück?\nSIE:       Hin und zurück, bitte. Zweite Klasse.\nMITARBEITER: Wann möchten Sie fahren?\nSIE:       Morgen früh. Wann fährt der Zug ab?\nMITARBEITER: Um 7:24 Uhr, von Gleis 8.\nSIE:       Muss ich umsteigen?\nMITARBEITER: Nein, der Zug fährt direkt.\nSIE:       Kann ich mit Karte zahlen?\nMITARBEITER: Ja, natürlich.\n```\n\n(*der Mitarbeiter* : l'employé. Les horaires et numéros de voie sont fictifs.)\n\n## Étape 4 — Demander son chemin à Munich\n\nVous sortez de la gare. Demandez à une passante comment aller au **Café Rosa**. Elle vous répond : tout droit jusqu'au carrefour, puis la première rue à gauche ; le café est en face d'une église ; environ dix minutes à pied, ou deux arrêts de tram.\n\n```solution-text\nSIE:       Entschuldigung! Wie komme ich zum Café Rosa?\nPASSANTIN: Zum Café Rosa? Gehen Sie hier geradeaus bis zur Kreuzung.\n           Dann nehmen Sie die erste Straße links.\n           Das Café ist gegenüber der Kirche.\nSIE:       Ist das weit?\nPASSANTIN: Etwa zehn Minuten zu Fuß. Sie können auch die Straßenbahn nehmen.\n           Sie fahren zwei Stationen.\nSIE:       Vielen Dank!\nPASSANTIN: Bitte schön! Schönen Tag noch!\n```\n\nPoints de contrôle : *zum Café* (*das Café* → *zu dem*), *bis zur Kreuzung* (*die Kreuzung* → *zu der*), *gegenüber der Kirche* (datif), *Sie können … nehmen* (infinitif à la fin).\n\n## Étape 5 — Le dialogue complet au café\n\nÉcrivez maintenant le dialogue au café entre vous (**SIE**), Lena (**LENA**), son amie Sabine (**SABINE**) et le serveur (**KELLNER**). Il doit comporter **cinq moments** :\n\n1. **Saluer** Lena (tutoiement) et **être présenté(e)** à Sabine ; passer au *du*.\n2. **Faire connaissance** : origine, ville, métier, famille, goûts ; au moins **trois questions avec mot interrogatif**, **deux questions fermées** et une réponse avec ***doch***.\n3. **Commander** boissons et gâteaux ; dire que vous ne mangez pas quelque chose (*kein*).\n4. **Payer** : ensemble ou séparément, par carte, avec pourboire.\n5. **Fixer le programme du lendemain** (lieu, heure, avec un verbe de modalité et un verbe séparable) et **prendre congé**.\n\nComptez entre 30 et 40 répliques. Lisez la proposition suivante seulement après avoir écrit votre propre version.\n\n```solution-text\n1. Arriver et se présenter\nLENA:    Camille! Hallo! Wie geht's dir?\nSIE:     Hallo Lena! Gut, danke. Und dir?\nLENA:    Super! Das ist meine Freundin Sabine.\nSIE:     Guten Tag! Ich bin Camille. Freut mich.\nSABINE:  Hallo Camille! Wir können uns gern duzen.\nSIE:     Ja, gern!\n\n2. Faire connaissance\nSABINE:  Woher kommst du, Camille?\nSIE:     Ich komme aus Frankreich, aus Lyon. Aber ich wohne jetzt in Hamburg.\nSABINE:  Und was machst du in Hamburg?\nSIE:     Ich bin Informatikerin. Ich arbeite bei einer Firma im Zentrum. Und du?\nSABINE:  Ich bin Lehrerin. Ich unterrichte Englisch an einem Gymnasium.\nSIE:     Wohnst du hier in München?\nSABINE:  Ja, ich wohne mit meinem Freund in einer kleinen Wohnung in Schwabing.\nSIE:     Hast du Geschwister?\nSABINE:  Ja, ich habe zwei Brüder. Sie wohnen in Berlin.\nLENA:    Camille, du sprichst schon sehr gut Deutsch!\nSIE:     Danke! Ich lerne jeden Tag, weil ich in Hamburg arbeite.\nSABINE:  Fährst du nicht gern Zug? Die Fahrt ist lang!\nSIE:     Doch, ich fahre gern Zug. Ich lese im Zug.\n\n3. Commander\nKELLNER: Guten Tag! Was möchten Sie trinken?\nSIE:     Ich hätte gern einen Cappuccino.\nLENA:    Für mich einen Tee, bitte.\nSABINE:  Und ich nehme eine Apfelschorle.\nKELLNER: Möchten Sie auch Kuchen? Heute haben wir Apfelkuchen und Käsekuchen.\nSIE:     Ich esse keinen Käsekuchen. Ich nehme ein Stück Apfelkuchen.\nLENA:    Ich esse keinen Kuchen, danke. Ich habe keinen Hunger.\n\n4. Payer\nSIE:     Zahlen, bitte!\nKELLNER: Zusammen oder getrennt?\nSIE:     Zusammen. Ich lade euch ein!\nLENA:    Oh, danke, Camille!\nKELLNER: Das macht zwölf Euro achtzig.\nSIE:     Vierzehn, bitte. Kann ich mit Karte zahlen?\nKELLNER: Ja, natürlich. Vielen Dank!\n\n5. Le programme de demain et au revoir\nLENA:    Was machen wir morgen?\nSABINE:  Wir können in die Altstadt gehen. Ich zeige euch das Rathaus.\nSIE:     Gute Idee! Um wie viel Uhr?\nSABINE:  Um halb elf? Ich hole euch am Hotel ab.\nSIE:     Halb elf, also zehn Uhr dreißig. Super!\nLENA:    Ich muss morgen früh noch einkaufen, aber um halb elf bin ich da.\nSIE:     Perfekt. Danke für den schönen Nachmittag!\nSABINE:  Gern! Bis morgen!\nSIE:     Bis morgen! Tschüss!\n```\n\nTraduction de quelques répliques clés : *Freut mich* (Enchanté·e) ; *Wir können uns gern duzen* (On peut se tutoyer) ; *Ich unterrichte Englisch an einem Gymnasium* (J'enseigne l'anglais dans un lycée) ; *Ich lade euch ein!* (Je vous invite !) ; *Ich zeige euch das Rathaus* (Je vous montre l'hôtel de ville) ; *Ich hole euch am Hotel ab* (Je passe vous prendre à l'hôtel) ; *Danke für den schönen Nachmittag!* (Merci pour ce bel après-midi !).\n\nRepérez-y *doch*, *weil* + verbe à la fin, *kein*, les verbes séparables (*einladen*, *abholen*, *einkaufen*), *können* et *müssen*, le datif (*mit meinem Freund*, *am Hotel*) et le piège de *halb elf* (10 h 30).\n\n## Étape 6 — L'oral\n\nUn dialogue écrit ne suffit pas : il faut le **dire**.\n\n1. Lisez votre dialogue à voix haute trois fois, en jouant tous les rôles.\n2. Enregistrez-vous avec votre téléphone, puis réécoutez-vous en vérifiant les points de prononciation de la grille ci-dessous.\n3. Si possible, jouez-le avec une autre personne en improvisant : changez la commande, l'heure du rendez-vous ou le lieu de la visite.\n\n## Grille d'auto-évaluation\n\nCochez chaque point que vous maîtrisez. S'il en manque, revenez à la leçon indiquée.\n\n| Je sais… | Leçon |\n|---|---|\n| saluer, prendre congé, choisir entre *du* et *Sie* | M1 L1 |\n| prononcer *ch*, *ü / ö / ä*, *ei / ie*, *z*, *w*, les consonnes finales ; épeler mon nom | M1 L2 |\n| me présenter avec *sein*, *haben*, *heißen*, *kommen*, *wohnen* | M1 L3 |\n| utiliser *der / die / das*, *ein / eine* et former des pluriels courants | M2 L1 |\n| dire les nombres, mon âge, un prix, un numéro de téléphone | M2 L2 |\n| dire l'heure (y compris *halb*), la date, et employer *um / am / im* | M2 L3 |\n| conjuguer les verbes au présent, avec les changements de voyelle | M3 L1 |\n| placer le verbe : 2e position, question fermée, après *weil / dass* | M3 L2 |\n| parler de ma famille avec les possessifs et l'accusatif | M3 L3 |\n| commander, payer, et nier avec *nicht* et *kein* | M4 L1 |\n| faire des achats et utiliser *können, müssen, wollen, möchten* | M4 L2 |\n| utiliser les verbes séparables dans tous les types de phrases | M4 L3 |\n| demander mon chemin, acheter un billet, utiliser le datif après *mit, zu, bei…* | M5 L1 |\n| décrire mon logement et parler de mon travail | M5 L2 |\n\n## Et ensuite ?\n\nVous avez parcouru le programme du niveau **A1**. Pour continuer, l'étape suivante est le niveau **A2** : raconter au passé (le parfait : *Ich habe gegessen*, *Ich bin gefahren*), terminaisons des adjectifs, prépositions avec accusatif ou datif selon le sens, comparaisons. D'ici là, continuez à lire vos dialogues à voix haute et apprenez chaque nouveau nom **avec son article et son pluriel**.\n\n## À retenir\n\n- Une présentation solide repose sur *sein*, *haben*, les verbes au présent et le verbe en 2e position.\n- En voyage : *eine Fahrkarte nach…*, *Wie komme ich zum / zur…?*, *Gehen Sie geradeaus…*\n- Au café : *Ich hätte gern…*, *kein / nicht*, *Zahlen, bitte!*, *Zusammen oder getrennt?*\n- Pour fixer un rendez-vous : *um* + heure (attention à *halb*), un verbe de modalité ou un verbe séparable.\n- Relisez toujours : majuscule aux noms, genre et cas de l'article, place du verbe.",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "12f0963b-792f-5570-8433-20f39cb884a3",
+    "title": "Quiz — En ville, chez soi, au travail",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "f9742207-e64a-5e5b-abec-6c6a772c1e90",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Comment dire « Je prends le bus » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7e14e22f-63ba-5740-a57e-a3be66cf5d4e",
+        "position": 1,
+        "label": "Ich fahre mit der Bus."
+       },
+       {
+        "id": "b138da53-2f6d-5350-a80f-90133c73f6c7",
+        "position": 2,
+        "label": "Ich gehe mit dem Bus."
+       },
+       {
+        "id": "7a33c1c5-c228-54e1-b161-3ba463d50f6e",
+        "position": 3,
+        "label": "Ich fahre mit dem Bus."
+       },
+       {
+        "id": "caee3c7c-be87-593c-b618-03e93a249538",
+        "position": 4,
+        "label": "Ich fahre mit den Bus."
+       }
+      ],
+      "correct": [
+       "7a33c1c5-c228-54e1-b161-3ba463d50f6e"
+      ],
+      "explanation": "Avec un véhicule, on emploie fahren. mit est toujours suivi du datif, et der Bus (masculin) devient « dem Bus »."
+     },
+     {
+      "id": "82f1d028-af8d-5a1f-92fb-e0e13b771be2",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Complétez : « Wie komme ich ___ Bahnhof? »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "01a6bb1d-d1bb-59f1-9d9a-f8dd4e5ccc86",
+        "position": 1,
+        "label": "zum"
+       },
+       {
+        "id": "dbf6c814-0e69-5e8f-bb69-44ca0d7c096b",
+        "position": 2,
+        "label": "zur"
+       },
+       {
+        "id": "7085ecdb-d7f8-54e7-bf1a-a4768c85c9cc",
+        "position": 3,
+        "label": "nach"
+       },
+       {
+        "id": "ff9ec9ba-51a6-5415-9b39-7b8b88fc4f54",
+        "position": 4,
+        "label": "zu den"
+       }
+      ],
+      "correct": [
+       "01a6bb1d-d1bb-59f1-9d9a-f8dd4e5ccc86"
+      ],
+      "explanation": "zu est suivi du datif ; der Bahnhof est masculin : zu + dem = zum. On emploie nach devant un nom de ville ou de pays sans article."
+     },
+     {
+      "id": "be1d9e06-136e-5136-997f-95c56f384ed4",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Complétez : « Wie komme ich ___ Post? »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fc7b486b-bf16-54e1-aac8-9400bc59526c",
+        "position": 1,
+        "label": "zum"
+       },
+       {
+        "id": "30d4698e-9773-51a8-8efd-e4826b461fdb",
+        "position": 2,
+        "label": "zu"
+       },
+       {
+        "id": "61dc81e9-3ec3-5baa-a946-1b097f3d59c3",
+        "position": 3,
+        "label": "zur"
+       },
+       {
+        "id": "183c2eb9-eb28-5f9a-9364-9523c563237c",
+        "position": 4,
+        "label": "nach der"
+       }
+      ],
+      "correct": [
+       "61dc81e9-3ec3-5baa-a946-1b097f3d59c3"
+      ],
+      "explanation": "die Post est féminin : zu + der = zur."
+     },
+     {
+      "id": "b56562fd-66d2-5da3-9264-cb36009eb906",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Quelles prépositions sont toujours suivies du datif ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b1565c3a-90dc-5a70-b570-45befd72429f",
+        "position": 1,
+        "label": "mit"
+       },
+       {
+        "id": "345e8e09-2f08-5ba2-a3f2-cd70accb8c3d",
+        "position": 2,
+        "label": "für"
+       },
+       {
+        "id": "15891bc4-8c7a-5cf6-8884-024c6453b1a1",
+        "position": 3,
+        "label": "bei"
+       },
+       {
+        "id": "d68a4391-cecd-58ba-8326-7e41ab168413",
+        "position": 4,
+        "label": "zu"
+       }
+      ],
+      "correct": [
+       "b1565c3a-90dc-5a70-b570-45befd72429f",
+       "15891bc4-8c7a-5cf6-8884-024c6453b1a1",
+       "d68a4391-cecd-58ba-8326-7e41ab168413"
+      ],
+      "explanation": "aus, bei, mit, nach, seit, von et zu sont toujours suivies du datif. für est suivie de l'accusatif (für meinen Vater)."
+     },
+     {
+      "id": "9703b76c-0eb5-5e81-b666-1158cb4df349",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Comment dire « Je rentre à la maison » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ba724523-53fd-541f-beb2-73e9fefdd310",
+        "position": 1,
+        "label": "Ich gehe zu Hause."
+       },
+       {
+        "id": "d421e8dd-4818-57e1-b0bc-6784424e17a1",
+        "position": 2,
+        "label": "Ich gehe nach Hause."
+       },
+       {
+        "id": "50d6e297-8d81-59b1-afb3-5469258823dc",
+        "position": 3,
+        "label": "Ich gehe zum Haus."
+       },
+       {
+        "id": "43c8e307-a799-5f2f-8707-7a9c07ba1438",
+        "position": 4,
+        "label": "Ich gehe in Hause."
+       }
+      ],
+      "correct": [
+       "d421e8dd-4818-57e1-b0bc-6784424e17a1"
+      ],
+      "explanation": "« nach Hause » indique la direction (on rentre chez soi) ; « zu Hause » indique le lieu où l'on se trouve (Ich bin zu Hause)."
+     },
+     {
+      "id": "19f36099-768a-582c-8209-e9ee2a9c3e17",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Complétez : « Ich fahre morgen ___ Berlin. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "af433c97-8ce9-5a39-838e-676ac262f0b4",
+        "position": 1,
+        "label": "zu"
+       },
+       {
+        "id": "fc2e9fd7-15a4-5b4e-86be-251be0e1fbfc",
+        "position": 2,
+        "label": "in"
+       },
+       {
+        "id": "e9c1d29d-e723-5720-afa4-6520fce5b8e5",
+        "position": 3,
+        "label": "nach"
+       },
+       {
+        "id": "192561d4-b962-5596-87d9-6c86fdd2e516",
+        "position": 4,
+        "label": "bei"
+       }
+      ],
+      "correct": [
+       "e9c1d29d-e723-5720-afa4-6520fce5b8e5"
+      ],
+      "explanation": "Devant un nom de ville ou de pays sans article, on indique la destination avec « nach » : nach Berlin, nach Frankreich."
+     },
+     {
+      "id": "de31ebe5-fdc7-5f1b-a473-8a320008fb16",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment dire « Il n'y a pas d'ascenseur » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6de64cb0-3816-5c36-b3a0-e4b672a95715",
+        "position": 1,
+        "label": "Es gibt kein Aufzug."
+       },
+       {
+        "id": "b61d1d12-316a-536c-90de-07647f9159e3",
+        "position": 2,
+        "label": "Es hat nicht Aufzug."
+       },
+       {
+        "id": "4247aced-04fa-5c66-a16e-c37ec964bec9",
+        "position": 3,
+        "label": "Es ist kein Aufzug."
+       },
+       {
+        "id": "dc4144c4-8023-5b8c-a59d-aada486fac74",
+        "position": 4,
+        "label": "Es gibt keinen Aufzug."
+       }
+      ],
+      "correct": [
+       "dc4144c4-8023-5b8c-a59d-aada486fac74"
+      ],
+      "explanation": "« es gibt » (il y a) est suivi de l'accusatif. der Aufzug est masculin : kein devient « keinen »."
+     },
+     {
+      "id": "b5072754-ce4e-5d7d-9f56-bcaa62fc8964",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Dans une annonce, que désigne la « Kaltmiete » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f420e670-2a65-5873-a3ac-b2ccc22100df",
+        "position": 1,
+        "label": "Le loyer sans le chauffage ni les charges"
+       },
+       {
+        "id": "41a20e11-9766-546a-afed-d0dd830f98af",
+        "position": 2,
+        "label": "Le loyer en hiver"
+       },
+       {
+        "id": "a2249ee0-79be-5f67-994e-2f5f6bb08911",
+        "position": 3,
+        "label": "Le dépôt de garantie"
+       },
+       {
+        "id": "9c149d5a-9028-5429-ad8d-e22a0473f4b4",
+        "position": 4,
+        "label": "Le loyer d'une pièce non chauffée"
+       }
+      ],
+      "correct": [
+       "f420e670-2a65-5873-a3ac-b2ccc22100df"
+      ],
+      "explanation": "La Kaltmiete est le loyer de base, sans chauffage ni charges ; la Warmmiete les inclut. Le dépôt de garantie se dit die Kaution."
+     },
+     {
+      "id": "b01248a7-8a36-5895-a4e9-c108610fad4f",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "Pour dire que l'on suit un cours d'allemand du soir, on dit normalement « Ich studiere Deutsch ».",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ca0bbe23-d2af-5e51-83bf-d98939bccead",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "cf8c0075-b9ae-504b-ac5a-9f18d5fcd3bb",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "cf8c0075-b9ae-504b-ac5a-9f18d5fcd3bb"
+      ],
+      "explanation": "studieren désigne des études supérieures (à l'université). Pour apprendre une langue dans un cours, on dit « Ich lerne Deutsch »."
+     },
+     {
+      "id": "aebb5153-0a75-517d-a25a-454989043e94",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Un passant vous dit : « Gehen Sie geradeaus und dann die zweite Straße links. » Que faites-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "43b2a5f5-6f58-57cd-b1d8-7c953320f4e7",
+        "position": 1,
+        "label": "Je tourne à gauche, puis je vais tout droit jusqu'à la deuxième rue."
+       },
+       {
+        "id": "ba3bfb8f-f0d0-5c8c-ac6d-6dd3f5a55959",
+        "position": 2,
+        "label": "Je vais tout droit, puis je prends la deuxième rue à gauche."
+       },
+       {
+        "id": "fb2cac57-ced9-5baa-b09d-0bf9481ac8f4",
+        "position": 3,
+        "label": "Je vais tout droit pendant deux rues, puis à droite."
+       },
+       {
+        "id": "fa52f888-bcf8-516b-8554-357015444c08",
+        "position": 4,
+        "label": "Je prends la deuxième rue à droite, puis tout droit."
+       }
+      ],
+      "correct": [
+       "ba3bfb8f-f0d0-5c8c-ac6d-6dd3f5a55959"
+      ],
+      "explanation": "geradeaus = tout droit ; dann = ensuite ; die zweite Straße links = la deuxième rue à gauche (links = gauche, rechts = droite)."
+     }
+    ]
+   }
+  }
+ ]
+}

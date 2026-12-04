@@ -1,0 +1,17 @@
+# Allemand pour débutants — rapport de rédaction
+- Modules / leçons / questions : 5 / 15 / 50 (chaque quiz : au moins 1 `multiple`, 1 `true_false`, bonne réponse à des positions variées)
+- Code exécuté : aucun bloc exécutable (formation de langue : blocs `text` et `solution-text` uniquement). `check_code_blocks.py` : 0 bloc vérifié, 0 avertissement, 0 échec. `validate_course.py` : OK.
+- Non exécutable ici : sans objet ; tout l'allemand a été relu à la main (genres, cas, conjugaisons, place du verbe, orthographe réformée : *dass*, *muss*, *ß* après voyelle longue).
+- Variante : allemand standard d'Allemagne, annoncée en M1 L1 ; variantes d'Autriche et de Suisse signalées ponctuellement (*Grüß Gott*, *Servus*, *Grüezi*, *Jänner*, pas de *ß* en Suisse, *Sonnabend*).
+- Longueur des leçons : de 7 350 à 10 947 caractères. Durée cumulée : 665 min pour 900 annoncées (leçons de 40 à 45 min comme le demandent les consignes, dans la tolérance du contrôle, comme Anglais A1).
+- Points d'attention pour la relecture :
+  - La prononciation est décrite par des approximations françaises (« tsvan-tsich », « fia »), présentées comme telles. À relire si possible par une personne germanophone.
+  - Variantes régionales citées de mémoire et formulées prudemment : *Viertel vier* / *drei viertel vier* (une partie de l'est et du sud de l'Allemagne, Autriche), *-ig* prononcé « ik » dans le sud, salutations régionales.
+  - Usages présentés sans chiffres : magasins fermés le dimanche « avec des exceptions », pourboire arrondi au moment de payer, paiement séparé courant, cartes pas toujours acceptées. *Kaltmiete* / *Warmmiete* et le décompte des *Zimmer* sans cuisine ni salle de bains sont donnés comme des usages des annonces.
+  - Majuscule *ẞ* mentionnée comme existante mais plus rare que *SS*, sans date.
+  - Formules employées avant d'être expliquées, signalées comme telles dans le texte : *Ich hätte gern*, *Was darf es sein?*, *Kann ich Ihnen helfen?*, *im Park*, *ins Kino*, *seit zwei Jahren*, *nach der Arbeit*, l'impératif de politesse (*Gehen Sie…*). L'accusatif et le datif ne sont donnés qu'en initiation (le datif avec des prépositions fréquentes, *Wo?* / *Wohin?* seulement évoqué).
+  - Les annonces et les adjectifs placés devant le nom (*Helle 2-Zimmer-Wohnung*, *ein neues Handy*) apparaissent sans que leurs terminaisons soient enseignées ; c'est signalé comme du niveau A2.
+  - Dans les dialogues, le locuteur « vous » est noté `SIE:`. On pourrait le confondre avec le pronom *Sie* ; le texte le précise.
+  - Horaires de trains, prix, loyers, adresses (*Lindenstraße 14, 12345 Musterstadt*) et entreprise (*Nordlicht*) sont fictifs. Aucun numéro de téléphone complet n'est donné.
+  - Le mini-projet (M5 L3) n'a pas de section « Exercices » (le contrôle l'autorise) : il avance par étapes corrigées en `solution-text`, puis propose une grille d'auto-évaluation qui renvoie aux leçons. Il présente le niveau A2 comme l'étape suivante, sans affirmer qu'une formation A2 en allemand existe.
+  - Tous les dialogues, personnages (Camille Martin, Jonas, Lena Hoffmann, Sabine, Frau Krüger…) et textes sont originaux.
