@@ -3,7 +3,7 @@
 ## Vue d'ensemble
 
 ```
-Navigateur ──► Netlify (Next.js 16, OpenNext)
+Navigateur ──► Render (service Node, `next start`)
                  ├─ src/proxy.ts           rafraîchit la session, protège les espaces privés
                  ├─ Server Components      lecture des données (RLS appliquée avec le JWT de l'étudiant)
                  └─ Server Actions         écritures via fonctions Postgres (RPC)

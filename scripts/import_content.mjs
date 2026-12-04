@@ -1,6 +1,6 @@
-// Import des formations du dépôt (content/build/*.json) dans Supabase, exécuté à la fin du build Netlify.
-// Protégé par CONTENT_IMPORT_TOKEN (variable Netlify, jamais exposée au navigateur).
-// Sans jeton (build local, aperçu), l'import est simplement ignoré.
+// Import des formations du dépôt (content/build/*.json) dans Supabase, exécuté à la fin du build Render.
+// Protégé par CONTENT_IMPORT_TOKEN (variable d'environnement du service, jamais exposée au navigateur).
+// Sans jeton (build local) ou sur un aperçu de pull request, l'import est simplement ignoré.
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 
@@ -13,8 +13,11 @@ if (!token || !url || !key) {
   console.log("[contenu] CONTENT_IMPORT_TOKEN absent : import des formations ignoré.");
   process.exit(0);
 }
-if (process.env.CONTEXT && process.env.CONTEXT !== "production") {
-  console.log(`[contenu] contexte ${process.env.CONTEXT} : import réservé à la production.`);
+// Aperçus : IS_PULL_REQUEST (Render) ou CONTEXT ≠ production (Netlify, ancien hébergeur).
+const preview =
+  process.env.IS_PULL_REQUEST === "true" || (process.env.CONTEXT && process.env.CONTEXT !== "production");
+if (preview) {
+  console.log("[contenu] aperçu de pull request : import réservé à la production.");
   process.exit(0);
 }
 

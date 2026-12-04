@@ -61,7 +61,7 @@ export default async function AdminPayments() {
         </ul>
         {!ready && (
           <p className="mt-2 text-[14px] text-ink-2">
-            Tant que ces trois réglages ne sont pas présents dans Netlify, le bouton d&apos;abonnement indique que le
+            Tant que ces trois réglages ne sont pas présents dans les variables d&apos;environnement de Render, le bouton d&apos;abonnement indique que le
             paiement en ligne arrive bientôt ; les codes promo et les accès offerts fonctionnent déjà.
           </p>
         )}

@@ -24,7 +24,7 @@ const signUpSchema = z.object({
 
 /**
  * Origine publique du site pour les liens envoyés par email.
- * Priorité à l'en-tête Origin de la requête (fonctionne aussi sur les prévisualisations Netlify) ;
+ * Priorité à l'en-tête Origin de la requête (fonctionne aussi sur les aperçus de pull request) ;
  * Supabase n'accepte de toute façon que les URL déclarées dans « Redirect URLs ».
  */
 async function siteOrigin(): Promise<string> {

@@ -1,0 +1,39 @@
+# SMK Academy — déploiement Render (Blueprint).
+# Render > New > Blueprint > dépôt SALAHmdk/smk_academy, branche main : Render lit ce fichier,
+# crée le service web et demande la valeur de chaque variable marquée « sync: false ».
+services:
+  - type: web
+    name: smk-academy
+    runtime: node
+    plan: free # mise en veille après inactivité (premier chargement lent) ; « starter » pour un service toujours actif
+    region: frankfurt # au plus près de Supabase (eu-west-2, Londres)
+    branch: main
+    autoDeployTrigger: commit
+    # Dépendances de développement incluses : TypeScript et Tailwind servent au build.
+    # L'import des formations (content/build/*.json → Supabase) suit le build ; il est ignoré sans CONTENT_IMPORT_TOKEN.
+    buildCommand: npm ci --include=dev && npm run build && node scripts/import_content.mjs
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"
+      - key: NEXT_PUBLIC_SUPABASE_URL
+        value: https://xebdrfqotzfitbtxeohp.supabase.co
+      # Clé publishable : publique par conception (protégée par les politiques RLS).
+      - key: NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
+        value: sb_publishable_kcqknbK1oHDkJpZCnArpUg_mN1cAsxu
+      # URL publique du service, ex. https://smk-academy.onrender.com (connue après la création).
+      - key: NEXT_PUBLIC_SITE_URL
+        sync: false
+      # Secrets : saisis dans le tableau de bord Render, jamais dans le dépôt.
+      - key: CONTENT_IMPORT_TOKEN
+        sync: false
+      # Paiements Stripe (mode test uniquement) : à remplir lors de la configuration des paiements.
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+      - key: PAYMENTS_WEBHOOK_TOKEN
+        sync: false

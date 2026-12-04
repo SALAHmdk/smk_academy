@@ -24,7 +24,7 @@ Voir [ROADMAP.md](ROADMAP.md) et [TEST_REPORT.md](TEST_REPORT.md).
 
 ## Stack
 
-Next.js 16 (App Router, TypeScript strict) · Tailwind CSS 4 · Supabase (Auth, Postgres, RLS) · Zod · Vitest · Playwright · Netlify.
+Next.js 16 (App Router, TypeScript strict) · Tailwind CSS 4 · Supabase (Auth, Postgres, RLS) · Zod · Vitest · Playwright · Render.
 
 ## Démarrer en local
 
@@ -47,7 +47,7 @@ npm run e2e         # parcours étudiant (Playwright, voir e2e/)
 ## Documentation
 
 - [ARCHITECTURE.md](ARCHITECTURE.md) — structure, données, sécurité
-- [DEPLOYMENT.md](DEPLOYMENT.md) — Supabase + Netlify
+- [DEPLOYMENT.md](DEPLOYMENT.md) — Supabase + Render
 - [CONTENT_GUIDELINES.md](CONTENT_GUIDELINES.md) — écrire une formation
 - [CLAUDE.md](CLAUDE.md) — conventions et reprise du projet
 
