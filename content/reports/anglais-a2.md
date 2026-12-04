@@ -1,0 +1,11 @@
+# Anglais A2 — rapport de rédaction
+- Modules / leçons / questions : 5 / 15 / 50 (au moins 1 `multiple` et 1 `true_false` dans chaque quiz ; position de la bonne réponse variée).
+- Code exécuté : aucun bloc exécutable (formation de langue : blocs `text` et `solution-text` uniquement). `check_code_blocks.py` : 0 bloc vérifié, 0 avertissement, 0 échec. `validate_course.py` : OK.
+- Non exécutable ici : sans objet. Tout l'anglais a été relu à la main (grammaire, orthographe, niveau A2).
+- Variante : anglais britannique, annoncée une fois en M1 L1 (*colour, travelled, flat, holiday, at the weekend, car park, the bill, return ticket*). Les équivalents américains sont signalés quand ils sont utiles.
+- Points d'attention pour la relecture :
+  - Durée cumulée des leçons : 675 min pour 900 annoncées (15 × 45 min, le maximum recommandé par leçon). Le contrôle l'accepte (tolérance de 60 %). Le titre de la mission impose 900 min.
+  - Longueur des leçons : entre 6 400 et 8 900 caractères. Le mini-projet (M5 L3) n'a pas de section « Exercices », comme le permet le contrôle, mais ses cinq étapes sont corrigées (`solution-text`), et il se termine par une grille d'autoévaluation.
+  - Choix pédagogiques discutables : la leçon M4 L3 donne un aperçu de *for / since* (« depuis »), signalé comme relevant du niveau B1. L'opposition *less / fewer* est mentionnée et décrite comme une norme soignée.
+  - Usages qui varient selon les régions et qu'il faudrait vérifier : la prononciation de *ate* (« èt » / « éït ») ; *I feel sick* = nausée en anglais britannique ; *on / in Park Road* ; *further / farther*. Les repères de prononciation en français ne sont que des approximations.
+  - Références au monde réel limitées à des faits généraux : Paris est plus grand que Lyon, Montpellier est plus grande, plus chaude et plus proche de la mer que Grenoble, et les températures britanniques sont données en Celsius. Les hôtels, les restaurants, les prix et les personnes sont fictifs. Toutes les adresses e-mail sont en `@exemple.fr`.
