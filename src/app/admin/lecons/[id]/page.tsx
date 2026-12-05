@@ -1,3 +1,4 @@
+import { SubmitButton } from "@/components/pending";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { deleteLesson, updateLesson } from "@/app/admin/actions";
@@ -50,7 +51,7 @@ export default async function AdminLessonPage({ params }: Props) {
           </ActionForm>
           <form action={deleteLesson} className="mt-6 border-t border-line pt-5">
             <input type="hidden" name="id" value={lesson.id} />
-            <button className="btn btn-plain px-0 text-red">Supprimer cette leçon</button>
+            <SubmitButton className="btn btn-plain px-0 text-red" pendingLabel="Suppression…">Supprimer cette leçon</SubmitButton>
           </form>
         </div>
         <div>

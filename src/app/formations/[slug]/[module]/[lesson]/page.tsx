@@ -1,3 +1,4 @@
+import { SubmitButton } from "@/components/pending";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -95,10 +96,10 @@ export default async function LessonPage({ params }: Props) {
           <form action={completeLesson} className="sm:ml-auto">
             <input type="hidden" name="lessonId" value={current.id} />
             <input type="hidden" name="next" value={nextHref} />
-            <button type="submit" className="btn btn-primary w-full sm:w-auto">
+            <SubmitButton className="btn btn-primary w-full sm:w-auto" pendingLabel="Enregistrement…">
               {alreadyDone ? (isLastOfModule && quiz ? "Aller au quiz" : "Leçon suivante") : nextLabel}
               <ChevronIcon />
-            </button>
+            </SubmitButton>
           </form>
         </footer>
       </article>

@@ -2,14 +2,15 @@
 
 import { useActionState } from "react";
 import { openBillingPortal, redeemCode, startCheckout, type BillingState } from "@/app/actions/billing";
+import { PendingLabel } from "@/components/pending";
 
 export function CheckoutButton({ plan, label, primary }: { plan: string; label: string; primary?: boolean }) {
   const [state, action, pending] = useActionState(startCheckout, {} as BillingState);
   return (
     <form action={action} className="grid gap-2">
       <input type="hidden" name="plan" value={plan} />
-      <button type="submit" disabled={pending} className={`btn w-full ${primary ? "btn-primary" : "btn-secondary"}`}>
-        {pending ? "Redirection vers le paiement…" : label}
+      <button type="submit" disabled={pending} aria-busy={pending} className={`btn w-full ${primary ? "btn-primary" : "btn-secondary"}`}>
+        <PendingLabel pending={pending} busy={"Redirection vers le paiement…"} idle={label} />
       </button>
       <p aria-live="polite" className="text-center text-[13px] text-red">
         {state.error}
@@ -22,8 +23,8 @@ export function PortalButton() {
   const [state, action, pending] = useActionState(async () => openBillingPortal(), {} as BillingState);
   return (
     <form action={action} className="grid gap-2">
-      <button type="submit" disabled={pending} className="btn btn-secondary">
-        {pending ? "Ouverture…" : "Gérer le paiement, les factures ou résilier"}
+      <button type="submit" disabled={pending} aria-busy={pending} className="btn btn-secondary">
+        <PendingLabel pending={pending} busy={"Ouverture…"} idle={"Gérer le paiement, les factures ou résilier"} />
       </button>
       <p aria-live="polite" className="text-[13px] text-red">
         {state.error}
@@ -50,8 +51,8 @@ export function RedeemForm() {
             maxLength={40}
             required
           />
-          <button type="submit" disabled={pending} className="btn btn-primary">
-            {pending ? "Vérification…" : "Utiliser le code"}
+          <button type="submit" disabled={pending} aria-busy={pending} className="btn btn-primary">
+            <PendingLabel pending={pending} busy={"Vérification…"} idle={"Utiliser le code"} />
           </button>
         </div>
       </div>

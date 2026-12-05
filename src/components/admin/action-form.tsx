@@ -2,6 +2,7 @@
 
 import { useActionState, type ReactNode } from "react";
 import type { AdminState } from "@/app/admin/actions";
+import { PendingLabel } from "@/components/pending";
 
 /** Formulaire d'administration : action serveur + message de résultat accessible. */
 export function ActionForm({
@@ -28,10 +29,10 @@ export function ActionForm({
       <div className="flex flex-wrap items-center gap-3">
         <button
           type="submit"
-          disabled={pending}
+          disabled={pending} aria-busy={pending}
           className={`btn ${danger ? "bg-red text-white hover:opacity-90" : subtle ? "btn-secondary min-h-[36px] px-4 py-1 text-[14px]" : "btn-primary"}`}
         >
-          {pending ? pendingLabel : submitLabel}
+          <PendingLabel pending={pending} busy={pendingLabel} idle={submitLabel} />
         </button>
         <p aria-live="polite" className={`text-sm ${state.error ? "text-red" : "text-green"}`}>
           {state.error ?? state.message}

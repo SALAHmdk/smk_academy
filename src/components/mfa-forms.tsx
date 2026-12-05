@@ -1,5 +1,6 @@
 "use client";
 
+import { PendingLabel } from "@/components/pending";
 import { useActionState, useState, useTransition } from "react";
 import {
   confirmTotpEnrollment,
@@ -82,8 +83,8 @@ export function TotpEnrollment() {
               {state.error}
             </p>
           )}
-          <button type="submit" className="btn btn-primary" disabled={pending}>
-            {pending ? "Vérification…" : "Vérifier et activer"}
+          <button type="submit" className="btn btn-primary" disabled={pending} aria-busy={pending}>
+            <PendingLabel pending={pending} busy={"Vérification…"} idle={"Vérifier et activer"} />
           </button>
         </form>
       </div>
@@ -102,8 +103,8 @@ export function TotpLoginForm({ next }: { next: string }) {
           {state.error}
         </p>
       )}
-      <button type="submit" className="btn btn-primary w-full" disabled={pending}>
-        {pending ? "Vérification…" : "Valider"}
+      <button type="submit" className="btn btn-primary w-full" disabled={pending} aria-busy={pending}>
+        <PendingLabel pending={pending} busy={"Vérification…"} idle={"Valider"} />
       </button>
     </form>
   );

@@ -1,3 +1,4 @@
+import { SubmitButton } from "@/components/pending";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
@@ -69,9 +70,9 @@ export default async function SecurityPage({ searchParams }: Props) {
                   {!isAdmin && (
                     <form action={removeTotpFactor}>
                       <input type="hidden" name="factorId" value={f.id} />
-                      <button type="submit" className="btn btn-plain text-red">
+                      <SubmitButton className="btn btn-plain text-red" pendingLabel="Désactivation…">
                         Désactiver
-                      </button>
+                      </SubmitButton>
                     </form>
                   )}
                 </li>

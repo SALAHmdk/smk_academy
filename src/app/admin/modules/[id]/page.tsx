@@ -1,3 +1,4 @@
+import { SubmitButton } from "@/components/pending";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { createLesson, createQuiz, updateModule } from "@/app/admin/actions";
@@ -66,7 +67,7 @@ export default async function AdminModulePage({ params, searchParams }: Props) {
               <div className="flex-1">
                 <Field label="Nouvelle leçon" name="title" required maxLength={160} />
               </div>
-              <button className="btn btn-secondary">Ajouter</button>
+              <SubmitButton className="btn btn-secondary" pendingLabel="Ajout…">Ajouter</SubmitButton>
             </form>
           </li>
         </ul>
@@ -89,7 +90,7 @@ export default async function AdminModulePage({ params, searchParams }: Props) {
             <form action={createQuiz} className="flex items-center justify-between gap-4">
               <input type="hidden" name="module_id" value={mod.id} />
               <span className="text-ink-2">Ce module n&apos;a pas encore de quiz.</span>
-              <button className="btn btn-secondary">Créer le quiz</button>
+              <SubmitButton className="btn btn-secondary" pendingLabel="Création…">Créer le quiz</SubmitButton>
             </form>
           )}
         </div>

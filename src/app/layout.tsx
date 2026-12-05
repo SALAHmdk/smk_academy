@@ -1,4 +1,6 @@
 import type { Metadata, Viewport } from "next";
+import { Suspense } from "react";
+import { NavigationProgress } from "@/components/navigation-progress";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { getTheme } from "@/lib/theme";
@@ -38,6 +40,9 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   return (
     <html lang="fr" data-theme={theme === "auto" ? undefined : theme}>
       <body className="flex min-h-dvh flex-col">
+        <Suspense fallback={null}>
+          <NavigationProgress />
+        </Suspense>
         <a
           href="#contenu"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-surface focus:px-4 focus:py-2"

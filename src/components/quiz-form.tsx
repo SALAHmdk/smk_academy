@@ -3,6 +3,7 @@
 import { useActionState, useState } from "react";
 import { submitQuiz, type QuizState } from "@/app/actions/learning";
 import type { QuestionKind } from "@/lib/learning";
+import { PendingLabel } from "@/components/pending";
 
 export type QuizQuestion = {
   id: string;
@@ -87,8 +88,8 @@ export function QuizForm({ quizId, questions }: { quizId: string; questions: Qui
             ? "Toutes les questions ont une réponse."
             : `${remaining} question${remaining > 1 ? "s" : ""} sans réponse : elles compteront 0.`}
         </p>
-        <button type="submit" className="btn btn-primary" disabled={pending}>
-          {pending ? "Correction en cours…" : "Valider mes réponses"}
+        <button type="submit" className="btn btn-primary" disabled={pending} aria-busy={pending}>
+          <PendingLabel pending={pending} busy={"Correction en cours…"} idle={"Valider mes réponses"} />
         </button>
       </div>
 

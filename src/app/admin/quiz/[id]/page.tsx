@@ -1,3 +1,4 @@
+import { SubmitButton } from "@/components/pending";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { deleteQuestion, saveQuestion, updateQuiz } from "@/app/admin/actions";
@@ -108,7 +109,7 @@ export default async function AdminQuizPage({ params, searchParams }: Props) {
               <form action={deleteQuestion} className="mt-4">
                 <input type="hidden" name="id" value={q.id} />
                 <input type="hidden" name="quiz_id" value={quiz.id} />
-                <button className="btn btn-plain px-0 text-red">Supprimer la question</button>
+                <SubmitButton className="btn btn-plain px-0 text-red" pendingLabel="Suppression…">Supprimer la question</SubmitButton>
               </form>
             </li>
           );

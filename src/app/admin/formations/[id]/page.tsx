@@ -1,3 +1,4 @@
+import { SubmitButton } from "@/components/pending";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { createModule, deleteDraftCourse, updateCourse } from "@/app/admin/actions";
@@ -70,7 +71,7 @@ export default async function AdminCoursePage({ params, searchParams }: Props) {
               <div className="flex-1">
                 <Field label="Nouveau module" name="title" required maxLength={120} />
               </div>
-              <button className="btn btn-secondary">Ajouter</button>
+              <SubmitButton className="btn btn-secondary" pendingLabel="Ajout…">Ajouter</SubmitButton>
             </form>
           </li>
         </ul>

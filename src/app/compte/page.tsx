@@ -1,3 +1,4 @@
+import { SubmitButton } from "@/components/pending";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
@@ -86,9 +87,12 @@ export default async function AccountPage() {
             <ChevronIcon className="h-4 w-4 text-ink-3" />
           </Link>
           <form action={signOut}>
-            <button type="submit" className="flex min-h-[52px] w-full items-center px-5 py-3 text-left text-red hover:bg-surface-2">
+            <SubmitButton
+              className="flex min-h-[52px] w-full items-center gap-2 px-5 py-3 text-left text-red hover:bg-surface-2"
+              pendingLabel="Déconnexion…"
+            >
               Se déconnecter
-            </button>
+            </SubmitButton>
           </form>
         </div>
       </section>

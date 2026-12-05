@@ -1,3 +1,4 @@
+import { SubmitButton } from "@/components/pending";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -140,9 +141,9 @@ export default async function CoursePage({ params }: Props) {
                   name="next"
                   value={firstLesson ? lessonHref(slug, modulePos.get(firstLesson.module_id)!, firstLesson.slug) : `/formations/${slug}`}
                 />
-                <button type="submit" className="btn btn-primary w-full">
+                <SubmitButton className="btn btn-primary w-full" pendingLabel="Inscription en cours…">
                   Commencer la formation
-                </button>
+                </SubmitButton>
               </form>
             ) : nextLesson ? (
               <Link

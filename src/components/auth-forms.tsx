@@ -1,5 +1,6 @@
 "use client";
 
+import { PendingLabel } from "@/components/pending";
 import Link from "next/link";
 import { useActionState } from "react";
 import {
@@ -53,8 +54,8 @@ export function SignUpForm({ next }: { next?: string }) {
       </label>
       {next && <input type="hidden" name="suite" value={next} />}
       <Feedback state={state} />
-      <button type="submit" className="btn btn-primary w-full" disabled={pending}>
-        {pending ? "Création du compte…" : "Créer mon compte"}
+      <button type="submit" className="btn btn-primary w-full" disabled={pending} aria-busy={pending}>
+        <PendingLabel pending={pending} busy={"Création du compte…"} idle={"Créer mon compte"} />
       </button>
     </form>
   );
@@ -84,8 +85,8 @@ export function SignInForm({ next, notice }: { next?: string; notice?: string })
       </div>
       <input type="hidden" name="suite" value={next ?? "/tableau-de-bord"} />
       <Feedback state={state} />
-      <button type="submit" className="btn btn-primary w-full" disabled={pending}>
-        {pending ? "Connexion…" : "Se connecter"}
+      <button type="submit" className="btn btn-primary w-full" disabled={pending} aria-busy={pending}>
+        <PendingLabel pending={pending} busy={"Connexion…"} idle={"Se connecter"} />
       </button>
     </form>
   );
@@ -101,8 +102,8 @@ export function ForgotPasswordForm() {
         <input id="email" name="email" type="email" className="input" autoComplete="email" inputMode="email" required />
       </div>
       <Feedback state={state} />
-      <button type="submit" className="btn btn-primary w-full" disabled={pending}>
-        {pending ? "Envoi…" : "Recevoir un lien de réinitialisation"}
+      <button type="submit" className="btn btn-primary w-full" disabled={pending} aria-busy={pending}>
+        <PendingLabel pending={pending} busy={"Envoi…"} idle={"Recevoir un lien de réinitialisation"} />
       </button>
     </form>
   );
@@ -121,8 +122,8 @@ export function NewPasswordForm() {
         <input id="confirm" name="confirm" type="password" className="input" autoComplete="new-password" required />
       </div>
       <Feedback state={state} />
-      <button type="submit" className="btn btn-primary w-full" disabled={pending}>
-        {pending ? "Enregistrement…" : "Enregistrer le mot de passe"}
+      <button type="submit" className="btn btn-primary w-full" disabled={pending} aria-busy={pending}>
+        <PendingLabel pending={pending} busy={"Enregistrement…"} idle={"Enregistrer le mot de passe"} />
       </button>
     </form>
   );
