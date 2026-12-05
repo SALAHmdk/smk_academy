@@ -1,0 +1,1912 @@
+{
+ "course": {
+  "slug": "anglais-c1",
+  "title": "Anglais C1",
+  "subtitle": "S'exprimer avec fluidité dans un cadre professionnel.",
+  "description": "Passez d'un anglais efficace à un anglais nuancé, capable de convaincre et de ménager vos interlocuteurs. Vous apprendrez à lire entre les lignes (ton, ironie, euphémismes), à analyser des textes longs, à mettre la grammaire au service du style (nominalisation, emphase, subjonctif, ellipse) et à choisir le bon registre. La formation vous entraîne ensuite à animer une réunion, présenter, négocier, écrire des e-mails délicats et rédiger synthèses, propositions et notes de recommandation ; un mini-projet final réunit analyse d'un dossier, note écrite et présentation orale.",
+  "level": "avance",
+  "duration_minutes": 1200,
+  "objectives": [
+   "Comprendre des contenus longs et implicites",
+   "Argumenter avec nuance",
+   "Rédiger des textes structurés"
+  ],
+  "prerequisites": [
+   "Niveau B2"
+  ],
+  "is_premium": false,
+  "position": 60,
+  "status": "published",
+  "id": "24affb6f-d0f0-5c05-b189-57cb92efae16",
+  "category_slug": "langues",
+  "topic": "Anglais",
+  "cover_label": "C1"
+ },
+ "modules": [
+  {
+   "id": "e5d5dc3c-a7e4-5f59-bb69-a81a78792c4f",
+   "position": 1,
+   "title": "Comprendre l'implicite et les textes longs",
+   "description": "Ton, ironie, euphémismes et sous-entendus ; lecture analytique d'un rapport, d'un éditorial et d'un compte rendu.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "d7f25571-ab5c-5833-9b11-675576b092ca",
+     "slug": "comprendre-implicite",
+     "title": "Comprendre l'implicite",
+     "summary": "Litote, euphémismes professionnels, ironie, agacement voilé et sous-entendus.",
+     "content_md": "## Bienvenue au niveau C1\n\nLe niveau **C1** du CECRL est celui de l'**utilisateur expérimenté**. Vous comprenez des textes longs et exigeants, vous saisissez les significations **implicites**, vous vous exprimez spontanément sans chercher vos mots et vous adaptez votre langue à la situation : réunion tendue, e-mail délicat, note destinée à une direction.\n\nQuelques repères pour toute la formation :\n\n- **Anglais britannique**, comme dans les niveaux précédents de SMK Academy : *organise*, *analyse*, *programme*, *behaviour*, *judgement*.\n- **Ce qui est acquis.** Le niveau B2 a traité l'inversion après une expression négative, les phrases clivées de base (*It was Anna who…*, *What we need is…*), les conditionnels mixtes et le *hedging*. Nous nous appuyons dessus sans les refaire.\n- **Méthode.** Au niveau C1, on progresse surtout par **l'observation** (pourquoi l'auteur a-t-il choisi cette formulation ?) et par **la réécriture** (comment dire la même chose plus brièvement, plus poliment, plus fermement ?). Tenez un carnet de formulations que vous voulez réutiliser.\n\nNous commençons par une compétence typique du C1 : comprendre ce qui **n'est pas dit**.\n\n## Ce que l'on dit et ce que l'on veut dire\n\nDans le monde professionnel anglophone, et tout particulièrement au Royaume-Uni, une critique est souvent formulée de façon **indirecte**. Le sens réel se déduit de trois indices : le **contexte** (qui écrit à qui, à quel moment), la **forme choisie** (ce que l'auteur aurait pu dire plus directement) et **ce qui manque**.\n\n```text\nThanks for sending the draft over. I've had a quick look and there are some\ninteresting ideas in there. It might be worth having a chat before it goes\nto the board.\n```\n\nLecture attentive :\n\n- *a quick look* : l'auteur ne s'engage pas sur l'ensemble du document ;\n- *some interesting ideas* : **certaines** idées, donc pas toutes ; *interesting* reste un compliment très prudent ;\n- *It might be worth having a chat before it goes to the board* : la recommandation est enrobée, mais claire.\n\nMessage probable : **« Le document n'est pas prêt ; ne l'envoyez pas au conseil d'administration en l'état. »**\n\n## L'euphémisme professionnel et la litote\n\nLa **litote** (*understatement*) consiste à dire moins pour faire entendre plus. Les tournures suivantes sont fréquentes ; leur sens dépend toujours du contexte et de l'intonation.\n\n| Formulation | Sens littéral | Sens fréquent en contexte |\n|---|---|---|\n| *That's not ideal.* | Ce n'est pas idéal. | C'est un vrai problème. |\n| *We've had a few challenges with the rollout.* | Quelques difficultés. | Le déploiement a pris du retard ou dérape. |\n| *With the greatest respect, …* | Avec tout le respect… | Je suis en total désaccord. |\n| *I hear what you're saying.* | J'entends ce que vous dites. | Vous ne m'avez pas convaincu. |\n| *I'll bear that in mind.* | Je le garderai à l'esprit. | Je ne compte probablement rien changer. |\n| *It's an ambitious timeline.* | Le calendrier est ambitieux. | Le calendrier est irréaliste. |\n| *Could we revisit this?* | Pourrions-nous y revenir ? | Cela ne convient pas en l'état. |\n| *Let's park that for now.* | Mettons cela de côté. | Pas maintenant, peut-être jamais. |\n| *She's no longer with the company.* | Elle n'est plus chez nous. | Elle est partie, sans que l'on dise pourquoi. |\n\nLe vocabulaire des entreprises contient aussi des **euphémismes institutionnels** : *restructuring* ou *rightsizing* pour des suppressions de postes, *let someone go* pour licencier, *a learning opportunity* pour un échec, *a difficult trading environment* pour de mauvais résultats.\n\n> Piège : ne transformez pas ce tableau en dictionnaire automatique. *That's not ideal* peut aussi désigner un petit contretemps. Interprétez toujours en fonction de la relation, de l'enjeu et de ce qui suit.\n\n## *Quite*, *rather*, *not bad* : l'intensité trompeuse\n\nCertains adverbes britanniques trompent les francophones :\n\n- *quite* + adjectif gradable signifie souvent **« assez »**, voire « plutôt, sans plus » : *The presentation was quite good.* (correcte, pas brillante). Avec un adjectif absolu, il signifie **« tout à fait »** : *You're quite right.*, *That's quite impossible.* Et *not quite* signifie « pas tout à fait » : *The figures don't quite add up.* (« les chiffres ne collent pas »).\n- *rather* + adjectif négatif renforce discrètement : *The results were rather disappointing.* (franchement décevants).\n- *not bad* peut être un vrai compliment : *Not bad at all!* (« pas mal du tout »).\n- *slightly concerned*, *a little surprised* : l'inquiétude ou la surprise réelles sont souvent plus fortes que les mots.\n\n## Ironie et agacement voilé\n\nL'**ironie** dit le contraire de ce que l'on pense. Elle se reconnaît au décalage avec la situation :\n\n```text\nThe server crashes ten minutes before the client demo.\n— Well, that's perfect timing.\n```\n\nÀ l'écrit, deux marqueurs fréquents :\n\n- les **guillemets de distance** (*scare quotes*) : *The 'temporary' fix has now been in place for two years.* (le correctif n'a rien de temporaire) ;\n- l'**exagération** : *Thanks for the 'quick' meeting — all three hours of it.*\n\nDans les e-mails, certaines formules signalent un **agacement poli** :\n\n| Formule | Message implicite |\n|---|---|\n| *As per my previous email, …* | Je l'ai déjà écrit ; lisez vos messages. |\n| *Just to clarify, …* | Vous avez mal compris (ou fait semblant). |\n| *As discussed, …* | Nous en avons déjà parlé ; ne revenez pas dessus. |\n| *Going forward, …* | Que cela ne se reproduise pas. |\n| *Thanks in advance for your prompt reply.* | J'attends une réponse rapide. |\n\nCes formules ne sont pas impolies en soi : *As discussed* est parfaitement neutre dans un compte rendu. C'est l'accumulation et le contexte qui créent le ton.\n\n## Les sous-entendus : ce qui manque\n\nLe silence est parfois le message le plus clair :\n\n```text\n— Has the client signed the contract?\n— They were very positive about the demo.\n```\n\nLa réponse ne dit pas « non », mais elle n'aurait aucune raison d'éviter la question si le contrat était signé. De même, une lettre de référence qui affirme seulement *Daniel was always punctual and kept his desk very tidy* ne dit **rien** de ses compétences, et c'est précisément ce qu'elle communique.\n\n## Une méthode en quatre questions\n\n1. **Qui parle à qui ?** Relation hiérarchique, enjeu, historique.\n2. **Qu'aurait-on pu dire plus directement ?** L'écart entre la formulation directe et la formulation choisie révèle l'intention.\n3. **Qu'est-ce qui manque ?** Une réponse à la question posée, une date, un engagement.\n4. **Quels marqueurs ?** Modaux (*might*, *could*), minimiseurs (*a bit*, *slightly*), guillemets, formules toutes faites.\n\n## À retenir\n\n- Au niveau C1, on interprète l'**intention** à partir du contexte, de la forme choisie et de ce qui manque.\n- La litote britannique dit moins pour faire entendre plus : *not ideal*, *a few challenges*, *an ambitious timeline*.\n- *quite* + adjectif gradable = « assez, sans plus » ; *quite* + adjectif absolu = « tout à fait ».\n- Ironie : décalage avec la situation, guillemets de distance, exagération.\n- Certaines formules d'e-mail (*As per my previous email*, *Just to clarify*) signalent un agacement poli.\n\n## Exercices\n\n### Exercice 1 — Que veut-on vraiment dire ?\n\nInterprétez chaque phrase dans son contexte. (a) Un directeur, à propos d'un calendrier : *It's certainly an ambitious timeline.* (b) Une cliente, après votre proposition : *I'll bear it in mind.* (c) Un collègue, en réunion : *With the greatest respect, I don't think the data supports that.* (d) Votre responsable, sur votre rapport : *It's quite good.*\n\n```solution-text\n(a) Le calendrier paraît irréaliste ; le directeur doute qu'il soit tenu.\n(b) Elle ne s'engage à rien ; la proposition a peu de chances d'être retenue.\n(c) Désaccord net, presque sec, malgré la formule de respect.\n(d) « Correct, sans plus » : le rapport peut sans doute être amélioré.\n    Demandez ce qui pourrait le rendre meilleur.\n```\n\n### Exercice 2 — Repérer le ton\n\nLisez cet e-mail. Relevez trois marqueurs d'agacement, puis réécrivez le message de façon neutre et efficace.\n\n```text\nHi Tom,\nAs per my previous email, the figures need to be with Finance by Friday.\nJust to clarify, that means this Friday. Thanks in advance for your prompt reply.\nSarah\n```\n\n```solution-text\nMarqueurs : « As per my previous email », « Just to clarify, that means this Friday »\n(sous-entend que Tom n'a pas compris), « Thanks in advance for your prompt reply ».\n\nVersion neutre :\nHi Tom,\nA quick reminder that Finance needs the figures by the end of this Friday.\nCould you let me know if anything might hold them up? Happy to help if needed.\nThanks,\nSarah\n```\n\n### Exercice 3 — Lire le silence\n\nQue comprenez-vous ? (a) *— Is the new supplier reliable? — Their prices are certainly very competitive.* (b) *— How did the interview go? — He was very well dressed.*\n\n```solution-text\n(a) La réponse évite la fiabilité et ne parle que du prix : le fournisseur n'est sans doute\n    pas très fiable, ou l'interlocuteur a des doutes.\n(b) Rien n'est dit sur ses compétences ou ses réponses : l'entretien ne s'est probablement\n    pas bien passé.\n```",
+     "duration_minutes": 80,
+     "position": 1
+    },
+    {
+     "id": "acecbc85-1f54-5bed-9818-7257b3f2bb05",
+     "slug": "lire-rapport-long",
+     "title": "Lire et analyser un rapport long",
+     "summary": "Stratégies de lecture, structure d'un rapport, faits, interprétations et degrés de certitude.",
+     "content_md": "## Lire un texte long sans s'y perdre\n\nUn rapport de plusieurs pages ne se lit pas comme un roman. Au niveau C1, vous adaptez votre lecture à votre objectif :\n\n| Stratégie | Objectif | Comment |\n|---|---|---|\n| **Skimming** (lecture d'écrémage) | Saisir l'idée générale en quelques minutes | Titre, résumé, intertitres, première phrase de chaque paragraphe, conclusion |\n| **Scanning** (lecture de repérage) | Trouver une information précise | Chercher un chiffre, un nom, une date, un mot-clé |\n| **Lecture analytique** | Évaluer le raisonnement | Distinguer faits, interprétations, réserves et recommandations |\n\n> Conseil : avant la lecture détaillée, formulez en une phrase ce que vous pensez être la position de l'auteur. Vous vérifierez ensuite cette hypothèse.\n\n## La structure d'un rapport\n\nLa plupart des rapports britanniques suivent un plan proche de celui-ci : *Summary* (ou *Executive summary*), *Background*, *Findings*, *Discussion*, *Recommendations*, parfois *Appendices*. Chaque partie a une fonction :\n\n- **Findings** : ce que l'on a constaté (faits, chiffres) ;\n- **Discussion** : ce que l'on en pense (interprétation, limites) ;\n- **Recommendations** : ce qu'il faut faire.\n\nUne erreur fréquente consiste à confondre ces niveaux, par exemple à présenter une interprétation comme un fait.\n\n## Le degré de certitude\n\nL'auteur signale en permanence à quel point il est sûr de ce qu'il avance. Repérez ces marqueurs, du plus certain au plus prudent :\n\n| Degré | Marqueurs |\n|---|---|\n| Certitude | *clearly*, *evidently*, *the data shows*, *there is no doubt that* |\n| Forte probabilité | *it is likely that*, *in all likelihood*, *strongly suggests* |\n| Prudence | *appears to*, *seems to*, *tends to*, *there is some evidence that* |\n| Doute explicite | *it is too early to say*, *it remains unclear whether*, *it would be premature to* |\n\n## Texte : un rapport interne\n\nLisez ce rapport fictif une première fois en *skimming* (deux minutes), puis une seconde fois en lecture analytique.\n\n```text\nFENWICK INSURANCE — REVIEW OF THE HYBRID WORKING PILOT (CUSTOMER OPERATIONS)\nPrepared for: Senior Leadership Team\nPrepared by: People & Workplace\n\n1. Summary\nBetween March and August, 140 staff in Customer Operations took part in a\nsix-month pilot in which they worked from the office on two fixed 'anchor'\ndays a week and remotely on the remaining three. Overall, the pilot has met\nmost of its objectives: productivity held steady, satisfaction rose markedly\nand absence fell. The picture is not, however, uniformly positive. Newer\nemployees report feeling less supported, and the benefits of anchor days\nappear to depend heavily on how well teams coordinate them. We recommend\nextending the scheme, subject to the changes set out in Section 5.\n\n2. Background\nThe pilot was introduced in response to last year's staff survey, in which\nflexibility was the most frequently requested improvement. It also offered\nan opportunity to assess whether the second floor of the Leeds office,\ncurrently under-used, could be released.\n\n3. Findings\n3.1 Productivity. The average number of cases resolved per agent per day\nremained broadly stable (31.2 before the pilot, 30.8 during it). The small\ndip is within normal monthly variation and should not, in our view, be read\nas a decline.\n3.2 Wellbeing. Satisfaction with work-life balance rose from 58% to 79% in\nthe pulse survey, and sickness absence fell by around a fifth. It is too\nearly to say whether the pilot has had any effect on staff turnover,\nalthough only two participants left during the period.\n3.3 Onboarding. This is the area of most concern. Of the 22 participants\nwho had joined less than a year earlier, 15 said they found it harder to\nask for help when working remotely. Several team leaders noted that informal\nlearning, such as overhearing how a colleague handles a difficult call, had\nbeen 'largely lost'.\n3.4 Use of space. Occupancy on anchor days averaged 85%, but on other days\nit rarely exceeded 20%. This suggests that releasing part of the building\nwould be feasible, though not without some reorganisation.\n\n4. Discussion\nThe headline results are encouraging, but they should be interpreted with\ncaution. Participants volunteered for the pilot, so they may have been more\nfavourable to remote working than the department as a whole. Moreover, the\npilot ran through spring and summer, when call volumes are traditionally\nlower. It would therefore be premature to assume that the same results\nwould be obtained in winter, or across the organisation.\n\n5. Recommendations\n5.1 Extend the pilot for a further six months, to include October to March.\n5.2 Require new starters to spend at least three days a week in the office\n    during their first three months, paired with a designated 'buddy'.\n5.3 Defer any decision on releasing office space until the extended pilot\n    has been evaluated.\n```\n\nVocabulaire : *anchor days* (jours de présence fixes), *broadly stable* (globalement stable), *markedly* (nettement), *pulse survey* (enquête courte et fréquente), *onboarding* (intégration des nouveaux), *new starters* (nouveaux arrivants, terme britannique), *defer* (reporter), *premature* (prématuré).\n\n## Analyser le raisonnement\n\nRemarquez trois procédés typiques d'un rapport bien écrit :\n\n- **La concession placée tôt** : dès le résumé, *The picture is not, however, uniformly positive* annonce les réserves. C'est une litote : la situation des nouveaux arrivants est en réalité préoccupante (*the area of most concern*).\n- **La distinction fait / interprétation** : en 3.1, les chiffres sont des faits ; *should not, in our view, be read as a decline* est une interprétation, signalée par *in our view*.\n- **Les limites méthodologiques** (section 4) : volontariat des participants et saisonnalité. Elles justifient la prudence des recommandations.\n\n## À retenir\n\n- Adaptez la lecture à l'objectif : *skimming*, *scanning*, lecture analytique.\n- *Findings* = faits ; *Discussion* = interprétation et limites ; *Recommendations* = actions.\n- Repérez les marqueurs de certitude : *clearly* ≠ *appears to* ≠ *it is too early to say*.\n- Une concession précoce (*not uniformly positive*) annonce souvent le point faible principal.\n- Les limites méthodologiques expliquent la prudence des recommandations.\n\n## Exercices\n\n### Exercice 1 — Questions de compréhension\n\n(a) Quelle est la position globale des auteurs ? (b) Quelles sont les deux limites méthodologiques citées ? (c) Pourquoi la phrase sur le *staff turnover* est-elle prudente ?\n\n```solution-text\n(a) Favorable mais conditionnelle : ils recommandent de prolonger l'expérimentation\n    (« subject to the changes set out in Section 5 »), pas de la généraliser.\n(b) Les participants étaient volontaires (biais de sélection) et l'expérimentation\n    s'est déroulée au printemps et en été, période de moindre activité.\n(c) Six mois ne suffisent pas pour mesurer un effet sur les départs ; deux départs\n    seulement ne permettent pas de conclure. D'où « It is too early to say ».\n```\n\n### Exercice 2 — Lire l'implicite\n\n(a) Que laisse entendre *though not without some reorganisation* (3.4) ? (b) La section 2 mentionne la libération d'un étage. Pourquoi la recommandation 5.3 est-elle significative au regard de cette information ?\n\n```solution-text\n(a) La libération d'espace est possible, mais elle aurait un coût : déménagements,\n    réaménagement des équipes, contraintes sur les jours de présence.\n(b) L'un des objectifs implicites de la direction était sans doute de réaliser des\n    économies immobilières. En recommandant de reporter cette décision, les auteurs\n    freinent poliment une conclusion trop rapide ; ils protègent l'expérimentation\n    d'une décision guidée par les coûts.\n```\n\n### Exercice 3 — Fait, interprétation ou recommandation ?\n\nClassez : (a) *Occupancy on anchor days averaged 85%.* (b) *The small dip should not be read as a decline.* (c) *Require new starters to spend at least three days a week in the office.* (d) *They may have been more favourable to remote working than the department as a whole.*\n\n```solution-text\n(a) Fait (chiffre constaté).\n(b) Interprétation (« in our view »).\n(c) Recommandation (impératif, section 5).\n(d) Interprétation prudente, une hypothèse sur une limite (« may have been »).\n```",
+     "duration_minutes": 80,
+     "position": 2
+    },
+    {
+     "id": "ca5a385f-54df-56b4-998a-f34f4755e1e0",
+     "slug": "editorial-compte-rendu",
+     "title": "Éditorial et compte rendu de réunion",
+     "summary": "Procédés rhétoriques, parti pris, formules des comptes rendus et tensions implicites.",
+     "content_md": "## Deux genres, deux lectures\n\nCette leçon vous fait lire deux textes très différents : un **éditorial**, qui cherche à convaincre, et un **compte rendu de réunion** (*minutes*), qui prétend être neutre. Dans les deux cas, l'enjeu au niveau C1 est le même : repérer la **position** et les **tensions** derrière la surface.\n\n## Les procédés de l'éditorial\n\nUn éditorial (*editorial*, *opinion piece*, *leader* dans la presse britannique) utilise des procédés rhétoriques reconnaissables :\n\n| Procédé | Exemple | Effet |\n|---|---|---|\n| Question rhétorique | *Who, exactly, benefits from this?* | Impose la réponse sans la formuler |\n| Concession puis réfutation | *Of course, speed matters. But…* | Paraît équitable avant de contre-attaquer |\n| Mots connotés | *bureaucrats* (et non *officials*) | Oriente le jugement du lecteur |\n| Ironie | *a 'productivity' tool* | Discrédite par la distance |\n| Généralisation | *Everyone knows that…* | Présente une opinion comme une évidence |\n| Règle de trois | *faster, cheaper, better* | Rythme et effet de clôture |\n\n> Conseil : pour mesurer le parti pris, remplacez mentalement chaque mot connoté par un mot neutre. Ce que le texte perd alors en force, c'est ce qu'il gagnait en orientation.\n\n## Texte 1 : un éditorial\n\n```text\nTHE TYRANNY OF THE INSTANT REPLY\n\nSomewhere in your organisation, right now, someone is interrupting a\ngenuinely important piece of work to answer a message that could easily\nhave waited until tomorrow. They are not doing so because the message is\nurgent. They are doing so because they are afraid of looking slow.\n\nWe have built workplaces in which responsiveness is mistaken for\ncommitment. The green dot beside a name, the 'seen' notification, the\nexpectation that a question sent at 9.47 will be answered by 9.52: none of\nthese was ever a deliberate policy. They simply crept in, one convenient\ntool at a time, until they became the culture.\n\nOf course, speed sometimes matters. A client whose system has gone down\ndeserves an immediate answer, and nobody is suggesting otherwise. But how\nmany of the messages that pinged across your screen this morning were\ngenuinely of that kind? Two? Perhaps three? The rest were the\norganisational equivalent of a colleague tapping you on the shoulder to\nask whether you had seen their previous tap.\n\nThe cost is rarely measured, which is precisely why it is so easily\nignored. Deep work (writing a strategy, untangling a complex contract,\nthinking) requires long stretches of uninterrupted attention. Every\n'quick question' breaks that attention, and it is the work that matters\nmost that suffers first.\n\nNone of this requires a grand programme of transformation. It requires\nmanagers willing to say, out loud and in writing, that a reply within the\nday is perfectly acceptable, and then, crucially, to behave as if they\nmeant it. An organisation that cannot tolerate a three-hour silence has\nnot become more agile. It has simply become more anxious.\n```\n\nVocabulaire : *crept in* (de *creep in*, s'installer insidieusement), *pinged* (arrivés avec une notification), *untangling* (démêler), *a grand programme of transformation* (un vaste plan de transformation, ironiquement), *agile* (réactif, mot à la mode dans les entreprises).\n\nObservez la construction : une scène concrète (paragraphe 1), une thèse (*responsiveness is mistaken for commitment*), une concession (*Of course, speed sometimes matters*) aussitôt retournée par une question rhétorique, puis le coût caché et une solution modeste. La dernière phrase repose sur une **antithèse** : *more agile* / *more anxious*.\n\n## Le compte rendu de réunion\n\nUn compte rendu (*minutes*) emploie un style impersonnel et des formules fixes :\n\n| Formule | Usage |\n|---|---|\n| *X noted that…* | Information signalée, sans débat |\n| *X raised concerns about…* | Objection exprimée |\n| *X undertook to…* | Engagement personnel (= *agreed to do*) |\n| *It was agreed that…* | Décision collective |\n| *After some discussion, …* | Débat, souvent vif |\n| *No decision was reached.* | Désaccord non résolu |\n| *The matter was deferred to the next meeting.* | Décision reportée |\n| *ACTION: JP — by 15 Jan* | Action, responsable, échéance |\n\nLa neutralité est apparente : un rédacteur expérimenté choisit ses verbes avec soin, et *after some discussion* signifie rarement une conversation paisible.\n\n## Texte 2 : extrait de compte rendu\n\n```text\nHALDEN PROPERTY SERVICES — PROJECT STEERING GROUP\nMinutes of the meeting held on 3 November\nPresent: Anita Rao (AR, chair), James Porter (JP), Mei Lin (ML), Owen Hughes (OH)\n\n4. Migration to the new booking system\nJP reported that the supplier had submitted a revised timeline, with\ngo-live now planned for late February rather than January. He noted that\nthe revised date was 'optimistic' given the number of open issues.\nAR stated that she had full confidence in the supplier and that the\nFebruary date should be communicated to clients without delay.\nML raised concerns about the training plan, which had not yet been shared\nwith branch staff. OH pointed out that the contract allowed for penalties\nin the event of further delays.\nAfter some discussion, it was agreed that the February date would not be\ncommunicated externally until the supplier had confirmed the resolution of\nthe open issues.\nACTION: JP to request a written status report from the supplier — 10 Nov\nACTION: ML to circulate the draft training plan — 17 Nov\n\n5. Any other business\nNone.\n```\n\n## Analyser les tensions\n\n- **JP** met des guillemets autour de *optimistic* : le rédacteur cite ses mots exacts, ce qui souligne son scepticisme sans le reprendre à son compte.\n- **AR** (la présidente) veut communiquer la date tout de suite : elle exprime *full confidence*, une position forte.\n- **OH**, en rappelant les pénalités, laisse entendre que la relation avec le fournisseur pourrait devenir contractuelle, donc conflictuelle.\n- La décision finale va **contre** la proposition d'AR : la date ne sera pas communiquée. *After some discussion* signale un débat que la présidente a perdu, formulé avec tact.\n\n## À retenir\n\n- L'éditorial convainc par la concession-réfutation, les questions rhétoriques, les mots connotés et l'antithèse.\n- Neutralisez mentalement les mots connotés pour mesurer le parti pris.\n- Le compte rendu a ses formules : *noted*, *raised concerns*, *undertook to*, *it was agreed that*.\n- *After some discussion* et *No decision was reached* signalent souvent un désaccord.\n- Des guillemets dans un compte rendu citent les mots exacts d'un participant et en soulignent la portée.\n\n## Exercices\n\n### Exercice 1 — L'éditorial\n\n(a) Formulez la thèse de l'auteur en une phrase anglaise. (b) Relevez la concession et expliquez comment elle est retournée. (c) Pourquoi *thinking* est-il placé en fin d'énumération, dans le quatrième paragraphe ?\n\n```solution-text\n(a) Organisations wrongly equate fast replies with commitment, and this damages\n    the most important work.\n(b) « Of course, speed sometimes matters. » L'auteur reconnaît un cas légitime\n    (une panne chez un client), puis le réduit à une exception par une question\n    rhétorique : « how many… were genuinely of that kind? Two? Perhaps three? »\n(c) Placé en dernier, isolé et très simple, « thinking » crée un effet de chute :\n    l'activité la plus fondamentale est aussi celle que l'on sacrifie.\n```\n\n### Exercice 2 — Le compte rendu\n\n(a) Qui a obtenu gain de cause sur la communication de la date ? (b) Que signifie *undertook to* et pourquoi n'est-il pas employé ici ? (c) Réécrivez la décision du point 4 dans un registre plus direct.\n\n```solution-text\n(a) JP (et implicitement OH et ML) : la date ne sera pas annoncée aux clients,\n    contrairement à ce que souhaitait AR.\n(b) « undertook to » = s'est engagé à. Les actions sont ici présentées dans un format\n    abrégé (« ACTION: JP to… »), plus courant dans les comptes rendus récents.\n(c) The group decided not to tell clients about the February date until the supplier\n    confirms that the open issues have been fixed.\n```\n\n### Exercice 3 — Neutraliser un texte connoté\n\nRéécrivez de façon neutre : *Once again, the bureaucrats at head office have dreamt up a 'simplified' process that nobody asked for.*\n\n```solution-text\nHead office has introduced a new process intended to simplify procedures; it was not\nrequested by the teams concerned.\n(« bureaucrats » → head office ; « dreamt up » → introduced ; les guillemets ironiques\ndisparaissent ; « nobody asked for » devient un constat vérifiable.)\n```",
+     "duration_minutes": 80,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "c704fc27-1cad-5b50-bade-e79e413c6fdd",
+    "title": "Quiz — Comprendre l'implicite et les textes longs",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "0976ddd7-0783-5603-9643-16ef90bb994c",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Votre directrice écrit à propos de votre plan de déploiement : « It's certainly an ambitious timeline. » Que comprenez-vous le plus probablement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c7045bca-d6f7-517e-a5c0-88889b949b3f",
+        "position": 1,
+        "label": "Elle vous félicite pour votre audace."
+       },
+       {
+        "id": "dd2d9138-dfb1-5c6d-8422-cf15066c48db",
+        "position": 2,
+        "label": "Elle doute que le calendrier soit tenable."
+       },
+       {
+        "id": "d21d6279-cf7a-5abc-a0c3-6d7b1ccf7112",
+        "position": 3,
+        "label": "Elle vous demande d'accélérer."
+       },
+       {
+        "id": "3029894e-8aee-54b7-9198-9a2663e7a231",
+        "position": 4,
+        "label": "Elle valide le calendrier sans réserve."
+       }
+      ],
+      "correct": [
+       "dd2d9138-dfb1-5c6d-8422-cf15066c48db"
+      ],
+      "explanation": "« ambitious » appliqué à un calendrier est une litote fréquente : l'auteur ne dit pas « irréaliste », mais le laisse entendre. « certainly » renforce la prudence plutôt que l'enthousiasme."
+     },
+     {
+      "id": "ebd69f77-24a5-5246-b8f1-a4e7d0c57097",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Un collègue britannique dit, sur un ton neutre : « Your presentation was quite good. » Quel est le sens le plus probable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "19dc18a0-eec5-5cbc-b1ea-b40c0fed1b8e",
+        "position": 1,
+        "label": "Elle était excellente."
+       },
+       {
+        "id": "f8a9b76c-3ee8-5a9b-96e0-b5c218d97fe6",
+        "position": 2,
+        "label": "Elle était très originale."
+       },
+       {
+        "id": "2fcdddec-35e3-54da-8a79-7176d449ee2e",
+        "position": 3,
+        "label": "Elle était correcte, sans plus."
+       },
+       {
+        "id": "9560291e-63e4-57bd-9f39-2c5ef48ea45f",
+        "position": 4,
+        "label": "Elle était mauvaise."
+       }
+      ],
+      "correct": [
+       "2fcdddec-35e3-54da-8a79-7176d449ee2e"
+      ],
+      "explanation": "Avec un adjectif gradable comme « good », « quite » signifie en anglais britannique « assez » : l'appréciation est positive mais modérée."
+     },
+     {
+      "id": "82aa117e-caff-5311-83ab-4157f3b05dd5",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quelles formules signalent souvent un agacement poli dans un e-mail ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "33669e82-f70c-5c06-9ecb-4d2ea2ccba2d",
+        "position": 1,
+        "label": "As per my previous email, …"
+       },
+       {
+        "id": "fe729b21-c51f-5b18-9340-575fc470ad70",
+        "position": 2,
+        "label": "Just to clarify, …"
+       },
+       {
+        "id": "8a4121ad-b19f-5043-9ba8-28f87e4afb10",
+        "position": 3,
+        "label": "Hope you had a lovely weekend."
+       },
+       {
+        "id": "2aa4fa92-b36f-5cf5-a097-1e0bb855cca9",
+        "position": 4,
+        "label": "Thanks in advance for your prompt reply."
+       }
+      ],
+      "correct": [
+       "33669e82-f70c-5c06-9ecb-4d2ea2ccba2d",
+       "fe729b21-c51f-5b18-9340-575fc470ad70",
+       "2aa4fa92-b36f-5cf5-a097-1e0bb855cca9"
+      ],
+      "explanation": "« As per my previous email » rappelle que l'information a déjà été donnée, « Just to clarify » suggère une incompréhension, et « Thanks in advance for your prompt reply » met la pression. Souhaiter un bon week-end est simplement cordial."
+     },
+     {
+      "id": "0802a4af-4950-5cfd-a451-ca4c25fc5e6d",
+      "position": 4,
+      "kind": "true_false",
+      "prompt": "« You're quite right » signifie « Vous avez plutôt raison » (accord partiel).",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "92875a94-763f-5b2e-9649-21dc963bd0a5",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "04469139-9b4b-5048-894e-7c1977798a88",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "04469139-9b4b-5048-894e-7c1977798a88"
+      ],
+      "explanation": "Avec un adjectif absolu comme « right », « quite » signifie « tout à fait » : c'est un accord complet."
+     },
+     {
+      "id": "d4e0a29b-c5d4-56a8-b451-6f809c0deada",
+      "position": 5,
+      "kind": "single",
+      "prompt": "— Has the client signed the contract? — They were very positive about the demo. Que déduisez-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f5240a36-f885-5db0-b371-2b0536730549",
+        "position": 1,
+        "label": "Le contrat n'est probablement pas encore signé."
+       },
+       {
+        "id": "3f1f202b-e195-5fc1-bab8-5f7a8d41d87a",
+        "position": 2,
+        "label": "Le contrat est signé."
+       },
+       {
+        "id": "1bd08403-8a8b-573a-891d-e13e7c3be947",
+        "position": 3,
+        "label": "Le client a refusé la démonstration."
+       },
+       {
+        "id": "0716e06e-3d83-581a-b5c4-ca531be42a1f",
+        "position": 4,
+        "label": "La démonstration a été annulée."
+       }
+      ],
+      "correct": [
+       "f5240a36-f885-5db0-b371-2b0536730549"
+      ],
+      "explanation": "La réponse évite la question posée. Si le contrat était signé, rien n'empêcherait de le dire : ce silence est le message."
+     },
+     {
+      "id": "bcfdf851-c458-5caf-9979-dcc90d6e52d9",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Dans un rapport, laquelle de ces phrases est une interprétation et non un fait ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "13a10fdf-5e99-5610-84f8-fe6461674091",
+        "position": 1,
+        "label": "Occupancy on anchor days averaged 85%."
+       },
+       {
+        "id": "c15e59a3-3e4f-556c-b4b6-33b4441851f4",
+        "position": 2,
+        "label": "15 of the 22 new starters said they found it harder to ask for help."
+       },
+       {
+        "id": "7baddfa3-f9eb-5c96-9de6-67d0298bd62e",
+        "position": 3,
+        "label": "The small dip should not, in our view, be read as a decline."
+       },
+       {
+        "id": "5441ea60-38b6-57de-b882-5b557153aa49",
+        "position": 4,
+        "label": "Satisfaction rose from 58% to 79%."
+       }
+      ],
+      "correct": [
+       "7baddfa3-f9eb-5c96-9de6-67d0298bd62e"
+      ],
+      "explanation": "« in our view » signale un jugement des auteurs sur la signification d'un chiffre. Les autres phrases rapportent des données constatées."
+     },
+     {
+      "id": "7d0e22b9-5603-57d1-b2d0-33556d770dbd",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Vous devez retrouver en deux minutes le coût total d'un projet dans un rapport de quarante pages. Quelle stratégie de lecture adoptez-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "49ecf561-a53f-5945-9c1e-62776398e240",
+        "position": 1,
+        "label": "Le skimming"
+       },
+       {
+        "id": "3cb8a6a6-ecb6-5e77-968c-9b8eca1ebaeb",
+        "position": 2,
+        "label": "Le scanning"
+       },
+       {
+        "id": "b0b0ecc7-f6d1-5926-a681-ee6ef61bb86b",
+        "position": 3,
+        "label": "La lecture analytique"
+       },
+       {
+        "id": "45b9f301-4666-53ff-99ae-f61851afda8d",
+        "position": 4,
+        "label": "La lecture intégrale à voix haute"
+       }
+      ],
+      "correct": [
+       "3cb8a6a6-ecb6-5e77-968c-9b8eca1ebaeb"
+      ],
+      "explanation": "Le scanning consiste à parcourir le texte à la recherche d'une information précise (un chiffre, un mot-clé). Le skimming vise l'idée générale."
+     },
+     {
+      "id": "654f918a-3698-5c50-8a10-2b92b4750a79",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quels procédés relèvent de la rhétorique d'un éditorial ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6d8c4e6b-bb86-53cf-b49b-7065adfed6aa",
+        "position": 1,
+        "label": "La question rhétorique"
+       },
+       {
+        "id": "288a018d-277d-5043-bc32-141418093936",
+        "position": 2,
+        "label": "La concession suivie d'une réfutation"
+       },
+       {
+        "id": "f0db2a54-565a-5412-90b4-e1cb800e1ae2",
+        "position": 3,
+        "label": "La liste d'actions avec responsable et échéance"
+       },
+       {
+        "id": "dc016d19-b03e-574e-af2e-2d2a0e4aa3bc",
+        "position": 4,
+        "label": "L'emploi de mots connotés"
+       }
+      ],
+      "correct": [
+       "6d8c4e6b-bb86-53cf-b49b-7065adfed6aa",
+       "288a018d-277d-5043-bc32-141418093936",
+       "dc016d19-b03e-574e-af2e-2d2a0e4aa3bc"
+      ],
+      "explanation": "Questions rhétoriques, concession-réfutation et mots connotés orientent le lecteur. Une liste d'actions datées appartient au compte rendu de réunion, pas à l'éditorial."
+     },
+     {
+      "id": "786ee095-ffeb-5d44-afb2-402589197ac8",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Dans un compte rendu, « After some discussion, it was agreed that… » indique le plus souvent :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1c0aa440-2363-5232-b2be-45a3c8434330",
+        "position": 1,
+        "label": "une approbation immédiate et unanime"
+       },
+       {
+        "id": "24069d26-e781-5cff-a168-897ab5b6372f",
+        "position": 2,
+        "label": "qu'aucune décision n'a été prise"
+       },
+       {
+        "id": "d4833dcc-40e9-52b0-ad96-b4c2515f9b6f",
+        "position": 3,
+        "label": "que la réunion a été écourtée"
+       },
+       {
+        "id": "b72d2f04-9d40-54a8-8410-d97e2682beae",
+        "position": 4,
+        "label": "qu'un débat, parfois vif, a précédé la décision"
+       }
+      ],
+      "correct": [
+       "b72d2f04-9d40-54a8-8410-d97e2682beae"
+      ],
+      "explanation": "La formule est volontairement neutre, mais elle signale que la décision n'allait pas de soi. Si aucune décision n'avait été prise, on écrirait « No decision was reached »."
+     },
+     {
+      "id": "b865e8ae-eab8-53f5-bd79-83b0e1c48497",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Que signifie « ML undertook to circulate the draft training plan » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5700b1a1-ca60-5a76-834b-4bcd13544d89",
+        "position": 1,
+        "label": "ML s'est engagée à diffuser le projet de plan de formation."
+       },
+       {
+        "id": "b5c2f521-4e47-5f7b-ba85-e4416bd5bc0b",
+        "position": 2,
+        "label": "ML a refusé de diffuser le plan."
+       },
+       {
+        "id": "12105ca7-6b01-502f-8fda-0c3660f6a8b5",
+        "position": 3,
+        "label": "ML a déjà diffusé le plan."
+       },
+       {
+        "id": "2fbafc28-dee3-54d4-8e9e-d869da3a1e29",
+        "position": 4,
+        "label": "ML a confié la diffusion à un tiers."
+       }
+      ],
+      "correct": [
+       "5700b1a1-ca60-5a76-834b-4bcd13544d89"
+      ],
+      "explanation": "« to undertake to do something » signifie s'engager à faire quelque chose. C'est une formule classique des comptes rendus pour attribuer une action."
+     }
+    ]
+   }
+  },
+  {
+   "id": "d6d1fbd0-17dc-5b3d-8abe-6e6f60c31c6b",
+   "position": 2,
+   "title": "La grammaire au service du style",
+   "description": "Nominalisation, ordre de l'information, emphase, subjonctif formel, ellipse, substitution et participiales.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "01987257-b923-5ae1-878f-bea9041b28f6",
+     "slug": "nominalisation-ordre-information",
+     "title": "Nominalisation et ordre de l'information",
+     "summary": "Du verbe au nom, du connu au nouveau, extraposition et antéposition.",
+     "content_md": "## Pourquoi la grammaire devient une affaire de style\n\nAu niveau C1, vous connaissez les règles ; l'enjeu est désormais de **choisir** entre plusieurs formulations correctes. Une même information peut être présentée de façon dynamique ou objective, mise en avant ou en retrait. Cette leçon traite de deux outils majeurs de l'écrit professionnel : la **nominalisation** et l'**ordre de l'information**.\n\n## La nominalisation\n\n**Nominaliser**, c'est transformer un verbe ou un adjectif en nom. L'action devient un « objet » dont on peut parler.\n\n```text\nVerbal :   We decided to reduce costs because sales had fallen sharply.\nNominal :  The decision to reduce costs followed a sharp fall in sales.\n```\n\nLa seconde phrase est plus **concise**, plus **impersonnelle** (on ne sait plus qui a décidé) et elle établit une relation (*followed*) entre deux faits. C'est le style des rapports, des notes et des articles spécialisés.\n\n| Verbe / adjectif | Nom | Collocation fréquente |\n|---|---|---|\n| decide | decision | *reach / make / take a decision* |\n| approve | approval | *seek / obtain / give approval* |\n| implement | implementation | *oversee the implementation of* |\n| assess | assessment | *carry out an assessment* |\n| rely on | reliance on | *reduce our reliance on* |\n| fail | failure | *the failure to + verbe* |\n| withdraw | withdrawal | *announce the withdrawal of* |\n| resist | resistance | *meet with resistance* |\n| grow | growth | *a slowdown in growth* |\n| reluctant | reluctance | *a reluctance to + verbe* |\n| available | availability | *subject to availability* |\n\nNotez les prépositions qui accompagnent les noms : *an increase **in** demand*, *a decline **in** sales*, *a demand **for** flexibility*, *the impact **of** X **on** Y*, *the reason **for** the delay*.\n\n> Piège : *the failure of the project* (l'échec du projet) ≠ *the failure to deliver the project* (le fait de ne pas livrer). Après *failure*, *reluctance*, *decision*, *attempt*, *refusal*, on emploie *to* + base verbale.\n\n## Les excès de la nominalisation\n\nTrop de noms abstraits rendent un texte lourd et flou. On parle parfois de *zombie nouns* : des noms qui ont « aspiré » l'action des verbes.\n\n```text\nLourd :  The implementation of the recommendations will be subject to the\n         availability of funding and the completion of a review of the\n         current process.\nClair :  We will implement the recommendations once funding is available\n         and we have reviewed the current process.\n```\n\nRègle pratique : nominalisez pour **résumer** une idée déjà exposée ou pour **relier** deux faits ; gardez des verbes pour **raconter** et pour dire **qui fait quoi**.\n\n## L'ordre de l'information\n\nEn anglais, une phrase neutre suit généralement deux principes :\n\n1. **Du connu au nouveau** (*given → new*) : on commence par ce que le lecteur sait déjà, on finit par l'information nouvelle.\n2. **Le poids en fin de phrase** (*end-weight*, *end-focus*) : les éléments longs et importants vont à la fin, là où l'accent tombe naturellement.\n\n```text\nMoins fluide :  A 12% rise in operating costs was reported by the Finance team.\n                This rise...\nPlus fluide :   The Finance team has reported its quarterly figures.\n                They show a 12% rise in operating costs.\n                This rise is largely due to energy prices.\n```\n\nChaque phrase reprend en tête l'information de la fin de la phrase précédente : le lecteur avance sans effort.\n\n## Le passif au service de l'ordre de l'information\n\nLe passif n'est pas qu'une question de formalité : il permet de garder le **même thème** en tête de phrase.\n\n```text\nThe report was commissioned by the board in May. It was written by an\nexternal consultant and was published last week. It recommends...\n```\n\nLe thème (*the report*) reste en position de sujet ; le passif évite de faire sauter l'attention du lecteur d'un acteur à l'autre.\n\n## L'extraposition avec *it*\n\nUn sujet long en tête de phrase est maladroit en anglais. On le déplace en fin de phrase et on met *it* à sa place :\n\n```text\nMaladroit :  That the project was delivered on time despite the cuts is remarkable.\nNaturel :    It is remarkable that the project was delivered on time despite the cuts.\n\nFautif :     We consider to raise prices again now risky.\nNaturel :    We consider it risky to raise prices again now.\n```\n\nLa seconde structure (*consider / find / make it* + adjectif + *to* / *that*) est fréquente : *We would appreciate it if…*, *I find it hard to believe that…*, *The new tool makes it easier to track orders.*\n\n## L'antéposition pour souligner un contraste\n\nÀ l'inverse, on peut placer un élément **en tête** pour le mettre en valeur. Avec un adjectif ou un groupe prépositionnel, le sujet passe alors après le verbe :\n\n```text\nParticularly worrying is the fall in repeat orders.\nOf greater concern are the delays in the Northern region.\nAttached is the revised schedule.\n```\n\nCes structures, plus fréquentes à l'écrit soutenu, annoncent l'élément principal en créant une attente. Elles diffèrent de l'inversion après une expression négative vue au niveau B2 (*Never have we…*) : il n'y a ni négation ni auxiliaire *do*.\n\n## À retenir\n\n- La nominalisation rend le texte concis et impersonnel ; elle sert à résumer et à relier.\n- Ses excès rendent le texte flou : gardez des verbes pour dire qui fait quoi.\n- Ordre neutre : du connu au nouveau, les éléments longs et importants à la fin.\n- Le passif et l'extraposition (*It is essential that…*, *We find it difficult to…*) servent l'ordre de l'information.\n- L'antéposition (*Of greater concern is…*) met un élément en relief à l'écrit soutenu.\n\n## Exercices\n\n### Exercice 1 — Nominalisez\n\nRéécrivez avec un nom à la place du verbe souligné par le sens : (a) *Because the supplier delivered late, we missed the deadline.* (b) *Customers are increasingly demanding faster delivery.* (c) *The board approved the budget, so we can start in March.*\n\n```solution-text\n(a) The supplier's late delivery caused us to miss the deadline.\n    (ou : Owing to late delivery by the supplier, we missed the deadline.)\n(b) There is a growing demand among customers for faster delivery.\n(c) Following the board's approval of the budget, we can start in March.\n```\n\n### Exercice 2 — Allégez\n\nDénominalisez cette phrase pour la rendre plus claire : *The achievement of a reduction in waste will require the involvement of all staff in the identification of improvements.*\n\n```solution-text\nWe will only reduce waste if all staff help to identify improvements.\n(ou : To reduce waste, we need every member of staff to help identify improvements.)\n```\n\n### Exercice 3 — Réordonnez\n\nAméliorez l'enchaînement : *We launched a customer survey in June. Delivery times were the main source of dissatisfaction, according to 1,200 responses. Our logistics partner is responsible for a large part of these delays.*\n\n```solution-text\nWe launched a customer survey in June and received 1,200 responses. They show that\ndelivery times are the main source of dissatisfaction. Many of these delays are due\nto our logistics partner.\n(Chaque phrase commence par une information connue — the survey → the responses →\nthese delays — et se termine par l'information nouvelle.)\n```",
+     "duration_minutes": 80,
+     "position": 1
+    },
+    {
+     "id": "79ef922a-57f2-5f38-9aff-55df27e64250",
+     "slug": "emphase-subjonctif",
+     "title": "Emphase et subjonctif formel",
+     "summary": "« do » emphatique, clivées avancées, intensifs et subjonctif mandatif.",
+     "content_md": "## Insister avec précision\n\nAu niveau B2, vous avez vu les phrases clivées de base (*It was the client who…*, *What we need is…*) et l'inversion après une expression négative. Le niveau C1 élargit la palette de l'**emphase** et y ajoute un outil propre à l'écrit formel : le **subjonctif**.\n\n## Le *do* emphatique\n\nDans une phrase affirmative, *do / does / did* + base verbale insiste sur la **vérité** de l'affirmation, souvent pour corriger une impression :\n\n```text\n— You never considered outsourcing.\n— We did consider it. We decided against it for cost reasons.\n\nThe new process does take longer, but it is far more reliable.\n```\n\nÀ l'impératif, *do* rend une invitation plus chaleureuse et plus insistante : *Do take a seat.*, *Do let me know if you have any questions.* C'est une marque de politesse britannique fréquente à l'écrit.\n\n> Prononciation : à l'oral, *do / did* porte l'accent principal de la phrase : « we **DID** consider it ».\n\n## D'autres phrases clivées\n\nAu-delà de *It is… that* et *What… is*, l'anglais dispose de variantes qui précisent l'intention :\n\n| Structure | Exemple | Nuance |\n|---|---|---|\n| *All (that)… is / was* | *All we need is a decision.* | « tout ce qu'il nous faut » : réduit à l'essentiel |\n| *The thing / The one thing…* | *The one thing we can't afford is another delay.* | désigne la priorité absolue |\n| *The last thing…* | *The last thing we want is to lose this client.* | « la dernière chose » : ce qu'il faut éviter |\n| *The reason (why)… is that* | *The reason we changed supplier is that quality had dropped.* | met la cause en relief |\n| *What happened was (that)…* | *What happened was that the file was overwritten.* | introduit un récit explicatif |\n| *It was only when… that* | *It was only when we checked the logs that we saw the error.* | souligne le moment de la découverte |\n| clivée inversée | *A clear decision is what we need.* | met l'élément en tête, ton conclusif |\n\n> Piège : *The reason is because…* est fréquent à l'oral mais critiqué à l'écrit soigné. Écrivez *The reason is that…*\n\n## Le contraste explicite\n\nPour corriger une idée reçue, opposez deux éléments dans une même structure :\n\n```text\nIt is not the budget that worries me but the timeline.\nWhat matters is not how fast we respond but how well.\nFar from reducing costs, the new system has increased them.\n```\n\n## Les intensifs à l'écrit soigné\n\n| Intensif | Exemple |\n|---|---|\n| *the very* | *This is the very issue we raised in March.* (« précisément ») |\n| *at all / whatsoever* (après une négation) | *There is no evidence whatsoever of fraud.* |\n| *by far* | *This is by far the most cost-effective option.* |\n| *nothing short of* | *The turnaround has been nothing short of remarkable.* |\n| *if anything* | *The situation has, if anything, got worse.* (« si cela change quelque chose, c'est en pire ») |\n\n## Le subjonctif mandatif\n\nAprès certains verbes, adjectifs et noms qui expriment une **demande**, une **recommandation** ou une **nécessité**, l'anglais formel emploie le subjonctif : la **base verbale**, identique pour toutes les personnes.\n\n```text\nWe recommend that the contract be renewed for a further year.\nThe board has insisted that every manager attend the training.\nIt is essential that she receive the documents before Monday.\nOur proposal is that the launch not be delayed.\n```\n\nRemarquez : *be* (et non *is*), *attend* (sans -s à la troisième personne), *receive*, et la négation **not** + base verbale, sans *do*.\n\n| Déclencheurs fréquents | |\n|---|---|\n| Verbes | *recommend, suggest, propose, insist, request, require, demand, ask, urge* |\n| Adjectifs | *essential, vital, crucial, imperative, important, necessary* |\n| Noms | *recommendation, proposal, requirement, request, insistence* |\n\n**Variantes britanniques.** En anglais britannique, deux autres formes sont courantes :\n\n```text\nSubjonctif (formel) :     We recommend that he attend the meeting.\nshould + base (formel) :  We recommend that he should attend the meeting.\nindicatif (courant) :     We recommend that he attends the meeting.\n```\n\nLes trois sont correctes en anglais britannique ; le subjonctif domine en anglais américain et il est aujourd'hui très présent dans les écrits britanniques formels. Dans une note de recommandation, le subjonctif ou *should* sont les choix les plus sûrs.\n\n> Piège : *suggest* et *recommend* ne se construisent jamais avec un complément + infinitif. ~~*I suggest you to call him*~~ → *I suggest (that) you call him* / *I suggest calling him*. Le français « suggérer à quelqu'un de » n'a pas d'équivalent direct.\n\n## Le subjonctif en *were* et les formules figées\n\n*Were* s'emploie pour toutes les personnes dans l'irréel : *If I were in your position…*, *She talks as if the deal were already signed.*, *I wish it were that simple.* À l'écrit formel, il permet aussi l'inversion conditionnelle : *Were the board to reject the plan, we would need an alternative.*\n\nQuelques formules figées au subjonctif, utiles en argumentation :\n\n- *Be that as it may, …* : quoi qu'il en soit ;\n- *Suffice it to say that…* : qu'il suffise de dire que ;\n- *if need be* : si nécessaire ;\n- *Far be it from me to criticise, but…* : loin de moi l'idée de critiquer, mais (souvent ironique : on critique quand même) ;\n- *So be it.* : soit, qu'il en soit ainsi.\n\n## À retenir\n\n- *do / did* emphatique insiste sur la vérité d'une affirmation ; *Do let me know* est une invitation chaleureuse.\n- Clivées C1 : *All we need is…*, *The last thing we want is…*, *The reason… is that…*, *It was only when… that…*\n- Contraste : *It is not X that… but Y*, *Far from + -ing*.\n- Subjonctif mandatif : *recommend / essential that + sujet + base verbale* (*be*, *attend*, *not be*).\n- En britannique, *should* + base et l'indicatif sont aussi possibles ; jamais *suggest someone to do*.\n\n## Exercices\n\n### Exercice 1 — Subjonctif\n\nComplétez au subjonctif : (a) *The auditors require that every invoice ___ (be) signed.* (b) *It is vital that the client ___ (not / find out) from the press.* (c) *I propose that Mark ___ (lead) the next phase.*\n\n```solution-text\n(a) be\n(b) not find out  → négation : not + base verbale, sans « does »\n(c) lead          → pas de -s à la troisième personne\n```\n\n### Exercice 2 — Mettez en relief\n\nRéécrivez avec la structure indiquée : (a) *We only need two more weeks.* (All…) (b) *We must not lose the client's trust.* (The last thing…) (c) *We discovered the problem when the client called.* (It was only when…)\n\n```solution-text\n(a) All we need is two more weeks.\n(b) The last thing we want is to lose the client's trust.\n(c) It was only when the client called that we discovered the problem.\n```\n\n### Exercice 3 — Corrigez\n\nChaque phrase contient une erreur : (a) *I suggest you to postpone the launch.* (b) *The reason of the delay is because the parts arrived late.* (c) *It is essential that he signs and does not forgets the annex.* (dans un écrit très formel)\n\n```solution-text\n(a) I suggest (that) you postpone the launch. / I suggest postponing the launch.\n(b) The reason for the delay is that the parts arrived late.\n(c) It is essential that he sign and not forget the annex.\n    (« signs and does not forget » est acceptable en anglais britannique courant,\n    mais « forgets » après « does not » est fautif dans tous les registres.)\n```",
+     "duration_minutes": 80,
+     "position": 2
+    },
+    {
+     "id": "64893422-9cf5-5f17-88f4-7b5b979fe9e5",
+     "slug": "ellipse-substitution-participiales",
+     "title": "Ellipse, substitution et participiales",
+     "summary": "Éviter les répétitions et condenser l'information sans perdre en clarté.",
+     "content_md": "## Dire plus avec moins\n\nUn anglais de niveau C1 évite les répétitions inutiles. Trois outils y contribuent : l'**ellipse** (on omet ce que le contexte permet de retrouver), la **substitution** (on remplace un groupe par un mot court) et les **propositions participiales** (on condense deux phrases en une).\n\n## L'ellipse après un auxiliaire\n\nEn anglais, on s'arrête volontiers sur l'auxiliaire ou le modal, sans répéter le verbe :\n\n```text\n— Has the client replied?\n— Not yet, but she should have by Friday.\n\nWe hoped to finish by May, but we didn't.\nI'd like to help with the audit, but I'm afraid I can't.\n— Could you send me the file? — Of course I will.\n```\n\nAvec un infinitif, on garde *to* seul : *— Would you like to join us? — I'd love to.*, *I didn't want to raise the issue, but I had to.*\n\n> Piège : le français dit « je le pense », « je l'espère », « je le crains » ; l'anglais n'emploie pas *it* dans ces réponses. On dit *I think so*, *I hope so*, *I'm afraid so* (voir ci-dessous), jamais ~~*I think it*~~ ou ~~*I hope it*~~.\n\n## La substitution : *one*, *so*, *not*, *do so*\n\n| Outil | Remplace | Exemple |\n|---|---|---|\n| *one / ones* | un nom dénombrable | *The old contract was clearer than the new one.* |\n| *so* | une proposition affirmative | *— Will the budget be approved? — I think so. / I hope so.* |\n| *not* | une proposition négative | *— Is there a risk of delay? — I hope not. / I'm afraid not.* |\n| *do so* | un groupe verbal (formel) | *Staff wishing to work remotely may do so on Fridays.* |\n| *the same* | une action ou une demande | *Others are likely to do the same.* |\n| *if so / if not* | une condition déjà exprimée | *Is the room available? If so, please book it. If not, let me know.* |\n\nRemarquez les deux négations possibles : *I don't think so* (courant) et *I think not* (rare et très formel). Avec *hope* et *afraid*, seule la forme *not* est possible : *I hope not*, *I'm afraid not*.\n\n## L'ellipse dans les comparaisons et les coordinations\n\n```text\nCosts are higher than (they were) last year.\nThe East team met its target; the West team did not (meet its target).\nSome clients prefer email, others (prefer) phone calls.\n```\n\n## Le style télégraphique : un registre à part\n\nDans les messages internes rapides, le sujet (et parfois l'auxiliaire) disparaît : *Will confirm tomorrow.*, *Hope this helps.*, *Sounds good.*, *Attached the latest version.* C'est naturel entre collègues, mais déplacé dans un e-mail formel à un client. Au niveau C1, l'important est de **savoir quand** l'employer.\n\n## Les propositions participiales\n\nElles condensent deux propositions en une et donnent un style soutenu, très fréquent dans les rapports.\n\n| Forme | Exemple | Équivalent développé |\n|---|---|---|\n| participe présent | *Working closely with Legal, we drafted a new policy.* | *We worked closely with Legal and drafted…* |\n| participe passé (passif) | *Once approved, the plan will be rolled out in March.* | *Once it has been approved, …* |\n| participe parfait | *Having reviewed the figures, we recommend option B.* | *After we had reviewed the figures, …* |\n| négatif | *Not having received a reply, we contacted the client again.* | *As we had not received a reply, …* |\n| conjonction + participe | *When asked about the delay, the supplier declined to comment.* | *When he was asked…* |\n| *Given* / *Provided* | *Given the delay, we must revise the budget.* | *Since there has been a delay, …* |\n\nLes propositions relatives se réduisent de la même façon : *The figures (which are) quoted in the report are provisional.*, *Anyone (who is) wishing to attend should register by Friday.*\n\n## Le piège du participe « en suspens »\n\nLe sujet implicite du participe doit être **le même** que celui de la proposition principale. Sinon, la phrase devient absurde (*dangling participle*) :\n\n```text\nFautif :   Having reviewed the figures, the budget was cut.\n           (Le budget n'a pas relu les chiffres.)\nCorrect :  Having reviewed the figures, the board cut the budget.\nCorrect :  After the figures had been reviewed, the budget was cut.\n```\n\nExceptions admises : quelques participes devenus prépositions ou conjonctions (*given*, *provided*, *considering*, *assuming*, *generally speaking*) : *Considering the circumstances, the result is good.*\n\n## À retenir\n\n- Ellipse : on s'arrête sur l'auxiliaire (*she should have*, *we didn't*) ou sur *to* (*I'd love to*).\n- Substitution : *one(s)*, *so* / *not* (*I hope not*), *do so* (formel), *if so / if not*.\n- Le style télégraphique (*Will confirm tomorrow*) est réservé aux échanges internes informels.\n- Les participiales (*Having reviewed…*, *Once approved…*, *When asked…*) condensent et élèvent le registre.\n- Le sujet du participe doit être celui de la principale, sauf *given*, *provided*, *considering*.\n\n## Exercices\n\n### Exercice 1 — Évitez les répétitions\n\nAllégez : (a) *— Will the new version be ready on Monday? — I think the new version will be ready on Monday.* (b) *— Is there any problem with the invoice? — I hope there isn't any problem with the invoice.* (c) *We wanted to finish the audit before Christmas, but we couldn't finish the audit before Christmas.*\n\n```solution-text\n(a) — I think so.\n(b) — I hope not.\n(c) We wanted to finish the audit before Christmas, but we couldn't.\n```\n\n### Exercice 2 — Condensez avec une participiale\n\n(a) *We analysed the survey results and then we decided to change supplier.* (b) *The proposal was approved by the board. It will be implemented in April.* (c) *She was asked about the budget. She said that it was under review.*\n\n```solution-text\n(a) Having analysed the survey results, we decided to change supplier.\n(b) Approved by the board, the proposal will be implemented in April.\n    (ou : Once approved by the board, … si l'approbation est à venir)\n(c) When asked about the budget, she said that it was under review.\n```\n\n### Exercice 3 — Repérez le participe en suspens\n\nLaquelle de ces phrases est fautive ? Corrigez-la. (a) *Having missed the train, the meeting started without me.* (b) *Given the circumstances, we have postponed the launch.* (c) *Looking at the figures again, I noticed an error.*\n\n```solution-text\n(a) est fautive : la réunion n'a pas raté le train.\n    Correction : Having missed the train, I arrived after the meeting had started.\n    (ou : Because I had missed the train, the meeting started without me.)\n(b) est correcte : « given » fonctionne comme une préposition.\n(c) est correcte : « I » est bien le sujet de « looking ».\n```",
+     "duration_minutes": 80,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "bcf1a6f3-fe0c-5cfe-a1a2-52c5a272ff13",
+    "title": "Quiz — La grammaire au service du style",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "599b8877-e713-536e-9f93-3de632b3d913",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Complétez dans un registre formel : « The committee recommended that the CEO ___ the report in person. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9e8c3bd5-08d0-5a8d-9cee-368a0c9a8528",
+        "position": 1,
+        "label": "presents"
+       },
+       {
+        "id": "e5c60839-6650-5d47-8923-d6470acb86e5",
+        "position": 2,
+        "label": "present"
+       },
+       {
+        "id": "d5ff3e07-cb2a-576d-ba36-0fe2b05ebe10",
+        "position": 3,
+        "label": "to present"
+       },
+       {
+        "id": "756a48b8-009d-55ea-a063-0e2bade2f529",
+        "position": 4,
+        "label": "presenting"
+       }
+      ],
+      "correct": [
+       "e5c60839-6650-5d47-8923-d6470acb86e5"
+      ],
+      "explanation": "Après « recommend that », le subjonctif emploie la base verbale pour toutes les personnes : « that the CEO present », sans -s."
+     },
+     {
+      "id": "01e2ce07-bdb1-5dda-b392-b751d8b8798c",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Complétez : « It is essential that the personal data ___ deleted after the audit. » (registre formel)",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7de7b1c8-81f8-5ffe-b22a-84c48f9fd8e7",
+        "position": 1,
+        "label": "be not"
+       },
+       {
+        "id": "3c6e3d34-7d7f-5f07-955a-3fb758ddd257",
+        "position": 2,
+        "label": "doesn't be"
+       },
+       {
+        "id": "c248c218-c383-53ee-89d3-bdbed9764302",
+        "position": 3,
+        "label": "not be"
+       },
+       {
+        "id": "dc078895-8fb9-59a7-b862-7027df61ff7f",
+        "position": 4,
+        "label": "is not being"
+       }
+      ],
+      "correct": [
+       "c248c218-c383-53ee-89d3-bdbed9764302"
+      ],
+      "explanation": "Au subjonctif, la négation se forme avec « not » + base verbale, sans auxiliaire « do » : « that the data not be deleted »."
+     },
+     {
+      "id": "8236065d-7bac-5a9e-93cd-0d969ee3ebd1",
+      "position": 3,
+      "kind": "true_false",
+      "prompt": "« I suggest you to contact the supplier » est correct.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5e9a26ad-cad8-5191-81c1-8eec1b16adbc",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "d6ca253c-7866-5847-9ec9-495661e3c3ed",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "d6ca253c-7866-5847-9ec9-495661e3c3ed"
+      ],
+      "explanation": "« suggest » ne se construit pas avec un complément + infinitif. On dit « I suggest (that) you contact the supplier » ou « I suggest contacting the supplier »."
+     },
+     {
+      "id": "db62d7b6-b23d-53f4-8816-f3ceedb00ac7",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Lesquelles de ces phrases sont correctes en anglais britannique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5a138085-30f2-5975-81dd-c82813abaf67",
+        "position": 1,
+        "label": "We recommend that he attend the meeting."
+       },
+       {
+        "id": "1d733273-ff04-51dc-b3d3-0dfe74a45368",
+        "position": 2,
+        "label": "We recommend that he should attend the meeting."
+       },
+       {
+        "id": "afc300a8-fa84-5e2a-829a-5a75c282cce3",
+        "position": 3,
+        "label": "We recommend that he attends the meeting."
+       },
+       {
+        "id": "ca943ea0-ab23-54a3-b94b-e9bb635e5c6d",
+        "position": 4,
+        "label": "We recommend that he to attend the meeting."
+       }
+      ],
+      "correct": [
+       "5a138085-30f2-5975-81dd-c82813abaf67",
+       "1d733273-ff04-51dc-b3d3-0dfe74a45368",
+       "afc300a8-fa84-5e2a-829a-5a75c282cce3"
+      ],
+      "explanation": "Le subjonctif (attend), « should » + base et, dans un registre courant, l'indicatif (attends) sont tous admis en anglais britannique. « that he to attend » est agrammatical."
+     },
+     {
+      "id": "3f91a05e-599a-5bed-afe0-721bbc86cd82",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quelle nominalisation est correcte et naturelle pour « Because demand fell, we closed the site » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1c74373c-b5d4-5d56-8c6d-f5dc8d032bb2",
+        "position": 1,
+        "label": "The fall in demand led to the closure of the site."
+       },
+       {
+        "id": "95d9b7b4-cdc1-5cac-b91c-749fd0d786a0",
+        "position": 2,
+        "label": "The falling of the demand made close the site."
+       },
+       {
+        "id": "9cc5367c-7cd0-5db3-bca5-9e813b8e02e7",
+        "position": 3,
+        "label": "Demand's fall closed us the site."
+       },
+       {
+        "id": "7def8ff6-58b7-5065-b9ef-a86637a41bcb",
+        "position": 4,
+        "label": "The fall of demand has led the closing on the site."
+       }
+      ],
+      "correct": [
+       "1c74373c-b5d4-5d56-8c6d-f5dc8d032bb2"
+      ],
+      "explanation": "« a fall in demand » (et non « of ») et « the closure of the site » sont les collocations attendues ; « led to » relie la cause et la conséquence."
+     },
+     {
+      "id": "6b3d4698-6468-56b7-b341-cd7184f8b9c9",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quelle phrase est la plus naturelle ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1f174517-e79e-59c2-8dfd-8a898caba5f1",
+        "position": 1,
+        "label": "To meet the deadline was difficult for us."
+       },
+       {
+        "id": "08e57a65-2be4-53b5-9627-1172602aab54",
+        "position": 2,
+        "label": "We found difficult to meet the deadline."
+       },
+       {
+        "id": "937d0429-61b8-50d1-a68f-e03f74538a61",
+        "position": 3,
+        "label": "We found it difficult to meet the deadline."
+       },
+       {
+        "id": "c1e84877-c468-5116-a8a5-63ad0bdf5700",
+        "position": 4,
+        "label": "We found that difficult meeting the deadline."
+       }
+      ],
+      "correct": [
+       "937d0429-61b8-50d1-a68f-e03f74538a61"
+      ],
+      "explanation": "Avec « find / consider / make » + adjectif, l'anglais exige « it » comme objet provisoire, l'infinitif étant rejeté en fin de phrase (extraposition)."
+     },
+     {
+      "id": "7703d8a4-ebf3-5705-8c58-732c9e480108",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Laquelle de ces phrases est correcte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6cb2c817-bff6-5ab9-b0eb-e9972f425184",
+        "position": 1,
+        "label": "Having checked the contract, the error was obvious."
+       },
+       {
+        "id": "d0ded9f6-6e8b-5826-925f-c2a7f6044036",
+        "position": 2,
+        "label": "Having checked the contract, we noticed an error."
+       },
+       {
+        "id": "2b41236a-3889-5fbd-917e-93b1cf813820",
+        "position": 3,
+        "label": "Having checked the contract, an error appeared."
+       },
+       {
+        "id": "6f808ab2-1f8e-515b-9349-4549cd141cb1",
+        "position": 4,
+        "label": "Checking the contract, the error was found by us."
+       }
+      ],
+      "correct": [
+       "d0ded9f6-6e8b-5826-925f-c2a7f6044036"
+      ],
+      "explanation": "Le sujet implicite du participe doit être le sujet de la principale. Seul « we » a pu vérifier le contrat ; dans les autres phrases, c'est l'erreur qui « vérifie » le contrat."
+     },
+     {
+      "id": "0080426d-66c6-5b16-b844-78c451165ddd",
+      "position": 8,
+      "kind": "single",
+      "prompt": "— Will the merger go ahead? Vous souhaitez que non. Que répondez-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b88c5f34-8f9b-5ccd-ac42-e3350be6e56e",
+        "position": 1,
+        "label": "I hope not."
+       },
+       {
+        "id": "de949163-21d7-5bde-ac6c-c74cddd01f1d",
+        "position": 2,
+        "label": "I don't hope so."
+       },
+       {
+        "id": "e9cd4070-ba3b-5a62-a614-3e59383a1e1e",
+        "position": 3,
+        "label": "I hope no."
+       },
+       {
+        "id": "94f99255-a0bc-5edd-b97a-9ed3a29c40b2",
+        "position": 4,
+        "label": "I hope it not."
+       }
+      ],
+      "correct": [
+       "b88c5f34-8f9b-5ccd-ac42-e3350be6e56e"
+      ],
+      "explanation": "Avec « hope », la substitution négative se fait avec « not » : « I hope not ». « I don't hope so » n'est pas idiomatique."
+     },
+     {
+      "id": "4068d50a-219e-5947-9c3a-d89dfc822380",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quelles phrases mettent correctement un élément en relief ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6dd9f5c4-6db1-5691-861c-525babbfddc8",
+        "position": 1,
+        "label": "All we need is more time."
+       },
+       {
+        "id": "e58ca6af-7b43-5ecb-99e9-b7301a2eb8b9",
+        "position": 2,
+        "label": "The reason of the delay is because the parts arrived late."
+       },
+       {
+        "id": "6bba64df-7798-5742-b339-c5bf055c3165",
+        "position": 3,
+        "label": "It was only when the auditors arrived that we realised the scale of the problem."
+       },
+       {
+        "id": "b60665cf-05d6-5b72-af80-9193103d589e",
+        "position": 4,
+        "label": "Far from reducing costs, the merger has increased them."
+       }
+      ],
+      "correct": [
+       "6dd9f5c4-6db1-5691-861c-525babbfddc8",
+       "6bba64df-7798-5742-b339-c5bf055c3165",
+       "b60665cf-05d6-5b72-af80-9193103d589e"
+      ],
+      "explanation": "« All… is », « It was only when… that » et « Far from + -ing » sont des structures emphatiques correctes. La deuxième phrase cumule deux fautes : « reason for » et « the reason is that »."
+     },
+     {
+      "id": "7d25c26e-d9a1-53db-a57d-8f964890da17",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Quel est l'effet de « did » dans « We did consider that option » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d8e62e26-08ba-5856-a1f5-de0eb32dd53f",
+        "position": 1,
+        "label": "Il forme une question."
+       },
+       {
+        "id": "5cdec4b3-b0c7-55a4-8530-efaa1af307f3",
+        "position": 2,
+        "label": "Il marque une action future."
+       },
+       {
+        "id": "87747e43-7561-5156-9177-09ed9b810a8f",
+        "position": 3,
+        "label": "Il est fautif : il faut écrire « We considered »."
+       },
+       {
+        "id": "504abd3b-d9c5-5510-8fc4-6ebdcbead282",
+        "position": 4,
+        "label": "Il insiste sur le fait que l'option a bel et bien été envisagée."
+       }
+      ],
+      "correct": [
+       "504abd3b-d9c5-5510-8fc4-6ebdcbead282"
+      ],
+      "explanation": "Le « do » emphatique dans une phrase affirmative souligne la vérité de l'affirmation, souvent pour corriger une impression de l'interlocuteur."
+     }
+    ]
+   }
+  },
+  {
+   "id": "12accec3-a0fd-55e4-87d4-539df26cad2a",
+   "position": 3,
+   "title": "Cohésion, registre et lexique professionnel",
+   "description": "Relier les idées, calibrer le registre et la diplomatie, maîtriser collocations et expressions idiomatiques.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "39068af1-7fdf-573f-bb84-dfcb315bf470",
+     "slug": "cohesion-coherence",
+     "title": "Cohésion et cohérence",
+     "summary": "Référence, connecteurs de niveau C1, signposting et structure du paragraphe.",
+     "content_md": "## Cohésion et cohérence : deux qualités distinctes\n\nUn texte peut être grammaticalement parfait et pourtant difficile à suivre. Deux qualités font la différence :\n\n- la **cohésion** : les liens visibles entre les phrases (pronoms, reprises, connecteurs) ;\n- la **cohérence** : la logique d'ensemble (une idée par paragraphe, un ordre compréhensible, pas de contradiction).\n\nUn texte peut être cohésif sans être cohérent : des connecteurs partout (*moreover*, *furthermore*, *in addition*) ne sauvent pas un raisonnement désordonné. Au niveau C1, vous travaillez les deux.\n\n## La référence : renvoyer avec précision\n\n**1. *this / these* + nom.** Un *this* isolé en début de phrase est souvent ambigu. Ajoutez un nom qui **résume** l'idée précédente (c'est aussi une forme de nominalisation) :\n\n```text\nAmbigu :  The supplier missed two deadlines and raised its prices. This is\n          unacceptable.\nPrécis :  The supplier missed two deadlines and raised its prices. This\n          combination of delays and higher costs is unacceptable.\n```\n\nNoms « résumeurs » utiles : *this approach*, *this decision*, *these concerns*, *this trend*, *this discrepancy*, *such measures*, *the issue*, *the latter point*.\n\n**2. *the former / the latter*.** Pour renvoyer au premier ou au second de **deux** éléments :\n\n```text\nWe considered two options: outsourcing and recruitment. The former would be\nquicker; the latter would give us more control.\n```\n\nNe l'employez pas pour trois éléments ou plus ; écrivez alors *the first*, *the last*.\n\n**3. *such* + nom.** *Such* reprend un type de chose : *Such delays are not unusual in the sector.* (des retards de ce genre).\n\n**4. *respectively*.** Pour associer deux listes dans l'ordre : *Sales in France and Spain rose by 4% and 7% respectively.*\n\n**5. *the above / below*.** Courants dans les écrits internes : *the above figures*, *as outlined above*, *the points listed below*. Évitez *the aforementioned*, réservé aux textes juridiques.\n\n## La cohésion lexicale\n\nPour ne pas répéter le même mot, l'anglais professionnel utilise des **synonymes** et des **termes génériques** qui créent une chaîne :\n\n```text\nHalden has agreed to acquire Brookway. The deal, which is expected to close in\nthe spring, will double the group's market share. The acquisition still\nrequires regulatory approval.\n```\n\n*acquire → the deal → the acquisition* : trois mots, un seul référent. Attention : dans un contrat ou un document technique, on garde au contraire **le même terme** pour éviter toute ambiguïté juridique.\n\n## Les connecteurs de niveau C1\n\n| Connecteur | Sens | Exemple |\n|---|---|---|\n| *whereas* | tandis que (contraste entre deux faits) | *Sales rose in the North, whereas they fell in the South.* |\n| *albeit* | bien que, quoique (+ adjectif ou groupe court) | *The results improved, albeit slowly.* |\n| *notwithstanding* | nonobstant, malgré (très formel) | *Notwithstanding these difficulties, the project is on track.* |\n| *insofar as* | dans la mesure où | *The plan is viable insofar as funding is confirmed.* |\n| *in that* | en ce sens que | *The proposal is risky in that it depends on a single supplier.* |\n| *not least because* | notamment parce que | *We should act now, not least because prices are rising.* |\n| *hence* | d'où (souvent + nom) | *Costs have risen; hence the need for a review.* |\n| *thereby* | ce faisant, de ce fait (+ -ing) | *We merged the teams, thereby reducing duplication.* |\n| *that said* | cela dit | *The figures are good. That said, margins remain thin.* |\n| *admittedly* | certes | *Admittedly, the timeline is tight.* |\n| *conversely* | à l'inverse | *Conversely, a delay would increase costs.* |\n| *by the same token* | de même, pour la même raison | *By the same token, we should review the other contracts.* |\n\n> Nuance : *hence* s'emploie surtout devant un groupe nominal (*hence the delay*, *hence the decision to…*). Devant une proposition complète, *therefore* est plus naturel : *We therefore decided to…*\n\n## Les faux amis des connecteurs\n\n| Mot anglais | Sens réel | Pour dire… |\n|---|---|---|\n| *actually* | en fait, en réalité | « actuellement » → *currently*, *at present* |\n| *eventually* | finalement, à la longue | « éventuellement » → *possibly*, *if necessary* |\n| *in fine* | (n'existe pas en anglais courant) | « in fine » → *ultimately*, *in the end* |\n| *on the contrary* | au contraire (contredit ce qui précède) | « en revanche » → *on the other hand*, *by contrast* |\n\n*On the contrary* rejette une affirmation : *— Was the meeting a waste of time? — On the contrary, it was very productive.* Pour comparer deux éléments, employez *by contrast*.\n\n## Le signposting écrit\n\nLes annonces de plan guident le lecteur d'un long document :\n\n- annoncer : *This report sets out…*, *The following section examines…*\n- renvoyer : *As outlined above, …*, *(see Section 4)*, *as noted earlier*\n- hiérarchiser : *Two points stand out.*, *The most significant finding is…*\n- conclure une partie : *In short, …*, *Taken together, these findings suggest…*\n\n## Le paragraphe anglais\n\nLe paragraphe anglais commence par une **topic sentence** qui annonce l'idée, la développe (preuve, exemple, conséquence), puis éventuellement conclut ou prépare la suite. Le lecteur pressé lit souvent les premières phrases seulement : elles doivent porter le message.\n\n## À retenir\n\n- Cohésion = liens visibles ; cohérence = logique d'ensemble. Les connecteurs ne remplacent pas un plan.\n- *this / these* + nom résumeur plutôt que *this* seul ; *the former / the latter* pour deux éléments.\n- Variez les reprises dans un texte argumentatif, gardez le même terme dans un contrat.\n- Connecteurs C1 : *albeit*, *insofar as*, *in that*, *not least because*, *thereby*, *that said*.\n- Faux amis : *actually*, *eventually* ; *on the contrary* ≠ « en revanche » (*by contrast*).\n\n## Exercices\n\n### Exercice 1 — Précisez la référence\n\nRemplacez *This* par *This* + nom : (a) *Three engineers resigned in the same month. This worries the board.* (b) *We will pay suppliers within 30 days instead of 60. This should improve relations.*\n\n```solution-text\n(a) This wave of resignations worries the board.\n(b) This change in payment terms should improve relations.\n```\n\n### Exercice 2 — Choisissez le connecteur\n\nComplétez avec *albeit*, *in that*, *thereby*, *whereas* : (a) Online sales grew by 15%, ___ in-store sales were flat. (b) We automated invoicing, ___ freeing two people for other tasks. (c) The launch was a success, ___ a modest one. (d) The new office is better ___ it is closer to our main clients.\n\n```solution-text\n(a) whereas   (b) thereby   (c) albeit   (d) in that\n```\n\n### Exercice 3 — Rendez le paragraphe cohérent\n\nRéécrivez : *Moreover, the software is old. Furthermore, staff complain. In addition, the vendor will stop support next year. Actually we must decide. On the contrary, a new system costs money.*\n\n```solution-text\nOur current software needs to be replaced. Not only is it outdated and unpopular\nwith staff, but the vendor will also stop supporting it next year. A new system\nwill admittedly require significant investment. That said, the risks of keeping\nan unsupported system are greater, and a decision is therefore needed now.\n(Topic sentence en tête, connecteurs justes, « actually » et « on the contrary »\nsupprimés car mal employés.)\n```",
+     "duration_minutes": 80,
+     "position": 1
+    },
+    {
+     "id": "44b596c8-9d08-5fd7-a7ea-6ad9ead411ff",
+     "slug": "registre-diplomatie-feedback",
+     "title": "Registre, diplomatie et feedback",
+     "summary": "Adoucir, exprimer un désaccord poli, dire non, donner et recevoir un feedback.",
+     "content_md": "## Le registre : un curseur, pas un interrupteur\n\nLe **registre** est le degré de formalité d'un message. Il se règle selon le destinataire, l'enjeu et le support. Au niveau C1, vous savez dire la même chose à plusieurs niveaux :\n\n| Informel | Neutre | Formel |\n|---|---|---|\n| *Can you look into it?* | *Could you look into this?* | *We would be grateful if you could investigate the matter.* |\n| *We put off the launch.* | *We postponed the launch.* | *The launch has been deferred.* |\n| *Thanks for getting back to me.* | *Thank you for your reply.* | *Thank you for your response of 4 March.* |\n| *We're sorry about the mix-up.* | *We apologise for the error.* | *Please accept our apologies for this error.* |\n\nLes marqueurs du registre formel : vocabulaire d'origine latine (*obtain*, *require*, *postpone*) plutôt que *phrasal verbs* (*get*, *need*, *put off*), absence de contractions, tournures impersonnelles et passif.\n\n> Piège : le registre le plus formel n'est pas le plus poli. Un e-mail trop solennel à un collègue paraît froid, voire hostile. Le registre neutre convient à la grande majorité des échanges professionnels.\n\n## La boîte à outils de l'adoucissement\n\nLe niveau B2 a introduit le *hedging* (nuancer une affirmation). La diplomatie va plus loin : elle protège la **relation** et l'**image** de l'interlocuteur.\n\n| Technique | Direct | Adouci |\n|---|---|---|\n| Passé ou forme progressive de distance | *I want to ask you something.* | *I was wondering whether I could ask you something.* |\n| Modal + verbe de réflexion | *Change the title.* | *You might want to reconsider the title.* |\n| Minimiseurs | *There's a problem.* | *There seems to be a slight problem.* |\n| Négation d'un terme positif | *It's bad.* | *It's not quite where it needs to be.* |\n| Question négative | *We should wait.* | *Wouldn't it make sense to wait?* |\n| Impersonnel au lieu de *you* | *You made a mistake.* | *There's an error in the second table.* |\n| *We* inclusif | *You need to fix this.* | *We need to find a way to fix this.* |\n\nCombinées, ces techniques changent profondément le ton :\n\n```text\nDirect :  Your report is too long and the conclusion is unclear.\nAdouci :  I think the report could perhaps be tightened a little, and I wasn't\n          entirely sure what the main conclusion was. Could we go through it?\n```\n\n## Exprimer un désaccord poli\n\n| Intensité | Formulations |\n|---|---|\n| Légère | *I see your point, but I wonder whether…* / *That's one way of looking at it. Another might be…* |\n| Nette | *I'm not entirely convinced that…* / *I'd see it slightly differently.* / *I take your point, but…* |\n| Ferme | *I'm afraid I can't agree with that.* / *I have serious reservations about…* / *With respect, the figures don't support that conclusion.* |\n\nUn désaccord bien formulé vise **l'idée** et non la personne, et s'appuie sur un **argument** : *I'm not entirely convinced, mainly because the survey only covered one region.*\n\n## Dire non, y compris à sa hiérarchie\n\nUn refus professionnel suit souvent ce schéma : **reconnaître** la demande → **expliquer** la contrainte → **refuser** clairement → **proposer** une alternative.\n\n```text\nThanks for thinking of me for the audit project. I'd genuinely like to be\ninvolved, but with the system migration due at the end of the month, I don't\nthink I could give it the attention it deserves. Would it help if I reviewed\nthe final report instead, or suggested a colleague?\n```\n\nPour **résister à une décision** (*push back*) sans affrontement : *Can I just flag a concern?*, *Before we commit, could we look at the impact on…?*, *I want to make sure we've considered…*\n\n## Donner un feedback\n\nUn feedback utile est **précis**, porte sur un **comportement** observable (non sur la personnalité) et en décrit l'**effet**. Un modèle répandu, souvent appelé SBI, suit trois temps : **Situation**, **Behaviour** (comportement), **Impact**.\n\n```text\nIn yesterday's client meeting (situation), when you interrupted Mr Kaur twice\nwhile he was explaining his budget constraints (behaviour), I felt he became\nless willing to share information with us (impact). Next time, it might help to\nlet him finish and then ask a follow-up question.\n```\n\nFormules utiles :\n\n- positif : *What worked particularly well was…*, *I really appreciated the way you…*\n- constructif : *One thing I'd encourage you to look at is…*, *Going forward, it might help to…*, *Have you considered…?*\n\n> Conseil : un compliment vague (*Great job!*) est agréable mais n'apprend rien. Dites **ce qui** était réussi pour que la personne puisse le reproduire.\n\n## Recevoir un feedback\n\nAccueillir une critique avec calme est une compétence professionnelle en soi :\n\n- remercier : *Thanks, that's really useful.*\n- clarifier : *Could you give me an example?*, *When you say \"too detailed\", do you mean the slides or the talk?*\n- s'engager : *That makes sense. I'll work on that for the next presentation.*\n- nuancer, si nécessaire : *I take the point about length. The reason I included the appendix was…*\n\n## Ne pas trop adoucir\n\nL'excès de précautions peut rendre le message incompréhensible, surtout pour des interlocuteurs non natifs. Si l'enjeu est important, une phrase claire doit subsister : *To be clear, we cannot accept this delay.* Calibrer, c'est savoir quand **augmenter** la netteté.\n\n## À retenir\n\n- Le registre se règle selon le destinataire et l'enjeu ; le neutre convient le plus souvent.\n- Adoucir : distance (*I was wondering*), modaux, minimiseurs, négation d'un positif, impersonnel, *we* inclusif.\n- Le désaccord vise l'idée, s'appuie sur un argument et se gradue (*not entirely convinced* → *serious reservations*).\n- Refuser : reconnaître, expliquer, refuser, proposer une alternative.\n- Feedback : situation, comportement, impact ; précis et orienté vers la suite.\n\n## Exercices\n\n### Exercice 1 — Adoucissez\n\n(a) *Your slides have too much text.* (b) *We need the report today.* (c) *That idea won't work.*\n\n```solution-text\n(a) I wonder whether the slides might work better with a little less text.\n(b) Would there be any chance of having the report by the end of today?\n(c) I'm not entirely sure that would work, mainly because… (+ argument)\n```\n\n### Exercice 2 — Changez de registre\n\nRéécrivez en registre formel : *Sorry, we can't do the job by Friday. Can we push it back to next week?*\n\n```solution-text\nUnfortunately, we will not be in a position to complete the work by Friday.\nWould it be possible to extend the deadline to next week?\n```\n\n### Exercice 3 — Un feedback structuré\n\nVotre collègue a présenté des chiffres non vérifiés à un client. Rédigez un feedback en trois temps (situation, comportement, impact) suivi d'une suggestion.\n\n```solution-text\nIn this morning's call with Northgate (situation), two of the figures you gave\nfor delivery times hadn't yet been checked by Operations (behaviour). The client\nhas already quoted them back to us, so we may now need to correct them, which\ncould affect their confidence in us (impact). In future, it might help to say\n\"we'll confirm the exact figures by email\" when you're not sure.\n```",
+     "duration_minutes": 80,
+     "position": 2
+    },
+    {
+     "id": "39041422-84ac-57a2-9866-a0b0a3395686",
+     "slug": "collocations-idiomes",
+     "title": "Collocations et expressions idiomatiques",
+     "summary": "Associations de mots, idiomes professionnels, jargon d'entreprise et faux amis.",
+     "content_md": "## Pourquoi les collocations font la différence\n\nUne **collocation** est une association de mots que les locuteurs natifs utilisent spontanément : *make a decision*, *a heavy workload*, *highly unlikely*. Rien dans la grammaire n'interdit *do a decision* ou *a big workload*, mais ces combinaisons « sonnent » étrangères. Au niveau C1, la maîtrise des collocations est l'un des signes les plus nets d'aisance.\n\nMéthode : apprenez les mots **par groupes**, jamais isolés. Dans votre carnet, notez *meet a deadline* plutôt que *deadline*.\n\n## Verbe + nom : le cœur de l'anglais professionnel\n\n| Nom | Verbes fréquents | Adjectifs fréquents |\n|---|---|---|\n| *decision* | *make, take, reach, reverse, defer* | *informed, final, snap* (hâtive), *tough* |\n| *issue* | *raise, address, tackle, resolve* | *pressing, underlying, sensitive* |\n| *deadline* | *meet, miss, set, extend* | *tight, strict* |\n| *risk* | *pose, run, mitigate, assess* | *significant, minimal* |\n| *agreement* | *reach, strike (a deal), honour, breach* | *verbal, binding* |\n| *concern* | *raise, voice, address, share* | *growing, legitimate, serious* |\n| *target* | *set, meet, hit, exceed, fall short of* | *ambitious, realistic* |\n| *feedback* | *give, gather, act on* | *constructive, detailed* |\n\n```text\nSeveral team leaders have raised concerns about the new rota. We need to\naddress them before we reach a final decision, otherwise we run the risk of\nmissing the January deadline.\n```\n\n> Piège : on dit *take a decision* et *make a decision* (les deux sont corrects en anglais britannique), mais jamais ~~*do a decision*~~. De même, *make a mistake* (et non ~~*do a mistake*~~), *do business*, *do research*, *make progress*.\n\n## Adverbe + adjectif\n\nCes intensifs donnent de la précision au registre soutenu :\n\n| Adverbe | Adjectifs |\n|---|---|\n| *highly* | *unlikely, effective, recommended, competitive* |\n| *deeply* | *concerned, committed, regret (verbe)* |\n| *fully* | *aware, committed, operational* |\n| *widely* | *recognised, used, reported* |\n| *strongly* | *recommend (verbe), opposed, worded* |\n| *bitterly* | *disappointed* |\n| *perfectly* | *acceptable, reasonable* |\n\n```text\nWe are fully aware of the problem and deeply regret the inconvenience caused.\nA full refund is highly unlikely, but a partial credit is perfectly reasonable.\n```\n\n## Les expressions idiomatiques professionnelles\n\n| Expression | Sens | Registre |\n|---|---|---|\n| *get the ball rolling* | lancer les choses | neutre, oral |\n| *be on the same page* | être d'accord, avoir la même compréhension | courant (d'origine américaine) |\n| *back to square one* | retour à la case départ | neutre |\n| *a ballpark figure* | un ordre de grandeur | courant |\n| *move the goalposts* | changer les règles en cours de route (péjoratif) | neutre |\n| *cut corners* | bâcler pour gagner du temps ou de l'argent | neutre, critique |\n| *the elephant in the room* | le problème évident dont personne ne parle | neutre |\n| *drop the ball* | laisser passer quelque chose, commettre un oubli | courant |\n| *a steep learning curve* | un apprentissage rapide et exigeant | neutre |\n| *in the pipeline* | en préparation | neutre |\n| *at short notice* | dans un délai très court | neutre, britannique |\n| *by the book* | dans les règles | neutre |\n| *call it a day* | s'arrêter là (pour aujourd'hui) | oral |\n\n```text\nI don't want to move the goalposts, but the client has asked for two extra\nfeatures. Could you give me a ballpark figure for the additional cost? I'd\nrather we didn't cut corners just to hit the original date.\n```\n\n## Le jargon d'entreprise : à doser\n\nCertains mots sont si répandus dans le monde de l'entreprise qu'ils sont devenus des clichés, souvent moqués : *leverage* (au sens d'utiliser), *synergy*, *circle back*, *reach out*, *touch base*, *think outside the box*, *low-hanging fruit*, *move the needle*, *deep dive*. Ils ne sont pas fautifs, mais leur accumulation rend un texte creux.\n\n```text\nJargon :  Let's leverage our synergies and circle back offline to action the\n          low-hanging fruit.\nClair :   Let's discuss this after the meeting and start with the easiest\n          improvements.\n```\n\n> Conseil : utilisez une expression idiomatique quand elle dit quelque chose **mieux** qu'une formulation simple. Si vous hésitez sur son registre, écrivez la version simple.\n\n## Faux amis de niveau avancé\n\n| Anglais | Sens réel | Pour dire… |\n|---|---|---|\n| *achieve* | atteindre, réaliser | « achever » → *complete*, *finish* |\n| *control* | maîtriser, diriger | « contrôler » (vérifier) → *check*, *inspect* |\n| *attend* | assister à | « attendre » → *wait for* |\n| *assist* | aider | « assister à » → *attend* |\n| *sensible* | raisonnable, sensé | « sensible » → *sensitive* |\n| *deceive* | tromper | « décevoir » → *disappoint* |\n| *agenda* | ordre du jour | « agenda » (carnet) → *diary* |\n| *prevent* | empêcher | « prévenir » (avertir) → *warn*, *inform* |\n| *formation* | formation (géologique, militaire) | « formation » professionnelle → *training* |\n| *realise* | se rendre compte | « réaliser » (un projet) → *carry out*, *complete* |\n\n## À retenir\n\n- Apprenez les mots en collocations : *meet a deadline*, *raise a concern*, *reach an agreement*.\n- *make / take a decision*, *make a mistake*, *make progress* ; *do business*, *do research*.\n- Les intensifs (*highly unlikely*, *fully aware*, *deeply concerned*) précisent le registre soutenu.\n- Une expression idiomatique doit apporter quelque chose ; le jargon accumulé rend le texte creux.\n- Faux amis : *achieve*, *control*, *attend*, *sensible*, *deceive*, *prevent*, *realise*.\n\n## Exercices\n\n### Exercice 1 — Choisissez le verbe\n\nComplétez avec *raise, meet, reach, mitigate, address* (forme correcte) : (a) We're unlikely to ___ the deadline. (b) She ___ an important concern in the meeting. (c) After three rounds of talks, they finally ___ an agreement. (d) A second supplier would help ___ the risk. (e) The new policy fails to ___ the underlying issue.\n\n```solution-text\n(a) meet   (b) raised   (c) reached   (d) mitigate   (e) address\n```\n\n### Exercice 2 — Corrigez les faux amis\n\n(a) *We have achieved the installation yesterday, so I will control the results tomorrow.* (b) *Please prevent the client that the training will be delayed.* (c) *I was deceived by the results.* (pour dire « déçu »)\n\n```solution-text\n(a) We completed the installation yesterday, so I will check the results tomorrow.\n    (prétérit avec « yesterday », « achieve » → « complete », « control » → « check »)\n(b) Please let the client know / inform the client that the training will be delayed.\n(c) I was disappointed by / with the results.\n```\n\n### Exercice 3 — Débarrassez le jargon\n\nRéécrivez clairement : *Let's touch base next week to deep-dive into the numbers and see if we can move the needle on retention.*\n\n```solution-text\nLet's meet next week to look at the figures in detail and see how we can\nsignificantly improve staff retention.\n```",
+     "duration_minutes": 80,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "4f413829-511a-5158-983e-4cd704844535",
+    "title": "Quiz — Cohésion, registre et lexique professionnel",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "cef2add8-de50-579f-9aed-d5ce99dd6d83",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle reprise rend la référence la plus précise ? « The supplier missed two deadlines and raised its prices. ___ is unacceptable. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e3da02af-8859-5cd9-babc-1d6a3b9b8e0d",
+        "position": 1,
+        "label": "This"
+       },
+       {
+        "id": "d2a90a71-8d14-5635-a1e2-e3f9edede771",
+        "position": 2,
+        "label": "It"
+       },
+       {
+        "id": "1962bf3d-ba5c-55a2-8866-809528ff415b",
+        "position": 3,
+        "label": "This combination of delays and price rises"
+       },
+       {
+        "id": "75e2e7c5-a69f-570b-ba98-250f1e2a61a2",
+        "position": 4,
+        "label": "That thing"
+       }
+      ],
+      "correct": [
+       "1962bf3d-ba5c-55a2-8866-809528ff415b"
+      ],
+      "explanation": "Un « this » isolé peut renvoyer à l'un ou l'autre fait. « this + nom résumeur » précise exactement ce qui est jugé inacceptable."
+     },
+     {
+      "id": "9d6a687f-9f0e-5599-95d2-2d549683364a",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Complétez : « The results improved, ___ slowly. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "56870fc6-d8a7-51a3-a032-b1d09afcb66b",
+        "position": 1,
+        "label": "albeit"
+       },
+       {
+        "id": "d47e235c-887a-5606-af37-e2b50d94c20b",
+        "position": 2,
+        "label": "whereas"
+       },
+       {
+        "id": "345fa7c8-b7b6-5443-b303-40e5e1a43bc5",
+        "position": 3,
+        "label": "hence"
+       },
+       {
+        "id": "b083e914-d680-578f-a70e-bfac96976a7d",
+        "position": 4,
+        "label": "thereby"
+       }
+      ],
+      "correct": [
+       "56870fc6-d8a7-51a3-a032-b1d09afcb66b"
+      ],
+      "explanation": "« albeit » (bien que, quoique) se place devant un adjectif, un adverbe ou un groupe court pour introduire une concession."
+     },
+     {
+      "id": "d691fef6-2d8a-5bd4-8a85-c15014c04eb9",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Un collègue écrit « Actually, we are working on the budget » pour dire « Actuellement, nous travaillons sur le budget ». Que faut-il écrire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "95c7b759-abe7-5b6c-9085-ef5c7406be92",
+        "position": 1,
+        "label": "Eventually, we are working on the budget."
+       },
+       {
+        "id": "e51450af-0f43-5d3c-81dc-c1f2d30086ad",
+        "position": 2,
+        "label": "Currently, we are working on the budget."
+       },
+       {
+        "id": "fa66e455-ac08-5546-93ce-9deb6901ab21",
+        "position": 3,
+        "label": "In fine, we are working on the budget."
+       },
+       {
+        "id": "b41e6808-18af-52b0-a471-c40f6eb1c0c3",
+        "position": 4,
+        "label": "On the contrary, we are working on the budget."
+       }
+      ],
+      "correct": [
+       "e51450af-0f43-5d3c-81dc-c1f2d30086ad"
+      ],
+      "explanation": "« actually » signifie « en fait ». « Actuellement » se traduit par « currently » ou « at present »."
+     },
+     {
+      "id": "8fe00c5c-6b25-5f14-ba9c-8131b5b826b2",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Quelles techniques adoucissent une critique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b548f24b-18cc-5db5-b0b6-443c0043a868",
+        "position": 1,
+        "label": "Employer une tournure impersonnelle : « There's an error in the table. »"
+       },
+       {
+        "id": "ba64378c-9fa4-500a-9b97-b618e411009b",
+        "position": 2,
+        "label": "Nier un terme positif : « It's not quite where it needs to be. »"
+       },
+       {
+        "id": "846b7ea9-5606-58f9-b212-c584bd6f8eaa",
+        "position": 3,
+        "label": "Employer l'impératif : « Fix the table. »"
+       },
+       {
+        "id": "9ce8d434-0462-5317-a472-b20a1f862154",
+        "position": 4,
+        "label": "Employer une question négative : « Wouldn't it make sense to check the figures? »"
+       }
+      ],
+      "correct": [
+       "b548f24b-18cc-5db5-b0b6-443c0043a868",
+       "ba64378c-9fa4-500a-9b97-b618e411009b",
+       "9ce8d434-0462-5317-a472-b20a1f862154"
+      ],
+      "explanation": "L'impersonnel, la négation d'un positif et la question négative atténuent le message tout en le rendant clair. L'impératif nu est au contraire direct, voire brusque."
+     },
+     {
+      "id": "346c271d-316a-56c6-850e-b0b045e69be5",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quelle formulation exprime le désaccord le plus ferme tout en restant professionnelle ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e80aa6cf-eb21-5e9f-a6d9-a972e805c6e3",
+        "position": 1,
+        "label": "I see your point, but I wonder whether…"
+       },
+       {
+        "id": "db56849e-184a-5682-a2e7-08870026fcfc",
+        "position": 2,
+        "label": "That's one way of looking at it."
+       },
+       {
+        "id": "4bed1bd3-5c89-56c0-b95f-f8bca1cc9158",
+        "position": 3,
+        "label": "I'd see it slightly differently."
+       },
+       {
+        "id": "1d03978a-4fba-5d52-9b5b-73b79e44d56b",
+        "position": 4,
+        "label": "I have serious reservations about this proposal."
+       }
+      ],
+      "correct": [
+       "1d03978a-4fba-5d52-9b5b-73b79e44d56b"
+      ],
+      "explanation": "« I have serious reservations » est une formule ferme et professionnelle. Les trois autres expriment un désaccord léger ou nuancé."
+     },
+     {
+      "id": "8741db1d-df73-5907-9c11-89edf64fcc7d",
+      "position": 6,
+      "kind": "true_false",
+      "prompt": "Dans un feedback utile, il vaut mieux décrire un comportement précis et son effet plutôt que porter un jugement sur la personnalité.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a00b7ef7-894d-523f-97f2-f6c071c5e109",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "2cec83f7-622c-5866-8ae3-35488c9c5237",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "a00b7ef7-894d-523f-97f2-f6c071c5e109"
+      ],
+      "explanation": "Un comportement observable peut être modifié ; un jugement sur la personnalité met la personne sur la défensive sans lui indiquer quoi changer. C'est le principe du modèle situation, comportement, impact."
+     },
+     {
+      "id": "ba56f30c-e77e-56b2-a68f-5bc5a04fbc28",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Complétez : « We're unlikely to ___ the deadline. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0e20bf19-0fd1-513c-bc2c-be68bb3016be",
+        "position": 1,
+        "label": "make"
+       },
+       {
+        "id": "bf212d94-a378-51bd-a636-709e36c2b66a",
+        "position": 2,
+        "label": "meet"
+       },
+       {
+        "id": "6e32c3e9-ae53-53ee-a347-9aa68c5b74b7",
+        "position": 3,
+        "label": "do"
+       },
+       {
+        "id": "4daf4d3f-0ed9-54d5-8d29-b4bd72ee6936",
+        "position": 4,
+        "label": "reach at"
+       }
+      ],
+      "correct": [
+       "bf212d94-a378-51bd-a636-709e36c2b66a"
+      ],
+      "explanation": "La collocation est « meet a deadline » (respecter une échéance) ; son contraire est « miss a deadline »."
+     },
+     {
+      "id": "0cd78947-259d-5954-928b-d2f6f5418d6d",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quelles collocations sont correctes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e12d1c3b-5233-586a-b1ba-c82e7447edac",
+        "position": 1,
+        "label": "raise a concern"
+       },
+       {
+        "id": "b572dbb3-f43c-51ae-8c78-3e1a40908a2e",
+        "position": 2,
+        "label": "do a mistake"
+       },
+       {
+        "id": "06b4af20-d37a-5a1b-91c5-de759ba93a7c",
+        "position": 3,
+        "label": "reach an agreement"
+       },
+       {
+        "id": "3f5e484a-f235-5ff5-817a-7dab2a4f37aa",
+        "position": 4,
+        "label": "highly unlikely"
+       }
+      ],
+      "correct": [
+       "e12d1c3b-5233-586a-b1ba-c82e7447edac",
+       "06b4af20-d37a-5a1b-91c5-de759ba93a7c",
+       "3f5e484a-f235-5ff5-817a-7dab2a4f37aa"
+      ],
+      "explanation": "On dit « raise a concern », « reach an agreement » et « highly unlikely ». En revanche, on « make » une erreur : « make a mistake »."
+     },
+     {
+      "id": "04e4d0af-a2d6-52e1-90a0-8006d1ea813c",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que signifie « The client keeps moving the goalposts » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9795a9b9-b13b-5473-880e-173bbce5a0f0",
+        "position": 1,
+        "label": "Le client change les exigences en cours de route."
+       },
+       {
+        "id": "688e4135-169b-5ed9-932c-48040e5000d8",
+        "position": 2,
+        "label": "Le client avance le calendrier."
+       },
+       {
+        "id": "576c4713-c8da-51dd-9d80-5e2484f68c3e",
+        "position": 3,
+        "label": "Le client a gagné la négociation."
+       },
+       {
+        "id": "7289c14f-af2f-5bd6-9d13-02645b8cfa6a",
+        "position": 4,
+        "label": "Le client réduit le budget."
+       }
+      ],
+      "correct": [
+       "9795a9b9-b13b-5473-880e-173bbce5a0f0"
+      ],
+      "explanation": "« move the goalposts » signifie changer les règles ou les objectifs en cours de route, ce qui rend la réussite plus difficile. L'expression est critique."
+     },
+     {
+      "id": "0c84f717-8942-5989-8233-93519c859ee2",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Comment traduire « Pourriez-vous prévenir le client du retard ? »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "04f58c48-62e8-555a-8b76-4284087a9460",
+        "position": 1,
+        "label": "Could you prevent the client of the delay?"
+       },
+       {
+        "id": "dfd803b9-f4b8-57cf-855e-81fdf204490c",
+        "position": 2,
+        "label": "Could you prevent the client about the delay?"
+       },
+       {
+        "id": "410d8deb-8aa2-57f6-a0d8-0bc2ef3479de",
+        "position": 3,
+        "label": "Could you let the client know about the delay?"
+       },
+       {
+        "id": "41601b2b-7838-5788-9228-86712fa27abf",
+        "position": 4,
+        "label": "Could you attend the client about the delay?"
+       }
+      ],
+      "correct": [
+       "410d8deb-8aa2-57f6-a0d8-0bc2ef3479de"
+      ],
+      "explanation": "« prevent » signifie « empêcher ». « Prévenir » au sens d'avertir se traduit par « let someone know », « inform » ou « warn »."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2b4775e4-5d4d-5b13-9b3e-9e40c8527269",
+   "position": 4,
+   "title": "Réunions, présentations et négociation",
+   "description": "Animer une réunion et en résumer les décisions, présenter avec impact, négocier avec méthode.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "c24be054-4986-5a43-9d0e-bd1642ee8747",
+     "slug": "animer-reunion",
+     "title": "Animer une réunion et conclure",
+     "summary": "Ouvrir, distribuer la parole, recentrer, obtenir une décision et la résumer.",
+     "content_md": "## Animer, ce n'est pas seulement participer\n\nAu niveau B1, vous avez appris à donner votre avis en réunion. Animer (*to chair* ou *to facilitate a meeting*) est un autre métier : vous êtes responsable du **temps**, de la **parole** et du **résultat**. Cette leçon suit les étapes d'une réunion, de l'ouverture au compte rendu.\n\n## Ouvrir : objectif, résultat attendu, temps\n\nUne bonne ouverture tient en trois phrases : pourquoi nous sommes là, ce que nous devons obtenir, combien de temps nous avons.\n\n```text\nRight, shall we make a start? Thanks, everyone, for making the time.\nThe purpose of today's meeting is to agree on a supplier for the new\nwarehouse system. By the end of the hour, I'd like us to have either a\ndecision or a clear shortlist with next steps. We've got three items on\nthe agenda, so I'll keep a close eye on the time.\n```\n\nFormules utiles : *The aim / objective of this meeting is to…*, *What I'd like us to come away with is…*, *We've got a hard stop at 11.* (fin impérative), *Shall we make a start?*, *Let's get started.*\n\n## Distribuer la parole\n\n| Intention | Formulation |\n|---|---|\n| Donner la parole | *Priya, would you like to start us off?* / *Over to you, Tom.* |\n| Solliciter un participant silencieux | *Hannah, I know you've worked with this supplier. What's your take?* |\n| Inviter les avis | *Does anyone have a different view?* / *Any thoughts on this?* |\n| Faire patienter | *Let's hear from Daniel first, and then come back to you, Mark.* |\n| Interrompre poliment | *Sorry to cut in, but…* / *Can I just stop you there for a second?* |\n| Reprendre la parole quand on est interrompu | *If I could just finish my point…* |\n\nPour un participant qui monopolise la parole, combinez reconnaissance et recentrage : *That's really helpful, Mark, thank you. I'd like to make sure we hear from everyone. Sofia?*\n\n## Recentrer le débat\n\n```text\nThat's an important point, but it's slightly outside the scope of today's\nmeeting. Could we take it offline? I'll make a note of it so it doesn't get lost.\n```\n\n- *Let's park that for now.* (mettre de côté)\n- *Can we take this offline?* (en discuter en dehors de la réunion)\n- *I'm conscious of the time.* (nous devons avancer)\n- *Coming back to the question of…*\n- *Just to bring us back to the agenda…*\n\n> Conseil : notez les sujets écartés sur une liste visible (*parking lot* en anglais américain). Les participants acceptent plus facilement le recentrage quand ils voient que leur point n'est pas oublié.\n\n## Faire émerger une décision\n\nUne réunion sans décision explicite est une réunion à refaire. L'animateur **vérifie** et **formule** l'accord :\n\n| Étape | Formulation |\n|---|---|\n| Tester le consensus | *Is everyone comfortable with option B?* / *Does anyone have any strong objections?* |\n| Proposer une conclusion | *It sounds as though we're leaning towards option B. Is that fair?* |\n| Constater l'accord | *Can I take it that we're agreed?* / *So we're agreed on that.* |\n| Constater le désaccord | *It's clear we're not going to reach agreement today.* |\n| Prévoir la suite | *Let's ask Finance for the full costings and decide next Tuesday.* |\n\n## Résumer les décisions et les actions\n\nAvant de conclure, l'animateur récapitule **qui fait quoi pour quand**. Cette étape évite la majorité des malentendus.\n\n```text\nBefore we wrap up, let me just run through what we've agreed.\nFirst, we're going with Linfield as our preferred supplier, subject to the\nreference checks. Second, Priya will contact two of their existing clients\nby Friday. Third, Tom will draft a project timeline for the next meeting.\nHave I missed anything?\nOK, thanks, everyone. I'll circulate a summary this afternoon.\n```\n\nFormules : *Before we wrap up…*, *Let me just recap.*, *So, to summarise the actions: …*, *Have I missed anything?*, *Does that reflect everyone's understanding?*, *I'll circulate the minutes / a summary.*\n\n## L'e-mail de suivi\n\n```text\nSubject: Warehouse system — decisions and actions (meeting of 9 Dec)\n\nHi all,\n\nThanks for a productive meeting this morning. Here is a summary of what we agreed.\n\nDecision\n- Linfield is our preferred supplier, subject to satisfactory reference checks.\n\nActions\n- Priya: contact two Linfield clients for references (by 13 Dec)\n- Tom: draft the project timeline (for the next meeting on 17 Dec)\n- Me: confirm the budget envelope with Finance (by 16 Dec)\n\nParked for a later meeting\n- Integration with the returns process (raised by Mark)\n\nPlease let me know by tomorrow if anything here doesn't match your notes.\n\nBest,\nAnita\n```\n\nUn résumé efficace sépare clairement **décisions**, **actions** et **points reportés**, et invite à corriger les erreurs dans un délai court.\n\n## Les participants difficiles\n\n| Situation | Réponse de l'animateur |\n|---|---|\n| Deux participants se disputent | *I think you're both making valid points. Can we look at what the data tells us?* |\n| Quelqu'un rejette tout | *What would need to change for you to be comfortable with this?* |\n| Silence général | *Let's go round the table. One sentence each.* |\n| Une décision est remise en cause après coup | *We did agree on that last week. Has something changed since then?* |\n\n## À retenir\n\n- Ouvrir : objectif, résultat attendu, temps (*What I'd like us to come away with is…*).\n- Distribuer la parole avec tact, solliciter les silencieux, contenir ceux qui monopolisent.\n- Recentrer : *Let's park that*, *Can we take this offline?*, *I'm conscious of the time.*\n- Rendre l'accord explicite : *Can I take it that we're agreed?*\n- Conclure par un récapitulatif « qui, quoi, quand », puis un e-mail qui sépare décisions, actions et points reportés.\n\n## Exercices\n\n### Exercice 1 — Ouvrez la réunion\n\nRédigez une ouverture de trois ou quatre phrases : réunion de 45 minutes pour choisir la date de lancement d'une application, deux options en discussion.\n\n```solution-text\nThanks, everyone, for joining. The aim of this meeting is to agree on a launch\ndate for the app. We have two options on the table, 3 March or 7 April, and by\nthe end of the 45 minutes I'd like us to have chosen one. Let's start with a\nquick update from the development team.\n```\n\n### Exercice 2 — Recentrez avec tact\n\nUn participant revient pour la troisième fois sur le choix du logo, hors sujet aujourd'hui. Que dites-vous ?\n\n```solution-text\nI can see the logo really matters to you, and it's a fair question. It's not\nsomething we can settle today, though. Shall we park it and put it on the\nagenda for next week's marketing meeting? I'll make a note of it.\n```\n\n### Exercice 3 — Résumez\n\nNotes de réunion : accord pour recruter un analyste ; Julie rédige l'offre d'emploi pour le 20 janvier ; Malik vérifie le budget avec la direction financière ; la question du télétravail est reportée. Rédigez le récapitulatif oral final.\n\n```solution-text\nBefore we wrap up, let me run through what we've agreed. We're going ahead with\nrecruiting a data analyst. Julie will draft the job advert by 20 January, and\nMalik will check the budget with Finance. We've parked the question of remote\nworking for a later meeting. Have I missed anything?\n```",
+     "duration_minutes": 80,
+     "position": 1
+    },
+    {
+     "id": "e841a03c-44cb-5178-a8a7-fef1c4ba01fe",
+     "slug": "presenter-avec-impact",
+     "title": "Présenter avec impact",
+     "summary": "Structure, signposting oral, commenter des données et gérer les questions.",
+     "content_md": "## Ce qui fait une présentation de niveau C1\n\nUne présentation efficace en anglais n'est pas un texte lu à voix haute. Elle repose sur une **structure annoncée**, des **transitions explicites** (le *signposting*), un commentaire de données **nuancé** et une gestion sereine des **questions**. Cette leçon reprend chacune de ces étapes.\n\n## L'ouverture : capter l'attention\n\nÉvitez de commencer par *My name is… and today I'm going to talk about…*. Trois ouvertures plus percutantes :\n\n| Type | Exemple |\n|---|---|\n| Une question | *How many hours did your team spend in meetings last week? Most of us genuinely don't know.* |\n| Un fait surprenant (vérifié) | *Last year, one in four of our customer complaints concerned a single form.* |\n| Une courte histoire | *Three weeks ago, a client called us at 6 p.m. on a Friday…* |\n\nPuis présentez-vous brièvement et annoncez le plan :\n\n```text\nI'm Claire Martin, and I lead the customer experience team. Over the next\nfifteen minutes, I'd like to do three things: show you where our complaints\ncome from, explain what we've tested, and ask for your support for a proposal.\nI'll take questions at the end, but do stop me if anything is unclear.\n```\n\n## Le signposting oral\n\nÀ l'oral, le public ne peut pas revenir en arrière : il faut lui indiquer où il se trouve.\n\n| Fonction | Formulations |\n|---|---|\n| Passer à la partie suivante | *That brings me to my second point.* / *Let me turn now to…* / *Moving on to…* |\n| Développer | *Building on that, …* / *Let me expand on that.* |\n| Faire une digression | *As an aside, …* / *I'll come back to that later.* |\n| Revenir | *Going back to what I said earlier about…* |\n| Souligner | *What I'd really like you to take away is…* / *The key point here is…* |\n| Récapituler | *So, to recap, …* / *In a nutshell, …* |\n\n## Commenter des données avec précision\n\nAu niveau C1, on ne se contente pas de *increase* et *decrease* : on qualifie l'**ampleur** et le **rythme**.\n\n| Mouvement | Verbes | Qualifier |\n|---|---|---|\n| Hausse | *rise, climb, edge up* (légère), *surge, soar* (forte) | *a modest / marked / sharp increase* |\n| Baisse | *fall, decline, dip* (légère), *plunge, plummet* (forte) | *a slight / steady / dramatic decline* |\n| Stabilité | *level off, plateau, remain flat, stabilise* | *broadly stable* |\n| Point extrême | *peak at, reach a high of, bottom out at* | *an all-time high* |\n| Variation | *fluctuate, be volatile* | *a mixed picture* |\n\nLes approximations sont utiles et naturelles : *just under a third*, *well over half*, *roughly two in five*, *the vast majority*, *a significant minority*.\n\n```text\nAs you can see, complaints edged up in the first quarter, then surged in\nApril when the new form went live. They peaked at just under 1,200 in May,\nbefore levelling off over the summer. What this tells us is that the form,\nnot the product, is the main source of frustration.\n```\n\n> Conseil : ne décrivez pas tout le graphique. Le public le voit. Votre rôle est de dire **ce qu'il signifie** (*What this tells us is…*).\n\n## Les procédés oratoires\n\n- **La règle de trois** : *It's faster, it's cheaper and it's already been tested.*\n- **Le contraste** : *We don't have a product problem. We have a process problem.*\n- **La question rhétorique** : *So why haven't we fixed it? Because nobody owns the form.*\n- **La pause** : un silence d'une ou deux secondes après une idée forte vaut mieux qu'un *erm*.\n\n## La prononciation qui change le sens\n\nCertains mots changent d'accent selon qu'ils sont noms ou verbes. Le nom est accentué sur la première syllabe, le verbe sur la seconde :\n\n| Nom (accent au début) | Verbe (accent à la fin) |\n|---|---|\n| an **IN**crease | to in**CREASE** |\n| a **RE**cord | to re**CORD** |\n| a **PRE**sent | to pre**SENT** |\n| a **PRO**ject | to pro**JECT** |\n| the **CON**tract | to con**TRACT** (rétrécir, contracter) |\n\nAccentuez aussi les **mots porteurs de sens** dans la phrase : *We don't have a **product** problem. We have a **process** problem.*\n\n## La conclusion : résumer et appeler à l'action\n\n```text\nSo, to recap: most complaints come from one form, a simpler version has\nalready halved complaints in our pilot, and rolling it out would take six\nweeks. What I'm asking for today is your approval to start in January.\nThank you. I'm happy to take any questions.\n```\n\nNe terminez pas sur *That's all* ou *Any questions?* seul. Le dernier message entendu doit être votre demande.\n\n## Gérer les questions\n\n| Situation | Formulation |\n|---|---|\n| Accueillir | *Thanks, that's a good question.* (avec modération) / *I'm glad you asked that.* |\n| Clarifier | *Just so I understand, are you asking about the cost or the timeline?* |\n| Gagner du temps | *Let me think about that for a second.* |\n| Ne pas savoir | *I don't have that figure to hand, but I'll get back to you by tomorrow.* |\n| Hors sujet | *That's slightly outside the scope of today's talk. Could we discuss it afterwards?* |\n| Question hostile | *I can see why it might look that way. The data actually shows…* |\n| Vérifier | *Does that answer your question?* |\n\n> Piège : ne bluffez jamais. *I don't know, but I'll find out* est une réponse professionnelle ; un chiffre inventé détruit votre crédibilité.\n\n## À retenir\n\n- Ouvrez par une question, un fait vérifié ou une histoire, puis annoncez le plan.\n- Le signposting oral guide le public : *That brings me to…*, *Let me turn now to…*, *What I'd like you to take away is…*\n- Qualifiez les données (*edge up*, *surge*, *level off*, *just under a third*) et dites ce qu'elles signifient.\n- Noms et verbes : *an INcrease* / *to inCREASE*.\n- Terminez par une demande claire ; aux questions, clarifiez, reconnaissez ce que vous ignorez et revenez vers la personne.\n\n## Exercices\n\n### Exercice 1 — Commentez le graphique\n\nDonnées : ventes mensuelles stables autour de 400 unités de janvier à avril, forte hausse en mai (650), sommet en juin (720), puis légère baisse en juillet (690). Rédigez trois phrases et une interprétation.\n\n```solution-text\nSales remained broadly stable at around 400 units from January to April. They\nthen surged to 650 in May and peaked at 720 in June, before dipping slightly to\n690 in July. What this suggests is that the May campaign had a strong and\nlasting effect, even if growth has now levelled off.\n```\n\n### Exercice 2 — Les transitions\n\nÉcrivez la phrase de transition entre : (a) la partie « problème » et la partie « solution » ; (b) la solution et les coûts.\n\n```solution-text\n(a) So that's the problem. Let me turn now to what we propose to do about it.\n(b) Building on that, you'll naturally want to know what this would cost, which\n    brings me to my final point.\n```\n\n### Exercice 3 — Une question difficile\n\nOn vous demande : *Isn't this just going to cost us more in the long run?* Vous n'avez pas de projection sur cinq ans. Répondez.\n\n```solution-text\nThat's a fair concern. What I can tell you is that over the first eighteen\nmonths, the savings outweigh the costs. I don't have a five-year projection\nwith me today, but I'll ask Finance to prepare one and send it to you by the\nend of the week. Does that help for now?\n```",
+     "duration_minutes": 80,
+     "position": 2
+    },
+    {
+     "id": "214dd66d-6ba4-51eb-962d-df4fe72a28fe",
+     "slug": "negocier",
+     "title": "Négocier",
+     "summary": "Préparer, explorer les intérêts, proposer sous condition, refuser et conclure.",
+     "content_md": "## La négociation comme conversation structurée\n\nNégocier en anglais demande deux compétences : une **méthode** (savoir où l'on va) et une **langue** suffisamment souple pour proposer, conditionner, refuser et conclure sans rompre la relation. Cette leçon couvre les grandes phases d'une négociation commerciale.\n\n## Préparer : position, intérêts, alternative\n\nAvant toute discussion, clarifiez trois notions classiques en négociation :\n\n| Notion | Définition | Exemple |\n|---|---|---|\n| **Position** | ce que l'on demande | « un rabais de 15 % » |\n| **Intérêt** | la raison derrière la demande | « respecter un budget annuel fixé » |\n| **BATNA** (*best alternative to a negotiated agreement*) | votre meilleure solution si l'accord échoue | « un autre fournisseur, plus cher mais disponible » |\n\nNégocier sur les **intérêts** ouvre des solutions : un client qui « veut 15 % » cherche peut-être surtout à étaler ses paiements. Définissez aussi votre **limite** (*walk-away point*), au-delà de laquelle vous refuserez.\n\n## Ouvrir et créer un climat\n\n```text\nThanks for coming in today. We've really valued working with you over the\npast two years, and we'd like to find an arrangement that works for both\nsides. Perhaps we could start by hearing your main priorities for next year?\n```\n\nLaisser l'autre partie s'exprimer d'abord permet de recueillir de l'information.\n\n## Explorer les intérêts\n\nLes questions ouvertes font apparaître ce qui compte vraiment :\n\n- *What's driving the need for a lower price?*\n- *How flexible are you on delivery dates?*\n- *What would an ideal outcome look like for you?*\n- *If we could solve the cash-flow issue, would the price still be a sticking point?* (point de blocage)\n\nReformulez pour vérifier : *So, if I understand correctly, the total cost matters less than spreading the payments. Is that right?*\n\n## Proposer sous condition\n\nAu cœur de la négociation : **ne jamais rien céder sans contrepartie**. La langue de la négociation est donc conditionnelle et prudente.\n\n| Fonction | Formulation |\n|---|---|\n| Offre conditionnelle | *If you could commit to a two-year contract, we would be in a position to offer a 6% discount.* |\n| Condition | *provided that…*, *on condition that…*, *as long as…* |\n| Ouverture | *We might be able to look at the payment terms.* / *There may be some flexibility on…* |\n| Échange | *We could agree to that, in return for…* |\n| Hypothèse | *Suppose we were to extend the warranty. Would that make a difference?* |\n\n```text\nWe might be able to move on price, provided that you're able to increase the\nminimum order to 5,000 units. If we can agree on that, we'd be happy to offer\nfree delivery as well.\n```\n\nRemarquez *would*, *might*, *could* : ils signalent que rien n'est acquis tant que l'ensemble n'est pas accepté. Un principe souvent rappelé : *Nothing is agreed until everything is agreed.*\n\n## Refuser sans fermer la porte\n\n| Intensité | Formulation |\n|---|---|\n| Réticence | *That would be difficult for us.* / *That's a big ask.* (beaucoup demander) |\n| Refus | *I'm afraid that's not something we're able to agree to.* |\n| Refus ferme | *That's simply outside what we can offer.* / *That's our final position on price.* |\n| Refus + ouverture | *We can't go below that price, but we could look at the delivery schedule.* |\n\nFace à la pression, gagnez du temps : *I'd need to check with my director before committing to that.*, *Let me take that away and come back to you by Thursday.*\n\n## Gérer les tensions\n\n- Désamorcer : *I can see this is important to you. Let's see what we can do.*\n- Revenir aux faits : *Perhaps we could look at the figures together.*\n- Proposer une pause : *Shall we take a ten-minute break and come back to this?*\n- Rappeler l'intérêt commun : *We both want this partnership to continue.*\n\n> Piège : *I want* et *You must* sonnent agressifs en négociation. Préférez *We would need…*, *What we're looking for is…*, *It would be important for us that…*\n\n## Conclure et sécuriser l'accord\n\nRésumez avec précision et prévoyez la suite écrite :\n\n```text\nSo, just to recap what we've agreed: a two-year contract, a 6% discount on\nthe list price, a minimum order of 5,000 units per quarter, and free delivery\non all orders. Payment terms remain at 30 days. Is that everyone's\nunderstanding? Great. I'll send you a summary today, and our legal team will\nprepare the contract, subject to final approval on both sides.\n```\n\n*Subject to contract* (sous réserve de contrat) et *subject to approval* précisent qu'un accord verbal n'est pas encore définitif.\n\n## Une négociation commentée\n\n```text\nBUYER:    Your price is around 10% above what we're paying elsewhere.\nSUPPLIER: I understand. Could I ask what's included in the other offer?\n          Delivery, support, warranty?\nBUYER:    Delivery is extra, and support is limited to office hours.\nSUPPLIER: In that case, the gap is smaller than it looks. That said, we'd\n          like to make this work. If you could commit to quarterly orders,\n          we could include 24/7 support at no extra cost.\nBUYER:    That's helpful, but it doesn't solve the price issue.\nSUPPLIER: What if we offered a 4% discount in the first year, rising to 6%\n          in the second, provided the volumes are met?\nBUYER:    I'd need to run that past my finance director. Could you put it\n          in writing?\nSUPPLIER: Of course. I'll send it over this afternoon.\n```\n\nLe fournisseur clarifie (au lieu de baisser le prix tout de suite), relativise l'écart, propose une contrepartie liée à un engagement, puis une concession progressive et conditionnelle.\n\n## À retenir\n\n- Préparez position, intérêts, BATNA et limite (*walk-away point*).\n- Questions ouvertes et reformulation pour découvrir les intérêts réels.\n- Ne cédez rien sans contrepartie : *If you could…, we would…*, *provided that…*\n- Refusez en gardant une ouverture : *We can't…, but we could…*\n- Concluez par un récapitulatif précis et une confirmation écrite (*subject to contract*).\n\n## Exercices\n\n### Exercice 1 — Conditionnez\n\nTransformez en offres conditionnelles : (a) Nous baissons le prix de 5 % si vous payez à 15 jours. (b) Nous livrons gratuitement si la commande dépasse 2 000 €.\n\n```solution-text\n(a) If you could pay within 15 days, we would be prepared to reduce the price by 5%.\n(b) We could offer free delivery, provided that the order is over €2,000.\n```\n\n### Exercice 2 — Refusez avec ouverture\n\nLe client demande 20 % de remise. Votre maximum est 8 %, mais vous pouvez allonger la garantie. Répondez en deux phrases.\n\n```solution-text\nI'm afraid 20% is simply outside what we can offer; the most we could go to is 8%.\nWhat we could do, however, is extend the warranty from one year to three.\n```\n\n### Exercice 3 — Récapitulez\n\nAccord : contrat d'un an renouvelable, prix unitaire de 42 £, livraison sous dix jours ouvrés, paiement à 45 jours. Rédigez le récapitulatif oral final.\n\n```solution-text\nSo, just to recap what we've agreed: a one-year contract, renewable, at a unit\nprice of £42, with delivery within ten working days and payment at 45 days. Is\nthat your understanding too? I'll confirm all of this in writing today, subject\nto contract.\n```",
+     "duration_minutes": 80,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "2469474b-c850-50ed-ae88-7ed14b8bcbf0",
+    "title": "Quiz — Réunions, présentations et négociation",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "1909d760-25d5-5d08-9f1b-179c2e91c99c",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle phrase ouvre le mieux une réunion animée par vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f900e823-f705-5e19-9524-235a691bfec4",
+        "position": 1,
+        "label": "Hello. Let's talk."
+       },
+       {
+        "id": "17996f16-6e47-54dc-ad92-3a4e99fe6c87",
+        "position": 2,
+        "label": "So, what do you want to discuss today?"
+       },
+       {
+        "id": "90aadf06-f176-5c33-8a66-f9fe1afd4e87",
+        "position": 3,
+        "label": "The aim of this meeting is to choose a supplier, and we have a hard stop at 11."
+       },
+       {
+        "id": "b29946ae-02e5-519a-bbea-e52a78f06079",
+        "position": 4,
+        "label": "I don't have much time, so be quick."
+       }
+      ],
+      "correct": [
+       "90aadf06-f176-5c33-8a66-f9fe1afd4e87"
+      ],
+      "explanation": "Une ouverture efficace annonce l'objectif et le temps disponible. Les autres options sont vagues, transfèrent la responsabilité de l'ordre du jour ou sont brusques."
+     },
+     {
+      "id": "b19fbea5-49f6-541c-a89a-b18761a942e6",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Un sujet important mais hors ordre du jour surgit. Que dites-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ae912efc-61c1-5704-a976-31a762461757",
+        "position": 1,
+        "label": "That's irrelevant."
+       },
+       {
+        "id": "25ef2336-2c84-5398-a9a9-fe1259d57f18",
+        "position": 2,
+        "label": "Let's park that for now. I'll make a note of it."
+       },
+       {
+        "id": "43baea76-80b7-5956-bcb0-a03bd6cf1b17",
+        "position": 3,
+        "label": "We'll never discuss that."
+       },
+       {
+        "id": "4d4ca131-af53-505c-9e76-c2b5aafcc0f1",
+        "position": 4,
+        "label": "Please stop talking about that."
+       }
+      ],
+      "correct": [
+       "25ef2336-2c84-5398-a9a9-fe1259d57f18"
+      ],
+      "explanation": "« Let's park that » met le sujet de côté sans le disqualifier, et la promesse de le noter montre qu'il n'est pas oublié."
+     },
+     {
+      "id": "c91d7657-ef55-5448-b68e-bae8e3f303bc",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quelles formules permettent de rendre une décision explicite en réunion ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6588ebf9-86e9-52e8-bcbe-d0b8d775eae5",
+        "position": 1,
+        "label": "Can I take it that we're agreed?"
+       },
+       {
+        "id": "87be0563-25fe-5d31-b14f-d6128eb0bc95",
+        "position": 2,
+        "label": "Does anyone have any strong objections?"
+       },
+       {
+        "id": "9293e77e-a36a-5c70-9825-cd15d2c38a68",
+        "position": 3,
+        "label": "Let's see how it goes."
+       },
+       {
+        "id": "eea7be41-028f-5ba0-b15b-bd27f9157400",
+        "position": 4,
+        "label": "So, to summarise the actions: Priya will contact the supplier by Friday."
+       }
+      ],
+      "correct": [
+       "6588ebf9-86e9-52e8-bcbe-d0b8d775eae5",
+       "87be0563-25fe-5d31-b14f-d6128eb0bc95",
+       "eea7be41-028f-5ba0-b15b-bd27f9157400"
+      ],
+      "explanation": "Vérifier l'accord, tester les objections et récapituler les actions rendent la décision explicite. « Let's see how it goes » laisse au contraire la décision dans le flou."
+     },
+     {
+      "id": "5a90e911-cc58-55f8-b027-fa24f92ba63a",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Comment commenter une hausse légère des ventes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "13e0dc31-ac07-5545-a94c-666401fddb78",
+        "position": 1,
+        "label": "Sales soared."
+       },
+       {
+        "id": "e1fdc21b-b652-51c7-9d89-1a364c6b5eca",
+        "position": 2,
+        "label": "Sales plummeted."
+       },
+       {
+        "id": "8dfa5319-0bd2-5a8e-8273-84963068ab71",
+        "position": 3,
+        "label": "Sales edged up."
+       },
+       {
+        "id": "4e9189f9-6df6-578b-ad49-63c0e2fc7e7b",
+        "position": 4,
+        "label": "Sales levelled off."
+       }
+      ],
+      "correct": [
+       "8dfa5319-0bd2-5a8e-8273-84963068ab71"
+      ],
+      "explanation": "« edge up » signifie progresser légèrement. « soar » désigne une forte hausse, « plummet » une chute brutale, « level off » une stabilisation."
+     },
+     {
+      "id": "404c2e7d-f34c-5f2c-a6dc-a9ef37b453ed",
+      "position": 5,
+      "kind": "true_false",
+      "prompt": "Dans « We need to increase prices », le verbe « increase » est accentué sur la première syllabe (IN-crease).",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "277b1a32-abe0-5d0a-855f-950c12930d70",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "f57aaa39-7942-59a3-977a-bf6a308527d7",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "f57aaa39-7942-59a3-977a-bf6a308527d7"
+      ],
+      "explanation": "Le verbe est accentué sur la seconde syllabe (in-CREASE) ; c'est le nom qui porte l'accent sur la première (an IN-crease)."
+     },
+     {
+      "id": "e51bc769-75b5-5bdc-91de-aced563467c0",
+      "position": 6,
+      "kind": "single",
+      "prompt": "En pleine présentation, on vous pose une question dont vous ignorez la réponse. Que faites-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3e2ef103-96b8-545d-9b06-a002bbb8e457",
+        "position": 1,
+        "label": "I don't have that figure to hand, but I'll get back to you by tomorrow."
+       },
+       {
+        "id": "6bb4658e-0a10-5565-9616-47a35766f395",
+        "position": 2,
+        "label": "I'd rather not answer."
+       },
+       {
+        "id": "189e8a7a-d15c-5d2f-b85d-59410004c4a9",
+        "position": 3,
+        "label": "Donner un chiffre approximatif pour ne pas perdre la face."
+       },
+       {
+        "id": "e09ee7bc-9a09-5f71-aa83-1c6d07f4460b",
+        "position": 4,
+        "label": "That's not important."
+       }
+      ],
+      "correct": [
+       "3e2ef103-96b8-545d-9b06-a002bbb8e457"
+      ],
+      "explanation": "Reconnaître que l'on ne sait pas et s'engager à répondre préserve la crédibilité. Inventer un chiffre la détruit si l'erreur est découverte."
+     },
+     {
+      "id": "ceb16de0-241c-5a78-a977-94e42632bf84",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quelle formulation est la plus adaptée pour conclure une présentation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7aeb2a88-e23e-567b-a995-cd4eb74e8dd0",
+        "position": 1,
+        "label": "That's all."
+       },
+       {
+        "id": "5e21217e-5493-5faf-9a8b-aba84851ce3f",
+        "position": 2,
+        "label": "Any questions?"
+       },
+       {
+        "id": "70f7ecf8-7d35-5f0e-a082-664fdeac039d",
+        "position": 3,
+        "label": "So, to recap, … What I'm asking for today is your approval to start in January."
+       },
+       {
+        "id": "9d1ff3e9-f814-5f0c-a65e-ebe5180a66ba",
+        "position": 4,
+        "label": "I think I've finished."
+       }
+      ],
+      "correct": [
+       "70f7ecf8-7d35-5f0e-a082-664fdeac039d"
+      ],
+      "explanation": "Une conclusion efficace récapitule et formule une demande explicite : c'est le dernier message que le public retiendra."
+     },
+     {
+      "id": "c3178158-d9c7-5c2f-b38b-6497c2b026ed",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle formulation respecte le principe « ne rien céder sans contrepartie » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9af5a9f7-59ee-5b62-91c8-eda38bba6cea",
+        "position": 1,
+        "label": "OK, we'll give you a 10% discount."
+       },
+       {
+        "id": "525d80a2-2330-5377-8b07-3d6684688f77",
+        "position": 2,
+        "label": "If you could commit to a two-year contract, we would be in a position to offer a 6% discount."
+       },
+       {
+        "id": "4b8b43f8-0d34-5c46-b571-c2deeff30378",
+        "position": 3,
+        "label": "We want a two-year contract."
+       },
+       {
+        "id": "09ef609b-286d-5d1c-8a96-146b9d8a4bef",
+        "position": 4,
+        "label": "You must sign for two years."
+       }
+      ],
+      "correct": [
+       "525d80a2-2330-5377-8b07-3d6684688f77"
+      ],
+      "explanation": "L'offre conditionnelle lie la concession (la remise) à un engagement de l'autre partie, et « would » indique que rien n'est acquis tant que l'ensemble n'est pas accepté."
+     },
+     {
+      "id": "ff46ff49-8f16-5ba0-b084-6c401147abc3",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quelles phrases permettent de refuser tout en gardant la négociation ouverte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cf09113b-b73e-5575-a8bd-1afec1c2b037",
+        "position": 1,
+        "label": "We can't go below that price, but we could look at the delivery schedule."
+       },
+       {
+        "id": "1eb836a2-ea8c-58eb-a300-9d83352326cc",
+        "position": 2,
+        "label": "That's a big ask. Let me take it away and come back to you by Thursday."
+       },
+       {
+        "id": "b54c824b-d8f1-5ff9-810a-352fd92d299e",
+        "position": 3,
+        "label": "No. Take it or leave it."
+       },
+       {
+        "id": "df4c6437-d9cb-54b6-861b-0fd571bbcf16",
+        "position": 4,
+        "label": "I'm afraid that's not something we can agree to. What we could do is extend the warranty."
+       }
+      ],
+      "correct": [
+       "cf09113b-b73e-5575-a8bd-1afec1c2b037",
+       "1eb836a2-ea8c-58eb-a300-9d83352326cc",
+       "df4c6437-d9cb-54b6-861b-0fd571bbcf16"
+      ],
+      "explanation": "Ces trois formulations refusent ou réservent leur réponse tout en proposant une alternative ou un délai. « Take it or leave it » ferme la discussion."
+     },
+     {
+      "id": "47f34fb5-d597-51d6-aa1e-a27ccfa47afc",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Que signifie « subject to contract » à la fin d'un récapitulatif ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9ed931af-de6f-5742-a92b-a2a639a2e80d",
+        "position": 1,
+        "label": "L'accord est définitif et immédiatement exécutoire."
+       },
+       {
+        "id": "ec6c5b99-dd7d-59e1-8c72-71073846a28d",
+        "position": 2,
+        "label": "Le contrat a déjà été signé."
+       },
+       {
+        "id": "04143b22-d26a-5b43-a251-d37a70c621fb",
+        "position": 3,
+        "label": "Le contrat est annulé."
+       },
+       {
+        "id": "37067cd0-6246-5eb8-89cf-312181fca255",
+        "position": 4,
+        "label": "L'accord verbal ne devient définitif qu'une fois le contrat signé."
+       }
+      ],
+      "correct": [
+       "37067cd0-6246-5eb8-89cf-312181fca255"
+      ],
+      "explanation": "« subject to contract » (sous réserve de contrat) précise que l'accord trouvé oralement n'engage pas encore les parties tant que le contrat n'est pas signé."
+     }
+    ]
+   }
+  },
+  {
+   "id": "cce38cd0-7c78-5922-9920-0f6ef96dff3a",
+   "position": 5,
+   "title": "Écrire en contexte professionnel",
+   "description": "E-mails délicats, synthèse, proposition, note de recommandation et relecture ; mini-projet final.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "6b550ee2-5556-592e-8bbd-93b6302b10f9",
+     "slug": "emails-delicats",
+     "title": "E-mails délicats",
+     "summary": "Refuser, relancer, annoncer une mauvaise nouvelle et présenter des excuses.",
+     "content_md": "## Les e-mails qui comptent vraiment\n\nLa plupart des e-mails professionnels sont faciles à écrire. Ceux qui demandent un vrai savoir-faire sont ceux qui risquent de **décevoir**, d'**irriter** ou d'**engager** : refuser, relancer, annoncer une mauvaise nouvelle, s'excuser. Au niveau C1, vous choisissez la structure et le ton en fonction du destinataire et de l'enjeu.\n\n## Direct ou indirect ?\n\n| Approche | Structure | Quand l'utiliser |\n|---|---|---|\n| **Directe** | Message principal → explication → suite | Information interne, urgence, destinataire qui attend une réponse claire, refus mineur |\n| **Indirecte** | Préambule → raisons → message → alternative → clôture positive | Refus important, mauvaise nouvelle pour un client, sujet sensible |\n\nL'approche indirecte n'est pas une façon de cacher le message : celui-ci doit rester **impossible à manquer**. Le préambule (*buffer*) est court et sincère, jamais une flatterie creuse.\n\n## Refuser\n\n```text\nSubject: Your proposal for a joint webinar\n\nDear Ms Okafor,\n\nThank you for your proposal for a joint webinar on supply-chain resilience,\nand for the thought that has clearly gone into it.\n\nWe have looked at it carefully. Our events calendar for the first half of the\nyear is, however, already committed, and we would not be able to give the\nproject the preparation it deserves. For that reason, we have decided not to\ntake part on this occasion.\n\nWe would be very glad to revisit the idea in the autumn, when we plan our\nnext series. If it would be helpful, I could also introduce you to our\npartners at the Logistics Forum, who run similar sessions.\n\nWith best wishes,\nDaniel Shaw\n```\n\nObservez : le refus est explicite (*we have decided not to take part*), la raison est réelle et non personnelle, l'alternative est concrète. *On this occasion* indique que la porte reste ouverte.\n\n> Piège : *Unfortunately, we cannot accept* en première ligne d'un refus important paraît brutal ; mais trois paragraphes de compliments avant le refus paraissent manipulateurs. Visez l'équilibre : une phrase de préambule, une ou deux phrases de raison, puis le refus.\n\n## Relancer, par paliers\n\nUne relance (*follow-up*, *chaser* en anglais britannique informel) monte en fermeté si nécessaire. Chaque palier reste courtois.\n\n```text\n1. Rappel neutre\nJust following up on my email of 2 May about the revised quote. Have you had\na chance to look at it?\n\n2. Rappel plus précis\nI'm writing again about the revised quote I sent on 2 May. We need to confirm\nthe order by 20 May to keep the June delivery slot. Could you let me know by\nFriday whether you would like to go ahead?\n\n3. Escalade\nI have not yet received a response to my emails of 2 and 13 May. Without\nconfirmation by 20 May, we will unfortunately have to release the June\ndelivery slot. I have copied in Ruth Adams, who may be able to help.\n```\n\nLe passage d'un palier à l'autre ajoute une **échéance**, une **conséquence**, puis un **tiers** en copie. Prévenez votre interlocuteur avant de mettre sa hiérarchie en copie si la relation compte.\n\n## Annoncer une mauvaise nouvelle\n\nStructure recommandée : **contexte** → **nouvelle claire** → **cause** (sans chercher de coupable) → **impact** → **ce que vous faites** → **ce dont vous avez besoin**.\n\n```text\nSubject: Delay to the Phase 2 delivery\n\nDear Mr Lindqvist,\n\nI am writing to let you know that the Phase 2 delivery, planned for 14 March,\nwill be delayed by approximately three weeks.\n\nDuring final testing, we identified a data-synchronisation issue that could\naffect your reporting module. We have decided not to release the update until\nit is fully resolved, as we did not want to put your month-end reporting at\nrisk.\n\nWe now expect to deliver on 4 April. In the meantime, your current version\nremains fully supported, and our team will provide a weekly progress update\nevery Monday.\n\nI appreciate that this is disappointing, particularly after the date we had\nagreed. I would be happy to arrange a call this week to discuss any impact on\nyour plans.\n\nYours sincerely,\nHelen Carver\nHead of Delivery\n```\n\nLa mauvaise nouvelle figure dès la première phrase : un client mérite de l'apprendre clairement. La cause est expliquée de façon factuelle et présentée comme un choix responsable ; les mesures sont concrètes et datées.\n\n## Présenter des excuses\n\n| Moins efficace | Plus efficace |\n|---|---|\n| *We apologise for any inconvenience caused.* (formule toute faite) | *I'm sorry that your order arrived damaged.* (faits précis) |\n| *Mistakes were made.* (passif qui esquive) | *We sent the wrong version of the file.* (responsabilité assumée) |\n| *We're sorry you feel that way.* (rejette la faute sur l'autre) | *I understand why this was frustrating.* |\n\nUne excuse complète contient : **reconnaître** ce qui s'est passé, **assumer** (si c'est justifié), **réparer**, **prévenir** la répétition.\n\n```text\nI'm sorry that the invoice we sent you last week contained the wrong prices.\nThis was our error. I've attached a corrected invoice, and we have added a\nsecond check to our invoicing process to prevent it happening again.\n```\n\n> Conseil : en cas de litige commercial ou d'enjeu juridique, faites valider par la personne compétente toute formulation qui reconnaît une responsabilité, avant l'envoi.\n\n## L'objet et la dernière phrase\n\nL'**objet** (*subject line*) doit être informatif sans être alarmant : *Delay to the Phase 2 delivery* plutôt que *URGENT: PROBLEM*. La **dernière phrase** fixe la suite : un appel, une échéance, une offre d'aide. Évitez de finir sur la mauvaise nouvelle.\n\n## À retenir\n\n- Approche directe pour l'urgent et l'interne ; indirecte pour les refus et les mauvaises nouvelles sensibles, sans jamais rendre le message flou.\n- Refuser : préambule bref, raison réelle, refus explicite, alternative concrète.\n- Relancer par paliers : rappel, échéance et conséquence, puis escalade avec un tiers.\n- Mauvaise nouvelle : nouvelle claire, cause factuelle, impact, mesures datées, proposition de suite.\n- Excuses : reconnaître, assumer, réparer, prévenir ; éviter les formules qui esquivent.\n\n## Exercices\n\n### Exercice 1 — Un refus interne\n\nVotre directrice vous demande de prendre en charge la formation des stagiaires le mois prochain. Vous finalisez un audit. Refusez en proposant une alternative.\n\n```solution-text\nThanks for thinking of me for the intern training. I'd genuinely like to help,\nbut the audit is due on the 28th and I don't think I could give the interns the\ntime they need. Would it work if I ran the first-day introduction, and Karim\ntook the rest of the programme? He mentioned he'd be interested.\n```\n\n### Exercice 2 — Deuxième relance\n\nUn fournisseur n'a pas envoyé ses certificats de conformité, demandés le 3 juin et relancés le 10. Sans eux, la livraison du 30 juin sera bloquée en douane. Rédigez la relance.\n\n```solution-text\nSubject: Compliance certificates needed by 20 June\n\nDear Mr Patel,\n\nI'm writing again about the compliance certificates I requested on 3 and 10 June.\nWe need them by 20 June at the latest; without them, the 30 June delivery will\nbe held at customs. Could you let me know today whether this date is achievable,\nor whether there is anything we can do to help?\n\nKind regards,\n```\n\n### Exercice 3 — Réécrivez les excuses\n\nAméliorez : *We apologise for any inconvenience. Mistakes were made in the processing of your order.*\n\n```solution-text\nI'm sorry that your order was sent to the wrong address. This was an error on our\npart. We have dispatched a replacement by express delivery, and you should receive\nit tomorrow. We have also corrected your address in our system.\n```",
+     "duration_minutes": 80,
+     "position": 1
+    },
+    {
+     "id": "4b720d0d-76b6-5154-8fd2-cd1efcfc1384",
+     "slug": "synthese-proposition-recommandation",
+     "title": "Synthèse, proposition, recommandation et relecture",
+     "summary": "Synthétiser des sources, executive summary, proposal, note de recommandation et révision.",
+     "content_md": "## Quatre écrits, quatre fonctions\n\nL'écrit professionnel de haut niveau prend souvent l'une de ces formes :\n\n| Écrit | Fonction | Lecteur typique |\n|---|---|---|\n| **Synthèse** (*summary of sources*) | Rendre compte de plusieurs documents de façon neutre | Quelqu'un qui n'a pas le temps de tout lire |\n| **Executive summary** | Résumer un document long en une page autonome | Un décideur |\n| **Proposal** (proposition) | Obtenir l'accord ou le financement d'un projet | Un client, un comité, une direction |\n| **Recommendation note** (note de recommandation) | Comparer des options et en recommander une | Un décideur qui doit trancher |\n\nLe niveau B2 a traité le rapport. Cette leçon se concentre sur ces quatre écrits, puis sur la **relecture**.\n\n## La synthèse de documents\n\nUne synthèse n'est pas une suite de résumés. Elle **regroupe** les informations par thème et **confronte** les sources.\n\nMéthode :\n\n1. Lire chaque source et noter ses idées principales.\n2. Regrouper par **thèmes** (coût, risques, calendrier…), pas par document.\n3. Signaler accords et désaccords entre sources.\n4. **Attribuer** chaque idée à sa source et rester neutre.\n\nLe choix du verbe introducteur révèle l'attitude envers la source. Choisissez-le avec soin :\n\n| Verbe | Nuance |\n|---|---|\n| *state*, *note*, *report* | neutre |\n| *argue*, *contend*, *maintain* | défend une position (discutable) |\n| *claim* | affirme (le rédacteur prend ses distances) |\n| *acknowledge*, *concede* | admet, souvent à contrecœur |\n| *suggest*, *indicate* | laisse entendre, avec prudence |\n| *point out*, *highlight* | attire l'attention sur un fait réel |\n\n```text\nBoth the IT audit and the Finance review highlight the age of the current\nsystem. They differ, however, on the urgency: whereas IT argues that a\nreplacement is needed within a year, Finance maintains that the existing\nsystem could be extended for two more years at modest cost. The supplier's\nbrochure claims that migration takes \"a few weeks\", a figure that neither\ninternal review endorses.\n```\n\n## L'executive summary\n\nC'est souvent **la seule partie lue** par les décideurs. Il doit donc être **autonome** (compréhensible sans le reste du document), **bref** (généralement une page au maximum) et écrit **en dernier**. Il ne contient aucune information absente du document.\n\nContenu type : objet du document → constats principaux → conclusion → recommandation et décision attendue.\n\n```text\nEXECUTIVE SUMMARY\nThis report assesses whether the company should replace its customer\nrelationship management (CRM) system. The current system is no longer\nsupported by its vendor after next year and lacks the reporting features\nrequested by the sales teams. We compared three options: upgrading, replacing\nwith a cloud-based product, and maintaining the current system. Replacement\noffers the best balance of cost and risk over five years, provided that data\nmigration is tested in advance. We recommend that the board approve a\nreplacement project, beginning with a three-month pilot in the Southern\nregion.\n```\n\n## La proposition (*proposal*)\n\nUne proposition cherche à **convaincre** quelqu'un de dire oui. Plan fréquent :\n\n1. **The need / problem** : pourquoi agir maintenant ;\n2. **Proposed solution** : ce que vous proposez, concrètement ;\n3. **Benefits** : ce que le lecteur y gagne (mesurable si possible) ;\n4. **Costs and resources** ;\n5. **Timeline** ;\n6. **Risks and mitigation** ;\n7. **Next steps / decision required**.\n\nLe ton reste factuel : une proposition crédible reconnaît ses **risques** et indique comment les réduire.\n\n## La note de recommandation\n\nLa note de recommandation (*recommendation memo*, *decision paper*) compare des **options** selon des **critères** explicites.\n\n```text\nTO: Operations Committee      FROM: Project Office      DATE: 4 December\nSUBJECT: Options for the Leeds warehouse lease\n\n1. Purpose\nThis note sets out three options for the Leeds lease, which expires in June,\nand recommends one for approval.\n\n2. Options considered\nA. Renew the current lease for five years\nB. Move to the new site at Thornbury Park\nC. Renew for one year while the network review is completed\n\n3. Assessment\nCriteria: cost over five years, operational disruption, flexibility.\nOption A is the least disruptive but locks us in before the network review.\nOption B is the cheapest over five years, but would require a move during\nthe peak season. Option C costs more per year, but keeps our options open.\n\n4. Recommendation\nWe recommend Option C. It avoids committing to a five-year lease before the\nnetwork review reports in March, at an additional cost that we estimate to be\nmodest.\n\n5. Decision required\nThe committee is asked to approve a one-year renewal by 15 January.\n```\n\nRemarquez les formules : *This note sets out…*, *We recommend…*, *The committee is asked to…*, et la recommandation **justifiée** par les critères annoncés. Au besoin, le subjonctif s'emploie naturellement : *We recommend that the lease be renewed for one year.*\n\n## Réviser son propre texte\n\nRelisez en **deux passes** : d'abord la structure, ensuite les phrases.\n\n**Passe 1 — structure**\n- Le but est-il clair dès les premières lignes ?\n- Chaque paragraphe a-t-il une *topic sentence* ?\n- La recommandation découle-t-elle des constats ?\n\n**Passe 2 — phrases**\n\n| Lourd | Concis |\n|---|---|\n| *in order to* | *to* |\n| *due to the fact that* | *because* |\n| *at this point in time* | *now* |\n| *in the event that* | *if* |\n| *a large number of* | *many* |\n| *make a decision about* | *decide* |\n| *it is important to note that* | (à supprimer le plus souvent) |\n\nVérifiez aussi :\n\n- **Ponctuation anglaise** : pas d'espace avant `:`, `;`, `?`, `!` (contrairement au français).\n- **Majuscules** : jours, mois, nationalités et langues en prennent (*Monday*, *June*, *French*).\n- **Dates** britanniques : *4 December* ou *4 Dec*, plutôt que la forme américaine *December 4* dans un document britannique formel.\n- **Orthographe britannique cohérente** : *-ise*, *-our*, *programme*, *centre*.\n- **Faux amis** et mots répétés.\n- **Lecture à voix haute** : une phrase qui vous essouffle est trop longue.\n\n> Conseil : laissez reposer un texte important quelques heures avant de le relire. Vous lirez alors ce qui est écrit, et non ce que vous vouliez écrire.\n\n## À retenir\n\n- Synthèse : regrouper par thèmes, confronter les sources, choisir les verbes introducteurs (*argue*, *claim*, *acknowledge*).\n- Executive summary : autonome, bref, écrit en dernier, sans information nouvelle.\n- Proposal : besoin, solution, bénéfices, coûts, calendrier, risques, décision demandée.\n- Note de recommandation : options, critères, recommandation justifiée, décision attendue.\n- Relecture en deux passes ; supprimez les formules lourdes ; ponctuation et dates à l'anglaise.\n\n## Exercices\n\n### Exercice 1 — Le bon verbe introducteur\n\nChoisissez entre *claims*, *acknowledges*, *points out* : (a) The vendor ___ that its software is \"the most secure on the market\". (b) The audit ___ that two servers are no longer under warranty. (c) The sales director ___ that the targets were too ambitious.\n\n```solution-text\n(a) claims          → affirmation invérifiable, le rédacteur prend ses distances\n(b) points out      → fait réel mis en évidence\n(c) acknowledges    → il admet une faiblesse de sa propre position\n```\n\n### Exercice 2 — Allégez\n\n*Due to the fact that a large number of clients have complained, it is important to note that we need to make a decision about the new form at this point in time in order to avoid further problems.*\n\n```solution-text\nBecause many clients have complained, we need to decide on the new form now to\navoid further problems.\n```\n\n### Exercice 3 — Rédigez la recommandation\n\nEn deux phrases, recommandez l'option B (recruter deux techniciens plutôt que sous-traiter) en la justifiant par le coût sur trois ans et le contrôle de la qualité.\n\n```solution-text\nWe recommend Option B, recruiting two technicians, as it would be less expensive\nthan outsourcing over three years and would give us direct control over service\nquality. We therefore recommend that the recruitment process begin in January.\n```",
+     "duration_minutes": 80,
+     "position": 2
+    },
+    {
+     "id": "263bcab2-a853-5d75-bdf2-86df68f46516",
+     "slug": "mini-projet-recommandation",
+     "title": "Mini-projet : du dossier à la recommandation",
+     "summary": "Analyser un dossier fictif, rédiger une note de recommandation et préparer sa présentation orale.",
+     "content_md": "## Le mini-projet\n\nCe mini-projet réunit toute la formation : lire entre les lignes (module 1), écrire avec style (module 2), relier et calibrer le ton (module 3), présenter et répondre aux questions (module 4), rédiger une note de recommandation (module 5).\n\n**Votre rôle.** Vous êtes chargé(e) de mission auprès de la direction de **Northmere Logistics**, un distributeur britannique fictif. La direction doit décider de l'avenir de son logiciel de gestion d'entrepôt (*warehouse management system*, WMS). On vous demande : (1) d'analyser le dossier, (2) de rédiger une note de recommandation avec un *executive summary*, (3) de préparer une présentation orale de cinq minutes.\n\n## Le dossier\n\n```text\nDOCUMENT 1 — Email from Gareth Hale, Operations Director\nI think we all agree that the current system has had its day. Stackwell's\ncloud platform is used by several of our competitors, the demo was\nimpressive, and their team have assured me that migration would take \"six\nto eight weeks at most\". I'd like us to sign before the end of the quarter\nso we can go live before the spring peak.\n\nDOCUMENT 2 — Extract from the IT risk assessment\nThe current WMS was built in-house. Only two members of staff fully\nunderstand it, one of whom retires next summer. An upgrade would extend its\nlife by four to five years. Stackwell's platform appears technically sound;\nhowever, its integration with our invoicing system has not been tested, and\ndata migration on comparable projects has typically taken three to five\nmonths. A go-live during the spring peak would carry a high operational risk.\n\nDOCUMENT 3 — Finance note (three-year costs, estimates)\nOption A, upgrade the current system: £180,000 one-off + £40,000 a year\nOption B, move to Stackwell: £60,000 set-up + £95,000 a year\nOption C, postpone the decision: support extension of £55,000 for one year\n(the current support contract ends in 14 months)\n\nDOCUMENT 4 — Comments from warehouse supervisors (survey)\n\"The old system is slow, but we know it inside out.\"\n\"Whatever we choose, please don't change it in March.\"\n\"Stackwell's mobile scanners would save us a lot of walking.\"\n```\n\n## Étape 1 — Analyser le dossier\n\nRépondez aux questions suivantes : (a) Quelle est la position implicite de Gareth Hale, et quels indices la trahissent ? (b) Sur quel point les documents 1 et 2 se contredisent-ils ? (c) Calculez le coût sur trois ans des options A et B. (d) Quel risque n'apparaît que dans le document 2 et rend l'option A fragile ? (e) Que nous apprennent les superviseurs ?\n\n```solution-text\n(a) Il a déjà choisi Stackwell. Indices : « I think we all agree » (présente son avis\n    comme un consensus), « has had its day » (formule péjorative), l'urgence\n    (« before the end of the quarter ») et la citation du fournisseur reprise sans\n    recul (« six to eight weeks at most »).\n(b) Sur la durée de la migration : six à huit semaines selon le fournisseur (doc. 1),\n    trois à cinq mois sur des projets comparables (doc. 2). Le calendrier de Gareth\n    ferait coïncider la mise en service avec le pic d'activité du printemps.\n(c) Option A : 180 000 + 3 × 40 000 = £300,000.\n    Option B : 60 000 + 3 × 95 000 = £345,000.\n(d) La dépendance à deux personnes, dont l'une part à la retraite l'été prochain :\n    un système mis à niveau resterait un système que presque personne ne maîtrise.\n(e) Ils acceptent le changement, attendent un vrai gain (scanners mobiles), mais\n    redoutent un changement pendant le pic (« don't change it in March »).\n```\n\n> Conseil : remarquez que l'option A est moins chère sur trois ans, mais l'option B réduit un risque humain majeur. Une bonne recommandation ne se contente pas du chiffre le plus bas : elle explique **pourquoi** elle accepte un surcoût.\n\n## Étape 2 — La note de recommandation\n\nRédigez une note d'environ 350 à 450 mots : *executive summary*, objet, options, évaluation selon des critères explicites, recommandation, décision demandée. Utilisez au moins une nominalisation, une participiale, un subjonctif et un connecteur de niveau C1.\n\n```solution-text\nTO: Executive Board            FROM: [Your name], Strategy Office\nDATE: 4 December               SUBJECT: Future of the warehouse management system\n\nEXECUTIVE SUMMARY\nOur in-house warehouse management system (WMS) can be maintained in the short\nterm, but its long-term future depends on two members of staff, one of whom\nretires next summer. Having assessed three options, we recommend moving to\nStackwell's cloud platform, albeit on a slower timetable than initially\nproposed: a pilot at one site after the spring peak, followed by a phased\nrollout. The board is asked to approve this approach and a budget of £345,000\nover three years.\n\n1. Purpose\nThis note sets out the options for replacing or upgrading the WMS and\nrecommends one for approval.\n\n2. Options and assessment\nCriteria: three-year cost, operational risk, long-term sustainability.\n- Option A (upgrade, £300,000 over three years) is the cheapest. However,\n  it would leave us dependent on a system that very few people understand.\n- Option B (Stackwell, £345,000 over three years) costs £45,000 more but\n  removes that dependency and offers features valued by supervisors, notably\n  mobile scanning.\n- Option C (postpone, £55,000) only delays the decision while the\n  knowledge risk grows.\n\n3. Risks\nThe main risk lies in the migration. Whereas the supplier estimates six to\neight weeks, our IT team reports that comparable projects have taken three\nto five months. A go-live during the spring peak would therefore be\ninadvisable, a concern shared by warehouse supervisors. Integration with our\ninvoicing system has not yet been tested.\n\n4. Recommendation\nWe recommend Option B, subject to the following conditions:\n- that a test of the invoicing integration be completed before signature;\n- that the pilot start at one site after the spring peak;\n- that the retiring team member be involved in the data migration.\n\n5. Decision required\nThe board is asked to approve Option B and the conditions above at its\nJanuary meeting.\n```\n\n## Étape 3 — Préparer la présentation orale\n\nPréparez cinq minutes devant le comité de direction : (a) une ouverture qui capte l'attention ; (b) le plan annoncé ; (c) deux phrases de transition ; (d) une conclusion avec demande explicite ; (e) les réponses à deux questions difficiles : Gareth Hale demande *Why not just go live in March as planned?* et la directrice financière *Why should we pay £45,000 more than we need to?*\n\n```solution-text\n(a) Next summer, one of the only two people who fully understand our warehouse\n    system will retire. That single fact shapes everything I'm going to say.\n(b) I'd like to cover three things: the options we looked at, the risks, and\n    what we recommend.\n(c) \"So those are the three options. Let me turn now to the risks.\"\n    \"That brings me to our recommendation.\"\n(d) So, to recap: Stackwell is the most sustainable option, provided we test the\n    invoicing link first and avoid the spring peak. What we're asking for today\n    is your approval to proceed on that basis.\n(e) Gareth: That's a fair question, and I share your wish to move quickly. The\n    difficulty is that comparable migrations have taken three to five months,\n    so a March go-live would put the spring peak at risk. Starting the pilot\n    straight after the peak gets us there safely, only a few months later.\n    Finance director: It's true that the upgrade is cheaper on paper. What the\n    £45,000 buys us is independence from a system that, by next summer, only\n    one person will fully understand. If that knowledge were lost, the cost\n    of an emergency fix would very likely exceed that difference.\n```\n\n## Étape 4 — Relire et s'évaluer\n\nRelisez votre note et cochez chaque point :\n\n| Critère | Oui / Non |\n|---|---|\n| L'*executive summary* se comprend seul et contient la décision demandée. | |\n| Les critères d'évaluation sont annoncés avant l'évaluation. | |\n| Les chiffres sont exacts et cohérents avec le dossier. | |\n| Les risques sont reconnus, pas cachés. | |\n| Le ton envers Gareth Hale reste respectueux : on critique un calendrier, pas une personne. | |\n| Pas de formule lourde (*due to the fact that*, *in order to*). | |\n| Orthographe britannique, ponctuation anglaise, dates au format *4 December*. | |\n\nPour la présentation, entraînez-vous à voix haute avec un chronomètre, enregistrez-vous et vérifiez l'accent des mots comme *inCREASE* / *INcrease*.\n\n## Et après ?\n\nLe niveau C1 se consolide par la **pratique régulière** : lisez chaque semaine un éditorial ou un rapport en anglais et analysez-en le parti pris ; reformulez vos propres e-mails à deux niveaux de registre ; tenez votre carnet de collocations. Le niveau suivant, C2, vise une maîtrise proche de celle d'un locuteur natif cultivé : précision fine, aisance dans tous les registres, compréhension de pratiquement tout ce qui est lu ou entendu.\n\n## À retenir\n\n- Analyser un dossier, c'est repérer les positions implicites, les contradictions et les chiffres décisifs.\n- Une recommandation justifie ses choix par des critères explicites et assume ses risques.\n- L'*executive summary* contient la conclusion et la décision demandée.\n- À l'oral : ouverture marquante, plan annoncé, transitions, demande explicite, réponses préparées.\n- Relisez avec une grille : structure, chiffres, ton, concision, conventions britanniques.",
+     "duration_minutes": 80,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "5659078f-0360-5e30-9acb-5140fb44f00f",
+    "title": "Quiz — Écrire en contexte professionnel",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "c1196f14-fc2b-58a6-b23d-ef3f3db8f3b0",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Pour annoncer à un client un retard de livraison important, quelle approche convient le mieux ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "74fc3e4b-6689-5d3f-b19c-a20d8e732775",
+        "position": 1,
+        "label": "Trois paragraphes de remerciements avant d'évoquer le retard."
+       },
+       {
+        "id": "5a5d465d-46ed-5c2f-a9a7-f6b33c3fa036",
+        "position": 2,
+        "label": "Ne mentionner le retard qu'en post-scriptum."
+       },
+       {
+        "id": "37bf83f0-b234-52ff-87b0-5a3b42d76e47",
+        "position": 3,
+        "label": "Annoncer clairement le retard dès le début, expliquer la cause, l'impact et les mesures prises."
+       },
+       {
+        "id": "1a9a9f1e-16ae-58eb-a875-203624f836b1",
+        "position": 4,
+        "label": "Attendre que le client le découvre."
+       }
+      ],
+      "correct": [
+       "37bf83f0-b234-52ff-87b0-5a3b42d76e47"
+      ],
+      "explanation": "Un client mérite une information claire et rapide. Expliquer ensuite la cause, l'impact et les mesures montre que la situation est prise en main."
+     },
+     {
+      "id": "0323d6a8-a2ef-5ef0-b8bf-8f59bd4ceea9",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle phrase d'excuses est la plus efficace ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3d78473b-da04-537a-b047-12c692e14475",
+        "position": 1,
+        "label": "We apologise for any inconvenience caused."
+       },
+       {
+        "id": "e634cadc-e176-5a9b-978b-8eba5948ea49",
+        "position": 2,
+        "label": "Mistakes were made."
+       },
+       {
+        "id": "4fea1b4e-8318-5cc7-aa7b-a0a2486095ae",
+        "position": 3,
+        "label": "We're sorry you feel that way."
+       },
+       {
+        "id": "a34547cd-812e-590f-a17f-5f9e4060b928",
+        "position": 4,
+        "label": "I'm sorry that we sent you the wrong file. I've attached the correct version."
+       }
+      ],
+      "correct": [
+       "a34547cd-812e-590f-a17f-5f9e4060b928"
+      ],
+      "explanation": "Une excuse efficace nomme précisément le problème, assume la responsabilité et répare. Les autres formules sont génériques, esquivent la responsabilité ou la renvoient au destinataire."
+     },
+     {
+      "id": "0347bf2c-d0f5-5039-8969-cecab5a51e67",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Qu'ajoute-t-on généralement d'une relance à la suivante, quand on monte en fermeté ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e0631a31-c76e-5675-aa73-3bacb2f66e06",
+        "position": 1,
+        "label": "Une échéance précise"
+       },
+       {
+        "id": "7c8da312-1726-582e-91c6-7c24f694a0fa",
+        "position": 2,
+        "label": "La conséquence d'une absence de réponse"
+       },
+       {
+        "id": "38c0d3db-dcf7-55eb-86da-4ebf1089dd10",
+        "position": 3,
+        "label": "Un tiers en copie, en dernier recours"
+       },
+       {
+        "id": "4a6f7fda-0b2c-549d-94ef-bda73ca42689",
+        "position": 4,
+        "label": "Des reproches personnels"
+       }
+      ],
+      "correct": [
+       "e0631a31-c76e-5675-aa73-3bacb2f66e06",
+       "7c8da312-1726-582e-91c6-7c24f694a0fa",
+       "38c0d3db-dcf7-55eb-86da-4ebf1089dd10"
+      ],
+      "explanation": "Une relance gagne en fermeté par une échéance, une conséquence concrète puis, si nécessaire, l'implication d'un tiers. Les reproches personnels nuisent à la relation sans faire avancer le dossier."
+     },
+     {
+      "id": "1549d36e-38fa-551e-8a07-c41d3be178a7",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Dans une synthèse, quel verbe introducteur marque une distance envers une affirmation non vérifiée d'un fournisseur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2a12edcc-66e7-582e-98ef-6bbe22892ecf",
+        "position": 1,
+        "label": "points out"
+       },
+       {
+        "id": "7b8143c9-1ced-5281-9bca-63eb37eeacc4",
+        "position": 2,
+        "label": "claims"
+       },
+       {
+        "id": "17c90dc4-8d07-584c-9426-da1fadfa626e",
+        "position": 3,
+        "label": "notes"
+       },
+       {
+        "id": "53625158-dcc8-5a14-aef5-2ad804edfd71",
+        "position": 4,
+        "label": "acknowledges"
+       }
+      ],
+      "correct": [
+       "7b8143c9-1ced-5281-9bca-63eb37eeacc4"
+      ],
+      "explanation": "« claim » indique que la source affirme quelque chose sans que le rédacteur le reprenne à son compte. « point out » présente au contraire l'information comme un fait."
+     },
+     {
+      "id": "d41b6335-0aca-5f12-ba7a-4b2d05e6bd7d",
+      "position": 5,
+      "kind": "true_false",
+      "prompt": "Un executive summary peut contenir des informations qui ne figurent pas dans le reste du document.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a8a72834-d3e4-5c3f-be23-f84e28edab0c",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "92ffa443-c1e8-5a7a-8057-3b016dcb726e",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "92ffa443-c1e8-5a7a-8057-3b016dcb726e"
+      ],
+      "explanation": "L'executive summary résume le document : il doit être autonome mais ne contient aucune information nouvelle. On l'écrit en dernier."
+     },
+     {
+      "id": "0e435d9a-c5c3-517c-9cb6-0cb0dc8d57a1",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quelle est la différence principale entre une proposition (proposal) et une note de recommandation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "64ab57da-66f2-5727-8a45-77b90b25f7ef",
+        "position": 1,
+        "label": "La proposition cherche à faire accepter un projet ; la note compare des options et en recommande une."
+       },
+       {
+        "id": "9865e640-d687-5990-a3a1-bce15f1d38e1",
+        "position": 2,
+        "label": "La proposition est toujours orale."
+       },
+       {
+        "id": "6c8d9620-359e-5459-b015-4dbf70623b97",
+        "position": 3,
+        "label": "La note de recommandation ne contient pas de recommandation."
+       },
+       {
+        "id": "a09f04c2-d1ab-5b95-bfd8-1c70743f6563",
+        "position": 4,
+        "label": "Il n'y a aucune différence."
+       }
+      ],
+      "correct": [
+       "64ab57da-66f2-5727-8a45-77b90b25f7ef"
+      ],
+      "explanation": "La proposition défend une solution pour obtenir un accord ou un financement ; la note de recommandation évalue plusieurs options selon des critères avant d'en recommander une."
+     },
+     {
+      "id": "be1220eb-3ce3-58bb-ab6e-4e5ff45e8eaa",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quelle version est la plus concise ? « Due to the fact that sales have fallen, we need to make a decision about the budget at this point in time. »",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e7e7d56e-365f-5d9f-8e65-88bd535df262",
+        "position": 1,
+        "label": "Owing to the fact that sales have fallen, a decision about the budget is needed at this time."
+       },
+       {
+        "id": "584472f6-05b1-54b8-b287-aadac28e914e",
+        "position": 2,
+        "label": "Because sales have fallen, we need to decide on the budget now."
+       },
+       {
+        "id": "1f4f2449-1557-5e4d-ac16-f9b2883badb7",
+        "position": 3,
+        "label": "Sales having fallen, it is at this point in time that we need to decide."
+       },
+       {
+        "id": "dea49028-a082-53a4-9b89-4e80b773ce29",
+        "position": 4,
+        "label": "Due to falling sales, a decision-making process about the budget is needed now."
+       }
+      ],
+      "correct": [
+       "584472f6-05b1-54b8-b287-aadac28e914e"
+      ],
+      "explanation": "« because » remplace « due to the fact that », « decide on » remplace « make a decision about » et « now » remplace « at this point in time »."
+     },
+     {
+      "id": "1e607b4d-8979-5b82-9370-8aefaaafdd44",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Lors de la relecture d'un texte en anglais britannique, quelles corrections sont justifiées ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2912d51e-451d-578b-a7a8-95dd25273868",
+        "position": 1,
+        "label": "Supprimer l'espace avant les deux-points et les points d'interrogation"
+       },
+       {
+        "id": "e30143c6-9d97-53fa-acb8-56e06171e621",
+        "position": 2,
+        "label": "Mettre une majuscule à « monday » et « french »"
+       },
+       {
+        "id": "b2c76e02-edd1-5d13-8906-22e8a22655ec",
+        "position": 3,
+        "label": "Écrire « 4 December » plutôt que « December 4th » dans un document britannique formel"
+       },
+       {
+        "id": "45ce7044-badb-5e4a-a70f-b9cf72a4abd5",
+        "position": 4,
+        "label": "Écrire « organize » et « color » pour un lectorat britannique"
+       }
+      ],
+      "correct": [
+       "2912d51e-451d-578b-a7a8-95dd25273868",
+       "e30143c6-9d97-53fa-acb8-56e06171e621",
+       "b2c76e02-edd1-5d13-8906-22e8a22655ec"
+      ],
+      "explanation": "L'anglais ne met pas d'espace avant « : » ou « ? », les jours et nationalités prennent une majuscule, et le format britannique place le jour avant le mois. « organize » et « color » sont des graphies américaines ; en britannique, on écrit « organise » et « colour »."
+     },
+     {
+      "id": "f03b236d-0992-572c-94d4-489c45cd58f2",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Dans une note de recommandation, quelle phrase est correcte dans un registre formel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "682a6bae-345a-5b97-a4be-967f7ea87e0b",
+        "position": 1,
+        "label": "We recommend that the lease is renew for one year."
+       },
+       {
+        "id": "1410da24-5474-5400-9f41-15b97603f8c7",
+        "position": 2,
+        "label": "We recommend to renew the lease for one year."
+       },
+       {
+        "id": "02a8771d-5a42-516b-82ac-9a32bd24f547",
+        "position": 3,
+        "label": "We recommend the lease to be renewing for one year."
+       },
+       {
+        "id": "bf9be5e3-d52e-5c22-95a8-601db19aae4f",
+        "position": 4,
+        "label": "We recommend that the lease be renewed for one year."
+       }
+      ],
+      "correct": [
+       "bf9be5e3-d52e-5c22-95a8-601db19aae4f"
+      ],
+      "explanation": "Après « recommend that », le subjonctif passif « be renewed » est la forme formelle. « recommend to + verbe » n'est pas correct."
+     },
+     {
+      "id": "48a33d15-5869-5822-b7bf-08cd3a970fee",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Dans le mini-projet, l'option la moins chère sur trois ans n'est pas recommandée. Qu'est-ce qui rend ce choix défendable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8b21bf01-c90a-5644-ab38-00571a169ee5",
+        "position": 1,
+        "label": "Le coût n'a aucune importance dans une décision."
+       },
+       {
+        "id": "d9f7bac1-31c2-5049-98e5-99b4ee047f77",
+        "position": 2,
+        "label": "La note explique, par des critères annoncés, quel risque le surcoût permet d'éviter."
+       },
+       {
+        "id": "ac53014f-46c5-538a-9315-91fff3e16cf1",
+        "position": 3,
+        "label": "Le directeur des opérations préfère l'autre option."
+       },
+       {
+        "id": "3e58dcc1-814d-545e-8f17-555934550864",
+        "position": 4,
+        "label": "La recommandation n'a pas besoin d'être justifiée."
+       }
+      ],
+      "correct": [
+       "d9f7bac1-31c2-5049-98e5-99b4ee047f77"
+      ],
+      "explanation": "Une recommandation crédible peut accepter un surcoût, à condition de le justifier par des critères explicites : ici, la dépendance à un système que presque personne ne maîtrise."
+     }
+    ]
+   }
+  }
+ ]
+}
