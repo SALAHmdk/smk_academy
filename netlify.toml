@@ -2,7 +2,7 @@
 # Ne pas épingler @netlify/plugin-nextjs : Netlify le met à jour à chaque build.
 
 [build]
-  command = "npm run build && node scripts/import_content.mjs"
+  command = "npm run build"
   publish = ".next"
 
 [build.environment]

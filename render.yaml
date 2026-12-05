@@ -10,8 +10,9 @@ services:
     branch: main
     autoDeployTrigger: commit
     # Dépendances de développement incluses : TypeScript et Tailwind servent au build.
-    # L'import des formations (content/build/*.json → Supabase) suit le build ; il est ignoré sans CONTENT_IMPORT_TOKEN.
-    buildCommand: npm ci --include=dev && npm run build && node scripts/import_content.mjs
+    # « npm run build » enchaîne l'import des formations (script postbuild, content/build/*.json → Supabase) ;
+    # il est ignoré sans CONTENT_IMPORT_TOKEN. Une commande de build saisie à la main doit donc passer par npm run build.
+    buildCommand: npm ci --include=dev && npm run build
     startCommand: npm start
     healthCheckPath: /api/health
     envVars:

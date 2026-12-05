@@ -32,7 +32,7 @@ Authentication > Emails : le service d'email intégré de Supabase est limité (
 ## 2. Render
 
 Le fichier `render.yaml` (Blueprint) décrit le service web : Node 22, région Frankfurt, build
-`npm ci --include=dev && npm run build && node scripts/import_content.mjs`, démarrage `npm start` (`next start`
+`npm ci --include=dev && npm run build` (le script `postbuild` importe ensuite les formations), démarrage `npm start` (`next start`
 écoute sur le port fourni par Render), redéploiement automatique à chaque commit sur `main`.
 
 1. Render > New > Blueprint > connecter GitHub > `SALAHmdk/smk_academy`, branche `main`.
