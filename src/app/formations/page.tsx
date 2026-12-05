@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CourseCover } from "@/components/course-cover";
+import Image from "next/image";
+import { COURSE_LOGOS } from "@/components/course-logos";
 import { filterCatalog, formatDuration, LEVEL_LABEL, LEVELS, type Course, type Level } from "@/lib/learning";
 import { getCatalog, getCategories } from "@/lib/queries";
 
@@ -14,28 +15,8 @@ type Props = { searchParams: Promise<Record<string, string | undefined>> };
 
 function CourseCard({ course }: { course: Course }) {
   const available = course.status === "published";
-  const card = (
-    <>
-      <div className="aspect-[16/9] overflow-hidden rounded-[var(--radius-lg)]">
-        <CourseCover label={course.cover_label} category={course.categories?.slug} muted={!available} />
-      </div>
-      <div className="px-1 pb-1 pt-4">
-        <div className="flex items-center justify-between gap-3 text-[13px]">
-          <span className="truncate text-ink-2">{course.categories?.name}</span>
-          {available ? (
-            <span className="shrink-0 rounded-full bg-green-soft px-2.5 py-0.5 font-semibold text-green">Disponible</span>
-          ) : (
-            <span className="shrink-0 rounded-full bg-surface-2 px-2.5 py-0.5 font-medium text-ink-2">Bientôt disponible</span>
-          )}
-        </div>
-        <h3 className="t-3 mt-2">{course.title}</h3>
-        <p className="mt-1 line-clamp-2 text-[15px] text-ink-2">{course.subtitle}</p>
-        <p className="mt-3 text-[13px] text-ink-3">
-          {LEVEL_LABEL[course.level]}, environ {formatDuration(course.duration_minutes)}
-        </p>
-      </div>
-    </>
-  );
+  const logo = COURSE_LOGOS[course.slug];
+
   return (
     <li>
       <Link
@@ -45,7 +26,49 @@ function CourseCard({ course }: { course: Course }) {
         }`}
         aria-label={`${course.title}${available ? "" : " (bientôt disponible)"}`}
       >
-        {card}
+        <div
+          aria-hidden="true"
+          className="relative aspect-[16/9] overflow-hidden rounded-[var(--radius-lg)] border border-slate-200 bg-white"
+        >
+          {logo ? (
+            <div className="absolute inset-x-[20%] inset-y-[18%]">
+              <Image
+                src={logo}
+                alt=""
+                fill
+                unoptimized
+                className="object-contain"
+              />
+            </div>
+          ) : (
+            <span className="absolute inset-0 grid place-items-center text-4xl font-bold text-slate-700">
+              {course.cover_label || "SMK"}
+            </span>
+          )}
+        </div>
+
+        <div className="px-1 pb-1 pt-4">
+          <div className="flex items-center justify-between gap-3 text-[13px]">
+            <span className="truncate text-ink-2">{course.categories?.name}</span>
+            {available ? (
+              <span className="shrink-0 rounded-full bg-green-soft px-2.5 py-0.5 font-semibold text-green">
+                Disponible
+              </span>
+            ) : (
+              <span className="shrink-0 rounded-full bg-surface-2 px-2.5 py-0.5 font-medium text-ink-2">
+                Bientôt disponible
+              </span>
+            )}
+          </div>
+
+          <h3 className="t-3 mt-2">{course.title}</h3>
+          <p className="mt-1 line-clamp-2 text-[15px] text-ink-2">
+            {course.subtitle}
+          </p>
+          <p className="mt-3 text-[13px] text-ink-3">
+            {LEVEL_LABEL[course.level]}, environ {formatDuration(course.duration_minutes)}
+          </p>
+        </div>
       </Link>
     </li>
   );
