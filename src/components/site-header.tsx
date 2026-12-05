@@ -22,7 +22,7 @@ export async function SiteHeader() {
             </span>
           </Link>
 
-          <div className="ml-auto hidden items-center gap-1 text-[14px] sm:flex">
+          <div className="header-menu ml-auto hidden items-center gap-1 text-[14px] sm:flex">
             <Link href="/formations" className="rounded-full px-3.5 py-2 text-ink/80 transition-colors hover:text-ink">
               Formations
             </Link>
