@@ -235,7 +235,7 @@ export default async function HomePage() {
                     className="block overflow-hidden rounded-[var(--radius-lg)] bg-surface transition-transform duration-300 hover:-translate-y-0.5"
                   >
                     <div className="h-20">
-                      <CourseCover label={first?.cover_label ?? ""} category={cat.slug} size="sm" />
+                      <CourseCover label={first?.cover_label ?? ""} slug={first?.slug} size="sm" />
                     </div>
                     <div className="p-4">
                       <p className="font-semibold leading-tight">{cat.name}</p>
