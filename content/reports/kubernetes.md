@@ -1,0 +1,43 @@
+# Kubernetes — rapport de rédaction
+- Modules / leçons / questions : 5 / 15 / 50. Les leçons durent 640 min au total, pour 600 min annoncées.
+- Contrôles :
+  - `validate_course.py` : OK.
+  - `check_code_blocks.py` : 4 blocs vérifiés, 0 avertissement, 0 échec. Ce sont les 4 blocs Python suivis de leur sortie réelle : validation d'un sélecteur avec `yaml.safe_load_all`, bornes `maxSurge`/`maxUnavailable`, base64 d'un Secret, formule du HPA.
+- Aucun cluster n'était disponible, ni réseau. kubectl et kubeconform ne sont pas installés. Les manifestes n'ont donc été ni appliqués ni validés contre le schéma de l'API.
+- Validation hors ligne : un script personnel, gardé hors du dépôt (`/tmp/k8scheck/validate_k8s.py`).
+  - Il charge chaque bloc `yaml` et `solution-yaml` avec `yaml.safe_load_all`, puis contrôle :
+    - `apiVersion` attendue pour chaque `kind`, présence de `metadata.name` ;
+    - sélecteurs identiques aux labels du template ;
+    - `targetPort` d'un Service égal à un `containerPort` des Pods qu'il sélectionne ;
+    - ports des sondes ;
+    - références vers les ConfigMap, les Secret et leurs clés, les PVC, les ServiceAccount, le Service headless d'un StatefulSet, les backends et Secret TLS des Ingress, la cible des HPA, les sélecteurs des PDB et NetworkPolicy, les Role des RoleBinding ;
+    - requêtes inférieures ou égales aux limites ;
+    - `restartPolicy` des Jobs ;
+    - exigences du profil `restricted` dans le namespace du mini-projet.
+  - Les Secret créés par `kubectl create secret` dans les blocs bash sont pris en compte.
+  - Résultat : 59 objets complets et 9 fragments analysés, 1 gabarit Helm ignoré (ce n'est pas du YAML avant rendu).
+  - 2 erreurs, toutes deux attendues : ce sont les énoncés volontairement faux des exercices M1 L3 ex. 1 (`kind: pod`, sans nom) et M2 L2 ex. 2 (sélecteur différent des labels).
+  - 3 avertissements, tous acceptables :
+    - le `kind: pod` de l'énoncé fautif ;
+    - le HPA de M4 L3 vise le Deployment `notes`, dont les versions antérieures (M2 L3, M3 L3) n'ont pas de requête CPU. La version de M4 L3, qui accompagne le HPA, en a une.
+  - Un test par mutation (targetPort, clé de ConfigMap, port de NetworkPolicy, capabilities) a confirmé que ces erreurs sont bien détectées.
+- Non exécuté :
+  - toutes les commandes `kubectl`, `kind`, `minikube` et `helm` ;
+  - les sorties de kubectl, présentées dans le texte comme des « exemples illustratifs », cohérentes avec les manifestes et avec le code de l'API notes de la formation Docker (`/sante` renvoie `ok`, message de démarrage). Les noms, IP, âges et la version des nœuds (`v1.xx.x`) sont fictifs.
+- Version visée, indiquée une fois (M1 L1) : API stables disponibles depuis Kubernetes 1.27.
+- Points d'attention pour la relecture :
+  - Le mini-projet utilise une image **fictive** `smkcours-notes:3.0/3.1`, présentée comme telle, avec un contrat explicite : variables `DB_*` et routes `/sante` et `/pret`. Elle n'existe pas dans la formation Docker.
+  - Je n'ai pas pu tester plusieurs points :
+    - PostgreSQL 16 lancé directement en uid 999 avec `fsGroup` sous le profil `restricted` ;
+    - `PGDATA` placé dans un sous-dossier ;
+    - le fait que `/var/run/postgresql` soit inscriptible.
+  - Affirmations reposant sur ma mémoire :
+    - fin de maintenance annoncée d'ingress-nginx (formulée sans date) ;
+    - classe de stockage `standard` de kind et minikube, avec `rancher.io/local-path` sur kind ;
+    - format `cpu: 35%/70%` de la colonne TARGETS (la variation selon la version est signalée) ;
+    - durée de conservation des événements (1 h par défaut) ;
+    - namespace `ingress-nginx` de l'extension minikube, utilisé dans la NetworkPolicy du mini-projet (le texte dit de l'adapter) ;
+    - `kind load docker-image` avec plusieurs images.
+  - Le texte des événements de `kubectl describe` (FailedScheduling, BackOff…) est plausible mais pas copié d'une exécution. Il est annoncé comme variable.
+  - Longueurs : le mini-projet fait environ 13 600 caractères et M5 L2 environ 11 400, au-delà des 11 000 conseillés mais sous la limite de 16 000 du validateur. Le mini-projet n'a pas d'exercices corrigés (le contrôle l'autorise) mais une section « Pour aller plus loin ».
+  - Les options des questions à choix unique ont été réordonnées pour varier la position de la bonne réponse. J'ai vérifié que chaque bonne réponse est restée la même.
