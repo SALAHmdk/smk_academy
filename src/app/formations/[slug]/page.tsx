@@ -66,7 +66,7 @@ export default async function CoursePage({ params }: Props) {
 
         <div className="surface overflow-hidden">
           <div className="aspect-[16/7]">
-            <CourseCover label={course.cover_label} category={course.categories?.slug} size="lg" muted={upcoming} />
+            <CourseCover label={course.cover_label} slug={course.slug} muted={upcoming} />
           </div>
           <div className="p-6">
           <dl className="grid grid-cols-3 gap-4 text-sm">
