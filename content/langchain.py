@@ -49,7 +49,7 @@ COURSE = {
         "La formation « RAG : recherche augmentée » est recommandée pour le module 3",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 38,
 }
 

@@ -49,7 +49,7 @@ COURSE = {
         "Python à l'aise : fonctions, dictionnaires, annotations de type",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 39,
 }
 

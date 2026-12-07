@@ -36,7 +36,7 @@ COURSE = {
     ],
     "prerequisites": ["Bases d'un langage de programmation (variables, conditions, boucles, fonctions)"],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 18,
 }
 

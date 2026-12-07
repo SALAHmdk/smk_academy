@@ -43,7 +43,7 @@ COURSE = {
         "Python pour débutants (variables, listes, boucles, fonctions)",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 30,
 }
 

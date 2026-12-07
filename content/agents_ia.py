@@ -47,7 +47,7 @@ COURSE = {
         "Bonne pratique de Python (fonctions, dictionnaires, classes simples)",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 40,
 }
 

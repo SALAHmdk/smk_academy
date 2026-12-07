@@ -33,7 +33,7 @@ COURSE = {
     "objectives": ["Créer un serveur HTTP", "Construire une API REST", "Gérer l'authentification"],
     "prerequisites": ["JavaScript pour débutants"],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 25,
 }
 

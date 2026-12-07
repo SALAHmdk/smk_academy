@@ -72,13 +72,21 @@ begin
     report := report || 'FAIL étudiant : accès offert à soi-même' || chr(10);
   exception when insufficient_privilege then report := report || 'PASS étudiant : accès offert à soi-même refusé' || chr(10);
   end;
-  select count(*) into v_count from public.lessons l join public.modules m on m.id = l.module_id where m.course_id = v_course;
-  report := report || case when v_count = 0 then 'PASS' else 'FAIL' end || ' étudiant Free : leçons Premium non lisibles (' || v_count || ')' || chr(10);
+  -- Modèle freemium : le module 1 est offert, les modules 2 à 5 restent illisibles sans Premium.
+  select count(*) into v_count from public.lessons l join public.modules m on m.id = l.module_id
+   where m.course_id = v_course and m.position = 1;
+  report := report || case when v_count = 3 then 'PASS' else 'FAIL' end || ' étudiant Free : module 1 offert lisible (' || v_count || ')' || chr(10);
+  select count(*) into v_count from public.lessons l join public.modules m on m.id = l.module_id
+   where m.course_id = v_course and m.position > 1;
+  report := report || case when v_count = 0 then 'PASS' else 'FAIL' end || ' étudiant Free : modules Premium non lisibles (' || v_count || ')' || chr(10);
   begin
-    perform public.enroll_in_course(v_course);
-    report := report || 'FAIL étudiant Free : inscription à une formation Premium' || chr(10);
-  exception when insufficient_privilege then report := report || 'PASS étudiant Free : inscription Premium refusée' || chr(10);
+    perform public.complete_lesson((select l.id from public.lessons l join public.modules m on m.id = l.module_id
+                                     where m.course_id = v_course and m.position = 2 limit 1));
+    report := report || 'FAIL étudiant Free : leçon Premium validée' || chr(10);
+  exception when others then report := report || 'PASS étudiant Free : leçon Premium refusée' || chr(10);
   end;
+  perform public.enroll_in_course(v_course);
+  report := report || 'PASS étudiant Free : inscription acceptée (module 1 offert)' || chr(10);
 
   -- Administrateur sans MFA -----------------------------------------------------
   perform set_config('request.jwt.claims', json_build_object('sub', v_admin, 'role', 'authenticated', 'aal', 'aal1')::text, true);

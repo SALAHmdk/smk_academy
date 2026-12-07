@@ -50,7 +50,7 @@ COURSE = {
         "Savoir utiliser un terminal pour lancer une commande",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 26,
 }
 

@@ -45,7 +45,7 @@ COURSE = {
         "Python et NumPy à l'aise (fonctions, classes, tableaux)",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 34,
 }
 

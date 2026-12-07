@@ -51,7 +51,7 @@ COURSE = {
         "Avoir accès à Tableau Desktop ou à l'application gratuite Tableau Public pour pratiquer",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 52,
 }
 

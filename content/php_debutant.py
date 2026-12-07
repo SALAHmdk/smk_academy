@@ -39,7 +39,7 @@ COURSE = {
     ],
     "prerequisites": ["HTML et CSS"],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 17,
 }
 

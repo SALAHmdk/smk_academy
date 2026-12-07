@@ -36,7 +36,7 @@ COURSE = {
     ],
     "prerequisites": ["Notions de C conseillées"],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 15,
 }
 

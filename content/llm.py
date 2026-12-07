@@ -46,7 +46,7 @@ COURSE = {
         "La formation « Traitement du langage (NLP) » est utile mais pas indispensable",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 36,
 }
 

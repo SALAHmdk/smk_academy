@@ -17,6 +17,8 @@ spec = importlib.util.spec_from_file_location("catalogue", ROOT / "content" / "c
 cat = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(cat)
 CATALOGUE = {item[0]: (slug_cat, item) for slug_cat, items in cat.CATALOGUE.items() for item in items}
+FREE_COURSES = {"python-debutant", "sql-debutant", "excel"}  # formations entièrement gratuites
+
 # Marqueurs de brouillon. TODO/FIXME/XXX en majuscules seulement : « todo » est un mot espagnol courant.
 DRAFT = re.compile(r"\b(TODO|FIXME|XXX)\b|(?i:\blorem ipsum\b|\bà compléter\b)")
 
@@ -31,8 +33,11 @@ def check(path: Path) -> list[str]:
         for key, want in (("title", title), ("level", level), ("category_slug", category), ("cover_label", cover)):
             if c[key] != want:
                 errs.append(f"métadonnée {key} = {c[key]!r}, catalogue = {want!r}")
-    if c["status"] != "published" or c["is_premium"]:
-        errs.append("statut attendu : published, is_premium False")
+    # Modèle freemium (07/12/2026) : Python, SQL et Excel gratuits ; les autres Premium (module 1 offert).
+    if c["status"] != "published":
+        errs.append("statut attendu : published")
+    if not isinstance(c["is_premium"], bool) or c["is_premium"] != (c["slug"] not in FREE_COURSES):
+        errs.append(f"is_premium attendu : {c['slug'] not in FREE_COURSES}")
     if len(mods) != 5:
         errs.append(f"{len(mods)} modules au lieu de 5")
     slugs = set()

@@ -44,7 +44,7 @@ COURSE = {
         "Bases d'un langage de programmation",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 55,
 }
 

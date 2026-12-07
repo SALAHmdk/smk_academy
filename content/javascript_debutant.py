@@ -36,7 +36,7 @@ COURSE = {
     ],
     "prerequisites": ["Savoir utiliser un navigateur web", "Notions de HTML conseillées"],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 12,
 }
 

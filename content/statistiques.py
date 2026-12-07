@@ -40,7 +40,7 @@ COURSE = {
         "Notions de base de Python conseillées pour reproduire les calculs",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 32,
 }
 

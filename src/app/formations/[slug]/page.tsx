@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { enrollInCourse } from "@/app/actions/learning";
 import { CourseCover } from "@/components/course-cover";
 import { StatusDot } from "@/components/icons";
+import { PremiumGate } from "@/components/premium-gate";
 import { formatDuration, formatScore, LEVEL_LABEL, percent } from "@/lib/learning";
 import { getCourseOutline, getUserCourseState, lessonHref, quizHref } from "@/lib/queries";
 import { createClient, getCurrentUser } from "@/lib/supabase/server";
@@ -32,9 +33,11 @@ export default async function CoursePage({ params }: Props) {
       )
     : null;
 
-  const locked =
-    Boolean(user) && !upcoming && course.is_premium &&
-    !((await (await createClient()).rpc("my_access")).data as { premium?: boolean } | null)?.premium;
+  // Formation Premium : le module 1 est offert à tous, la suite demande SMK Premium.
+  const hasPremium =
+    Boolean(user) && course.is_premium &&
+    Boolean(((await (await createClient()).rpc("my_access")).data as { premium?: boolean } | null)?.premium);
+  const moduleLocked = (position: number) => course.is_premium && position > 1 && !hasPremium;
 
   const modulePos = new Map(modules.map((m) => [m.id, m.position]));
   const firstLesson = lessons[0];
@@ -80,7 +83,7 @@ export default async function CoursePage({ params }: Props) {
             </div>
             <div>
               <dt className="text-ink-3">Accès</dt>
-              <dd className="mt-0.5 font-semibold">{course.is_premium ? "Premium" : "Gratuit"}</dd>
+              <dd className="mt-0.5 font-semibold">{!course.is_premium ? "Gratuit" : hasPremium ? "Premium" : "Module 1 offert"}</dd>
             </div>
           </dl>
 
@@ -119,20 +122,6 @@ export default async function CoursePage({ params }: Props) {
               <Link href={`/inscription?suite=/formations/${slug}`} className="btn btn-primary w-full">
                 Créer un compte pour commencer
               </Link>
-            ) : locked ? (
-              <div>
-                <Link href="/tarifs" className="btn btn-primary w-full">
-                  Débloquer avec SMK Premium
-                </Link>
-                <p className="mt-3 text-sm text-ink-2">
-                  Cette formation fait partie de l&apos;offre Premium, dès 1 € par mois. Vous avez un code promo ?
-                  Saisissez-le dans{" "}
-                  <Link href="/compte/abonnement" className="text-blue">
-                    Mon compte → Abonnement
-                  </Link>
-                  .
-                </p>
-              </div>
             ) : !state?.enrolled ? (
               <form action={enrollInCourse}>
                 <input type="hidden" name="courseId" value={course.id} />
@@ -153,6 +142,19 @@ export default async function CoursePage({ params }: Props) {
                 {done === 0 ? "Commencer la première leçon" : "Reprendre ma formation"}
               </Link>
             ) : null}
+            {!upcoming && course.is_premium && !hasPremium && (
+              <p className="mt-3 text-sm text-ink-2">
+                Le module 1 est offert. La suite est incluse dans{" "}
+                <Link href="/tarifs" className="text-blue">
+                  SMK Premium, dès 1 € par mois
+                </Link>
+                . Vous avez un code promo ? Saisissez-le dans{" "}
+                <Link href="/compte/abonnement" className="text-blue">
+                  Mon compte → Abonnement
+                </Link>
+                .
+              </p>
+            )}
           </div>
           </div>
         </div>
@@ -204,6 +206,7 @@ export default async function CoursePage({ params }: Props) {
             const quiz = quizzes.find((q) => q.module_id === m.id);
             const best = quiz ? state?.bestScoreByQuiz.get(quiz.id) : undefined;
             const open = m.status === "published";
+            const locked = open && moduleLocked(m.position);
 
             return (
               <li key={m.id} className="surface overflow-hidden">
@@ -216,7 +219,15 @@ export default async function CoursePage({ params }: Props) {
                   {!open && (
                     <span className="shrink-0 rounded-full bg-surface-2 px-3 py-1 text-sm text-ink-2">En préparation</span>
                   )}
+                  {open && course.is_premium && m.position === 1 && !hasPremium && (
+                    <span className="shrink-0 rounded-full bg-green-soft px-3 py-1 text-sm font-medium text-green">Offert</span>
+                  )}
+                  {locked && (
+                    <span className="shrink-0 rounded-full bg-surface-2 px-3 py-1 text-sm text-ink-2">Premium</span>
+                  )}
                 </div>
+
+                {locked && user && <PremiumGate courseSlug={slug} compact />}
 
                 {open && !user && (
                   <p className="border-t border-line px-6 py-4 text-sm text-ink-2">
@@ -228,7 +239,7 @@ export default async function CoursePage({ params }: Props) {
                   </p>
                 )}
 
-                {open && user && (
+                {open && user && !locked && (
                   <ul className="border-t border-line">
                     {modLessons.map((l) => {
                       const st = state?.completedLessonIds.has(l.id)

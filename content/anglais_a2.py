@@ -38,7 +38,7 @@ COURSE = {
     ],
     "prerequisites": ["Niveau A1"],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 57,
 }
 

@@ -53,7 +53,7 @@ COURSE = {
         "Notions de réseau conseillées",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 44,
 }
 

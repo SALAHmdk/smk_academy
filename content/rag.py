@@ -47,7 +47,7 @@ COURSE = {
         "Grands modèles de langage (LLM)",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 37,
 }
 

@@ -38,7 +38,7 @@ COURSE = {
     ],
     "prerequisites": ["Niveau A1 conseillé (bases de l'anglais courant)"],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 3,
 }
 

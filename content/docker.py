@@ -48,7 +48,7 @@ COURSE = {
         "Bases de la ligne de commande",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 42,
 }
 

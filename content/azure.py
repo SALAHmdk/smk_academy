@@ -46,7 +46,7 @@ COURSE = {
         "Notions de réseau conseillées (adresses IP, ports, DNS)",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 45,
 }
 

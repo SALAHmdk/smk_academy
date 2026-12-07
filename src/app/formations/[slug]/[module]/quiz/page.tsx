@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { PremiumGate } from "@/components/premium-gate";
 import { QuizForm, type QuizQuestion } from "@/components/quiz-form";
 import { formatScore } from "@/lib/learning";
 import { getCourseOutline } from "@/lib/queries";
@@ -15,6 +16,9 @@ export default async function QuizPage({ params }: Props) {
   const outline = await getCourseOutline(slug);
   const mod = outline?.modules.find((m) => String(m.position) === module && m.status === "published");
   const quiz = mod && outline?.quizzes.find((q) => q.module_id === mod.id);
+  if (outline && mod && !quiz && outline.course.is_premium && mod.position > 1) {
+    return <PremiumGate courseSlug={slug} />;
+  }
   if (!outline || !mod || !quiz) notFound();
 
   const supabase = await createClient();

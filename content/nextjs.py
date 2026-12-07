@@ -39,7 +39,7 @@ COURSE = {
     ],
     "prerequisites": ["React (composants, props, état et hooks)"],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 24,
 }
 

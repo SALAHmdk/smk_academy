@@ -44,7 +44,7 @@ COURSE = {
         "Des notions de Machine Learning (entraînement/test) sont utiles mais rappelées au besoin",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 35,
 }
 

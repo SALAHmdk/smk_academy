@@ -37,7 +37,7 @@ COURSE = {
     ],
     "prerequisites": ["Python pour débutants (variables, listes, dictionnaires, fonctions)"],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 31,
 }
 

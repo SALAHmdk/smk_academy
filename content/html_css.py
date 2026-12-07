@@ -37,7 +37,7 @@ COURSE = {
     ],
     "prerequisites": ["Aucun prérequis", "Un éditeur de texte (Visual Studio Code conseillé) et un navigateur"],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 21,
 }
 

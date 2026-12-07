@@ -38,7 +38,7 @@ COURSE = {
     ],
     "prerequisites": ["JavaScript pour débutants"],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 13,
 }
 

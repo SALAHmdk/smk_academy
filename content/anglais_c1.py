@@ -41,7 +41,7 @@ COURSE = {
     ],
     "prerequisites": ["Niveau B2"],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 60,
 }
 

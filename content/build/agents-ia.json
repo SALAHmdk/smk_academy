@@ -15,7 +15,7 @@
    "Grands modèles de langage (LLM) : prompting, sorties JSON et utilisation d'outils",
    "Bonne pratique de Python (fonctions, dictionnaires, classes simples)"
   ],
-  "is_premium": false,
+  "is_premium": true,
   "position": 40,
   "status": "published",
   "id": "fc3bb531-b27b-50d7-88b1-b73e3e5eb7d5",
@@ -172,12 +172,12 @@
        {
         "id": "b4d4ccd4-f957-51d8-96cf-629445acf7f4",
         "position": 2,
-        "label": "Des étapes connues, toujours identiques, pour chaque demande"
+        "label": "Un diagnostic dont les sources à consulter varient selon le problème décrit"
        },
        {
         "id": "4a2e5381-c956-51a8-a477-c331c245adbb",
         "position": 3,
-        "label": "Un diagnostic dont les sources à consulter varient selon le problème décrit"
+        "label": "Des étapes connues, toujours identiques, pour chaque demande"
        },
        {
         "id": "9f46b7c3-c74e-5cb4-a1b4-3341a1ff8d27",
@@ -187,7 +187,7 @@
       ],
       "correct": [
        "503246f1-8c31-502d-87a1-86071937b73f",
-       "b4d4ccd4-f957-51d8-96cf-629445acf7f4",
+       "4a2e5381-c956-51a8-a477-c331c245adbb",
        "9f46b7c3-c74e-5cb4-a1b4-3341a1ff8d27"
       ],
       "explanation": "Un calcul exact relève du code déterministe, des étapes fixes d'une chaîne fixe, et sans mesure de réussite on ne peut ni régler ni surveiller un agent. Le diagnostic au chemin variable est au contraire un bon cas d'usage."
@@ -477,7 +477,7 @@
        {
         "id": "3a2df61c-5b60-549f-9e2d-bbd1f8f69da5",
         "position": 1,
-        "label": "Ce que fait l'outil"
+        "label": "Le mot de passe de la base de données utilisée"
        },
        {
         "id": "306c5f2d-2f88-5675-a617-3785d4aec4d3",
@@ -492,13 +492,13 @@
        {
         "id": "a7a751bb-9f33-5aa6-9b7f-65f3139fd3d2",
         "position": 4,
-        "label": "Le mot de passe de la base de données utilisée"
+        "label": "Ce que fait l'outil"
        }
       ],
       "correct": [
-       "3a2df61c-5b60-549f-9e2d-bbd1f8f69da5",
        "306c5f2d-2f88-5675-a617-3785d4aec4d3",
-       "e2cc2984-e640-5003-8aa9-00dfde19061a"
+       "e2cc2984-e640-5003-8aa9-00dfde19061a",
+       "a7a751bb-9f33-5aa6-9b7f-65f3139fd3d2"
       ],
       "explanation": "Une bonne description explique quoi, quand, quand ne pas et ce qui est renvoyé. Un secret n'a jamais sa place dans une description, qui est envoyée au modèle à chaque appel."
      },

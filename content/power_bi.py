@@ -48,7 +48,7 @@ COURSE = {
         "Avoir accès à Power BI Desktop (application Windows)",
     ],
     "status": "published",
-    "is_premium": False,
+    "is_premium": True,
     "position": 51,
 }
 

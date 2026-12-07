@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { completeLesson } from "@/app/actions/learning";
 import { ChevronIcon, StatusDot } from "@/components/icons";
 import { Markdown } from "@/components/markdown";
+import { PremiumGate } from "@/components/premium-gate";
 import { getCourseOutline, getUserCourseState, lessonHref, quizHref } from "@/lib/queries";
 import { createClient } from "@/lib/supabase/server";
 
@@ -27,7 +28,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function LessonPage({ params }: Props) {
   const r = await resolve(params);
-  if (!r) notFound();
+  if (!r) {
+    // Module d'une formation Premium au-delà du module 1 : les leçons sont masquées par la base.
+    const { slug, module } = await params;
+    const outline = await getCourseOutline(slug);
+    if (outline?.course.is_premium && Number(module) > 1 && outline.modules.some((m) => String(m.position) === module)) {
+      return <PremiumGate courseSlug={slug} />;
+    }
+    notFound();
+  }
   const { slug, outline, mod, current } = r;
 
   const supabase = await createClient();
