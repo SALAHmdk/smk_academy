@@ -1,0 +1,43 @@
+# Microsoft Azure — rapport de rédaction
+- Modules / leçons / questions : 5 / 15 / 50 (durée cumulée des leçons : 610 min pour 600 annoncées). Métadonnées reprises de la mission « azure » (slug, titre, sous-titre, niveau, durée, position 45, catégorie cloud-devops, couverture « Az ») ; objectifs et prérequis précisés sans en changer le sens.
+- Contrôles :
+  - `validate_course.py content/build/azure.json` : OK.
+  - `check_code_blocks.py` : 6 blocs vérifiés, 3 avertissements, 0 échec. Les 3 avertissements viennent de `ModuleNotFoundError: azure` sur des exemples SDK volontairement non exécutables, annoncés comme tels dans le texte : `DefaultAzureCredential` + Blob et `SecretClient` (M2 L2), fonction Python v2 (M4 L2).
+  - Les blocs exécutés sont du Python pur : analyse d'une sortie JSON de la CLI, contrôle d'étiquettes, plan d'adressage avec `ipaddress` (5 adresses réservées), répartition des clés de partition, disponibilité composée et correction de l'exercice M5 L2.
+  - Contrôle de cohérence écrit pour l'occasion (`/tmp/azwork/check_azure.py`, hors dépôt) sur les 12 blocs JSON, tous valides :
+    - 1 modèle ARM : `$schema`, `contentVersion`, ressources avec type, apiVersion et nom ; chaque `parameters()`/`variables()` est déclaré ; parenthèses équilibrées.
+    - 4 règles de stratégie : opérateurs et effets connus, paramètres déclarés, mode Indexed/All.
+    - 2 rôles personnalisés : format des actions, `AssignableScopes`.
+    - 1 sortie d'affectation de rôle : cohérence id/scope/name, rôle intégré connu.
+    - 2 stratégies de cycle de vie et 2 sorties illustratives.
+    - Tous les GUID sont fictifs (zéros), sauf 3 identifiants de rôles intégrés.
+  - Les 10 blocs Bicep ont été contrôlés automatiquement : accolades, crochets et parenthèses équilibrés, chaînes entre apostrophes, format des versions d'API, identifiants ASCII, références déclarées. Seul signalement : un fragment de M5 L1 qui réutilise `stockage`, déclaré dans le bloc précédent de la même leçon (fragment voulu).
+- Non exécuté :
+  - Aucune commande `az`, `func`, `kubectl`, ni aucun T-SQL ou KQL : il n'y avait ni abonnement ni réseau. Toutes les sorties CLI sont marquées « illustratives » avec des identifiants fictifs.
+  - **L'outil bicep n'est pas installé** : les modèles (dont le `main.bicep` du mini-projet) ont été relus mais pas compilés, ce que le texte signale. Le premier `az bicep build` / `what-if` doit être lancé par le relecteur.
+- Prix, quotas et SKU : aucun prix ni quota. Les niveaux du plan App Service, de la base SQL, d'ACR et la taille des VM sont des paramètres ou des chevrons (`<niveau>`). Seules exceptions, présentées comme des noms à vérifier :
+  - les redondances de stockage (`Standard_LRS`/`Standard_ZRS`) ;
+  - les niveaux vCore SQL (« à la date de rédaction ») ;
+  - le SKU `standard` de Key Vault ;
+  - l'alias d'image `Ubuntu2404` et la pile `PYTHON|3.12` / `PYTHON:3.12`.
+- Points d'attention pour la relecture :
+  - Identifiants de rôles intégrés cités de mémoire, à confirmer : Reader `acdd72a7-…`, Storage Blob Data Contributor `ba92f5b4-…`, Key Vault Secrets User `4633458b-…`.
+  - Options CLI à confirmer avec `--help` dans une version récente :
+    - `az webapp list-runtimes --os linux` ;
+    - `az sql server create --enable-ad-only-auth --external-admin-*` ;
+    - `az containerapp create --registry-identity system` (attribution automatique d'AcrPull) ;
+    - `az consumption budget create` (préversion) ;
+    - `az vm auto-shutdown --time` ;
+    - `az functionapp` / Flex Consumption (mentionné sans commande).
+  - Versions d'API Bicep utilisées, toutes à mettre à jour si l'outil le suggère : Storage 2023-01-01, KeyVault 2023-07-01, Sql 2021-11-01, Web 2022-09-01, OperationalInsights 2022-10-01, Insights components 2020-02-02, diagnosticSettings 2021-05-01-preview, roleAssignments 2022-04-01, Consumption budgets 2023-05-01.
+  - Faits à vérifier :
+    - la suppression réversible de Key Vault, devenue impossible à désactiver sur les nouveaux coffres ;
+    - la durée de validité maximale d'une SAS de délégation (formulée sans chiffre précis) ;
+    - les colonnes KQL `AppRequests` (Success, DurationMs, ResultCode) et `AzureActivity` (OperationNameValue, ActivityStatusValue) ;
+    - le format `/DELETE` des noms d'opération ;
+    - la politique `DefaultPolicy` d'un coffre Recovery Services ;
+    - le format du nom d'hôte par défaut d'App Service (signalé comme variable).
+  - Dans le Bicep du mini-projet, l'espace Log Analytics n'a pas de `sku` explicite. Je pense que la valeur par défaut est le paiement à l'usage, mais c'est à vérifier.
+  - Le pare-feu `AllowAllWindowsAzureIps` est présenté comme réservé à la démonstration, avec un avertissement.
+  - Longueurs : M5 L1 (11 457), M5 L2 (10 614) et M5 L3 (15 844, avec un `main.bicep` complet) dépassent les 11 000 caractères conseillés, mais restent sous la limite du validateur. M5 L3 n'a pas d'exercices corrigés (autorisé), mais une checklist et une section « Pour aller plus loin ».
+  - Les blocs ```bicep, ```kusto et ```yaml (ce dernier pris en charge) s'affichent sans coloration pour Bicep et KQL, qui ne sont pas dans `markdown.tsx`.
