@@ -1,5 +1,6 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { publicOrigin } from "@/lib/public-origin";
 
 const PROTECTED_PREFIXES = ["/tableau-de-bord", "/compte", "/resultats", "/admin"];
 
@@ -34,9 +35,7 @@ export async function proxy(request: NextRequest) {
     /^\/formations\/[^/]+\/\d+\//.test(pathname); // leçons et quiz
 
   if (needsAuth && !isLoggedIn) {
-    const url = request.nextUrl.clone();
-    url.pathname = "/connexion";
-    url.search = `?suite=${encodeURIComponent(pathname + search)}`;
+    const url = new URL(`/connexion?suite=${encodeURIComponent(pathname + search)}`, publicOrigin(request.headers, request.nextUrl.origin));
     return NextResponse.redirect(url);
   }
 
@@ -44,9 +43,10 @@ export async function proxy(request: NextRequest) {
   if (needsAuth && isLoggedIn) {
     const { data: aal } = await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
     if (aal?.nextLevel === "aal2" && aal.currentLevel !== "aal2") {
-      const url = request.nextUrl.clone();
-      url.pathname = "/connexion/verification";
-      url.search = `?suite=${encodeURIComponent(pathname + search)}`;
+      const url = new URL(
+        `/connexion/verification?suite=${encodeURIComponent(pathname + search)}`,
+        publicOrigin(request.headers, request.nextUrl.origin),
+      );
       return NextResponse.redirect(url);
     }
   }
