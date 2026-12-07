@@ -1,0 +1,28 @@
+# Flutter — rapport de rédaction
+
+- Modules / leçons / questions : 5 / 15 / 50 (durées cumulées : 665 min pour 720 annoncées)
+- Métadonnées : reprises telles quelles de la mission (`slug` flutter, position 55, `developpement-mobile`, niveau intermédiaire, 720 min, objectifs et prérequis inchangés).
+- Contrôles :
+  - `python3 scripts/validate_course.py content/build/flutter.json` → `OK`.
+  - `python3 scripts/check_code_blocks.py content/build/flutter.json` → `0 blocs vérifiés, 0 avertissement(s), 0 échec(s)`. Le script ignore Dart, YAML et bash. Aucun bloc python ou js n'a été écrit, donc rien n'a été exécuté.
+  - Structure : `5 [3, 3, 3, 3, 3] [10, 10, 10, 10, 10]`.
+- **Code non compilé, non exécuté** : ni Dart ni Flutter n'étaient disponibles. Les 89 blocs `dart` et les 27 blocs `solution-dart` ont été relus à la main, sans compilation ni exécution. La leçon M1-L1 le signale une fois, dans un encadré sobre.
+  - 31 blocs `dart` sont suivis d'une sortie ```` ```text ````. Tous viennent des modules 1 et 2 : ce sont de petits programmes Dart purs, sans Flutter. Leur logique a été transposée en Python dans un fichier hors du dépôt (`/tmp/flutter_verif/verif.py`) : arithmétique, `toStringAsFixed`, opérations sur les listes, ordre d'insertion des Map et des Set, ordre d'exécution asynchrone. Toutes les sorties concordent. L'affichage des collections (`[a, b]`, `{k: v}`, `(…)` pour un Iterable) et de `null` suit les conventions de `toString` de Dart et a été vérifié à la main.
+  - Les sorties évitent d'afficher des `double` entiers (Dart VM affiche `13.0`, mais DartPad, compilé en JavaScript, afficherait `13`). Le seul cas restant est dans la correction de l'exercice `Ingredient` (M2-L1), et il est signalé en commentaire.
+  - Les deux fichiers `pubspec.yaml` (M2-L3 et le mini-projet) passent `yaml.safe_load`.
+  - Les blocs `bash` (`flutter create/run/test/build`, `flutter pub add`) n'ont pas été exécutés.
+- Longueurs : 12 leçons sur 15 font entre 7 300 et 10 200 caractères. M5-L1 (11 655) et M5-L2 (11 277) dépassent un peu la fourchette de 11 000. Le mini-projet M5-L3 fait 15 255 caractères, sous la limite de 16 000 du validateur, parce qu'il contient le code complet de l'application.
+- Points d'attention pour la relecture :
+  - API récentes utilisées sans numéro de version : `MediaQuery.sizeOf`, `ListenableBuilder`, `Badge`, `NavigationBar`, `FilledButton`, `PopScope`, `super.key` / `super.titre`, l'expression `switch` avec motifs relationnels (Dart 3). J'ai évité exprès des API dépréciées ou en cours de changement : `withOpacity`, `DropdownButtonFormField.value`, `Radio.groupValue`, `WillPopScope`, `MaterialStateProperty`, `surfaceVariant`.
+  - Affirmations formulées prudemment, à confirmer si besoin :
+    - Material 3 est le style par défaut des versions récentes.
+    - La documentation Flutter ne recommande plus les routes nommées pour la plupart des applications.
+    - L'API de go_router a changé d'une version majeure à l'autre (`state.pathParameters` dans l'aperçu).
+    - shared_preferences propose aussi `SharedPreferencesAsync` et `SharedPreferencesWithCache`.
+    - Google Play exige le format App Bundle pour les nouvelles applications.
+    - La permission INTERNET doit être déclarée pour la version release Android.
+    - Les repères de taille sont 600 et 840 pixels logiques, 48 × 48 (Android) ou 44 × 44 (iOS) pour les zones tactiles, et un contraste de 4,5 : 1 (WCAG).
+  - Les numéros de version du `pubspec.yaml` du mini-projet (`http: ^1.2.0`, `provider: ^6.1.0`, `shared_preferences: ^2.2.0`, `sdk: ^3.0.0`) sont présentés comme indicatifs. La leçon recommande `flutter pub add`. Les frais d'inscription aux stores sont mentionnés sans montant.
+  - Dans le mini-projet, `Carnet(...)..charger()` est appelé dans le `create` de `ChangeNotifierProvider`. C'est un schéma courant : `create` est paresseux et s'exécute après `runApp`, donc la liaison Flutter existe déjà pour shared_preferences. Le test utilise `SharedPreferences.setMockInitialValues`.
+  - Dans M1-L2, le second `ville ??= 'Lille'` est volontairement sans effet. L'analyseur peut afficher un avertissement (opérande jamais nul), qui n'empêche pas l'exécution.
+  - Données fictives : l'API `api.exemple.fr` et les images `images.exemple.fr` sont présentées comme fictives, et le mini-projet fournit une source simulée.
