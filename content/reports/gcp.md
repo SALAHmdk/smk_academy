@@ -1,0 +1,50 @@
+# Google Cloud — rapport de rédaction
+- Modules / leçons / questions : 5 / 15 / 50. Les leçons durent 620 min au total, pour 600 min annoncées.
+- Métadonnées reprises de la mission `gcp` : slug, titre, sous-titre, niveau `intermediaire`, 600 min, position 46, `cloud-devops`, topic et couverture `GCP`, objectifs et prérequis inchangés.
+- Contrôles exécutés :
+  - `validate_course.py` : OK.
+  - `check_code_blocks.py` : 14 blocs vérifiés, 1 avertissement, 0 échec.
+    - Les 14 blocs sont du Python suivi de sa sortie réelle : JSON de `gcloud`, audit d'une politique IAM, plan d'adressage avec `ipaddress`, disponibilité composée, simulateur de cycle de vie, estimation des octets lus par BigQuery, journaux structurés, budget d'erreurs, checklist du mini-projet, corrections d'exercices.
+    - L'avertissement vient de l'exemple Cloud Run functions (M5 L1). Il importe `functions_framework`, qui n'est pas installé. Ce fragment est annoncé dans le texte comme « exemple non exécuté ici ».
+  - Validateur personnel, gardé hors du dépôt (`/tmp/gcpcheck/validate_gcp.py`). Résultat : 0 erreur, 1 avertissement.
+    - Blocs JSON (5) : analysés avec `json.loads`.
+      - Politiques IAM : format des rôles et des membres, adresses de comptes de service, `version: 3` exigée en présence d'une condition, CEL équilibrée, horodatages RFC 3339.
+      - Cycles de vie : actions, classes et conditions connues.
+    - Bloc YAML Cloud Run (1) : analysé avec `yaml.safe_load`. Contrôles : `apiVersion`, compte de service, format d'image Artifact Registry, annotations en chaînes, minScale ≤ maxScale.
+    - HCL (8 blocs) : équilibre des accolades, crochets et parenthèses hors chaînes, chaînes fermées, absence de bloc mono-ligne à plusieurs arguments. Toutes les références `google_*.x`, `random_*.x`, `var.x` et `local.x` correspondent à une déclaration de la leçon.
+    - Bash : projet `mon-projet-exemple` uniquement, comptes de service du même projet, aucune création de clé. Recherche de prix et de noms de types de machine.
+    - L'avertissement unique porte sur « 50EUR », le montant de budget fictif choisi par l'utilisateur dans `gcloud billing budgets create`. Ce n'est pas un prix.
+    - Un test par mutation a confirmé que ces erreurs sont détectées : référence Terraform cassée, local inconnu, accolade manquante, condition en version 1, classe de stockage invalide.
+  - Position des bonnes réponses rééquilibrée par un script. Il a vérifié que chaque bonne réponse est restée la même.
+- Non exécuté :
+  - Aucun projet Google Cloud ni réseau n'était disponible. Aucune commande `gcloud`, `bq`, `cloud-sql-proxy`, `kubectl`, `docker`, `curl` ni `terraform` n'a été lancée.
+  - `terraform` n'est pas installé : le HCL n'a été ni passé à `terraform validate` ni à `fmt`. Il a seulement été relu et contrôlé par le script ci-dessus.
+  - Les requêtes GoogleSQL (BigQuery) ont été relues, pas exécutées.
+  - Les sorties de gcloud et de curl sont des exemples illustratifs, signalés comme tels, avec des identifiants fictifs : `mon-projet-exemple`, numéro 123456789012, compte de facturation 012345-6789AB-CDEF01, domaine `exemple.fr`.
+- Exactitude :
+  - Aucun prix, aucun quota, aucun nom de type de machine ou de série n'est donné comme fait.
+    - Les commandes utilisent `$TYPE_MACHINE`, `$TAILLE_INSTANCE` et `$RUNTIME_PYTHON`.
+    - `db-custom-1-3840` apparaît une fois dans `terraform.tfvars`, présenté comme « exemple de notation ; vérifiez les tailles proposées ».
+  - Les noms de régions sont présentés comme des exemples.
+- Points d'attention pour la relecture (affirmations de mémoire) :
+  - Fournisseur Terraform `~> 6.0`, présenté comme exemple à adapter. Attributs à vérifier avec la version réellement utilisée :
+    - `replication { auto {} }` du secret ;
+    - `settings.edition = "ENTERPRISE"` de Cloud SQL (choisi pour que la notation `db-custom` reste valable) ;
+    - blocs `volumes`, `cloud_sql_instance` et `value_source.secret_key_ref` de `google_cloud_run_v2_service` ;
+    - `public_access_prevention` du bucket ;
+    - une éventuelle `deletion_protection` sur Cloud Run v2 : le texte prévient « selon la version du fournisseur ».
+  - Plages documentées par Google : IAP TCP `35.235.240.0/20`, vérifications d'état `35.191.0.0/16` et `130.211.0.0/22`. Le texte invite à les vérifier.
+  - Durées minimales des classes Cloud Storage (30, 90 et 365 jours), « au moment de la rédaction ». Durée maximale de 7 jours des URL signées V4.
+  - `gcloud storage sign-url --impersonate-service-account`, sans fichier de clé.
+  - Format `{"lifecycle": {"rule": [...]}}` accepté par `gcloud storage buckets update --lifecycle-file`.
+  - Renommage de Cloud Functions en « Cloud Run functions » (formulé prudemment). Usage de `gcloud functions deploy --gen2`.
+  - Contrainte `iam.disableServiceAccountKeyCreation` souvent activée par défaut dans les organisations récentes. Ancien octroi automatique du rôle Éditeur au compte Compute par défaut (formulé au conditionnel).
+  - Données d'accès de BigQuery journalisées par défaut. Les durées de rétention des buckets de journaux ne sont pas chiffrées volontairement.
+  - Sur Cloud Run, les journaux de la sortie standard sont collectés sans rôle supplémentaire pour le compte de service.
+  - Code 403 pour un appel sans jeton à un service privé, dans l'exemple de sortie illustratif.
+  - Le mini-projet utilise une image `api-notes` **fictive**, décrite par un contrat : `PORT`, `DB_*`, `/sante`, `/notes`.
+- Longueurs :
+  - Le mini-projet fait 15 567 caractères, au-delà des 11 000 conseillés mais sous la limite de 16 000. L'alerte Terraform a été retirée pour tenir dans la limite ; l'étape 7 la décrit en texte.
+  - M5 L2 fait 11 115 caractères.
+  - Le mini-projet n'a pas d'exercices corrigés (le contrôle l'autorise) mais une section « Pour aller plus loin ».
+- Affichage : les blocs ```` ```hcl ```` et ```` ```solution-hcl ```` ne sont pas colorés. highlight.js « common » n'a pas de grammaire HCL et `src/components/markdown.tsx` n'a pas d'alias. rehype-highlight 7 ignore les langages inconnus sans erreur. Ajouter un alias éventuel relève du coordinateur.
