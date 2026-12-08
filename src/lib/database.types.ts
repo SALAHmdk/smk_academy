@@ -369,6 +369,7 @@ export type Database = {
         Returns: undefined;
       };
       admin_stats: { Args: never; Returns: Json };
+      assistant_search: { Args: { p_query: string }; Returns: Json };
       admin_create_promo_code: {
         Args: {
           p_code?: string;

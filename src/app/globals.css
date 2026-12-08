@@ -628,6 +628,54 @@
     font-style: normal;
   }
 
+  /* ---------- Assistant de recherche flottant ---------- */
+  .assistant-fab {
+    position: fixed;
+    right: 16px;
+    /* Au-dessus de la barre d'onglets mobile ; plus bas sur ordinateur. */
+    bottom: calc(max(14px, env(safe-area-inset-bottom)) + 76px);
+    z-index: 45;
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 999px;
+    background: var(--smk-blue);
+    color: #fff;
+    box-shadow: 0 8px 24px color-mix(in srgb, var(--smk-blue) 35%, transparent);
+    transition: transform 0.2s var(--ease), background-color 0.2s var(--ease);
+  }
+  .assistant-fab:hover {
+    background: var(--smk-blue-hover);
+  }
+  .assistant-fab:active {
+    transform: scale(0.95);
+  }
+  .assistant-panel {
+    position: fixed;
+    right: 12px;
+    left: 12px;
+    bottom: calc(max(14px, env(safe-area-inset-bottom)) + 140px);
+    z-index: 45;
+    display: flex;
+    flex-direction: column;
+    max-height: min(70dvh, 620px);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+  }
+  @media (min-width: 640px) {
+    .assistant-fab {
+      bottom: 24px;
+      right: 24px;
+    }
+    .assistant-panel {
+      left: auto;
+      right: 24px;
+      bottom: 88px;
+      width: 400px;
+    }
+  }
+
   /* ---------- Chargement : boutons, pages, barre de navigation ---------- */
   .spinner {
     display: inline-block;
