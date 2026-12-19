@@ -4,6 +4,7 @@ import com.smktech.livareo.data.db.CacheDao
 import com.smktech.livareo.data.db.GeocodeCacheEntity
 import com.smktech.livareo.domain.model.GeocodeQuality
 import com.smktech.livareo.domain.model.LatLng
+import com.smktech.livareo.domain.parsing.AddressNormalizer
 import com.smktech.livareo.domain.parsing.FrenchText
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -56,6 +57,10 @@ data class GeocodeVerdict(
 
 interface Geocoder {
     val name: String
+    /** Couvre d'autres pays que la France. */
+    val international: Boolean get() = true
+    /** Peut recevoir toutes les variantes d'une saisie (service public sans quota strict). */
+    val thorough: Boolean get() = false
     suspend fun search(query: String, near: LatLng? = null, limit: Int = 6): List<GeocodeCandidate>
     suspend fun reverse(point: LatLng): GeocodeCandidate?
 }
@@ -65,15 +70,24 @@ interface Geocoder {
  * françaises (Base Adresse Nationale), remplaçant des anciens points d'accès api-adresse.data.gouv.fr.
  * Licence Ouverte Etalab 2.0 ; mise en cache autorisée.
  */
-class IgnGeocoder(private val client: OkHttpClient, private val baseUrl: String, private val json: Json) : Geocoder {
-    override val name = "IGN Géoplateforme"
+class IgnGeocoder(
+    private val client: OkHttpClient,
+    private val baseUrl: String,
+    private val json: Json,
+    /** « address » (Base Adresse Nationale) ou « poi » (lieux nommés : commerces, zones d'activité, mairies…). */
+    private val index: String = "address",
+) : Geocoder {
+    override val name = if (index == "poi") "IGN (lieux)" else "IGN Géoplateforme"
+    override val international = false
+    override val thorough = index == "address"
 
     override suspend fun search(query: String, near: LatLng?, limit: Int): List<GeocodeCandidate> {
         val url = baseUrl.toHttpUrl().newBuilder().addPathSegment("search")
             .addQueryParameter("q", query.take(200))
             .addQueryParameter("limit", limit.toString())
-            .addQueryParameter("index", "address")
-            .addQueryParameter("autocomplete", "1")
+            .addQueryParameter("index", index)
+            // Une adresse complète (avec code postal ou ville) se cherche sans autocomplétion : résultats plus justes.
+            .addQueryParameter("autocomplete", if (looksComplete(query)) "0" else "1")
             .apply { near?.let { addQueryParameter("lat", it.lat.toString()); addQueryParameter("lon", it.lng.toString()) } }
             .build()
         return parseFeatures(get(client, url.toString()), name, json)
@@ -87,6 +101,9 @@ class IgnGeocoder(private val client: OkHttpClient, private val baseUrl: String,
     }
 
     companion object {
+        fun looksComplete(query: String): Boolean =
+            Regex("\\b\\d{5}\\b").containsMatchIn(query) || query.contains(',') || query.trim().split(Regex("\\s+")).size >= 5
+
         fun parseFeatures(body: String, provider: String, json: Json): List<GeocodeCandidate> {
             val root = json.parseToJsonElement(body).jsonObject
             return root["features"]?.jsonArray.orEmpty().mapNotNull { f ->
@@ -94,15 +111,18 @@ class IgnGeocoder(private val client: OkHttpClient, private val baseUrl: String,
                 val coords = o["geometry"]?.jsonObject?.get("coordinates")?.jsonArray ?: return@mapNotNull null
                 val p = o["properties"]?.jsonObject ?: return@mapNotNull null
                 GeocodeCandidate(
-                    label = p.str("label") ?: return@mapNotNull null,
+                    label = p.str("label")
+                        ?: listOfNotNull(p.str("name") ?: p.jsonArrayFirst("name"), p.str("city") ?: p.jsonArrayFirst("city"))
+                            .joinToString(", ").ifBlank { null }
+                        ?: return@mapNotNull null,
                     houseNumber = p.str("housenumber"),
                     street = p.str("street") ?: p.str("name").takeIf { p.str("type") == "street" },
-                    postcode = p.str("postcode"),
-                    city = p.str("city"),
+                    postcode = p.str("postcode") ?: p.jsonArrayFirst("postcode"),
+                    city = p.str("city") ?: p.jsonArrayFirst("city"),
                     lat = coords[1].jsonPrimitive.double,
                     lng = coords[0].jsonPrimitive.double,
                     score = p["score"]?.jsonPrimitive?.doubleOrNull ?: 0.0,
-                    type = p.str("type") ?: "unknown",
+                    type = p.str("type") ?: if (p.containsKey("toponym") || p.containsKey("category")) "poi" else "unknown",
                     provider = provider,
                 )
             }
@@ -115,7 +135,7 @@ class PhotonGeocoder(private val client: OkHttpClient, private val json: Json) :
     override val name = "Photon (OpenStreetMap)"
     override suspend fun search(query: String, near: LatLng?, limit: Int): List<GeocodeCandidate> {
         val url = "https://photon.komoot.io/api/".toHttpUrl().newBuilder()
-            .addQueryParameter("q", query.take(200)).addQueryParameter("limit", limit.toString())
+            .addQueryParameter("q", query.take(200)).addQueryParameter("limit", limit.toString()).addQueryParameter("lang", "fr")
             .apply { near?.let { addQueryParameter("lat", it.lat.toString()); addQueryParameter("lon", it.lng.toString()) } }
             .build()
         return parse(get(client, url.toString()))
@@ -140,6 +160,9 @@ class PhotonGeocoder(private val client: OkHttpClient, private val json: Json) :
         }
 }
 
+private fun JsonObject.jsonArrayFirst(key: String): String? =
+    runCatching { this[key]?.jsonArray?.firstOrNull()?.jsonPrimitive?.content }.getOrNull()?.takeIf { it.isNotBlank() }
+
 private fun JsonObject.str(key: String): String? = (this[key] as? JsonElement)?.let {
     runCatching { it.jsonPrimitive.content }.getOrNull()?.takeIf { s -> s.isNotBlank() && s != "null" }
 }
@@ -152,34 +175,127 @@ internal fun get(client: OkHttpClient, url: String): String {
     }
 }
 
-/** Service de géocodage avec cache local et règles de confirmation. */
+/** Lecture et écriture du cache de géocodage (adaptateur de [CacheDao], remplaçable en test). */
+interface GeocodeCache {
+    suspend fun get(key: String, minDate: Long): String?
+    suspend fun put(key: String, value: String)
+}
+
+fun CacheDao.asGeocodeCache(): GeocodeCache = object : GeocodeCache {
+    override suspend fun get(key: String, minDate: Long) = geocode(key, minDate)?.json
+    override suspend fun put(key: String, value: String) = putGeocode(GeocodeCacheEntity(key, value))
+}
+
+/**
+ * Service de géocodage multi-fournisseurs avec cache local et règles de confirmation.
+ *
+ * Chaque saisie est essayée sous plusieurs formes ([AddressNormalizer.variants]) auprès de
+ * fournisseurs successifs, jusqu'à obtenir un résultat sûr :
+ * 1. IGN Géoplateforme (Base Adresse Nationale, référence pour la France) ;
+ * 2. géocodeur du téléphone (service Google sur les appareils dotés du Play Store, sans clé) ;
+ * 3. Photon / OpenStreetMap ;
+ * 4. lieux nommés IGN (commerces, entreprises, zones d'activité).
+ * Les réponses sont fusionnées : deux fournisseurs qui donnent le même point renforcent la confiance.
+ * Un échec de réseau sur un fournisseur n'interrompt pas les suivants, et un résultat vide
+ * n'est jamais mis en cache.
+ */
 class GeocodingService(
-    private val primary: Geocoder,
-    private val international: Geocoder?,
-    private val cache: CacheDao,
+    private val providers: List<Geocoder>,
+    private val cache: GeocodeCache,
     private val json: Json,
+    private val clock: () -> Long = System::currentTimeMillis,
 ) {
     private val cacheTtlMs = TimeUnit.DAYS.toMillis(30)
 
+    /** Fournisseurs essayés à l'étranger : ceux qui ne se limitent pas à la France. */
+    private val internationalProviders get() = providers.filter { it.international }
+
     suspend fun search(query: String, near: LatLng? = null, useInternational: Boolean = false): List<GeocodeCandidate> {
-        val q = query.trim().replace(Regex("\\s+"), " ")
+        val q = AddressNormalizer.tidy(query)
         if (q.length < 3) return emptyList()
-        val key = "${if (useInternational) "intl" else "fr"}|${FrenchText.canonical(q)}"
-        cache.geocode(key, System.currentTimeMillis() - cacheTtlMs)?.let { cached ->
-            return runCatching { json.decodeFromString<List<GeocodeCandidate>>(cached.json) }.getOrDefault(emptyList())
+        val key = "v2|${if (useInternational) "intl" else "fr"}|${FrenchText.canonical(q)}"
+        cache.get(key, clock() - cacheTtlMs)?.let { cached ->
+            runCatching { json.decodeFromString<List<GeocodeCandidate>>(cached) }.getOrNull()?.takeIf { it.isNotEmpty() }?.let { return it }
         }
-        val geocoder = if (useInternational && international != null) international else primary
-        val result = withContext(Dispatchers.IO) { geocoder.search(q, near) }
-        cache.putGeocode(GeocodeCacheEntity(key, json.encodeToString(result)))
-        return result
+        val chain = if (useInternational) internationalProviders else providers
+        val variants = AddressNormalizer.variants(q)
+        val collected = mutableListOf<GeocodeCandidate>()
+        var attempts = 0
+        var failures = 0
+        outer@ for (provider in chain) {
+            // L'IGN accepte toutes les variantes ; les services tiers ne reçoivent que les deux plus fidèles (usage modéré).
+            val tries = if (provider.thorough) variants else variants.take(2)
+            for (v in tries) {
+                attempts++
+                val found = try {
+                    withContext(Dispatchers.IO) { provider.search(v, near) }
+                } catch (e: kotlinx.coroutines.CancellationException) {
+                    throw e
+                } catch (e: Exception) {
+                    failures++
+                    break // ce fournisseur est injoignable : inutile d'essayer ses autres variantes
+                }
+                collected += found
+                if (isSatisfying(q, collected)) break@outer
+                if (found.isNotEmpty() && v != variants.last()) break // résultat partiel : on passe au fournisseur suivant
+            }
+        }
+        val merged = merge(q, collected)
+        if (merged.isEmpty() && attempts > 0 && failures == attempts) throw IOException("Aucun service de géocodage joignable")
+        if (merged.isNotEmpty()) cache.put(key, json.encodeToString(merged))
+        return merged
     }
 
-    suspend fun reverse(point: LatLng): GeocodeCandidate? = withContext(Dispatchers.IO) { primary.reverse(point) }
+    suspend fun reverse(point: LatLng): GeocodeCandidate? {
+        for (p in providers) {
+            val r = runCatching { withContext(Dispatchers.IO) { p.reverse(point) } }.getOrNull()
+            if (r != null) return r
+        }
+        return null
+    }
 
     suspend fun verify(query: String, near: LatLng? = null, useInternational: Boolean = false): GeocodeVerdict =
         evaluate(query, search(query, near, useInternational))
 
     companion object {
+        /** Un résultat suffit quand le numéro demandé est trouvé avec un bon score (ou, sans numéro, un bon score). */
+        fun isSatisfying(query: String, candidates: List<GeocodeCandidate>): Boolean {
+            val number = AddressNormalizer.requestedNumber(query)
+            return candidates.any { c ->
+                c.score >= 0.8 && (number == null || (c.type == "housenumber" && normalizeNumber(c.houseNumber) == number))
+            }
+        }
+
+        private fun normalizeNumber(n: String?) = n?.lowercase()?.replace(Regex("\\s+"), " ")?.trim()
+
+        /**
+         * Fusion : les candidats distants de moins de 40 m et de même numéro sont regroupés ; un
+         * accord entre fournisseurs différents augmente le score (+0,1, plafonné à 1). Classement :
+         * numéro demandé trouvé, puis code postal identique, puis score.
+         */
+        fun merge(query: String, candidates: List<GeocodeCandidate>): List<GeocodeCandidate> {
+            val number = AddressNormalizer.requestedNumber(query)
+            val postcode = AddressNormalizer.postcode(query)
+            val groups = mutableListOf<MutableList<GeocodeCandidate>>()
+            for (c in candidates) {
+                val g = groups.firstOrNull { g ->
+                    val h = g.first()
+                    normalizeNumber(h.houseNumber) == normalizeNumber(c.houseNumber) &&
+                        com.smktech.livareo.domain.optimization.haversineMeters(LatLng(h.lat, h.lng), LatLng(c.lat, c.lng)) < 40.0
+                }
+                if (g != null) g += c else groups += mutableListOf(c)
+            }
+            return groups.map { g ->
+                val best = g.maxBy { it.score }
+                val agreeing = g.map { it.provider }.distinct().size
+                if (agreeing > 1) best.copy(score = (best.score + 0.1).coerceAtMost(1.0), provider = g.map { it.provider }.distinct().joinToString(" + ")) else best
+            }.sortedWith(
+                compareByDescending<GeocodeCandidate> { number != null && it.type == "housenumber" && normalizeNumber(it.houseNumber) == number }
+                    .thenByDescending { postcode != null && it.postcode == postcode }
+                    .thenByDescending { it.score },
+            ).take(8)
+        }
+
         /**
          * Règles : le meilleur candidat n'est retenu automatiquement que s'il est de type numéro,
          * avec le même numéro que la saisie, un score ≥ 0,8 et sans concurrent proche.
@@ -187,9 +303,8 @@ class GeocodingService(
         fun evaluate(query: String, candidates: List<GeocodeCandidate>): GeocodeVerdict {
             if (candidates.isEmpty()) return GeocodeVerdict(emptyList(), null, false, false, "Adresse introuvable : vérifiez l'orthographe ou placez le point sur la carte.")
             val top = candidates.first()
-            val requestedNumber = Regex("^\\s*(\\d{1,4})\\s*(bis|ter|quater)?", RegexOption.IGNORE_CASE).find(query)
-                ?.let { (it.groupValues[1] + " " + it.groupValues[2]).trim().lowercase() }
-            val topNumber = top.houseNumber?.lowercase()?.replace(Regex("\\s+"), " ")?.trim()
+            val requestedNumber = AddressNormalizer.requestedNumber(query)
+            val topNumber = normalizeNumber(top.houseNumber)
             val numberVerified = requestedNumber == null || (top.type == "housenumber" && topNumber == requestedNumber)
             val competitor = candidates.drop(1).firstOrNull {
                 top.score - it.score < 0.05 && FrenchText.canonical(it.label) != FrenchText.canonical(top.label) &&
@@ -214,6 +329,6 @@ fun defaultHttpClient(): OkHttpClient = OkHttpClient.Builder()
     .readTimeout(30, TimeUnit.SECONDS)
     .retryOnConnectionFailure(true)
     .addInterceptor { chain ->
-        chain.proceed(chain.request().newBuilder().header("User-Agent", "Livareo-Android/1.0 (SMKTECH)").build())
+        chain.proceed(chain.request().newBuilder().header("User-Agent", "Livareo-Android/${com.smktech.livareo.BuildConfig.VERSION_NAME} (SMKTECH)").build())
     }
     .build()

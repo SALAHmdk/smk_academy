@@ -27,19 +27,19 @@ import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Place
 import androidx.compose.material.icons.filled.Settings
-import androidx.compose.material3.Button
-import androidx.compose.material3.FilterChip
+import com.smktech.livareo.ui.components.Button
+import com.smktech.livareo.ui.components.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.OutlinedTextField
+import com.smktech.livareo.ui.components.OutlinedButton
+import androidx.compose.material3.TextField
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Slider
-import androidx.compose.material3.Switch
+import com.smktech.livareo.ui.components.Slider
+import com.smktech.livareo.ui.components.Switch
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
+import com.smktech.livareo.ui.components.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -131,7 +131,7 @@ class ProfileViewModel @Inject constructor(
     fun wipeAll(onDone: () -> Unit) = viewModelScope.launch {
         repo.wipeAll(); tokens.clear()
         context.getSharedPreferences("loading_checklist", Context.MODE_PRIVATE).edit().clear().apply()
-        settingsRepo.update { AppSettings(onboardingDone = true) }
+        settingsRepo.update { AppSettings(onboardingDone = true, lastSeenVersionCode = com.smktech.livareo.BuildConfig.VERSION_CODE) }
         onDone()
     }
 
@@ -216,7 +216,7 @@ private fun AccountCard(set: AppSettings, pending: Int, vm: ProfileViewModel) {
             var busy by remember { mutableStateOf(false) }
             LabeledField(url, { url = it }, tr("Adresse du serveur (https://…)", "Server URL (https://…)"), keyboard = KeyboardType.Uri)
             LabeledField(email, { email = it }, tr("E-mail", "Email"), keyboard = KeyboardType.Email)
-            OutlinedTextField(password, { password = it }, label = { Text(tr("Mot de passe", "Password")) }, singleLine = true,
+            TextField(password, { password = it }, label = { Text(tr("Mot de passe", "Password")) }, singleLine = true, shape = MaterialTheme.shapes.medium, colors = com.smktech.livareo.ui.components.appleFieldColors(),
                 visualTransformation = PasswordVisualTransformation(), keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password), modifier = Modifier.fillMaxWidth())
             msg?.let { InfoBanner(it, kind = BannerKind.ERROR) }
             Button(onClick = {
@@ -315,7 +315,7 @@ private val licences = listOf(
     "Moteur cartographique" to "MapLibre Native — licence BSD-2",
     "Calcul routier" to "OSRM (BSD-2) et VROOM (BSD-2), auto-hébergeables",
     "Reconnaissance de texte et codes-barres" to "Google ML Kit (modèles embarqués, traitement local)",
-    "Police" to "Manrope — SIL Open Font License 1.1",
+    "Police" to "Inter — SIL Open Font License 1.1 (rsms.me/inter)",
     "Bibliothèques Android" to "AndroidX, Jetpack Compose, Kotlin, Hilt, Room, Retrofit, OkHttp, Coil — Apache 2.0",
 )
 
@@ -370,7 +370,7 @@ fun PrivacyScreen(nav: NavHostController, vm: ProfileViewModel = hiltViewModel()
             }
             SectionCard(title = tr("Vos droits", "Your rights")) {
                 OutlinedButton(onClick = { vm.exportAll { context.startActivity(it) } }, Modifier.fillMaxWidth()) { Icon(Icons.Filled.Download, null); Text(tr(" Exporter toutes mes données (JSON)", " Export all my data (JSON)")) }
-                Button(onClick = { confirmWipe = true }, Modifier.fillMaxWidth(), colors = androidx.compose.material3.ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.error)) {
+                OutlinedButton(onClick = { confirmWipe = true }, Modifier.fillMaxWidth(), colors = androidx.compose.material3.ButtonDefaults.outlinedButtonColors(contentColor = MaterialTheme.colorScheme.error)) {
                     Icon(Icons.Filled.DeleteForever, null); Text(tr(" Supprimer toutes mes données", " Delete all my data"))
                 }
             }

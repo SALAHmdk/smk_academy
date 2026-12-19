@@ -17,7 +17,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.History
 import androidx.compose.material.icons.filled.Insights
-import androidx.compose.material3.FilterChip
+import com.smktech.livareo.ui.components.FilterChip
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -94,10 +94,10 @@ fun HistoryScreen(nav: NavHostController, vm: HistoryViewModel = hiltViewModel()
     var tab by remember { mutableIntStateOf(0) }
     Scaffold(topBar = { LivareoTopBar(tr("Historique", "History"), onBack = { nav.popBackStack() }) }) { pad ->
         Column(Modifier.fillMaxSize().padding(pad)) {
-            TabRow(tab) {
-                Tab(tab == 0, { tab = 0 }, text = { Text(tr("Tournées", "Routes")) })
-                Tab(tab == 1, { tab = 1 }, text = { Text(tr("Événements", "Events")) })
-            }
+            com.smktech.livareo.ui.components.SegmentedControl(
+                listOf(tr("Tournées", "Routes"), tr("Événements", "Events")), tab, { tab = it },
+                Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+            )
             val list = tours
             if (tab == 0) {
                 if (list != null && list.isEmpty()) EmptyState(Icons.Filled.History, tr("Aucune tournée", "No route yet"), tr("Vos tournées passées apparaîtront ici.", "Past routes will appear here."))

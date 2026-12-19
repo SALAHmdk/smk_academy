@@ -9,9 +9,6 @@ import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.Route
 import androidx.compose.material3.Icon
-import androidx.compose.material3.NavigationBar
-import androidx.compose.material3.NavigationBarItem
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -54,6 +51,30 @@ import com.smktech.livareo.ui.screens.ToursScreen
 import com.smktech.livareo.ui.screens.VoiceScreen
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.serialization.Serializable
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.smktech.livareo.ui.theme.LocalAppleColors
 
 object Routes {
     @Serializable data object Home
@@ -108,28 +129,8 @@ fun LivareoNavHost(nav: NavHostController = rememberNavController()) {
     LaunchedEffect(sharedUris, sharedText) {
         if (sharedUris.isNotEmpty() || sharedText != null) nav.navigate(Routes.Import(shared = true))
     }
-    Scaffold(
-        bottomBar = {
-            if (showBar) NavigationBar {
-                tabs.forEach { t ->
-                    val selected = dest?.hierarchy?.any { it.hasRoute(t.route::class) } == true
-                    NavigationBarItem(
-                        selected = selected,
-                        onClick = {
-                            nav.navigate(t.route) {
-                                popUpTo(nav.graph.findStartDestination().id) { saveState = true }
-                                launchSingleTop = true
-                                restoreState = true
-                            }
-                        },
-                        icon = { Icon(t.icon, contentDescription = null) },
-                        label = { Text(tr(t.fr, t.en)) },
-                    )
-                }
-            }
-        },
-    ) { padding ->
-        NavHost(nav, startDestination = Routes.Home, modifier = Modifier.padding(bottom = if (showBar) padding.calculateBottomPadding() else androidx.compose.ui.unit.Dp(0f))) {
+    Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
+        NavHost(nav, startDestination = Routes.Home, modifier = Modifier.fillMaxSize().padding(bottom = if (showBar) FloatingTabBarInset else 0.dp)) {
             composable<Routes.Home> { HomeScreen(nav) }
             composable<Routes.Tours> { ToursScreen(nav) }
             composable<Routes.Scanner> { ScannerHubScreen(nav) }
@@ -153,6 +154,53 @@ fun LivareoNavHost(nav: NavHostController = rememberNavController()) {
             composable<Routes.Settings> { SettingsScreen(nav) }
             composable<Routes.About> { AboutScreen(nav) }
             composable<Routes.Privacy> { PrivacyScreen(nav) }
+        }
+        if (showBar) FloatingTabBar(
+            selected = tabs.indexOfFirst { t -> dest?.hierarchy?.any { it.hasRoute(t.route::class) } == true },
+            onSelect = { t ->
+                nav.navigate(t.route) {
+                    popUpTo(nav.graph.findStartDestination().id) { saveState = true }
+                    launchSingleTop = true
+                    restoreState = true
+                }
+            },
+            modifier = Modifier.align(Alignment.BottomCenter),
+        )
+    }
+}
+
+/** Hauteur réservée sous le contenu pour la barre d'onglets flottante (hors barre système). */
+private val FloatingTabBarInset = 84.dp
+
+/**
+ * Barre d'onglets façon iOS (Liquid Glass) : îlot en forme de gélule qui flotte au-dessus du
+ * contenu, matériau translucide, symboles pleins teintés pour l'onglet actif, gris sinon.
+ */
+@Composable
+private fun FloatingTabBar(selected: Int, onSelect: (Tab) -> Unit, modifier: Modifier = Modifier) {
+    val apple = LocalAppleColors.current
+    Box(modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 16.dp, vertical = 8.dp)) {
+        Row(
+            Modifier.fillMaxWidth().height(64.dp)
+                .shadow(18.dp, CircleShape, ambientColor = Color.Black.copy(alpha = 0.10f), spotColor = Color.Black.copy(alpha = 0.16f))
+                .clip(CircleShape).background(apple.glass).border(0.5.dp, apple.glassBorder, CircleShape)
+                .selectableGroup().padding(horizontal = 6.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            tabs.forEachIndexed { i, t ->
+                val active = i == selected
+                val color = if (active) MaterialTheme.colorScheme.primary else apple.secondaryLabel
+                Column(
+                    Modifier.weight(1f).fillMaxHeight().padding(vertical = 6.dp).clip(CircleShape)
+                        .background(if (active) MaterialTheme.colorScheme.primary.copy(alpha = 0.12f) else Color.Transparent)
+                        .selectable(selected = active, role = Role.Tab, onClick = { onSelect(t) }),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.Center,
+                ) {
+                    Icon(t.icon, contentDescription = null, tint = color, modifier = Modifier.size(24.dp))
+                    Text(tr(t.fr, t.en), color = color, style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp), maxLines = 1)
+                }
+            }
         }
     }
 }

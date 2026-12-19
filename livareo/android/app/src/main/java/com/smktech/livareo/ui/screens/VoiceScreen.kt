@@ -15,17 +15,17 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Send
 import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.filled.Stop
-import androidx.compose.material3.Button
+import com.smktech.livareo.ui.components.Button
 import androidx.compose.material3.FilledIconButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.OutlinedTextField
+import com.smktech.livareo.ui.components.OutlinedButton
+import androidx.compose.material3.TextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
+import com.smktech.livareo.ui.components.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -182,7 +182,7 @@ fun VoiceScreen(tourId: String, nav: NavHostController, vm: VoiceViewModel = hil
                 alts.forEach { a -> TextButton(onClick = { vm.handle(tourId, a) }) { Text(a) } }
             }
             Row(verticalAlignment = Alignment.CenterVertically) {
-                OutlinedTextField(typed, { typed = it }, Modifier.weight(1f), label = { Text(tr("Ou tapez une commande", "Or type a command")) })
+                TextField(typed, { typed = it }, Modifier.weight(1f), label = { Text(tr("Ou tapez une commande", "Or type a command")) }, shape = MaterialTheme.shapes.medium, colors = com.smktech.livareo.ui.components.appleFieldColors())
                 IconButton(onClick = { if (typed.isNotBlank()) { vm.handle(tourId, typed); typed = "" } }) { Icon(Icons.AutoMirrored.Filled.Send, tr("Envoyer", "Send")) }
             }
             if (busy) androidx.compose.material3.LinearProgressIndicator(Modifier.fillMaxWidth())

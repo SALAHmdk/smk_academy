@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
@@ -49,26 +50,26 @@ import androidx.compose.material.icons.filled.UploadFile
 import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material.icons.filled.DocumentScanner
 import androidx.compose.material.icons.filled.FactCheck
-import androidx.compose.material3.AssistChip
-import androidx.compose.material3.Button
+import com.smktech.livareo.ui.components.AssistChip
+import com.smktech.livareo.ui.components.Button
 import androidx.compose.material3.DatePicker
 import androidx.compose.material3.DatePickerDialog
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
-import androidx.compose.material3.ExtendedFloatingActionButton
-import androidx.compose.material3.FilterChip
+import com.smktech.livareo.ui.components.ExtendedFloatingActionButton
+import com.smktech.livareo.ui.components.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
-import androidx.compose.material3.OutlinedButton
+import com.smktech.livareo.ui.components.OutlinedButton
 import androidx.compose.material3.PrimaryTabRow
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Switch
+import com.smktech.livareo.ui.components.Switch
 import androidx.compose.material3.Tab
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
+import com.smktech.livareo.ui.components.TextButton
 import androidx.compose.material3.TimePicker
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.rememberDatePickerState
@@ -162,17 +163,16 @@ fun ToursScreen(nav: NavHostController, vm: ToursViewModel = hiltViewModel()) {
     val templates by vm.templates.collectAsStateWithLifecycle()
     var toDelete by remember { mutableStateOf<TourEntity?>(null) }
     Scaffold(
-        topBar = { LivareoTopBar(tr("Tournées", "Routes")) },
+        topBar = { com.smktech.livareo.ui.components.BrandTopBar(tr("Tournées", "Routes")) },
         floatingActionButton = {
             ExtendedFloatingActionButton(onClick = { nav.navigate(Routes.TourEdit()) }, icon = { Icon(Icons.Filled.Add, null) }, text = { Text(tr("Nouvelle tournée", "New route")) })
         },
     ) { pad ->
         Column(Modifier.padding(pad)) {
-            PrimaryTabRow(selectedTabIndex = tab) {
-                listOf(tr("En cours", "Current"), tr("Archivées", "Archived"), tr("Modèles", "Templates")).forEachIndexed { i, t ->
-                    Tab(selected = tab == i, onClick = { tab = i }, text = { Text(t) })
-                }
-            }
+            com.smktech.livareo.ui.components.SegmentedControl(
+                listOf(tr("En cours", "Current"), tr("Archivées", "Archived"), tr("Modèles", "Templates")), tab, { tab = it },
+                Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+            )
             val list = when (tab) { 0 -> active; 1 -> archived; else -> templates }
             if (list == null) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) { repeat(3) { com.smktech.livareo.ui.components.SkeletonBlock(84.dp) } }
@@ -593,27 +593,33 @@ fun TourDetailScreen(tourId: String, nav: NavHostController, vm: TourDetailViewM
         val ordered = t.ordered
         LazyColumn(Modifier.padding(pad), contentPadding = PaddingValues(16.dp, 8.dp, 16.dp, 100.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             item {
-                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    StatTile(tr("Arrêts", "Stops"), t.total.toString(), Modifier.weight(1f))
-                    StatTile(tr("Distance", "Distance"), formatKm(t.tour.plannedDistanceM), Modifier.weight(1f), hint = if (t.tour.approximate) tr("Approximative", "Approx.") else null)
-                    StatTile(tr("Conduite", "Driving"), formatDuration(t.tour.plannedDrivingSec), Modifier.weight(1f))
-                    StatTile(tr("Fin", "End"), t.tour.plannedEndEpoch?.toLocalTimeText() ?: "—", Modifier.weight(1f))
+                SectionCard {
+                    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        com.smktech.livareo.ui.components.Metric(tr("Arrêts", "Stops"), t.total.toString(), Modifier.weight(1f))
+                        com.smktech.livareo.ui.components.Metric(tr("Distance", "Distance"), formatKm(t.tour.plannedDistanceM), Modifier.weight(1.3f), hint = if (t.tour.approximate) tr("Approximative", "Approx.") else null)
+                        com.smktech.livareo.ui.components.Metric(tr("Conduite", "Driving"), formatDuration(t.tour.plannedDrivingSec), Modifier.weight(1.3f))
+                        com.smktech.livareo.ui.components.Metric(tr("Fin", "End"), t.tour.plannedEndEpoch?.toLocalTimeText() ?: "—", Modifier.weight(1f))
+                    }
                 }
             }
             item {
-                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                    AssistChip(onClick = { nav.navigate(Routes.Optimize(tourId)) }, enabled = ordered.any { !it.status.isFinal } && !t.tour.isTemplate,
-                        label = { Text(if (t.tour.isActive) tr("Réoptimiser", "Re-optimise") else tr("Optimiser", "Optimise")) }, leadingIcon = { Icon(Icons.Filled.AutoAwesome, null) })
-                    AssistChip(onClick = { nav.navigate(Routes.TourMap(tourId)) }, label = { Text(tr("Carte", "Map")) }, leadingIcon = { Icon(Icons.Filled.Map, null) })
-                    AssistChip(onClick = { nav.navigate(Routes.Loading(tourId)) }, label = { Text(tr("Chargement", "Loading")) }, leadingIcon = { Icon(Icons.Filled.Inventory2, null) })
-                    AssistChip(onClick = { reorder = !reorder }, label = { Text(if (reorder) tr("Terminer", "Done") else tr("Réorganiser", "Reorder")) }, leadingIcon = { Icon(Icons.Filled.SwapVert, null) })
-                    if (!t.tour.isTemplate) {
-                        when (t.tour.status) {
-                            TourStatus.IN_PROGRESS -> AssistChip(onClick = { vm.setStatus(TourStatus.PAUSED) }, label = { Text(tr("Pause", "Pause")) }, leadingIcon = { Icon(Icons.Filled.Pause, null) })
-                            TourStatus.PAUSED -> AssistChip(onClick = { vm.setStatus(TourStatus.IN_PROGRESS) }, label = { Text(tr("Reprendre", "Resume")) }, leadingIcon = { Icon(Icons.Filled.PlayArrow, null) })
-                            else -> {}
-                        }
-                        AssistChip(onClick = { nav.navigate(Routes.Driver(tourId)) }, enabled = t.remaining > 0, label = { Text(tr("Mode livreur", "Driver mode")) }, leadingIcon = { Icon(Icons.Filled.LocalShipping, null) })
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    com.smktech.livareo.ui.components.QuickAction(Icons.Filled.AutoAwesome, if (t.tour.isActive) tr("Réoptimiser", "Re-optimise") else tr("Optimiser", "Optimise"),
+                        { nav.navigate(Routes.Optimize(tourId)) }, Modifier.weight(1f), enabled = ordered.any { !it.status.isFinal } && !t.tour.isTemplate)
+                    com.smktech.livareo.ui.components.QuickAction(Icons.Filled.Map, tr("Carte", "Map"), { nav.navigate(Routes.TourMap(tourId)) }, Modifier.weight(1f))
+                    com.smktech.livareo.ui.components.QuickAction(Icons.Filled.Inventory2, tr("Chargement", "Loading"), { nav.navigate(Routes.Loading(tourId)) }, Modifier.weight(1f))
+                    com.smktech.livareo.ui.components.QuickAction(Icons.Filled.SwapVert, if (reorder) tr("Terminer", "Done") else tr("Réorganiser", "Reorder"), { reorder = !reorder }, Modifier.weight(1f))
+                }
+            }
+            if (!t.tour.isTemplate) item {
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Button(onClick = { nav.navigate(Routes.Driver(tourId)) }, enabled = t.remaining > 0, modifier = Modifier.weight(1f).heightIn(min = 54.dp)) {
+                        Icon(Icons.Filled.LocalShipping, null); Spacer(Modifier.width(8.dp)); Text(tr("Mode livreur", "Driver mode"))
+                    }
+                    when (t.tour.status) {
+                        TourStatus.IN_PROGRESS -> OutlinedButton(onClick = { vm.setStatus(TourStatus.PAUSED) }, modifier = Modifier.heightIn(min = 54.dp)) { Icon(Icons.Filled.Pause, null); Spacer(Modifier.width(6.dp)); Text(tr("Pause", "Pause")) }
+                        TourStatus.PAUSED -> OutlinedButton(onClick = { vm.setStatus(TourStatus.IN_PROGRESS) }, modifier = Modifier.heightIn(min = 54.dp)) { Icon(Icons.Filled.PlayArrow, null); Spacer(Modifier.width(6.dp)); Text(tr("Reprendre", "Resume")) }
+                        else -> {}
                     }
                 }
             }

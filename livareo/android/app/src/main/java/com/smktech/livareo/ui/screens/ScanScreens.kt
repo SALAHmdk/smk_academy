@@ -42,18 +42,18 @@ import androidx.compose.material.icons.filled.QrCodeScanner
 import androidx.compose.material.icons.filled.UploadFile
 import androidx.compose.material.icons.filled.Inventory2
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
+import com.smktech.livareo.ui.components.Button
 import androidx.compose.material3.Checkbox
-import androidx.compose.material3.FilterChip
+import com.smktech.livareo.ui.components.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
+import com.smktech.livareo.ui.components.OutlinedButton
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Switch
+import com.smktech.livareo.ui.components.Switch
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
+import com.smktech.livareo.ui.components.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -142,7 +142,7 @@ fun TourPicker(selected: String?, onSelect: (String) -> Unit, vm: TourPickerView
 
 @Composable
 fun ScannerHubScreen(nav: NavHostController) {
-    Scaffold(topBar = { LivareoTopBar(tr("Scanner", "Scan")) }) { pad ->
+    Scaffold(topBar = { com.smktech.livareo.ui.components.BrandTopBar(tr("Scanner", "Scan")) }) { pad ->
         Column(Modifier.padding(pad).padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             SectionCard(onClick = { nav.navigate(Routes.Ocr()) }) {
                 SettingRow(tr("Scanner des adresses (OCR)", "Scan addresses (OCR)"), tr("Étiquettes, bons de livraison, listes, captures d'écran, PDF numérisés. Reconnaissance sur l'appareil.", "Labels, delivery notes, lists, screenshots, scanned PDFs. On-device recognition."), Icons.Filled.DocumentScanner)

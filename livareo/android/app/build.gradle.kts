@@ -26,8 +26,8 @@ android {
         applicationId = "com.smktech.livareo"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
         // Téléphones ARM 64/32 bits + x86_64 (émulateurs) ; x86 32 bits exclu (aucun appareil actuel).
@@ -96,6 +96,8 @@ android {
             // Robolectric télécharge android-all depuis le miroir Google de Maven Central (pas de redirection).
             it.systemProperty("robolectric.dependency.repo.url", "https://maven-central.storage-download.googleapis.com/maven2")
             it.maxHeapSize = "3g"
+            // Captures d'écran de contrôle du design : ./gradlew testDebugUnitTest -Pscreenshots=true --tests "*ScreenshotTest*"
+            it.systemProperty("livareo.screenshots", (project.findProperty("screenshots") ?: "false").toString())
         }
     }
     lint {

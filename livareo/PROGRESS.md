@@ -44,6 +44,16 @@ Projet mené en cinq phases. Mis à jour à la fin de chaque phase.
 * Intégration continue GitHub Actions, documentation (README, installation, services/coûts),
   rapport de tests, liste des fonctionnalités.
 
+## Phase 6 — Version 1.1.0 ✅ (19/12/2026)
+
+* Recherche d'adresse multi-sources (IGN → téléphone/Google → Photon → lieux IGN), nettoyage de la saisie,
+  fusion et classement des réponses, plus de mise en cache des échecs.
+* Design Apple (HIG) : thème, police Inter, composants (boutons, interrupteurs, curseur, puces, contrôle
+  segmenté, actions rapides, listes groupées), barre d'onglets flottante, accueil et détail de tournée revus.
+* Mise à jour sans désinstallation : versionCode 2, même clé de signature vérifiée, base inchangée,
+  test de garde contre toute migration destructive, carte « Nouveautés » après mise à jour.
+* 69 tests réussis, lint sans erreur, APK + AAB compilés (voir `TEST_REPORT.md`, `CHANGELOG.md`).
+
 ## Suite recommandée
 
 1. **Essai sur téléphones réels** (au moins un Android 8, un Android 14+) : caméra, micro, GPS, carte,

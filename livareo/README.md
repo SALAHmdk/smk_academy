@@ -3,7 +3,7 @@
 Application Android native d'optimisation de tournées de livraison du dernier kilomètre.
 Éditeur et développeur : **SMKTECH**. © SMKTECH — Tous droits réservés.
 
-* Paquet : `com.smktech.livareo` — version 1.0.0 (code 1)
+* Paquet : `com.smktech.livareo` — version 1.1.0 (code 2) — voir `CHANGELOG.md`
 * Android 8.0 minimum (API 26), cible Android 16 (API 36)
 * Français (langue principale) et anglais
 
@@ -16,7 +16,7 @@ Application Android native d'optimisation de tournées de livraison du dernier k
 livareo/
 ├── android/          Projet Android Studio (Kotlin, Jetpack Compose, Gradle KTS)
 ├── backend/          API FastAPI + PostgreSQL/PostGIS + OSRM + VROOM (Docker Compose), facultatif
-├── branding/         Logos officiels fournis (Livaréo, SMKTECH), licence de la police Manrope
+├── branding/         Logos officiels fournis (Livaréo, SMKTECH), licences des polices (Inter, OFL 1.1)
 ├── tools/            Script de génération des icônes et de l'écran de démarrage à partir du logo officiel
 ├── docs/             Installation sur téléphone, services, clés, quotas et coûts
 ├── FONCTIONNALITES.md  Ce qui est réellement terminé, et les limites connues
@@ -61,8 +61,27 @@ Sorties :
 * `app/build/outputs/apk/release/` — APK release
 * `app/build/outputs/bundle/release/app-release.aab` — bundle pour Google Play
 
-**Signature** : sans clé de production, la variante release est signée avec la clé de débogage locale
-(installable pour des essais, non publiable). Pour signer en production, créez
+**Signature et mises à jour** : Android n'accepte une mise à jour par-dessus une version installée que si
+elle porte le **même identifiant**, un **versionCode supérieur** et la **même clé de signature**. Les
+versions 1.0.0 et 1.1.0 sont signées avec la même clé de test (empreinte SHA-256
+`EE:FF:12:07:8A:AB:F5:CA:3D:09:01:85:FB:E9:47:B8:93:1E:F4:28:E8:21:26:12:02:1D:A5:2F:EE:85:72:97`).
+Ce fichier de clé (`livareo-cle-de-test.keystore`, remis à SMKTECH hors du dépôt Git) doit être réutilisé
+pour toutes les versions de test suivantes, sinon les téléphones refuseront la mise à jour :
+
+```properties
+# android/keystore.properties (ignoré par Git)
+storeFile=/chemin/vers/livareo-cle-de-test.keystore
+storePassword=android
+keyAlias=androiddebugkey
+keyPassword=android
+```
+
+Cette clé de test n'est pas confidentielle (mot de passe standard Android) : elle convient aux essais, pas à
+Google Play. Pour la publication, créez une clé de production (voir `docs/CONFIGURATION_ET_COUTS.md`,
+section 4) ; les testeurs déjà équipés devront alors réinstaller une fois, après export de leurs données.
+Avant chaque livraison, vérifiez l'empreinte : `apksigner verify --print-certs livareo-x.y.z-universal.apk`.
+
+Pour signer en production, créez
 `android/keystore.properties` (ignoré par Git) :
 
 ```properties
@@ -88,7 +107,7 @@ python3 livareo/tools/generate_brand_assets.py   # nécessite Pillow et NumPy
 
 Couleurs : Navy `#081E33`, Bleu `#087EBE` (interactif), Turquoise `#3DE8BA`, fond clair `#F5F7FA`,
 texte `#111827` ; vert = livré, orange = à risque, rouge = retard/erreur (toujours accompagnés d'un
-libellé). Police Manrope (SIL OFL 1.1).
+libellé). Police Inter (SIL OFL 1.1, rsms.me/inter), design inspiré des recommandations Apple (HIG).
 
 ## Configuration
 

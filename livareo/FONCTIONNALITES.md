@@ -1,4 +1,4 @@
-# Livaréo 1.0.0 — fonctionnalités réellement terminées
+# Livaréo 1.1.0 — fonctionnalités réellement terminées
 
 Légende : ✅ terminé et compilé, couvert par un test automatisé · 🟢 terminé et compilé, **non testé sur un
 téléphone réel** (aucun appareil ni émulateur disponible dans l'environnement de développement) ·
@@ -75,6 +75,9 @@ Aucun écran ne contient de bouton sans action. Les données de démonstration s
 | Fonction | État |
 |---|---|
 | Autocomplétion, géocodage, géocodage inverse Géoplateforme IGN, cache 30 jours, temporisation 350 ms | ✅ analyse des réponses · 🟢 appels réels |
+| **1.1.0** Recherche en cascade : IGN → géocodeur du téléphone (Google, sans clé) → Photon/OpenStreetMap → lieux nommés IGN ; arrêt dès un résultat sûr ; source injoignable sans blocage | ✅ (6 tests avec sources simulées) · 🟢 appels réels |
+| **1.1.0** Nettoyage de la saisie (étage, bâtiment, appartement, CEDEX, BP, téléphone, résidence), abréviations développées, variante sans accents, variante voie seule | ✅ (5 tests) |
+| **1.1.0** Fusion des réponses : accord entre sources = confiance accrue ; numéro et code postal saisis en tête ; résultat vide jamais mis en cache | ✅ |
 | Vérification du numéro ; ambiguïtés jamais corrigées en silence ; correction manuelle | ✅ (4 tests) |
 | Recherche internationale optionnelle (Photon) | 🟢 |
 
@@ -127,7 +130,9 @@ Aucun écran ne contient de bouton sans action. Les données de démonstration s
 
 | Fonction | État |
 |---|---|
-| 22 écrans ; Material 3 ; thème clair/sombre/auto ; Manrope ; français/anglais ; retour haptique réglable ; squelettes de chargement | ✅ démarrage + parcours testés |
+| 22 écrans ; thème clair/sombre/auto ; français/anglais ; retour haptique réglable ; squelettes de chargement | ✅ démarrage + parcours testés |
+| **1.1.0** Design inspiré d'Apple (HIG) : grands titres, listes groupées, barre d'onglets flottante translucide, boutons en gélule sans effet d'onde (léger assombrissement au toucher), interrupteurs, curseur et contrôle segmenté façon iOS, police Inter (OFL), fonds noirs et gris anthracite en sombre | ✅ captures clair/sombre générées · 🟢 rendu sur téléphone réel |
+| **1.1.0** Mise à jour par-dessus la version précédente sans perte de données (même clé, schéma de base inchangé, migration destructive interdite par un test) ; carte « Nouveautés » une fois après mise à jour | ✅ (2 tests de garde) · 🟢 installation réelle par-dessus 1.0.0 |
 | Icônes adaptatives, monochrome, écran de démarrage générés depuis le logo officiel ; logo SMKTECH sur démarrage, profil, à propos | ✅ |
 | Autorisations demandées au moment du besoin ; aucun suivi caché | 🟢 |
 | Jeton chiffré (Android Keystore), HTTPS imposé, sauvegarde désactivée, journaux retirés en release | 🟢 |

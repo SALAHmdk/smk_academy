@@ -1,4 +1,39 @@
-# Rapport de tests — Livaréo 1.0.0
+# Rapport de tests — Livaréo
+
+## Version 1.1.0 (19/12/2026)
+
+### Exécuté
+
+| Vérification | Résultat |
+|---|---|
+| `./gradlew clean assembleDebug testDebugUnitTest lintDebug assembleRelease` | ✅ BUILD SUCCESSFUL (3 min 06 s) |
+| `./gradlew bundleRelease` (invocation séparée) | ✅ BUILD SUCCESSFUL (1 min 13 s) |
+| Tests JVM/Robolectric | ✅ **69 / 69 réussis**, 0 échec ; 2 tests de captures ignorés par défaut (activés avec `-Pscreenshots=true`, exécutés à part : ✅) |
+| Lint | ✅ 0 erreur, 15 avertissements de style (`UseKtx`, `AutoboxingStateCreation`) |
+| Backend `pytest` (code inchangé) | ✅ 10 / 10 |
+| Signature des 5 APK 1.1.0 comparée à la 1.0.0 (`apksigner verify --print-certs`) | ✅ **même certificat** (SHA-256 `eeff1207…72 97`), versionCode 2 > 1, même identifiant `com.smktech.livareo` |
+| Schéma de base de données | ✅ inchangé (version 1, `schemas/…/1.json` identique) : aucune migration nécessaire |
+
+Nouveaux tests :
+
+| Classe | Tests | Couverture |
+|---|---|---|
+| AddressNormalizerTest | 5 | retrait étage/bâtiment/appartement/CEDEX/téléphone/« France », ligne « Résidence » ignorée, abréviations, numéro et code postal ; **un défaut trouvé et corrigé** : « rue du Bal » perdait « Bal » |
+| GeocodingChainTest | 6 | repli vers la source suivante, arrêt dès un résultat sûr, source hors ligne sans blocage, tout hors ligne = erreur explicite, résultat vide non mis en cache, accord entre sources, classement numéro/code postal, cache |
+| UpgradeSafetyTest | 2 | chaque version de schéma exportée ; migration destructive interdite ; migrations obligatoires si la version de base augmente |
+| ScreenshotLightTest / ScreenshotDarkTest | 2 | parcours réel avec une tournée fictive, 12 captures en clair et 12 en sombre (aperçus dans `docs/apercu-1.1.0-*.png`) |
+
+### Non exécuté
+
+| Élément | Statut |
+|---|---|
+| Installation réelle de la 1.1.0 **par-dessus** la 1.0.0 sur un téléphone | ⚠️ non testé faute d'appareil ; les trois conditions d'Android (identifiant, versionCode, certificat) sont vérifiées ci-dessus |
+| Appels réels aux sources d'adresses (IGN, géocodeur Google du téléphone, Photon) | ❌ non joignables depuis l'environnement de build ; logique testée avec des sources simulées |
+| Rendu exact sur téléphone (ombres, translucidité de la barre d'onglets) | ⚠️ captures produites par Robolectric (rendu logiciel : les ombres n'y apparaissent pas) |
+
+---
+
+## Version 1.0.0 (18/12/2026)
 
 Date : 19/12/2026. Environnement : conteneur Linux, Java 21, Gradle 8.14.3, AGP 8.13.2, Kotlin 2.2.21,
 SDK Android 36. **Aucun appareil ni émulateur n'était disponible** (pas de virtualisation matérielle).

@@ -69,6 +69,8 @@ data class AppSettings(
     val keepScanPhotos: Boolean = false,
     val retentionDays: Int = 90,
     val recordProofLocation: Boolean = true,
+    /** Dernière version dont les nouveautés ont été vues (0 = jamais : installation antérieure à 1.1.0). */
+    val lastSeenVersionCode: Int = 0,
 ) {
     /** true si l'URL OSRM est le serveur public de démonstration (réservé aux tests). */
     val usesDemoOsrm: Boolean get() = osrmUrl.contains("router.project-osrm.org")
@@ -117,6 +119,7 @@ class SettingsRepository @Inject constructor(@ApplicationContext private val con
         val keepPhotos = booleanPreferencesKey("keep_scan_photos")
         val retention = intPreferencesKey("retention_days")
         val proofLocation = booleanPreferencesKey("proof_location")
+        val lastSeen = intPreferencesKey("last_seen_version")
     }
 
     val settings: Flow<AppSettings> = context.dataStore.data.map { p ->
@@ -156,6 +159,7 @@ class SettingsRepository @Inject constructor(@ApplicationContext private val con
             keepScanPhotos = p[K.keepPhotos] ?: d.keepScanPhotos,
             retentionDays = p[K.retention] ?: d.retentionDays,
             recordProofLocation = p[K.proofLocation] ?: d.recordProofLocation,
+            lastSeenVersionCode = p[K.lastSeen] ?: d.lastSeenVersionCode,
         )
     }
 
@@ -198,6 +202,7 @@ class SettingsRepository @Inject constructor(@ApplicationContext private val con
             p[K.keepPhotos] = s.keepScanPhotos
             p[K.retention] = s.retentionDays
             p[K.proofLocation] = s.recordProofLocation
+            p[K.lastSeen] = s.lastSeenVersionCode
         }
     }
 

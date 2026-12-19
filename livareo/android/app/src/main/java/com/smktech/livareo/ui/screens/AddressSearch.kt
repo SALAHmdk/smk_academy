@@ -17,7 +17,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.TextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -63,7 +63,7 @@ class AddressSearchViewModel @Inject constructor(private val geocoding: Geocodin
             .mapLatest { q -> runCatching { geocoding.search(q, near, international) } }
             .onEach { r ->
                 _ui.value = r.fold(
-                    { _ui.value.copy(loading = false, results = it, error = if (it.isEmpty()) "Aucune adresse trouvée." else null) },
+                    { _ui.value.copy(loading = false, results = it, error = if (it.isEmpty()) "Aucune adresse trouvée, même sans étage ni bâtiment. Vérifiez la ville ou placez le point sur la carte." else null) },
                     { _ui.value.copy(loading = false, results = emptyList(), error = "Recherche indisponible (hors connexion ?). Vous pouvez enregistrer l'adresse et la valider plus tard.") },
                 )
             }.launchIn(viewModelScope)
@@ -88,7 +88,8 @@ fun AddressSearchField(
     val ui by vm.ui.collectAsStateWithLifecycle()
     val text = if (ui.query.isEmpty() && initial.isNotEmpty() && ui.results.isEmpty()) initial else ui.query
     Column(modifier.fillMaxWidth()) {
-        OutlinedTextField(
+        TextField(
+            colors = com.smktech.livareo.ui.components.appleFieldColors(),
             value = text, onValueChange = { vm.onQuery(it); onTextChange(it) },
             label = { Text(label) }, singleLine = true, modifier = Modifier.fillMaxWidth(), shape = MaterialTheme.shapes.medium,
             leadingIcon = { Icon(Icons.Filled.Search, null) },
@@ -101,7 +102,7 @@ fun AddressSearchField(
             supportingText = ui.error?.let { { Text(it) } },
         )
         if (ui.results.isNotEmpty()) {
-            Surface(shape = MaterialTheme.shapes.medium, tonalElevation = 3.dp, shadowElevation = 4.dp, modifier = Modifier.fillMaxWidth()) {
+            Surface(shape = MaterialTheme.shapes.large, color = com.smktech.livareo.ui.theme.LocalAppleColors.current.cell, shadowElevation = 6.dp, modifier = Modifier.fillMaxWidth().padding(top = 6.dp)) {
                 Column {
                     ui.results.forEachIndexed { i, c ->
                         Row(
@@ -118,13 +119,14 @@ fun AddressSearchField(
                                         "street" -> tr("Voie (numéro non trouvé)", "Street only (number not found)")
                                         "locality" -> tr("Lieu-dit", "Locality")
                                         "municipality" -> tr("Commune", "Town")
+                                        "poi" -> tr("Lieu ou entreprise", "Place or business")
                                         else -> c.type
                                     } + " · " + c.provider,
                                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 )
                             }
                         }
-                        if (i < ui.results.lastIndex) HorizontalDivider()
+                        if (i < ui.results.lastIndex) com.smktech.livareo.ui.components.RowSeparator(start = 46.dp)
                     }
                 }
             }

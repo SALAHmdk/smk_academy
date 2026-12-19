@@ -56,7 +56,7 @@ class MainViewModel @Inject constructor(
         s
     }.stateIn(viewModelScope, SharingStarted.Eagerly, null)
 
-    fun finishOnboarding() = viewModelScope.launch { repo.update { it.copy(onboardingDone = true) } }
+    fun finishOnboarding() = viewModelScope.launch { repo.update { it.copy(onboardingDone = true, lastSeenVersionCode = BuildConfig.VERSION_CODE) } }
 }
 
 @AndroidEntryPoint

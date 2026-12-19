@@ -11,13 +11,32 @@ compte, sans clé et sans abonnement.
 | **Géoplateforme IGN** (`https://data.geopf.fr/geocodage/`) | Autocomplétion, géocodage, géocodage inverse des adresses françaises | Non | Gratuit (service public) | Limite de fréquence (environ 50 requêtes/s par IP, susceptible d'évoluer). Données Base Adresse Nationale sous Licence Ouverte Etalab 2.0. L'application met les résultats en cache 30 jours et attend 350 ms entre deux frappes. |
 | **OpenFreeMap** (`https://tiles.openfreemap.org/styles/liberty`) | Fond de carte vectoriel | Non | Gratuit, usage commercial autorisé | Pas de garantie de service (projet communautaire financé par dons). Attribution obligatoire « © OpenStreetMap contributors », affichée sur la carte. Auto-hébergeable si nécessaire. |
 | **OSRM, serveur public de démonstration** (`https://router.project-osrm.org/`) | Temps de trajet et distances routières, tracé de l'itinéraire | Non | Gratuit | **Réservé aux tests** : aucune garantie, débit limité, interdit pour un usage de production intensif. L'application affiche un avertissement tant que ce serveur est configuré. À remplacer par le serveur OSRM de SMKTECH (section 3). |
-| **Photon** (`https://photon.komoot.io`) | Recherche d'adresses hors de France (option) | Non | Gratuit | Usage modéré uniquement. Données OpenStreetMap (ODbL). |
+| **Géocodeur du téléphone** (`android.location.Geocoder`) | 2ᵉ source de recherche d'adresses quand l'IGN ne trouve pas (adresses récentes, lieux-dits, entreprises) | Non | Gratuit | Sur les téléphones dotés des services Google, la requête est traitée par le service de géocodage de Google, sans clé ni facturation pour SMKTECH. Absent sur certains appareils sans Play Store : il est alors ignoré. |
+| **Photon** (`https://photon.komoot.io`) | 3ᵉ source (et recherche hors de France) | Non | Gratuit | Usage modéré : l'application ne lui envoie que les deux formes les plus fidèles d'une adresse, et seulement si les sources précédentes n'ont rien donné de sûr. Données OpenStreetMap (ODbL). |
+| **Géoplateforme IGN, index des lieux** | 4ᵉ source : noms de lieux (zone d'activité, mairie, commerce) | Non | Gratuit | Même service et mêmes conditions que la ligne IGN ci-dessus. |
 | **ML Kit** (reconnaissance de texte latin, codes-barres) | OCR des étiquettes, lecture des codes-barres | Non | Gratuit | Modèles intégrés à l'APK, **traitement entièrement local**, aucune image envoyée. |
 | **Reconnaissance vocale Android** | Saisie vocale | Non | Gratuit | Utilise le modèle hors ligne du téléphone s'il est installé, sinon le service vocal Google du téléphone. Aucun enregistrement conservé par Livaréo. |
 | **Synthèse vocale Android** | Annonces | Non | Gratuit | Moteur du téléphone. |
 
 Quand le réseau manque, Livaréo bascule sur des temps estimés à vol d'oiseau (30 km/h, facteur de
 détour 1,3). Le classement est alors **signalé comme approximatif** à l'écran.
+
+### Recherche d'adresse : comment l'application cherche (version 1.1.0)
+
+1. La saisie est nettoyée : étage, bâtiment, appartement, digicode, CEDEX, boîte postale, téléphone et
+   « France » sont retirés ; les abréviations (av., bd, r., St…) sont développées ; une variante sans accents
+   et une variante « voie seule » sont préparées. Rien n'est inventé.
+2. Les sources sont interrogées dans l'ordre (IGN → téléphone → Photon → lieux IGN) et la recherche s'arrête
+   dès qu'un résultat sûr est trouvé (numéro identique, score ≥ 0,8). Une source injoignable n'interrompt pas
+   les suivantes.
+3. Les réponses sont fusionnées : deux sources qui donnent le même point (moins de 40 m) renforcent la
+   confiance ; le numéro demandé et le code postal saisi passent en tête.
+4. Une adresse incertaine n'est jamais acceptée en silence : confirmation, choix entre plusieurs
+   propositions ou placement manuel sur la carte. Un résultat vide n'est pas mis en cache.
+
+**Option payante non activée** : l'API Google Geocoding (clé obligatoire, facturation à l'usage) n'est pas
+nécessaire grâce au géocodeur du téléphone. Si SMKTECH la souhaitait un jour, elle devrait passer par le
+serveur SMKTECH (clé jamais intégrée à l'APK).
 
 ## 2. Moteur d'optimisation
 
