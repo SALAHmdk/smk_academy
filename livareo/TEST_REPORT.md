@@ -13,12 +13,13 @@
 | Lint | ✅ 0 erreur, 14 avertissements de style |
 | Signature (`apksigner verify --print-certs`) | ✅ même certificat que 1.0.0 et 1.1.0 (SHA-256 `eeff1207…72 97`), versionCode 3, identifiant `com.smktech.livareo` |
 | Schéma de base de données | ✅ inchangé (version 1) |
+| Service d'imagerie IGN réellement interrogé avec l'adresse exacte de l'application (`curl`, Lyon centre) | ✅ HTTP 200, `image/jpeg` 256×256 aux zooms 18 et 19 ; photo aérienne nette (tuile conservée dans `docs/tuile-ign-lyon-z18.jpg`) |
 
 ### Non exécuté
 
 | Élément | Statut |
 |---|---|
-| Affichage réel des tuiles satellite IGN dans MapLibre | ⚠️ non testé : pas de téléphone ni d'émulateur, et MapLibre ne s'exécute pas sous Robolectric. Le code compile ; le service IGN n'est pas joignable depuis l'environnement de build. |
+| Affichage réel des tuiles satellite IGN dans MapLibre | ⚠️ non testé : pas de téléphone ni d'émulateur, et MapLibre ne s'exécute pas sous Robolectric. Le code compile et le service IGN répond (voir ci-dessus) ; seul le rendu dans l'application reste à voir sur téléphone. |
 | Mise à jour réelle par-dessus la 1.1.0 sur un téléphone | ⚠️ non testé faute d'appareil ; conditions Android vérifiées ci-dessus |
 
 ---
