@@ -61,6 +61,12 @@ Projet mené en cinq phases. Mis à jour à la fin de chaque phase.
 * versionCode 3, même clé de signature, base inchangée : mise à jour par-dessus la 1.1.0.
 * 71 tests réussis (2 captures ignorées par défaut), lint sans erreur, APK + AAB compilés.
 
+## Phase 8 — Version 1.3.0 ✅ (20/12/2026)
+
+* Recherche Google Places (mêmes résultats que Google Maps) avec clé chiffrée de l'utilisateur, test et diagnostic.
+* Classement par mots retrouvés pour les sources gratuites ; libellé « À valider » corrigé.
+* 77 tests réussis, lint sans erreur, APK + AAB compilés et signés avec la même clé.
+
 ## Suite recommandée
 
 1. **Essai sur téléphones réels** (au moins un Android 8, un Android 14+) : caméra, micro, GPS, carte,

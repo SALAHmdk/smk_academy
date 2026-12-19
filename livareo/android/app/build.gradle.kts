@@ -26,8 +26,8 @@ android {
         applicationId = "com.smktech.livareo"
         minSdk = 26
         targetSdk = 36
-        versionCode = 3
-        versionName = "1.2.0"
+        versionCode = 4
+        versionName = "1.3.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
         // Téléphones ARM 64/32 bits + x86_64 (émulateurs) ; x86 32 bits exclu (aucun appareil actuel).
@@ -39,6 +39,9 @@ android {
         buildConfigField("String", "DEFAULT_OSRM_URL", "\"https://router.project-osrm.org/\"")
         // OpenFreeMap : tuiles OpenStreetMap gratuites, usage commercial autorisé, sans clé.
         buildConfigField("String", "DEFAULT_MAP_STYLE", "\"https://tiles.openfreemap.org/styles/liberty\"")
+        // Clé Google Places facultative fournie à la compilation (sinon saisie dans les réglages de l'application).
+        val placesKey = (project.findProperty("livareo.placesApiKey") as String?) ?: System.getenv("LIVAREO_PLACES_API_KEY") ?: ""
+        buildConfigField("String", "PLACES_API_KEY", "\"$placesKey\"")
         // Imagerie aérienne IGN (BD ORTHO®, ~20 cm) : Licence Ouverte Etalab 2.0, gratuite, sans clé, usage commercial autorisé.
         buildConfigField("String", "DEFAULT_SATELLITE_TILES", "\"https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&TILEMATRIXSET=PM&FORMAT=image/jpeg&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}\"")
     }

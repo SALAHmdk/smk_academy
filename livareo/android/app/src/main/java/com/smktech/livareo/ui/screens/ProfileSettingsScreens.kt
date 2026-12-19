@@ -1,5 +1,6 @@
 package com.smktech.livareo.ui.screens
 
+import com.smktech.livareo.data.remote.withColons
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -283,6 +284,7 @@ fun SettingsScreen(nav: NavHostController, vm: ProfileViewModel = hiltViewModel(
                 }
                 DeferredField(set.defaultServiceMin.toString(), tr("Temps d'arrêt par défaut (min)", "Default stop time (min)"), KeyboardType.Number) { v -> v.toIntOrNull()?.let { n -> vm.update { it.copy(defaultServiceMin = n.coerceIn(0, 120)) } } }
             }
+            GooglePlacesCard()
             SectionCard(title = tr("Services cartographiques", "Map services")) {
                 if (set.usesDemoOsrm) InfoBanner(tr("Le serveur OSRM actuel est le serveur public de démonstration : à réserver aux essais. Installez votre propre OSRM (voir la documentation SMKTECH).",
                     "Current OSRM server is the public demo: for testing only. Host your own OSRM (see SMKTECH docs)."), kind = BannerKind.WARNING)
@@ -398,4 +400,70 @@ fun PrivacyScreen(nav: NavHostController, vm: ProfileViewModel = hiltViewModel()
             "Routes, deliveries, proofs, photos, places, caches and sign-in will be erased from this phone. Export first if needed. This cannot be undone."),
         tr("Tout supprimer", "Delete everything"), { confirmWipe = false; vm.wipeAll { nav.popBackStack() } }, { confirmWipe = false }, destructive = true,
     )
+}
+
+
+/** Réglage de la clé Google Places : chiffrée dans l'Android Keystore, jamais affichée en entier. */
+@HiltViewModel
+class PlacesKeyViewModel @Inject constructor(
+    @dagger.hilt.android.qualifiers.ApplicationContext context: android.content.Context,
+    private val store: com.smktech.livareo.data.remote.PlacesKeyStore,
+    private val places: com.smktech.livareo.data.remote.GooglePlacesClient,
+) : ViewModel() {
+    val key = store.key
+    val packageName: String = context.packageName
+    val sha1: String? = com.smktech.livareo.data.remote.signingCertSha1(context)
+    val test = kotlinx.coroutines.flow.MutableStateFlow<String?>(null)
+    fun save(v: String) { store.save(v); test.value = null }
+    fun clear() { store.clear(); test.value = null }
+    fun runTest() = viewModelScope.launch {
+        test.value = "Test en cours…"
+        test.value = runCatching { places.autocomplete("Tour Eiffel", null, places.newSession()) }.fold(
+            { if (it.isNotEmpty()) "✓ Clé valide : « ${it.first().title} » trouvé." else "Clé acceptée, mais aucun résultat." },
+            { it.message ?: "Erreur inconnue" },
+        )
+    }
+}
+
+@Composable
+private fun GooglePlacesCard(vm: PlacesKeyViewModel = hiltViewModel()) {
+    val key by vm.key.collectAsStateWithLifecycle()
+    val test by vm.test.collectAsStateWithLifecycle()
+    var input by remember { mutableStateOf("") }
+    SectionCard(title = tr("Recherche de lieux Google Maps", "Google Maps place search")) {
+        Text(
+            if (key.isNullOrBlank()) tr("Non configurée : la recherche utilise les sources gratuites (IGN, OpenStreetMap), qui ne connaissent pas les noms de commerces.",
+                "Not configured: search uses free sources (IGN, OpenStreetMap), which don't know business names.")
+            else tr("Activée : mêmes suggestions que Google Maps (commerces, entreprises, enseignes). Clé …${key!!.takeLast(4)}",
+                "Enabled: same suggestions as Google Maps. Key …${key!!.takeLast(4)}"),
+            style = MaterialTheme.typography.bodyMedium,
+        )
+        TextField(
+            value = input, onValueChange = { input = it.trim() }, singleLine = true,
+            label = { Text(tr("Clé d'API Google (AIza…)", "Google API key (AIza…)")) },
+            visualTransformation = androidx.compose.ui.text.input.PasswordVisualTransformation(),
+            keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(keyboardType = KeyboardType.Password, autoCorrectEnabled = false),
+            colors = com.smktech.livareo.ui.components.appleFieldColors(), modifier = Modifier.fillMaxWidth(),
+        )
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Button(onClick = { vm.save(input); input = "" }, enabled = input.length >= 20) { Text(tr("Enregistrer", "Save")) }
+            if (!key.isNullOrBlank()) {
+                OutlinedButton(onClick = { vm.runTest() }) { Text(tr("Tester", "Test")) }
+                TextButton(onClick = { vm.clear() }) { Text(tr("Supprimer", "Remove")) }
+            }
+        }
+        test?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
+        Text(
+            tr("Pour la restriction « Applications Android » de la clé, dans la console Google Cloud :", "For the key's Android app restriction in Google Cloud console:"),
+            style = MaterialTheme.typography.bodySmall,
+        )
+        androidx.compose.foundation.text.selection.SelectionContainer {
+            Text("${vm.packageName}\nSHA-1 : ${vm.sha1?.withColons() ?: "?"}", style = MaterialTheme.typography.bodySmall.copy(fontFamily = androidx.compose.ui.text.font.FontFamily.Monospace))
+        }
+        Text(
+            tr("Google offre chaque mois un quota gratuit largement suffisant pour un livreur ; au-delà, l'usage est facturé par Google sur votre compte. La clé est chiffrée sur ce téléphone et n'est jamais exportée.",
+                "Google offers a monthly free quota; beyond it, usage is billed by Google. The key is encrypted on this phone and never exported."),
+            style = MaterialTheme.typography.bodySmall,
+        )
+    }
 }

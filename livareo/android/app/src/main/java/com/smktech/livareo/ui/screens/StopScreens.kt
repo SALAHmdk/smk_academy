@@ -163,11 +163,13 @@ class StopEditViewModel @Inject constructor(
 
     fun pick(c: GeocodeCandidate) = update {
         it.copy(
+            // Un commerce choisi dans Google Maps renseigne le nom du client s'il est vide.
+            customerName = it.customerName ?: c.title?.takeIf { _ -> c.placeId != null && c.type == "poi" },
             addressLine = listOfNotNull(c.houseNumber, c.street).joinToString(" ").ifBlank { c.label },
             houseNumber = c.houseNumber, street = c.street, postcode = c.postcode, city = c.city, lat = c.lat, lng = c.lng,
-            geocodeQuality = if (c.type == "housenumber") GeocodeQuality.VALIDATED else GeocodeQuality.APPROXIMATE, geocodeLabel = c.label,
+            geocodeQuality = if (c.type == "housenumber" || (c.placeId != null && c.type == "poi")) GeocodeQuality.VALIDATED else GeocodeQuality.APPROXIMATE, geocodeLabel = c.label,
         )
-    }.also { suggestions.value = emptyList(); verdictMessage.value = if (c.type != "housenumber") "Numéro non vérifié : placez le point précis si nécessaire." else null }
+    }.also { suggestions.value = emptyList(); verdictMessage.value = if (c.type != "housenumber" && !(c.placeId != null && c.type == "poi")) "Numéro non vérifié : placez le point précis si nécessaire." else null }
 
     /** Point placé à la main : position validée par le livreur (« point placé manuellement »). */
     fun placeManually(lat: Double, lng: Double) = update { it.copy(lat = lat, lng = lng, geocodeQuality = GeocodeQuality.MANUAL_PIN) }
@@ -236,7 +238,7 @@ fun StopEditScreen(tourId: String, stopId: String?, nav: NavHostController, vm: 
                 }
             }
             LabeledField(st.customerName.orEmpty(), { v -> vm.update { it.copy(customerName = v.ifBlank { null }) } }, tr("Nom du client", "Customer name"))
-            AddressSearchField(tr("Adresse (autocomplétion IGN)", "Address"), onPick = vm::pick, initial = st.geocodeLabel ?: st.addressLine, key = "stop",
+            AddressSearchField(tr("Adresse ou nom du lieu", "Address or place name"), onPick = vm::pick, initial = st.geocodeLabel ?: st.addressLine, key = "stop",
                 near = st.position, onTextChange = { v -> vm.update { it.copy(addressLine = v, lat = null, lng = null, geocodeQuality = GeocodeQuality.PENDING, postcode = null, city = null) } })
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
                 Text(st.geocodeQuality.label, style = MaterialTheme.typography.labelMedium,

@@ -87,7 +87,7 @@ enum class GeocodeQuality(val label: String) {
     VALIDATED("Adresse vérifiée"),
     APPROXIMATE("Position approximative"),
     MANUAL_PIN("Position placée à la main"),
-    PENDING("À valider (hors connexion)"),
+    PENDING("À valider"),
     FAILED("Adresse introuvable"),
 }
 

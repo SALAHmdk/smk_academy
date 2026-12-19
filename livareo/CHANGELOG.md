@@ -1,5 +1,22 @@
 # Journal des versions — Livaréo
 
+## 1.3.0 (versionCode 4) — 20/12/2026
+
+S'installe par-dessus la 1.2.0 sans désinstallation (même clé, base inchangée).
+
+### Recherche d'adresse : mêmes résultats que Google Maps
+* Nouveau : **Google Places** (source des résultats de Google Maps). Le champ « Adresse ou nom du lieu »
+  propose commerces, entreprises et enseignes (ex. « dbs creteil » → « DBS – le drive du Groupe CGR,
+  avenue des Petites Haies, Créteil »), avec la distance depuis votre position, comme dans Maps.
+* Choisir un commerce place le point exactement dessus (adresse validée) et remplit le nom du client s'il est vide.
+* Les imports, la dictée et les scans utilisent aussi Google Places en complément de l'IGN.
+* Nécessite une clé Google gratuite dans la limite du quota mensuel : Réglages > Recherche de lieux
+  Google Maps (procédure pas à pas : `docs/GOOGLE_PLACES.md`). Clé chiffrée dans l'Android Keystore,
+  bouton « Tester » avec diagnostic précis.
+* Sources gratuites améliorées : un mot de la saisie absent des résultats (nom d'entreprise) n'est
+  plus ignoré ; la commune seule ne passe plus en tête et la recherche continue vers les autres sources.
+* L'état « À valider (hors connexion) » affiché pendant la saisie devient « À valider ».
+
 ## 1.2.0 (versionCode 3) — 19/12/2026
 
 **Mise à jour sans désinstallation** : s'installe par-dessus la 1.1.0 ou la 1.0.0 (même identifiant, même clé,

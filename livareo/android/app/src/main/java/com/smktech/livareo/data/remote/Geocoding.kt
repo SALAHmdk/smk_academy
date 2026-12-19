@@ -36,6 +36,15 @@ data class GeocodeCandidate(
     /** housenumber, street, locality, municipality… */
     val type: String,
     val provider: String,
+    /** Identifiant Google Places (suggestion Google Maps). */
+    val placeId: String? = null,
+    /** Nom principal affiché (enseigne, entreprise ou voie) et ligne secondaire, comme dans Google Maps. */
+    val title: String? = null,
+    val subtitle: String? = null,
+    /** Distance depuis la position du livreur, si connue. */
+    val distanceMeters: Int? = null,
+    /** Faux pour une suggestion dont la position reste à demander (détail Google Places). */
+    val resolved: Boolean = true,
 )
 
 /** Verdict sur une recherche : jamais de correction silencieuse d'une adresse ambiguë. */
@@ -210,14 +219,14 @@ class GeocodingService(
     /** Fournisseurs essayés à l'étranger : ceux qui ne se limitent pas à la France. */
     private val internationalProviders get() = providers.filter { it.international }
 
-    suspend fun search(query: String, near: LatLng? = null, useInternational: Boolean = false): List<GeocodeCandidate> {
+    suspend fun search(query: String, near: LatLng? = null, useInternational: Boolean = false, exclude: Set<String> = emptySet()): List<GeocodeCandidate> {
         val q = AddressNormalizer.tidy(query)
         if (q.length < 3) return emptyList()
-        val key = "v2|${if (useInternational) "intl" else "fr"}|${FrenchText.canonical(q)}"
+        val key = "v3|${if (useInternational) "intl" else "fr"}|${exclude.sorted().joinToString(",")}|${FrenchText.canonical(q)}"
         cache.get(key, clock() - cacheTtlMs)?.let { cached ->
             runCatching { json.decodeFromString<List<GeocodeCandidate>>(cached) }.getOrNull()?.takeIf { it.isNotEmpty() }?.let { return it }
         }
-        val chain = if (useInternational) internationalProviders else providers
+        val chain = (if (useInternational) internationalProviders else providers).filter { it.name !in exclude }
         val variants = AddressNormalizer.variants(q)
         val collected = mutableListOf<GeocodeCandidate>()
         var attempts = 0
@@ -262,8 +271,46 @@ class GeocodingService(
         fun isSatisfying(query: String, candidates: List<GeocodeCandidate>): Boolean {
             val number = AddressNormalizer.requestedNumber(query)
             return candidates.any { c ->
-                c.score >= 0.8 && (number == null || (c.type == "housenumber" && normalizeNumber(c.houseNumber) == number))
+                c.score >= 0.8 && coverage(query, c) >= 1.0 && (number == null || (c.type == "housenumber" && normalizeNumber(c.houseNumber) == number))
             }
+        }
+
+        private val STOP_WORDS = setOf(
+            "de", "du", "des", "la", "le", "les", "l", "d", "et", "a", "au", "aux", "en", "sur", "sous", "france",
+            "st", "ste", "saint", "sainte", "bis", "ter", "cedex", "rue", "avenue", "av", "boulevard", "bd", "chemin", "route", "place", "allee", "impasse", "quai", "cours", "square",
+        )
+
+        private fun words(text: String): List<String> =
+            FrenchText.canonical(text).split(Regex("[^a-z0-9]+")).filter { it.isNotEmpty() }
+
+        /**
+         * Part des mots distinctifs de la saisie retrouvés dans le candidat (1,0 = tous).
+         * Un mot comme « dbs » absent de toutes les réponses signale un nom d'entreprise que la
+         * source ne connaît pas : le candidat « Créteil » seul ne doit alors ni suffire ni passer en tête.
+         * Le dernier mot peut être incomplet (saisie en cours) ; une faute d'une lettre est tolérée.
+         */
+        fun coverage(query: String, c: GeocodeCandidate): Double {
+            val q = words(AddressNormalizer.stripNoise(query)).filter { it.length >= 2 && it !in STOP_WORDS && !it[0].isDigit() }
+            if (q.isEmpty()) return 1.0
+            val label = words(listOfNotNull(c.label, c.title, c.subtitle, c.street, c.city).joinToString(" ")).toSet()
+            val hit = q.withIndex().count { (i, w) ->
+                label.any { l ->
+                    l == w || (i == q.lastIndex && w.length >= 3 && l.startsWith(w)) ||
+                        (w.length >= 5 && l.length >= 5 && oneEditApart(w, l))
+                }
+            }
+            return hit.toDouble() / q.size
+        }
+
+        private fun oneEditApart(a: String, b: String): Boolean {
+            if (kotlin.math.abs(a.length - b.length) > 1) return false
+            var i = 0; var j = 0; var edits = 0
+            while (i < a.length && j < b.length) {
+                if (a[i] == b[j]) { i++; j++; continue }
+                if (++edits > 1) return false
+                when { a.length > b.length -> i++; a.length < b.length -> j++; else -> { i++; j++ } }
+            }
+            return edits + (a.length - i) + (b.length - j) <= 1
         }
 
         private fun normalizeNumber(n: String?) = n?.lowercase()?.replace(Regex("\\s+"), " ")?.trim()
@@ -291,6 +338,7 @@ class GeocodingService(
                 if (agreeing > 1) best.copy(score = (best.score + 0.1).coerceAtMost(1.0), provider = g.map { it.provider }.distinct().joinToString(" + ")) else best
             }.sortedWith(
                 compareByDescending<GeocodeCandidate> { number != null && it.type == "housenumber" && normalizeNumber(it.houseNumber) == number }
+                    .thenByDescending { coverage(query, it) }
                     .thenByDescending { postcode != null && it.postcode == postcode }
                     .thenByDescending { it.score },
             ).take(8)

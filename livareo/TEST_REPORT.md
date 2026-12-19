@@ -1,5 +1,30 @@
 # Rapport de tests — Livaréo
 
+## Version 1.3.0 (20/12/2026) — recherche Google Places
+
+### Exécuté
+
+| Vérification | Résultat |
+|---|---|
+| `./gradlew clean assembleDebug testDebugUnitTest lintDebug assembleRelease` | ✅ BUILD SUCCESSFUL (3 min 31 s) |
+| `./gradlew bundleRelease` (invocation séparée) | ✅ BUILD SUCCESSFUL |
+| Tests JVM/Robolectric | ✅ **77 / 77 réussis**, 0 échec ; 2 tests de captures ignorés par défaut |
+| Nouveau `GooglePlacesTest` (6 tests, serveur simulé au format des réponses Google) | ✅ suggestions façon Maps (nom, adresse, distance), en-têtes `X-Goog-Api-Key` / `X-Android-Package` / `X-Android-Cert`, jeton de session, résolution en position (« DBS – le drive du Groupe CGR, 3B Av. des Petites Haies, 94000 Créteil »), champs « Essentials » seuls, messages d'erreur (clé invalide, restriction SHA-1, API désactivée), aucun appel sans clé, cas réel « dbs Créteil » : la commune seule ne suffit plus et l'entreprise passe en tête |
+| Point d'accès Google `places.googleapis.com/v1/places:autocomplete` interrogé réellement avec une clé factice | ✅ joignable ; réponse `API_KEY_INVALID` au format attendu par l'analyse des erreurs |
+| Sources gratuites réelles pour « dbs Créteil » (IGN adresses et lieux) | ✅ confirment le défaut : aucune ne connaît « DBS » (commune et rues au hasard) |
+| Lint | ✅ 0 erreur, 16 avertissements de style |
+| Signature | ✅ même certificat que les versions précédentes, versionCode 4 |
+| Aucune clé dans l'APK | ✅ `PLACES_API_KEY` vide ; aucune chaîne `AIza…` hormis le libellé du champ |
+
+### Non exécuté
+
+| Élément | Statut |
+|---|---|
+| Recherche Google Places réelle avec une vraie clé | ⚠️ impossible sans clé SMKTECH (création liée à un compte de facturation Google) |
+| Rendu de la liste de suggestions sur téléphone | ⚠️ non testé faute d'appareil |
+
+---
+
 ## Version 1.2.0 (19/12/2026) — vue satellite
 
 ### Exécuté
