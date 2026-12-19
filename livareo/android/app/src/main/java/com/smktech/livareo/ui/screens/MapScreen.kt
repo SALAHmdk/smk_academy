@@ -12,6 +12,17 @@ import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.Layers
+import androidx.compose.material.icons.filled.Map
+import androidx.compose.material.icons.filled.Satellite
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.runtime.saveable.rememberSaveable
+import com.smktech.livareo.data.repo.MapType
+import org.maplibre.android.style.layers.RasterLayer
+import org.maplibre.android.style.sources.RasterSource
+import org.maplibre.android.style.sources.TileSet
 import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material.icons.filled.CenterFocusStrong
 import androidx.compose.material.icons.filled.Close
@@ -118,12 +129,86 @@ class MapViewModel @Inject constructor(
     }
 }
 
+/** Préférences de fond de carte (plan / satellite / hybride), partagées par la carte et le placement manuel. */
+@HiltViewModel
+class MapPrefsViewModel @Inject constructor(private val settings: SettingsRepository) : ViewModel() {
+    val mapType = settings.settings.map { it.mapType }.stateIn(viewModelScope, SharingStarted.Eagerly, MapType.PLAN)
+    val satelliteUrl = settings.settings.map { it.satelliteTilesUrl }.stateIn(viewModelScope, SharingStarted.Eagerly, com.smktech.livareo.BuildConfig.DEFAULT_SATELLITE_TILES)
+    fun setMapType(t: MapType) = viewModelScope.launch { settings.update { it.copy(mapType = t) } }
+}
+
+/** Couches propres à Livaréo et au positionnement : jamais masquées par le choix du fond. */
+private fun isOwnLayer(id: String) = id in setOf("route", "clusters", "cluster-count", "stops-circle", "stops-label", "ends-circle", "ends-label", "sat-layer") || id.contains("location")
+
+/** Visibilité d'origine des couches du style, pour revenir proprement au plan. */
+private val originalVisibility = java.util.WeakHashMap<Style, Map<String, String>>()
+
+/**
+ * Applique le fond choisi :
+ * - PLAN : style vectoriel OpenFreeMap d'origine ;
+ * - SATELLITE : photographie aérienne seule (les couches du plan sont masquées) ;
+ * - HYBRIDE : photographie aérienne + rues, chemins, cours d'eau et noms (couches lignes et textes du plan).
+ * Les arrêts, l'itinéraire et la position restent toujours au-dessus.
+ */
+internal fun applyMapType(style: Style, type: MapType, tilesUrl: String) {
+    style.getLayer("sat-layer")?.let { style.removeLayer(it) }
+    style.getSource("sat-src")?.let { style.removeSource(it) }
+    val base = style.layers.filter { !isOwnLayer(it.id) }
+    val original = originalVisibility.getOrPut(style) { base.associate { it.id to (it.visibility.value ?: Property.VISIBLE) } }
+    if (type == MapType.PLAN) {
+        base.forEach { l -> l.setProperties(PropertyFactory.visibility(original[l.id] ?: Property.VISIBLE)) }
+        return
+    }
+    val tiles = TileSet("2.1.0", tilesUrl).apply {
+        minZoom = 0f; maxZoom = 19f
+        attribution = "© IGN – BD ORTHO®"
+    }
+    style.addSource(RasterSource("sat-src", tiles, 256))
+    style.addLayerAt(RasterLayer("sat-layer", "sat-src"), 0)
+    base.forEach { l ->
+        val keep = type == MapType.HYBRID && (l is LineLayer || l is SymbolLayer) && original[l.id] != Property.NONE
+        l.setProperties(PropertyFactory.visibility(if (keep) Property.VISIBLE else Property.NONE))
+    }
+}
+
+/** Mention des sources, obligatoire, adaptée au fond affiché. */
+@Composable
+private fun mapAttribution(type: MapType, satelliteUrl: String): String {
+    val imagery = if (satelliteUrl.contains("geopf.fr")) "© IGN – BD ORTHO® (Licence Ouverte)" else tr("Imagerie : fournisseur configuré", "Imagery: configured provider")
+    return when (type) {
+        MapType.PLAN -> "© OpenStreetMap contributors · OpenFreeMap"
+        MapType.SATELLITE -> imagery
+        MapType.HYBRID -> "$imagery · © OpenStreetMap contributors"
+    }
+}
+
+/** Bouton « Fond de carte » : Plan, Satellite, Hybride. */
+@Composable
+private fun MapTypeButton(current: MapType, onSelect: (MapType) -> Unit) {
+    var open by remember { mutableStateOf(false) }
+    Box {
+        SmallFloatingActionButton(onClick = { open = true }) { Icon(Icons.Filled.Layers, tr("Fond de carte", "Map type")) }
+        DropdownMenu(open, { open = false }) {
+            MapType.entries.forEach { t ->
+                DropdownMenuItem(
+                    text = { Text(when (t) { MapType.PLAN -> tr("Plan", "Map"); MapType.SATELLITE -> tr("Satellite", "Satellite"); MapType.HYBRID -> tr("Hybride (satellite + rues)", "Hybrid (satellite + streets)") }) },
+                    leadingIcon = { Icon(when (t) { MapType.PLAN -> Icons.Filled.Map; MapType.SATELLITE -> Icons.Filled.Satellite; MapType.HYBRID -> Icons.Filled.Layers }, null) },
+                    trailingIcon = { if (t == current) Icon(Icons.Filled.Check, tr("Sélectionné", "Selected")) },
+                    onClick = { open = false; onSelect(t) },
+                )
+            }
+        }
+    }
+}
+
 private fun hex(c: Color) = String.format("#%06X", 0xFFFFFF and c.toArgb())
 
 /** Écran 11 : carte de la tournée (MapLibre, données © OpenStreetMap). */
 @Composable
-fun MapScreen(tourId: String, nav: NavHostController, vm: MapViewModel = hiltViewModel()) {
+fun MapScreen(tourId: String, nav: NavHostController, vm: MapViewModel = hiltViewModel(), prefs: MapPrefsViewModel = hiltViewModel()) {
     val tw by vm.tour.collectAsStateWithLifecycle()
+    val mapType by prefs.mapType.collectAsStateWithLifecycle()
+    val satelliteUrl by prefs.satelliteUrl.collectAsStateWithLifecycle()
     val styleUrl by vm.styleUrl.collectAsStateWithLifecycle()
     var selected by remember { mutableStateOf<String?>(null) }
     var fullscreen by remember { mutableStateOf(false) }
@@ -146,6 +231,7 @@ fun MapScreen(tourId: String, nav: NavHostController, vm: MapViewModel = hiltVie
                 onReady = { m, s -> map = m; styleReady = s; if (vm.hasLocation) enableLocation(context, m, s, follow = false) },
                 onStopClick = { selected = it },
             )
+            LaunchedEffect(styleReady, mapType, satelliteUrl) { styleReady?.let { applyMapType(it, mapType, satelliteUrl) } }
             val t = tw
             LaunchedEffect(t, styleReady) {
                 val m = map; val s = styleReady
@@ -158,9 +244,10 @@ fun MapScreen(tourId: String, nav: NavHostController, vm: MapViewModel = hiltVie
                 SmallFloatingActionButton(onClick = { fullscreen = !fullscreen }) { Icon(if (fullscreen) Icons.Filled.FullscreenExit else Icons.Filled.Fullscreen, tr("Plein écran", "Full screen")) }
                 SmallFloatingActionButton(onClick = { t?.let { tt -> map?.let { fitTour(it, tt) } } }) { Icon(Icons.Filled.CenterFocusStrong, tr("Voir toute la tournée", "Fit route")) }
                 SmallFloatingActionButton(onClick = { locPerm() }) { Icon(Icons.Filled.MyLocation, tr("Recentrer sur ma position", "Recentre on me")) }
+                MapTypeButton(mapType) { prefs.setMapType(it) }
             }
             Text(
-                "© OpenStreetMap contributors · OpenFreeMap" + if (t?.tour?.routeGeometry == null) tr(" · tracé indicatif (lignes droites)", " · indicative lines") else "",
+                mapAttribution(mapType, satelliteUrl) + if (t?.tour?.routeGeometry == null) tr(" · tracé indicatif (lignes droites)", " · indicative lines") else "",
                 Modifier.align(Alignment.BottomStart).navigationBarsPadding().background(Color.White.copy(alpha = 0.8f)).padding(horizontal = 6.dp, vertical = 2.dp),
                 style = MaterialTheme.typography.labelSmall, color = Color(0xFF111827),
             )
@@ -325,9 +412,14 @@ private fun enableLocation(context: android.content.Context, map: MapLibreMap, s
 
 /** Placement manuel : la croix au centre de la carte désigne le point (livraison ou accès : portail, quai). */
 @Composable
-fun PickPointScreen(lat: Double?, lng: Double?, mode: String, nav: NavHostController) {
+fun PickPointScreen(lat: Double?, lng: Double?, mode: String, nav: NavHostController, prefs: MapPrefsViewModel = hiltViewModel()) {
     val context = LocalContext.current
     var map by remember { mutableStateOf<MapLibreMap?>(null) }
+    var style by remember { mutableStateOf<Style?>(null) }
+    // Vue hybride par défaut : la photo aérienne aide à repérer l'entrée, le portail ou le quai.
+    var mapType by rememberSaveable { mutableStateOf(MapType.HYBRID) }
+    val satelliteUrl by prefs.satelliteUrl.collectAsStateWithLifecycle()
+    LaunchedEffect(style, mapType, satelliteUrl) { style?.let { applyMapType(it, mapType, satelliteUrl) } }
     val styleUrl = remember { com.smktech.livareo.BuildConfig.DEFAULT_MAP_STYLE }
     val access = mode == "ACCESS"
     Scaffold(topBar = {
@@ -335,7 +427,7 @@ fun PickPointScreen(lat: Double?, lng: Double?, mode: String, nav: NavHostContro
     }) { pad ->
         Box(Modifier.fillMaxSize().padding(pad)) {
             MapLibreView(styleUrl, onReady = { m, s ->
-                map = m
+                map = m; style = s
                 if (lat != null && lng != null) m.cameraPosition = CameraPosition.Builder().target(MlLatLng(lat, lng)).zoom(17.0).build()
                 else if (com.smktech.livareo.platform.LocationProvider(context.applicationContext).hasPermission()) enableLocation(context, m, s, follow = true)
             }, onStopClick = {})
@@ -355,8 +447,9 @@ fun PickPointScreen(lat: Double?, lng: Double?, mode: String, nav: NavHostContro
                     }, Modifier.fillMaxWidth(), enabled = map != null) { Text(tr("Valider ce point", "Confirm this point")) }
                 }
             }
-            Text("© OpenStreetMap contributors", Modifier.align(Alignment.TopStart).background(Color.White.copy(alpha = 0.8f)).padding(4.dp),
+            Text(mapAttribution(mapType, satelliteUrl), Modifier.align(Alignment.TopStart).background(Color.White.copy(alpha = 0.8f)).padding(4.dp),
                 style = MaterialTheme.typography.labelSmall, color = Color(0xFF111827))
+            Box(Modifier.align(Alignment.TopEnd).padding(12.dp)) { MapTypeButton(mapType) { mapType = it } }
         }
     }
 }

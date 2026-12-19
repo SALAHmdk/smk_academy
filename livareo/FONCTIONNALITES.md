@@ -1,4 +1,4 @@
-# Livaréo 1.1.0 — fonctionnalités réellement terminées
+# Livaréo 1.2.0 — fonctionnalités réellement terminées
 
 Légende : ✅ terminé et compilé, couvert par un test automatisé · 🟢 terminé et compilé, **non testé sur un
 téléphone réel** (aucun appareil ni émulateur disponible dans l'environnement de développement) ·
@@ -94,6 +94,7 @@ Aucun écran ne contient de bouton sans action. Les données de démonstration s
 
 | Fonction | État |
 |---|---|
+| **1.2.0** Fond de carte au choix : Plan, Satellite (photographies aériennes IGN BD ORTHO®, ~20 cm, gratuit, France uniquement), Hybride (photo + rues et noms) ; choix mémorisé ; arrêts et itinéraire toujours au-dessus ; hybride par défaut pour le placement manuel ; source satellite configurable | ✅ compilé + 2 tests (source, valeur par défaut) · 🟢 affichage réel des tuiles |
 | MapLibre, fond OpenFreeMap, attribution OpenStreetMap, marqueurs numérotés colorés par statut, regroupement, itinéraire (tracé routier OSRM ou lignes droites indiquées comme telles), plein écran, recentrage, fiche de l'arrêt, « livrer ensuite », verrouillage | 🟢 |
 | Navigation externe : Google Maps, Waze, autre application, avec solutions de repli | 🟢 |
 | ⚠️ Pas de cartes hors ligne téléchargeables : le fond de carte nécessite le réseau (la liste, le mode livreur et l'optimisation fonctionnent hors ligne) | ⚠️ |

@@ -19,6 +19,8 @@ import kotlinx.coroutines.flow.map
 import javax.inject.Inject
 import javax.inject.Singleton
 
+/** Fond de carte : plan, photo aérienne seule, ou photo aérienne avec rues et noms (hybride). */
+enum class MapType(val label: String) { PLAN("Plan"), SATELLITE("Satellite"), HYBRID("Hybride") }
 enum class ThemeMode(val label: String) { SYSTEM("Automatique"), LIGHT("Clair"), DARK("Sombre") }
 enum class AppLanguage(val label: String, val tag: String?) { SYSTEM("Langue du système", null), FR("Français", "fr"), EN("English", "en") }
 enum class AnnouncementDetail(val label: String) { MINIMAL("Essentiel"), NORMAL("Standard"), DETAILED("Détaillé") }
@@ -53,6 +55,9 @@ data class AppSettings(
     val osrmMaxTable: Int = 100,
     val vroomUrl: String = "",
     val mapStyleUrl: String = BuildConfig.DEFAULT_MAP_STYLE,
+    val mapType: MapType = MapType.PLAN,
+    /** Tuiles d'imagerie ({z}/{x}/{y}) ; IGN par défaut. */
+    val satelliteTilesUrl: String = BuildConfig.DEFAULT_SATELLITE_TILES,
     val backendUrl: String = "",
     val accountEmail: String? = null,
     // Véhicule et profil
@@ -105,6 +110,8 @@ class SettingsRepository @Inject constructor(@ApplicationContext private val con
         val osrmMax = intPreferencesKey("osrm_max_table")
         val vroom = stringPreferencesKey("vroom_url")
         val mapStyle = stringPreferencesKey("map_style")
+        val mapType = stringPreferencesKey("map_type")
+        val satellite = stringPreferencesKey("satellite_tiles")
         val backend = stringPreferencesKey("backend_url")
         val account = stringPreferencesKey("account_email")
         val driver = stringPreferencesKey("driver_name")
@@ -145,6 +152,8 @@ class SettingsRepository @Inject constructor(@ApplicationContext private val con
             osrmMaxTable = p[K.osrmMax] ?: d.osrmMaxTable,
             vroomUrl = p[K.vroom] ?: d.vroomUrl,
             mapStyleUrl = p[K.mapStyle] ?: d.mapStyleUrl,
+            mapType = p[K.mapType]?.let { runCatching { MapType.valueOf(it) }.getOrNull() } ?: d.mapType,
+            satelliteTilesUrl = p[K.satellite] ?: d.satelliteTilesUrl,
             backendUrl = p[K.backend] ?: d.backendUrl,
             accountEmail = p[K.account],
             driverName = p[K.driver] ?: d.driverName,
@@ -188,6 +197,8 @@ class SettingsRepository @Inject constructor(@ApplicationContext private val con
             p[K.osrmMax] = s.osrmMaxTable
             p[K.vroom] = s.vroomUrl.trim()
             p[K.mapStyle] = s.mapStyleUrl.trim()
+            p[K.mapType] = s.mapType.name
+            p[K.satellite] = s.satelliteTilesUrl.trim()
             p[K.backend] = s.backendUrl.trim()
             if (s.accountEmail != null) p[K.account] = s.accountEmail else p.remove(K.account)
             p[K.driver] = s.driverName

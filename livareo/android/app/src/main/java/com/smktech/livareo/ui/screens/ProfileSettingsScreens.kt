@@ -290,7 +290,12 @@ fun SettingsScreen(nav: NavHostController, vm: ProfileViewModel = hiltViewModel(
                 DeferredField(set.osrmMaxTable.toString(), tr("Taille max. d'une requête /table", "Max /table size"), KeyboardType.Number) { v -> v.toIntOrNull()?.let { n -> vm.update { it.copy(osrmMaxTable = n.coerceIn(10, 10_000)) } } }
                 DeferredField(set.vroomUrl, tr("Serveur VROOM (vide = moteur local)", "VROOM server (empty = local)"), KeyboardType.Uri) { v -> vm.update { it.copy(vroomUrl = v.trim().trimEnd('/')) } }
                 DeferredField(set.mapStyleUrl, tr("Style de carte (URL MapLibre)", "Map style URL"), KeyboardType.Uri) { v -> vm.update { it.copy(mapStyleUrl = v.trim()) } }
-                TextButton(onClick = { vm.update { it.copy(osrmUrl = BuildConfig.DEFAULT_OSRM_URL, mapStyleUrl = BuildConfig.DEFAULT_MAP_STYLE, vroomUrl = "", osrmMaxTable = 100) } }) {
+                DeferredField(set.satelliteTilesUrl, tr("Imagerie satellite (tuiles {z}/{x}/{y})", "Satellite imagery tiles ({z}/{x}/{y})"), KeyboardType.Uri) { v ->
+                    if (v.contains("{z}") && v.contains("{x}") && v.contains("{y}") && v.startsWith("https://")) vm.update { it.copy(satelliteTilesUrl = v.trim()) }
+                }
+                Text(tr("Par défaut : photographies aériennes IGN (France, environ 20 cm), gratuites et sans clé. Hors de France, renseignez un autre fournisseur de tuiles (HTTPS, avec {z}, {x} et {y}).",
+                    "Default: IGN aerial photos (France, ~20 cm), free, no key. Outside France, enter another HTTPS tile provider with {z}, {x}, {y}."), style = MaterialTheme.typography.bodySmall)
+                TextButton(onClick = { vm.update { it.copy(osrmUrl = BuildConfig.DEFAULT_OSRM_URL, mapStyleUrl = BuildConfig.DEFAULT_MAP_STYLE, satelliteTilesUrl = BuildConfig.DEFAULT_SATELLITE_TILES, vroomUrl = "", osrmMaxTable = 100) } }) {
                     Text(tr("Rétablir les valeurs par défaut", "Restore defaults"))
                 }
                 Text(tr("Géocodage : Géoplateforme IGN (data.geopf.fr), service public gratuit, sans clé.", "Geocoding: IGN Géoplateforme (data.geopf.fr), free public service, no key."), style = MaterialTheme.typography.bodySmall)

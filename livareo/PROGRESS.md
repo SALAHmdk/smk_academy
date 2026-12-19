@@ -54,6 +54,13 @@ Projet mené en cinq phases. Mis à jour à la fin de chaque phase.
   test de garde contre toute migration destructive, carte « Nouveautés » après mise à jour.
 * 69 tests réussis, lint sans erreur, APK + AAB compilés (voir `TEST_REPORT.md`, `CHANGELOG.md`).
 
+## Phase 7 — Version 1.2.0 ✅ (19/12/2026)
+
+* Carte : fonds Plan / Satellite / Hybride (imagerie aérienne IGN BD ORTHO®, gratuite, sans clé),
+  bouton « couches », choix mémorisé, hybride par défaut pour placer un point, source configurable.
+* versionCode 3, même clé de signature, base inchangée : mise à jour par-dessus la 1.1.0.
+* 71 tests réussis (2 captures ignorées par défaut), lint sans erreur, APK + AAB compilés.
+
 ## Suite recommandée
 
 1. **Essai sur téléphones réels** (au moins un Android 8, un Android 14+) : caméra, micro, GPS, carte,

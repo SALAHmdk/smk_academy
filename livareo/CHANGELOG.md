@@ -1,5 +1,23 @@
 # Journal des versions — Livaréo
 
+## 1.2.0 (versionCode 3) — 19/12/2026
+
+**Mise à jour sans désinstallation** : s'installe par-dessus la 1.1.0 ou la 1.0.0 (même identifiant, même clé,
+schéma de base inchangé). Tournées, preuves, historique et réglages sont conservés.
+
+### Carte : vue satellite, comme sur les applications de cartographie grand public
+* Bouton « couches » en haut à droite de la carte : **Plan**, **Satellite** ou **Hybride** (photo aérienne
+  + rues et noms de rues par-dessus). Le choix est mémorisé.
+* Imagerie : **BD ORTHO® de l'IGN** (photographies aériennes d'environ 20 cm par pixel, mises à jour
+  régulièrement), Licence Ouverte Etalab 2.0 : gratuite, sans clé, usage commercial autorisé.
+  **Couverture : France métropolitaine et outre-mer uniquement.**
+* Les arrêts numérotés, l'itinéraire et votre position restent affichés au-dessus de la photo.
+* Placement manuel d'un point : vue **hybride par défaut**, pour poser le repère exactement sur l'entrée,
+  le portail ou le quai de livraison.
+* Réglages > Services cartographiques : adresse des tuiles satellite modifiable (autre fournisseur, par
+  exemple hors de France) ; « Rétablir » revient à l'IGN.
+* Mention des sources adaptée au fond affiché (© IGN / © OpenStreetMap).
+
 ## 1.1.0 (versionCode 2) — 19/12/2026
 
 **Mise à jour sans désinstallation** : s'installe par-dessus la 1.0.0 (même identifiant, même clé de

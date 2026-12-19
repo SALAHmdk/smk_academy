@@ -1,5 +1,28 @@
 # Rapport de tests — Livaréo
 
+## Version 1.2.0 (19/12/2026) — vue satellite
+
+### Exécuté
+
+| Vérification | Résultat |
+|---|---|
+| `./gradlew clean assembleDebug testDebugUnitTest lintDebug assembleRelease` | ✅ BUILD SUCCESSFUL (2 min 51 s) |
+| `./gradlew bundleRelease` (invocation séparée) | ✅ BUILD SUCCESSFUL |
+| Tests JVM/Robolectric | ✅ **71 / 71 réussis**, 0 échec ; 2 tests de captures ignorés par défaut |
+| Nouveau `SatelliteSourceTest` (2 tests) | ✅ source IGN en HTTPS, couche ortho, gabarit `{z}/{x}/{y}`, sans clé ; « Plan » reste le fond par défaut (aucun changement visible pour qui met à jour sans toucher au bouton) |
+| Lint | ✅ 0 erreur, 14 avertissements de style |
+| Signature (`apksigner verify --print-certs`) | ✅ même certificat que 1.0.0 et 1.1.0 (SHA-256 `eeff1207…72 97`), versionCode 3, identifiant `com.smktech.livareo` |
+| Schéma de base de données | ✅ inchangé (version 1) |
+
+### Non exécuté
+
+| Élément | Statut |
+|---|---|
+| Affichage réel des tuiles satellite IGN dans MapLibre | ⚠️ non testé : pas de téléphone ni d'émulateur, et MapLibre ne s'exécute pas sous Robolectric. Le code compile ; le service IGN n'est pas joignable depuis l'environnement de build. |
+| Mise à jour réelle par-dessus la 1.1.0 sur un téléphone | ⚠️ non testé faute d'appareil ; conditions Android vérifiées ci-dessus |
+
+---
+
 ## Version 1.1.0 (19/12/2026)
 
 ### Exécuté
