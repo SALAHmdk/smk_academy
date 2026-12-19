@@ -1,0 +1,68 @@
+# Livaréo — pile serveur auto-hébergeable (hébergement UE recommandé). © SMKTECH
+# 1) cp .env.example .env et renseignez les secrets
+# 2) ./osrm/prepare.sh            (une fois : télécharge et prépare la carte routière)
+# 3) docker compose up -d
+# 4) docker compose exec api python -m app.cli create-user livreur@domaine.fr "Nom"
+services:
+  db:
+    image: postgis/postgis:17-3.5
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: livareo
+      POSTGRES_USER: livareo
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?définir POSTGRES_PASSWORD dans .env}
+    volumes: [dbdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U livareo"]
+      interval: 10s
+    networks: [internal]
+
+  api:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      LIVAREO_DATABASE_URL: postgresql+psycopg://livareo:${POSTGRES_PASSWORD}@db:5432/livareo
+    depends_on:
+      db: { condition: service_healthy }
+    volumes: [proofs:/data/proofs]
+    networks: [internal, edge]
+
+  osrm:
+    image: ghcr.io/project-osrm/osrm-backend:v26.4.0
+    restart: unless-stopped
+    command: osrm-routed --algorithm mld --max-table-size 1000 /data/region.osrm
+    volumes: [./osrm/data:/data:ro]
+    networks: [internal, edge]
+
+  vroom:
+    image: ghcr.io/vroom-project/vroom-docker:v1.14.0
+    restart: unless-stopped
+    environment:
+      VROOM_ROUTER: osrm
+    volumes: [./vroom-conf:/conf]
+    depends_on: [osrm]
+    networks: [internal]
+
+  # Terminaison HTTPS (Let's Encrypt automatique). Expose l'API et OSRM, jamais la base ni VROOM.
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    environment:
+      LIVAREO_DOMAIN: ${LIVAREO_DOMAIN:?définir LIVAREO_DOMAIN dans .env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddydata:/data
+    depends_on: [api, osrm]
+    networks: [edge]
+
+volumes:
+  dbdata:
+  proofs:
+  caddydata:
+
+networks:
+  internal:
+    internal: true
+  edge:

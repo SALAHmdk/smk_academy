@@ -1,0 +1,12 @@
+{$LIVAREO_DOMAIN} {
+	encode gzip
+	# Calcul routier pour l'application (matrices /table et tracés /route uniquement).
+	@osrm path /table/* /route/*
+	handle @osrm {
+		reverse_proxy osrm:5000
+	}
+	handle {
+		reverse_proxy api:8000
+	}
+	header Strict-Transport-Security "max-age=31536000"
+}

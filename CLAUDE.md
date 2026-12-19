@@ -38,3 +38,7 @@ Voir ROADMAP.md (jalons 1 et 2 livrés : parcours étudiant + formation Python c
 Prochaine étape : service Render créé depuis `render.yaml` (New > Blueprint) + URL Render dans Supabase Auth, puis test de bout en bout, puis examen final Python et administration.
 
 Captures locales : `python3 mock_supabase.py <repo>` (API simulée) + `next dev` avec `NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321`, session simulée par un cookie `sb-127-auth-token` contenant un JWT HS256 factice (voir l'historique de session).
+
+## Livaréo (application Android, dossier `livareo/`)
+
+Projet distinct hébergé dans ce dépôt : application Android Kotlin/Compose (`livareo/android`) + backend FastAPI (`livareo/backend`). Voir `livareo/README.md`, `livareo/PROGRESS.md` et `livareo/TEST_REPORT.md`. Build : `./gradlew clean assembleDebug testDebugUnitTest lintDebug assembleRelease` puis `./gradlew bundleRelease` séparément. Dépôts Gradle : miroir Google de Maven Central placé avant `mavenCentral()` (Maven Central redirige vers un hôte bloqué dans le bac à sable).
