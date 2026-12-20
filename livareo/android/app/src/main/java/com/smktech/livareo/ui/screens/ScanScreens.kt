@@ -177,6 +177,7 @@ class OcrViewModel @Inject constructor(
     private val geocoding: GeocodingService,
     private val repo: TourRepository,
     private val settings: SettingsRepository,
+    private val ai: com.smktech.livareo.data.files.AiAddressFinder,
 ) : ViewModel() {
     val items = MutableStateFlow<List<OcrItem>>(emptyList())
     val busy = MutableStateFlow(false)
@@ -212,7 +213,7 @@ class OcrViewModel @Inject constructor(
 
     private suspend fun recognize(bmp: Bitmap) {
         var text = ocr.recognize(bmp)
-        if (AddressExtractor.extract(text).isEmpty()) {
+        if (AddressExtractor.extract(text).isEmpty() && ai.find(text).isEmpty()) {
             // Amélioration de lisibilité : niveaux de gris et contraste renforcé, puis nouvel essai.
             text = ocr.recognize(enhance(bmp))
         }
@@ -228,9 +229,10 @@ class OcrViewModel @Inject constructor(
         return out
     }
 
-    private fun addText(text: String) {
+    private suspend fun addText(text: String) {
         rawText.value = (rawText.value + "\n" + text).trim()
-        val found = AddressExtractor.extract(text)
+        // Règles (étiquettes structurées) + IA sur l'appareil (feuilles et listes libres).
+        val found = com.smktech.livareo.data.files.AiAddressFinder.merge(AddressExtractor.extract(text), ai.find(text))
         if (found.isEmpty()) message.value = "Aucune adresse reconnue. Rapprochez-vous, évitez les reflets ou saisissez l'adresse."
         items.value = items.value + found.map { OcrItem(it, it.draft, selected = !it.isSender) }
     }

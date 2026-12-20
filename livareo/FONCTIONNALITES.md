@@ -1,4 +1,4 @@
-# Livaréo 1.3.0 — fonctionnalités réellement terminées
+# Livaréo 1.4.0 — fonctionnalités réellement terminées
 
 Légende : ✅ terminé et compilé, couvert par un test automatisé · 🟢 terminé et compilé, **non testé sur un
 téléphone réel** (aucun appareil ni émulateur disponible dans l'environnement de développement) ·
@@ -75,6 +75,9 @@ Aucun écran ne contient de bouton sans action. Les données de démonstration s
 | Fonction | État |
 |---|---|
 | Autocomplétion, géocodage, géocodage inverse Géoplateforme IGN, cache 30 jours, temporisation 350 ms | ✅ analyse des réponses · 🟢 appels réels |
+| **1.4.0** Page de tournée : plan du circuit intégré (points numérotés colorés, tracé, recadrage à chaque ajout), champ « Ajouter un arrêt » à enregistrement immédiat avec « Annuler », Optimiser en un geste, Démarrer, Trafic (Google Maps) | ✅ compilé, test de navigation et captures (carte grisée sous Robolectric) · 🟢 rendu de la carte sur téléphone |
+| **1.4.0** Mode livreur : boutons Waze et Maps directs, « Livré » en un geste sans photo ni signature (réglable) | ✅ capture · 🟢 lancement réel de Waze/Maps |
+| **1.4.0** Scan : reconnaissance IA des adresses (ML Kit Entity Extraction, sur l'appareil) fusionnée avec la lecture par règles | ✅ fusion et découpage testés (3 tests) · 🟢 modèle IA réel sur téléphone |
 | **1.3.0** Recherche Google Places (clé de l'utilisateur) : suggestions identiques à Google Maps (commerces, enseignes, adresses) avec distance, résolution en position exacte, nom du client rempli, attribution Google ; aussi dans la chaîne de géocodage (imports, dictée, scans) ; clé chiffrée (Keystore), test et diagnostic d'erreur | ✅ (6 tests sur serveur simulé au format Google) · 🟢 appel réel avec une vraie clé |
 | **1.3.0** Classement par mots retrouvés : un nom absent des résultats n'est plus ignoré, la commune seule ne suffit plus | ✅ |
 | **1.1.0** Recherche en cascade : IGN → géocodeur du téléphone (Google, sans clé) → Photon/OpenStreetMap → lieux nommés IGN ; arrêt dès un résultat sûr ; source injoignable sans blocage | ✅ (6 tests avec sources simulées) · 🟢 appels réels |

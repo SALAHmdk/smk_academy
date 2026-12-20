@@ -15,6 +15,7 @@ import com.smktech.livareo.domain.model.StopStatus
 import com.smktech.livareo.domain.model.TimeWindowKind
 import dagger.hilt.android.EntryPointAccessors
 import kotlinx.coroutines.runBlocking
+import androidx.compose.ui.test.onNodeWithContentDescription
 import org.junit.Assume.assumeTrue
 import org.junit.Before
 import org.junit.Rule
@@ -99,10 +100,10 @@ abstract class ScreenshotBase {
         waitText("12 avenue Jean Jaurès")
         shot("05_arret")
         back()
-        click("Ajouter"); waitText("Saisie manuelle"); shot("10_ajouter")
-        click("Saisie manuelle"); waitText("Adresse"); shot("11_formulaire_arret")
+        compose.onNodeWithContentDescription("Plus").performClick(); click("Autres modes d'ajout…"); waitText("Saisie détaillée"); shot("10_ajouter")
+        click("Saisie détaillée (créneau, code, instructions…)"); waitText("Adresse"); shot("11_formulaire_arret")
         back()
-        runCatching { click("Mode livreur"); waitText("Livré"); shot("12_mode_livreur"); back() }
+        runCatching { click(if (has("Continuer")) "Continuer" else "Démarrer"); waitText("Livré"); shot("12_mode_livreur"); back() }
         back()
         click("Scanner"); shot("06_scanner")
         click("Statistiques"); shot("07_statistiques")

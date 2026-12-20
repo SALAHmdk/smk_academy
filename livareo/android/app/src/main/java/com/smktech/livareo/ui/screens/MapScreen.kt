@@ -135,6 +135,8 @@ class MapPrefsViewModel @Inject constructor(private val settings: SettingsReposi
     val mapType = settings.settings.map { it.mapType }.stateIn(viewModelScope, SharingStarted.Eagerly, MapType.PLAN)
     val satelliteUrl = settings.settings.map { it.satelliteTilesUrl }.stateIn(viewModelScope, SharingStarted.Eagerly, com.smktech.livareo.BuildConfig.DEFAULT_SATELLITE_TILES)
     fun setMapType(t: MapType) = viewModelScope.launch { settings.update { it.copy(mapType = t) } }
+    /** Style de carte enregistré ; null tant que les réglages ne sont pas lus. */
+    val styleUrl = settings.settings.map { it.mapStyleUrl }.stateIn(viewModelScope, SharingStarted.Eagerly, null)
 }
 
 /** Couches propres à Livaréo et au positionnement : jamais masquées par le choix du fond. */
@@ -282,7 +284,12 @@ fun MapScreen(tourId: String, nav: NavHostController, vm: MapViewModel = hiltVie
 }
 
 @Composable
-private fun MapLibreView(styleUrl: String, onReady: (MapLibreMap, Style) -> Unit, onStopClick: (String?) -> Unit) {
+private fun MapLibreView(styleUrl: String, onReady: (MapLibreMap, Style) -> Unit, onStopClick: (String?) -> Unit, interactive: Boolean = true, onMapClick: (() -> Unit)? = null) {
+    if (android.os.Build.FINGERPRINT == "robolectric") {
+        // Tests sur JVM : la bibliothèque native MapLibre n'y est pas disponible.
+        Box(Modifier.fillMaxSize().background(Color(0xFFDDE3EA)))
+        return
+    }
     val context = LocalContext.current
     val owner = LocalLifecycleOwner.current
     // Initialisation native de MapLibre seulement à l'ouverture de la carte (démarrage de l'appli plus rapide).
@@ -304,6 +311,12 @@ private fun MapLibreView(styleUrl: String, onReady: (MapLibreMap, Style) -> Unit
         mapView.getMapAsync { m ->
             m.cameraPosition = CameraPosition.Builder().target(MlLatLng(46.6, 2.4)).zoom(5.0).build()
             m.uiSettings.isRotateGesturesEnabled = false
+            if (!interactive) {
+                // Aperçu intégré à une page qui défile : carte fixe, un appui ouvre la carte complète.
+                m.uiSettings.setAllGesturesEnabled(false)
+                m.uiSettings.isAttributionEnabled = false
+                m.uiSettings.isLogoEnabled = false
+            }
             m.setStyle(Style.Builder().fromUri(styleUrl)) { style ->
                 setupLayers(style)
                 onReady(m, style)
@@ -311,6 +324,7 @@ private fun MapLibreView(styleUrl: String, onReady: (MapLibreMap, Style) -> Unit
             m.addOnMapClickListener { p ->
                 val f = m.queryRenderedFeatures(m.projection.toScreenLocation(p), "stops-circle").firstOrNull()
                 val cluster = m.queryRenderedFeatures(m.projection.toScreenLocation(p), "clusters").firstOrNull()
+                if (!interactive) { onMapClick?.invoke(); return@addOnMapClickListener true }
                 if (cluster != null) {
                     m.easeCamera(CameraUpdateFactory.newLatLngZoom(p, m.cameraPosition.zoom + 2), 400); true
                 } else { onStopClick(f?.getStringProperty("id")); f != null }
@@ -322,7 +336,7 @@ private fun MapLibreView(styleUrl: String, onReady: (MapLibreMap, Style) -> Unit
 
 private fun setupLayers(style: Style) {
     style.addSource(GeoJsonSource("route-src", FeatureCollection.fromFeatures(emptyList())))
-    style.addSource(GeoJsonSource("stops", FeatureCollection.fromFeatures(emptyList()), GeoJsonOptions().withCluster(true).withClusterMaxZoom(11).withClusterRadius(45)))
+    style.addSource(GeoJsonSource("stops", FeatureCollection.fromFeatures(emptyList()), GeoJsonOptions().withCluster(true).withClusterMaxZoom(8).withClusterRadius(45)))
     style.addSource(GeoJsonSource("ends", FeatureCollection.fromFeatures(emptyList())))
     style.addLayer(LineLayer("route", "route-src").withProperties(
         PropertyFactory.lineColor(Expression.get("color")), PropertyFactory.lineWidth(5f),
@@ -451,5 +465,41 @@ fun PickPointScreen(lat: Double?, lng: Double?, mode: String, nav: NavHostContro
                 style = MaterialTheme.typography.labelSmall, color = Color(0xFF111827))
             Box(Modifier.align(Alignment.TopEnd).padding(12.dp)) { MapTypeButton(mapType) { mapType = it } }
         }
+    }
+}
+
+
+/**
+ * Aperçu de la tournée en tête de la page : points numérotés 1, 2, 3… colorés par état
+ * (bleu à livrer, orange urgent ou avec créneau, vert livré, rouge échec), prochain arrêt cerclé,
+ * tracé routier. Se recadre à chaque ajout d'adresse. Un appui ouvre la carte complète.
+ */
+@Composable
+fun TourMapPreview(tw: TourWithStops?, onOpen: () -> Unit, modifier: Modifier = Modifier, prefs: MapPrefsViewModel = hiltViewModel()) {
+    val mapType by prefs.mapType.collectAsStateWithLifecycle()
+    val satelliteUrl by prefs.satelliteUrl.collectAsStateWithLifecycle()
+    var map by remember { mutableStateOf<MapLibreMap?>(null) }
+    var style by remember { mutableStateOf<Style?>(null) }
+    val styleUrl by prefs.styleUrl.collectAsStateWithLifecycle()
+    Box(modifier) {
+        styleUrl?.let { url -> MapLibreView(url, onReady = { m, s -> map = m; style = s }, onStopClick = {}, interactive = false, onMapClick = onOpen) }
+        LaunchedEffect(style, mapType, satelliteUrl) { style?.let { applyMapType(it, mapType, satelliteUrl) } }
+        val located = tw?.stops?.count { it.position != null } ?: 0
+        LaunchedEffect(tw, style) {
+            val m = map; val s = style
+            if (tw != null && m != null && s != null) renderTour(s, tw)
+        }
+        LaunchedEffect(located, style, tw?.tour?.lastOptimizedAt) {
+            val m = map
+            if (tw != null && m != null && style != null) fitTour(m, tw)
+        }
+        SmallFloatingActionButton(onClick = onOpen, modifier = Modifier.align(Alignment.TopEnd).padding(10.dp)) {
+            Icon(Icons.Filled.Fullscreen, tr("Ouvrir la carte", "Open map"))
+        }
+        Text(
+            mapAttribution(mapType, satelliteUrl),
+            Modifier.align(Alignment.BottomStart).background(Color.White.copy(alpha = 0.75f)).padding(horizontal = 5.dp, vertical = 1.dp),
+            style = MaterialTheme.typography.labelSmall, color = Color(0xFF111827),
+        )
     }
 }

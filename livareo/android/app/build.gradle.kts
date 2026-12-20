@@ -26,8 +26,8 @@ android {
         applicationId = "com.smktech.livareo"
         minSdk = 26
         targetSdk = 36
-        versionCode = 4
-        versionName = "1.3.0"
+        versionCode = 5
+        versionName = "1.4.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
         // Téléphones ARM 64/32 bits + x86_64 (émulateurs) ; x86 32 bits exclu (aucun appareil actuel).
@@ -166,6 +166,8 @@ dependencies {
     implementation(libs.camera.view)
     implementation(libs.mlkit.text)
     implementation(libs.mlkit.barcode)
+    // Reconnaissance IA d'adresses dans le texte scanné (modèle français téléchargé une fois, analyse sur l'appareil).
+    implementation(libs.mlkit.entity)
     implementation(libs.play.location)
     implementation(libs.maplibre)
 

@@ -26,7 +26,7 @@ import org.robolectric.annotation.GraphicsMode
  */
 @RunWith(RobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
-@Config(sdk = [35])
+@Config(sdk = [35], qualifiers = "w393dp-h852dp-xhdpi") // taille d'un téléphone courant (6,1")
 class AppStartupTest {
     @get:Rule val compose = createAndroidComposeRule<MainActivity>()
 
@@ -65,11 +65,11 @@ class AppStartupTest {
         compose.onNode(hasSetTextAction() and hasText("Route name")).performTextInput("Tournée de test fictive")
         compose.onNode(hasText("Save") and !hasSetTextAction()).performScrollTo().performClick()
         // Écran de détail de la tournée créée (actions propres à cet écran).
-        waitText("No deliveries")
+        waitText("No stops")
         click("Loading")
         waitText("Nothing to load")
         compose.activity.onBackPressedDispatcher.onBackPressed()
-        waitText("No deliveries")
+        waitText("No stops")
         compose.activity.onBackPressedDispatcher.onBackPressed()
         waitText("Tournée de test fictive")
         click("Scan")

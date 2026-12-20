@@ -273,6 +273,11 @@ fun SettingsScreen(nav: NavHostController, vm: ProfileViewModel = hiltViewModel(
                 Text(tr("Seconde alerte : ${set.alertSecondMin} min avant", "Second alert: ${set.alertSecondMin} min before"))
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) { listOf(5, 10, 15).forEach { m -> FilterChip(set.alertSecondMin == m, { vm.update { it.copy(alertSecondMin = m) } }, label = { Text("$m min") }) } }
             }
+            SectionCard(title = tr("Livraison", "Delivery")) {
+                SwitchRow(tr("Livré en un geste (sans photo ni signature)", "One-tap delivered (no photo or signature)"), set.quickDelivery) { c -> vm.update { it.copy(quickDelivery = c) } }
+                Text(tr("Activé : « Livré » enregistre l'arrêt aussitôt et passe au suivant. Une photo ou une signature reste possible depuis la fiche de l'arrêt.",
+                    "On: “Delivered” saves the stop at once and moves on. A photo or signature remains possible from the stop details."), style = MaterialTheme.typography.bodySmall)
+            }
             SectionCard(title = tr("Optimisation", "Optimisation")) {
                 Text(tr("Mode par défaut des nouvelles tournées", "Default mode for new routes"), style = MaterialTheme.typography.labelLarge)
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) { OptimizationMode.entries.forEach { m -> FilterChip(set.defaultMode == m, { vm.update { it.copy(defaultMode = m) } }, label = { Text(m.label) }) } }

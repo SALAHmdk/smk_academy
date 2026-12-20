@@ -238,7 +238,6 @@ fun DriverScreen(tourId: String, nav: NavHostController, vm: DriverViewModel = h
     val context = LocalContext.current
     val status = LocalStatusColors.current
     var problem by remember { mutableStateOf(false) }
-    var navMenu by remember { mutableStateOf(false) }
     val locPerm = rememberPermissionLauncher(android.Manifest.permission.ACCESS_FINE_LOCATION) { if (it) vm.startTracking() }
     val notifPerm = rememberPermissionLauncher(if (android.os.Build.VERSION.SDK_INT >= 33) android.Manifest.permission.POST_NOTIFICATIONS else android.Manifest.permission.VIBRATE) {}
     DisposableEffect(Unit) {
@@ -303,18 +302,21 @@ fun DriverScreen(tourId: String, nav: NavHostController, vm: DriverViewModel = h
                     style = MaterialTheme.typography.bodyMedium)
                 if (st.position == null) InfoBanner(tr("Adresse non géolocalisée : la navigation utilisera le texte de l'adresse.", "Address not geocoded: navigation will use the address text."), kind = BannerKind.WARNING)
             }
-            Box {
-                BigActionButton(tr("Naviguer", "Navigate"), Icons.Filled.Navigation, { navMenu = true }, Modifier.fillMaxWidth())
-                DropdownMenu(navMenu, { navMenu = false }) {
-                    NavApp.entries.forEach { app ->
-                        DropdownMenuItem(text = { Text(app.label) }, onClick = {
-                            navMenu = false
-                            if (!NavigationLauncher.launch(context, app, st.navigationTarget, st.fullAddress)) android.widget.Toast.makeText(context, "Aucune application de navigation trouvée", android.widget.Toast.LENGTH_LONG).show()
-                        })
-                    }
-                }
+            // Navigation directe : Waze ou Google Maps (circulation en temps réel), sans menu intermédiaire.
+            fun go(app: NavApp) {
+                if (!NavigationLauncher.launch(context, app, st.navigationTarget, st.fullAddress)) android.widget.Toast.makeText(context, "Aucune application de navigation trouvée", android.widget.Toast.LENGTH_LONG).show()
             }
-            BigActionButton(tr("Livré", "Delivered"), Icons.Filled.CheckCircle, { nav.navigate(Routes.Proof(st.id)) }, Modifier.fillMaxWidth(), container = status.success, content = status.onStatus)
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                BigActionButton("Waze", Icons.Filled.Navigation, { go(NavApp.WAZE) }, Modifier.weight(1f))
+                BigActionButton("Maps", Icons.Filled.Navigation, { go(NavApp.GOOGLE_MAPS) }, Modifier.weight(1f))
+            }
+            BigActionButton(tr("Livré", "Delivered"), Icons.Filled.CheckCircle, {
+                if (settings?.quickDelivery != false) {
+                    vm.setStatus(st, StopStatus.DELIVERED)
+                    android.widget.Toast.makeText(context, "Arrêt $number livré", android.widget.Toast.LENGTH_SHORT).show()
+                } else nav.navigate(Routes.Proof(st.id))
+            }, Modifier.fillMaxWidth(), container = status.success, content = status.onStatus)
+            if (settings?.quickDelivery != false) TextButton(onClick = { nav.navigate(Routes.Proof(st.id)) }) { Text(tr("Livré avec photo ou signature", "Delivered with photo or signature")) }
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 BigActionButton(tr("Absent", "Absent"), Icons.Filled.DoorFront, { vm.setStatus(st, StopStatus.ABSENT) }, Modifier.weight(1f), container = status.warning, content = status.onStatus)
                 BigActionButton(tr("Reporter", "Postpone"), Icons.Filled.SkipNext, { vm.setStatus(st, StopStatus.POSTPONED) }, Modifier.weight(1f), container = MaterialTheme.colorScheme.secondaryContainer, content = MaterialTheme.colorScheme.onSecondaryContainer)
@@ -328,8 +330,12 @@ fun DriverScreen(tourId: String, nav: NavHostController, vm: DriverViewModel = h
                 OutlinedButton(onClick = vm::repeatAddress, Modifier.weight(1f).height(56.dp), enabled = settings?.voiceEnabled == true) { Icon(Icons.Filled.VolumeUp, null); Text(tr(" Répéter", " Repeat")) }
             }
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                TextButton(onClick = {
+                    val rest = tw.ordered.filter { !it.status.isFinal }.map { it.navigationTarget to it.fullAddress }
+                    NavigationLauncher.launchRoute(context, rest)
+                }) { Text(tr("Trafic", "Traffic")) }
                 TextButton(onClick = { nav.navigate(Routes.Optimize(tourId)) }) { Text(tr("Réoptimiser", "Re-optimise")) }
-                TextButton(onClick = { nav.navigate(Routes.StopDetail(st.id)) }) { Text(tr("Fiche complète", "Full details")) }
+                TextButton(onClick = { nav.navigate(Routes.StopDetail(st.id)) }) { Text(tr("Fiche", "Details")) }
                 if (tw.tour.status == TourStatus.IN_PROGRESS) TextButton(onClick = vm::pauseTour) { Text(tr("Pause", "Pause")) }
             }
             val after = ui.live.filter { !it.stop.status.isFinal }.drop(1).take(3)

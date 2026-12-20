@@ -6,10 +6,10 @@ Configuration requise : Android 8.0 (Oreo) ou plus récent. Environ 150 Mo d'esp
 
 | Fichier | Pour qui |
 |---|---|
-| `livareo-1.3.0-arm64-v8a.apk` | **Presque tous les téléphones depuis 2017.** À choisir en priorité. |
-| `livareo-1.3.0-armeabi-v7a.apk` | Anciens téléphones 32 bits (si le fichier ARM 64 refuse de s'installer). |
-| `livareo-1.3.0-universal.apk` | Fonctionne partout, mais plus volumineux. |
-| `livareo-1.3.0-debug.apk` | Version de diagnostic (nom d'application « Livaréo » avec identifiant `.debug`), installable à côté de la version normale. |
+| `livareo-1.4.0-arm64-v8a.apk` | **Presque tous les téléphones depuis 2017.** À choisir en priorité. |
+| `livareo-1.4.0-armeabi-v7a.apk` | Anciens téléphones 32 bits (si le fichier ARM 64 refuse de s'installer). |
+| `livareo-1.4.0-universal.apk` | Fonctionne partout, mais plus volumineux. |
+| `livareo-1.4.0-debug.apk` | Version de diagnostic (nom d'application « Livaréo » avec identifiant `.debug`), installable à côté de la version normale. |
 
 Ces fichiers sont signés avec une **clé de test** : ils conviennent aux essais, pas à une diffusion
 publique sur Google Play (voir `CONFIGURATION_ET_COUTS.md`, section 4).
@@ -26,7 +26,7 @@ publique sur Google Play (voir `CONFIGURATION_ET_COUTS.md`, section 4).
 5. Désactivez ensuite l'autorisation « sources inconnues » pour l'application utilisée à l'étape 2.
 
 Installation depuis un ordinateur (développeurs) : activez le **débogage USB** dans les options pour
-les développeurs, puis `adb install -r livareo-1.3.0-arm64-v8a.apk`.
+les développeurs, puis `adb install -r livareo-1.4.0-arm64-v8a.apk`.
 
 ## 3. Premier lancement
 
@@ -50,7 +50,7 @@ les développeurs, puis `adb install -r livareo-1.3.0-arm64-v8a.apk`.
 
 ## 5. Mettre à jour / désinstaller
 
-* **Mise à jour (par exemple de 1.2.0 vers 1.3.0) : NE DÉSINSTALLEZ PAS l'ancienne version.** Ouvrez
+* **Mise à jour (par exemple de 1.3.0 vers 1.4.0) : NE DÉSINSTALLEZ PAS l'ancienne version.** Ouvrez
   simplement le nouvel APK : Android affiche « Voulez-vous installer une mise à jour de cette
   application ? » → **Mettre à jour**. Tournées, arrêts, preuves, historique et réglages sont conservés.
 * Prenez le **même type de fichier** qu'à la première installation (ARM 64 → ARM 64, universel →

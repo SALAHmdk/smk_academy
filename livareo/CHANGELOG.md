@@ -1,5 +1,32 @@
 # Journal des versions — Livaréo
 
+## 1.4.0 (versionCode 5) — 20/12/2026
+
+Refonte de la planification, sur le modèle des planificateurs de tournées du marché (saisie rapide,
+optimisation en un geste, navigation externe). Conception et code propres à SMKTECH. S'installe
+par-dessus la 1.3.0 sans désinstallation (même clé, base inchangée).
+
+### Tournée
+* **Plan du circuit en tête de page** : points numérotés 1, 2, 3… colorés par état (bleu à livrer,
+  orange urgent ou à créneau, vert livré, rouge échec), prochain arrêt cerclé, tracé routier ; la carte se
+  recadre à chaque ajout ; un appui l'ouvre en plein écran. Numéros visibles plus tôt (moins de regroupement).
+* **« Ajouter un arrêt »** : l'adresse ou le commerce choisi est **enregistré aussitôt**, sans formulaire ;
+  le champ se vide pour l'adresse suivante ; « Annuler » retire le dernier ajout. La saisie détaillée
+  (créneau, code, instructions) reste disponible par le bouton +.
+* **Optimiser** en un geste (mode de la tournée, depuis votre position si autorisée) ; « Options » ouvre
+  l'écran détaillé. **Démarrer / Continuer** ouvre le mode livreur.
+* **Trafic** : ouvre les 10 prochains arrêts dans Google Maps (circulation en temps réel).
+
+### Mode livreur
+* Boutons **Waze** et **Maps** directs (plus de menu intermédiaire).
+* **« Livré » en un geste**, sans photo ni signature (réglage « Livraison », activé par défaut) ;
+  « Livré avec photo ou signature » reste proposé.
+
+### Scan de feuille
+* **Reconnaissance IA des adresses** (ML Kit Entity Extraction, modèle français) en plus de la lecture par
+  règles : adresses sur une ligne, listes, tableaux, nom et adresse mélangés. Analyse sur le téléphone
+  (modèle téléchargé une fois) ; les adresses trouvées par l'IA sont signalées et vérifiées par le géocodage.
+
 ## 1.3.0 (versionCode 4) — 20/12/2026
 
 S'installe par-dessus la 1.2.0 sans désinstallation (même clé, base inchangée).

@@ -253,6 +253,25 @@ object NavigationLauncher {
         }
     }
 
+    /**
+     * Ouvre les prochains arrêts dans Google Maps (jusqu'à 9 étapes + destination) : itinéraire
+     * complet avec la circulation en temps réel. Départ : position actuelle.
+     */
+    fun routeUrl(points: List<Pair<LatLng?, String>>): String? {
+        // Coordonnées arrondies à 6 décimales (environ 10 cm) : URL courte et lisible.
+        fun f(x: Double) = java.math.BigDecimal(x).setScale(6, java.math.RoundingMode.HALF_UP).stripTrailingZeros().toPlainString()
+        val pts = points.take(10).map { (p, a) -> p?.let { "${f(it.lat)},${f(it.lng)}" } ?: a }.filter { it.isNotBlank() }
+        if (pts.isEmpty()) return null
+        val sb = StringBuilder("https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=").append(Uri.encode(pts.last()))
+        if (pts.size > 1) sb.append("&waypoints=").append(Uri.encode(pts.dropLast(1).joinToString("|")))
+        return sb.toString()
+    }
+
+    fun launchRoute(context: Context, points: List<Pair<LatLng?, String>>): Boolean {
+        val url = routeUrl(points) ?: return false
+        return runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); true }.getOrDefault(false)
+    }
+
     fun call(context: Context, phone: String) {
         runCatching { context.startActivity(Intent(Intent.ACTION_DIAL, Uri.parse("tel:" + phone.filter { it.isDigit() || it == '+' })).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
     }

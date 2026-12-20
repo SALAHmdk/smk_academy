@@ -1,5 +1,30 @@
 # Rapport de tests — Livaréo
 
+## Version 1.4.0 (20/12/2026) — planification rapide, Waze/Maps, scan IA
+
+### Exécuté
+
+| Vérification | Résultat |
+|---|---|
+| `./gradlew clean assembleDebug testDebugUnitTest lintDebug assembleRelease` puis `bundleRelease` | ✅ BUILD SUCCESSFUL |
+| Tests JVM/Robolectric | ✅ **80 / 80 réussis**, 0 échec ; 2 tests de captures ignorés par défaut puis exécutés à part (✅, 24 captures) |
+| Nouveau `AiAddressFinderTest` (3 tests) | ✅ découpage d'une adresse en texte libre (numéro, voie, code postal, ville) ; fusion règles + IA sans doublon (adresse « nom + adresse » sur une ligne ajoutée) ; URL Google Maps « Trafic » (9 étapes + destination, coordonnées à 6 décimales, adresse texte si pas de position) |
+| `AppStartupTest` (parcours complet) | ✅ adapté à la nouvelle page de tournée (taille d'écran 393×852 dp) |
+| Captures `docs/apercu-1.4.0.png` | ✅ page de tournée et mode livreur, clair et sombre ; la carte apparaît grisée (MapLibre ne s'exécute pas sous Robolectric) |
+| Lint | ✅ 0 erreur, 17 avertissements de style |
+| Signature | ✅ même certificat que les versions précédentes, versionCode 5 |
+| Dépendance ML Kit Entity Extraction 16.0.0-beta6 | ✅ publiée le 18/04/2025 (règle des 7 jours respectée) |
+
+### Non exécuté
+
+| Élément | Statut |
+|---|---|
+| Rendu réel de la carte intégrée et des points numérotés | ⚠️ non testé faute d'appareil (code de rendu inchangé, déjà utilisé par l'écran Carte) |
+| Modèle IA de reconnaissance d'adresses sur une vraie feuille | ⚠️ non testé : le modèle s'exécute seulement sur Android ; la fusion des résultats est testée |
+| Ouverture réelle de Waze et Google Maps | ⚠️ non testé faute d'appareil (liens officiels `waze.com/ul` et `google.navigation:`/`google.com/maps/dir`) |
+
+---
+
 ## Version 1.3.0 (20/12/2026) — recherche Google Places
 
 ### Exécuté

@@ -8,6 +8,9 @@ import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.Tune
+import androidx.compose.material.icons.filled.Traffic
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -489,8 +492,57 @@ class TourDetailViewModel @Inject constructor(
     private val repo: TourRepository,
     private val geocoding: GeocodingService,
     private val exporter: FileExporter,
+    private val settings: SettingsRepository,
+    private val location: LocationProvider,
 ) : ViewModel() {
     private val tourId: String = savedState.get<String>("tourId")!!
+    /** Dernier arrêt ajouté par la saisie rapide (pour « Annuler »). */
+    val lastAdded = MutableStateFlow<Pair<String, Int>?>(null)
+
+    /**
+     * Saisie rapide : l'adresse choisie devient aussitôt un arrêt enregistré, sans formulaire.
+     * Un commerce choisi dans Google Maps donne aussi le nom du client.
+     */
+    fun quickAdd(c: com.smktech.livareo.data.remote.GeocodeCandidate) = viewModelScope.launch {
+        val place = c.placeId != null && c.type == "poi"
+        val line = listOfNotNull(c.houseNumber, c.street).joinToString(" ").ifBlank { c.title ?: c.label }
+        val stop = StopEntity(
+            tourId = tourId, customerName = if (place) c.title else null, addressLine = line,
+            houseNumber = c.houseNumber, street = c.street, postcode = c.postcode, city = c.city, lat = c.lat, lng = c.lng,
+            geocodeQuality = if (c.type == "housenumber" || place) GeocodeQuality.VALIDATED else GeocodeQuality.APPROXIMATE,
+            geocodeLabel = c.label, serviceMin = settings.current().defaultServiceMin,
+        )
+        val id = repo.saveStop(stop, "Ajout rapide")
+        lastAdded.value = id to ((tour.value?.stops?.size ?: 0) + 1)
+    }
+
+    fun undoLastAdd() = viewModelScope.launch {
+        lastAdded.value?.first?.let { repo.deleteStop(it) }
+        lastAdded.value = null
+    }
+
+    /** Optimisation en un geste avec le mode de la tournée ; l'écran détaillé reste accessible. */
+    fun optimize() = viewModelScope.launch {
+        val t = tour.value ?: return@launch
+        busy.value = true
+        runCatching {
+            val pos = if (location.hasPermission()) location.current() else null
+            val p = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { repo.prepareOptimization(tourId, t.tour.optimizationMode, pos) }
+            repo.applyOptimization(p)
+            p
+        }.onSuccess { p ->
+            val skipped = p.result.unassigned.size
+            message.value = "Tournée optimisée" + (if (p.fromCurrentPosition) " depuis votre position" else "") + if (skipped > 0) " · $skipped arrêt(s) non planifié(s)" else ""
+        }.onFailure { message.value = "Optimisation impossible : ${it.message}" }
+        busy.value = false
+    }
+
+    /** Itinéraire restant dans Google Maps (circulation en temps réel). */
+    fun trafficRoute(context: Context) {
+        val rest = tour.value?.ordered?.filter { !it.status.isFinal }.orEmpty()
+        if (!com.smktech.livareo.platform.NavigationLauncher.launchRoute(context, rest.map { it.navigationTarget to it.fullAddress }))
+            message.value = "Aucun arrêt à afficher."
+    }
     val tour: StateFlow<TourWithStops?> = repo.observeTour(tourId).stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
     val message = MutableStateFlow<String?>(null)
     val busy = MutableStateFlow(false)
@@ -570,6 +622,7 @@ fun TourDetailScreen(tourId: String, nav: NavHostController, vm: TourDetailViewM
                 Column {
                     IconButton(onClick = { moreMenu = true }) { Icon(Icons.Filled.MoreVert, tr("Plus", "More")) }
                     DropdownMenu(moreMenu, { moreMenu = false }) {
+                        DropdownMenuItem(text = { Text(tr("Autres modes d'ajout…", "More ways to add…")) }, onClick = { moreMenu = false; addSheet = true })
                         DropdownMenuItem(text = { Text(tr("Dupliquer", "Duplicate")) }, onClick = { moreMenu = false; vm.duplicate(false) { nav.navigate(Routes.TourDetail(it)) } })
                         DropdownMenuItem(text = { Text(tr("Enregistrer comme modèle", "Save as template")) }, onClick = { moreMenu = false; vm.duplicate(true) { vm.message.value = "Modèle créé." } })
                         DropdownMenuItem(text = { Text(tr("Valider les adresses en attente", "Validate pending addresses")) }, onClick = { moreMenu = false; vm.validatePending() })
@@ -577,9 +630,6 @@ fun TourDetailScreen(tourId: String, nav: NavHostController, vm: TourDetailViewM
                     }
                 }
             }
-        },
-        floatingActionButton = {
-            if (t?.tour?.isTemplate == false || t?.tour?.isTemplate == true) ExtendedFloatingActionButton(onClick = { addSheet = true }, icon = { Icon(Icons.Filled.Add, null) }, text = { Text(tr("Ajouter", "Add")) })
         },
     ) { pad ->
         if (t == null) {
@@ -591,7 +641,32 @@ fun TourDetailScreen(tourId: String, nav: NavHostController, vm: TourDetailViewM
         }
         val dupKind = remember(duplicates) { duplicates.flatMap { g -> g.ids.map { it to g.kind } }.toMap() }
         val ordered = t.ordered
-        LazyColumn(Modifier.padding(pad), contentPadding = PaddingValues(16.dp, 8.dp, 16.dp, 100.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        val lastAdded by vm.lastAdded.collectAsStateWithLifecycle()
+        Column(Modifier.padding(pad).fillMaxSize()) {
+            // Plan du circuit : points numérotés et colorés, tracé, recadrage à chaque ajout.
+            TourMapPreview(t, onOpen = { nav.navigate(Routes.TourMap(tourId)) }, Modifier.fillMaxWidth().height(230.dp))
+        LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(16.dp, 12.dp, 16.dp, 100.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            item {
+                // Saisie rapide : chaque adresse choisie est enregistrée aussitôt, le champ se vide pour la suivante.
+                Row(verticalAlignment = Alignment.Top) {
+                    AddressSearchField(
+                        tr("Ajouter un arrêt", "Add a stop"), onPick = vm::quickAdd,
+                        modifier = Modifier.weight(1f), key = "quick-$tourId",
+                        near = ordered.lastOrNull { it.position != null }?.position ?: t.tour.start,
+                    )
+                    IconButton(onClick = { nav.navigate(Routes.Ocr(tourId)) }, Modifier.padding(top = 4.dp)) { Icon(Icons.Filled.DocumentScanner, tr("Scanner une feuille", "Scan a sheet")) }
+                    IconButton(onClick = { nav.navigate(Routes.Voice(tourId)) }, Modifier.padding(top = 4.dp)) { Icon(Icons.Filled.Mic, tr("Dicter", "Dictate")) }
+                }
+            }
+            lastAdded?.let { (_, n) ->
+                item {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(Icons.Filled.CheckCircle, null, tint = LocalStatusColors.current.success, modifier = Modifier.size(18.dp))
+                        Text(tr(" Arrêt $n enregistré", " Stop $n saved"), style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
+                        TextButton(onClick = vm::undoLastAdd) { Text(tr("Annuler", "Undo")) }
+                    }
+                }
+            }
             item {
                 SectionCard {
                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -602,26 +677,28 @@ fun TourDetailScreen(tourId: String, nav: NavHostController, vm: TourDetailViewM
                     }
                 }
             }
+            if (!t.tour.isTemplate) item {
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    // Optimiser en un geste ; « Démarrer » ouvre le mode livreur (Waze / Maps, Livré en un geste).
+                    OutlinedButton(onClick = vm::optimize, enabled = !busy && ordered.count { !it.status.isFinal } >= 2, modifier = Modifier.weight(1f).heightIn(min = 54.dp)) {
+                        Icon(Icons.Filled.AutoAwesome, null); Spacer(Modifier.width(6.dp)); Text(if (t.tour.lastOptimizedAt != null) tr("Réoptimiser", "Re-optimise") else tr("Optimiser", "Optimise"))
+                    }
+                    Button(onClick = { nav.navigate(Routes.Driver(tourId)) }, enabled = t.remaining > 0, modifier = Modifier.weight(1f).heightIn(min = 54.dp)) {
+                        Icon(Icons.Filled.PlayArrow, null); Spacer(Modifier.width(6.dp))
+                        Text(when (t.tour.status) { TourStatus.IN_PROGRESS -> tr("Continuer", "Continue"); TourStatus.PAUSED -> tr("Reprendre", "Resume"); else -> tr("Démarrer", "Start") })
+                    }
+                }
+            }
             item {
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    com.smktech.livareo.ui.components.QuickAction(Icons.Filled.AutoAwesome, if (t.tour.isActive) tr("Réoptimiser", "Re-optimise") else tr("Optimiser", "Optimise"),
-                        { nav.navigate(Routes.Optimize(tourId)) }, Modifier.weight(1f), enabled = ordered.any { !it.status.isFinal } && !t.tour.isTemplate)
-                    com.smktech.livareo.ui.components.QuickAction(Icons.Filled.Map, tr("Carte", "Map"), { nav.navigate(Routes.TourMap(tourId)) }, Modifier.weight(1f))
+                    com.smktech.livareo.ui.components.QuickAction(Icons.Filled.Traffic, tr("Trafic", "Traffic"), { vm.trafficRoute(context) }, Modifier.weight(1f), enabled = t.remaining > 0)
+                    com.smktech.livareo.ui.components.QuickAction(Icons.Filled.Tune, tr("Options", "Options"), { nav.navigate(Routes.Optimize(tourId)) }, Modifier.weight(1f), enabled = !t.tour.isTemplate && ordered.any { !it.status.isFinal })
                     com.smktech.livareo.ui.components.QuickAction(Icons.Filled.Inventory2, tr("Chargement", "Loading"), { nav.navigate(Routes.Loading(tourId)) }, Modifier.weight(1f))
                     com.smktech.livareo.ui.components.QuickAction(Icons.Filled.SwapVert, if (reorder) tr("Terminer", "Done") else tr("Réorganiser", "Reorder"), { reorder = !reorder }, Modifier.weight(1f))
                 }
             }
-            if (!t.tour.isTemplate) item {
-                Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
-                    Button(onClick = { nav.navigate(Routes.Driver(tourId)) }, enabled = t.remaining > 0, modifier = Modifier.weight(1f).heightIn(min = 54.dp)) {
-                        Icon(Icons.Filled.LocalShipping, null); Spacer(Modifier.width(8.dp)); Text(tr("Mode livreur", "Driver mode"))
-                    }
-                    when (t.tour.status) {
-                        TourStatus.IN_PROGRESS -> OutlinedButton(onClick = { vm.setStatus(TourStatus.PAUSED) }, modifier = Modifier.heightIn(min = 54.dp)) { Icon(Icons.Filled.Pause, null); Spacer(Modifier.width(6.dp)); Text(tr("Pause", "Pause")) }
-                        TourStatus.PAUSED -> OutlinedButton(onClick = { vm.setStatus(TourStatus.IN_PROGRESS) }, modifier = Modifier.heightIn(min = 54.dp)) { Icon(Icons.Filled.PlayArrow, null); Spacer(Modifier.width(6.dp)); Text(tr("Reprendre", "Resume")) }
-                        else -> {}
-                    }
-                }
+            if (t.tour.status == TourStatus.IN_PROGRESS) item {
+                TextButton(onClick = { vm.setStatus(TourStatus.PAUSED) }) { Icon(Icons.Filled.Pause, null); Text(tr(" Mettre la tournée en pause", " Pause route")) }
             }
             if (busy) item { LinearProgressIndicator(Modifier.fillMaxWidth()) }
             t.tour.optimizationProvider?.let { p ->
@@ -629,15 +706,16 @@ fun TourDetailScreen(tourId: String, nav: NavHostController, vm: TourDetailViewM
             }
             if (t.tour.approximate) item { InfoBanner(tr("Ordre calculé à vol d'oiseau (aucune donnée routière disponible) : distances et horaires approximatifs.", "Order computed as the crow flies: approximate distances and times."), kind = BannerKind.WARNING) }
             val pendingCount = t.stops.count { it.geocodeQuality == GeocodeQuality.PENDING }
-            if (pendingCount > 0) item { InfoBanner(tr("$pendingCount adresse(s) à valider (saisies hors connexion). Menu ⋮ > Valider les adresses en attente.", "$pendingCount address(es) to validate."), kind = BannerKind.WARNING) }
+            if (pendingCount > 0) item { InfoBanner(tr("$pendingCount adresse(s) à valider. Menu ⋮ > Valider les adresses en attente.", "$pendingCount address(es) to validate."), kind = BannerKind.WARNING) }
             if (ordered.isEmpty()) item {
-                EmptyState(Icons.Filled.EditLocationAlt, tr("Aucune livraison", "No deliveries"), tr("Ajoutez des adresses à la main, à la voix, par photo, par code-barres ou par import de fichier.", "Add addresses manually, by voice, photo, barcode or file import."))
+                EmptyState(Icons.Filled.EditLocationAlt, tr("Aucun arrêt", "No stops"), tr("Tapez une adresse ou le nom d'un commerce ci-dessus : elle est ajoutée aussitôt. Vous pouvez aussi scanner une feuille ou dicter.", "Type an address or business name above: it's added at once. You can also scan a sheet or dictate."))
             }
             items(ordered, key = { it.id }) { s ->
                 StopRow(ordered.indexOf(s) + 1, s, dupKind[s.id], reorder,
                     onClick = { nav.navigate(Routes.StopDetail(s.id)) },
                     onUp = { vm.move(s, -1) }, onDown = { vm.move(s, 1) }, onLock = { vm.toggleLock(s) })
             }
+        }
         }
     }
     if (addSheet) {
@@ -646,7 +724,7 @@ fun TourDetailScreen(tourId: String, nav: NavHostController, vm: TourDetailViewM
                 Text(tr("Ajouter des livraisons", "Add deliveries"), style = MaterialTheme.typography.titleLarge)
                 Spacer(Modifier.height(8.dp))
                 listOf(
-                    Triple(Icons.Filled.Edit, tr("Saisie manuelle", "Manual entry")) { nav.navigate(Routes.StopEdit(tourId)) },
+                    Triple(Icons.Filled.Edit, tr("Saisie détaillée (créneau, code, instructions…)", "Detailed entry")) { nav.navigate(Routes.StopEdit(tourId)) },
                     Triple(Icons.Filled.Mic, tr("Dictée vocale", "Voice")) { nav.navigate(Routes.Voice(tourId)) },
                     Triple(Icons.Filled.DocumentScanner, tr("Photo d'étiquette ou de liste (OCR)", "Label or list photo (OCR)")) { nav.navigate(Routes.Ocr(tourId)) },
                     Triple(Icons.Filled.QrCodeScanner, tr("Code-barres d'un colis", "Parcel barcode")) { nav.navigate(Routes.Barcode(tourId, "FIND")) },

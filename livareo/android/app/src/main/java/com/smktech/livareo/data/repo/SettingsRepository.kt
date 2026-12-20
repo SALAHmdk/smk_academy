@@ -74,6 +74,8 @@ data class AppSettings(
     val keepScanPhotos: Boolean = false,
     val retentionDays: Int = 90,
     val recordProofLocation: Boolean = true,
+    /** « Livré » en un geste, sans photo ni signature (la preuve reste possible depuis la fiche). */
+    val quickDelivery: Boolean = true,
     /** Dernière version dont les nouveautés ont été vues (0 = jamais : installation antérieure à 1.1.0). */
     val lastSeenVersionCode: Int = 0,
 ) {
@@ -126,6 +128,7 @@ class SettingsRepository @Inject constructor(@ApplicationContext private val con
         val keepPhotos = booleanPreferencesKey("keep_scan_photos")
         val retention = intPreferencesKey("retention_days")
         val proofLocation = booleanPreferencesKey("proof_location")
+        val quickDelivery = booleanPreferencesKey("quick_delivery")
         val lastSeen = intPreferencesKey("last_seen_version")
     }
 
@@ -168,6 +171,7 @@ class SettingsRepository @Inject constructor(@ApplicationContext private val con
             keepScanPhotos = p[K.keepPhotos] ?: d.keepScanPhotos,
             retentionDays = p[K.retention] ?: d.retentionDays,
             recordProofLocation = p[K.proofLocation] ?: d.recordProofLocation,
+            quickDelivery = p[K.quickDelivery] ?: d.quickDelivery,
             lastSeenVersionCode = p[K.lastSeen] ?: d.lastSeenVersionCode,
         )
     }
@@ -213,6 +217,7 @@ class SettingsRepository @Inject constructor(@ApplicationContext private val con
             p[K.keepPhotos] = s.keepScanPhotos
             p[K.retention] = s.retentionDays
             p[K.proofLocation] = s.recordProofLocation
+            p[K.quickDelivery] = s.quickDelivery
             p[K.lastSeen] = s.lastSeenVersionCode
         }
     }

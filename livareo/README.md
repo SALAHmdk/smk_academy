@@ -3,7 +3,7 @@
 Application Android native d'optimisation de tournées de livraison du dernier kilomètre.
 Éditeur et développeur : **SMKTECH**. © SMKTECH — Tous droits réservés.
 
-* Paquet : `com.smktech.livareo` — version 1.3.0 (code 4) — voir `CHANGELOG.md`
+* Paquet : `com.smktech.livareo` — version 1.4.0 (code 5) — voir `CHANGELOG.md`
 * Android 8.0 minimum (API 26), cible Android 16 (API 36)
 * Français (langue principale) et anglais
 
@@ -63,7 +63,7 @@ Sorties :
 
 **Signature et mises à jour** : Android n'accepte une mise à jour par-dessus une version installée que si
 elle porte le **même identifiant**, un **versionCode supérieur** et la **même clé de signature**. Les
-versions 1.0.0 à 1.3.0 sont signées avec la même clé de test (empreinte SHA-256
+versions 1.0.0 à 1.4.0 sont signées avec la même clé de test (empreinte SHA-256
 `EE:FF:12:07:8A:AB:F5:CA:3D:09:01:85:FB:E9:47:B8:93:1E:F4:28:E8:21:26:12:02:1D:A5:2F:EE:85:72:97`).
 Ce fichier de clé (`livareo-cle-de-test.keystore`, remis à SMKTECH hors du dépôt Git) doit être réutilisé
 pour toutes les versions de test suivantes, sinon les téléphones refuseront la mise à jour :

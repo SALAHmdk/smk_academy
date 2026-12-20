@@ -67,6 +67,14 @@ Projet mené en cinq phases. Mis à jour à la fin de chaque phase.
 * Classement par mots retrouvés pour les sources gratuites ; libellé « À valider » corrigé.
 * 77 tests réussis, lint sans erreur, APK + AAB compilés et signés avec la même clé.
 
+## Phase 9 — Version 1.4.0 ✅ (20/12/2026)
+
+* Page de tournée façon planificateur : plan du circuit numéroté en tête, ajout d'arrêt à enregistrement immédiat,
+  Optimiser / Démarrer en un geste, Trafic dans Google Maps.
+* Mode livreur : Waze et Maps directs, « Livré » en un geste sans photo ni signature (réglable).
+* Scan : reconnaissance IA des adresses sur l'appareil (ML Kit), fusionnée avec la lecture par règles.
+* 80 tests réussis, lint sans erreur, APK + AAB signés avec la même clé.
+
 ## Suite recommandée
 
 1. **Essai sur téléphones réels** (au moins un Android 8, un Android 14+) : caméra, micro, GPS, carte,
