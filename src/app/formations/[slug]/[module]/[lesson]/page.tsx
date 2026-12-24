@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function LessonPage({ params }: Props) {
   const r = await resolve(params);
   if (!r) {
-    // Module d'une formation Premium au-delà du module 1 : les leçons sont masquées par la base.
+    // Module d'une formation Premium au-delà des modules de découverte : les leçons sont masquées par la base.
     const { slug, module } = await params;
     const outline = await getCourseOutline(slug);
     if (outline?.course.is_premium && Number(module) > 1 && outline.modules.some((m) => String(m.position) === module)) {

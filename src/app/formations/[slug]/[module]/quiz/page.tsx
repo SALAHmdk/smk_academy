@@ -16,7 +16,7 @@ export default async function QuizPage({ params }: Props) {
   const outline = await getCourseOutline(slug);
   const mod = outline?.modules.find((m) => String(m.position) === module && m.status === "published");
   const quiz = mod && outline?.quizzes.find((q) => q.module_id === mod.id);
-  if (outline && mod && !quiz && outline.course.is_premium && mod.position > 1) {
+  if (outline && mod && !quiz && outline.course.is_premium && mod.position > outline.course.free_modules) {
     return <PremiumGate courseSlug={slug} />;
   }
   if (!outline || !mod || !quiz) notFound();

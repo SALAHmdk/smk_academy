@@ -23,6 +23,7 @@ export type Course = {
   prerequisites: string[];
   status: CourseStatus;
   is_premium: boolean;
+  free_modules: number;
   position: number;
 };
 
@@ -142,7 +143,7 @@ export function normalize(text: string): string {
     .trim();
 }
 
-export type CatalogFilters = { q?: string; categorie?: string; langage?: string; niveau?: string; dispo?: string };
+export type CatalogFilters = { q?: string; categorie?: string; langage?: string; niveau?: string; dispo?: string; acces?: string };
 
 /** Filtre le catalogue côté serveur (recherche plein texte simple + filtres). */
 export function filterCatalog(courses: Course[], f: CatalogFilters): Course[] {
@@ -152,6 +153,8 @@ export function filterCatalog(courses: Course[], f: CatalogFilters): Course[] {
     if (f.langage && c.topic !== f.langage) return false;
     if (f.niveau && c.level !== f.niveau) return false;
     if (f.dispo === "1" && c.status !== "published") return false;
+    if (f.acces === "gratuit" && c.is_premium) return false;
+    if (f.acces === "premium" && !c.is_premium) return false;
     if (words.length) {
       const haystack = normalize([c.title, c.subtitle, c.description, c.topic, c.categories?.name ?? "", ...c.objectives].join(" "));
       if (!words.every((w) => haystack.includes(w))) return false;

@@ -33,11 +33,11 @@ export default async function CoursePage({ params }: Props) {
       )
     : null;
 
-  // Formation Premium : le module 1 est offert à tous, la suite demande SMK Premium.
+  // Formation Premium : les modules de découverte (free_modules) sont offerts, la suite demande SMK Premium.
   const hasPremium =
     Boolean(user) && course.is_premium &&
     Boolean(((await (await createClient()).rpc("my_access")).data as { premium?: boolean } | null)?.premium);
-  const moduleLocked = (position: number) => course.is_premium && position > 1 && !hasPremium;
+  const moduleLocked = (position: number) => course.is_premium && position > course.free_modules && !hasPremium;
 
   const modulePos = new Map(modules.map((m) => [m.id, m.position]));
   const firstLesson = lessons[0];
@@ -83,7 +83,15 @@ export default async function CoursePage({ params }: Props) {
             </div>
             <div>
               <dt className="text-ink-3">Accès</dt>
-              <dd className="mt-0.5 font-semibold">{!course.is_premium ? "Gratuit" : hasPremium ? "Premium" : "Module 1 offert"}</dd>
+              <dd className="mt-0.5 font-semibold">{!course.is_premium
+                  ? "Gratuit"
+                  : hasPremium
+                    ? "Premium"
+                    : course.free_modules === 0
+                      ? "Premium"
+                      : course.free_modules === 1
+                        ? "Premium, module 1 offert"
+                        : `Premium, modules 1 à ${course.free_modules} offerts`}</dd>
             </div>
           </dl>
 
@@ -144,7 +152,7 @@ export default async function CoursePage({ params }: Props) {
             ) : null}
             {!upcoming && course.is_premium && !hasPremium && (
               <p className="mt-3 text-sm text-ink-2">
-                Le module 1 est offert. La suite est incluse dans{" "}
+                {course.free_modules > 0 ? "Les modules de découverte sont offerts. " : ""}La suite est incluse dans{" "}
                 <Link href="/tarifs" className="text-blue">
                   SMK Premium, dès 1 € par mois
                 </Link>
@@ -219,7 +227,7 @@ export default async function CoursePage({ params }: Props) {
                   {!open && (
                     <span className="shrink-0 rounded-full bg-surface-2 px-3 py-1 text-sm text-ink-2">En préparation</span>
                   )}
-                  {open && course.is_premium && m.position === 1 && !hasPremium && (
+                  {open && course.is_premium && m.position <= course.free_modules && !hasPremium && (
                     <span className="shrink-0 rounded-full bg-green-soft px-3 py-1 text-sm font-medium text-green">Offert</span>
                   )}
                   {locked && (

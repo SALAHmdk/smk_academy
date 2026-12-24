@@ -14,6 +14,7 @@ export type CourseValues = {
   objectives?: string[];
   prerequisites?: string[];
   is_premium?: boolean;
+  free_modules?: number;
 };
 
 export function CourseFields({ categories, values = {}, slugHint }: { categories: Category[]; values?: CourseValues; slugHint: string }) {
@@ -55,6 +56,14 @@ export function CourseFields({ categories, values = {}, slugHint }: { categories
           <input type="checkbox" name="is_premium" defaultChecked={values.is_premium} className="h-5 w-5 accent-[var(--smk-blue)]" />
           Réservée à l&apos;offre Premium
         </label>
+        <Field
+          label="Modules de découverte offerts (formation Premium)"
+          name="free_modules"
+          type="number"
+          inputMode="numeric"
+          hint="0 à 20. Ignoré si la formation est gratuite."
+          defaultValue={values.free_modules ?? 1}
+        />
       </div>
       <div className="grid gap-5 sm:grid-cols-2">
         <TextArea label="Objectifs (un par ligne)" name="objectives" defaultValue={values.objectives?.join("\n")} rows={4} />

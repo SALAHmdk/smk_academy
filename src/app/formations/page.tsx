@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
+import { AccessBadge } from "@/components/access-badge";
 import { COURSE_LOGOS } from "@/components/course-logos";
 import { filterCatalog, formatDuration, LEVEL_LABEL, LEVELS, type Course, type Level } from "@/lib/learning";
 import { getCatalog, getCategories } from "@/lib/queries";
@@ -12,6 +13,12 @@ export const metadata: Metadata = {
 };
 
 type Props = { searchParams: Promise<Record<string, string | undefined>> };
+
+const ACCESS = [
+  { value: undefined, label: "Toutes les formations" },
+  { value: "gratuit", label: "Gratuites" },
+  { value: "premium", label: "Premium" },
+] as const;
 
 function CourseCard({ course }: { course: Course }) {
   const available = course.status === "published";
@@ -50,15 +57,12 @@ function CourseCard({ course }: { course: Course }) {
         <div className="px-1 pb-1 pt-4">
           <div className="flex items-center justify-between gap-3 text-[13px]">
             <span className="truncate text-ink-2">{course.categories?.name}</span>
-            {available ? (
-              <span className="shrink-0 rounded-full bg-green-soft px-2.5 py-0.5 font-semibold text-green">
-                Disponible
-              </span>
-            ) : (
-              <span className="shrink-0 rounded-full bg-surface-2 px-2.5 py-0.5 font-medium text-ink-2">
-                Bientôt disponible
-              </span>
-            )}
+            <span className="flex shrink-0 gap-1.5">
+              <AccessBadge premium={course.is_premium} />
+              {!available && (
+                <span className="rounded-full bg-surface-2 px-2.5 py-0.5 font-medium text-ink-2">Bientôt</span>
+              )}
+            </span>
           </div>
 
           <h3 className="t-3 mt-2">{course.title}</h3>
@@ -84,6 +88,7 @@ export default async function CatalogPage({ searchParams }: Props) {
     langage: params.langage?.slice(0, 40),
     niveau: LEVELS.includes(params.niveau as Level) ? params.niveau : undefined,
     dispo: params.dispo === "1" ? "1" : undefined,
+    acces: params.acces === "gratuit" || params.acces === "premium" ? params.acces : undefined,
   };
   const results = filterCatalog(catalog, filters);
   const available = results.filter((c) => c.status === "published");
@@ -94,8 +99,16 @@ export default async function CatalogPage({ searchParams }: Props) {
   const activeFilters = Object.values(filters).some(Boolean);
   const totalAvailable = catalog.filter((c) => c.status === "published").length;
 
+  const accessHref = (acces?: string) => {
+    const sp = new URLSearchParams();
+    for (const [k, v] of Object.entries(filters)) if (v && k !== "acces") sp.set(k, v);
+    if (acces) sp.set("acces", acces);
+    const s = sp.toString();
+    return `/formations${s ? `?${s}` : ""}`;
+  };
   const chipHref = (slug?: string) => {
     const sp = new URLSearchParams();
+    if (filters.acces) sp.set("acces", filters.acces);
     if (filters.q) sp.set("q", filters.q);
     if (slug) sp.set("categorie", slug);
     if (filters.niveau) sp.set("niveau", filters.niveau);
@@ -144,6 +157,7 @@ export default async function CatalogPage({ searchParams }: Props) {
         </div>
         <div className="flex flex-wrap items-end gap-3">
           {filters.categorie && <input type="hidden" name="categorie" value={filters.categorie} />}
+          {filters.acces && <input type="hidden" name="acces" value={filters.acces} />}
           <div className="field min-w-[150px] flex-1 sm:flex-none">
             <label htmlFor="langage">Langage ou outil</label>
             <select id="langage" name="langage" defaultValue={filters.langage ?? ""} className="input">
@@ -182,6 +196,22 @@ export default async function CatalogPage({ searchParams }: Props) {
           </div>
         </div>
       </form>
+
+      <nav aria-label="Accès" className="mt-6">
+        <ul className="inline-flex rounded-full bg-surface p-1">
+          {ACCESS.map((a) => (
+            <li key={a.label}>
+              <Link
+                href={accessHref(a.value)}
+                aria-current={filters.acces === a.value ? "page" : undefined}
+                className="inline-flex min-h-[40px] items-center rounded-full px-4 text-[14px] font-medium text-ink-2 aria-[current=page]:bg-ink aria-[current=page]:text-canvas"
+              >
+                {a.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </nav>
 
       <nav aria-label="Catégories" className="-mx-5 mt-6 overflow-x-auto px-5 pb-1">
         <ul className="flex w-max gap-2">

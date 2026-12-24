@@ -22,6 +22,7 @@ export type Database = {
           duration_minutes: number;
           id: string;
           is_premium: boolean;
+          free_modules: number;
           level: string;
           objectives: string[];
           position: number;
@@ -41,6 +42,7 @@ export type Database = {
           duration_minutes?: number;
           id?: string;
           is_premium?: boolean;
+          free_modules?: number;
           level: string;
           objectives?: string[];
           position?: number;
@@ -60,6 +62,7 @@ export type Database = {
           duration_minutes?: number;
           id?: string;
           is_premium?: boolean;
+          free_modules?: number;
           level?: string;
           objectives?: string[];
           position?: number;
@@ -115,6 +118,18 @@ export type Database = {
             referencedColumns: ["id"];
           },
         ];
+      };
+      app_settings: {
+        Row: { key: string; value: Json; updated_at: string };
+        Insert: never;
+        Update: never;
+        Relationships: [];
+      };
+      job_sources: {
+        Row: { source: string; label: string; metered: boolean; note: string };
+        Insert: never;
+        Update: never;
+        Relationships: [];
       };
       jobs: {
         Row: {
@@ -393,6 +408,17 @@ export type Database = {
         Returns: undefined;
       };
       admin_stats: { Args: never; Returns: Json };
+      admin_conversion_stats: { Args: never; Returns: Json };
+      admin_set_jobs_settings: { Args: { p_limit: number; p_metered: string[] }; Returns: undefined };
+      jobs_quota: { Args: never; Returns: Json };
+      job_open: { Args: { p_job_id: string }; Returns: Json };
+      jobs_search: {
+        Args: { p_q?: string; p_contract?: string; p_remote?: boolean };
+        Returns: {
+          id: string; source: string; title: string; company: string; location: string; contract: string;
+          remote: boolean; published_at: string; salary: string | null; tags: string[]; url: string | null; unlocked: boolean;
+        }[];
+      };
       assistant_search: { Args: { p_query: string }; Returns: Json };
       admin_create_promo_code: {
         Args: {

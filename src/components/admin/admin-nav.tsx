@@ -9,9 +9,10 @@ const NAV = [
   ["/admin/codes-promo", "Codes promo"],
   ["/admin/acces", "Accès offerts"],
   ["/admin/paiements", "Paiements"],
+  ["/admin/emplois", "Emplois et conversion"],
 ] as const;
 
-const PREMIUM = ["/admin/offres", "/admin/codes-promo", "/admin/acces", "/admin/paiements"];
+const PREMIUM = ["/admin/offres", "/admin/codes-promo", "/admin/acces", "/admin/paiements", "/admin/emplois"];
 
 export function AdminNav() {
   const pathname = usePathname();

@@ -5,7 +5,7 @@ import { orderLessons } from "@/lib/learning";
 import { createClient } from "@/lib/supabase/server";
 
 const COURSE_COLUMNS =
-  "id, slug, title, subtitle, description, category_id, topic, cover_label, level, duration_minutes, objectives, prerequisites, status, is_premium, position, categories(slug, name)";
+  "id, slug, title, subtitle, description, category_id, topic, cover_label, level, duration_minutes, objectives, prerequisites, status, is_premium, free_modules, position, categories(slug, name)";
 
 export async function getCategories(): Promise<Category[]> {
   const supabase = await createClient();

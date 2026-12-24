@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-/** Encadré affiché à la place d'un module réservé à SMK Premium (le module 1 reste offert). */
+/** Encadré affiché à la place d'un module réservé à SMK Premium (les modules de découverte restent offerts). */
 export function PremiumGate({ courseSlug, compact = false }: { courseSlug: string; compact?: boolean }) {
   if (compact) {
     return (
@@ -20,7 +20,7 @@ export function PremiumGate({ courseSlug, compact = false }: { courseSlug: strin
       </p>
       <h1 className="t-2 mt-4">La suite est réservée à SMK Premium</h1>
       <p className="mt-3 text-lg text-ink-2">
-        Le module 1 de chaque formation est offert. Pour continuer, passez à Premium : les 55 formations en entier, dès
+        Chaque formation Premium commence par un module de découverte offert. Pour continuer, passez à Premium : les 55 formations en entier, dès
         1 € par mois, sans engagement.
       </p>
       <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">

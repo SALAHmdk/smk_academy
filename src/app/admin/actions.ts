@@ -34,6 +34,7 @@ const courseSchema = z.object({
   objectives: lines(12),
   prerequisites: lines(8),
   is_premium: z.literal("on").optional(),
+  free_modules: z.coerce.number().int().min(0, "Modules offerts : 0 à 20").max(20, "Modules offerts : 0 à 20"),
 });
 
 function courseInput(form: FormData) {
@@ -50,6 +51,7 @@ function courseInput(form: FormData) {
     objectives: form.get("objectives") ?? "",
     prerequisites: form.get("prerequisites") ?? "",
     is_premium: form.get("is_premium") ?? undefined,
+    free_modules: form.get("free_modules") ?? 1,
   });
 }
 

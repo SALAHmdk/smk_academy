@@ -8,9 +8,13 @@ export type Job = {
   remote: boolean;
   salary: string | null;
   tags: string[];
-  url: string;
+  url: string | null;
   published_at: string;
+  unlocked: boolean;
 };
+
+/** Quota d'offres détaillées par jour (calculé dans la base, voir jobs_quota). */
+export type JobsQuota = { limit: number; used: number; metered: boolean; premium: boolean };
 
 export const CONTRACT_LABEL: Record<string, string> = {
   cdi: "CDI",

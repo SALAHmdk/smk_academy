@@ -1,0 +1,501 @@
+# Catalogue SMK Academy — formations gratuites et Premium
+
+55 formations publiées. 4 gratuites en entier, 51 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+
+Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
+
+## Fonctionnalités pédagogiques
+
+| Fonctionnalité | État | Accès |
+|---|---|---|
+| Leçons rédigées avec exemples | En place | Gratuit (formations gratuites, modules de découverte) et Premium |
+| Exercices corrigés pas à pas | En place | Idem |
+| Quiz notés sur 20 avec corrections détaillées | En place | Idem |
+| Mini-projet de fin de formation | En place (module 5) | Premium, sauf formations gratuites |
+| Assistant de recherche dans les formations | En place (recherche, sans IA générative) | Extraits limités aux contenus accessibles |
+| Progression et tableau de bord | En place | Tous |
+| Examens finaux, attestations de réussite | Pas encore développé | Prévu Premium |
+| Laboratoires pratiques en ligne, études de cas interactives | Pas encore développé | Prévu Premium |
+| Assistant pédagogique personnalisé (IA) | Pas encore développé | Prévu Premium |
+| Fiches de révision téléchargeables | Pas encore développé | Prévu Premium |
+| Parcours de préparation à l'emploi | Partiel : formations proposées sous chaque offre d'emploi | Tous |
+
+## Bases de données
+
+Débouchés visés : Développeur SQL, analyste de données, administrateur de bases junior.
+
+### SQL pour débutants
+
+- Statut : **Gratuit**
+- Niveau : Débutant · durée estimée : 8 h · 15 leçons, 5 quiz
+- Prérequis : Savoir utiliser un ordinateur et un navigateur; Aucune connaissance préalable en programmation ou en base de données
+- Programme : 1. Découvrir SQL → 2. Trier, limiter et transformer → 3. Agréger les données → 4. Joindre des tables → 5. Créer et modifier des données
+- Compétences acquises : Comprendre l'organisation d'une base de données relationnelle; Extraire, filtrer et trier des données avec SELECT; Calculer des statistiques avec GROUP BY et les fonctions d'agrégation; Croiser plusieurs tables avec les jointures; Créer des tables et modifier des données en toute sécurité
+
+### PostgreSQL
+
+- Statut : **Premium** — module de découverte offert : « Prendre en main PostgreSQL »
+- Niveau : Intermédiaire · durée estimée : 10 h · 15 leçons, 5 quiz
+- Prérequis : SQL pour débutants (SELECT, jointures, GROUP BY, INSERT, UPDATE, DELETE); Savoir utiliser un terminal pour lancer une commande
+- Programme : 1. Prendre en main PostgreSQL → 2. Contraintes, index et performances → 3. Requêtes avancées → 4. Transactions et programmation serveur → 5. Sécurité, sauvegarde et projet
+- Compétences acquises : Modéliser un schéma avec les types et les contraintes de PostgreSQL; Écrire des requêtes avancées : CTE, fonctions de fenêtrage, vues, jsonb et tableaux; Utiliser index et transactions, et lire un plan d'exécution avec EXPLAIN; Programmer côté serveur avec PL/pgSQL et les triggers; Sécuriser et sauvegarder une base : rôles, Row Level Security, pg_dump
+
+### MySQL
+
+- Statut : **Premium** — module de découverte offert : « Découvrir et installer MySQL »
+- Niveau : Débutant · durée estimée : 9 h · 15 leçons, 5 quiz
+- Prérequis : SQL pour débutants
+- Programme : 1. Découvrir et installer MySQL → 2. Créer une base et ses tables → 3. Manipuler et interroger les données → 4. Index, EXPLAIN, vues et procédures → 5. Sécuriser, sauvegarder et connecter une application
+- Compétences acquises : Installer et administrer MySQL; Créer tables et relations; Optimiser des requêtes simples
+
+### MongoDB
+
+- Statut : **Premium** — module de découverte offert : « Découvrir MongoDB et le modèle document »
+- Niveau : Intermédiaire · durée estimée : 8 h · 15 leçons, 5 quiz
+- Prérequis : Notions de JSON
+- Programme : 1. Découvrir MongoDB et le modèle document → 2. Interroger et modifier les données (CRUD) → 3. Modéliser, indexer et garantir l'intégrité → 4. Le pipeline d'agrégation → 5. MongoDB dans une application
+- Compétences acquises : Modéliser des documents; Interroger avec le langage de requêtes MongoDB; Utiliser les agrégations
+
+### Oracle et PL/SQL
+
+- Statut : **Premium** — module de découverte offert : « Découvrir Oracle Database »
+- Niveau : Avancé · durée estimée : 12 h · 15 leçons, 5 quiz
+- Prérequis : SQL pour débutants
+- Programme : 1. Découvrir Oracle Database → 2. SQL Oracle avancé → 3. Programmer en PL/SQL → 4. Procédures, packages et déclencheurs → 5. Performances, sécurité et mini-projet
+- Compétences acquises : Écrire des requêtes Oracle; Programmer en PL/SQL; Créer procédures et déclencheurs
+
+## Business Intelligence
+
+Débouchés visés : Analyste BI, contrôleur de gestion, assistant data.
+
+### Excel
+
+- Statut : **Gratuit**
+- Niveau : Débutant · durée estimée : 8 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis; Avoir accès à Microsoft Excel (version de bureau ou Excel pour le web)
+- Programme : 1. Prendre en main Excel → 2. Les formules essentielles → 3. Rechercher et transformer → 4. Les tableaux croisés dynamiques → 5. Graphiques et tableau de bord
+- Compétences acquises : Utiliser les formules essentielles (calculs, conditions, recherches, textes et dates); Construire des tableaux croisés dynamiques pour résumer des données; Créer des graphiques lisibles et un petit tableau de bord
+
+### Power BI
+
+- Statut : **Premium** — module de découverte offert : « Prendre en main Power BI et Power Query »
+- Niveau : Intermédiaire · durée estimée : 9 h · 15 leçons, 5 quiz
+- Prérequis : Excel : formules de base, tableaux croisés dynamiques et graphiques; Avoir accès à Power BI Desktop (application Windows)
+- Programme : 1. Prendre en main Power BI et Power Query → 2. Transformer avec Power Query → 3. Modéliser les données → 4. Calculer avec DAX → 5. Visualiser, publier et partager
+- Compétences acquises : Importer et transformer des données avec Power Query; Modéliser les données en étoile et écrire des mesures DAX; Publier, sécuriser et partager un rapport
+
+### Tableau
+
+- Statut : **Premium** — module de découverte offert : « Découvrir Tableau et se connecter aux données »
+- Niveau : Intermédiaire · durée estimée : 8 h · 15 leçons, 5 quiz
+- Prérequis : Excel : savoir lire un tableau de données, écrire des formules simples et utiliser un tableau croisé dynamique; Avoir accès à Tableau Desktop ou à l'application gratuite Tableau Public pour pratiquer
+- Programme : 1. Découvrir Tableau et se connecter aux données → 2. Construire des visualisations → 3. Filtrer et calculer → 4. Approfondir l'analyse → 5. Tableaux de bord, récits et partage
+- Compétences acquises : Connecter des sources de données et les modéliser (relations, jointures, unions, extraits); Construire des visualisations justes avec les filtres, les champs calculés, les calculs de table et les expressions LOD; Assembler un tableau de bord interactif, puis le publier et le partager
+
+## Cloud et DevOps
+
+Débouchés visés : Technicien cloud, DevOps ou SRE junior.
+
+### Git et GitHub
+
+- Statut : **Premium** — module de découverte offert : « Premiers pas avec Git »
+- Niveau : Débutant · durée estimée : 5 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Premiers pas avec Git → 2. Historique, fichiers ignorés et retours en arrière → 3. Travailler avec des branches → 4. Dépôts distants et GitHub → 5. Collaborer avec des pull requests
+- Compétences acquises : Enregistrer des versions; Travailler avec des branches; Collaborer avec des pull requests
+
+### Docker
+
+- Statut : **Premium** — module de découverte offert : « Découvrir Docker »
+- Niveau : Intermédiaire · durée estimée : 7 h · 15 leçons, 5 quiz
+- Prérequis : Bases de la ligne de commande
+- Programme : 1. Découvrir Docker → 2. Construire des images → 3. Réseau, données et configuration → 4. Des images pour la production → 5. Orchestrer avec Docker Compose
+- Compétences acquises : Comprendre images et conteneurs; Écrire un Dockerfile; Orchestrer avec Docker Compose
+
+### Kubernetes
+
+- Statut : **Premium** — module de découverte offert : « Découvrir Kubernetes »
+- Niveau : Avancé · durée estimée : 10 h · 15 leçons, 5 quiz
+- Prérequis : Docker
+- Programme : 1. Découvrir Kubernetes → 2. Exécuter des applications → 3. Réseau et configuration → 4. Données, tâches et fiabilité → 5. Exploiter en production
+- Compétences acquises : Déployer pods et services; Gérer configuration et secrets; Mettre à l'échelle une application
+
+### AWS
+
+- Statut : **Premium** — module de découverte offert : « Fondamentaux du cloud AWS »
+- Niveau : Intermédiaire · durée estimée : 10 h · 15 leçons, 5 quiz
+- Prérequis : Notions de réseau conseillées
+- Programme : 1. Fondamentaux du cloud AWS → 2. Politiques, outils et réseau → 3. Calcul, haute disponibilité et stockage → 4. Bases de données, serverless et conteneurs → 5. Exploiter, sécuriser et automatiser
+- Compétences acquises : Comprendre le modèle cloud; Utiliser calcul, stockage et réseau; Sécuriser un compte
+
+### Microsoft Azure
+
+- Statut : **Premium** — module de découverte offert : « Fondamentaux d'Azure »
+- Niveau : Intermédiaire · durée estimée : 10 h · 15 leçons, 5 quiz
+- Prérequis : Notions de réseau conseillées (adresses IP, ports, DNS)
+- Programme : 1. Fondamentaux d'Azure → 2. Identités, sécurité et gouvernance → 3. Réseau, calcul et stockage → 4. Applications et données → 5. Automatiser et exploiter
+- Compétences acquises : Créer et gérer des ressources (portail, Azure CLI, Bicep); Déployer une application web avec sa base de données et son stockage; Gérer identités et accès (Entra ID, RBAC, identités managées, Key Vault)
+
+### Google Cloud
+
+- Statut : **Premium** — module de découverte offert : « Découvrir Google Cloud »
+- Niveau : Intermédiaire · durée estimée : 10 h · 15 leçons, 5 quiz
+- Prérequis : Notions de réseau conseillées
+- Programme : 1. Découvrir Google Cloud → 2. Identités, accès et sécurité → 3. Calcul et réseau → 4. Stockage et données → 5. Applications, exploitation et mini-projet
+- Compétences acquises : Créer des projets et des ressources; Déployer une application; Utiliser les services de données
+
+## Cybersécurité
+
+Débouchés visés : Technicien systèmes et réseaux, analyste sécurité junior.
+
+### Linux
+
+- Statut : **Premium** — module de découverte offert : « Premiers pas dans le terminal »
+- Niveau : Débutant · durée estimée : 8 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Premiers pas dans le terminal → 2. Lire, chercher et enchaîner → 3. Utilisateurs, groupes et droits → 4. Processus, paquets et système → 5. Scripts Bash
+- Compétences acquises : Naviguer et gérer des fichiers; Gérer utilisateurs et droits; Écrire des scripts Bash
+
+### Réseaux informatiques
+
+- Statut : **Premium** — module de découverte offert : « Les fondations : modèles, Ethernet et IPv4 »
+- Niveau : Débutant · durée estimée : 9 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Les fondations : modèles, Ethernet et IPv4 → 2. Maîtriser l'adressage IP → 3. Acheminer les paquets → 4. Transport et applications → 5. Diagnostiquer et sécuriser
+- Compétences acquises : Comprendre les modèles OSI et TCP/IP; Configurer adressage et routage; Diagnostiquer une connexion
+
+### Sécurité web
+
+- Statut : **Premium** — module de découverte offert : « Fondamentaux et injections »
+- Niveau : Intermédiaire · durée estimée : 10 h · 15 leçons, 5 quiz
+- Prérequis : HTML et CSS; Notions de programmation
+- Programme : 1. Fondamentaux et injections → 2. XSS et CSRF → 3. Authentification et sessions → 4. Contrôle d'accès et protection des données → 5. Auditer une application
+- Compétences acquises : Comprendre injections, XSS et CSRF; Sécuriser l'authentification; Auditer une application
+
+## Data Science
+
+Débouchés visés : Data analyst, data scientist junior.
+
+### NumPy
+
+- Statut : **Premium** — module de découverte offert : « Découvrir NumPy et le tableau ndarray »
+- Niveau : Débutant · durée estimée : 6 h · 15 leçons, 5 quiz
+- Prérequis : Python pour débutants (variables, listes, boucles, fonctions)
+- Programme : 1. Découvrir NumPy et le tableau ndarray → 2. Indexation et découpage → 3. Calculs vectorisés et broadcasting → 4. Agrégations, axes et algèbre linéaire → 5. Aléatoire, performances et mini-projet
+- Compétences acquises : Créer et manipuler des tableaux (création, type, forme, indexation, découpage); Vectoriser des calculs grâce aux opérations élément par élément, au broadcasting et aux agrégations; Utiliser l'algèbre linéaire de base (produit matriciel, résolution de systèmes)
+
+### Pandas
+
+- Statut : **Premium** — module de découverte offert : « Premiers pas avec pandas »
+- Niveau : Débutant · durée estimée : 9 h · 15 leçons, 5 quiz
+- Prérequis : Python pour débutants (variables, listes, dictionnaires, fonctions)
+- Programme : 1. Premiers pas avec pandas → 2. Sélectionner, filtrer et transformer → 3. Nettoyer les données → 4. Agréger et combiner → 5. Dates, visualisation et projet
+- Compétences acquises : Charger et explorer des données (CSV, Excel, Series et DataFrame); Nettoyer et transformer des tableaux (valeurs manquantes, types, doublons); Agréger et visualiser (groupby, fusions, dates, tableaux croisés, graphiques)
+
+### Statistiques pour la data
+
+- Statut : **Premium** — module de découverte offert : « Décrire des données »
+- Niveau : Débutant · durée estimée : 10 h · 15 leçons, 5 quiz
+- Prérequis : Mathématiques de niveau lycée; Notions de base de Python conseillées pour reproduire les calculs
+- Programme : 1. Décrire des données → 2. Distributions et probabilités → 3. Loi normale, échantillonnage et intervalles de confiance → 4. Tests d'hypothèses → 5. Corrélation, régression et mini-projet
+- Compétences acquises : Décrire une distribution (tendance centrale, dispersion, forme); Comprendre probabilités et tests (loi normale, intervalles de confiance, t de Student, khi-deux); Interpréter une corrélation et une régression linéaire simple, sans confondre corrélation et causalité
+
+### Machine Learning
+
+- Statut : **Premium** — module de découverte offert : « Les bases du Machine Learning »
+- Niveau : Intermédiaire · durée estimée : 15 h · 15 leçons, 5 quiz
+- Prérequis : Pandas (DataFrame, sélection, valeurs manquantes); Statistiques pour la data (moyenne, écart-type, corrélation)
+- Programme : 1. Les bases du Machine Learning → 2. Préparer les données → 3. Les modèles de régression → 4. Classification et arbres de décision → 5. Évaluer, régler et éviter le surapprentissage
+- Compétences acquises : Préparer des données : séparation entraînement/test, valeurs manquantes, encodage, mise à l'échelle et pipelines; Entraîner régressions (linéaire, polynomiale, régularisée, logistique) et arbres de décision; Évaluer avec des métriques adaptées et la validation croisée, et éviter le surapprentissage
+
+### Deep Learning
+
+- Statut : **Premium** — module de découverte offert : « Des neurones aux tenseurs »
+- Niveau : Avancé · durée estimée : 15 h · 15 leçons, 5 quiz
+- Prérequis : Machine Learning : jeu d'entraînement et de test, surapprentissage, métriques de classification; Python et NumPy à l'aise (fonctions, classes, tableaux)
+- Programme : 1. Des neurones aux tenseurs → 2. Construire et entraîner un réseau → 3. Données, généralisation et régularisation → 4. Images et séquences → 5. Du modèle au projet
+- Compétences acquises : Comprendre les réseaux de neurones : neurones, couches, activations, rétropropagation; Entraîner un modèle avec PyTorch : tenseurs, autograd, pertes, optimiseurs, boucle train/eval, DataLoader; Traiter images et séquences avec des réseaux convolutifs (CNN) et récurrents (RNN, LSTM)
+
+## Développement mobile
+
+Débouchés visés : Développeur Android, iOS ou Flutter junior.
+
+### Kotlin pour Android
+
+- Statut : **Premium** — module de découverte offert : « Les bases du langage Kotlin »
+- Niveau : Intermédiaire · durée estimée : 13 h · 15 leçons, 5 quiz
+- Prérequis : Bases d'un langage de programmation (variables, conditions, boucles, fonctions)
+- Programme : 1. Les bases du langage Kotlin → 2. Objets, collections et erreurs → 3. Coroutines, Flow et projet Android → 4. Interfaces avec Jetpack Compose → 5. Données, réseau et publication
+- Compétences acquises : Maîtriser la syntaxe Kotlin; Créer des écrans avec Jetpack Compose; Stocker et synchroniser des données
+
+### Swift pour iOS
+
+- Statut : **Premium** — module de découverte offert : « Les bases du langage Swift »
+- Niveau : Intermédiaire · durée estimée : 13 h · 15 leçons, 5 quiz
+- Prérequis : Bases d'un langage de programmation (variables, conditions, boucles, fonctions)
+- Programme : 1. Les bases du langage Swift → 2. Modéliser avec Swift → 3. Erreurs, concurrence et premiers écrans → 4. Construire l'interface avec SwiftUI → 5. Données, réseau et publication
+- Compétences acquises : Maîtriser la syntaxe Swift; Créer des interfaces avec SwiftUI; Appeler une API
+
+### Flutter
+
+- Statut : **Premium** — module de découverte offert : « Les bases de Dart »
+- Niveau : Intermédiaire · durée estimée : 12 h · 15 leçons, 5 quiz
+- Prérequis : Bases d'un langage de programmation
+- Programme : 1. Les bases de Dart → 2. Dart avancé et premiers widgets → 3. Construire des interfaces → 4. Formulaires, navigation et état → 5. Données, qualité et publication
+- Compétences acquises : Programmer en Dart; Construire des interfaces avec des widgets; Gérer l'état d'une application
+
+## Développement web
+
+Débouchés visés : Développeur front-end, back-end ou full-stack junior.
+
+### HTML et CSS
+
+- Statut : **Premium** — module de découverte offert : « Les bases du HTML »
+- Niveau : Débutant · durée estimée : 10 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis; Un éditeur de texte (Visual Studio Code conseillé) et un navigateur
+- Programme : 1. Les bases du HTML → 2. Tableaux, formulaires et accessibilité → 3. Les bases du CSS → 4. La mise en page → 5. Responsive design et projet
+- Compétences acquises : Structurer une page en HTML sémantique et accessible; Créer des tableaux et des formulaires; Mettre en forme avec CSS et maîtriser le modèle de boîte; Construire des mises en page avec Flexbox et Grid; Créer un site adapté au mobile
+
+### React
+
+- Statut : **Premium** — module de découverte offert : « Premiers pas avec React »
+- Niveau : Intermédiaire · durée estimée : 12 h · 15 leçons, 5 quiz
+- Prérequis : JavaScript pour débutants (fonctions, tableaux, objets, fetch et async/await); Notions de HTML et de CSS
+- Programme : 1. Premiers pas avec React → 2. Interactivité : événements et état → 3. Listes, formulaires et composition → 4. Effets, réducteurs et contexte → 5. Données distantes et hooks personnalisés
+- Compétences acquises : Créer des composants et gérer l'état; Utiliser les hooks (useState, useEffect, useReducer, useRef, useContext et hooks personnalisés); Consommer une API avec fetch en gérant chargement et erreurs
+
+### Angular
+
+- Statut : **Premium** — module de découverte offert : « Premiers pas avec Angular »
+- Niveau : Intermédiaire · durée estimée : 13 h · 15 leçons, 5 quiz
+- Prérequis : TypeScript
+- Programme : 1. Premiers pas avec Angular → 2. Signaux et templates dynamiques → 3. Services, injection et routage → 4. Formulaires réactifs → 5. Communiquer avec une API
+- Compétences acquises : Créer composants et services; Utiliser le routage et les formulaires; Communiquer avec une API
+
+### Next.js
+
+- Statut : **Premium** — module de découverte offert : « Les fondations de l'App Router »
+- Niveau : Avancé · durée estimée : 11 h · 15 leçons, 5 quiz
+- Prérequis : React (composants, props, état et hooks)
+- Programme : 1. Les fondations de l'App Router → 2. Server Components et Client Components → 3. Récupérer des données et maîtriser le cache → 4. Formulaires, routes dynamiques et API → 5. Authentification, déploiement et mini-projet
+- Compétences acquises : Utiliser l'App Router : pages, layouts, chargement et erreurs; Charger des données côté serveur et maîtriser le cache; Modifier des données avec les Server Actions et exposer une API; Déployer une application
+
+### Node.js
+
+- Statut : **Premium** — module de découverte offert : « Le runtime, les modules et npm »
+- Niveau : Intermédiaire · durée estimée : 11 h · 15 leçons, 5 quiz
+- Prérequis : JavaScript pour débutants
+- Programme : 1. Le runtime, les modules et npm → 2. Asynchrone, fichiers et flux → 3. Serveur HTTP natif et API REST → 4. Express → 5. Sécurité et mini-projet
+- Compétences acquises : Créer un serveur HTTP; Construire une API REST; Gérer l'authentification
+
+## Intelligence artificielle
+
+Débouchés visés : Développeur IA, ingénieur ML ou LLM junior.
+
+### Traitement du langage (NLP)
+
+- Statut : **Premium** — module de découverte offert : « Le texte comme donnée »
+- Niveau : Intermédiaire · durée estimée : 10 h · 15 leçons, 5 quiz
+- Prérequis : Python pour débutants (fonctions, listes, dictionnaires, boucles); Des notions de Machine Learning (entraînement/test) sont utiles mais rappelées au besoin
+- Programme : 1. Le texte comme donnée → 2. Tokens et vocabulaire → 3. Représenter les textes par des vecteurs → 4. Classer des documents → 5. Plongements, transformers et projet
+- Compétences acquises : Prétraiter du texte : normalisation, tokenisation, mots vides, racinisation et n-grammes; Utiliser des représentations vectorielles : sac de mots, TF-IDF, similarité cosinus et plongements de mots; Classer des documents avec un pipeline scikit-learn et évaluer le résultat avec des métriques adaptées
+
+### Grands modèles de langage (LLM)
+
+- Statut : **Gratuit**
+- Niveau : Intermédiaire · durée estimée : 8 h · 15 leçons, 5 quiz
+- Prérequis : Python pour débutants (fonctions, listes, dictionnaires, boucles); La formation « Traitement du langage (NLP) » est utile mais pas indispensable
+- Programme : 1. Comment fonctionne un modèle de langage → 2. De l'entraînement à la génération → 3. Rédiger des prompts efficaces → 4. Appeler un modèle par API → 5. Évaluer, sécuriser et construire
+- Compétences acquises : Comprendre le fonctionnement des LLM : jetons, attention, entraînement et échantillonnage; Rédiger des prompts efficaces et obtenir des sorties structurées validées; Appeler un modèle par API de façon sûre et maîtrisée (clés, erreurs, débit, coûts, outils)
+
+### RAG : recherche augmentée
+
+- Statut : **Premium** — module de découverte offert : « Comprendre le RAG »
+- Niveau : Avancé · durée estimée : 7 h · 15 leçons, 5 quiz
+- Prérequis : Grands modèles de langage (LLM)
+- Programme : 1. Comprendre le RAG → 2. Découper et représenter → 3. Recherche vectorielle et bases vectorielles → 4. Combiner, reclasser et générer → 5. Évaluer et mettre en production
+- Compétences acquises : Découper et indexer des documents; Utiliser une base vectorielle; Évaluer les réponses
+
+### LangChain
+
+- Statut : **Premium** — module de découverte offert : « Premiers pas : modèles, messages et prompts »
+- Niveau : Avancé · durée estimée : 7 h · 15 leçons, 5 quiz
+- Prérequis : Grands modèles de langage (LLM); Python à l'aise : fonctions, classes, dictionnaires ; notions d'asyncio utiles; La formation « RAG : recherche augmentée » est recommandée pour le module 3
+- Programme : 1. Premiers pas : modèles, messages et prompts → 2. Composer des chaînes avec LCEL → 3. Sorties structurées et RAG → 4. Outils, mémoire et robustesse → 5. Tester, observer et déployer
+- Compétences acquises : Composer des chaînes de traitement (prompts, modèles, analyseurs, LCEL); Gérer la mémoire et les outils d'un assistant conversationnel; Déployer une application : tests, observabilité, API et configuration
+
+### LangGraph
+
+- Statut : **Premium** — module de découverte offert : « Penser en graphes »
+- Niveau : Avancé · durée estimée : 6 h · 15 leçons, 5 quiz
+- Prérequis : LangChain (messages, modèles de chat, outils, LCEL); Python à l'aise : fonctions, dictionnaires, annotations de type
+- Programme : 1. Penser en graphes → 2. Contrôler le flux → 3. Outils, persistance et reprise → 4. Humain, streaming et multi-agents → 5. Parallélisme, tests et production
+- Compétences acquises : Modéliser un flux en graphe : état typé, nœuds, arêtes, routage, boucles et sous-graphes; Gérer l'état et les reprises : points de contrôle, threads, reprise après erreur, retour en arrière et validation humaine; Combiner plusieurs agents : outils, superviseur, transferts, parallélisme, tests et passage en production
+
+### Agents IA
+
+- Statut : **Premium** — module de découverte offert : « Comprendre les agents »
+- Niveau : Avancé · durée estimée : 8 h · 15 leçons, 5 quiz
+- Prérequis : Grands modèles de langage (LLM) : prompting, sorties JSON et utilisation d'outils; Bonne pratique de Python (fonctions, dictionnaires, classes simples)
+- Programme : 1. Comprendre les agents → 2. Concevoir des outils → 3. Planifier et se souvenir → 4. Connaissances, multi-agents et évaluation → 5. Sécuriser et mettre en production
+- Compétences acquises : Concevoir un agent outillé : boucle, outils, planification et mémoire; Évaluer et sécuriser ses actions : tâches de référence, garde-fous, confirmation humaine; Superviser un agent en production : traces, indicateurs et mise en service progressive
+
+## Langues
+
+Débouchés visés : Tous métiers à dimension internationale (support, commerce, tourisme).
+
+### Anglais professionnel — débutant
+
+- Statut : **Premium** — module de découverte offert : « Se présenter et présenter son entreprise »
+- Niveau : Débutant · durée estimée : 8 h · 15 leçons, 5 quiz
+- Prérequis : Niveau A1 conseillé (bases de l'anglais courant)
+- Programme : 1. Se présenter et présenter son entreprise → 2. Les emails professionnels → 3. Téléphone et visioconférence → 4. Participer à une réunion → 5. Rendre compte de son activité
+- Compétences acquises : Se présenter et présenter son entreprise; Écrire un email professionnel clair et poli; Téléphoner et participer à une visioconférence; Prendre part à une réunion et en résumer les décisions; Rendre compte de son activité et présenter des chiffres
+
+### Anglais A1
+
+- Statut : **Premium** — module de découverte offert : « Premiers pas : saluer et se présenter »
+- Niveau : Débutant · durée estimée : 15 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Premiers pas : saluer et se présenter → 2. Les choses, les nombres et le temps → 3. Ma famille et mon quotidien → 4. Autour de moi : lieux, questions et capacités → 5. En ville et en situation
+- Compétences acquises : Se présenter et présenter quelqu'un; Poser des questions simples; Comprendre des phrases courantes
+
+### Anglais A2
+
+- Statut : **Premium** — module de découverte offert : « Mon environnement au présent »
+- Niveau : Débutant · durée estimée : 15 h · 15 leçons, 5 quiz
+- Prérequis : Niveau A1
+- Programme : 1. Mon environnement au présent → 2. Raconter le passé → 3. Comparer, quantifier, décrire → 4. Projets, conseils et expériences → 5. Communiquer au quotidien
+- Compétences acquises : Décrire son environnement; Raconter un événement passé; Échanger des informations simples
+
+### Anglais B1
+
+- Statut : **Premium** — module de découverte offert : « Relier le passé et le présent, raconter »
+- Niveau : Intermédiaire · durée estimée : 20 h · 15 leçons, 5 quiz
+- Prérequis : Niveau A2
+- Programme : 1. Relier le passé et le présent, raconter → 2. Futur, hypothèses et conseils → 3. Enrichir ses phrases → 4. Échanger et argumenter → 5. Rapporter et rédiger
+- Compétences acquises : Exprimer une opinion argumentée; Comprendre l'essentiel d'un échange; Rédiger un texte simple et cohérent
+
+### Anglais B2
+
+- Statut : **Premium** — module de découverte offert : « Raconter et se projeter avec précision »
+- Niveau : Intermédiaire · durée estimée : 20 h · 15 leçons, 5 quiz
+- Prérequis : Niveau B1
+- Programme : 1. Raconter et se projeter avec précision → 2. Hypothèses, regrets et déductions → 3. Structures avancées : passif, mise en relief, participes → 4. Lexique, nuance et discussion → 5. Rédiger des textes détaillés
+- Compétences acquises : Comprendre des textes complexes; Participer à une discussion; Rédiger un texte détaillé
+
+### Anglais C1
+
+- Statut : **Premium** — module de découverte offert : « Comprendre l'implicite et les textes longs »
+- Niveau : Avancé · durée estimée : 20 h · 15 leçons, 5 quiz
+- Prérequis : Niveau B2
+- Programme : 1. Comprendre l'implicite et les textes longs → 2. La grammaire au service du style → 3. Cohésion, registre et lexique professionnel → 4. Réunions, présentations et négociation → 5. Écrire en contexte professionnel
+- Compétences acquises : Comprendre des contenus longs et implicites; Argumenter avec nuance; Rédiger des textes structurés
+
+### Espagnol pour débutants
+
+- Statut : **Premium** — module de découverte offert : « Premiers pas : prononcer, saluer, se présenter »
+- Niveau : Débutant · durée estimée : 15 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Premiers pas : prononcer, saluer, se présenter → 2. Les mots et les descriptions → 3. Le présent et la vie quotidienne → 4. Le temps, les goûts et les questions → 5. En situation : restaurant, achats et voyage
+- Compétences acquises : Se présenter; Comprendre des phrases courantes; Échanger dans des situations simples
+
+### Allemand pour débutants
+
+- Statut : **Premium** — module de découverte offert : « Premiers contacts »
+- Niveau : Débutant · durée estimée : 15 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Premiers contacts → 2. Les mots, les nombres et le temps → 3. Le quotidien et la famille → 4. Au café, dans les magasins, au fil de la journée → 5. En ville, chez soi, au travail
+- Compétences acquises : Se présenter; Comprendre des phrases courantes; Échanger dans des situations simples
+
+## Programmation
+
+Débouchés visés : Développeur junior, stage ou alternance en développement.
+
+### Python pour débutants
+
+- Statut : **Gratuit**
+- Niveau : Débutant · durée estimée : 11 h · 15 leçons, 5 quiz
+- Prérequis : Savoir utiliser un ordinateur et un navigateur; Aucune connaissance en programmation n'est nécessaire
+- Programme : 1. Premiers pas avec Python → 2. Conditions et boucles → 3. Listes, tuples et dictionnaires → 4. Les fonctions → 5. Fichiers, erreurs et mini-projet
+- Compétences acquises : Écrire et exécuter un programme Python; Manipuler variables, types et conversions; Contrôler le déroulement d'un programme avec conditions et boucles; Organiser son code avec des fonctions; Lire et écrire des fichiers, gérer les erreurs
+
+### Java pour débutants
+
+- Statut : **Premium** — module de découverte offert : « Premiers pas en Java »
+- Niveau : Débutant · durée estimée : 15 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Premiers pas en Java → 2. Contrôler l'exécution → 3. Programmation orientée objet → 4. Abstraction et collections → 5. Exceptions, records et projet
+- Compétences acquises : Écrire et compiler un programme Java; Utiliser classes, objets et héritage; Manipuler les collections
+
+### JavaScript pour débutants
+
+- Statut : **Premium** — module de découverte offert : « Premiers pas »
+- Niveau : Débutant · durée estimée : 12 h · 15 leçons, 5 quiz
+- Prérequis : Savoir utiliser un navigateur web; Notions de HTML conseillées
+- Programme : 1. Premiers pas → 2. Conditions et boucles → 3. Fonctions, tableaux et objets → 4. Manipuler une page web → 5. L'asynchrone et fetch
+- Compétences acquises : Maîtriser variables, conditions, boucles et fonctions; Manipuler tableaux et objets; Modifier une page web et réagir aux actions de l'utilisateur; Comprendre l'asynchrone et récupérer des données avec fetch
+
+### TypeScript
+
+- Statut : **Premium** — module de découverte offert : « Pourquoi TypeScript et types de base »
+- Niveau : Intermédiaire · durée estimée : 8 h · 15 leçons, 5 quiz
+- Prérequis : JavaScript pour débutants
+- Programme : 1. Pourquoi TypeScript et types de base → 2. Fonctions, objets, unions et narrowing → 3. Interfaces, types et classes → 4. Génériques et types utilitaires → 5. Configurer un projet TypeScript
+- Compétences acquises : Typer variables, fonctions et objets; Utiliser interfaces et génériques; Configurer un projet TypeScript
+
+### Langage C
+
+- Statut : **Premium** — module de découverte offert : « Compilation et bases »
+- Niveau : Débutant · durée estimée : 14 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Compilation et bases → 2. Contrôle et fonctions → 3. Tableaux, chaînes et pointeurs → 4. Mémoire dynamique et structures → 5. Fichiers et mini-projet
+- Compétences acquises : Écrire et compiler un programme C; Utiliser pointeurs et tableaux; Gérer la mémoire dynamique
+
+### C++ pour débutants
+
+- Statut : **Premium** — module de découverte offert : « Bases et entrées-sorties »
+- Niveau : Intermédiaire · durée estimée : 15 h · 15 leçons, 5 quiz
+- Prérequis : Notions de C conseillées
+- Programme : 1. Bases et entrées-sorties → 2. Fonctions, références, string et vector → 3. Classes et RAII → 4. La bibliothèque standard → 5. Héritage, polymorphisme et mini-projet
+- Compétences acquises : Écrire des classes en C++; Utiliser la bibliothèque standard; Gérer les ressources avec RAII
+
+### C# pour débutants
+
+- Statut : **Premium** — module de découverte offert : « Premiers pas avec C# et .NET »
+- Niveau : Débutant · durée estimée : 13 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Premiers pas avec C# et .NET → 2. Conditions, boucles et méthodes → 3. Classes et programmation orientée objet → 4. Collections, LINQ et exceptions → 5. Fichiers, asynchrone et mini-projet
+- Compétences acquises : Écrire des programmes C#; Utiliser classes, interfaces et LINQ; Créer une application console
+
+### PHP pour débutants
+
+- Statut : **Premium** — module de découverte offert : « Les bases de PHP »
+- Niveau : Débutant · durée estimée : 11 h · 15 leçons, 5 quiz
+- Prérequis : HTML et CSS
+- Programme : 1. Les bases de PHP → 2. Tableaux et fonctions → 3. Formulaires et sécurité → 4. Programmation orientée objet → 5. Base de données avec PDO
+- Compétences acquises : Écrire des scripts PHP 8 : variables, conditions, boucles, tableaux et fonctions; Traiter des formulaires en toute sécurité (validation, XSS, CSRF, mots de passe); Organiser son code avec la programmation orientée objet; Se connecter à une base de données avec PDO et des requêtes préparées
+
+### Go pour débutants
+
+- Statut : **Premium** — module de découverte offert : « Bases et outils »
+- Niveau : Intermédiaire · durée estimée : 10 h · 15 leçons, 5 quiz
+- Prérequis : Bases d'un langage de programmation (variables, conditions, boucles, fonctions)
+- Programme : 1. Bases et outils → 2. Fonctions, erreurs et paquets → 3. Slices, maps, structures et interfaces → 4. La concurrence → 5. Construire une API HTTP
+- Compétences acquises : Écrire des programmes Go; Utiliser goroutines et channels; Créer une petite API HTTP
+
+### Rust pour débutants
+
+- Statut : **Premium** — module de découverte offert : « Premiers pas avec Rust et Cargo »
+- Niveau : Intermédiaire · durée estimée : 15 h · 15 leçons, 5 quiz
+- Prérequis : Bases d'un langage de programmation (variables, conditions, boucles, fonctions)
+- Programme : 1. Premiers pas avec Rust et Cargo → 2. Possession et emprunt → 3. Structures, enums et filtrage → 4. Collections, traits et génériques → 5. Erreurs, tests et mini-projet
+- Compétences acquises : Comprendre possession et emprunt; Utiliser enums, traits et gestion d'erreurs; Construire un outil en ligne de commande
+
+### R pour débutants
+
+- Statut : **Premium** — module de découverte offert : « Premiers pas avec R »
+- Niveau : Débutant · durée estimée : 10 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Premiers pas avec R → 2. Les vecteurs → 3. Les data frames → 4. Manipuler les données avec dplyr → 5. Graphiques et statistiques
+- Compétences acquises : Manipuler vecteurs et data frames; Produire des graphiques; Réaliser des analyses statistiques simples

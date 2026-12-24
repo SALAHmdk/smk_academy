@@ -91,7 +91,7 @@ function AnswerView({ answer, onNavigate }: { answer: AssistantAnswer; onNavigat
                 <Link href={`/formations/${c.slug}`} onClick={onNavigate} className="text-blue">
                   {c.title}
                 </Link>{" "}
-                <span className="text-[13px] text-ink-3">{c.is_premium ? "· module 1 offert" : "· gratuite"}</span>
+                <span className="text-[13px] text-ink-3">{c.is_premium ? "· découverte offerte" : "· gratuite"}</span>
               </li>
             ))}
           </ul>
