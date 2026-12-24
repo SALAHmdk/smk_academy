@@ -64,7 +64,7 @@ export default async function SubscriptionPage({ searchParams }: Props) {
           </p>
           {!access.premium && (
             <Link href="/tarifs" className="btn btn-primary mt-5">
-              Découvrir Premium — dès 1 € / mois
+              Découvrir Premium — 10 € par an
             </Link>
           )}
         </div>

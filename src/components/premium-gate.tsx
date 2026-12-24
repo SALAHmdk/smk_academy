@@ -8,7 +8,7 @@ export function PremiumGate({ courseSlug, compact = false }: { courseSlug: strin
         <span aria-hidden="true">🔒 </span>3 leçons, des exercices corrigés et un quiz noté sur 20, inclus dans SMK
         Premium.{" "}
         <Link href="/tarifs" className="font-medium text-blue">
-          Débloquer dès 1 € par mois
+          Débloquer pour 10 € par an
         </Link>
       </p>
     );
@@ -21,7 +21,7 @@ export function PremiumGate({ courseSlug, compact = false }: { courseSlug: strin
       <h1 className="t-2 mt-4">La suite est réservée à SMK Premium</h1>
       <p className="mt-3 text-lg text-ink-2">
         Chaque formation Premium commence par un module de découverte offert. Pour continuer, passez à Premium : les 55 formations en entier, dès
-        1 € par mois, sans engagement.
+        10 € par an ou 2,99 € par mois, sans engagement.
       </p>
       <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
         <Link href="/tarifs" className="btn btn-primary">

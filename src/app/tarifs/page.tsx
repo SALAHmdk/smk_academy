@@ -8,7 +8,7 @@ import { createClient, getCurrentUser } from "@/lib/supabase/server";
 
 export const metadata: Metadata = {
   title: "Tarifs",
-  description: "SMK Free gratuit, SMK Premium à 1 € par mois ou 10 € par an. Sans engagement, votre progression est toujours conservée.",
+  description: "SMK Free gratuit, SMK Premium à 10 € par an ou 2,99 € par mois. Sans engagement, votre progression est toujours conservée.",
 };
 
 type Props = { searchParams: Promise<{ paiement?: string }> };
@@ -55,7 +55,7 @@ export default async function PricingPage({ searchParams }: Props) {
 
       <div className="mt-12 grid gap-5 lg:grid-cols-3">
         {(plans ?? []).map((p) => {
-          const featured = p.id === "premium_monthly";
+          const featured = p.id === "premium_yearly";
           return (
             <section
               key={p.id}
@@ -78,7 +78,9 @@ export default async function PricingPage({ searchParams }: Props) {
                 )}
               </p>
               {p.id === "premium_yearly" && saving > 0 && (
-                <p className="mt-2 text-[14px] font-medium text-green">Soit {formatPrice(saving)} d&apos;économie sur un an</p>
+                <p className="mt-2 text-[14px] font-medium text-ink-2">
+                  Soit {formatPrice(Math.round(p.price_cents / 12))} par mois, {formatPrice(saving)} d&apos;économie sur un an
+                </p>
               )}
               <ul className="mt-6 grid flex-1 content-start gap-2.5 text-[15px]">
                 {p.features.map((f) => (

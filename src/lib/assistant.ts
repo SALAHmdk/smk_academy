@@ -11,7 +11,7 @@ export const SITE_FAQ: FaqEntry[] = [
     id: "prix",
     question: "Combien coûte SMK Academy ?",
     answer:
-      "Python, SQL, Excel et les grands modèles de langage (LLM) sont gratuits en entier, et chaque formation Premium commence par un module de découverte offert. SMK Premium débloque tout : 1 € par mois ou 10 € par an, sans engagement.",
+      "Python, SQL, Excel et les grands modèles de langage (LLM) sont gratuits en entier, et chaque formation Premium commence par un module de découverte offert. SMK Premium débloque tout : 10 € par an (recommandé) ou 2,99 € par mois, sans engagement.",
     href: "/tarifs",
     linkLabel: "Voir les offres",
     keywords: ["prix", "tarif", "cout", "coute", "payer", "payant", "gratuit", "abonnement", "premium", "euro", "mois", "an", "annuel", "mensuel"],
