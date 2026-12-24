@@ -119,6 +119,15 @@ export type Database = {
           },
         ];
       };
+      job_applications: {
+        Row: {
+          id: string; user_id: string; title: string; company: string; url: string | null; status: string;
+          notes: string; created_at: string; updated_at: string;
+        };
+        Insert: never;
+        Update: never;
+        Relationships: [];
+      };
       exam_attempts: {
         Row: {
           id: string; user_id: string; course_id: string; question_ids: string[]; started_at: string;
@@ -425,6 +434,11 @@ export type Database = {
       exam_questions: { Args: { p_attempt_id: string }; Returns: Json };
       submit_final_exam: { Args: { p_attempt_id: string; p_answers: Json }; Returns: Json };
       verify_certificate: { Args: { p_code: string }; Returns: Json };
+      save_job_application: {
+        Args: { p_id: string; p_title: string; p_company: string; p_url: string; p_status: string; p_notes: string };
+        Returns: string;
+      };
+      delete_job_application: { Args: { p_id: string }; Returns: undefined };
       job_open: { Args: { p_job_id: string }; Returns: Json };
       jobs_search: {
         Args: { p_q?: string; p_contract?: string; p_remote?: boolean };

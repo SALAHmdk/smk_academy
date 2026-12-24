@@ -56,3 +56,11 @@ export function jobSearchLinks(q: string, ville: string, contrat: string): JobSi
     { name: "Glassdoor", note: "Offres et avis d'employés", url: `https://www.glassdoor.fr/Emploi/emplois.htm?sc.keyword=${e(what)}` },
   ];
 }
+
+export const APPLICATION_STATUS = {
+  a_postuler: "À postuler",
+  postule: "Candidature envoyée",
+  entretien: "Entretien",
+  offre: "Offre reçue",
+  refuse: "Refusée",
+} as const;

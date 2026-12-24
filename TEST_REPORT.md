@@ -158,3 +158,11 @@ Compte de test dédié : `e2e@smktech.test` (email confirmé créé directement 
 double soumission refusée, copie blanche 0/20 sans attestation, 4e tentative en 24 h refusée, code vérifiable, faux code
 rejeté) ; typecheck, lint, 45 tests, build OK.
 **Non exécutés** : parcours sur le site Render (pages /formations/[slug]/examen, /examens/[id], /attestation/[code]).
+
+## 24/12/2026 (soir) — Emplois : liens directs et suivi des candidatures
+
+**Exécutés** : migration `job_applications` appliquée (accord du propriétaire) ; test en base (rollback) 7/7 PASS —
+import Arbeitnow arrêté, enregistrement réservé à Premium, ajout puis changement de statut, lien `javascript:` refusé,
+candidature invisible et non supprimable par un autre compte, suppression par le titulaire ; 2 tests unitaires des liens
+de recherche ; typecheck, lint, 47 tests, build OK.
+**Non exécutés** : ouverture réelle des 9 liens de recherche sur chaque site et parcours /emplois/candidatures sur Render.

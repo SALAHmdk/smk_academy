@@ -12,7 +12,6 @@ export const metadata: Metadata = {
 type Props = { searchParams: Promise<{ q?: string; ville?: string; contrat?: string }> };
 
 const PREMIUM_SOON = [
-  "Suivi de vos candidatures",
   "Alertes emploi personnalisées",
   "Analyse de compatibilité profil-offre et compétences manquantes",
   "Aide au CV et aux lettres de motivation",
@@ -120,7 +119,11 @@ export default async function JobsPage({ searchParams }: Props) {
           Avec SMK Premium
         </h2>
         <p className="mt-2 text-ink-2">
-          Disponible : toutes les formations et l&apos;examen final avec attestation de réussite.
+          Disponible : toutes les formations, l&apos;examen final avec attestation de réussite et le{" "}
+          <Link href="/emplois/candidatures" className="text-blue">
+            suivi de vos candidatures
+          </Link>
+          .
         </p>
         <p className="mt-4 text-sm font-medium text-ink-2">En préparation, pas encore disponible :</p>
         <ul className="mt-2 grid gap-1.5 text-ink-2 sm:grid-cols-2">
