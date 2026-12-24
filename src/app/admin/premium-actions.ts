@@ -147,18 +147,3 @@ export async function revokePremium(_prev: AdminState, form: FormData): Promise<
   revalidatePath("/admin/acces");
   return { message: "Accès révoqué." };
 }
-
-// ---------------------------------------------------------------------------
-// Emplois : quota gratuit et sources soumises au quota
-// ---------------------------------------------------------------------------
-export async function updateJobsSettings(_prev: AdminState, form: FormData): Promise<AdminState> {
-  const { supabase } = await requireAdmin("/admin/emplois");
-  const limit = z.coerce.number().int().min(0).max(1000).safeParse(form.get("limit"));
-  if (!limit.success) return { error: "Quota invalide : nombre entier de 0 à 1000." };
-  const metered = form.getAll("metered").map(String).filter((s) => /^[a-z_]{2,30}$/.test(s));
-  const { error } = await supabase.rpc("admin_set_jobs_settings", { p_limit: limit.data, p_metered: metered });
-  if (error) return { error: adminError(error) };
-  revalidatePath("/admin/emplois");
-  revalidatePath("/emplois");
-  return { message: "Réglages enregistrés : ils s'appliquent immédiatement." };
-}

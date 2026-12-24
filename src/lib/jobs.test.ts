@@ -21,3 +21,18 @@ describe("coursesForJob", () => {
     expect(coursesForJob({ title: "Intern Machine Learning", tags: [] }, courses)[0].slug).toBe("machine-learning");
   });
 });
+
+import { jobSearchLinks } from "./jobs";
+
+describe("jobSearchLinks", () => {
+  it("pré-remplit métier, contrat et ville, encodés", () => {
+    const links = jobSearchLinks("data analyst", "Lyon", "alternance");
+    const indeed = links.find((l) => l.name === "Indeed")!;
+    expect(indeed.url).toBe("https://fr.indeed.com/jobs?q=data%20analyst%20alternance&l=Lyon");
+    expect(links.find((l) => l.name === "1jeune1solution")!.url).toContain("/apprentissage?motCle=data%20analyst");
+    expect(links.every((l) => l.url.startsWith("https://"))).toBe(true);
+  });
+  it("neutralise les caractères spéciaux", () => {
+    expect(jobSearchLinks("a&b=c", "", "")[2].url).toContain("q=a%26b%3Dc");
+  });
+});
