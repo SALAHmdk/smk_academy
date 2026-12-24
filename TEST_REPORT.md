@@ -136,3 +136,17 @@ Compte de test dédié : `e2e@smktech.test` (email confirmé créé directement 
 **Préparés, non exécutés**
 - Parcours complet sur Render après redéploiement (résilier → réactiver depuis le portail) : à refaire une fois le nouveau jeton webhook saisi dans Render.
 - `premium_security.sql` non relancé (la RPC garde les mêmes réponses ; couverte par subscription_sync.sql).
+
+## 24/12/2026 (après-midi) — Freemium renforcé et quota Emplois
+
+**Exécutés**
+- Migration `freemium_jobs_quota` appliquée (accord du propriétaire).
+- `supabase/tests/jobs_quota.sql` (rollback) : 14/14 PASS — visiteur sans URL ni lecture directe, connexion demandée ;
+  compte gratuit limité (quota de test 3) avec réouverture sans coût, 4e offre refusée sans détails, consultations et
+  quota non modifiables ; 1 module de découverte PostgreSQL ; LLM gratuit en entier ; Premium actif et Premium résilié
+  (fin dans 3 jours) illimités avec 5 modules ; source non soumise au quota entièrement gratuite.
+- typecheck, lint, 45 tests, build : OK. Advisor : seules les nouvelles fonctions SECURITY DEFINER attendues.
+
+**Non exécutés**
+- Parcours sur le site Render (/formations filtres, /emplois, /emplois/[id], /admin/emplois) : site injoignable depuis
+  le bac à sable et Chrome non connecté. À vérifier manuellement.
