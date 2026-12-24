@@ -121,3 +121,18 @@ Compte de test dédié : `e2e@smktech.test` (email confirmé créé directement 
 | Mot de passe oublié (email) | 🟡 idem |
 | Affichage téléphone en production | 🟡 vérifié en local (Chrome 393 px) ✅ ; fenêtre du navigateur réel non redimensionnable pendant le test |
 | Administration, Premium, paiements | ❌ jalons suivants |
+
+## 24/12/2026 — Résiliation Stripe, emplois, dépendances
+
+**Exécutés**
+- Cause confirmée sur l'abonnement de test Stripe : facturation `flexible`, `cancel_at` = 24/01/2027, `cancel_at_period_end` = false.
+- `supabase/tests/subscription_sync.sql` (transaction annulée) : 9/9 — résiliation programmée détectée, Premium conservé jusqu'à la fin, doublon ignoré, événement en retard ignoré, réactivation, renouvellement, `past_due` garde l'accès, fin effective → Free, faux jeton refusé.
+- Ligne réelle corrigée d'après Stripe : résiliation programmée, Premium actif jusqu'au 24/01/2027.
+- `private.jobs_refresh()` : 99 offres juniors importées (78 stages), dates Arbeitnow correctement lues.
+- `npm audit` : 0 vulnérabilité (avant : 2 critiques, 8 modérées ; outils de développement uniquement).
+- Second lancement de `import_content.mjs` ignoré (marqueur de build).
+- typecheck, lint (1 avertissement ancien), 44 tests, build : OK. Advisor sécurité : avertissements attendus inchangés.
+
+**Préparés, non exécutés**
+- Parcours complet sur Render après redéploiement (résilier → réactiver depuis le portail) : à refaire une fois le nouveau jeton webhook saisi dans Render.
+- `premium_security.sql` non relancé (la RPC garde les mêmes réponses ; couverte par subscription_sync.sql).
