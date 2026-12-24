@@ -10,6 +10,8 @@ type StripeSubscription = {
   customer: string;
   status: string;
   cancel_at_period_end: boolean;
+  cancel_at?: number | null;
+  canceled_at?: number | null;
   current_period_end?: number;
   metadata?: Record<string, string>;
   items?: { data?: { current_period_end?: number }[] };
@@ -19,7 +21,7 @@ function periodEnd(sub: StripeSubscription): number | null {
   return sub.current_period_end ?? sub.items?.data?.[0]?.current_period_end ?? null;
 }
 
-function subscriptionData(sub: StripeSubscription) {
+function subscriptionData(sub: StripeSubscription, eventCreated: number) {
   return {
     user_id: sub.metadata?.user_id ?? null,
     plan_id: sub.metadata?.plan_id ?? null,
@@ -28,6 +30,10 @@ function subscriptionData(sub: StripeSubscription) {
     status: sub.status,
     current_period_end: periodEnd(sub),
     cancel_at_period_end: sub.cancel_at_period_end,
+    // facturation « flexible » : le portail programme la résiliation via cancel_at
+    cancel_at: sub.cancel_at ?? null,
+    canceled_at: sub.canceled_at ?? null,
+    event_created: eventCreated,
   };
 }
 
@@ -46,7 +52,7 @@ export async function POST(req: Request) {
   const valid = await verifyStripeSignature(payload, req.headers.get("stripe-signature"), cfg.webhookSecret);
   if (!valid) return new Response("Signature invalide", { status: 400 });
 
-  const event = JSON.parse(payload) as { id: string; type: string; livemode: boolean; data: { object: Obj } };
+  const event = JSON.parse(payload) as { id: string; type: string; created: number; livemode: boolean; data: { object: Obj } };
   if (event.livemode) return new Response("Mode réel refusé", { status: 400 });
 
   const db = createClient(env.supabaseUrl, env.supabaseKey, { auth: { persistSession: false, autoRefreshToken: false } });
@@ -68,15 +74,18 @@ export async function POST(req: Request) {
       case "checkout.session.completed": {
         if (o.mode === "subscription" && typeof o.subscription === "string") {
           const sub = await stripeRequest<StripeSubscription>(cfg.secretKey, "GET", `/subscriptions/${o.subscription}`);
-          await apply("subscription", subscriptionData(sub));
+          await apply("subscription", subscriptionData(sub, event.created));
         }
         break;
       }
       case "customer.subscription.created":
       case "customer.subscription.updated":
-      case "customer.subscription.deleted":
-        await apply("subscription", subscriptionData(o as unknown as StripeSubscription));
+      case "customer.subscription.deleted": {
+        // état relu chez Stripe : un événement en retard ne peut pas réécrire un état plus ancien
+        const sub = await stripeRequest<StripeSubscription>(cfg.secretKey, "GET", `/subscriptions/${o.id as string}`);
+        await apply("subscription", subscriptionData(sub, event.created));
         break;
+      }
       case "invoice.paid":
       case "invoice.payment_failed": {
         const parent = (o.parent ?? {}) as { subscription_details?: { subscription?: string; metadata?: Record<string, string> } };

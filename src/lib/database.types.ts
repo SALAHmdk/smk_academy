@@ -270,9 +270,12 @@ export type Database = {
       };
       subscriptions: {
         Row: {
+          cancel_at: string | null;
           cancel_at_period_end: boolean;
+          canceled_at: string | null;
           created_at: string;
           current_period_end: string | null;
+          last_event_at: string | null;
           id: string;
           plan_id: string | null;
           provider: string;

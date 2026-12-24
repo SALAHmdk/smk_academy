@@ -33,6 +33,8 @@ export default async function SubscriptionPage({ searchParams }: Props) {
   const access = (accessData ?? { premium: false }) as Access;
   const sub = access.subscription;
   const now = new Date();
+  const ending = !!sub && sub.status !== "canceled" && (sub.cancel_at_period_end || !!sub.cancel_at);
+  const accessEnd = sub?.cancel_at ?? sub?.current_period_end ?? null;
   const activeGrants = (grants ?? []).filter((g) => !g.ends_at || new Date(g.ends_at) > now);
 
   return (
@@ -80,12 +82,21 @@ export default async function SubscriptionPage({ searchParams }: Props) {
             </div>
             <div className="flex min-h-[52px] items-center justify-between gap-4 px-5 py-3">
               <span>Statut</span>
-              <span className="text-ink-2">{STATUS[sub.status] ?? sub.status}</span>
+              <span className="text-ink-2">{ending ? "Résiliation programmée" : (STATUS[sub.status] ?? sub.status)}</span>
             </div>
             <div className="flex min-h-[52px] items-center justify-between gap-4 px-5 py-3">
-              <span>{sub.cancel_at_period_end || sub.status === "canceled" ? "Se termine le" : "Prochain renouvellement"}</span>
-              <span className="text-ink-2">{formatDate(sub.current_period_end)}</span>
+              <span>
+                {ending ? "Fin d'accès Premium" : sub.status === "canceled" ? "Terminé le" : "Prochain renouvellement"}
+              </span>
+              <span className="text-ink-2">{formatDate(ending ? accessEnd : sub.current_period_end)}</span>
             </div>
+            {ending && (
+              <p className="px-5 py-3 text-[15px] text-ink-2">
+                Aucun nouveau prélèvement ne sera effectué. Vous gardez Premium jusqu&apos;à cette date, puis votre
+                compte passe automatiquement à SMK Free : votre progression et vos notes sont conservées. Vous pouvez
+                réactiver l&apos;abonnement à tout moment depuis le portail Stripe.
+              </p>
+            )}
             {sub.provider === "stripe" && (
               <div className="p-5">
                 <PortalButton />

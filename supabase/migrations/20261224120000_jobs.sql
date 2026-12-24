@@ -106,7 +106,7 @@ begin
   return v_count;
 end;
 $$;
-revoke all on function private.jobs_refresh() from public;
+revoke all on function private.jobs_refresh() from public, anon, authenticated;
 
 -- Toutes les 6 heures (Arbeitnow demande de ne pas abuser de son API).
 select cron.schedule('smk-jobs-refresh', '17 */6 * * *', 'select private.jobs_refresh()');
