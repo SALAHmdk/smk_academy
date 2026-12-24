@@ -1,0 +1,1909 @@
+{
+ "course": {
+  "slug": "ia-au-travail",
+  "title": "L'IA au travail",
+  "subtitle": "ChatGPT, Claude et les outils IA au quotidien.",
+  "description": "Apprenez à utiliser l'IA générative pour rédiger, résumer, analyser et organiser votre travail, avec méthode et esprit critique. Vous suivez Inès, assistante de gestion dans une PME, qui gagne chaque jour du temps grâce à un assistant d'IA, sans jamais lui confier aveuglément ses décisions ni ses données sensibles. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 300,
+  "objectives": [
+   "Comprendre ce qu'une IA générative sait faire et ses limites",
+   "Rédiger des consignes claires qui donnent des résultats utilisables",
+   "Rédiger, résumer et traduire plus vite des documents professionnels",
+   "Analyser des données simples et préparer réunions et projets",
+   "Vérifier les réponses et protéger les données de l'entreprise"
+  ],
+  "prerequisites": [
+   "Savoir utiliser un navigateur web",
+   "Aucune connaissance technique"
+  ],
+  "is_premium": false,
+  "position": 70,
+  "status": "published",
+  "id": "7a724652-7608-5044-bd33-40e2175d5c45",
+  "category_slug": "bureautique-ia",
+  "topic": "IA",
+  "cover_label": "IA"
+ },
+ "modules": [
+  {
+   "id": "60ed07c8-7aca-5735-9a9a-1d7326f462af",
+   "position": 1,
+   "title": "Comprendre l'IA générative",
+   "description": "Ce qu'elle sait faire, ses limites, la protection des données et les premiers échanges.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "be7d225a-0009-5ed7-9092-00fa195e82e4",
+     "slug": "forces-et-limites",
+     "title": "Forces et limites de l'IA générative",
+     "summary": "Prédiction de texte, tâches adaptées, hallucinations.",
+     "content_md": "## Une IA qui produit du texte\n\nUne **IA générative** est un programme capable de produire du contenu nouveau (texte, image, son, code) à partir d'une demande écrite en langage courant, appelée **consigne** ou *prompt*. Les assistants les plus connus (ChatGPT, Claude, Gemini, Microsoft Copilot, Mistral Le Chat…) reposent sur des **grands modèles de langage** : des modèles entraînés sur d'immenses quantités de textes pour prédire, mot après mot, la suite la plus probable d'un texte.\n\nRetenez cette idée simple : l'assistant **ne cherche pas la vérité**, il produit la réponse **la plus plausible**. Le plus souvent, plausible et vrai coïncident. Parfois non.\n\n## Ce qu'elle fait très bien\n\n| Tâche | Exemple pour Inès |\n|---|---|\n| Rédiger un premier jet | Un email de relance à un client en retard de paiement |\n| Reformuler | Rendre plus courtois un message trop sec |\n| Résumer | Dix lignes à partir d'un compte rendu de quatre pages |\n| Structurer | Transformer des notes en vrac en plan clair |\n| Traduire et adapter | Un message en anglais pour un fournisseur |\n| Proposer des idées | Dix idées de thèmes pour la newsletter interne |\n\nDans toutes ces tâches, l'IA fait gagner du temps sur la **mise en forme**, tandis que vous gardez la responsabilité du **fond**.\n\n## Ce qu'elle fait mal\n\n- **Les faits précis** : chiffres, dates, citations, références juridiques. Elle peut inventer avec aplomb une source qui n'existe pas : on parle d'**hallucination**.\n- **L'actualité** : ses connaissances s'arrêtent à une date ; certains assistants peuvent chercher sur le web, mais ce n'est pas systématique.\n- **Les calculs longs** : elle peut se tromper sur une addition de vingt lignes si elle ne passe pas par un outil de calcul.\n- **Votre contexte** : elle ne connaît ni vos clients, ni vos procédures, ni vos priorités, sauf si vous les lui donnez.\n\n> L'IA est un **stagiaire très rapide et très cultivé**, mais qui n'a jamais mis les pieds dans votre entreprise et qui n'ose jamais dire « je ne sais pas ». Vous relisez tout.\n\n## À retenir\n\n- Une IA générative produit la réponse la plus plausible, pas forcément la vraie.\n- Elle excelle pour rédiger, reformuler, résumer, structurer et traduire.\n- Elle se trompe sur les faits précis, l'actualité, les calculs longs et votre contexte.\n- Vous gardez la responsabilité du fond : relisez tout.\n\n## Exercices\n\n### Exercice 1 — Classer les tâches\n\nPour chaque tâche, indiquez si l'IA est un bon outil (B), un outil à utiliser avec vérification stricte (V) ou un mauvais outil (M) :\n\n1. Proposer trois formulations d'une annonce de poste.\n2. Donner le montant exact du SMIC horaire en vigueur aujourd'hui.\n3. Résumer un rapport que vous lui collez.\n4. Décider seule de la personne à recruter.\n\n```solution-text\n1. B : reformuler et proposer des variantes est son point fort.\n2. V : un chiffre réglementaire change régulièrement ; vérifiez sur un site officiel (service-public.fr).\n3. B : elle travaille sur le texte fourni ; relisez quand même le résumé.\n4. M : une décision qui engage une personne reste humaine, et la loi encadre les décisions automatisées.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "6c88bb9b-ea67-5593-9820-fa2d83225123",
+     "slug": "outils-et-donnees",
+     "title": "Choisir son outil et protéger ses données",
+     "summary": "Charte interne, données sensibles, anonymisation.",
+     "content_md": "## Plusieurs assistants, des usages proches\n\nLes grands assistants se ressemblent : une zone de saisie, une conversation, la possibilité de joindre un fichier. Les différences portent surtout sur :\n\n- **l'accès au web** (pour des informations récentes) ;\n- **les fichiers acceptés** (PDF, tableurs, images) ;\n- **l'intégration** à vos outils (Copilot dans Microsoft 365, Gemini dans Google Workspace) ;\n- **les conditions d'utilisation des données**, très différentes entre une version gratuite grand public et une offre professionnelle.\n\nLe bon outil est d'abord **celui que votre entreprise autorise**. Beaucoup d'organisations ont une charte qui précise quels assistants utiliser et pour quoi.\n\n## La règle d'or : ce que vous collez peut sortir de l'entreprise\n\nAvec une version grand public, vos conversations peuvent être conservées et, selon les réglages, servir à améliorer le modèle. Ne collez donc jamais :\n\n- des **données personnelles** de clients ou de salariés (noms associés à des salaires, à la santé, adresses, numéros de sécurité sociale) ;\n- des **secrets d'affaires** (prix négociés, projets confidentiels, code source non public) ;\n- des **identifiants** (mots de passe, clés d'accès).\n\nLes offres professionnelles prévoient en général que vos données ne servent pas à l'entraînement, mais la charte interne reste la référence.\n\n## Anonymiser avant de demander\n\nInès doit répondre à une réclamation. Plutôt que de coller le dossier complet, elle remplace les éléments identifiants :\n\n```text\nAvant : Mme Sophie Martin, 12 rue des Lilas à Lyon, cliente n° 45 812, conteste\nla facture F-2026-318 de 1 240 € pour retard de livraison.\n\nAprès : Une cliente conteste une facture d'environ 1 200 € pour retard de livraison\nde trois semaines. Elle est cliente depuis cinq ans.\n```\n\nLa réponse de l'IA sera tout aussi utile : le ton, la structure et les arguments ne dépendent pas du nom de la cliente. Inès complète ensuite les informations exactes elle-même.\n\n## Réglages à connaître\n\n- **Historique** : la plupart des assistants permettent de désactiver l'historique ou de supprimer une conversation.\n- **Mémoire** : certains retiennent des informations d'une conversation à l'autre ; vérifiez ce qu'ils ont mémorisé.\n- **Partage** : un lien de partage de conversation peut rendre son contenu accessible à quiconque possède le lien.\n\n## À retenir\n\n- Utilisez d'abord les outils autorisés par la charte de l'entreprise.\n- Ne collez ni données personnelles, ni secrets d'affaires, ni identifiants dans un outil grand public.\n- Anonymisez : la tâche fonctionne aussi bien sans les noms et les numéros.\n- Vérifiez l'historique, la mémoire et les liens de partage de vos conversations.\n\n## Exercices\n\n### Exercice 2 — Anonymiser un message\n\nAnonymisez ce message avant de le confier à une IA pour en améliorer le ton : « Karim Haddad (salaire 2 850 € brut) est en arrêt maladie depuis le 3 mars ; il faut prévenir le client Durand SA que la mission est décalée. »\n\n```solution-text\nProposition : « Un membre de l'équipe est absent pour plusieurs semaines ; il faut prévenir\nun client que la mission prévue est décalée. Rédige un message courtois et rassurant. »\nLe salaire, l'état de santé et les noms sont inutiles pour la tâche et ne doivent pas sortir\nde l'entreprise (la santé est une donnée sensible au sens du RGPD).\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "f41ad376-aa3d-5446-9007-1326eb9c62f2",
+     "slug": "premiers-echanges",
+     "title": "Des premiers échanges efficaces",
+     "summary": "Écrire comme à un collègue, affiner, relire.",
+     "content_md": "## Une conversation, pas une recherche Google\n\nAvec un moteur de recherche, on tape trois mots-clés. Avec un assistant, on **écrit comme à un collègue** : une phrase complète, du contexte, une demande précise. Et si la première réponse ne convient pas, on **continue la conversation** au lieu de tout recommencer.\n\n```text\nConsigne trop courte :\nemail relance facture\n\nConsigne utile :\nJe suis assistante de gestion dans une PME de matériel de bureau. Rédige un email de\nrelance pour une facture impayée depuis 30 jours, à un client fidèle. Ton cordial mais\nferme, 8 lignes maximum, avec un objet.\n```\n\nLa seconde consigne prend vingt secondes de plus à écrire, mais donne un texte presque prêt à l'envoi.\n\n## Affiner en plusieurs tours\n\nInès obtient un premier email. Elle l'améliore sans tout réécrire :\n\n```text\n- Plus court, 5 lignes.\n- Ajoute la possibilité d'un échéancier en deux fois.\n- Supprime « nous nous permettons de », trop lourd.\n- Propose deux variantes d'objet.\n```\n\nChaque instruction modifie la réponse précédente. Trois ou quatre allers-retours suffisent en général. Si la conversation part dans une mauvaise direction, mieux vaut **ouvrir une nouvelle conversation** avec une consigne plus complète : l'assistant s'appuie sur tout l'historique, y compris les erreurs.\n\n## Demander ce que l'on veut vraiment\n\nQuelques demandes qui changent tout :\n\n- « **Pose-moi des questions** avant de répondre si des informations te manquent. »\n- « Donne **trois versions** différentes. »\n- « Présente le résultat **sous forme de tableau**. »\n- « **Explique ton raisonnement** en une phrase par étape. »\n- « Si tu n'es pas sûr d'une information, **dis-le** explicitement. »\n\nCette dernière demande ne supprime pas les erreurs, mais elle augmente les signaux d'alerte.\n\n## Relire avant d'utiliser\n\nAvant d'envoyer un texte produit par l'IA, Inès vérifie trois points :\n\n1. **Exactitude** : montants, dates, noms, engagements pris au nom de l'entreprise.\n2. **Ton** : adapté à la relation avec le destinataire ?\n3. **Naturel** : supprimer les formules trop génériques (« Je reste à votre entière disposition pour toute information complémentaire » à chaque email finit par sonner faux).\n\n## À retenir\n\n- Écrivez comme à un collègue : contexte, demande précise, format.\n- Affinez en plusieurs tours plutôt que de tout recommencer.\n- Repartez d'une nouvelle conversation si l'échange s'est égaré.\n- Relisez l'exactitude, le ton et le naturel avant d'utiliser le texte.\n\n## Exercices\n\n### Exercice 3 — Réécrire une consigne\n\nRéécrivez cette consigne pour obtenir un résultat utilisable : « fais un post linkedin sur notre entreprise ».\n\n```solution-text\nExemple : « Je travaille dans une PME de 25 personnes qui vend du matériel de bureau\nreconditionné à Lyon. Rédige un post LinkedIn pour annoncer que nous avons reconditionné\nnotre 10 000e ordinateur. Public : responsables achats de PME. Ton fier mais simple,\n120 mots maximum, une question finale pour susciter des commentaires, pas d'emojis. »\nOn y trouve le contexte, l'objectif, le public, le ton, la longueur et les contraintes.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "e250ccd2-8473-585f-acec-d33febe41952",
+    "title": "Quiz — Comprendre l'IA générative",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "7ea6be6f-93a6-5944-b966-51b6d41da886",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Comment fonctionne un grand modèle de langage ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3f0385fe-d278-5ca4-8001-c6fb2e48563c",
+        "position": 1,
+        "label": "Il consulte une base de données de faits vérifiés"
+       },
+       {
+        "id": "1dfc6d4e-68f8-5456-9b3d-fc8fb63833ed",
+        "position": 2,
+        "label": "Il prédit la suite la plus probable d'un texte"
+       },
+       {
+        "id": "f2b09d83-0d48-5d79-a3ce-12ff134d5548",
+        "position": 3,
+        "label": "Il recopie la page web la plus pertinente"
+       },
+       {
+        "id": "d1c18573-4c9d-51dc-91b2-88777b6c47f9",
+        "position": 4,
+        "label": "Il raisonne comme un expert humain"
+       }
+      ],
+      "correct": [
+       "1dfc6d4e-68f8-5456-9b3d-fc8fb63833ed"
+      ],
+      "explanation": "Un grand modèle de langage produit, mot après mot, la suite la plus plausible ; plausible ne veut pas toujours dire vrai."
+     },
+     {
+      "id": "fc8efd68-880a-526e-94e7-f01e0830c305",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Qu'appelle-t-on une hallucination ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8f79ec80-a957-527c-b84e-85136bc85229",
+        "position": 1,
+        "label": "Une réponse trop longue"
+       },
+       {
+        "id": "b702ed6f-76c3-5919-a619-5de270ef74da",
+        "position": 2,
+        "label": "Une information inventée présentée comme vraie"
+       },
+       {
+        "id": "7308edf0-3959-5781-9f18-abdd135cbd44",
+        "position": 3,
+        "label": "Un refus de répondre"
+       },
+       {
+        "id": "2a074340-9ae4-505d-bdcf-6f2c8b437425",
+        "position": 4,
+        "label": "Une réponse dans une autre langue"
+       }
+      ],
+      "correct": [
+       "b702ed6f-76c3-5919-a619-5de270ef74da"
+      ],
+      "explanation": "Une hallucination est un contenu faux (source, chiffre, citation) présenté avec assurance : d'où la nécessité de vérifier."
+     },
+     {
+      "id": "024635ee-1415-51c0-a1c7-846e22defdfc",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quelles tâches l'IA générative réalise-t-elle généralement bien ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5cc26801-ce40-55b9-a925-df477e1b8957",
+        "position": 1,
+        "label": "Reformuler un message"
+       },
+       {
+        "id": "1b0b0277-719c-5c00-ad10-1a9b49480e46",
+        "position": 2,
+        "label": "Résumer un texte fourni"
+       },
+       {
+        "id": "724d867d-9072-580a-ada1-8804a56935ec",
+        "position": 3,
+        "label": "Garantir un chiffre réglementaire à jour"
+       },
+       {
+        "id": "ba9f3c15-1cb2-5316-8700-d99d4b595b44",
+        "position": 4,
+        "label": "Proposer un premier jet d'email"
+       }
+      ],
+      "correct": [
+       "5cc26801-ce40-55b9-a925-df477e1b8957",
+       "1b0b0277-719c-5c00-ad10-1a9b49480e46",
+       "ba9f3c15-1cb2-5316-8700-d99d4b595b44"
+      ],
+      "explanation": "Reformuler, résumer et rédiger un premier jet sont ses points forts ; un chiffre réglementaire doit être vérifié à la source."
+     },
+     {
+      "id": "bc6b4021-c926-52cb-b51e-7041518c92a0",
+      "position": 4,
+      "kind": "true_false",
+      "prompt": "Un assistant d'IA connaît automatiquement les procédures internes de votre entreprise.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9a313d02-af31-5818-b66d-ebed498444c9",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "e85db00c-2246-58a1-84dc-9bb657815037",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "e85db00c-2246-58a1-84dc-9bb657815037"
+      ],
+      "explanation": "Faux : il ne connaît votre contexte que si vous le lui donnez dans la consigne ou dans les documents fournis."
+     },
+     {
+      "id": "adb4698c-c43e-5a4e-abab-24194a33b91b",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Quelles informations ne faut-il jamais coller dans une IA grand public ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5690af85-b1aa-5930-b475-5dd778ffb44b",
+        "position": 1,
+        "label": "Un mot de passe"
+       },
+       {
+        "id": "5464e8ef-4866-5562-aa70-1937dd0b8dfe",
+        "position": 2,
+        "label": "Le salaire nominatif d'un salarié"
+       },
+       {
+        "id": "e01b1091-532b-5238-84b8-ecbe044a2c04",
+        "position": 3,
+        "label": "Un texte public à reformuler"
+       },
+       {
+        "id": "6033a15b-4aef-57b5-9231-83c6329c9be2",
+        "position": 4,
+        "label": "Des prix négociés confidentiels"
+       }
+      ],
+      "correct": [
+       "5690af85-b1aa-5930-b475-5dd778ffb44b",
+       "5464e8ef-4866-5562-aa70-1937dd0b8dfe",
+       "6033a15b-4aef-57b5-9231-83c6329c9be2"
+      ],
+      "explanation": "Identifiants, données personnelles et secrets d'affaires ne doivent pas sortir de l'entreprise ; un texte public ne pose pas de problème."
+     },
+     {
+      "id": "7da5bf87-4ec1-5759-91eb-330c7caa0b96",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quel outil faut-il privilégier en entreprise ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "793cab29-0ed8-5d23-b8be-c52e5d28c7ac",
+        "position": 1,
+        "label": "Le plus récent"
+       },
+       {
+        "id": "d99fcf4d-c58f-519f-a9d4-aff50439a595",
+        "position": 2,
+        "label": "Celui que l'entreprise autorise dans sa charte"
+       },
+       {
+        "id": "54aa67a0-f4fc-5143-8db8-7bd685ffbfc0",
+        "position": 3,
+        "label": "Le plus populaire sur les réseaux"
+       },
+       {
+        "id": "ecdd309f-8e58-5f39-b68d-f837bb6f8ee5",
+        "position": 4,
+        "label": "Le moins cher"
+       }
+      ],
+      "correct": [
+       "d99fcf4d-c58f-519f-a9d4-aff50439a595"
+      ],
+      "explanation": "La charte interne fixe les outils autorisés et les usages permis, notamment pour la protection des données."
+     },
+     {
+      "id": "19bf87a6-0c71-5e1c-811e-1c431f95ecbe",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que signifie anonymiser une demande ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "24db7a5e-11d1-573f-9df4-15292eef199e",
+        "position": 1,
+        "label": "La traduire en anglais"
+       },
+       {
+        "id": "eba3be57-c855-5c4f-8611-8859b00b3520",
+        "position": 2,
+        "label": "Retirer les éléments permettant d'identifier des personnes ou des clients"
+       },
+       {
+        "id": "d0507577-3628-51f5-8534-3c9d5ea54b32",
+        "position": 3,
+        "label": "Supprimer la conversation"
+       },
+       {
+        "id": "d52e8576-8337-53bd-b0fb-5463e40dbcc6",
+        "position": 4,
+        "label": "Utiliser un pseudonyme pour se connecter"
+       }
+      ],
+      "correct": [
+       "eba3be57-c855-5c4f-8611-8859b00b3520"
+      ],
+      "explanation": "Anonymiser, c'est remplacer noms, adresses ou numéros par des descriptions générales qui suffisent à la tâche."
+     },
+     {
+      "id": "0f2de7f1-9cad-531b-9697-4c1916cf4179",
+      "position": 8,
+      "kind": "single",
+      "prompt": "La première réponse ne convient pas. Que faire en priorité ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7089f74d-b2ab-5199-9147-80bb3cfc56dc",
+        "position": 1,
+        "label": "Abandonner l'outil"
+       },
+       {
+        "id": "f9e378f6-6bf3-5ffe-9368-8d5671eb35bc",
+        "position": 2,
+        "label": "Préciser la demande dans la même conversation"
+       },
+       {
+        "id": "2f48710c-eeb0-5316-a1ea-57272c2dda0b",
+        "position": 3,
+        "label": "Poser exactement la même question"
+       },
+       {
+        "id": "2b063bc1-c4e6-5e91-aeaf-73ec8a33d104",
+        "position": 4,
+        "label": "Changer d'assistant immédiatement"
+       }
+      ],
+      "correct": [
+       "f9e378f6-6bf3-5ffe-9368-8d5671eb35bc"
+      ],
+      "explanation": "On affine en plusieurs tours : plus court, autre ton, information ajoutée ; l'assistant modifie sa réponse précédente."
+     },
+     {
+      "id": "deea671e-1b8c-5b14-b93f-2f2adf4723a4",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quels éléments rendent une consigne plus utile ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5a1ccaa9-c55d-5025-b055-ef161463ebe6",
+        "position": 1,
+        "label": "Le contexte de la demande"
+       },
+       {
+        "id": "876d482f-affa-54f0-aebc-8f687a2988f9",
+        "position": 2,
+        "label": "Le public visé"
+       },
+       {
+        "id": "067ec5ba-fb55-5a49-8292-3c274f556010",
+        "position": 3,
+        "label": "La longueur souhaitée"
+       },
+       {
+        "id": "fe59ec6e-26f4-5fd4-baba-c7b21ef0c774",
+        "position": 4,
+        "label": "Des mots-clés sans phrase"
+       }
+      ],
+      "correct": [
+       "5a1ccaa9-c55d-5025-b055-ef161463ebe6",
+       "876d482f-affa-54f0-aebc-8f687a2988f9",
+       "067ec5ba-fb55-5a49-8292-3c274f556010"
+      ],
+      "explanation": "Contexte, public et format guident la réponse ; trois mots-clés comme dans un moteur de recherche donnent un résultat générique."
+     },
+     {
+      "id": "8ab9a180-0431-51c0-8add-ce191a63e6c3",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Demander à l'IA de signaler ses incertitudes supprime toutes les erreurs.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "99eba7ff-3e06-5734-bec9-628ceb7607eb",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "8a87fa7b-56fe-5ec5-8e19-cb4a8851d865",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "8a87fa7b-56fe-5ec5-8e19-cb4a8851d865"
+      ],
+      "explanation": "Faux : cela augmente les signaux d'alerte, mais l'IA peut se tromper sans le savoir ; la relecture reste indispensable."
+     }
+    ]
+   }
+  },
+  {
+   "id": "dc5514b2-95d7-55bf-880a-94891297ac18",
+   "position": 2,
+   "title": "Rédiger des consignes efficaces",
+   "description": "La méthode RCTF, les exemples, les contraintes et une bibliothèque de consignes.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "0cf16198-f516-5f81-8b2a-5db6ba38f45f",
+     "slug": "methode-rctf",
+     "title": "La méthode RCTF",
+     "summary": "Rôle, contexte, tâche, format.",
+     "content_md": "## La méthode RCTF\n\nUne bonne consigne répond à quatre questions. Retenez **RCTF** :\n\n| Lettre | Question | Exemple |\n|---|---|---|\n| **R**ôle | Qui doit répondre ? | « Tu es responsable du service client. » |\n| **C**ontexte | Quelle est la situation ? | « Un client attend sa commande depuis 15 jours. » |\n| **T**âche | Que faut-il produire ? | « Rédige une réponse à son email. » |\n| **F**ormat | Sous quelle forme ? | « 6 lignes, ton empathique, sans promesse de date. » |\n\nLe **rôle** oriente le vocabulaire et le niveau d'expertise. Le **contexte** est l'élément le plus souvent oublié, et c'est lui qui fait la différence. La **tâche** commence par un verbe d'action : rédige, résume, compare, classe, propose. Le **format** évite de devoir tout remettre en forme : longueur, structure, ton, langue.\n\n## Exemple complet\n\n```text\nTu es assistante de direction expérimentée.\nContexte : notre PME organise son séminaire annuel le 12 juin pour 40 salariés.\nLe budget est de 6 000 € et le lieu doit être à moins d'une heure de Lyon.\nTâche : propose un programme de journée et une liste des tâches d'organisation.\nFormat : un tableau horaire pour le programme, puis une liste à cocher classée\npar échéance (J-60, J-30, J-7, jour J).\n```\n\nUne telle consigne produit un document directement exploitable. Sans le budget ni la distance, l'IA aurait proposé un château à trois heures de route.\n\n## Donner le contexte sans tout raconter\n\nLe bon contexte contient **ce qui change la réponse** :\n\n- le **public** (client, direction, collègues, grand public) ;\n- l'**objectif** (informer, convaincre, rassurer, obtenir une réponse) ;\n- les **contraintes** (budget, délai, longueur, mots à éviter) ;\n- l'**historique** utile (premier contact, troisième relance, client mécontent).\n\nInutile en revanche de raconter l'histoire de l'entreprise si la tâche est de corriger l'orthographe d'un paragraphe.\n\n## À retenir\n\n- RCTF : rôle, contexte, tâche, format.\n- Le contexte est l'élément le plus souvent oublié et le plus décisif.\n- La tâche commence par un verbe d'action.\n- Le format fixe la longueur, la structure, le ton et la langue.\n\n## Exercices\n\n### Exercice 1 — Compléter une consigne\n\nIdentifiez le rôle, le contexte, la tâche et le format manquants dans : « Résume ce document. » Proposez une version complète pour un compte rendu de réunion destiné à la direction.\n\n```solution-text\nManquent : le rôle, le contexte (quel document, pour qui), et le format (longueur, structure).\nVersion complète : « Tu es assistante de direction. Voici le compte rendu de la réunion\ncommerciale de lundi. Résume-le pour la directrice, qui n'y était pas : 5 puces maximum\nsur les décisions prises, puis un tableau des actions (qui, quoi, pour quand). »\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "ab36ea12-e85e-5a74-9d2d-7e2fc0d2988d",
+     "slug": "exemples-contraintes",
+     "title": "Exemples, contraintes et étapes",
+     "summary": "Montrer un modèle, chiffrer les contraintes, découper.",
+     "content_md": "## Montrer un exemple\n\nPour obtenir un style précis, **un exemple vaut mieux qu'une longue description**. C'est la technique de l'exemple (en anglais *few-shot*) :\n\n```text\nVoici le style de nos messages de confirmation :\n« Bonjour Paul, votre rendez-vous est confirmé le mardi 4 à 10 h. À très vite ! L'équipe SMK »\n\nRédige sur le même modèle la confirmation pour Léa, jeudi 6 à 14 h 30.\n```\n\nL'assistant reprend la longueur, le ton, la ponctuation et la signature. Avec deux ou trois exemples variés, il comprend même les règles implicites.\n\n## Poser des contraintes claires\n\nLes contraintes chiffrées sont mieux respectées que les adjectifs :\n\n| Flou | Précis |\n|---|---|\n| « court » | « 80 mots maximum » |\n| « simple » | « niveau collège, phrases de 15 mots maximum » |\n| « professionnel » | « vouvoiement, sans emoji, sans familiarité » |\n| « structuré » | « trois parties avec un titre chacune » |\n\nFormulez de préférence ce qu'il **faut faire** plutôt que ce qu'il ne faut pas faire : « écris en phrases complètes » fonctionne mieux que « n'utilise pas de liste ».\n\n## Découper les tâches complexes\n\nUne demande trop chargée donne une réponse moyenne sur chaque point. Inès doit préparer une note sur le passage au télétravail partiel. Elle procède **par étapes** :\n\n```text\n1. Liste les questions qu'une PME doit se poser avant d'ouvrir le télétravail.\n2. Pour chaque question, propose deux options avec leurs avantages et inconvénients.\n3. À partir de nos choix (2 jours par semaine, matériel fourni), rédige la note\n   aux salariés, une page.\n```\n\nEntre chaque étape, elle relit et corrige. Le résultat final est plus juste qu'une seule demande « écris la note sur le télétravail ».\n\n## Itérer avec méthode\n\nQuand la réponse ne convient pas, demandez-vous **quoi** ne va pas :\n\n- trop long ou trop court : précisez la longueur ;\n- mauvais ton : décrivez le destinataire ;\n- hors sujet : ajoutez du contexte ;\n- trop générique : donnez un exemple ou des détails concrets.\n\n## À retenir\n\n- Un exemple fait reproduire un style mieux qu'une description.\n- Les contraintes chiffrées sont mieux respectées que les adjectifs.\n- Découpez une tâche complexe en étapes, avec relecture entre chacune.\n- Identifiez ce qui ne va pas (longueur, ton, contexte, généralité) avant de corriger.\n\n## Exercices\n\n### Exercice 2 — Consigne avec exemple\n\nInès veut des descriptions produits homogènes pour le site. Écrivez une consigne qui utilise un exemple et deux contraintes chiffrées.\n\n```solution-text\n« Voici une description de notre site : \"Écran 24 pouces reconditionné, garanti 2 ans.\nImage nette, réglable en hauteur, idéal pour le télétravail. 89 €.\"\nRédige sur le même modèle les descriptions de : clavier sans fil (25 €), fauteuil\nergonomique (149 €). Chaque description : 25 mots maximum, une phrase sur l'usage. »\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "7eb13a28-e0e8-5e40-b889-535c5139ea8f",
+     "slug": "bibliotheque-consignes",
+     "title": "Votre bibliothèque de consignes",
+     "summary": "Modèles réutilisables et mesure du temps gagné.",
+     "content_md": "## Se constituer une bibliothèque de consignes\n\nLes mêmes tâches reviennent chaque semaine : relances, comptes rendus, annonces, réponses types. Plutôt que de réécrire la consigne à chaque fois, Inès garde ses meilleures consignes dans un document, avec des **zones à remplir** entre crochets :\n\n```text\nRELANCE FACTURE\nTu es assistante de gestion. Rédige un email de relance pour la facture [numéro]\nde [montant] €, impayée depuis [nombre] jours. C'est la [première/deuxième] relance.\nRelation : [client fidèle / nouveau client]. Ton cordial et ferme, 6 lignes, avec objet.\n```\n\nCertains assistants proposent d'enregistrer des instructions permanentes ou de créer des assistants personnalisés : l'idée est la même.\n\n## Cinq modèles utiles\n\n```text\nRÉSUMÉ : Résume le texte ci-dessous pour [public] en [nombre] puces, en commençant\npar la décision ou l'information la plus importante.\n\nREFORMULATION : Réécris ce message pour qu'il soit [plus courtois / plus direct /\nplus court], sans changer les informations. Propose deux versions.\n\nPLAN : Propose le plan d'un [document] sur [sujet] pour [public], en [nombre] parties\navec deux sous-parties chacune.\n\nCRITIQUE : Relis ce texte comme un [destinataire] exigeant. Liste les 5 points\nfaibles les plus importants et propose une correction pour chacun.\n\nQUESTIONS : Avant de répondre, pose-moi les 5 questions qui t'aideraient le plus\nà faire un bon travail sur [tâche].\n```\n\nLe modèle **CRITIQUE** est souvent sous-estimé : demander à l'IA de relire votre propre texte avec un regard extérieur fait émerger des oublis.\n\n## Mesurer le temps gagné\n\nPour savoir si l'IA est vraiment utile, Inès note pendant une semaine le temps passé sur trois tâches, avec et sans IA, en incluant la **relecture**. Exemple de résultat :\n\n| Tâche | Sans IA | Avec IA (relecture comprise) |\n|---|---|---|\n| Compte rendu de réunion | 40 min | 15 min |\n| Relance client | 10 min | 4 min |\n| Note juridique sur un contrat | 30 min | 35 min |\n\nLa note juridique prend plus de temps avec l'IA, car il faut tout vérifier. C'est normal : l'IA n'est pas rentable sur toutes les tâches.\n\n## À retenir\n\n- Conservez vos meilleures consignes dans une bibliothèque, avec des zones entre crochets.\n- Les modèles RÉSUMÉ, REFORMULATION, PLAN, CRITIQUE et QUESTIONS couvrent la plupart des besoins.\n- Mesurez le temps gagné relecture comprise.\n- L'IA n'est pas rentable sur toutes les tâches, et c'est normal.\n\n## Exercices\n\n### Exercice 3 — Créer un modèle\n\nTransformez cette demande ponctuelle en modèle réutilisable : « Rédige l'annonce de la réunion d'équipe de lundi 9 h sur le planning des congés d'été. »\n\n```solution-text\n« ANNONCE RÉUNION : Rédige un message d'invitation à une réunion [type de réunion] le\n[jour] à [heure], en [lieu ou lien visio], sur [sujet]. Indique ce que chacun doit\npréparer : [préparation]. Ton convivial, 5 lignes maximum, objet inclus. »\nLes crochets remplacent tout ce qui change d'une fois sur l'autre.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "0fefe0c1-d611-5521-b79f-82e3d64bf87b",
+    "title": "Quiz — Rédiger des consignes efficaces",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "48bea8d2-3491-530b-a119-27321ea00336",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que signifie le C de la méthode RCTF ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "848f3616-f8de-53c5-ae9b-ca087709d0be",
+        "position": 1,
+        "label": "Conclusion"
+       },
+       {
+        "id": "2a138b96-0d27-5762-8ea6-16a9a9078ce3",
+        "position": 2,
+        "label": "Contexte"
+       },
+       {
+        "id": "dfb70eff-747b-5137-9121-20acd5dade20",
+        "position": 3,
+        "label": "Contrainte"
+       },
+       {
+        "id": "c80d43a3-93b9-590a-a6e3-030e1bc72680",
+        "position": 4,
+        "label": "Calcul"
+       }
+      ],
+      "correct": [
+       "2a138b96-0d27-5762-8ea6-16a9a9078ce3"
+      ],
+      "explanation": "RCTF : Rôle, Contexte, Tâche, Format ; le contexte est l'élément le plus souvent oublié et le plus décisif."
+     },
+     {
+      "id": "ef8c7d60-6d79-5ab8-872c-4f1ba5b70e9e",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Par quoi commence idéalement la tâche dans une consigne ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "84c9ab20-e713-53aa-8780-6c2463a8b965",
+        "position": 1,
+        "label": "Un verbe d'action"
+       },
+       {
+        "id": "97f46f12-1447-51ba-80ce-32f10c7e4c5b",
+        "position": 2,
+        "label": "Une question rhétorique"
+       },
+       {
+        "id": "bb3d65f8-0802-528f-b6b4-34ebb281ce70",
+        "position": 3,
+        "label": "Une formule de politesse"
+       },
+       {
+        "id": "cd2a02bd-1c9a-5c76-afab-aecfb106bccb",
+        "position": 4,
+        "label": "Un mot-clé"
+       }
+      ],
+      "correct": [
+       "84c9ab20-e713-53aa-8780-6c2463a8b965"
+      ],
+      "explanation": "Un verbe d'action (rédige, résume, compare, classe) indique clairement ce que l'IA doit produire."
+     },
+     {
+      "id": "f83b9835-b0a7-565a-94e8-12e0d06dbd03",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quelle contrainte sera le mieux respectée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e2b62c5e-7842-5bee-a598-4d8019a93b30",
+        "position": 1,
+        "label": "« Fais court »"
+       },
+       {
+        "id": "ed6efd15-31d5-5d1f-8371-c5bce07bd536",
+        "position": 2,
+        "label": "« 80 mots maximum »"
+       },
+       {
+        "id": "8eb56929-80d0-56c1-a964-cfe3dae394ae",
+        "position": 3,
+        "label": "« Pas trop long »"
+       },
+       {
+        "id": "97e00779-1766-5256-a17f-8efed231beb4",
+        "position": 4,
+        "label": "« Comme d'habitude »"
+       }
+      ],
+      "correct": [
+       "ed6efd15-31d5-5d1f-8371-c5bce07bd536"
+      ],
+      "explanation": "Une contrainte chiffrée est précise et vérifiable ; un adjectif comme « court » laisse l'IA interpréter."
+     },
+     {
+      "id": "2e73ce1d-d56e-50bc-ba53-1b21dc709e88",
+      "position": 4,
+      "kind": "single",
+      "prompt": "À quoi sert la technique de l'exemple (few-shot) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e426e102-68eb-5281-89cf-87578a4ffde5",
+        "position": 1,
+        "label": "À accélérer la réponse"
+       },
+       {
+        "id": "c262e86b-9a35-569a-9ea1-efc132115d7d",
+        "position": 2,
+        "label": "À faire reproduire un style ou une structure précise"
+       },
+       {
+        "id": "376ffdeb-b303-5248-b244-e833aa41b250",
+        "position": 3,
+        "label": "À vérifier les faits"
+       },
+       {
+        "id": "77150f48-f598-5f2a-b1e9-9de6daed2d5a",
+        "position": 4,
+        "label": "À traduire automatiquement"
+       }
+      ],
+      "correct": [
+       "c262e86b-9a35-569a-9ea1-efc132115d7d"
+      ],
+      "explanation": "Montrer un ou plusieurs exemples permet à l'IA d'en reprendre la longueur, le ton et la structure."
+     },
+     {
+      "id": "56dc41c0-0d92-5b5c-b44b-8f47538d3da7",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Que doit contenir un bon contexte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a1166cb3-4bac-52f8-a0f3-efe91a17dffd",
+        "position": 1,
+        "label": "Le public visé"
+       },
+       {
+        "id": "26d273af-3baa-5a7b-8dff-df4fe8920f85",
+        "position": 2,
+        "label": "L'objectif du document"
+       },
+       {
+        "id": "c9e32747-c32b-5610-a2f0-b6b9851527ed",
+        "position": 3,
+        "label": "Les contraintes (budget, délai)"
+       },
+       {
+        "id": "22a7f203-fc3e-52ad-9495-71145e810780",
+        "position": 4,
+        "label": "L'histoire complète de l'entreprise"
+       }
+      ],
+      "correct": [
+       "a1166cb3-4bac-52f8-a0f3-efe91a17dffd",
+       "26d273af-3baa-5a7b-8dff-df4fe8920f85",
+       "c9e32747-c32b-5610-a2f0-b6b9851527ed"
+      ],
+      "explanation": "Le contexte utile est ce qui change la réponse : public, objectif, contraintes et historique pertinent."
+     },
+     {
+      "id": "438c47e5-fc93-5b5c-87cf-8861d976e81f",
+      "position": 6,
+      "kind": "true_false",
+      "prompt": "Pour une tâche complexe, il vaut mieux tout demander dans une seule consigne très longue.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "db242664-b4e1-55e2-8e36-f609a44b1eb2",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "2e014414-25e8-586a-9df3-ed1d3c8249f2",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "2e014414-25e8-586a-9df3-ed1d3c8249f2"
+      ],
+      "explanation": "Faux : découper en étapes, avec relecture entre chacune, donne un résultat plus juste qu'une demande unique surchargée."
+     },
+     {
+      "id": "54e86235-b509-5ed5-93c4-8f26b4dadacc",
+      "position": 7,
+      "kind": "single",
+      "prompt": "La réponse est trop générique. Quelle correction est la plus efficace ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "025a9c91-642b-5881-9975-44c83ba5a0bf",
+        "position": 1,
+        "label": "Répéter la consigne"
+       },
+       {
+        "id": "3f2a47a4-ee79-557a-8d7f-f59410e0143f",
+        "position": 2,
+        "label": "Ajouter des détails concrets ou un exemple"
+       },
+       {
+        "id": "da26139d-70b4-57c0-a1f0-73115f864968",
+        "position": 3,
+        "label": "Demander une réponse plus longue"
+       },
+       {
+        "id": "b542deaa-7941-5d55-b7a3-6e1425da48a4",
+        "position": 4,
+        "label": "Écrire en majuscules"
+       }
+      ],
+      "correct": [
+       "3f2a47a4-ee79-557a-8d7f-f59410e0143f"
+      ],
+      "explanation": "Une réponse générique traduit un manque d'information ; des détails concrets ou un exemple la rendent spécifique."
+     },
+     {
+      "id": "3e34faa0-49ed-5037-8620-8853a8570119",
+      "position": 8,
+      "kind": "single",
+      "prompt": "À quoi servent les crochets dans une consigne modèle ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "72bfa28e-1560-5ed7-9567-cb96209e9930",
+        "position": 1,
+        "label": "À mettre en valeur un mot"
+       },
+       {
+        "id": "856752c2-fcb0-54c8-8c48-2346c0be312d",
+        "position": 2,
+        "label": "À signaler les zones à compléter à chaque utilisation"
+       },
+       {
+        "id": "c6bf1518-d7c8-5c64-8817-da9fbd1d376a",
+        "position": 3,
+        "label": "À indiquer du code"
+       },
+       {
+        "id": "1f7bc1a2-9532-5e6c-8c21-53ba31a69fae",
+        "position": 4,
+        "label": "À masquer des données"
+       }
+      ],
+      "correct": [
+       "856752c2-fcb0-54c8-8c48-2346c0be312d"
+      ],
+      "explanation": "Les crochets marquent ce qui change d'une fois sur l'autre (montant, date, destinataire) dans une consigne réutilisable."
+     },
+     {
+      "id": "bd2d0e6c-d6e3-54bc-93be-b98d9c029275",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quel est l'intérêt du modèle « CRITIQUE » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "18a968c9-a2d6-548b-a89e-6ba9a3b90acb",
+        "position": 1,
+        "label": "Faire rédiger un texte de zéro"
+       },
+       {
+        "id": "173b7d43-1084-58a7-ab13-be3713012ca5",
+        "position": 2,
+        "label": "Obtenir un regard extérieur qui repère les points faibles d'un texte"
+       },
+       {
+        "id": "42ef1d83-014d-556a-87f8-2627dd79eef5",
+        "position": 3,
+        "label": "Traduire un texte"
+       },
+       {
+        "id": "9ac72796-b639-51b7-b603-60d0a7a10d9b",
+        "position": 4,
+        "label": "Compter les mots"
+       }
+      ],
+      "correct": [
+       "173b7d43-1084-58a7-ab13-be3713012ca5"
+      ],
+      "explanation": "Demander à l'IA de relire comme un destinataire exigeant fait émerger les oublis et les maladresses."
+     },
+     {
+      "id": "6c176d5c-de18-5fac-8797-f82b91a0b983",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Comment mesurer honnêtement le temps gagné grâce à l'IA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8fa1794a-9546-5df7-ae41-b6e095a82eb3",
+        "position": 1,
+        "label": "Inclure le temps de relecture"
+       },
+       {
+        "id": "87e429c5-6ed7-50b6-8ced-2b74580abdb7",
+        "position": 2,
+        "label": "Comparer avec et sans IA sur les mêmes tâches"
+       },
+       {
+        "id": "d66dc0dd-0761-5ea3-be5b-0832c9ae861b",
+        "position": 3,
+        "label": "Ne compter que le temps de génération"
+       },
+       {
+        "id": "8fc6f0d7-95b3-59be-b8b2-9ce08502823e",
+        "position": 4,
+        "label": "Noter les tâches où l'IA fait perdre du temps"
+       }
+      ],
+      "correct": [
+       "8fa1794a-9546-5df7-ae41-b6e095a82eb3",
+       "87e429c5-6ed7-50b6-8ced-2b74580abdb7",
+       "8fc6f0d7-95b3-59be-b8b2-9ce08502823e"
+      ],
+      "explanation": "Une mesure honnête inclut la relecture et la vérification, et accepte que l'IA ne soit pas rentable sur toutes les tâches."
+     }
+    ]
+   }
+  },
+  {
+   "id": "c37db075-314a-5d62-a782-8746a2062f01",
+   "position": 3,
+   "title": "Écrire et communiquer avec l'IA",
+   "description": "Emails, résumés, traductions et adaptation du ton.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "ae60490a-3b0f-5a33-97bd-6ea341089617",
+     "slug": "emails-courriers",
+     "title": "Emails et courriers professionnels",
+     "summary": "Premier jet, relances, réponses délicates.",
+     "content_md": "## Le premier jet, votre meilleur allié\n\nL'email est la tâche où l'IA fait gagner le plus de temps. La méthode d'Inès : elle écrit en vrac **ce qu'elle veut dire**, puis demande à l'IA **comment le dire**.\n\n```text\nNotes : livraison des chaises reportée, fournisseur en retard, nouvelle date le 18,\ndésolée, on offre la livraison, rappeler si problème.\n\nConsigne : À partir de ces notes, rédige un email au client (entreprise, relation\ncordiale). Ton professionnel et chaleureux, 7 lignes maximum, avec un objet clair.\n```\n\nLe fond vient d'Inès, la forme vient de l'IA : c'est la bonne répartition.\n\n## Les situations délicates\n\nPour un refus, une réclamation ou une mauvaise nouvelle, l'IA aide à trouver la bonne distance. Inès doit refuser un geste commercial :\n\n```text\nUn client demande un remboursement complet pour un écran livré avec une rayure.\nNotre politique : remplacement gratuit ou avoir de 20 %, pas de remboursement après\n14 jours (il est à 30 jours). Rédige une réponse qui refuse le remboursement, propose\nles deux solutions, reconnaît le désagrément, sans se justifier à l'excès.\n```\n\nElle demande ensuite : « Relis cette réponse comme le client mécontent : qu'est-ce qui pourrait l'agacer ? » La critique fait souvent apparaître une phrase maladroite.\n\n## Ce qu'il faut toujours vérifier\n\n- Les **engagements** : une IA peut promettre « un remboursement sous 48 h » que personne n'a validé.\n- Les **noms, montants, dates et références** : à recopier depuis vos documents, jamais à laisser inventer.\n- La **formule de politesse** : adaptée à la relation (on n'écrit pas « Bien à vous » à un collègue proche, ni « À plus » à un nouveau client).\n- Le **style maison** : si votre entreprise tutoie ses clients ou signe d'une manière particulière, précisez-le.\n\n## Répondre plus vite à des emails reçus\n\nInès colle un email reçu (anonymisé si besoin) et demande :\n\n```text\nVoici un email reçu. 1) Résume la demande en une phrase. 2) Liste les questions\nauxquelles je dois répondre. 3) Propose une réponse de 6 lignes, en laissant entre\ncrochets les informations que je dois compléter.\n```\n\nLes crochets évitent que l'IA invente une date de livraison ou un prix.\n\n## À retenir\n\n- Vous apportez le fond, l'IA propose la forme.\n- Pour une situation délicate, faites relire la réponse du point de vue du destinataire.\n- Vérifiez engagements, montants, dates et formule de politesse.\n- Laissez des crochets pour les informations à remplir vous-même.\n\n## Exercices\n\n### Exercice 1 — Des notes à l'email\n\nÉcrivez la consigne qui transforme ces notes en email : « réunion budget déplacée jeudi 14 h, salle B, apporter chiffres T3, prévenir Marc absent ».\n\n```solution-text\n« À partir de ces notes, rédige un email à l'équipe (une dizaine de collègues) pour annoncer\nque la réunion budget est déplacée au jeudi 14 h en salle B. Demande d'apporter les chiffres\ndu troisième trimestre. Ton simple et direct, 5 lignes, avec un objet. »\nL'information sur Marc ne concerne pas toute l'équipe : Inès le prévient à part.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "ac8ca2d3-5fae-5f27-b08c-ca5aa997457c",
+     "slug": "resumer-synthetiser",
+     "title": "Résumer et synthétiser",
+     "summary": "Comptes rendus, documents longs, points clés.",
+     "content_md": "## Résumer, c'est choisir\n\nUn bon résumé ne raccourcit pas seulement : il **sélectionne** ce qui compte pour un lecteur donné. La même réunion se résume différemment pour la direction (décisions, budget), pour l'équipe (actions, échéances) ou pour un client (ce qui le concerne).\n\n```text\nVoici le compte rendu brut de la réunion de lundi. Rédige un résumé pour la directrice\nqui n'y était pas : 1) les 3 décisions prises, 2) les points de désaccord, 3) un tableau\ndes actions avec responsable et échéance. 150 mots maximum hors tableau.\n```\n\n## Les documents longs\n\nPour un rapport de vingt pages, procédez par **couches** :\n\n1. « Donne la structure du document : titres des parties en une ligne chacune. »\n2. « Résume la partie 3 en 10 lignes. »\n3. « Quels chiffres clés apparaissent dans ce document ? Indique la page ou la section. »\n\nDemander **où** se trouve chaque information permet de la vérifier en quelques secondes dans l'original. Si l'assistant ne peut pas citer l'endroit, méfiance : il a peut-être comblé un trou.\n\n## Les pièges du résumé\n\n- **L'omission** : une réserve importante (« sous réserve de l'accord du client ») disparaît du résumé, qui devient trompeur.\n- **L'ajout** : l'IA complète avec des généralités qui ne figurent pas dans le texte.\n- **La déformation** : « envisager une hausse » devient « une hausse est décidée ».\n\nPour un document qui engage (contrat, décision RH, compte rendu officiel), comparez toujours le résumé aux passages clés de l'original.\n\n## Synthétiser plusieurs sources\n\nInès doit comparer trois devis de traiteur. Elle colle les trois textes et demande :\n\n```text\nCompare ces trois devis dans un tableau : prix total TTC, nombre de personnes,\nce qui est inclus, ce qui est en option, conditions d'annulation. Signale toute\ninformation manquante par « non précisé » au lieu de la deviner.\n```\n\nLa dernière phrase est essentielle : sans elle, l'IA pourrait supposer que le service est inclus chez les trois traiteurs.\n\n## À retenir\n\n- Résumer, c'est sélectionner pour un lecteur précis.\n- Pour un long document, procédez par couches et demandez où se trouve chaque information.\n- Surveillez omissions, ajouts et déformations.\n- Faites écrire « non précisé » au lieu de laisser deviner.\n\n## Exercices\n\n### Exercice 2 — Repérer une déformation\n\nUn résumé produit par l'IA indique : « Le comité a validé le recrutement de deux développeurs. » Le compte rendu original dit : « Le comité est favorable au recrutement de deux développeurs, sous réserve de la signature du contrat avec le client Nova. » Quel est le problème et quelle consigne l'aurait évité ?\n\n```solution-text\nLe résumé transforme un avis favorable conditionnel en décision ferme : la condition a disparu.\nConsigne préventive : « Conserve toutes les conditions et réserves (sous réserve de, si, à\ncondition que) et distingue les décisions prises des simples avis. »\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "07e2d883-c6b9-5025-bc32-e2671d42e9a6",
+     "slug": "traduire-adapter",
+     "title": "Traduire et adapter le ton",
+     "summary": "Langues étrangères, niveaux de langue, publics.",
+     "content_md": "## Traduire avec l'IA\n\nLes assistants traduisent bien les textes courants, souvent mieux qu'un traducteur automatique classique, car on peut **préciser le contexte** :\n\n```text\nTraduis cet email en anglais britannique pour un fournisseur avec qui nous travaillons\ndepuis deux ans. Ton cordial et professionnel. Conserve les montants en euros et\nles dates au format jour mois année écrit en toutes lettres.\n```\n\nPour un texte qui engage juridiquement (contrat, conditions générales, notice de sécurité), la traduction par IA est un **brouillon** : faites-la valider par un professionnel.\n\n## Vérifier une traduction sans parler la langue\n\nInès ne parle pas allemand mais doit écrire à un client à Munich. Elle utilise la **traduction inverse** :\n\n1. Elle fait traduire son message en allemand.\n2. Dans une **nouvelle conversation**, elle demande de retraduire le texte allemand en français.\n3. Elle compare : si le sens a changé, elle reformule l'original plus simplement.\n\nCe contrôle n'est pas parfait, mais il repère les contresens grossiers.\n\n## Adapter le ton et le niveau de langue\n\nLe même message doit parfois exister en plusieurs versions :\n\n| Destinataire | Consigne |\n|---|---|\n| Direction | « Version synthétique, chiffres en premier, 5 lignes. » |\n| Équipe | « Version conviviale, tutoiement, avec les actions de chacun. » |\n| Clients | « Version rassurante, sans jargon interne. » |\n| Grand public | « Niveau collège, phrases courtes, un exemple concret. » |\n\nL'IA est excellente pour **simplifier** un texte technique, ce que l'on appelle parfois le **FALC** (facile à lire et à comprendre). Demandez : « Réécris ce texte pour qu'un lecteur qui n'est pas du métier le comprenne, sans perdre d'information importante. »\n\n## Garder sa propre voix\n\nUn texte entièrement produit par l'IA se reconnaît : formules toutes faites, enthousiasme uniforme, mêmes structures. Pour garder votre style :\n\n- donnez un **exemple** de texte que vous avez écrit ;\n- supprimez les adjectifs superflus (« incroyable », « essentiel », « crucial ») ;\n- relisez à voix haute : une phrase que vous ne diriez jamais doit être réécrite.\n\n## À retenir\n\n- Précisez le contexte et le destinataire pour une traduction juste.\n- La traduction inverse repère les contresens grossiers.\n- Un texte qui engage juridiquement doit être validé par un professionnel.\n- Gardez votre voix : exemple personnel, moins d'adjectifs, lecture à voix haute.\n\n## Exercices\n\n### Exercice 3 — Adapter une note technique\n\nRédigez une consigne qui adapte une note interne technique (« migration du serveur de messagerie samedi de 8 h à 12 h, coupure du service ») pour l'ensemble des salariés.\n\n```solution-text\n« Réécris cette information pour tous les salariés, qui ne sont pas informaticiens :\nexpliquer simplement que la messagerie sera indisponible samedi de 8 h à 12 h pour une\nopération de maintenance, ce qu'ils doivent faire (rien, ou sauvegarder un brouillon),\net qui contacter en cas de problème. Ton rassurant, 5 lignes, sans jargon technique. »\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "42d0a524-57f0-53e8-83fb-66b57281b2d2",
+    "title": "Quiz — Écrire et communiquer avec l'IA",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "fcd9bb48-f89a-55d3-908d-b6bc7c99c5a3",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle répartition du travail est recommandée pour un email ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b1ad2eed-6f7f-5d2c-8dbf-a457bbc56587",
+        "position": 1,
+        "label": "L'IA choisit le fond et la forme"
+       },
+       {
+        "id": "925fa969-2537-56c9-9c10-0c97df5f23b2",
+        "position": 2,
+        "label": "Vous donnez le fond, l'IA propose la forme"
+       },
+       {
+        "id": "30609c30-d97b-517f-ae7e-e60ec42ef481",
+        "position": 3,
+        "label": "L'IA envoie directement l'email"
+       },
+       {
+        "id": "69e2a586-7e5b-5062-a0a6-7762056841f9",
+        "position": 4,
+        "label": "Vous écrivez tout, l'IA ne sert qu'à l'orthographe"
+       }
+      ],
+      "correct": [
+       "925fa969-2537-56c9-9c10-0c97df5f23b2"
+      ],
+      "explanation": "Vous apportez les informations et l'intention ; l'IA propose la formulation, que vous relisez."
+     },
+     {
+      "id": "a7c4a5cd-f46f-5332-8aeb-354421d8fb3e",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Pourquoi laisser des crochets dans une réponse proposée par l'IA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "af4d7d3d-d7fe-5fc6-9ff5-d0ff23a6afba",
+        "position": 1,
+        "label": "Pour décorer le texte"
+       },
+       {
+        "id": "1b2d3237-a7b1-5026-ba44-c899303cf140",
+        "position": 2,
+        "label": "Pour éviter qu'elle invente des informations comme une date ou un prix"
+       },
+       {
+        "id": "01bf7f6e-8518-5d62-8e14-8b740bbf14e1",
+        "position": 3,
+        "label": "Pour raccourcir l'email"
+       },
+       {
+        "id": "e8fcc880-e87b-501e-931b-8060232f3eea",
+        "position": 4,
+        "label": "Pour traduire plus tard"
+       }
+      ],
+      "correct": [
+       "1b2d3237-a7b1-5026-ba44-c899303cf140"
+      ],
+      "explanation": "Les crochets signalent les informations que vous devez compléter vous-même au lieu de les laisser inventer."
+     },
+     {
+      "id": "0ca3114b-6099-5382-84a9-7c98c2468963",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Que faut-il toujours vérifier dans un email rédigé avec l'IA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c0dcc180-9c4d-5055-969f-add4cdab7455",
+        "position": 1,
+        "label": "Les engagements pris au nom de l'entreprise"
+       },
+       {
+        "id": "577a2547-84fa-5eee-a052-fa65eef4db5c",
+        "position": 2,
+        "label": "Les montants et les dates"
+       },
+       {
+        "id": "d1fbd115-8302-5584-80d4-d02654bdde57",
+        "position": 3,
+        "label": "La formule de politesse"
+       },
+       {
+        "id": "ebce450b-fdc9-58f1-a11a-07f2d8d254d0",
+        "position": 4,
+        "label": "La police de caractères de l'assistant"
+       }
+      ],
+      "correct": [
+       "c0dcc180-9c4d-5055-969f-add4cdab7455",
+       "577a2547-84fa-5eee-a052-fa65eef4db5c",
+       "d1fbd115-8302-5584-80d4-d02654bdde57"
+      ],
+      "explanation": "Engagements, données chiffrées et ton de la formule de politesse doivent être relus avant tout envoi."
+     },
+     {
+      "id": "95a5629c-fcb3-5230-8b18-c40830fea14c",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un bon résumé ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3e940c8e-3b43-5773-9a9f-760404092fb4",
+        "position": 1,
+        "label": "Le texte original raccourci au hasard"
+       },
+       {
+        "id": "d94d0be7-5a0c-54df-9248-84ab9527dc4a",
+        "position": 2,
+        "label": "Une sélection de ce qui compte pour un lecteur donné"
+       },
+       {
+        "id": "55c12fa5-a334-5cfa-b597-55dc47aad02e",
+        "position": 3,
+        "label": "Une liste de tous les mots-clés"
+       },
+       {
+        "id": "6a1b3e01-d14f-5910-8004-b11c994e653f",
+        "position": 4,
+        "label": "Une traduction"
+       }
+      ],
+      "correct": [
+       "d94d0be7-5a0c-54df-9248-84ab9527dc4a"
+      ],
+      "explanation": "Résumer, c'est choisir : la même réunion se résume différemment pour la direction, l'équipe ou un client."
+     },
+     {
+      "id": "32088405-79f0-5232-bb23-520f6c147d65",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Pourquoi demander à l'IA où se trouve une information dans un long document ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9f596c70-0593-5b28-af90-ab58573d0884",
+        "position": 1,
+        "label": "Pour gagner de la place"
+       },
+       {
+        "id": "210cfce1-460c-57c1-85b0-9e2288570f42",
+        "position": 2,
+        "label": "Pour pouvoir la vérifier rapidement dans l'original"
+       },
+       {
+        "id": "94e86a2c-f6e1-5a7a-9cd4-efff16882f48",
+        "position": 3,
+        "label": "Pour qu'elle réponde plus vite"
+       },
+       {
+        "id": "ecb70924-4a9f-5cae-ac20-bb043456faaf",
+        "position": 4,
+        "label": "Pour traduire le document"
+       }
+      ],
+      "correct": [
+       "210cfce1-460c-57c1-85b0-9e2288570f42"
+      ],
+      "explanation": "Indiquer la section ou la page permet de contrôler l'information ; si l'IA ne peut pas la situer, méfiance."
+     },
+     {
+      "id": "8b1669d7-8b45-5fe5-8386-720c9b99e0ff",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Quels sont les pièges d'un résumé par IA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "897cd9a8-0e42-55f7-92cc-01c35b2e5e5d",
+        "position": 1,
+        "label": "L'omission d'une réserve"
+       },
+       {
+        "id": "a420ff2b-698d-558e-b5c7-d5c3f92df7a0",
+        "position": 2,
+        "label": "L'ajout de généralités absentes du texte"
+       },
+       {
+        "id": "477a4802-005b-5a2f-b71e-31b71d386453",
+        "position": 3,
+        "label": "La déformation d'un avis en décision"
+       },
+       {
+        "id": "c82d9993-fbdb-5caf-bf44-bcc90b2cb26d",
+        "position": 4,
+        "label": "Un résumé trop bien orthographié"
+       }
+      ],
+      "correct": [
+       "897cd9a8-0e42-55f7-92cc-01c35b2e5e5d",
+       "a420ff2b-698d-558e-b5c7-d5c3f92df7a0",
+       "477a4802-005b-5a2f-b71e-31b71d386453"
+      ],
+      "explanation": "Omission, ajout et déformation peuvent rendre un résumé trompeur, surtout pour un document qui engage."
+     },
+     {
+      "id": "27f71fd2-3d1d-5711-811f-5801f6652a7c",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comparer trois devis : quelle précision évite les suppositions ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d8be8394-37ec-5f87-9823-48b806a60374",
+        "position": 1,
+        "label": "« Fais vite »"
+       },
+       {
+        "id": "898cd9aa-aadb-53ae-9f77-6b2b96a7897a",
+        "position": 2,
+        "label": "« Écris non précisé si une information manque »"
+       },
+       {
+        "id": "2d6edfc8-aac1-5e75-8658-e6046a22a68c",
+        "position": 3,
+        "label": "« Sois créatif »"
+       },
+       {
+        "id": "3906b37e-8a6e-5492-8df2-84346601e6a8",
+        "position": 4,
+        "label": "« Utilise des emojis »"
+       }
+      ],
+      "correct": [
+       "898cd9aa-aadb-53ae-9f77-6b2b96a7897a"
+      ],
+      "explanation": "Sans cette précision, l'IA peut supposer qu'une prestation est incluse alors que le devis ne le dit pas."
+     },
+     {
+      "id": "179690ac-50a3-5e77-838e-4c4f5b805cc3",
+      "position": 8,
+      "kind": "single",
+      "prompt": "À quoi sert la traduction inverse ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "20d6d63e-7bd7-5d99-9f47-430e5b561c27",
+        "position": 1,
+        "label": "À traduire plus vite"
+       },
+       {
+        "id": "c1ffcc81-fcf7-5e81-b448-0fbdfd2f24ea",
+        "position": 2,
+        "label": "À repérer les contresens en retraduisant vers la langue d'origine"
+       },
+       {
+        "id": "254c92d5-b49f-505b-b0c2-e0ae55647456",
+        "position": 3,
+        "label": "À choisir la meilleure langue"
+       },
+       {
+        "id": "4e08cc73-fac7-5e30-aa19-3aa1574705ff",
+        "position": 4,
+        "label": "À éviter la relecture"
+       }
+      ],
+      "correct": [
+       "c1ffcc81-fcf7-5e81-b448-0fbdfd2f24ea"
+      ],
+      "explanation": "Retraduire dans une nouvelle conversation et comparer avec l'original fait apparaître les contresens grossiers."
+     },
+     {
+      "id": "e0657ab0-c77a-542e-9a8d-cbc66cf905f2",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "Une traduction par IA d'un contrat peut être signée sans relecture professionnelle.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5fccaea9-d864-56e6-8869-dae9773167bb",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "442f56b4-66fe-5c53-822a-ef2fa31a633c",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "442f56b4-66fe-5c53-822a-ef2fa31a633c"
+      ],
+      "explanation": "Faux : pour un texte qui engage juridiquement, la traduction par IA reste un brouillon à faire valider."
+     },
+     {
+      "id": "320aca9b-67e3-51c6-a941-110b1b22e842",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Comment garder sa propre voix dans un texte produit avec l'IA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "98777531-5999-50b6-a770-57ce7b39934a",
+        "position": 1,
+        "label": "Donner un exemple de texte écrit par soi"
+       },
+       {
+        "id": "7482247c-022e-5744-9b59-b772158baeb7",
+        "position": 2,
+        "label": "Supprimer les adjectifs superflus"
+       },
+       {
+        "id": "56545b39-c76e-54ac-9189-8f0c210814fb",
+        "position": 3,
+        "label": "Relire à voix haute"
+       },
+       {
+        "id": "da9a898e-fe14-55f3-a027-53f13dc316c2",
+        "position": 4,
+        "label": "Accepter toutes les formules proposées"
+       }
+      ],
+      "correct": [
+       "98777531-5999-50b6-a770-57ce7b39934a",
+       "7482247c-022e-5744-9b59-b772158baeb7",
+       "56545b39-c76e-54ac-9189-8f0c210814fb"
+      ],
+      "explanation": "Un exemple personnel, la chasse aux adjectifs creux et la lecture à voix haute rendent le texte naturel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "aeb98240-e341-52a6-afd0-677d0c00b120",
+   "position": 4,
+   "title": "Analyser et organiser",
+   "description": "Tableaux, idées, plans, réunions et projets.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "52d12d08-fc17-53ee-9f95-01b6f78f7c96",
+     "slug": "tableaux-donnees",
+     "title": "Travailler sur des tableaux et des données",
+     "summary": "Classer, calculer avec prudence, formules de tableur.",
+     "content_md": "## L'IA et les tableaux\n\nLes assistants savent lire un tableau collé ou un fichier joint (selon l'outil et vos droits) et répondre à des questions dessus. Inès colle l'extrait anonymisé des ventes du trimestre :\n\n```text\nVoici les ventes par produit et par mois. 1) Quels sont les 3 produits qui progressent\nle plus ? 2) Y a-t-il un mois anormal ? 3) Présente la réponse dans un tableau puis\nen 3 phrases pour la directrice.\n```\n\nL'IA repère vite des tendances et des anomalies. Mais attention aux **calculs** : un modèle de langage peut se tromper sur une somme ou une moyenne, surtout s'il ne s'appuie pas sur un outil de calcul intégré.\n\n## Faire calculer par le tableur, pas par l'IA\n\nLa bonne pratique : demander à l'IA **la formule**, et laisser le tableur calculer.\n\n```text\nDans Excel, la colonne B contient les montants et la colonne C le nom du commercial.\nQuelle formule donne le total des ventes de « Nadia » ? Explique chaque argument.\n```\n\nRéponse attendue : `=SOMME.SI(C:C;\"Nadia\";B:B)`. Inès vérifie la formule sur trois lignes calculées à la main : si le résultat est juste, elle peut l'étendre en toute confiance. C'est plus fiable qu'un total donné directement par l'IA.\n\n## Classer et nettoyer\n\nL'IA rend de grands services pour remettre de l'ordre :\n\n- classer 200 commentaires clients par thème (livraison, prix, qualité, service) ;\n- uniformiser une liste de noms de villes mal orthographiés ;\n- transformer un texte en tableau (« extrais nom, date et montant de chaque ligne »).\n\nSur de gros volumes, vérifiez un **échantillon** : prenez dix lignes au hasard et contrôlez-les.\n\n## Ne pas confondre corrélation et cause\n\nSi l'IA conclut que « les ventes augmentent parce que nous avons publié plus sur LinkedIn », posez la question : est-ce démontré, ou les deux simplement arrivés en même temps ? Demandez-lui : « Quelles autres explications possibles ? » C'est souvent la question la plus utile.\n\n## À retenir\n\n- L'IA repère tendances et anomalies dans un tableau.\n- Demandez-lui la formule et laissez le tableur calculer.\n- Contrôlez un échantillon sur les gros volumes.\n- Une simultanéité n'est pas une cause : demandez d'autres explications.\n\n## Exercices\n\n### Exercice 1 — Compter des factures\n\nInès veut compter, dans Excel, les factures dont le montant (colonne D) dépasse 1 000 €. Écrivez la consigne à donner à l'IA, puis la formule attendue.\n\n```solution-text\nConsigne : « Dans Excel, la colonne D contient des montants de factures. Quelle formule\ncompte les factures supérieures à 1 000 € ? Explique-la. »\nFormule : =NB.SI(D:D;\">1000\")\nOn vérifie ensuite sur un petit extrait que le résultat correspond au comptage manuel.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "91f59661-5d82-5f54-989a-e01dd470e525",
+     "slug": "idees-plans",
+     "title": "Trouver des idées et construire un plan",
+     "summary": "Brainstorming, structure, arbitrages.",
+     "content_md": "## Trouver des idées en quantité\n\nPour un brainstorming, l'IA est un partenaire infatigable. La clé : demander **beaucoup** d'idées, **variées**, puis trier soi-même.\n\n```text\nNotre PME veut fidéliser ses clients professionnels. Propose 15 idées, classées en trois\ncatégories : sans budget, budget inférieur à 1 000 €, budget plus important. Pour chaque\nidée, une ligne d'explication.\n```\n\nLes premières idées sont souvent banales. Relancez : « Encore 10 idées plus originales, que nos concurrents n'appliquent probablement pas. »\n\n## Croiser les points de vue\n\nDemandez à l'IA d'adopter successivement plusieurs rôles :\n\n```text\nÉvalue l'idée « programme de parrainage client » successivement comme :\n1) le directeur financier, 2) un client fidèle, 3) un commercial. Pour chaque rôle,\ndeux avantages et deux risques.\n```\n\nCette technique, proche des « chapeaux de Bono », aide à anticiper les objections avant une réunion.\n\n## Construire un plan\n\nInès doit rédiger un guide d'accueil des nouveaux salariés. Elle demande un **plan**, pas le guide :\n\n```text\nPropose le plan d'un guide d'accueil de 6 pages pour une PME de 25 personnes :\n5 parties maximum, avec pour chacune les informations indispensables.\nSignale ce qui doit absolument être vérifié auprès des RH.\n```\n\nAvec le plan validé, elle rédige partie par partie, en fournissant les informations réelles de l'entreprise (horaires, mutuelle, outils).\n\n## Arbitrer : une grille de décision\n\nPour choisir entre plusieurs options, l'IA peut construire une **grille multicritère** :\n\n```text\nNous hésitons entre trois logiciels de facturation. Critères : prix, facilité d'usage,\nintégration avec notre banque, support en français. Construis une grille avec une\npondération que je pourrai modifier, sans attribuer de note : laisse les cases vides.\n```\n\nLaisser les cases vides est volontaire : les notes doivent venir de vos essais réels, pas des impressions de l'IA sur des produits qu'elle connaît mal ou de façon datée.\n\n## À retenir\n\n- Demandez beaucoup d'idées, classées, puis relancez pour plus d'originalité.\n- Faites évaluer une idée depuis plusieurs rôles.\n- Demandez un plan avant le texte complet.\n- Remplissez vous-même les notes d'une grille de décision.\n\n## Exercices\n\n### Exercice 2 — Brainstorming encadré\n\nÉcrivez une consigne de brainstorming pour trouver des idées d'animation d'un stand de salon professionnel, avec au moins deux contraintes.\n\n```solution-text\n« Nous tenons un stand de 9 m² sur un salon professionnel de l'équipement de bureau.\nPropose 12 idées d'animation pour attirer les visiteurs, budget total inférieur à 500 €,\nréalisables par deux personnes. Classe-les de la plus simple à la plus ambitieuse,\nune ligne d'explication chacune. »\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "5dc155a1-c359-520e-a250-4c7e43800ceb",
+     "slug": "reunions-projets",
+     "title": "Préparer réunions et projets",
+     "summary": "Ordre du jour, comptes rendus, rétroplanning.",
+     "content_md": "## Préparer une réunion\n\nUne réunion efficace se prépare. Inès demande à l'IA un **ordre du jour** à partir de l'objectif :\n\n```text\nRéunion d'équipe d'une heure pour décider de l'organisation des congés d'été.\nParticipants : 8 personnes. Propose un ordre du jour minuté avec, pour chaque point,\nl'objectif (informer, débattre ou décider) et le document à préparer.\n```\n\nPréciser si chaque point vise à **informer, débattre ou décider** évite les réunions qui se terminent sans conclusion.\n\n## Le compte rendu\n\nAprès la réunion, Inès colle ses notes prises en vrac :\n\n```text\nVoici mes notes. Rédige le compte rendu : participants, décisions, points en suspens,\ntableau des actions (qui, quoi, pour quand). Ne complète pas les échéances manquantes :\nécris « à définir ».\n```\n\nCertains outils de visioconférence génèrent désormais un résumé automatique. Le principe reste le même : relire avant de diffuser, car une décision mal transcrite devient vite « officielle ».\n\n## Planifier un projet à rebours\n\nLe **rétroplanning** part de la date finale et remonte le temps. L'IA en propose une première version en quelques secondes :\n\n```text\nNous lançons une nouvelle gamme de produits le 15 septembre. Établis un rétroplanning :\nétapes, durée estimée de chacune, dépendances (ce qui doit être fini avant), et marque\nles étapes critiques. Présente-le dans un tableau du plus lointain au plus proche.\n```\n\nLes **durées** proposées sont des estimations génériques : ajustez-les avec l'équipe, qui connaît les délais réels des fournisseurs et des validations internes.\n\n## Suivre les tâches au quotidien\n\nInès commence sa journée par cette demande, avec la liste de ses tâches :\n\n```text\nVoici mes tâches du jour. Classe-les selon l'urgence et l'importance (matrice\nd'Eisenhower), propose un ordre de traitement et signale ce que je pourrais déléguer.\n```\n\nL'IA ne connaît pas les priorités politiques de l'entreprise : Inès ajuste, mais elle a gagné un point de départ.\n\n## À retenir\n\n- Un ordre du jour précise pour chaque point : informer, débattre ou décider.\n- Un compte rendu se relit avant diffusion ; les échéances manquantes restent « à définir ».\n- Un rétroplanning de l'IA est un point de départ, à ajuster avec l'équipe.\n- La matrice d'Eisenhower aide à ordonner la journée.\n\n## Exercices\n\n### Exercice 3 — Un tableau d'actions fiable\n\nRédigez la consigne qui transforme des notes de réunion en tableau d'actions, sans risque d'invention.\n\n```solution-text\n« À partir de mes notes ci-dessous, crée un tableau des actions avec trois colonnes :\nresponsable, action, échéance. N'invente aucune information : si le responsable ou\nl'échéance n'apparaît pas dans les notes, écris \"à définir\". Ajoute sous le tableau\nla liste des questions restées sans réponse. »\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "369be03d-7709-57f0-8549-c3a28db7bf36",
+    "title": "Quiz — Analyser et organiser",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "fbc40f0c-b435-540d-a200-1e1ac5402003",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Pour un calcul dans un tableur, quelle est la meilleure pratique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c50364e3-0545-521d-9207-c587a13b4bc3",
+        "position": 1,
+        "label": "Demander le résultat à l'IA"
+       },
+       {
+        "id": "2ad5ae4a-510e-5e7d-86c3-f44bee23f225",
+        "position": 2,
+        "label": "Demander la formule à l'IA et laisser le tableur calculer"
+       },
+       {
+        "id": "903fb604-df77-5588-a545-fd765ddea1c5",
+        "position": 3,
+        "label": "Calculer de tête"
+       },
+       {
+        "id": "423cdea1-c1cc-5ee9-979c-56bf03accc64",
+        "position": 4,
+        "label": "Arrondir les montants"
+       }
+      ],
+      "correct": [
+       "2ad5ae4a-510e-5e7d-86c3-f44bee23f225"
+      ],
+      "explanation": "Le tableur calcule sans erreur ; l'IA est utile pour proposer et expliquer la formule, à tester sur un extrait."
+     },
+     {
+      "id": "53431efb-8379-53e8-a806-91d7adca184f",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle formule Excel totalise les montants de la colonne B pour « Nadia » en colonne C ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "36ce1850-5d6a-5ffd-a0f4-819a0da961f4",
+        "position": 1,
+        "label": "=SOMME.SI(C:C;\"Nadia\";B:B)"
+       },
+       {
+        "id": "6980a089-1f47-5147-982c-a7a0da3ffd06",
+        "position": 2,
+        "label": "=NB.SI(B:B;\"Nadia\")"
+       },
+       {
+        "id": "7f3df960-95c1-5955-ab62-869b3f68bf49",
+        "position": 3,
+        "label": "=SOMME(B:B;\"Nadia\")"
+       },
+       {
+        "id": "4021ee9f-f785-575d-8bbb-8298de4e428b",
+        "position": 4,
+        "label": "=MOYENNE.SI(C:C;\"Nadia\")"
+       }
+      ],
+      "correct": [
+       "36ce1850-5d6a-5ffd-a0f4-819a0da961f4"
+      ],
+      "explanation": "SOMME.SI prend la plage du critère, le critère, puis la plage à additionner : =SOMME.SI(C:C;\"Nadia\";B:B)."
+     },
+     {
+      "id": "de537e6e-067d-5d46-86ac-5fb3c91acc3a",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Comment contrôler un classement de 200 commentaires réalisé par l'IA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "82c66049-e15d-5be4-a3e2-36e4e3b382dc",
+        "position": 1,
+        "label": "Tout accepter"
+       },
+       {
+        "id": "04c25e63-3600-55ba-b75b-38130f835d21",
+        "position": 2,
+        "label": "Vérifier un échantillon pris au hasard"
+       },
+       {
+        "id": "b0a0f687-62d2-5a69-bd73-5107f49e2b4d",
+        "position": 3,
+        "label": "Refaire tout à la main"
+       },
+       {
+        "id": "470aca7c-98ce-58ed-b639-903ebaa20077",
+        "position": 4,
+        "label": "Ne rien vérifier"
+       }
+      ],
+      "correct": [
+       "04c25e63-3600-55ba-b75b-38130f835d21"
+      ],
+      "explanation": "Contrôler une dizaine de lignes tirées au hasard permet d'estimer la fiabilité du classement."
+     },
+     {
+      "id": "b54eecfc-ff18-524f-bf6a-557456f4b5e1",
+      "position": 4,
+      "kind": "single",
+      "prompt": "L'IA conclut qu'une hausse des ventes est due aux publications LinkedIn. Quelle question poser ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5c1761ef-30fe-5356-a583-4505f002becb",
+        "position": 1,
+        "label": "« Peux-tu le dire plus fort ? »"
+       },
+       {
+        "id": "ecbc907a-9b45-5cae-8287-4c9907c6e97c",
+        "position": 2,
+        "label": "« Quelles autres explications possibles ? »"
+       },
+       {
+        "id": "096ffa1e-f30d-5889-8bd8-bc33d6f2d45d",
+        "position": 3,
+        "label": "« Combien de posts publier ? »"
+       },
+       {
+        "id": "94c225b1-5900-590a-8d1d-5c023cd557a9",
+        "position": 4,
+        "label": "« Est-ce une bonne nouvelle ? »"
+       }
+      ],
+      "correct": [
+       "ecbc907a-9b45-5cae-8287-4c9907c6e97c"
+      ],
+      "explanation": "Deux phénomènes simultanés ne prouvent pas une cause ; demander d'autres explications évite une conclusion hâtive."
+     },
+     {
+      "id": "5345f15f-eddf-50c4-9f83-d409270e28a0",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Pour un brainstorming efficace avec l'IA, il faut :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "84520b08-be8d-527e-a6ef-bb8c56c8b3cb",
+        "position": 1,
+        "label": "Demander beaucoup d'idées"
+       },
+       {
+        "id": "d1d77ba3-f0ce-5205-a354-f2bbd51ff357",
+        "position": 2,
+        "label": "Les faire classer en catégories"
+       },
+       {
+        "id": "de9fbb41-8c70-5baa-8225-0142f5a85d83",
+        "position": 3,
+        "label": "Relancer pour des idées plus originales"
+       },
+       {
+        "id": "241e1996-5491-5a51-a026-2866b0b7ba54",
+        "position": 4,
+        "label": "Garder les trois premières sans trier"
+       }
+      ],
+      "correct": [
+       "84520b08-be8d-527e-a6ef-bb8c56c8b3cb",
+       "d1d77ba3-f0ce-5205-a354-f2bbd51ff357",
+       "de9fbb41-8c70-5baa-8225-0142f5a85d83"
+      ],
+      "explanation": "La quantité, les catégories et les relances donnent de la variété ; c'est ensuite à vous de trier."
+     },
+     {
+      "id": "2a3081b2-e07d-5de8-9c79-e6d72367deab",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Faire évaluer une idée par plusieurs rôles (financier, client, commercial) permet de :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b201a7de-53b0-55e9-b442-4ce070f16f0f",
+        "position": 1,
+        "label": "Gagner du temps de rédaction"
+       },
+       {
+        "id": "7d348fac-354c-591f-b019-54be3260bc1f",
+        "position": 2,
+        "label": "Anticiper les objections et les risques"
+       },
+       {
+        "id": "417e8b93-cd4e-5c6e-8200-a830b366d86f",
+        "position": 3,
+        "label": "Éviter de prendre une décision"
+       },
+       {
+        "id": "f53b604f-d165-525c-8621-c3db9234042f",
+        "position": 4,
+        "label": "Traduire l'idée"
+       }
+      ],
+      "correct": [
+       "7d348fac-354c-591f-b019-54be3260bc1f"
+      ],
+      "explanation": "Changer de point de vue fait apparaître avantages et risques que l'on n'aurait pas vus seul."
+     },
+     {
+      "id": "0e741ed9-321d-5b5f-ac90-27774e0bee90",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Pourquoi laisser vides les notes d'une grille de comparaison de logiciels ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "57314c62-3d85-5a83-97ce-217e9b647bd0",
+        "position": 1,
+        "label": "Pour gagner de la place"
+       },
+       {
+        "id": "54c8d7b7-8214-59dd-9cb3-a274092ed258",
+        "position": 2,
+        "label": "Parce que les notes doivent venir de vos essais réels"
+       },
+       {
+        "id": "81faebca-4438-5519-9b29-214096bff9fd",
+        "position": 3,
+        "label": "Parce que l'IA ne sait pas faire de tableaux"
+       },
+       {
+        "id": "806936bc-9b9d-586b-872e-56ab4eb798ad",
+        "position": 4,
+        "label": "Pour la cacher à la direction"
+       }
+      ],
+      "correct": [
+       "54c8d7b7-8214-59dd-9cb3-a274092ed258"
+      ],
+      "explanation": "L'IA connaît mal ou de façon datée les produits ; les notes doivent refléter vos tests concrets."
+     },
+     {
+      "id": "1b2b5583-d5b2-507b-be10-feaaafc5b93b",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Dans un ordre du jour, à quoi sert de préciser « informer, débattre ou décider » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2276bc1d-1b00-5aa6-8e4d-2f6db95135ec",
+        "position": 1,
+        "label": "À allonger la réunion"
+       },
+       {
+        "id": "4cdd9945-fd89-5311-9dae-785cd94cffa1",
+        "position": 2,
+        "label": "À éviter les réunions sans conclusion"
+       },
+       {
+        "id": "780471f2-f703-561c-a98e-1ab202c61c4d",
+        "position": 3,
+        "label": "À choisir la salle"
+       },
+       {
+        "id": "d448bc11-cea6-5b20-b504-9d05e96de318",
+        "position": 4,
+        "label": "À remplacer le compte rendu"
+       }
+      ],
+      "correct": [
+       "4cdd9945-fd89-5311-9dae-785cd94cffa1"
+      ],
+      "explanation": "Savoir ce que chaque point doit produire permet de terminer la réunion avec des décisions claires."
+     },
+     {
+      "id": "f43b35d5-08da-5c4e-94d7-43bfa5c0a973",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "Les durées d'un rétroplanning proposées par l'IA peuvent être reprises sans ajustement.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b23e6f5d-90f8-568c-86bf-41d1bccf92c7",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "266d1dd8-3ef4-556d-b5e1-b0699d2f732a",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "266d1dd8-3ef4-556d-b5e1-b0699d2f732a"
+      ],
+      "explanation": "Faux : ce sont des estimations génériques, à ajuster avec l'équipe qui connaît les délais réels."
+     },
+     {
+      "id": "b105ab5d-0252-553a-96a3-e6e722a00a41",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Qu'est-ce que la matrice d'Eisenhower ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0c6e0118-6125-5a7f-a69b-193576ae8eac",
+        "position": 1,
+        "label": "Un tableau croisé dynamique"
+       },
+       {
+        "id": "9152a8bf-14b5-5830-86b1-d20b0f4007ad",
+        "position": 2,
+        "label": "Un classement des tâches selon l'urgence et l'importance"
+       },
+       {
+        "id": "23876529-c45b-5754-974c-c6c040ec9df4",
+        "position": 3,
+        "label": "Un modèle de compte rendu"
+       },
+       {
+        "id": "dc5b6eb5-69f8-5479-9f49-36c80717b4a1",
+        "position": 4,
+        "label": "Une méthode de traduction"
+       }
+      ],
+      "correct": [
+       "9152a8bf-14b5-5830-86b1-d20b0f4007ad"
+      ],
+      "explanation": "Elle croise urgence et importance pour décider quoi faire, planifier, déléguer ou abandonner."
+     }
+    ]
+   }
+  },
+  {
+   "id": "c92924da-4828-508f-b8fc-1f3a796fa833",
+   "position": 5,
+   "title": "Une IA fiable et responsable",
+   "description": "Vérifier, respecter le droit et mini-projet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "ed61cf27-3b3a-5f70-9e82-dae7c58f9373",
+     "slug": "verifier-reponses",
+     "title": "Vérifier les réponses",
+     "summary": "Sources, chiffres, recoupements.",
+     "content_md": "## Pourquoi tout vérifier\n\nUne réponse d'IA peut être fluide, bien structurée, convaincante… et fausse. Les erreurs les plus fréquentes :\n\n- des **sources inventées** (articles, jurisprudences, études qui n'existent pas) ;\n- des **chiffres approximatifs ou datés** (taux, seuils, tarifs réglementés) ;\n- des **confusions** entre pays (droit américain présenté comme droit français) ;\n- des **calculs erronés**.\n\nUn avocat américain a ainsi été sanctionné en 2023 pour avoir cité devant un tribunal des décisions de justice inventées par une IA. La leçon vaut pour tous : **vous signez, vous êtes responsable**.\n\n## La méthode de vérification en quatre gestes\n\n1. **Repérer** les affirmations vérifiables : chiffres, dates, noms, citations, règles.\n2. **Remonter à la source primaire** : texte de loi sur legifrance.gouv.fr, fiche pratique sur service-public.fr, site officiel de l'organisme, document interne.\n3. **Recouper** : deux sources fiables indépendantes valent mieux qu'une.\n4. **Dater** : une information juste en 2024 peut être fausse aujourd'hui.\n\n## Faire travailler l'IA pour la vérification\n\nL'IA peut aussi aider à vérifier, à condition de bien lui demander :\n\n```text\nListe toutes les affirmations factuelles de ton texte précédent (chiffres, dates,\nrègles) dans un tableau, avec pour chacune le type de source officielle à consulter\npour la vérifier.\n```\n\nLes assistants connectés au web affichent parfois leurs sources : **cliquez** sur les liens. Il arrive qu'une source citée existe mais ne dise pas ce que l'IA lui attribue.\n\n## Les signaux d'alerte\n\nMéfiez-vous particulièrement quand la réponse :\n\n- donne un chiffre très précis sans source ;\n- cite une étude ou un article avec un titre trop parfait ;\n- répond avec assurance à une question très pointue ou très récente ;\n- change d'avis dès que vous contestez (« Vous avez raison, c'est en réalité… »).\n\nCe dernier point est important : un assistant a tendance à **aller dans votre sens**. Si vous suggérez une réponse, il risque de la confirmer. Posez des questions neutres.\n\n## À retenir\n\n- Une réponse fluide peut être fausse : vous signez, vous êtes responsable.\n- Repérer, remonter à la source primaire, recouper, dater.\n- Cliquez sur les sources citées : elles ne disent pas toujours ce qu'on leur attribue.\n- Posez des questions neutres : l'IA tend à aller dans votre sens.\n\n## Exercices\n\n### Exercice 1 — Vérifier une règle\n\nL'IA affirme : « En France, la période d'essai d'un CDI pour un employé est de 2 mois, renouvelable une fois. » Comment Inès vérifie-t-elle cette information ?\n\n```solution-text\nElle consulte la source primaire : le Code du travail sur legifrance.gouv.fr ou la fiche\n« Période d'essai » sur service-public.fr. Elle vérifie aussi la convention collective de\nl'entreprise, qui peut prévoir des durées plus courtes, et les conditions de renouvellement\n(prévu par un accord de branche et par le contrat). Elle ne recopie jamais la règle\ndirectement depuis l'IA.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "b1fa89c6-fc70-573f-9a19-72c28de8b94a",
+     "slug": "cadre-legal",
+     "title": "Éthique, RGPD et droit d'auteur",
+     "summary": "Règles essentielles et règlement européen sur l'IA.",
+     "content_md": "## Données personnelles : le RGPD s'applique\n\nLe **RGPD** (règlement général sur la protection des données) s'applique aussi quand vous utilisez une IA. Concrètement :\n\n- ne transmettez à un outil que les données **nécessaires** à la tâche (principe de minimisation) ;\n- les données **sensibles** (santé, opinions, origine, vie syndicale…) demandent une prudence maximale ;\n- l'outil doit être **autorisé** par l'entreprise, qui doit savoir où partent les données.\n\nLa CNIL publie des recommandations sur l'IA : c'est la référence en France pour les bonnes pratiques.\n\n## Décisions et personnes\n\nUne décision qui produit des effets importants sur une personne (recrutement, licenciement, crédit) ne doit pas reposer **uniquement** sur un traitement automatisé : le RGPD donne aux personnes des droits face à ces décisions. Utiliser l'IA pour **aider** à rédiger une offre d'emploi est courant ; la laisser **trier seule** des candidatures pose des problèmes juridiques et de biais.\n\n## Les biais\n\nUn modèle apprend à partir de textes produits par des humains, avec leurs stéréotypes. Il peut par exemple associer certains métiers à un genre. Inès relit donc ses offres d'emploi produites avec l'IA : écriture neutre ou inclusive selon la politique de l'entreprise, aucun critère discriminatoire (âge, origine, situation familiale), qui serait d'ailleurs illégal.\n\n## Droit d'auteur et transparence\n\n- Ne demandez pas à l'IA de **reproduire** un texte protégé (article de presse, livre) pour le diffuser.\n- Une image ou un texte générés peuvent ressembler à une œuvre existante : soyez prudent pour un usage commercial.\n- Selon le contexte, il est honnête d'**indiquer** qu'un contenu a été produit avec l'aide de l'IA, et c'est parfois obligatoire.\n\n## Le règlement européen sur l'IA\n\nL'Union européenne a adopté en 2024 un règlement sur l'intelligence artificielle (souvent appelé **AI Act**), appliqué progressivement. Il classe les usages par niveau de risque : certains sont interdits, d'autres (comme certains usages en recrutement) sont dits « à haut risque » et très encadrés, et des obligations de transparence s'appliquent par exemple aux contenus générés. Pour un usage bureautique courant, retenez surtout : outil autorisé, données protégées, décision humaine, transparence.\n\n## À retenir\n\n- Le RGPD s'applique : minimisation, prudence sur les données sensibles, outil autorisé.\n- Une décision importante sur une personne ne repose pas uniquement sur un traitement automatisé.\n- Relisez les contenus pour écarter biais et critères discriminatoires.\n- Le règlement européen sur l'IA classe les usages par niveau de risque.\n\n## Exercices\n\n### Exercice 2 — Trier des CV avec l'IA ?\n\nUn manager propose de confier à une IA grand public le tri de 300 CV pour ne garder que les 20 meilleurs. Citez trois problèmes.\n\n```solution-text\n1. Données personnelles : les CV contiennent des informations personnelles envoyées à un\n   outil non autorisé, sans information des candidats.\n2. Décision automatisée : écarter des candidats uniquement par un traitement automatisé\n   pose un problème au regard du RGPD et du règlement européen sur l'IA (recrutement = haut risque).\n3. Biais : l'IA peut reproduire des discriminations (genre, âge, origine), ce qui est illégal.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "2cfa69b4-336b-5a20-aecb-e1e429b2bb30",
+     "slug": "mini-projet",
+     "title": "Mini-projet : une semaine avec l'IA",
+     "summary": "Organiser son travail de la semaine avec un assistant.",
+     "content_md": "## Le mini-projet\n\nVous allez organiser **une semaine de travail type** avec l'aide d'un assistant, comme Inès, en appliquant tout ce que vous avez appris. Prévoyez environ une heure.\n\n## Étape 1 : inventaire\n\nListez dix tâches réelles de votre semaine (ou de celle d'Inès si vous n'êtes pas en poste) : emails, comptes rendus, tableaux, recherches, présentations. Pour chacune, notez le temps habituel.\n\n## Étape 2 : tri\n\nClassez chaque tâche dans l'une des trois catégories vues au module 1 :\n\n| Catégorie | Exemple |\n|---|---|\n| L'IA aide beaucoup | Premier jet d'email, résumé, plan |\n| L'IA aide avec vérification stricte | Chiffres, règles juridiques, traduction engageante |\n| L'IA ne doit pas intervenir | Décision sur une personne, données sensibles non autorisées |\n\n## Étape 3 : consignes\n\nPour les trois tâches où l'IA aide le plus, rédigez une consigne **RCTF** réutilisable avec des zones entre crochets, puis testez-la. Exemple d'Inès :\n\n```text\nTu es assistante de gestion. Voici les notes de la réunion [nom] du [date].\nRédige le compte rendu : participants, décisions, points en suspens, tableau des actions\n(qui, quoi, pour quand). N'invente aucune information : écris « à définir » si besoin.\n150 mots maximum hors tableau.\n```\n\n## Étape 4 : vérification et mesure\n\nPour chaque résultat, appliquez la grille de relecture : exactitude, ton, naturel, données protégées. Notez le temps réel passé **relecture comprise** et comparez avec le temps habituel.\n\n## Étape 5 : votre charte personnelle\n\nTerminez par cinq règles personnelles, par exemple :\n\n```text\n1. Je n'envoie jamais un texte de l'IA sans l'avoir relu entièrement.\n2. Je ne colle aucune donnée personnelle ou confidentielle dans un outil non autorisé.\n3. Je vérifie tout chiffre ou toute règle à la source officielle.\n4. Je garde les décisions qui concernent des personnes.\n5. Je conserve mes meilleures consignes dans ma bibliothèque.\n```\n\n## À retenir\n\n- Triez vos tâches : forte aide, aide avec vérification, pas d'IA.\n- Des consignes RCTF réutilisables font gagner du temps chaque semaine.\n- Mesurez le gain relecture comprise et fixez-vous des règles personnelles.\n\n## Corrigé indicatif\n\n```solution-text\nUn résultat réussi comporte : 10 tâches avec leur temps habituel ; un tri argumenté en\n3 catégories ; 3 consignes RCTF avec crochets, testées ; un tableau avant/après qui inclut\nla relecture (un gain de 30 à 50 % sur les tâches rédactionnelles est fréquent, un gain nul\nou négatif sur les tâches de vérification est normal) ; 5 règles personnelles concrètes.\n```\n\nBravo : vous savez maintenant utiliser l'IA comme un véritable assistant, efficace et maîtrisé.",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "018b24cd-d0a3-5128-9b32-40bf6bd3dc5a",
+    "title": "Quiz — Une IA fiable et responsable",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "2f062363-3c37-5454-943e-475c9b764d05",
+      "position": 1,
+      "kind": "multiple",
+      "prompt": "Quelles erreurs une IA commet-elle fréquemment ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "86b764c2-7ac4-5b03-b25d-26c12be37cb0",
+        "position": 1,
+        "label": "Inventer des sources"
+       },
+       {
+        "id": "0efd12e4-9263-5d47-8589-2affffa24c4f",
+        "position": 2,
+        "label": "Donner des chiffres datés"
+       },
+       {
+        "id": "5d8c5b75-6fcf-58ab-a0eb-c3fa3c0e37b6",
+        "position": 3,
+        "label": "Confondre droit étranger et droit français"
+       },
+       {
+        "id": "99981534-df94-5460-ae8c-7921c058aa15",
+        "position": 4,
+        "label": "Refuser systématiquement de répondre"
+       }
+      ],
+      "correct": [
+       "86b764c2-7ac4-5b03-b25d-26c12be37cb0",
+       "0efd12e4-9263-5d47-8589-2affffa24c4f",
+       "5d8c5b75-6fcf-58ab-a0eb-c3fa3c0e37b6"
+      ],
+      "explanation": "Sources inventées, chiffres datés et confusions entre pays sont les erreurs les plus courantes."
+     },
+     {
+      "id": "43ff61ae-170a-592d-b57b-4050c1da93a5",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Où vérifier une règle du Code du travail ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "44d01a1f-6ddc-5bc0-9665-ce994cb4399b",
+        "position": 1,
+        "label": "Dans la réponse de l'IA"
+       },
+       {
+        "id": "75284fe1-0855-5a15-a221-a58e00b6866b",
+        "position": 2,
+        "label": "Sur legifrance.gouv.fr ou service-public.fr"
+       },
+       {
+        "id": "e9c82b15-65e7-5f51-b07c-ad4628656166",
+        "position": 3,
+        "label": "Sur un forum"
+       },
+       {
+        "id": "57929c89-3ce5-599f-86a3-98cd971ffa54",
+        "position": 4,
+        "label": "Sur un réseau social"
+       }
+      ],
+      "correct": [
+       "75284fe1-0855-5a15-a221-a58e00b6866b"
+      ],
+      "explanation": "La source primaire (Légifrance) ou la fiche officielle (service-public.fr) fait foi, avec la convention collective."
+     },
+     {
+      "id": "e7633c33-1111-53f0-82ed-6860e73938f5",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que signifie recouper une information ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "113b2c59-40ad-510b-9c9e-39ea41bdfe1d",
+        "position": 1,
+        "label": "La raccourcir"
+       },
+       {
+        "id": "c4aeaf15-6049-5372-8886-76605f14e141",
+        "position": 2,
+        "label": "La confirmer avec deux sources fiables indépendantes"
+       },
+       {
+        "id": "ed7387be-9b26-5fff-bd47-df3d42ec978b",
+        "position": 3,
+        "label": "La traduire"
+       },
+       {
+        "id": "46656771-fd4a-5026-9b26-33ddec323d1a",
+        "position": 4,
+        "label": "La supprimer"
+       }
+      ],
+      "correct": [
+       "c4aeaf15-6049-5372-8886-76605f14e141"
+      ],
+      "explanation": "Recouper, c'est vérifier qu'au moins deux sources fiables et indépendantes disent la même chose."
+     },
+     {
+      "id": "9e5bb161-0048-577e-8e0f-783d75043857",
+      "position": 4,
+      "kind": "true_false",
+      "prompt": "Si un assistant cite un lien, l'information est forcément exacte.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7d35b338-0c22-580c-8d83-a54a8ca0905d",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "c10ea190-763b-5712-95ac-afa00b172a9f",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "c10ea190-763b-5712-95ac-afa00b172a9f"
+      ],
+      "explanation": "Faux : la source peut exister sans dire ce que l'IA lui attribue ; il faut cliquer et lire."
+     },
+     {
+      "id": "4d14f26c-84f7-58a4-a055-36d6f194e2e7",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Pourquoi poser des questions neutres à l'IA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d195c999-b7ec-5c42-91ff-edfadca11363",
+        "position": 1,
+        "label": "Pour qu'elle réponde plus vite"
+       },
+       {
+        "id": "1154da23-c2c4-5846-81a9-d865a6a0292e",
+        "position": 2,
+        "label": "Parce qu'elle a tendance à aller dans votre sens"
+       },
+       {
+        "id": "e06a5214-021a-5d72-abbc-2ec51ea523c2",
+        "position": 3,
+        "label": "Pour économiser des mots"
+       },
+       {
+        "id": "296107da-4a07-5d08-8905-f30e3a767103",
+        "position": 4,
+        "label": "Par politesse"
+       }
+      ],
+      "correct": [
+       "1154da23-c2c4-5846-81a9-d865a6a0292e"
+      ],
+      "explanation": "Un assistant tend à confirmer ce que vous suggérez ; une question neutre limite ce biais de complaisance."
+     },
+     {
+      "id": "96c03d9b-def7-54da-bcad-7c414814b518",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Selon le principe de minimisation du RGPD, on transmet à un outil :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "27496f3a-4b40-5ef5-b881-3604387ec88e",
+        "position": 1,
+        "label": "Toutes les données disponibles"
+       },
+       {
+        "id": "fad2a295-6ace-54a6-bd47-1de4abf401d9",
+        "position": 2,
+        "label": "Uniquement les données nécessaires à la tâche"
+       },
+       {
+        "id": "078acc3f-82e8-5a0e-a777-7ca7b0bb984a",
+        "position": 3,
+        "label": "Les données anonymes seulement le lundi"
+       },
+       {
+        "id": "51969675-ab69-5b6e-b724-ed94a9dc7987",
+        "position": 4,
+        "label": "Les données des clients étrangers"
+       }
+      ],
+      "correct": [
+       "fad2a295-6ace-54a6-bd47-1de4abf401d9"
+      ],
+      "explanation": "La minimisation impose de ne traiter que les données strictement nécessaires à l'objectif poursuivi."
+     },
+     {
+      "id": "f66d9063-d8ee-5307-9c1d-a3174bcc1798",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Peut-on confier seul à une IA le tri final des candidatures ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bd59deb7-0448-5b63-b83c-ef87e0165664",
+        "position": 1,
+        "label": "Oui, c'est plus objectif"
+       },
+       {
+        "id": "2899ca3b-d58a-506d-ad12-907905007dc7",
+        "position": 2,
+        "label": "Non, la décision doit rester humaine et ce traitement est très encadré"
+       },
+       {
+        "id": "5753c4f2-5cd9-53ce-b3c7-db052d0dd850",
+        "position": 3,
+        "label": "Oui, si les CV sont en PDF"
+       },
+       {
+        "id": "5d09443b-eadf-54ab-9c40-b89077936623",
+        "position": 4,
+        "label": "Oui, pour moins de 100 CV"
+       }
+      ],
+      "correct": [
+       "2899ca3b-d58a-506d-ad12-907905007dc7"
+      ],
+      "explanation": "Le RGPD protège contre les décisions uniquement automatisées et le recrutement est un usage à haut risque."
+     },
+     {
+      "id": "a3443c6e-4537-5890-814b-eb19adb830f3",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Comment limiter les biais dans une offre d'emploi rédigée avec l'IA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "be0971c1-fb58-5b4c-a52d-5ae58f7b0b5c",
+        "position": 1,
+        "label": "Relire la neutralité du vocabulaire"
+       },
+       {
+        "id": "d49d4bfc-90bf-52fd-8a33-a80892048809",
+        "position": 2,
+        "label": "Supprimer tout critère discriminatoire"
+       },
+       {
+        "id": "f3a7c0c5-7557-5d67-a5f6-b235927f8385",
+        "position": 3,
+        "label": "Respecter la politique de l'entreprise"
+       },
+       {
+        "id": "c3bef6f9-5440-5301-96cd-2830ee030d1b",
+        "position": 4,
+        "label": "Publier sans relecture"
+       }
+      ],
+      "correct": [
+       "be0971c1-fb58-5b4c-a52d-5ae58f7b0b5c",
+       "d49d4bfc-90bf-52fd-8a33-a80892048809",
+       "f3a7c0c5-7557-5d67-a5f6-b235927f8385"
+      ],
+      "explanation": "L'IA reproduit des stéréotypes : relecture, suppression des critères illégaux et politique interne sont nécessaires."
+     },
+     {
+      "id": "915ae578-1d5e-5583-98bb-993ad395e2e7",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment le règlement européen sur l'IA classe-t-il les usages ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "166b7bfb-9b91-5d0b-b739-c9ed542294c0",
+        "position": 1,
+        "label": "Par prix"
+       },
+       {
+        "id": "92dfa1e7-0345-5cde-9910-69dd4c2cc7c6",
+        "position": 2,
+        "label": "Par niveau de risque"
+       },
+       {
+        "id": "9644e9b6-066f-5e41-a503-19dc48ca6120",
+        "position": 3,
+        "label": "Par pays"
+       },
+       {
+        "id": "595ea3c7-5319-5311-a96c-ffa73b8625a9",
+        "position": 4,
+        "label": "Par langue"
+       }
+      ],
+      "correct": [
+       "92dfa1e7-0345-5cde-9910-69dd4c2cc7c6"
+      ],
+      "explanation": "L'AI Act classe les usages par niveau de risque : interdits, à haut risque, soumis à transparence, minimes."
+     },
+     {
+      "id": "db3a577b-0c6b-5a76-bdd6-685fc77ad1ef",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Quelles règles figurent dans une bonne charte personnelle d'usage de l'IA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bdeac1e3-32d3-59fb-89c5-3d99c3179e09",
+        "position": 1,
+        "label": "Relire tout texte avant envoi"
+       },
+       {
+        "id": "b86f0a11-573c-5e44-b544-4576a60c5932",
+        "position": 2,
+        "label": "Ne pas coller de données confidentielles dans un outil non autorisé"
+       },
+       {
+        "id": "3dea2e17-a249-5799-b334-7150dae1f994",
+        "position": 3,
+        "label": "Vérifier les chiffres à la source"
+       },
+       {
+        "id": "0b0bcffa-d04c-5b83-a8be-0d3b867357fd",
+        "position": 4,
+        "label": "Laisser l'IA décider pour les personnes"
+       }
+      ],
+      "correct": [
+       "bdeac1e3-32d3-59fb-89c5-3d99c3179e09",
+       "b86f0a11-573c-5e44-b544-4576a60c5932",
+       "3dea2e17-a249-5799-b334-7150dae1f994"
+      ],
+      "explanation": "Relecture, protection des données et vérification à la source ; les décisions sur les personnes restent humaines."
+     }
+    ]
+   }
+  }
+ ]
+}
