@@ -116,6 +116,27 @@ export type Database = {
           },
         ];
       };
+      jobs: {
+        Row: {
+          id: string;
+          source: string;
+          external_id: string;
+          title: string;
+          company: string;
+          location: string;
+          contract: string;
+          remote: boolean;
+          salary: string | null;
+          tags: string[];
+          url: string;
+          published_at: string;
+          fetched_at: string;
+          dedupe_key: string;
+        };
+        Insert: never;
+        Update: never;
+        Relationships: [];
+      };
       lessons: {
         Row: {
           content_md: string;
