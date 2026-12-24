@@ -150,3 +150,11 @@ Compte de test dédié : `e2e@smktech.test` (email confirmé créé directement 
 **Non exécutés**
 - Parcours sur le site Render (/formations filtres, /emplois, /emplois/[id], /admin/emplois) : site injoignable depuis
   le bac à sable et Chrome non connecté. À vérifier manuellement.
+
+## 24/12/2026 — Examen final et attestation (SMK Premium)
+
+**Exécutés** : migration `final_exam_certificates` appliquée (accord du propriétaire) ; `supabase/tests/final_exam.sql`
+13/13 PASS (refus hors Premium et visiteur, 20 questions sans corrigés, isolation entre comptes, 20/20 avec code,
+double soumission refusée, copie blanche 0/20 sans attestation, 4e tentative en 24 h refusée, code vérifiable, faux code
+rejeté) ; typecheck, lint, 45 tests, build OK.
+**Non exécutés** : parcours sur le site Render (pages /formations/[slug]/examen, /examens/[id], /attestation/[code]).
