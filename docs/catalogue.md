@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-56 formations publiées. 5 gratuites en entier, 51 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+57 formations publiées. 5 gratuites en entier, 52 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -511,3 +511,15 @@ Débouchés visés : .
 - Prérequis : Savoir utiliser un navigateur web; Aucune connaissance technique
 - Programme : 1. Comprendre l'IA générative → 2. Rédiger des consignes efficaces → 3. Écrire et communiquer avec l'IA → 4. Analyser et organiser → 5. Une IA fiable et responsable
 - Compétences acquises : Comprendre ce qu'une IA générative sait faire et ses limites; Rédiger des consignes claires qui donnent des résultats utilisables; Rédiger, résumer et traduire plus vite des documents professionnels; Analyser des données simples et préparer réunions et projets; Vérifier les réponses et protéger les données de l'entreprise
+
+## marketing-digital
+
+Débouchés visés : .
+
+### Marketing digital : les fondamentaux
+
+- Statut : **Premium** — module de découverte offert : « Les bases du marketing digital »
+- Niveau : Débutant · durée estimée : 8 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis; Savoir utiliser un navigateur et un réseau social
+- Programme : 1. Les bases du marketing digital → 2. Site web, SEO et contenus → 3. Réseaux sociaux et emailing → 4. La publicité en ligne → 5. Mesurer et piloter
+- Compétences acquises : Définir une cible, des personas et un positionnement; Construire un parcours client et un tunnel de conversion; Choisir ses canaux : site, SEO, réseaux sociaux, emailing, publicité; Lancer et piloter une petite campagne publicitaire; Mesurer les résultats avec les bons indicateurs

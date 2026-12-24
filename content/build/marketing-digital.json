@@ -1,0 +1,1923 @@
+{
+ "course": {
+  "slug": "marketing-digital",
+  "title": "Marketing digital : les fondamentaux",
+  "subtitle": "Attirer, convertir, fidéliser.",
+  "description": "Découvrez les bases du marketing en ligne : connaître sa cible, se positionner, choisir ses canaux, créer des contenus, lancer une publicité et mesurer les résultats. Vous suivez Yanis, qui développe la clientèle en ligne d'une boulangerie artisanale proposant des plateaux pour les entreprises. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 480,
+  "objectives": [
+   "Définir une cible, des personas et un positionnement",
+   "Construire un parcours client et un tunnel de conversion",
+   "Choisir ses canaux : site, SEO, réseaux sociaux, emailing, publicité",
+   "Lancer et piloter une petite campagne publicitaire",
+   "Mesurer les résultats avec les bons indicateurs"
+  ],
+  "prerequisites": [
+   "Aucun prérequis",
+   "Savoir utiliser un navigateur et un réseau social"
+  ],
+  "is_premium": true,
+  "position": 74,
+  "status": "published",
+  "id": "32d10d17-f201-56ec-9fb5-a0d7bb3a8a95",
+  "category_slug": "marketing-digital",
+  "topic": "Marketing",
+  "cover_label": "Mktg"
+ },
+ "modules": [
+  {
+   "id": "ed7edeb1-d3a9-58ca-99bc-bd856b1e6607",
+   "position": 1,
+   "title": "Les bases du marketing digital",
+   "description": "Canaux, cible, personas, parcours client et positionnement.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "c03d200f-8db9-529b-8923-787c26758bb2",
+     "slug": "pourquoi-le-digital",
+     "title": "Pourquoi le marketing digital",
+     "summary": "Démarche, canaux possédés, payés et gagnés.",
+     "content_md": "## Le marketing, c'est d'abord comprendre\n\nLe marketing ne consiste pas à « faire de la pub ». C'est l'ensemble des actions qui permettent de **comprendre un besoin**, d'y répondre par une offre adaptée et de la faire connaître aux bonnes personnes. Le **marketing digital** applique cette démarche aux canaux numériques : site web, moteurs de recherche, réseaux sociaux, emails, publicité en ligne, applications.\n\nYanis rejoint Grain d'Or, une boulangerie de quartier à Lyon qui veut vendre des **plateaux petit-déjeuner et déjeuner aux entreprises**. Le produit est excellent ; personne ne le connaît. Sa mission : trouver des clients en ligne, avec un budget modeste.\n\n## Pourquoi le digital change la donne\n\n| Marketing traditionnel | Marketing digital |\n|---|---|\n| Message diffusé à tous (affiche, radio) | Message ciblé (âge, métier, zone, centres d'intérêt) |\n| Résultats difficiles à mesurer | Chaque clic, visite et achat est mesurable |\n| Budget d'entrée élevé | Possible avec quelques dizaines d'euros |\n| Campagne figée une fois lancée | Ajustable chaque jour |\n\nLe digital permet aussi le **dialogue** : un client peut commenter, noter, poser une question. C'est une opportunité et une responsabilité.\n\n## Les trois grandes familles de canaux\n\nOn distingue classiquement :\n\n- les **médias possédés** (*owned media*) : ce qui vous appartient, comme votre site, votre blog, votre liste d'emails ;\n- les **médias payés** (*paid media*) : la publicité (Google Ads, Meta Ads, LinkedIn Ads) ;\n- les **médias gagnés** (*earned media*) : ce que les autres disent de vous, comme les avis clients, partages, articles de presse.\n\nUne stratégie solide combine les trois. Les médias payés apportent vite de la visibilité, les médias possédés construisent la relation dans la durée, les médias gagnés apportent la confiance.\n\n## La démarche en cinq étapes\n\n1. **Analyser** : marché, concurrents, clients.\n2. **Cibler et se positionner** : à qui parle-t-on, avec quelle promesse ?\n3. **Choisir les canaux** et les messages.\n4. **Agir** : créer, publier, diffuser.\n5. **Mesurer et ajuster**.\n\nCette formation suit exactement ces étapes avec Yanis.\n\n## À retenir\n\n- Le marketing part du besoin du client, pas du produit.\n- Le digital permet de cibler, mesurer et ajuster en continu, même avec un petit budget.\n- On combine médias possédés, payés et gagnés.\n- La démarche : analyser, cibler, choisir les canaux, agir, mesurer.\n\n## Exercices\n\n### Exercice 1 — Classer les médias\n\nClassez pour Grain d'Or chaque élément en média possédé, payé ou gagné : (a) le site grain-dor.fr ; (b) une publicité Instagram ; (c) un avis cinq étoiles sur Google ; (d) la newsletter mensuelle ; (e) un article dans un journal local.\n\n```solution-text\n(a) possédé ; (b) payé ; (c) gagné ; (d) possédé (la liste d'emails appartient à la boulangerie) ;\n(e) gagné (sauf s'il s'agit d'un publireportage payé, qui serait alors un média payé).\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "fd406a36-6e85-58b6-b5f0-7dab7ae3cb54",
+     "slug": "cible-personas",
+     "title": "Cible, personas et parcours client",
+     "summary": "Connaître ses clients et leur parcours.",
+     "content_md": "## Connaître sa cible\n\nOn ne peut pas parler à tout le monde. La **cible** est le groupe de personnes que l'on veut toucher en priorité. Pour Grain d'Or, deux cibles se dessinent :\n\n- **les assistantes et assistants de direction** et les **office managers** qui commandent pour les réunions ;\n- **les responsables RH** qui organisent des événements internes (séminaires, pots d'arrivée).\n\nCe sont des clients **professionnels** : on parle de marketing **B2B** (*business to business*), par opposition au **B2C** (vente aux particuliers). En B2B, la décision est souvent rationnelle et partagée : prix, fiabilité de la livraison, facture conforme.\n\n## Le persona\n\nUn **persona** est un portrait fictif mais réaliste d'un client type, construit à partir d'informations réelles (entretiens, avis, données de ventes).\n\n```text\nPersona : Claire, 34 ans, office manager dans une agence de 40 salariés à Lyon.\nMissions : organiser réunions et événements, gérer les fournisseurs.\nBesoins : commander vite, être livrée à l'heure, une facture claire.\nFreins : peur d'un retard le jour d'un rendez-vous client, budget validé par sa direction.\nOù la trouver : LinkedIn, Google (« plateau petit déjeuner entreprise Lyon »), bouche-à-oreille.\nPhrase type : « Je n'ai pas le temps de comparer dix traiteurs, je veux quelqu'un de fiable. »\n```\n\nLe persona sert à **prendre des décisions** : quel message, quel canal, quel ton. Deux ou trois personas suffisent ; au-delà, on se disperse.\n\n## Le parcours client\n\nAvant d'acheter, Claire passe par plusieurs étapes. Un modèle simple :\n\n| Étape | Ce que vit Claire | Ce que fait Grain d'Or |\n|---|---|---|\n| Découverte | Elle cherche une solution pour la réunion de jeudi | Être visible sur Google et LinkedIn |\n| Considération | Elle compare deux ou trois offres | Afficher prix, avis, zone de livraison |\n| Décision | Elle commande | Commande en ligne simple, paiement sur facture |\n| Fidélisation | Elle recommande si tout s'est bien passé | Email de remerciement, offre pour la prochaine commande |\n\nChaque étape a ses propres actions. Une erreur fréquente : investir uniquement dans la découverte alors que le site ne convertit pas.\n\n## Où trouver l'information sur ses clients ?\n\n- **Interroger** cinq à dix clients actuels (15 minutes chacun suffisent).\n- Lire les **avis** reçus et ceux des concurrents : ce qui est apprécié, ce qui énerve.\n- Observer les **recherches** sur Google (suggestions de la barre de recherche).\n- Analyser les **ventes** : quels produits, quels jours, quels montants.\n\n## À retenir\n\n- La cible est le groupe prioritaire ; en B2B la décision est rationnelle et souvent partagée.\n- Un persona est un portrait réaliste qui guide les décisions marketing.\n- Le parcours client va de la découverte à la fidélisation ; chaque étape demande des actions.\n- Les informations viennent d'entretiens, d'avis, de recherches et des ventes.\n\n## Exercices\n\n### Exercice 1 — Un second persona\n\nRédigez le persona d'un responsable RH qui organise le séminaire annuel de son entreprise, en reprenant les rubriques de l'exemple de Claire.\n\n```solution-text\nExemple : Marc, 45 ans, responsable RH dans une PME industrielle de 120 salariés près de Lyon.\nMissions : séminaire annuel, accueil des nouveaux, événements internes.\nBesoins : un prestataire capable de servir 120 personnes, des options végétariennes et sans gluten,\nun devis clair à faire valider.\nFreins : capacité du fournisseur pour un gros volume, délai de validation interne.\nOù le trouver : LinkedIn, salons RH, recommandations entre collègues.\nPhrase type : « Il me faut un devis complet en 48 heures, sinon je reste avec mon traiteur habituel. »\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "679e8267-aa40-5aba-a36e-9060154e498f",
+     "slug": "positionnement",
+     "title": "Concurrence et positionnement",
+     "summary": "Se distinguer, proposition de valeur, SWOT.",
+     "content_md": "## Analyser la concurrence\n\nAvant de parler, Yanis regarde ce que font les concurrents : traiteurs d'entreprise, boulangeries qui livrent, plateformes de commande. Il note pour chacun :\n\n| Critère | Concurrent A (traiteur) | Concurrent B (plateforme) | Grain d'Or |\n|---|---|---|---|\n| Prix d'un plateau petit-déjeuner pour 10 | 95 € | 70 € | 85 € |\n| Délai de commande | 48 h | 24 h | 24 h |\n| Fait maison, local | Oui | Non | Oui, boulanger artisan |\n| Avis Google | 4,2 (80 avis) | 3,9 (1 200 avis) | 4,8 (35 avis) |\n| Présence LinkedIn | Faible | Forte | Aucune |\n\nCe tableau fait apparaître un **espace libre** : la qualité artisanale avec un délai court, mais une notoriété faible.\n\n## Le positionnement\n\nLe **positionnement** est la place que l'on veut occuper dans l'esprit du client par rapport aux concurrents. Il se résume en une phrase :\n\n```text\nPour les entreprises lyonnaises qui veulent faire plaisir à leurs équipes et à leurs clients,\nGrain d'Or est le boulanger artisan qui livre des plateaux faits maison en 24 heures,\ncontrairement aux plateformes industrielles.\n```\n\nLa structure : **pour** (cible), **qui** (besoin), **nous sommes** (catégorie), **qui** (bénéfice principal), **contrairement à** (alternative).\n\n## La proposition de valeur\n\nLa **proposition de valeur** traduit le positionnement en promesse concrète, visible en haut du site et dans les publicités :\n\n- un **titre** qui dit le bénéfice : « Des plateaux artisanaux livrés demain matin dans votre entreprise » ;\n- trois **preuves** : « Fait maison chaque nuit », « Livraison à heure fixe dans tout Lyon », « Facture adaptée aux entreprises » ;\n- un **appel à l'action** : « Composer mon plateau ».\n\nUne bonne proposition de valeur se comprend en **cinq secondes**.\n\n## L'analyse SWOT\n\nPour prendre du recul, Yanis complète une matrice **SWOT** (forces, faiblesses, opportunités, menaces) :\n\n| Forces | Faiblesses |\n|---|---|\n| Qualité artisanale, avis excellents | Notoriété faible, pas de site de commande |\n| **Opportunités** | **Menaces** |\n| Retour des réunions en présentiel | Plateformes avec gros budgets publicitaires |\n\nLes forces et faiblesses sont **internes** ; les opportunités et menaces sont **externes**.\n\n## À retenir\n\n- Un tableau comparatif des concurrents révèle un espace où se distinguer.\n- Le positionnement se formule en une phrase : pour, qui, nous sommes, qui, contrairement à.\n- La proposition de valeur se lit en cinq secondes : bénéfice, preuves, appel à l'action.\n- La SWOT distingue facteurs internes (forces, faiblesses) et externes (opportunités, menaces).\n\n## Exercices\n\n### Exercice 1 — Rédiger une proposition de valeur\n\nÀ partir du positionnement de Grain d'Or, rédigez un titre, trois preuves et un appel à l'action pour une publicité destinée aux responsables RH qui organisent des séminaires.\n\n```solution-text\nTitre : « Un séminaire réussi commence par un vrai petit-déjeuner »\nPreuves : « Viennoiseries cuites la nuit même » ; « Jusqu'à 200 personnes, options sans gluten\net végétariennes » ; « Devis sous 24 heures ».\nAppel à l'action : « Demander mon devis ».\nLe message s'adresse au besoin du RH (volume, options, devis rapide) tout en gardant la promesse artisanale.\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "e5dfe1d5-4693-52d0-86d7-493d177a8cae",
+    "title": "Quiz — Les bases du marketing digital",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "1cc81be3-6661-5980-8fb3-347714bc8937",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel est le point de départ du marketing ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "df520ed6-12f1-5b8a-9000-c061f34863d0",
+        "position": 1,
+        "label": "Le budget publicitaire"
+       },
+       {
+        "id": "b827549d-8e0c-5593-a242-793c301fd33a",
+        "position": 2,
+        "label": "Le besoin du client"
+       },
+       {
+        "id": "f1c215e8-bc7f-5709-bd07-e0e7eb5330d5",
+        "position": 3,
+        "label": "Le logo"
+       },
+       {
+        "id": "8fb001f6-4d76-5a73-9c07-56559ae74f5d",
+        "position": 4,
+        "label": "Le choix d'un réseau social"
+       }
+      ],
+      "correct": [
+       "b827549d-8e0c-5593-a242-793c301fd33a"
+      ],
+      "explanation": "Le marketing part de la compréhension d'un besoin pour y répondre par une offre adaptée, puis la faire connaître."
+     },
+     {
+      "id": "1bb14993-4d0a-5197-8fa2-4359a6bcfd1e",
+      "position": 2,
+      "kind": "multiple",
+      "prompt": "Quels sont les avantages du marketing digital ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9590241b-1390-58bd-a2ca-4972689ba7bd",
+        "position": 1,
+        "label": "Un ciblage précis"
+       },
+       {
+        "id": "87cddc2d-3b29-543f-80a6-c559c6c2c360",
+        "position": 2,
+        "label": "Des résultats mesurables"
+       },
+       {
+        "id": "cbc76803-0ca0-5c9d-8d4b-dfb0f20a624d",
+        "position": 3,
+        "label": "Des ajustements en continu"
+       },
+       {
+        "id": "6ecd4f21-178c-5978-9b26-d6c8d7696322",
+        "position": 4,
+        "label": "Une visibilité garantie sans effort"
+       }
+      ],
+      "correct": [
+       "9590241b-1390-58bd-a2ca-4972689ba7bd",
+       "87cddc2d-3b29-543f-80a6-c559c6c2c360",
+       "cbc76803-0ca0-5c9d-8d4b-dfb0f20a624d"
+      ],
+      "explanation": "Le digital permet de cibler, mesurer et ajuster ; la visibilité demande néanmoins du travail ou du budget."
+     },
+     {
+      "id": "fe99d053-2573-5ecb-b080-b887ec9a7c98",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Un avis client sur Google est un média :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4961ab10-b8b9-5c66-81de-01f13f2e84c7",
+        "position": 1,
+        "label": "possédé"
+       },
+       {
+        "id": "56b9d8a7-d887-507c-8767-4f955127fe71",
+        "position": 2,
+        "label": "payé"
+       },
+       {
+        "id": "269d7ce5-29c9-5b13-9494-ae957b9bdf26",
+        "position": 3,
+        "label": "gagné"
+       },
+       {
+        "id": "a8b363c2-9358-51d6-a558-460f2e5d7ff0",
+        "position": 4,
+        "label": "traditionnel"
+       }
+      ],
+      "correct": [
+       "269d7ce5-29c9-5b13-9494-ae957b9bdf26"
+      ],
+      "explanation": "Les médias gagnés sont ce que les autres disent de vous : avis, partages, articles de presse."
+     },
+     {
+      "id": "3dd29ea6-152c-52ea-812f-bbe681bd5174",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que signifie B2B ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0ac1d4e1-227c-58f3-a70e-0801e3aa772a",
+        "position": 1,
+        "label": "Vente aux particuliers"
+       },
+       {
+        "id": "1ee91fc4-9b19-5295-88b6-682f431b29ad",
+        "position": 2,
+        "label": "Vente entre entreprises"
+       },
+       {
+        "id": "b10c6973-054a-5479-8842-171fb5e711f4",
+        "position": 3,
+        "label": "Vente en boutique"
+       },
+       {
+        "id": "40f6b2c3-5c55-5a33-9ea1-7a4969f010d7",
+        "position": 4,
+        "label": "Vente à l'international"
+       }
+      ],
+      "correct": [
+       "1ee91fc4-9b19-5295-88b6-682f431b29ad"
+      ],
+      "explanation": "B2B (business to business) désigne la vente aux entreprises ; B2C désigne la vente aux particuliers."
+     },
+     {
+      "id": "4008bf3b-f512-5a86-9df4-0c57a832b5ed",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un persona ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "74b5c539-3603-593a-b837-d302813181a0",
+        "position": 1,
+        "label": "Un client réel nommé dans une publicité"
+       },
+       {
+        "id": "04d0dffd-c0ee-5e85-8cd3-5a25ec4ae771",
+        "position": 2,
+        "label": "Un portrait fictif mais réaliste d'un client type"
+       },
+       {
+        "id": "018a0646-c420-5d6a-80a2-6184462febea",
+        "position": 3,
+        "label": "Un influenceur"
+       },
+       {
+        "id": "c977ac82-e849-566a-a4a9-209d71760873",
+        "position": 4,
+        "label": "Un concurrent direct"
+       }
+      ],
+      "correct": [
+       "04d0dffd-c0ee-5e85-8cd3-5a25ec4ae771"
+      ],
+      "explanation": "Le persona est un portrait construit à partir de données réelles, qui guide les choix de message et de canal."
+     },
+     {
+      "id": "8cd9f996-2d56-5ecb-82ad-9a9caeee66f9",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Dans le parcours client, à quelle étape compare-t-on plusieurs offres ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3938fb6e-24d5-5816-bceb-5fd0686baffa",
+        "position": 1,
+        "label": "Découverte"
+       },
+       {
+        "id": "56f2b3f3-251b-53bf-bf10-644142fe74e2",
+        "position": 2,
+        "label": "Considération"
+       },
+       {
+        "id": "e1efe6e0-0e96-592b-972f-1d30853076c6",
+        "position": 3,
+        "label": "Décision"
+       },
+       {
+        "id": "2342b9ca-9d2f-52bb-989c-e07f5d100cb2",
+        "position": 4,
+        "label": "Fidélisation"
+       }
+      ],
+      "correct": [
+       "56f2b3f3-251b-53bf-bf10-644142fe74e2"
+      ],
+      "explanation": "À l'étape de considération, le client compare : prix, avis et conditions doivent être visibles."
+     },
+     {
+      "id": "1c856d86-aab5-5beb-a92e-89b88a0cc5ea",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que permet un tableau comparatif des concurrents ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ba15e3c6-0b71-5aa1-9f66-ffe95f464e6a",
+        "position": 1,
+        "label": "Copier leurs prix"
+       },
+       {
+        "id": "644ea7fc-74a6-5b73-b221-9ccc085c8a7a",
+        "position": 2,
+        "label": "Repérer un espace où se distinguer"
+       },
+       {
+        "id": "a3e68f72-4b39-552d-8e7c-2f7b20a05186",
+        "position": 3,
+        "label": "Supprimer la concurrence"
+       },
+       {
+        "id": "2f580f83-dec4-5c6c-97f1-1b6129deda24",
+        "position": 4,
+        "label": "Fixer le budget publicitaire"
+       }
+      ],
+      "correct": [
+       "644ea7fc-74a6-5b73-b221-9ccc085c8a7a"
+      ],
+      "explanation": "Comparer les concurrents sur des critères clés fait apparaître un positionnement libre et crédible."
+     },
+     {
+      "id": "d23cca27-8b3c-5b30-9e42-d644a27caa67",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Que contient une phrase de positionnement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "16233d23-5c7d-5964-8244-7d93e7d36d26",
+        "position": 1,
+        "label": "La cible"
+       },
+       {
+        "id": "20aadba5-d4f2-5b5d-81ed-25c10c6615be",
+        "position": 2,
+        "label": "Le bénéfice principal"
+       },
+       {
+        "id": "3b138078-1bcd-50d3-98ec-50c282e180d7",
+        "position": 3,
+        "label": "L'alternative à laquelle on se compare"
+       },
+       {
+        "id": "ffc3db91-caa1-5b85-8a13-c6dcd5c2ac1d",
+        "position": 4,
+        "label": "Le numéro de SIRET"
+       }
+      ],
+      "correct": [
+       "16233d23-5c7d-5964-8244-7d93e7d36d26",
+       "20aadba5-d4f2-5b5d-81ed-25c10c6615be",
+       "3b138078-1bcd-50d3-98ec-50c282e180d7"
+      ],
+      "explanation": "Structure : pour (cible), qui (besoin), nous sommes (catégorie), qui (bénéfice), contrairement à (alternative)."
+     },
+     {
+      "id": "2ded5e94-26ff-5b55-bbe7-8a1d9afa888c",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Une bonne proposition de valeur doit se comprendre en :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6fbe38a8-819f-543b-88d1-edb8835847e9",
+        "position": 1,
+        "label": "5 secondes"
+       },
+       {
+        "id": "2953d450-866b-5315-9873-4bd8ff95664c",
+        "position": 2,
+        "label": "2 minutes"
+       },
+       {
+        "id": "f0bc5e78-2d24-5133-9ef4-53d26080308c",
+        "position": 3,
+        "label": "une page entière"
+       },
+       {
+        "id": "afcdf88d-08ed-52c2-8d2a-49616c09bcc4",
+        "position": 4,
+        "label": "une vidéo de 10 minutes"
+       }
+      ],
+      "correct": [
+       "6fbe38a8-819f-543b-88d1-edb8835847e9"
+      ],
+      "explanation": "Le visiteur doit saisir le bénéfice, les preuves et l'action attendue en quelques secondes."
+     },
+     {
+      "id": "8dec15f2-1cd4-58cf-8487-0e87ade309c6",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Dans une SWOT, la notoriété faible de Grain d'Or est :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b0c39484-6b19-5e32-98ea-53aacd83fdf7",
+        "position": 1,
+        "label": "une force"
+       },
+       {
+        "id": "cd6f51f7-3594-55d8-92c6-bbc383b7e43f",
+        "position": 2,
+        "label": "une faiblesse"
+       },
+       {
+        "id": "7503fe44-a3d4-5077-848a-f06b0cd015e1",
+        "position": 3,
+        "label": "une opportunité"
+       },
+       {
+        "id": "370ff527-d5b2-5e50-8c03-2924235ff80e",
+        "position": 4,
+        "label": "une menace"
+       }
+      ],
+      "correct": [
+       "cd6f51f7-3594-55d8-92c6-bbc383b7e43f"
+      ],
+      "explanation": "La notoriété est un facteur interne et défavorable : c'est une faiblesse."
+     }
+    ]
+   }
+  },
+  {
+   "id": "1fe0ecc9-3881-5e0a-94ed-528950404787",
+   "position": 2,
+   "title": "Site web, SEO et contenus",
+   "description": "Conversion, page d'atterrissage, référencement naturel et marketing de contenu.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "47aba74e-faaf-5720-943a-cecfd7da7f6f",
+     "slug": "site-conversion",
+     "title": "Un site qui convertit",
+     "summary": "Page d'atterrissage, mobile, obligations légales.",
+     "content_md": "## Le site, centre de la stratégie\n\nTous les canaux (réseaux sociaux, publicité, emails) renvoient vers un même endroit : le **site web**. C'est le seul espace que l'entreprise maîtrise totalement, contrairement à un compte sur un réseau social dont les règles peuvent changer du jour au lendemain.\n\nLe site de Grain d'Or a un objectif principal : **transformer les visiteurs professionnels en commandes**. On parle de **conversion**. Une conversion peut être un achat, mais aussi une demande de devis, une inscription à la newsletter ou un appel.\n\n## La page d'atterrissage\n\nUne **page d'atterrissage** (*landing page*) est une page conçue pour une seule action. Celle de Grain d'Or pour les entreprises contient, dans l'ordre :\n\n1. la **proposition de valeur** et un bouton « Composer mon plateau » visible sans faire défiler ;\n2. des **photos réelles** des plateaux, avec les prix ;\n3. les **preuves** : avis clients, logos d'entreprises clientes (avec leur accord), chiffres (« 1 200 plateaux livrés ») ;\n4. les **réponses aux freins** : zone de livraison, délai, paiement sur facture, allergènes ;\n5. un **second bouton** d'action en bas de page.\n\nTout élément qui ne sert pas l'action est retiré : pas de menu complet, pas de lien vers l'histoire de la boulangerie au milieu de la page.\n\n## L'expérience mobile\n\nPlus de la moitié des visites se font sur téléphone, y compris en B2B quand Claire consulte entre deux réunions. Vérifiez sur votre propre téléphone :\n\n- le texte est-il lisible sans zoomer ?\n- les boutons sont-ils assez grands pour le pouce ?\n- la page s'affiche-t-elle en moins de trois secondes ?\n- le formulaire demande-t-il seulement l'essentiel ?\n\nChaque champ de formulaire en trop fait perdre des visiteurs. Grain d'Or a réduit son formulaire de devis de 11 à 5 champs : nom, entreprise, email, date, nombre de personnes.\n\n## Les obligations légales essentielles\n\nUn site professionnel en France doit afficher des **mentions légales** (identité de l'entreprise, hébergeur), une **politique de confidentialité** (RGPD) et recueillir le **consentement** avant de déposer des cookies publicitaires ou de mesure non exemptés. Un site marchand affiche aussi ses **conditions générales de vente**. La CNIL publie des fiches pratiques sur les cookies.\n\n## À retenir\n\n- Le site est le centre vers lequel tous les canaux renvoient ; c'est un média possédé.\n- Une conversion est l'action visée : achat, devis, inscription, appel.\n- Une page d'atterrissage sert une seule action : promesse, preuves, réponses aux freins, boutons.\n- Le site doit être rapide et lisible sur mobile et respecter les obligations légales.\n\n## Exercices\n\n### Exercice 1 — Corriger une page\n\nLa page d'accueil actuelle de Grain d'Or commence par « Bienvenue chez Grain d'Or, boulangerie fondée en 1987 par la famille Morel » suivie de l'histoire de la famille, puis du menu des pains. Le bouton de commande entreprise est en bas de page. Proposez trois corrections.\n\n```solution-text\n1. Remplacer l'accroche par la proposition de valeur orientée client entreprise, avec le bouton\n   « Composer mon plateau » visible immédiatement.\n2. Déplacer l'histoire de la famille vers une page « À propos » (elle reste utile comme preuve\n   d'authenticité, mais ne doit pas retarder l'action).\n3. Ajouter des preuves (avis, nombre de plateaux livrés) et les réponses aux freins (zone, délai,\n   facture) avant le second bouton d'action.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "84b1ca78-6581-5196-899f-6c3805ffb6dc",
+     "slug": "seo-bases",
+     "title": "Les bases du référencement naturel",
+     "summary": "Mots-clés, optimisation, référencement local.",
+     "content_md": "## Le référencement naturel (SEO)\n\nLe **SEO** (*search engine optimization*) regroupe les techniques pour apparaître dans les résultats **non payants** de Google et des autres moteurs. Le **SEA** (*search engine advertising*) désigne au contraire les annonces payantes affichées au-dessus de ces résultats.\n\nLe SEO demande du temps (souvent plusieurs mois) mais apporte un trafic durable et gratuit. Pour Grain d'Or, apparaître sur « plateau petit déjeuner entreprise Lyon » vaut de l'or : la personne qui tape cette recherche a exactement le besoin.\n\n## Les mots-clés\n\nUn **mot-clé** est la requête tapée par l'internaute. On distingue :\n\n| Type | Exemple | Volume | Intention |\n|---|---|---|---|\n| Générique | « boulangerie » | Très élevé | Floue |\n| Moyen | « plateau petit déjeuner » | Moyen | Assez claire |\n| Longue traîne | « plateau petit déjeuner entreprise livraison Lyon » | Faible | Très précise |\n\nLes mots-clés de **longue traîne** sont moins recherchés mais beaucoup plus faciles à atteindre et convertissent mieux. Pour les trouver : suggestions de Google, rubrique « Autres questions posées », outils comme Google Search Console (gratuit) ou des outils spécialisés.\n\n## Optimiser une page\n\nChaque page cible **un sujet principal**. Pour la page « plateaux entreprise » :\n\n- la **balise titre** (le titre bleu dans Google) : « Plateaux petit-déjeuner pour entreprises à Lyon | Grain d'Or » ;\n- la **méta-description** (le texte sous le titre) : une phrase incitative avec le bénéfice ;\n- un **titre principal** (H1) unique, puis des sous-titres (H2) logiques ;\n- un **texte utile** qui répond vraiment aux questions (délai, zone, prix, allergènes) ;\n- des **images** légères avec un texte alternatif descriptif ;\n- une **adresse de page** lisible : grain-dor.fr/plateaux-entreprise.\n\nGoogle privilégie les contenus **utiles et fiables**, écrits pour les humains. Répéter vingt fois le mot-clé est inutile et contre-productif.\n\n## Le référencement local\n\nPour un commerce, la **fiche d'établissement Google** (Google Business Profile) est souvent plus importante que le site. Elle apparaît sur Google Maps et dans les résultats locaux. Il faut la compléter (horaires, photos, catégories, zone de livraison), publier des actualités et **répondre à tous les avis**, positifs comme négatifs.\n\n## À retenir\n\n- Le SEO vise les résultats naturels, le SEA les annonces payantes.\n- Les mots-clés de longue traîne sont précis, accessibles et convertissent bien.\n- Une page optimisée a un sujet, une balise titre, un H1, un texte utile et une adresse lisible.\n- La fiche d'établissement Google et les avis sont essentiels en référencement local.\n\n## Exercices\n\n### Exercice 1 — Balise titre et méta-description\n\nRédigez la balise titre (60 caractères environ) et la méta-description (150 caractères environ) de la page « Plateaux pour séminaires » de Grain d'Or.\n\n```solution-text\nTitre : « Plateaux repas pour séminaires à Lyon | Grain d'Or » (52 caractères)\nMéta-description : « Petits-déjeuners et déjeuners artisanaux pour vos séminaires, jusqu'à 200 personnes.\nLivraison à heure fixe dans tout Lyon. Devis en 24 h. » (environ 140 caractères)\nLe titre contient le sujet et la ville ; la description donne le bénéfice et une raison de cliquer.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "80be51c6-93d2-5d5f-a8b7-8ac908b93d9c",
+     "slug": "contenus",
+     "title": "Le marketing de contenu",
+     "summary": "Sujets, formats, calendrier éditorial.",
+     "content_md": "## Le marketing de contenu\n\nLe **marketing de contenu** consiste à publier des contenus utiles pour attirer et convaincre, plutôt que de seulement vanter son produit. Il nourrit à la fois le SEO, les réseaux sociaux et l'emailing.\n\nPour Grain d'Or, des contenus utiles pour Claire et Marc :\n\n- « Comment organiser un petit-déjeuner d'équipe réussi pour 20 personnes » (guide) ;\n- « Combien prévoir de viennoiseries par personne ? » (réponse à une question fréquente) ;\n- « Notre fournil la nuit : les coulisses en photos » (preuve d'authenticité) ;\n- « Check-list pour l'accueil d'un nouveau salarié » (contenu RH qui touche la cible).\n\n## Choisir ses sujets\n\nUn bon sujet est à l'intersection de trois cercles :\n\n1. ce que la **cible cherche** (questions, problèmes) ;\n2. ce sur quoi l'entreprise est **légitime** ;\n3. ce qui peut mener à l'**offre**.\n\nLe guide « organiser un petit-déjeuner d'équipe » coche les trois cases. Un article sur l'histoire du pain en Mésopotamie est intéressant mais ne mène pas à une commande de plateaux.\n\n## Formats\n\n| Format | Intérêt |\n|---|---|\n| Article de blog | SEO, réponse détaillée |\n| Vidéo courte | Réseaux sociaux, montrer le produit |\n| Infographie | Partage facile, chiffres clés |\n| Guide téléchargeable | Collecte d'emails en échange |\n| Témoignage client | Preuve sociale |\n\nUn même sujet peut être **décliné** : l'article devient trois publications LinkedIn, une vidéo de 30 secondes et un paragraphe de newsletter.\n\n## Le calendrier éditorial\n\nLa régularité compte plus que le volume. Yanis prévoit dans un tableau partagé :\n\n```text\nSemaine | Sujet                            | Format        | Canal          | Objectif\n1       | Combien de viennoiseries prévoir ? | Article       | Site + LinkedIn | SEO\n2       | Coulisses du fournil               | Vidéo 30 s    | Instagram       | Notoriété\n3       | Témoignage agence Lumen            | Post + photo  | LinkedIn        | Preuve\n4       | Offre rentrée -10 %                | Email         | Newsletter      | Conversion\n```\n\nChaque contenu a un **objectif** : notoriété, preuve, trafic ou conversion. Un calendrier réaliste vaut mieux qu'un plan ambitieux abandonné au bout de deux semaines.\n\n## À retenir\n\n- Le marketing de contenu attire par l'utilité et nourrit SEO, réseaux et emailing.\n- Un bon sujet répond à une question de la cible, sur un domaine légitime, et mène à l'offre.\n- Un même sujet se décline en plusieurs formats.\n- Un calendrier éditorial régulier, avec un objectif par contenu, vaut mieux qu'un gros volume ponctuel.\n\n## Exercices\n\n### Exercice 1 — Trouver des sujets\n\nProposez trois sujets de contenus pour Grain d'Or destinés à Marc (responsable RH), en précisant pour chacun le format et l'objectif.\n\n```solution-text\n1. « 7 idées pour un séminaire d'équipe convivial et pas cher » : article de blog, objectif SEO et trafic.\n2. « Témoignage : comment l'entreprise Novalis a nourri 150 personnes à son séminaire » : post\n   LinkedIn avec photo, objectif preuve.\n3. « Modèle de budget pour un événement interne » : guide téléchargeable contre l'email,\n   objectif collecte de contacts qualifiés.\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "4ec5320e-1290-57b7-b57b-3b8fba094b7c",
+    "title": "Quiz — Site web, SEO et contenus",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "acf1254f-c184-5f92-ae7c-6c667286bc79",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Pourquoi le site est-il au centre de la stratégie ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7bffc050-355d-57cd-9c72-23f28cae2080",
+        "position": 1,
+        "label": "Il est gratuit"
+       },
+       {
+        "id": "eebf2c53-7fa9-5601-932b-efaa99d9a27a",
+        "position": 2,
+        "label": "C'est un espace que l'entreprise maîtrise totalement"
+       },
+       {
+        "id": "03cd763b-e125-52b8-a6f6-6defe1752fdd",
+        "position": 3,
+        "label": "Il remplace la publicité"
+       },
+       {
+        "id": "f430a7bc-ee34-5b09-b6c9-b468e38fba2e",
+        "position": 4,
+        "label": "Google l'impose"
+       }
+      ],
+      "correct": [
+       "eebf2c53-7fa9-5601-932b-efaa99d9a27a"
+      ],
+      "explanation": "Contrairement à un réseau social, le site est un média possédé dont l'entreprise contrôle les règles."
+     },
+     {
+      "id": "0a9ecf38-ae76-55e7-b15f-28eb204702cb",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'une conversion ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "64499d74-a74b-5d6d-8fbc-7bcf7ec73388",
+        "position": 1,
+        "label": "Une visite"
+       },
+       {
+        "id": "2fd519a9-a505-559a-8d4a-4e1e63a1dd60",
+        "position": 2,
+        "label": "L'action visée réalisée par le visiteur"
+       },
+       {
+        "id": "5adee758-f087-5227-8f82-16c32f0ad8f9",
+        "position": 3,
+        "label": "Un changement de logo"
+       },
+       {
+        "id": "3efedbbd-8bc3-5bd1-af50-327313093662",
+        "position": 4,
+        "label": "Une traduction"
+       }
+      ],
+      "correct": [
+       "2fd519a9-a505-559a-8d4a-4e1e63a1dd60"
+      ],
+      "explanation": "Une conversion est l'action recherchée : achat, demande de devis, inscription, appel."
+     },
+     {
+      "id": "6f63a6f0-56a3-5725-b4ae-e5151edf56db",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Que doit contenir une bonne page d'atterrissage ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7ff689ae-a837-5143-ae80-4c1cb01e0f41",
+        "position": 1,
+        "label": "La proposition de valeur et un bouton visible"
+       },
+       {
+        "id": "1ec23191-0baf-5e06-9c5a-4f2ead7e7818",
+        "position": 2,
+        "label": "Des preuves"
+       },
+       {
+        "id": "ec98df72-478d-5c95-af3d-9ca80ccf0c45",
+        "position": 3,
+        "label": "Les réponses aux freins"
+       },
+       {
+        "id": "46ed70cc-e397-54be-98a7-07cc216c44ff",
+        "position": 4,
+        "label": "Le menu complet du site au centre de la page"
+       }
+      ],
+      "correct": [
+       "7ff689ae-a837-5143-ae80-4c1cb01e0f41",
+       "1ec23191-0baf-5e06-9c5a-4f2ead7e7818",
+       "ec98df72-478d-5c95-af3d-9ca80ccf0c45"
+      ],
+      "explanation": "Une page d'atterrissage sert une seule action : tout ce qui en détourne est retiré."
+     },
+     {
+      "id": "67fae9a7-8263-5bff-a837-48495b77cf52",
+      "position": 4,
+      "kind": "true_false",
+      "prompt": "Réduire le nombre de champs d'un formulaire augmente souvent les conversions.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "32257f4b-2ae1-5a6b-b077-de286f631d2a",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "7aefaa62-9588-59e7-b6dc-95afc2101006",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "32257f4b-2ae1-5a6b-b077-de286f631d2a"
+      ],
+      "explanation": "Vrai : chaque champ superflu décourage une partie des visiteurs ; on ne demande que l'essentiel."
+     },
+     {
+      "id": "b4232f93-a9b2-5aa9-bc01-236cecba150f",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quelle est la différence entre SEO et SEA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a5eec741-46b4-5285-9f62-910731e9ea8e",
+        "position": 1,
+        "label": "Aucune"
+       },
+       {
+        "id": "39388245-4731-5c8e-ab2c-a7558857903c",
+        "position": 2,
+        "label": "SEO : résultats naturels ; SEA : annonces payantes"
+       },
+       {
+        "id": "1d63b5b2-c880-53d5-ab9e-b4e2723ebb71",
+        "position": 3,
+        "label": "SEO : réseaux sociaux ; SEA : emails"
+       },
+       {
+        "id": "4f8d7e5b-678d-5926-a408-8057837554ac",
+        "position": 4,
+        "label": "SEO : payant ; SEA : gratuit"
+       }
+      ],
+      "correct": [
+       "39388245-4731-5c8e-ab2c-a7558857903c"
+      ],
+      "explanation": "Le SEO vise les résultats non payants, le SEA les annonces payantes affichées au-dessus."
+     },
+     {
+      "id": "36d02efe-a7ab-5cf9-9626-4ae333d2d1fa",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un mot-clé de longue traîne ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2b0583c6-18e0-5317-b573-4120c22ee378",
+        "position": 1,
+        "label": "Un mot très recherché"
+       },
+       {
+        "id": "e9ab4033-dd59-501d-9932-45203561b819",
+        "position": 2,
+        "label": "Une requête précise, peu recherchée mais qui convertit bien"
+       },
+       {
+        "id": "1a3f28a0-b216-5d96-be8b-1aaeeab06a71",
+        "position": 3,
+        "label": "Un mot étranger"
+       },
+       {
+        "id": "a314a07e-376c-5646-b257-2f2ecf075f33",
+        "position": 4,
+        "label": "Un slogan"
+       }
+      ],
+      "correct": [
+       "e9ab4033-dd59-501d-9932-45203561b819"
+      ],
+      "explanation": "La longue traîne regroupe des requêtes précises, plus faciles à atteindre et à forte intention."
+     },
+     {
+      "id": "63228e08-92cf-56a4-b80a-186d3bf7894e",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Quels éléments optimisent une page pour le SEO ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "de5a271d-a81f-52f0-9d21-386597fd7d13",
+        "position": 1,
+        "label": "Une balise titre claire"
+       },
+       {
+        "id": "2d7b8803-f274-5a68-aab3-3a3c79e9a29c",
+        "position": 2,
+        "label": "Un H1 unique"
+       },
+       {
+        "id": "ce588df3-5a0d-5f3f-9bc5-6d6fc322d185",
+        "position": 3,
+        "label": "Un texte utile"
+       },
+       {
+        "id": "a71b12fd-6dbe-5c9a-b5c2-ba202e421193",
+        "position": 4,
+        "label": "La répétition du mot-clé vingt fois"
+       }
+      ],
+      "correct": [
+       "de5a271d-a81f-52f0-9d21-386597fd7d13",
+       "2d7b8803-f274-5a68-aab3-3a3c79e9a29c",
+       "ce588df3-5a0d-5f3f-9bc5-6d6fc322d185"
+      ],
+      "explanation": "Google privilégie les contenus utiles ; le bourrage de mots-clés est inutile et contre-productif."
+     },
+     {
+      "id": "ec1fd94f-b45f-5b4d-80ec-3cd8a91ae25c",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quel outil est essentiel au référencement local d'un commerce ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a3a8914c-feb5-5c35-b713-d4cc6375cb42",
+        "position": 1,
+        "label": "Un compte TikTok"
+       },
+       {
+        "id": "bd25d0f7-f457-5cb2-8903-9e6af13e8a1d",
+        "position": 2,
+        "label": "La fiche d'établissement Google"
+       },
+       {
+        "id": "67044f7c-088a-5244-8367-338da9473355",
+        "position": 3,
+        "label": "Une imprimante"
+       },
+       {
+        "id": "682817ee-d2b6-5fd7-b7fd-8d199281475b",
+        "position": 4,
+        "label": "Un podcast"
+       }
+      ],
+      "correct": [
+       "bd25d0f7-f457-5cb2-8903-9e6af13e8a1d"
+      ],
+      "explanation": "La fiche Google Business Profile apparaît sur Maps et dans les résultats locaux ; il faut la compléter et répondre aux avis."
+     },
+     {
+      "id": "c77ae47a-245f-55ca-bd0c-593cb411dd1e",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Un bon sujet de contenu se trouve à l'intersection de :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2c0c7102-fb3c-5c45-809b-2b8639938a9e",
+        "position": 1,
+        "label": "ce que la cible cherche, la légitimité de l'entreprise et le lien avec l'offre"
+       },
+       {
+        "id": "37e26d64-0b1c-57b2-9325-eaa558445d73",
+        "position": 2,
+        "label": "l'actualité, l'humour et les tendances"
+       },
+       {
+        "id": "5ed88243-85de-5e14-970b-de4725c68a37",
+        "position": 3,
+        "label": "le budget, le logo et la couleur"
+       },
+       {
+        "id": "be788970-5640-5294-bd9e-1522eef1369c",
+        "position": 4,
+        "label": "les concurrents uniquement"
+       }
+      ],
+      "correct": [
+       "2c0c7102-fb3c-5c45-809b-2b8639938a9e"
+      ],
+      "explanation": "Les trois cercles : besoin de la cible, légitimité, chemin vers l'offre."
+     },
+     {
+      "id": "5c63beb0-8746-5c16-9dc0-8fbcfd58ac17",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Dans un calendrier éditorial, qu'est-ce qui compte le plus ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b53b6907-1144-5277-8854-8c06e4ee1caa",
+        "position": 1,
+        "label": "Le volume maximal"
+       },
+       {
+        "id": "add53f3d-9558-5e6c-ba84-a6de252413ca",
+        "position": 2,
+        "label": "La régularité et un objectif par contenu"
+       },
+       {
+        "id": "04e02944-09a3-5788-8a54-6fac010267c2",
+        "position": 3,
+        "label": "Publier sur tous les réseaux"
+       },
+       {
+        "id": "1c7ff162-7b38-509d-91a0-cee2148ed478",
+        "position": 4,
+        "label": "Les emojis"
+       }
+      ],
+      "correct": [
+       "add53f3d-9558-5e6c-ba84-a6de252413ca"
+      ],
+      "explanation": "Un rythme tenable et un objectif clair pour chaque contenu donnent de meilleurs résultats qu'un pic de publications."
+     }
+    ]
+   }
+  },
+  {
+   "id": "5aad1e09-5086-5ab8-a9b6-372365e63693",
+   "position": 3,
+   "title": "Réseaux sociaux et emailing",
+   "description": "Choisir ses réseaux, créer de l'engagement, construire et animer une liste d'emails.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "115c796e-d21e-52c5-b405-ccd52044d97f",
+     "slug": "choisir-reseaux",
+     "title": "Choisir ses réseaux sociaux",
+     "summary": "Où est la cible, ligne éditoriale.",
+     "content_md": "## Être présent là où est la cible\n\nÊtre sur tous les réseaux sociaux est épuisant et inefficace. La bonne question : **où se trouvent mes clients, et dans quel état d'esprit ?**\n\n| Réseau | Public et usage | Intérêt pour Grain d'Or |\n|---|---|---|\n| LinkedIn | Professionnels, contexte de travail | Très fort : Claire et Marc y sont |\n| Instagram | Large public, visuel, inspiration | Fort : les plateaux sont photogéniques |\n| TikTok | Jeune public, vidéo courte, divertissement | Moyen : notoriété, recrutement |\n| Facebook | Public plus âgé, groupes locaux | Moyen : clientèle de quartier |\n| YouTube | Vidéos longues, tutoriels | Faible au départ |\n\nYanis choisit **deux réseaux** : LinkedIn pour les entreprises, Instagram pour l'image de marque. Il préfère bien animer deux comptes que mal en tenir cinq.\n\n## La ligne éditoriale\n\nLa **ligne éditoriale** fixe ce que l'on publie, comment et pourquoi. Elle tient sur une page :\n\n```text\nTon : chaleureux, artisanal, professionnel ; vouvoiement sur LinkedIn, tutoiement léger sur Instagram.\nPiliers de contenu :\n  1. Savoir-faire (coulisses du fournil, gestes du boulanger) - 40 %\n  2. Preuves (témoignages, événements livrés) - 30 %\n  3. Conseils (organiser une réunion, quantités) - 20 %\n  4. Offres (nouveautés, promotions) - 10 %\nRythme : LinkedIn 2 fois par semaine, Instagram 3 fois par semaine.\nÀ éviter : sujets polémiques, photos de stock, promotions en continu.\n```\n\nLa règle des **piliers** évite l'écueil le plus courant : ne publier que des promotions, ce qui fait fuir l'audience.\n\n## Le profil, première impression\n\nAvant de suivre un compte, on regarde le profil. Celui de Grain d'Or sur LinkedIn doit comporter : un logo net, une bannière qui reprend la proposition de valeur, une description claire avec les mots-clés (« plateaux petit-déjeuner entreprise Lyon »), un lien vers la page de commande. Sur Instagram, la biographie tient en trois lignes et un lien.\n\nLes **salariés** sont aussi des relais puissants : un post du boulanger sur son propre profil LinkedIn touche souvent plus de monde que la page de l'entreprise.\n\n## À retenir\n\n- On choisit ses réseaux selon la présence et l'état d'esprit de la cible.\n- Mieux vaut deux comptes bien animés que cinq abandonnés.\n- La ligne éditoriale fixe ton, piliers de contenu, rythme et sujets à éviter.\n- Un profil complet et les salariés comme relais renforcent la crédibilité.\n\n## Exercices\n\n### Exercice 1 — Choisir les réseaux\n\nUne salle d'escalade qui vise les étudiants et les comités d'entreprise veut se lancer sur les réseaux sociaux. Quels deux réseaux choisir en priorité, et pourquoi ?\n\n```solution-text\nInstagram et TikTok pour les étudiants (vidéos dynamiques, défis, ambiance), ou Instagram et LinkedIn\nsi l'objectif prioritaire est de vendre des sorties d'équipe aux comités d'entreprise. Le choix dépend\nde la cible prioritaire : il faut la fixer avant de choisir les réseaux, pas l'inverse.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "a9cfac11-952e-5741-9d6f-83f2756ca9f2",
+     "slug": "engagement",
+     "title": "Créer de l'engagement",
+     "summary": "Formats, communauté, avis.",
+     "content_md": "## L'engagement, plutôt que le nombre d'abonnés\n\nUn compte de 500 abonnés actifs vaut mieux qu'un compte de 10 000 abonnés indifférents. L'**engagement** mesure les interactions : mentions « j'aime », commentaires, partages, enregistrements, clics. Les algorithmes des réseaux montrent davantage les publications qui suscitent des interactions.\n\nLe **taux d'engagement** se calcule souvent ainsi : interactions divisées par la portée (nombre de personnes qui ont vu la publication), multiplié par 100.\n\n```text\nPublication « Coulisses du fournil à 4 h du matin » : 2 000 personnes touchées,\n120 j'aime, 18 commentaires, 12 partages, soit 150 interactions.\nTaux d'engagement = 150 / 2 000 x 100 = 7,5 %\n```\n\n## Les formats qui fonctionnent\n\n- **La vidéo courte verticale** (moins de 30 secondes) : le geste du boulanger qui façonne une viennoiserie.\n- **Le carrousel** : plusieurs images à faire défiler, idéal pour un conseil en étapes.\n- **Le témoignage** : une photo du plateau livré chez un client, avec sa citation (et son accord).\n- **La question** : « Croissant ou pain au chocolat pour la réunion de lundi ? » invite à commenter.\n\nLes premières secondes d'une vidéo et la première ligne d'un post décident de tout : commencez par le plus intéressant.\n\n## Animer une communauté\n\nPublier ne suffit pas, il faut **converser** :\n\n- répondre aux commentaires, rapidement et personnellement ;\n- remercier les clients qui mentionnent la boulangerie et repartager leurs publications ;\n- commenter les publications de clients et de partenaires (entreprises du quartier, organisateurs d'événements).\n\n## Gérer les avis et les critiques\n\nUn avis négatif est une occasion de montrer son sérieux. La méthode : **remercier, reconnaître, corriger, inviter à poursuivre en privé**.\n\n```text\nAvis : « Plateau livré avec 20 minutes de retard, réunion commencée sans café. »\nRéponse : « Merci pour votre retour, et toutes nos excuses pour ce retard qui a gêné votre réunion.\nNous avons revu l'organisation de nos tournées du matin. Nous vous contactons pour vous offrir\nvotre prochain plateau. L'équipe Grain d'Or »\n```\n\nNe supprimez pas les critiques et ne répondez jamais sous le coup de l'émotion. Les lecteurs jugent surtout **la réponse**.\n\n## À retenir\n\n- L'engagement compte davantage que le nombre d'abonnés.\n- Taux d'engagement = interactions / portée x 100.\n- Vidéo courte, carrousel, témoignage et question sont des formats efficaces ; soignez le début.\n- Répondez aux avis négatifs : remercier, reconnaître, corriger, poursuivre en privé.\n\n## Exercices\n\n### Exercice 1 — Calculer et répondre\n\nUne publication touche 4 000 personnes et obtient 160 j'aime, 20 commentaires et 20 partages. Calculez le taux d'engagement, puis rédigez une réponse à ce commentaire : « Vos plateaux sont trop chers pour ce que c'est. »\n\n```solution-text\nInteractions = 160 + 20 + 20 = 200 ; taux = 200 / 4 000 x 100 = 5 %.\nRéponse possible : « Merci pour votre avis. Nos viennoiseries sont façonnées et cuites chaque nuit\navec des farines locales, ce qui explique notre prix. Nous proposons aussi une formule découverte\nplus légère : n'hésitez pas à nous écrire pour en savoir plus. »\nOn reste courtois, on explique la valeur sans se justifier à l'excès, et on propose une solution.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "99e661dc-4346-5f91-80a3-01bd2c0bd33a",
+     "slug": "emailing",
+     "title": "L'emailing",
+     "summary": "Liste, consentement, newsletter et automatisations.",
+     "content_md": "## L'email, le canal le plus rentable\n\nMalgré l'essor des réseaux, l'email reste un canal très rentable : la liste d'adresses **appartient** à l'entreprise (média possédé), et un email arrive directement dans la boîte du client, sans dépendre d'un algorithme.\n\n## Construire sa liste, légalement\n\nEn France, l'envoi d'emails commerciaux est encadré par le RGPD et le Code des postes et des communications électroniques :\n\n- **aux particuliers**, il faut en principe leur **consentement préalable** (case non précochée), sauf pour un client existant à qui l'on propose des produits analogues ;\n- **aux professionnels**, l'envoi est possible à leur adresse professionnelle si le message est en rapport avec leur fonction, à condition de les informer et de leur permettre de s'opposer ;\n- chaque email contient un **lien de désinscription** qui fonctionne ;\n- l'**achat de fichiers** d'adresses est risqué juridiquement et donne de mauvais résultats.\n\nPour faire grandir la liste, Grain d'Or propose un **aimant à contacts** (*lead magnet*) : le guide « Organiser un petit-déjeuner d'équipe pour 10 à 200 personnes » à télécharger contre son email, avec une case d'accord pour recevoir la newsletter.\n\n## La newsletter\n\nUne newsletter efficace est **utile avant d'être commerciale** :\n\n- un **objet** court et précis (40 caractères environ) : « 3 idées pour votre réunion de rentrée » ;\n- un **contenu** principal utile, puis une offre ;\n- **un seul appel à l'action** principal ;\n- un rythme régulier : mensuel pour Grain d'Or.\n\nLes indicateurs à suivre : le **taux d'ouverture** (à interpréter avec prudence, car certaines messageries le faussent), le **taux de clic**, le **taux de désinscription**.\n\n## Les automatisations\n\nUn **scénario automatisé** envoie des emails en fonction d'un comportement :\n\n```text\nJour 0 : téléchargement du guide -> email de bienvenue avec le guide\nJour 3 : « Combien de viennoiseries prévoir ? » (conseil)\nJour 7 : témoignage d'une entreprise cliente\nJour 10 : offre découverte -10 % sur la première commande\nAprès chaque commande : email de remerciement + demande d'avis\n```\n\nCet enchaînement accompagne Claire de la découverte à la commande, sans intervention manuelle.\n\n## À retenir\n\n- L'email est un média possédé, rentable et indépendant des algorithmes.\n- Consentement des particuliers, information et droit d'opposition des professionnels, lien de désinscription.\n- Un aimant à contacts fait grandir la liste ; on évite l'achat de fichiers.\n- Newsletter utile avec un seul appel à l'action ; les automatisations accompagnent le parcours.\n\n## Exercices\n\n### Exercice 1 — Concevoir un scénario\n\nImaginez un scénario de trois emails pour un client qui a commandé une première fois il y a 30 jours mais n'est jamais revenu.\n\n```solution-text\nJour 30 : « Comment s'est passée votre réunion ? » + lien vers un avis Google.\nJour 37 : conseil utile (« 5 idées pour un pot de départ réussi ») avec un lien vers les plateaux.\nJour 44 : offre de fidélité (« Votre deuxième plateau avec la livraison offerte jusqu'à fin du mois »).\nOn commence par la relation, on apporte de la valeur, puis on propose une offre limitée dans le temps.\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "959185b4-2866-5672-97d7-b043c906fb2e",
+    "title": "Quiz — Réseaux sociaux et emailing",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "65f597cf-3115-571f-badf-920cebbab399",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Comment choisir ses réseaux sociaux ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c8636361-b8ff-5075-bfed-b00b440135eb",
+        "position": 1,
+        "label": "Être présent partout"
+       },
+       {
+        "id": "26e6490d-b788-5295-bfef-c7c7b9b0d08e",
+        "position": 2,
+        "label": "Selon la présence et l'état d'esprit de la cible"
+       },
+       {
+        "id": "21d35f9f-6ab5-5120-89bc-82cfe1e2e382",
+        "position": 3,
+        "label": "Selon le réseau le plus récent"
+       },
+       {
+        "id": "9f8f2a1b-1057-5c68-9c39-39d428dcc190",
+        "position": 4,
+        "label": "Selon les goûts du dirigeant"
+       }
+      ],
+      "correct": [
+       "26e6490d-b788-5295-bfef-c7c7b9b0d08e"
+      ],
+      "explanation": "On choisit les réseaux où se trouve la cible et où elle est réceptive au message, en nombre tenable."
+     },
+     {
+      "id": "a26fdf76-9e10-5c9d-a64e-1b17b119f676",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Pour toucher des office managers d'entreprises, quel réseau est le plus pertinent ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "407594fe-51d8-58ea-866d-0043e7a64359",
+        "position": 1,
+        "label": "TikTok"
+       },
+       {
+        "id": "241a5788-0afd-53b9-83a1-daa26806ddcc",
+        "position": 2,
+        "label": "LinkedIn"
+       },
+       {
+        "id": "ec83beba-4d3b-53f7-8ef1-cd0132e62bf3",
+        "position": 3,
+        "label": "Pinterest"
+       },
+       {
+        "id": "22d2aca9-8b09-59e8-82a2-432ac8592793",
+        "position": 4,
+        "label": "Twitch"
+       }
+      ],
+      "correct": [
+       "241a5788-0afd-53b9-83a1-daa26806ddcc"
+      ],
+      "explanation": "LinkedIn rassemble les professionnels dans un contexte de travail, idéal pour une cible B2B."
+     },
+     {
+      "id": "7efd4fcb-ff61-5b92-9a13-bd7c56507478",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Que fixe une ligne éditoriale ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1a0214c8-3d9c-564b-a1ee-82674cf16b70",
+        "position": 1,
+        "label": "Le ton"
+       },
+       {
+        "id": "7a520b0a-f3e8-5302-aaa5-b324979c850d",
+        "position": 2,
+        "label": "Les piliers de contenu"
+       },
+       {
+        "id": "acc2fd8b-bd4e-50da-af00-595d29c83fce",
+        "position": 3,
+        "label": "Le rythme de publication"
+       },
+       {
+        "id": "2922b2b3-dbda-531f-b5ff-a7db17701635",
+        "position": 4,
+        "label": "Le salaire du community manager"
+       }
+      ],
+      "correct": [
+       "1a0214c8-3d9c-564b-a1ee-82674cf16b70",
+       "7a520b0a-f3e8-5302-aaa5-b324979c850d",
+       "acc2fd8b-bd4e-50da-af00-595d29c83fce"
+      ],
+      "explanation": "La ligne éditoriale définit ton, thèmes, proportions, rythme et sujets à éviter."
+     },
+     {
+      "id": "00f08000-f62f-5949-8590-183d0fd5d25b",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Comment calcule-t-on souvent le taux d'engagement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e458b714-b4d5-507b-812c-aa175116cac8",
+        "position": 1,
+        "label": "Abonnés / publications"
+       },
+       {
+        "id": "6c20af27-6e85-5d45-8f0a-261060078305",
+        "position": 2,
+        "label": "Interactions / portée x 100"
+       },
+       {
+        "id": "bfbb8d9c-74c8-525d-b781-bc8fe0a9cbad",
+        "position": 3,
+        "label": "Clics / ventes"
+       },
+       {
+        "id": "34e29fc6-7541-536d-8d7d-709dc10d84a4",
+        "position": 4,
+        "label": "J'aime / commentaires"
+       }
+      ],
+      "correct": [
+       "6c20af27-6e85-5d45-8f0a-261060078305"
+      ],
+      "explanation": "Le taux d'engagement rapporte les interactions au nombre de personnes touchées."
+     },
+     {
+      "id": "610dee62-3189-53d5-ae36-ffb5b4f465a5",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Un avis négatif arrive. Quelle est la bonne réaction ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f0400d1e-cb16-53d9-8155-2d1ee4f0753b",
+        "position": 1,
+        "label": "Le supprimer"
+       },
+       {
+        "id": "b9f6be4e-e45c-54cc-9488-5e9e0b1762ff",
+        "position": 2,
+        "label": "Remercier, reconnaître, corriger et poursuivre en privé"
+       },
+       {
+        "id": "bc0ac684-9911-5eae-a357-0b26f9133818",
+        "position": 3,
+        "label": "Contester publiquement"
+       },
+       {
+        "id": "51a712ee-5f82-5175-948e-74d5c34e0d98",
+        "position": 4,
+        "label": "L'ignorer"
+       }
+      ],
+      "correct": [
+       "b9f6be4e-e45c-54cc-9488-5e9e0b1762ff"
+      ],
+      "explanation": "Les lecteurs jugent la réponse : une réponse calme et constructive renforce la confiance."
+     },
+     {
+      "id": "f0231e14-7022-51ad-b4a0-859f680418e0",
+      "position": 6,
+      "kind": "true_false",
+      "prompt": "Ne publier que des promotions est la meilleure façon de fidéliser une audience.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0d3b8f88-8486-53e6-9000-0ed8243b1334",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "3f6c82e3-8334-54e8-8d1d-1b9c5483a541",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "3f6c82e3-8334-54e8-8d1d-1b9c5483a541"
+      ],
+      "explanation": "Faux : la promotion permanente lasse ; on alterne savoir-faire, preuves, conseils et offres."
+     },
+     {
+      "id": "a3d05125-45ce-5c60-93d8-a8c94daee413",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Pourquoi l'email est-il un média possédé ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "854c78dd-ed19-5cce-889f-5c3867bf30fb",
+        "position": 1,
+        "label": "Il est gratuit"
+       },
+       {
+        "id": "2bc24a0b-243a-5a2e-b7cc-8922b2e0f977",
+        "position": 2,
+        "label": "La liste d'adresses appartient à l'entreprise"
+       },
+       {
+        "id": "8ab024f0-9cc8-5ff4-82c6-e5df88847773",
+        "position": 3,
+        "label": "Il est envoyé par Google"
+       },
+       {
+        "id": "1288c38e-da11-548e-915c-1f1be8d56e34",
+        "position": 4,
+        "label": "Il ne nécessite pas d'Internet"
+       }
+      ],
+      "correct": [
+       "2bc24a0b-243a-5a2e-b7cc-8922b2e0f977"
+      ],
+      "explanation": "La liste appartient à l'entreprise et l'email ne dépend pas d'un algorithme de réseau social."
+     },
+     {
+      "id": "12c52710-b5ce-5204-8929-ab891ec4dc32",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Envoyer une newsletter commerciale à des particuliers suppose en principe :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "362d0f60-c9ed-5955-b4b9-ec6350e049d8",
+        "position": 1,
+        "label": "Rien de particulier"
+       },
+       {
+        "id": "849220a1-a26a-576e-8836-33dd9db26c04",
+        "position": 2,
+        "label": "Leur consentement préalable"
+       },
+       {
+        "id": "bc09ffe3-17c3-56c1-8f6b-cf89db0231b7",
+        "position": 3,
+        "label": "Un abonnement payant"
+       },
+       {
+        "id": "b5a70ead-5228-51db-b072-ad37780714ad",
+        "position": 4,
+        "label": "Un courrier postal préalable"
+       }
+      ],
+      "correct": [
+       "849220a1-a26a-576e-8836-33dd9db26c04"
+      ],
+      "explanation": "Pour les particuliers, le consentement préalable est la règle (sauf exception des clients existants pour des produits analogues)."
+     },
+     {
+      "id": "48a2cd0e-4adf-5ccd-a580-1ee5fc8057ac",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un aimant à contacts (lead magnet) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "caebd6ba-b3fe-537b-aa95-3b3ee71fcc31",
+        "position": 1,
+        "label": "Un fichier d'adresses acheté"
+       },
+       {
+        "id": "32c9d15c-336a-55b9-af01-465b7d294c31",
+        "position": 2,
+        "label": "Un contenu utile offert en échange d'une adresse email"
+       },
+       {
+        "id": "8caae1a0-8680-5320-be27-379f067df39b",
+        "position": 3,
+        "label": "Un pop-up impossible à fermer"
+       },
+       {
+        "id": "b6da5d69-c06b-5989-b2a8-ccf3e0ab00ad",
+        "position": 4,
+        "label": "Un concours truqué"
+       }
+      ],
+      "correct": [
+       "32c9d15c-336a-55b9-af01-465b7d294c31"
+      ],
+      "explanation": "Un guide, une check-list ou un modèle offert contre l'email permet de faire grandir la liste légalement."
+     },
+     {
+      "id": "6cb73a36-5716-5a58-887d-4c0cb6ee0677",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Quels éléments rendent une newsletter efficace ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6b8a06eb-6e1e-5a3f-8d04-5a9675d1ee3c",
+        "position": 1,
+        "label": "Un objet court et précis"
+       },
+       {
+        "id": "bbb73a26-df91-537e-a444-b28905fd744d",
+        "position": 2,
+        "label": "Un contenu utile"
+       },
+       {
+        "id": "e7bac6ff-49f3-5381-9d70-d33c33deb4b3",
+        "position": 3,
+        "label": "Un seul appel à l'action principal"
+       },
+       {
+        "id": "0d9254a4-1b90-559e-a460-6f5314f84c5b",
+        "position": 4,
+        "label": "Dix offres différentes"
+       }
+      ],
+      "correct": [
+       "6b8a06eb-6e1e-5a3f-8d04-5a9675d1ee3c",
+       "bbb73a26-df91-537e-a444-b28905fd744d",
+       "e7bac6ff-49f3-5381-9d70-d33c33deb4b3"
+      ],
+      "explanation": "Utilité, clarté de l'objet et un appel à l'action principal ; trop d'offres disperse l'attention."
+     }
+    ]
+   }
+  },
+  {
+   "id": "50227079-4e14-5cc2-886e-016309ed381e",
+   "position": 4,
+   "title": "La publicité en ligne",
+   "description": "Search, réseaux sociaux, budget, ciblage et annonces.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "d4a473d8-3798-5b4e-aff8-93f19a58e17e",
+     "slug": "search-ads",
+     "title": "La publicité sur les moteurs de recherche",
+     "summary": "Enchères, mots-clés, annonces.",
+     "content_md": "## La publicité sur les moteurs de recherche\n\nLes annonces de recherche (Google Ads, Microsoft Advertising) s'affichent quand quelqu'un tape un mot-clé. Leur force : toucher une personne **au moment précis où elle a le besoin**. Claire tape « plateau petit déjeuner entreprise Lyon » : l'annonce de Grain d'Or peut apparaître en tête.\n\n## Le fonctionnement par enchères\n\nOn ne paie pas l'affichage mais le **clic** : c'est le **coût par clic** (CPC). Chaque fois qu'une annonce peut s'afficher, une **enchère** a lieu entre annonceurs. Le gagnant n'est pas seulement celui qui paie le plus : la plateforme tient compte de la **qualité** (pertinence de l'annonce par rapport à la recherche, qualité de la page d'atterrissage, taux de clic attendu). Une annonce très pertinente peut donc payer moins cher qu'un concurrent.\n\n## Choisir ses mots-clés\n\n- Privilégier les mots-clés **à forte intention** : « livraison plateau petit déjeuner entreprise » plutôt que « croissant ».\n- Utiliser des **mots-clés négatifs** pour exclure les recherches inutiles : « recette », « gratuit », « emploi », « CAP boulanger ».\n- Limiter la **zone géographique** à la zone de livraison et les **horaires** aux heures de travail si pertinent.\n\nSans mots-clés négatifs, Grain d'Or paierait des clics de personnes cherchant « recette croissant maison ».\n\n## Rédiger une annonce\n\nUne annonce de recherche comporte plusieurs titres courts et descriptions, que la plateforme combine :\n\n```text\nTitre 1 : Plateaux petit-déjeuner entreprise\nTitre 2 : Livrés demain dans tout Lyon\nTitre 3 : Boulanger artisan, fait maison\nDescription : Viennoiseries cuites la nuit, livraison à heure fixe, facture entreprise.\nCommandez en 2 minutes.\n```\n\nLa règle : reprendre le **mot-clé** dans un titre, donner un **bénéfice**, une **preuve** et un **appel à l'action**. L'annonce renvoie vers la page d'atterrissage correspondante, pas vers la page d'accueil.\n\n## À retenir\n\n- Les annonces de recherche touchent l'internaute au moment du besoin.\n- On paie au clic ; l'enchère tient compte du prix et de la qualité.\n- Mots-clés à forte intention, mots-clés négatifs, zone et horaires ciblés.\n- Une annonce reprend le mot-clé, donne un bénéfice, une preuve, un appel à l'action et renvoie vers une page dédiée.\n\n## Exercices\n\n### Exercice 1 — Mots-clés négatifs\n\nPour la campagne « plateaux séminaires » de Grain d'Or, proposez cinq mots-clés négatifs et justifiez-en deux.\n\n```solution-text\nExemples : « recette », « gratuit », « emploi », « formation », « location salle ».\n« recette » exclut les personnes qui veulent cuisiner elles-mêmes ; « location salle » exclut celles\nqui cherchent un lieu de séminaire et non un traiteur. Chaque clic inutile coûte de l'argent sans\nchance de commande.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "f2e29d32-b028-5c67-87c2-f74b0f63db3e",
+     "slug": "social-ads",
+     "title": "La publicité sur les réseaux sociaux",
+     "summary": "Ciblage, formats, objectifs.",
+     "content_md": "## La publicité sur les réseaux sociaux\n\nSur Meta (Facebook, Instagram), LinkedIn ou TikTok, la logique est différente des moteurs de recherche : la personne **ne cherche pas** le produit. La publicité doit donc **capter l'attention** dans un fil d'actualité et créer l'envie. On parle de demande **suscitée** (réseaux sociaux) par opposition à la demande **existante** (moteurs de recherche).\n\n## Le ciblage\n\nChaque plateforme propose ses propres critères :\n\n| Plateforme | Ciblage typique |\n|---|---|\n| LinkedIn | Fonction, secteur, taille d'entreprise, ancienneté |\n| Meta | Âge, localisation, centres d'intérêt, comportements |\n| TikTok | Âge, centres d'intérêt, comportements de visionnage |\n\nPour Grain d'Or, LinkedIn permet de viser exactement les « office managers » et « assistants de direction » d'entreprises de plus de 20 salariés à Lyon. C'est plus cher par clic que Meta, mais la cible est beaucoup plus précise.\n\nLe **reciblage** (*retargeting*) affiche des publicités aux personnes qui ont déjà visité le site. Il est efficace mais suppose le consentement aux cookies et doit rester discret pour ne pas être perçu comme intrusif.\n\n## Choisir l'objectif de campagne\n\nLes plateformes demandent un objectif, qui conditionne leur algorithme :\n\n- **notoriété** : montrer la publicité au plus grand nombre ;\n- **trafic** : obtenir des clics vers le site ;\n- **prospects** : collecter des contacts via un formulaire ;\n- **conversions** : obtenir des achats ou des devis (nécessite la mesure des conversions sur le site).\n\nChoisir « notoriété » quand on veut des commandes est une erreur fréquente : la plateforme optimisera l'affichage, pas les ventes.\n\n## Créer un visuel qui arrête le défilement\n\n- Une image ou vidéo **réelle** du produit, lumineuse, sans trop de texte.\n- Un message lisible en deux secondes : « Votre réunion mérite mieux qu'un croissant industriel ».\n- Un format adapté : vertical pour les stories et vidéos courtes, carré pour le fil.\n- Un appel à l'action clair : « Découvrir les plateaux ».\n\n## À retenir\n\n- Sur les réseaux sociaux, on suscite une demande qui n'existe pas encore ; il faut capter l'attention.\n- Chaque plateforme a son ciblage ; LinkedIn est précis pour le B2B.\n- L'objectif de campagne conditionne l'algorithme : choisissez celui qui correspond au résultat voulu.\n- Un visuel réel, un message court et un appel à l'action arrêtent le défilement.\n\n## Exercices\n\n### Exercice 1 — Paramétrer une campagne LinkedIn\n\nDécrivez le ciblage et l'objectif d'une campagne LinkedIn de Grain d'Or pour obtenir des demandes de devis de séminaires.\n\n```solution-text\nCiblage : localisation Lyon et 30 km autour ; fonctions « responsable RH », « chargé(e) de\ncommunication interne », « office manager » ; entreprises de 50 salariés et plus.\nObjectif : prospects (formulaire de devis intégré) ou conversions si le suivi est installé sur le site.\nVisuel : photo d'un buffet de séminaire livré, message « Séminaire jusqu'à 200 personnes, devis en 24 h ».\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "9e353504-625a-5ba6-9d57-95bafe4a4e0d",
+     "slug": "budget-campagne",
+     "title": "Budget et pilotage d'une campagne",
+     "summary": "Coût par acquisition, tests A/B.",
+     "content_md": "## Fixer un budget\n\nOn commence petit pour **apprendre**, puis on augmente ce qui marche. Yanis dispose de 600 € pour un premier mois, qu'il répartit :\n\n| Canal | Budget | Rôle |\n|---|---|---|\n| Annonces de recherche | 350 € | Capter la demande existante |\n| LinkedIn | 200 € | Toucher la cible B2B |\n| Réserve de test | 50 € | Tester un nouveau visuel |\n\n## Les indicateurs de coût\n\n- **CPM** : coût pour mille affichages ;\n- **CPC** : coût par clic ;\n- **CTR** (taux de clic) : clics divisés par affichages ;\n- **taux de conversion** : conversions divisées par clics ;\n- **CPA** (coût par acquisition) : dépense divisée par le nombre de conversions.\n\n```text\nAnnonces de recherche, un mois : 350 € dépensés, 14 000 affichages, 280 clics, 14 commandes.\nCTR = 280 / 14 000 = 2 % ; CPC = 350 / 280 = 1,25 € ; taux de conversion = 14 / 280 = 5 % ;\nCPA = 350 / 14 = 25 €.\n```\n\nLe CPA seul ne suffit pas : il faut le comparer à la **marge** réalisée. Si un plateau moyen rapporte 30 € de marge, un CPA de 25 € est rentable dès la première commande, et encore plus si le client revient.\n\n## Le test A/B\n\nUn **test A/B** compare deux versions qui ne diffèrent que d'un élément : deux titres, deux visuels, deux boutons. On répartit le budget entre les deux, puis on garde la gagnante.\n\nRègles d'or : un seul changement à la fois, un volume suffisant avant de conclure (quelques dizaines de conversions, pas trois), et une même période pour les deux versions.\n\n## Piloter chaque semaine\n\nChaque lundi, Yanis regarde : dépense, conversions, CPA par canal. Il **coupe** ce qui ne convertit pas après un essai suffisant, **renforce** ce qui fonctionne et **teste** une nouveauté. Le pilotage régulier transforme un petit budget en machine efficace.\n\n## À retenir\n\n- On commence avec un budget d'apprentissage, puis on renforce ce qui fonctionne.\n- CPM, CPC, CTR, taux de conversion et CPA décrivent la performance.\n- Le CPA se compare à la marge et à la valeur du client sur la durée.\n- Un test A/B change un seul élément, sur un volume suffisant et une même période.\n\n## Exercices\n\n### Exercice 1 — Calculer la rentabilité\n\nUne campagne LinkedIn coûte 200 € et génère 160 clics et 4 devis signés. La marge moyenne d'un séminaire est de 180 €. Calculez le CPC, le taux de conversion et le CPA, puis concluez.\n\n```solution-text\nCPC = 200 / 160 = 1,25 € ; taux de conversion = 4 / 160 = 2,5 % ; CPA = 200 / 4 = 50 €.\nAvec 180 € de marge par séminaire, chaque devis signé rapporte 130 € net de publicité : la campagne\nest rentable et mérite d'être renforcée, en continuant à tester de nouveaux visuels.\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "b8545199-42e5-588a-8784-177e6d7dbfae",
+    "title": "Quiz — La publicité en ligne",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "d442b9d2-1917-532e-85a6-75715659233e",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle est la force des annonces de recherche ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cd80ad10-039d-5e5e-bf7a-fde6a92cda33",
+        "position": 1,
+        "label": "Elles sont gratuites"
+       },
+       {
+        "id": "0d435e47-bfe5-589f-977c-5a2b081703eb",
+        "position": 2,
+        "label": "Elles touchent la personne au moment où elle a le besoin"
+       },
+       {
+        "id": "a5f07f0a-16ef-51bd-9938-5c3c9bf05e81",
+        "position": 3,
+        "label": "Elles garantissent la première place"
+       },
+       {
+        "id": "b86abe83-6117-5be6-9d9c-eaa767dc3200",
+        "position": 4,
+        "label": "Elles remplacent le site"
+       }
+      ],
+      "correct": [
+       "0d435e47-bfe5-589f-977c-5a2b081703eb"
+      ],
+      "explanation": "L'annonce s'affiche quand l'internaute tape la requête : il exprime lui-même son besoin."
+     },
+     {
+      "id": "cac1626b-ed96-5109-939f-bf76a1507697",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que signifie CPC ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "73e10284-5b80-5037-9cf3-f59fac00b38b",
+        "position": 1,
+        "label": "Coût par commande"
+       },
+       {
+        "id": "7da520fd-2cd2-55e2-a7f0-17c017ccff5e",
+        "position": 2,
+        "label": "Coût par clic"
+       },
+       {
+        "id": "fa24f709-6d8e-5264-b795-b34086d57da3",
+        "position": 3,
+        "label": "Clics par client"
+       },
+       {
+        "id": "3f99c618-d5ce-5395-bc6f-d4f5dd8c53e1",
+        "position": 4,
+        "label": "Coût par campagne"
+       }
+      ],
+      "correct": [
+       "7da520fd-2cd2-55e2-a7f0-17c017ccff5e"
+      ],
+      "explanation": "Le coût par clic est le montant payé chaque fois qu'un internaute clique sur l'annonce."
+     },
+     {
+      "id": "88ff121e-7f82-5cf8-a057-14b3841fe985",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Lors de l'enchère, l'annonceur qui gagne est :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fa9cc728-6240-51dc-a2e2-2e80773fd125",
+        "position": 1,
+        "label": "Toujours celui qui paie le plus"
+       },
+       {
+        "id": "05f55cd9-c66b-56bc-ac17-a97177be30f6",
+        "position": 2,
+        "label": "Celui qui combine enchère et qualité de l'annonce"
+       },
+       {
+        "id": "737e4450-21a1-55d2-9bf9-931b18298f0b",
+        "position": 3,
+        "label": "Le plus ancien"
+       },
+       {
+        "id": "570d7405-ec64-5236-8f63-3a675c50f817",
+        "position": 4,
+        "label": "Celui qui a le plus d'abonnés"
+       }
+      ],
+      "correct": [
+       "05f55cd9-c66b-56bc-ac17-a97177be30f6"
+      ],
+      "explanation": "La plateforme tient compte de la pertinence et de la qualité, pas seulement du montant de l'enchère."
+     },
+     {
+      "id": "09c7425f-d15b-5553-9546-d2bd5005c415",
+      "position": 4,
+      "kind": "single",
+      "prompt": "À quoi servent les mots-clés négatifs ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "94527ec3-44d0-54eb-bb15-06043f354aa5",
+        "position": 1,
+        "label": "À critiquer les concurrents"
+       },
+       {
+        "id": "1228c274-4036-5b76-bbfa-434f5f34e9c2",
+        "position": 2,
+        "label": "À exclure les recherches qui ne mèneront pas à une vente"
+       },
+       {
+        "id": "3af445b7-89ce-51da-9282-be774dcbea2f",
+        "position": 3,
+        "label": "À baisser la qualité"
+       },
+       {
+        "id": "24772968-46d1-512d-b22f-702f4d9e594a",
+        "position": 4,
+        "label": "À cibler les mauvais avis"
+       }
+      ],
+      "correct": [
+       "1228c274-4036-5b76-bbfa-434f5f34e9c2"
+      ],
+      "explanation": "Ils évitent de payer des clics inutiles, par exemple sur « recette » pour un traiteur."
+     },
+     {
+      "id": "6e581f55-77e6-5fd6-930a-45f67e7b84e0",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Sur les réseaux sociaux, la publicité doit d'abord :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d37e31b0-dee6-533c-94ab-fbb32d71033d",
+        "position": 1,
+        "label": "Répondre à une recherche"
+       },
+       {
+        "id": "cf0d0fb8-362d-5989-8ae9-ccc5c73a74db",
+        "position": 2,
+        "label": "Capter l'attention et susciter l'envie"
+       },
+       {
+        "id": "1bbd5070-fc45-5de7-9a98-78c2fd0e0107",
+        "position": 3,
+        "label": "Afficher les conditions générales"
+       },
+       {
+        "id": "9c10b231-957d-5b7a-96c8-17c2af7e0f7d",
+        "position": 4,
+        "label": "Être très longue"
+       }
+      ],
+      "correct": [
+       "cf0d0fb8-362d-5989-8ae9-ccc5c73a74db"
+      ],
+      "explanation": "La personne ne cherche pas le produit : il faut arrêter le défilement et créer une demande."
+     },
+     {
+      "id": "478182ce-8caf-52ff-9eee-c3ad2d31e39f",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quel réseau offre le ciblage par fonction et taille d'entreprise ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9dd24ea0-0c08-5e29-9f89-6e1dc87fd75a",
+        "position": 1,
+        "label": "LinkedIn"
+       },
+       {
+        "id": "bde8297f-3689-57f5-9cc9-ceaedf8cb857",
+        "position": 2,
+        "label": "Snapchat"
+       },
+       {
+        "id": "b3e891df-ca32-525f-b4c0-d217fecb6f96",
+        "position": 3,
+        "label": "YouTube"
+       },
+       {
+        "id": "5898fb04-d3fd-56a1-9116-40593e37114a",
+        "position": 4,
+        "label": "Pinterest"
+       }
+      ],
+      "correct": [
+       "9dd24ea0-0c08-5e29-9f89-6e1dc87fd75a"
+      ],
+      "explanation": "LinkedIn permet de cibler précisément par fonction, secteur et taille d'entreprise."
+     },
+     {
+      "id": "986339f2-9fe1-5947-8e07-70ab5914bcf8",
+      "position": 7,
+      "kind": "true_false",
+      "prompt": "Choisir l'objectif « notoriété » est idéal pour obtenir des commandes.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "291b4153-1d38-50a2-882a-80a44175f51e",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "a925a709-ce3a-5544-9b77-ea3ec0a5acb9",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "a925a709-ce3a-5544-9b77-ea3ec0a5acb9"
+      ],
+      "explanation": "Faux : l'algorithme optimise alors l'affichage, pas les ventes ; on choisit l'objectif conversions ou prospects."
+     },
+     {
+      "id": "964290d2-a79a-5724-81ee-8d465bfa6b4e",
+      "position": 8,
+      "kind": "single",
+      "prompt": "350 € dépensés pour 14 commandes : quel est le CPA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "04b6355d-ee44-5a1a-9fed-20285c662649",
+        "position": 1,
+        "label": "14 €"
+       },
+       {
+        "id": "f642b61d-060a-53c6-b202-9c5b0f81ac74",
+        "position": 2,
+        "label": "25 €"
+       },
+       {
+        "id": "96cc7493-b0f5-5a92-aebd-4da2c273bcc7",
+        "position": 3,
+        "label": "35 €"
+       },
+       {
+        "id": "0051beb1-7eb8-5ba1-9b5d-95494e1dab1d",
+        "position": 4,
+        "label": "4 900 €"
+       }
+      ],
+      "correct": [
+       "f642b61d-060a-53c6-b202-9c5b0f81ac74"
+      ],
+      "explanation": "CPA = dépense / conversions = 350 / 14 = 25 €."
+     },
+     {
+      "id": "5370522e-173e-5b5c-a7dc-b3181c9b3452",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Un CPA de 25 € est-il rentable si la marge par commande est de 30 € ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "617e2969-a582-5057-b1e2-de9580eacfa5",
+        "position": 1,
+        "label": "Oui, dès la première commande"
+       },
+       {
+        "id": "3c0ea8bb-b0f0-54b0-b7c5-4daa0fcea9bc",
+        "position": 2,
+        "label": "Non, jamais"
+       },
+       {
+        "id": "820f2c5d-1ea9-549d-9efc-6d87e4527650",
+        "position": 3,
+        "label": "Impossible à savoir"
+       },
+       {
+        "id": "4f499ad6-f859-5f25-8bb6-2ab6cb0b67e2",
+        "position": 4,
+        "label": "Seulement en hiver"
+       }
+      ],
+      "correct": [
+       "617e2969-a582-5057-b1e2-de9580eacfa5"
+      ],
+      "explanation": "La marge (30 €) dépasse le coût d'acquisition (25 €) ; c'est encore mieux si le client revient."
+     },
+     {
+      "id": "32d04238-e359-5832-b265-6d2efb74077a",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Quelles sont les règles d'un bon test A/B ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f130d14c-cf78-5192-ae01-c483f0312493",
+        "position": 1,
+        "label": "Un seul changement à la fois"
+       },
+       {
+        "id": "89c7f8f4-0672-5637-bfd6-c7e0bd3637eb",
+        "position": 2,
+        "label": "Un volume suffisant avant de conclure"
+       },
+       {
+        "id": "fce8834a-83ad-5fdd-b68c-b8445a28d227",
+        "position": 3,
+        "label": "La même période pour les deux versions"
+       },
+       {
+        "id": "a6ac9ed6-9091-5878-9768-fdcc4e2df3ca",
+        "position": 4,
+        "label": "Conclure après trois clics"
+       }
+      ],
+      "correct": [
+       "f130d14c-cf78-5192-ae01-c483f0312493",
+       "89c7f8f4-0672-5637-bfd6-c7e0bd3637eb",
+       "fce8834a-83ad-5fdd-b68c-b8445a28d227"
+      ],
+      "explanation": "Un test fiable isole une variable, attend un volume suffisant et compare des périodes identiques."
+     }
+    ]
+   }
+  },
+  {
+   "id": "e703fe7d-8096-5927-a808-7ec5907fb4ce",
+   "position": 5,
+   "title": "Mesurer et piloter",
+   "description": "Indicateurs, analyse, éthique et mini-projet de plan marketing.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "61064fbb-74a8-5a14-9eb3-826ba7dc8f38",
+     "slug": "indicateurs",
+     "title": "Les indicateurs clés",
+     "summary": "Trafic, conversion, CAC, valeur client.",
+     "content_md": "## Mesurer pour décider\n\n« Ce qui ne se mesure pas ne s'améliore pas. » Le marketing digital produit énormément de données ; le risque est de s'y noyer. La solution : choisir quelques **indicateurs clés de performance** (KPI) reliés aux objectifs.\n\n## Fixer des objectifs SMART\n\nUn objectif utile est **SMART** : spécifique, mesurable, atteignable, réaliste, temporellement défini.\n\n```text\nFlou : « Développer les ventes aux entreprises. »\nSMART : « Obtenir 40 commandes de plateaux entreprise par mois d'ici le 30 juin,\ncontre 12 aujourd'hui. »\n```\n\n## Les indicateurs par étape du parcours\n\n| Étape | Indicateurs |\n|---|---|\n| Découverte | Portée, affichages, visites du site, abonnés |\n| Considération | Pages vues, temps passé, téléchargements du guide |\n| Conversion | Taux de conversion, nombre de commandes, CPA |\n| Fidélisation | Taux de réachat, avis, désinscriptions |\n\n## Deux indicateurs essentiels\n\nLe **coût d'acquisition client** (CAC) : tout ce qu'on dépense en marketing et en vente sur une période, divisé par le nombre de nouveaux clients.\n\nLa **valeur vie client** (en anglais *customer lifetime value*, CLV) : ce que rapporte un client sur toute sa relation avec l'entreprise.\n\n```text\nClaire commande en moyenne 2 plateaux par mois, avec 30 € de marge chacun, pendant 18 mois.\nValeur vie client (en marge) = 2 x 30 x 18 = 1 080 €.\n```\n\nSi le CAC est de 60 €, chaque nouvelle cliente comme Claire est très rentable. La règle souvent citée : la valeur vie client doit dépasser **largement** le CAC (un rapport de 3 pour 1 est un repère fréquent).\n\n## Les outils de mesure\n\n- **Outil d'analyse d'audience** (Google Analytics, Matomo et autres) : visites, sources de trafic, conversions. Il doit respecter le RGPD (consentement ou configuration exemptée selon les recommandations de la CNIL).\n- **Statistiques des réseaux sociaux** et des plateformes publicitaires.\n- **Google Search Console** : requêtes et positions en référencement naturel.\n- Les **paramètres UTM** ajoutés aux liens indiquent d'où vient chaque visiteur (newsletter, post LinkedIn, annonce).\n\n## À retenir\n\n- Choisissez quelques KPI reliés à des objectifs SMART.\n- Chaque étape du parcours a ses indicateurs.\n- Le CAC doit être nettement inférieur à la valeur vie client.\n- Outils d'analyse respectueux du RGPD, Search Console et liens UTM permettent d'attribuer les résultats.\n\n## Exercices\n\n### Exercice 1 — Calculer CAC et valeur vie client\n\nEn mars, Grain d'Or dépense 900 € en marketing et gagne 15 nouveaux clients entreprises. Un client moyen commande 1,5 plateau par mois, avec 30 € de marge, pendant 12 mois. Calculez le CAC, la valeur vie client et leur rapport.\n\n```solution-text\nCAC = 900 / 15 = 60 €.\nValeur vie client = 1,5 x 30 x 12 = 540 €.\nRapport = 540 / 60 = 9 : chaque client rapporte neuf fois ce qu'il a coûté à acquérir. Grain d'Or\npeut investir davantage en acquisition.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "19bf69ce-ca67-5ec4-8729-82646253cd8b",
+     "slug": "analyser-ajuster",
+     "title": "Analyser et ajuster",
+     "summary": "Tunnel, cohortes, décisions.",
+     "content_md": "## Le tunnel de conversion\n\nLe **tunnel** décrit le nombre de personnes à chaque étape, de la visite à l'achat. Yanis analyse un mois :\n\n```text\nVisites de la page plateaux  : 2 000\nClic sur « Composer »        :   600  (30 %)\nPanier complété              :   180  (30 %)\nCommande validée             :    45  (25 %)\n```\n\nL'étape où l'on perd le plus en proportion mérite l'attention en priorité. Ici, 75 % des paniers complétés n'aboutissent pas : Yanis découvre que le paiement par carte est obligatoire alors que les entreprises préfèrent la facture. Ajouter le paiement sur facture fait passer ce taux à 45 % le mois suivant.\n\n## Les sources de trafic\n\nL'outil d'analyse répartit les visiteurs par source : recherche naturelle, recherche payante, réseaux sociaux, emails, accès direct, sites référents. Comparer les **taux de conversion par source** évite des erreurs :\n\n| Source | Visites | Commandes | Conversion |\n|---|---|---|---|\n| Recherche payante | 600 | 24 | 4 % |\n| LinkedIn | 300 | 9 | 3 % |\n| Instagram | 700 | 4 | 0,6 % |\n| Newsletter | 150 | 8 | 5,3 % |\n\nInstagram apporte beaucoup de visites mais peu de commandes : il joue un rôle de notoriété. La newsletter convertit le mieux : faire grandir la liste devient une priorité.\n\n## Attention aux conclusions hâtives\n\n- Un client voit souvent plusieurs canaux avant d'acheter : le dernier clic n'est pas le seul responsable.\n- Un mois de données peut être trompeur (vacances, événements) ; comparez sur des périodes similaires.\n- Une hausse simultanée n'est pas une cause : vérifiez avant de tout investir sur un canal.\n\n## Éthique et confiance\n\nUn marketing durable repose sur la confiance : pas de faux avis (c'est interdit), pas de fausse urgence (« plus que 2 places ! » si c'est faux), des prix affichés clairement, une désinscription facile. Les **pratiques commerciales trompeuses** sont sanctionnées par le Code de la consommation, et la confiance perdue se regagne difficilement.\n\n## À retenir\n\n- Le tunnel de conversion montre où se perdent les visiteurs ; on corrige l'étape la plus faible.\n- On compare les taux de conversion par source pour donner un rôle à chaque canal.\n- Plusieurs canaux contribuent à un achat ; on évite les conclusions hâtives.\n- Pas de faux avis ni de fausse urgence : la confiance est un actif.\n\n## Exercices\n\n### Exercice 1 — Lire un tunnel\n\nUn tunnel montre : 5 000 visites, 500 ajouts au panier (10 %), 400 paniers commencés à payer (80 %), 100 commandes (25 %). Quelle étape corriger en priorité et quelles hypothèses vérifier ?\n\n```solution-text\nL'étape de paiement est la plus faible : seulement 25 % des paiements commencés aboutissent.\nHypothèses : frais de livraison découverts trop tard, moyens de paiement inadaptés (pas de facture),\ncréation de compte obligatoire, bug sur mobile, formulaire trop long. Le passage visite vers panier\n(10 %) est aussi à surveiller, mais il est plus normal qu'une partie des visiteurs ne fasse que regarder.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "e0c7cfb0-abe5-549b-ae27-b92d3d113ffe",
+     "slug": "mini-projet",
+     "title": "Mini-projet : votre plan marketing",
+     "summary": "Un plan sur 90 jours pour Grain d'Or.",
+     "content_md": "## Le mini-projet\n\nVous allez rédiger le **plan marketing sur 90 jours** de Grain d'Or (ou d'une entreprise de votre choix). C'est l'exercice qui rassemble toute la formation. Comptez environ deux heures.\n\n## Étape 1 : diagnostic (une demi-page)\n\n- La cible prioritaire et un persona.\n- Deux concurrents et l'espace de positionnement.\n- La phrase de positionnement et la proposition de valeur (titre, trois preuves, appel à l'action).\n\n## Étape 2 : objectifs\n\nDeux ou trois objectifs SMART, par exemple : « 40 commandes entreprise par mois d'ici 90 jours » ; « 300 abonnés à la newsletter » ; « note Google supérieure à 4,7 avec 80 avis ».\n\n## Étape 3 : canaux et actions\n\n| Canal | Rôle | Actions sur 90 jours |\n|---|---|---|\n| Site | Conversion | Page plateaux optimisée, paiement sur facture, formulaire court |\n| SEO local | Découverte | Fiche Google complète, 2 articles par mois |\n| LinkedIn | Découverte B2B | 2 posts par semaine, campagne prospects |\n| Annonces de recherche | Demande existante | Campagne sur 20 mots-clés à forte intention |\n| Emailing | Fidélisation | Guide téléchargeable, scénario de 4 emails, newsletter mensuelle |\n\n## Étape 4 : budget et indicateurs\n\nRépartissez le budget (par exemple 600 € par mois) et choisissez cinq KPI avec une valeur cible : CPA, taux de conversion, nombre de commandes, abonnés, avis.\n\n## Étape 5 : calendrier et pilotage\n\nUn tableau semaine par semaine des actions, et un rendez-vous de pilotage hebdomadaire : regarder les KPI, couper, renforcer, tester.\n\n```text\nSemaines 1-2  : page plateaux, paiement sur facture, fiche Google complète\nSemaines 3-4  : guide téléchargeable, scénario de 4 emails, premiers posts LinkedIn\nSemaines 5-8  : campagne de recherche, campagne LinkedIn prospects, 4 articles\nSemaines 9-12 : tests A/B, renforcement des meilleures campagnes, bilan et plan suivant\n```\n\nÀ la fin des 90 jours, comparez les résultats aux objectifs, notez ce qui a fonctionné, et préparez le plan du trimestre suivant.\n\n## À retenir\n\n- Un plan marketing relie diagnostic, objectifs SMART, canaux, budget et indicateurs.\n- Chaque canal a un rôle précis dans le parcours client.\n- Le pilotage hebdomadaire fait progresser le plan.\n\n## Corrigé indicatif\n\n```solution-text\nUn plan réussi tient en 3 à 4 pages : un persona crédible ; un positionnement en une phrase ;\ndes objectifs chiffrés et datés ; un tableau des canaux avec un rôle chacun ; un budget réparti\navec une réserve de test ; 5 KPI avec valeurs cibles (par exemple CPA inférieur à 30 €, conversion\nde la page plateaux supérieure à 3 %) ; un calendrier réaliste et une routine de pilotage.\nErreurs fréquentes : trop de canaux, objectifs non chiffrés, aucun indicateur de conversion.\n```\n\nBravo : vous disposez maintenant d'une méthode complète pour développer une activité en ligne.",
+     "duration_minutes": 45,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "9d022931-11b1-5dc9-9b14-2f3bbe9d63c6",
+    "title": "Quiz — Mesurer et piloter",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "17be7847-0e7b-50a1-af88-e585704163c0",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel objectif est SMART ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "eca5d27d-8f2e-518d-af3b-875c9922dbfe",
+        "position": 1,
+        "label": "Vendre plus"
+       },
+       {
+        "id": "fda14c52-60e9-5fe6-b125-5540d2120038",
+        "position": 2,
+        "label": "40 commandes entreprise par mois d'ici le 30 juin"
+       },
+       {
+        "id": "fe1b1b91-e8fb-5b22-9b22-f4acbc8f634b",
+        "position": 3,
+        "label": "Être connu"
+       },
+       {
+        "id": "edcfc647-9d0d-5e66-96e2-9c6ec0a12f87",
+        "position": 4,
+        "label": "Faire mieux que l'an dernier"
+       }
+      ],
+      "correct": [
+       "fda14c52-60e9-5fe6-b125-5540d2120038"
+      ],
+      "explanation": "Il est spécifique, mesurable, atteignable, réaliste et daté."
+     },
+     {
+      "id": "e047053d-70ab-5748-aa7c-e8d3d30b8c2d",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Le taux de réachat est un indicateur de quelle étape ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7c45097f-a09d-5929-a104-72e2bbd8bce1",
+        "position": 1,
+        "label": "Découverte"
+       },
+       {
+        "id": "dec4bfb1-e21b-5754-8d26-c462324c8ece",
+        "position": 2,
+        "label": "Considération"
+       },
+       {
+        "id": "57f86034-c4b0-5a38-811e-653e9f8368b7",
+        "position": 3,
+        "label": "Conversion"
+       },
+       {
+        "id": "40f66c63-705c-5db7-9854-0d75bb449d57",
+        "position": 4,
+        "label": "Fidélisation"
+       }
+      ],
+      "correct": [
+       "40f66c63-705c-5db7-9854-0d75bb449d57"
+      ],
+      "explanation": "Le réachat mesure la fidélité des clients après une première commande."
+     },
+     {
+      "id": "a89ad90e-54d6-5097-abff-64c93404895f",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Comment calcule-t-on le coût d'acquisition client (CAC) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8530ed25-51e5-5ae1-bdc8-5041c6250a1e",
+        "position": 1,
+        "label": "Chiffre d'affaires / clients"
+       },
+       {
+        "id": "4ffd9181-6579-5fa2-bdac-b43fdd69ca7e",
+        "position": 2,
+        "label": "Dépenses marketing et vente / nouveaux clients"
+       },
+       {
+        "id": "453a7c6b-95af-56f5-940d-0676782947b6",
+        "position": 3,
+        "label": "Clics / affichages"
+       },
+       {
+        "id": "e25625ec-eeb4-55db-94c5-e7895a92d62b",
+        "position": 4,
+        "label": "Marge / commandes"
+       }
+      ],
+      "correct": [
+       "4ffd9181-6579-5fa2-bdac-b43fdd69ca7e"
+      ],
+      "explanation": "Le CAC rapporte les dépenses d'acquisition au nombre de nouveaux clients sur la période."
+     },
+     {
+      "id": "37030fe4-246f-51f9-b7bf-90b075f9a13e",
+      "position": 4,
+      "kind": "single",
+      "prompt": "2 plateaux par mois, 30 € de marge, pendant 18 mois : valeur vie client ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "16d2e1ce-0946-5458-9e41-cba1e546c8ae",
+        "position": 1,
+        "label": "60 €"
+       },
+       {
+        "id": "fd7b0c9b-b07a-5626-a516-0ed48456b72c",
+        "position": 2,
+        "label": "540 €"
+       },
+       {
+        "id": "801df5ec-06b1-5879-b843-8e9448350bd3",
+        "position": 3,
+        "label": "1 080 €"
+       },
+       {
+        "id": "e2688a30-4515-530d-992d-26f3f487fe85",
+        "position": 4,
+        "label": "3 600 €"
+       }
+      ],
+      "correct": [
+       "801df5ec-06b1-5879-b843-8e9448350bd3"
+      ],
+      "explanation": "2 x 30 x 18 = 1 080 € de marge sur toute la relation."
+     },
+     {
+      "id": "81b0d2a0-9036-5a48-a8a9-df369f1d5c6c",
+      "position": 5,
+      "kind": "single",
+      "prompt": "À quoi servent les paramètres UTM ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "075b86aa-966e-550c-9e30-06b336947b1e",
+        "position": 1,
+        "label": "À accélérer le site"
+       },
+       {
+        "id": "fdca5a99-d07a-5ea5-8f0f-e2fb1f43526b",
+        "position": 2,
+        "label": "À identifier la source de chaque visiteur"
+       },
+       {
+        "id": "a3d664a5-a87c-5eb2-8de9-8737d7b23e12",
+        "position": 3,
+        "label": "À crypter les emails"
+       },
+       {
+        "id": "2938fb00-cc87-5c31-81d3-0594a075c696",
+        "position": 4,
+        "label": "À traduire les pages"
+       }
+      ],
+      "correct": [
+       "fdca5a99-d07a-5ea5-8f0f-e2fb1f43526b"
+      ],
+      "explanation": "Ajoutés aux liens, ils indiquent si le visiteur vient de la newsletter, d'un post ou d'une annonce."
+     },
+     {
+      "id": "b5367279-70e7-5177-bdec-383e9bd911ae",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Dans un tunnel de conversion, quelle étape corriger en priorité ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "505d8e21-10b9-5ec7-8700-5a027f6c2249",
+        "position": 1,
+        "label": "La première"
+       },
+       {
+        "id": "4cdb649b-9e25-5f82-a9f1-4d5655c8b91c",
+        "position": 2,
+        "label": "Celle où l'on perd le plus en proportion"
+       },
+       {
+        "id": "6f2e3877-e15c-5dc7-a95c-b71e332bd6a4",
+        "position": 3,
+        "label": "La dernière, toujours"
+       },
+       {
+        "id": "d62bf4d7-430f-56a6-b904-5c16ca4bf6ab",
+        "position": 4,
+        "label": "Aucune"
+       }
+      ],
+      "correct": [
+       "4cdb649b-9e25-5f82-a9f1-4d5655c8b91c"
+      ],
+      "explanation": "L'étape la plus faible en proportion offre le plus grand gain potentiel."
+     },
+     {
+      "id": "4661ce3a-f045-57ed-a4c1-631e5be0f98d",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Instagram apporte beaucoup de visites mais peu de commandes. On en conclut :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "eff3549f-ab76-5d34-b7db-71df546df7a5",
+        "position": 1,
+        "label": "Qu'il faut le supprimer"
+       },
+       {
+        "id": "c529d864-aa16-5e5d-9528-d8cee4c7b5f3",
+        "position": 2,
+        "label": "Qu'il joue surtout un rôle de notoriété"
+       },
+       {
+        "id": "5156283e-1b8b-51fc-9fcf-744bab2b8656",
+        "position": 3,
+        "label": "Que le site est en panne"
+       },
+       {
+        "id": "c7e943b2-ce75-52f3-a957-6c2d913b0674",
+        "position": 4,
+        "label": "Qu'il faut doubler le budget"
+       }
+      ],
+      "correct": [
+       "c529d864-aa16-5e5d-9528-d8cee4c7b5f3"
+      ],
+      "explanation": "Chaque canal a un rôle ; Instagram contribue à la découverte même s'il convertit peu directement."
+     },
+     {
+      "id": "78a9db5a-6fef-550d-86fe-a47db3eb5ab9",
+      "position": 8,
+      "kind": "true_false",
+      "prompt": "Le dernier canal cliqué avant l'achat est le seul responsable de la vente.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "efd0e229-7151-5a54-b8bf-7d8d2cacb76f",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "a95749b9-b81d-5982-8d91-1a6518ee4920",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "a95749b9-b81d-5982-8d91-1a6518ee4920"
+      ],
+      "explanation": "Faux : un client voit souvent plusieurs canaux avant d'acheter ; le dernier clic n'explique pas tout."
+     },
+     {
+      "id": "49b2aba5-5047-5fbe-aca5-78b80f8a0d72",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quelles pratiques sont interdites ou trompeuses ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a1d940c4-4ad9-5ac4-847f-a835abb33529",
+        "position": 1,
+        "label": "Publier de faux avis"
+       },
+       {
+        "id": "7c471c03-f443-50fd-bd41-3315f86338e9",
+        "position": 2,
+        "label": "Afficher une fausse urgence"
+       },
+       {
+        "id": "86427d11-ebfd-5843-8a09-c1e312c50b7d",
+        "position": 3,
+        "label": "Cacher des frais jusqu'au paiement"
+       },
+       {
+        "id": "eed66c0f-8dc4-5a31-bca6-2b8403319285",
+        "position": 4,
+        "label": "Répondre poliment aux critiques"
+       }
+      ],
+      "correct": [
+       "a1d940c4-4ad9-5ac4-847f-a835abb33529",
+       "7c471c03-f443-50fd-bd41-3315f86338e9",
+       "86427d11-ebfd-5843-8a09-c1e312c50b7d"
+      ],
+      "explanation": "Faux avis, fausse urgence et frais cachés relèvent des pratiques commerciales trompeuses."
+     },
+     {
+      "id": "118a0433-8c5f-5e8c-a108-95287c58960c",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Que doit contenir un plan marketing sur 90 jours ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a53c7fba-80cc-5679-9949-a3452c15041d",
+        "position": 1,
+        "label": "Des objectifs SMART"
+       },
+       {
+        "id": "333eb342-ce88-58b7-9f0a-70e20c1ce517",
+        "position": 2,
+        "label": "Un rôle pour chaque canal"
+       },
+       {
+        "id": "c17f714e-ec12-57d8-91b6-ebe780885a5c",
+        "position": 3,
+        "label": "Un budget et des KPI"
+       },
+       {
+        "id": "9aa2e16e-c840-5b21-bd64-bc5579c8a532",
+        "position": 4,
+        "label": "Une liste de tous les réseaux existants"
+       }
+      ],
+      "correct": [
+       "a53c7fba-80cc-5679-9949-a3452c15041d",
+       "333eb342-ce88-58b7-9f0a-70e20c1ce517",
+       "c17f714e-ec12-57d8-91b6-ebe780885a5c"
+      ],
+      "explanation": "Diagnostic, objectifs, canaux avec un rôle, budget, indicateurs et calendrier forment un plan complet."
+     }
+    ]
+   }
+  }
+ ]
+}
