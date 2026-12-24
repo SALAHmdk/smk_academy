@@ -166,3 +166,9 @@ import Arbeitnow arrêté, enregistrement réservé à Premium, ajout puis chang
 candidature invisible et non supprimable par un autre compte, suppression par le titulaire ; 2 tests unitaires des liens
 de recherche ; typecheck, lint, 47 tests, build OK.
 **Non exécutés** : ouverture réelle des 9 liens de recherche sur chaque site et parcours /emplois/candidatures sur Render.
+
+## 24/12/2026 (soir) — Compétences manquantes par métier (SMK Premium)
+
+**Exécutés** : 4 tests unitaires (`src/lib/careers.test.ts` : à acquérir, en cours, acquise par quiz ou examen, métiers
+sans doublon) ; typecheck, lint, 51 tests, build OK. Aucune migration : lecture des données existantes sous RLS.
+**Non exécutés** : parcours /emplois/competences sur Render avec un compte Premium ayant une progression.

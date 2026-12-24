@@ -13,7 +13,7 @@ type Props = { searchParams: Promise<{ q?: string; ville?: string; contrat?: str
 
 const PREMIUM_SOON = [
   "Alertes emploi personnalisées",
-  "Analyse de compatibilité profil-offre et compétences manquantes",
+  "Analyse de compatibilité avec une offre précise",
   "Aide au CV et aux lettres de motivation",
   "Simulations d'entretien",
 ];
@@ -122,6 +122,10 @@ export default async function JobsPage({ searchParams }: Props) {
           Disponible : toutes les formations, l&apos;examen final avec attestation de réussite et le{" "}
           <Link href="/emplois/candidatures" className="text-blue">
             suivi de vos candidatures
+          </Link>
+          , ainsi que l&apos;
+          <Link href="/emplois/competences" className="text-blue">
+            analyse des compétences manquantes pour votre métier
           </Link>
           .
         </p>
