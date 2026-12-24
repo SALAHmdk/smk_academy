@@ -1,7 +1,7 @@
 "use client";
 
 import { useActionState, useState } from "react";
-import { submitQuiz, type QuizState } from "@/app/actions/learning";
+import { submitFinalExam, submitQuiz, type QuizState } from "@/app/actions/learning";
 import type { QuestionKind } from "@/lib/learning";
 import { PendingLabel } from "@/components/pending";
 
@@ -21,8 +21,9 @@ const KIND_HINT: Record<QuestionKind, string> = {
   true_false: "Vrai ou faux",
 };
 
-export function QuizForm({ quizId, questions }: { quizId: string; questions: QuizQuestion[] }) {
-  const [state, action, pending] = useActionState<QuizState, FormData>(submitQuiz, {});
+export function QuizForm({ quizId, questions, exam = false }: { quizId: string; questions: QuizQuestion[]; exam?: boolean }) {
+  // exam : quizId porte l'identifiant de la tentative d'examen final, corrigée par submit_final_exam.
+  const [state, action, pending] = useActionState<QuizState, FormData>(exam ? submitFinalExam : submitQuiz, {});
   const [answered, setAnswered] = useState<Record<string, number>>({});
   const answeredCount = Object.values(answered).filter((n) => n > 0).length;
   const remaining = questions.length - answeredCount;

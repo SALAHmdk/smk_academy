@@ -63,3 +63,34 @@ export async function submitQuiz(_prev: QuizState, form: FormData): Promise<Quiz
   revalidatePath("/tableau-de-bord");
   redirect(`/resultats/${(data as { id: string }).id}`);
 }
+
+// ---------------------------------------------------------------------------
+// Examen final (SMK Premium) : tirage, correction et attestation calculés en base.
+// ---------------------------------------------------------------------------
+export async function startFinalExam(form: FormData): Promise<void> {
+  await requireUser();
+  const courseId = uuid.safeParse(form.get("courseId"));
+  const slug = internalPath.safeParse(`/${form.get("slug") ?? ""}`);
+  if (!courseId.success || !slug.success) redirect("/formations");
+  const supabase = await createClient();
+  const { data, error } = await supabase.rpc("start_final_exam", { p_course_id: courseId.data });
+  if (error || !data) {
+    const reason = error?.code === "54000" ? "limite" : error?.code === "42501" ? "premium" : "indisponible";
+    redirect(`/formations${slug.data}/examen?erreur=${reason}`);
+  }
+  redirect(`/examens/${(data as { id: string }).id}`);
+}
+
+export async function submitFinalExam(_prev: QuizState, form: FormData): Promise<QuizState> {
+  await requireUser();
+  const parsed = quizSubmissionSchema.safeParse({ quizId: form.get("quizId"), answers: answersFromFormData(form) });
+  if (!parsed.success) return { error: "Réponses invalides. Rechargez la page et réessayez." };
+  const supabase = await createClient();
+  const { error } = await supabase.rpc("submit_final_exam", {
+    p_attempt_id: parsed.data.quizId,
+    p_answers: parsed.data.answers,
+  });
+  if (error) return { error: "L'examen n'a pas pu être corrigé (déjà envoyé ou introuvable)." };
+  revalidatePath("/tableau-de-bord");
+  redirect(`/examens/${parsed.data.quizId}`);
+}

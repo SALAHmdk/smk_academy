@@ -150,6 +150,14 @@ export default async function CoursePage({ params }: Props) {
                 {done === 0 ? "Commencer la première leçon" : "Reprendre ma formation"}
               </Link>
             ) : null}
+            {!upcoming && (
+              <p className="mt-3 text-sm text-ink-2">
+                <Link href={`/formations/${slug}/examen`} className="text-blue">
+                  Examen final et attestation de réussite
+                </Link>{" "}
+                (SMK Premium)
+              </p>
+            )}
             {!upcoming && course.is_premium && !hasPremium && (
               <p className="mt-3 text-sm text-ink-2">
                 {course.free_modules > 0 ? "Les modules de découverte sont offerts. " : ""}La suite est incluse dans{" "}

@@ -119,6 +119,16 @@ export type Database = {
           },
         ];
       };
+      exam_attempts: {
+        Row: {
+          id: string; user_id: string; course_id: string; question_ids: string[]; started_at: string;
+          submitted_at: string | null; score_20: number | null; passed: boolean | null; corrections: Json | null;
+          certificate_code: string | null;
+        };
+        Insert: never;
+        Update: never;
+        Relationships: [];
+      };
       app_settings: {
         Row: { key: string; value: Json; updated_at: string };
         Insert: never;
@@ -411,6 +421,10 @@ export type Database = {
       admin_conversion_stats: { Args: never; Returns: Json };
       admin_set_jobs_settings: { Args: { p_limit: number; p_metered: string[] }; Returns: undefined };
       jobs_quota: { Args: never; Returns: Json };
+      start_final_exam: { Args: { p_course_id: string }; Returns: Json };
+      exam_questions: { Args: { p_attempt_id: string }; Returns: Json };
+      submit_final_exam: { Args: { p_attempt_id: string; p_answers: Json }; Returns: Json };
+      verify_certificate: { Args: { p_code: string }; Returns: Json };
       job_open: { Args: { p_job_id: string }; Returns: Json };
       jobs_search: {
         Args: { p_q?: string; p_contract?: string; p_remote?: boolean };
