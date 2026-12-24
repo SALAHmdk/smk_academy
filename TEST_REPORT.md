@@ -172,3 +172,10 @@ de recherche ; typecheck, lint, 47 tests, build OK.
 **Exécutés** : 4 tests unitaires (`src/lib/careers.test.ts` : à acquérir, en cours, acquise par quiz ou examen, métiers
 sans doublon) ; typecheck, lint, 51 tests, build OK. Aucune migration : lecture des données existantes sous RLS.
 **Non exécutés** : parcours /emplois/competences sur Render avec un compte Premium ayant une progression.
+
+## 24/12/2026 (soir) — Offres affichées directement et 15 sites
+
+**Exécutés** : 4 tests de normalisation et de fusion des flux (France Travail, Adzuna, Remotive, Jobicy : contrats,
+liens https uniquement, doublons, tri) ; format réel de l'API Jobicy vérifié ; typecheck, lint, 55 tests, build OK.
+**Non exécutés** : appels réels depuis Render (le bac à sable n'a pas accès à ces API) ; France Travail et Adzuna
+inactifs tant que leurs clés ne sont pas dans Render ; format Remotive non vérifié (robots.txt bloque la lecture).

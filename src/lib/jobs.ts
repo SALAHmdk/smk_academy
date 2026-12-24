@@ -54,6 +54,12 @@ export function jobSearchLinks(q: string, ville: string, contrat: string): JobSi
     { name: "Apec", note: "Cadres et jeunes diplômés", url: `https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=${e(what)}` },
     { name: "JobTeaser", note: "Stages et premiers emplois étudiants", url: `https://www.jobteaser.com/fr/job-offers?q=${e(what)}` },
     { name: "Glassdoor", note: "Offres et avis d'employés", url: `https://www.glassdoor.fr/Emploi/emplois.htm?sc.keyword=${e(what)}` },
+    { name: "La bonne alternance", note: "Service public de l'alternance", url: "https://labonnealternance.apprentissage.beta.gouv.fr/recherche" },
+    { name: "Jobijoba", note: "Agrégateur d'offres françaises", url: `https://www.jobijoba.com/fr/query/?what=${e(what)}&where=${e(where)}` },
+    { name: "Meteojob", note: "Offres et alertes par métier", url: `https://www.meteojob.com/jobs?what=${e(what)}&where=${e(where)}` },
+    { name: "Monster", note: "Offres en France et à l'étranger", url: `https://www.monster.fr/emploi/recherche?q=${e(what)}&where=${e(where)}` },
+    { name: "Cadremploi", note: "Postes de cadres et d'ingénieurs", url: `https://www.cadremploi.fr/emploi/liste_offres?motscles=${e(what)}` },
+    { name: "Free-Work", note: "Missions et emplois tech et IT", url: `https://www.free-work.com/fr/tech-it/jobs?query=${e(what)}` },
   ];
 }
 
