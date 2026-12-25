@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-75 formations publiées. 6 gratuites en entier, 69 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+76 formations publiées. 6 gratuites en entier, 70 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -579,6 +579,14 @@ Débouchés visés : .
 - Prérequis : Aucun prérequis
 - Programme : 1. Se lancer à l'international → 2. Négocier et contractualiser → 3. Transport et douane → 4. Paiements et change → 5. Risques, fiscalité et mise en pratique
 - Compétences acquises : Choisir un marché et un mode d'accès à l'international; Négocier et rédiger les éléments clés d'un contrat international; Choisir un Incoterm et organiser le transport; Préparer une opération douanière; Sécuriser un paiement international et gérer le risque de change
+
+### Accueil client et tourisme
+
+- Statut : **Premium** — module de découverte offert : « Les fondamentaux de l'accueil »
+- Niveau : Débutant · durée estimée : 5 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Les fondamentaux de l'accueil → 2. Communiquer avec le client → 3. Informer et servir → 4. Réclamations et qualité → 5. L'accueil international
+- Compétences acquises : Adopter une posture d'accueil professionnelle; Accueillir un client en face à face, au téléphone et par écrit; Conseiller et informer les visiteurs; Traiter une réclamation avec méthode; Communiquer en situation multilingue et interculturelle
 
 ## design-creation
 

@@ -1,0 +1,1904 @@
+{
+ "course": {
+  "slug": "accueil-tourisme",
+  "title": "Accueil client et tourisme",
+  "subtitle": "Les bons réflexes de l'accueil.",
+  "description": "Développez les compétences essentielles de l'accueil : posture professionnelle, accueil physique et téléphonique, communication écrite, découverte des besoins, conseil et information touristique, traitement des réclamations, situations multilingues et interculturelles, accessibilité et fidélisation. Vous suivez Sofia, réceptionniste dans un hôtel d'une ville touristique. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 300,
+  "objectives": [
+   "Adopter une posture d'accueil professionnelle",
+   "Accueillir un client en face à face, au téléphone et par écrit",
+   "Conseiller et informer les visiteurs",
+   "Traiter une réclamation avec méthode",
+   "Communiquer en situation multilingue et interculturelle"
+  ],
+  "prerequisites": [
+   "Aucun prérequis"
+  ],
+  "is_premium": true,
+  "position": 90,
+  "status": "published",
+  "id": "be0485be-6e86-5334-8f48-75107c7f4b5c",
+  "category_slug": "business-entrepreneuriat",
+  "topic": "Tourisme",
+  "cover_label": "Tour"
+ },
+ "modules": [
+  {
+   "id": "966b6da8-eef6-5005-9ff8-7bb5aa8bb2c0",
+   "position": 1,
+   "title": "Les fondamentaux de l'accueil",
+   "description": "Enjeux, posture professionnelle et accueil physique.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "f07f67b5-9687-547c-817d-5b4dc138f750",
+     "slug": "importance",
+     "title": "L'importance de l'accueil",
+     "summary": "Enjeux, métiers, qualités.",
+     "content_md": "## L'importance de l'accueil\n\nL'**accueil** est le premier contact entre un client et un établissement. En quelques secondes, le client se forge une **première impression** qui influence toute son expérience : un accueil chaleureux fait oublier une chambre un peu petite ; un accueil froid gâche un séjour dans une chambre parfaite.\n\nÀ l'Hôtel des Remparts, Sofia est souvent la première et la dernière personne que voient les clients. Elle représente l'image de tout l'établissement.\n\n## Les enjeux de l'accueil\n\n- **La satisfaction** du client et son envie de revenir.\n- **La réputation** : les clients partagent leur expérience sur les plateformes d'avis, qui influencent fortement les futurs clients dans le tourisme.\n- **Le chiffre d'affaires** : un client bien accueilli consomme davantage (petit-déjeuner, bar, prolongation) et recommande l'établissement.\n- **L'ambiance de travail** : un accueil de qualité crée des relations plus sereines.\n\n## Les métiers de l'accueil dans le tourisme\n\n| Métier | Missions |\n|---|---|\n| **Réceptionniste** | Arrivées et départs, réservations, facturation, informations |\n| **Concierge** | Services personnalisés : réservations de restaurants, spectacles, transports |\n| **Agent d'accueil touristique** | Information des visiteurs dans un office de tourisme |\n| **Guide-conférencier** | Visites commentées (métier réglementé pour certains sites) |\n| **Hôte ou hôtesse d'accueil** | Accueil dans les musées, sites, salons, événements |\n| **Agent de réservation** | Gestion des réservations à distance |\n\nLes compétences abordées dans cette formation sont communes à tous ces métiers, et utiles dans tout métier en contact avec la clientèle.\n\n## Les qualités attendues\n\n- **Le sens du service** : aimer aider et faire plaisir.\n- **L'écoute** et l'**empathie** : comprendre les besoins et les émotions du client.\n- **La patience** et la **maîtrise de soi**, même face à un client difficile.\n- **La rigueur** : réservations, facturation, informations exactes.\n- **La réactivité** et l'**adaptabilité** : imprévus, demandes inhabituelles.\n- **La discrétion** : respect de la vie privée des clients.\n- **Les langues** et l'**ouverture culturelle**.\n- **La connaissance** de l'établissement et de la région.\n\n## Le client au centre\n\nChaque client est unique : un couple en voyage de noces, une famille avec de jeunes enfants, un commercial en déplacement, un groupe de randonneurs, une personne en situation de handicap. Sofia adapte son accueil à chacun, tout en garantissant à tous la même qualité de service et le même respect, **sans discrimination**.\n\n## À retenir\n\n- L'accueil crée la première impression, qui influence toute l'expérience du client.\n- Il conditionne la satisfaction, la réputation en ligne et le chiffre d'affaires.\n- Sens du service, écoute, patience, rigueur, réactivité, discrétion et ouverture culturelle sont essentiels.\n- Chaque client est unique ; on adapte l'accueil sans jamais discriminer.\n\n## Exercices\n\n### Exercice 1 — Identifier des besoins\n\nPour chacun de ces clients, indiquez une attente probable : (a) un commercial qui arrive à 22 h après une journée de réunions ; (b) une famille avec deux jeunes enfants ; (c) un couple de touristes japonais qui visite la Cité pour la première fois.\n\n```solution-text\n(a) Un enregistrement rapide et efficace, une chambre calme, éventuellement une solution pour dîner\n    tardivement et un petit-déjeuner tôt le lendemain.\n(b) Des informations sur les équipements pour enfants (lit bébé, chaise haute), les activités familiales\n    et la sécurité, avec un accueil patient et souriant.\n(c) Des informations claires sur la visite de la Cité (horaires, itinéraire, points d'intérêt), si\n    possible en anglais ou avec des documents traduits, et une attention à leurs habitudes culturelles.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "cd012084-9909-5522-8cd7-01dda5a765f0",
+     "slug": "posture",
+     "title": "La posture professionnelle",
+     "summary": "Non-verbal, langage, discrétion.",
+     "content_md": "## La posture professionnelle\n\nLa **posture** désigne l'ensemble des attitudes, gestes et comportements qui montrent au client qu'il est le bienvenu et entre de bonnes mains.\n\n## La communication non verbale\n\nUne grande partie du message passe par le **non-verbal** :\n\n| Élément | Attitude positive | Attitude à éviter |\n|---|---|---|\n| **Regard** | Regarder le client, établir le contact visuel | Fixer son écran, regarder ailleurs |\n| **Sourire** | Sourire sincère dès l'arrivée du client | Visage fermé, sourire forcé |\n| **Posture** | Debout ou assis droit, ouvert, face au client | Avachi, bras croisés, dos tourné |\n| **Gestes** | Gestes ouverts, montrer avec la main ouverte | Pointer du doigt, gestes brusques |\n| **Distance** | Distance confortable, adaptée à la culture du client | Trop près ou trop loin |\n| **Voix** | Ton chaleureux, débit posé, volume adapté | Ton sec, débit rapide, voix trop forte |\n\nLe **sourire** s'entend même au téléphone : la voix devient plus chaleureuse.\n\n## La présentation\n\n- **Tenue** propre, soignée, conforme aux règles de l'établissement (uniforme, badge avec prénom).\n- **Hygiène** irréprochable.\n- **Poste de travail** rangé : un comptoir encombré donne une impression de désordre.\n\n## Les règles de la règle des « 4 × 20 »\n\nUne règle souvent citée dans les métiers de l'accueil rappelle l'importance des premiers instants : les **20 premières secondes**, les **20 premiers mots**, les **20 premiers gestes** et les **20 centimètres** du visage (le sourire et le regard). C'est un moyen mnémotechnique : tout se joue dans les premiers instants.\n\n## Le langage professionnel\n\n- **Vouvoiement** par défaut, sauf usage particulier de l'établissement.\n- Formules de **politesse** : bonjour, s'il vous plaît, merci, je vous en prie, au revoir.\n- Un vocabulaire **positif** : « Je vais me renseigner » plutôt que « Je ne sais pas » ; « Votre chambre sera prête à 15 h » plutôt que « Votre chambre n'est pas prête ».\n- Éviter le **jargon** (« votre late check-out est confirmé » → « vous pourrez libérer la chambre à 14 h »).\n- Éviter les formules **familières** (« pas de souci », « ça marche ») dans un cadre professionnel exigeant.\n\n```text\nÀ éviter : « C'est pas possible, le restaurant est complet. »\nPréférable : « Le restaurant est complet ce soir. Je peux vous proposer une table demain à 20 h,\nou vous conseiller une excellente adresse à cinq minutes à pied. »\n```\n\n## La gestion du stress\n\nLes périodes d'affluence (arrivées de groupes, départs du matin) sont stressantes. Sofia reste **calme** : elle respire, traite les clients un par un, salue d'un regard ou d'un mot ceux qui attendent (« Je suis à vous dans un instant ») et demande de l'aide si nécessaire. Elle ne montre jamais son agacement au client.\n\n## La discrétion et la confidentialité\n\nSofia ne divulgue jamais le **numéro de chambre** d'un client à voix haute ou à un tiers, ni la présence d'un client à l'hôtel. Elle protège les **données personnelles** des clients (fiches, documents d'identité, moyens de paiement), conformément au RGPD.\n\n## À retenir\n\n- Le non-verbal (regard, sourire, posture, gestes, voix) transmet une grande partie du message.\n- Tenue soignée, hygiène et poste de travail rangé participent à l'image.\n- Le langage professionnel est poli, positif, clair et sans jargon.\n- On reste calme en période d'affluence et on respecte la discrétion et la confidentialité.\n\n## Exercices\n\n### Exercice 1 — Reformuler positivement\n\nReformulez ces phrases de façon positive et professionnelle : (a) « Je ne sais pas » ; (b) « Ce n'est pas mon travail » ; (c) « Vous devez attendre » ; (d) « Pas de souci ».\n\n```solution-text\n(a) « Je vais me renseigner et je reviens vers vous tout de suite. »\n(b) « Je vais vous mettre en relation avec la personne qui pourra vous aider. »\n(c) « Je suis à vous dans un instant, merci de votre patience. »\n(d) « Avec plaisir » ou « Bien sûr, je m'en occupe. »\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "9d91ecf2-6870-5a78-bad1-d681298c46ed",
+     "slug": "accueil-physique",
+     "title": "L'accueil physique étape par étape",
+     "summary": "Cinq temps, check-in, check-out.",
+     "content_md": "## L'accueil physique étape par étape\n\nL'accueil en face à face suit une **démarche** structurée, qui garantit au client une expérience agréable et efficace. On la résume souvent par la méthode des « 5 temps » de l'accueil.\n\n## Les étapes de l'accueil\n\n```text\n1. Saluer : sourire, regard, « Bonjour Madame, bienvenue à l'Hôtel des Remparts »\n2. Identifier : comprendre qui est le client et ce qu'il souhaite\n   « Avez-vous une réservation ? À quel nom, s'il vous plaît ? »\n3. Écouter et découvrir : questionner, reformuler les besoins\n4. Répondre : apporter la réponse, le service, l'information\n5. Conclure et prendre congé : vérifier la satisfaction, souhaiter un bon séjour\n   « Avez-vous besoin d'autre chose ? Je vous souhaite un excellent séjour. »\n```\n\n## L'arrivée d'un client à l'hôtel (check-in)\n\n```text\nSofia : « Bonjour Monsieur, bienvenue à l'Hôtel des Remparts. »\nClient : « Bonjour, j'ai une réservation au nom de Martin. »\nSofia : « Je vous remercie, Monsieur Martin. Je vois une chambre double pour deux nuits, jusqu'à\ndimanche. Est-ce bien cela ? »\nClient : « Oui. »\nSofia : « Puis-je vous demander une pièce d'identité et une carte bancaire pour la garantie ? »\n(Enregistrement)\nSofia : « Votre chambre est la 214, au deuxième étage ; l'ascenseur est sur votre droite. Le\npetit-déjeuner est servi de 7 h à 10 h 30 dans la salle du rez-de-chaussée. Le wifi est gratuit,\nvoici les identifiants. Souhaitez-vous réserver une table pour le dîner ou avez-vous des questions\nsur la Cité ? »\nClient : « Non merci, c'est parfait. »\nSofia : « Je vous souhaite un excellent séjour. N'hésitez pas à appeler la réception, nous sommes\ndisponibles 24 heures sur 24. »\n```\n\nSofia donne le numéro de chambre en **montrant la clé** ou en l'écrivant, plutôt qu'en l'annonçant à voix haute devant d'autres clients.\n\n## Le départ (check-out)\n\nLe départ est le **dernier souvenir** du séjour. Sofia :\n\n- salue le client par son nom ;\n- demande si le séjour s'est bien passé (et écoute vraiment la réponse) ;\n- présente une facture **claire** et explique les éventuels suppléments ;\n- propose une aide (taxi, bagages, itinéraire) ;\n- remercie et invite à revenir.\n\n## L'attente\n\nQuand plusieurs clients se présentent en même temps :\n\n- **saluer** d'un regard ou d'un mot chaque nouvel arrivant (« Bonjour, je suis à vous dans un instant ») ;\n- traiter les clients **dans l'ordre** d'arrivée ;\n- s'**excuser** pour l'attente et remercier de la patience ;\n- ne pas répondre au téléphone au détriment du client présent (ou alors brièvement, en prenant les coordonnées pour rappeler).\n\n## Les informations clés à connaître\n\nSofia connaît parfaitement son établissement : types de chambres, tarifs, services (petit-déjeuner, parking, accès pour personnes à mobilité réduite, animaux), horaires, conditions d'annulation, consignes de sécurité. Elle dispose d'un **classeur** ou d'un outil numérique avec toutes les informations utiles.\n\n## À retenir\n\n- L'accueil suit cinq temps : saluer, identifier, écouter et découvrir, répondre, conclure.\n- Le check-in combine efficacité, informations pratiques et proposition de services.\n- Le check-out est le dernier souvenir : écoute, facture claire, aide et remerciements.\n- On salue les clients qui attendent, on les traite dans l'ordre et on connaît parfaitement son établissement.\n\n## Exercices\n\n### Exercice 1 — Compléter un accueil\n\nUn client arrive alors que Sofia est au téléphone avec une personne qui veut réserver. Que doit-elle faire ?\n\n```solution-text\nElle salue immédiatement le client d'un regard et d'un sourire, éventuellement d'un geste indiquant\nqu'elle est à lui dans un instant. Si l'appel risque de durer, elle demande poliment à son interlocuteur\ntéléphonique la permission de le rappeler (en notant ses coordonnées et l'heure du rappel) ou de le mettre\nen attente quelques instants, puis s'occupe du client présent. Elle s'excuse auprès du client pour\nl'attente et le remercie de sa patience.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "ff569463-5f01-5134-a968-29a85d5d760d",
+    "title": "Quiz — Les fondamentaux de l'accueil",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "a6fb5680-f9db-58a2-939d-9d9ff4eca1ad",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Pourquoi l'accueil est-il si important ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "79bc9c76-a7d1-5149-a513-e5c18bb082af",
+        "position": 1,
+        "label": "Il est obligatoire"
+       },
+       {
+        "id": "e8c9eb73-e7e9-5883-869a-e5ea0bd4dd5a",
+        "position": 2,
+        "label": "Il crée la première impression qui influence toute l'expérience"
+       },
+       {
+        "id": "5f329f82-4931-55c2-931d-6151429498db",
+        "position": 3,
+        "label": "Il remplace le confort de la chambre"
+       },
+       {
+        "id": "f7f791a8-3f05-5e0d-9976-a9cc36159f95",
+        "position": 4,
+        "label": "Il n'a pas d'importance"
+       }
+      ],
+      "correct": [
+       "e8c9eb73-e7e9-5883-869a-e5ea0bd4dd5a"
+      ],
+      "explanation": "La première impression se forge en quelques secondes."
+     },
+     {
+      "id": "cba2b054-46e2-5a25-9471-c6ab30edb746",
+      "position": 2,
+      "kind": "multiple",
+      "prompt": "Quelles qualités sont attendues dans les métiers de l'accueil ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1752ad6e-4767-5ca8-acce-a1f1a8a5e833",
+        "position": 1,
+        "label": "Le sens du service"
+       },
+       {
+        "id": "5cedb5e4-aa83-569e-9948-361307a6992b",
+        "position": 2,
+        "label": "L'écoute et l'empathie"
+       },
+       {
+        "id": "c6504553-9e62-510d-9c3b-36d3491cf8bc",
+        "position": 3,
+        "label": "La discrétion"
+       },
+       {
+        "id": "0978a63d-6631-5434-97ad-4e342a40229a",
+        "position": 4,
+        "label": "L'impatience"
+       }
+      ],
+      "correct": [
+       "1752ad6e-4767-5ca8-acce-a1f1a8a5e833",
+       "5cedb5e4-aa83-569e-9948-361307a6992b",
+       "c6504553-9e62-510d-9c3b-36d3491cf8bc"
+      ],
+      "explanation": "La patience et la maîtrise de soi sont au contraire essentielles."
+     },
+     {
+      "id": "7e1a9a06-0cfe-53bd-bbd0-05b314cb83e9",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Peut-on adapter la qualité du service selon l'origine d'un client ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9cac8b0e-f004-5fda-a5c4-cfe3395d65c7",
+        "position": 1,
+        "label": "Oui"
+       },
+       {
+        "id": "6babe251-f1d0-5c74-8c65-1797a6f2b986",
+        "position": 2,
+        "label": "Non, tous les clients reçoivent la même qualité de service, sans discrimination"
+       },
+       {
+        "id": "19154d3f-02c5-5b51-b8b9-3895d3fa36d8",
+        "position": 3,
+        "label": "Seulement le week-end"
+       },
+       {
+        "id": "1681d459-2745-5aaa-96e8-a28240d10759",
+        "position": 4,
+        "label": "Seulement pour les groupes"
+       }
+      ],
+      "correct": [
+       "6babe251-f1d0-5c74-8c65-1797a6f2b986"
+      ],
+      "explanation": "On adapte l'accueil aux besoins de chacun, jamais par discrimination."
+     },
+     {
+      "id": "04c3f1f6-4e79-59fa-b1a6-0754b4db4f67",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle attitude non verbale est positive ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a188bc66-4098-5e28-ab32-9f3ca15a2dbe",
+        "position": 1,
+        "label": "Les bras croisés"
+       },
+       {
+        "id": "dccd7b5b-e763-5758-9000-19cb32647cd0",
+        "position": 2,
+        "label": "Le regard et le sourire sincère"
+       },
+       {
+        "id": "0af3b666-93a8-573d-bdc7-b19b23ab5ba5",
+        "position": 3,
+        "label": "Fixer son écran"
+       },
+       {
+        "id": "2cd6f5b5-fffb-5daa-9ce1-9a7c8c8d83dd",
+        "position": 4,
+        "label": "Pointer du doigt"
+       }
+      ],
+      "correct": [
+       "dccd7b5b-e763-5758-9000-19cb32647cd0"
+      ],
+      "explanation": "Le non-verbal transmet une grande partie du message."
+     },
+     {
+      "id": "ba07664a-e5c8-5cc0-ac0b-bcafab0d8c3e",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Comment reformuler « Je ne sais pas » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b6103684-c36b-55b4-9269-115c0df172cb",
+        "position": 1,
+        "label": "« Aucune idée »"
+       },
+       {
+        "id": "898728ee-220c-5cf6-8a0b-8af806cc66d5",
+        "position": 2,
+        "label": "« Je vais me renseigner et je reviens vers vous »"
+       },
+       {
+        "id": "ccc476f9-56c1-58eb-8d72-0158df9de773",
+        "position": 3,
+        "label": "« Ce n'est pas mon problème »"
+       },
+       {
+        "id": "cacdc435-615f-5e75-934c-216b81de9c78",
+        "position": 4,
+        "label": "« Demandez ailleurs »"
+       }
+      ],
+      "correct": [
+       "898728ee-220c-5cf6-8a0b-8af806cc66d5"
+      ],
+      "explanation": "Le langage positif rassure le client."
+     },
+     {
+      "id": "b219f004-ed04-550f-be36-fa48db74fcf4",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que faire du numéro de chambre d'un client ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "be62b7fb-2dc0-521c-bd0d-a5e1681a9ed3",
+        "position": 1,
+        "label": "L'annoncer à voix haute"
+       },
+       {
+        "id": "7c4225e2-189f-5b13-b112-091d2d69aa0c",
+        "position": 2,
+        "label": "Le montrer ou l'écrire discrètement, sans le communiquer à des tiers"
+       },
+       {
+        "id": "27fbc3e9-7a66-5476-af08-15b44fe25393",
+        "position": 3,
+        "label": "Le publier"
+       },
+       {
+        "id": "9d029a07-1acf-5ebf-a235-0d41afef5f88",
+        "position": 4,
+        "label": "Le donner à quiconque le demande"
+       }
+      ],
+      "correct": [
+       "7c4225e2-189f-5b13-b112-091d2d69aa0c"
+      ],
+      "explanation": "La discrétion protège la sécurité et la vie privée des clients."
+     },
+     {
+      "id": "5411bd4b-88e6-56e3-bd9f-3cffef005666",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quelles sont les cinq étapes de l'accueil ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d9a0d012-90a1-50f6-971c-dba53c7473e5",
+        "position": 1,
+        "label": "Saluer, identifier, écouter et découvrir, répondre, conclure"
+       },
+       {
+        "id": "bb8b31aa-e07e-59b1-9fc9-3a0719a24bea",
+        "position": 2,
+        "label": "Facturer, encaisser, partir"
+       },
+       {
+        "id": "0006a7d2-42b3-5bee-bc65-122756e903f7",
+        "position": 3,
+        "label": "Attendre, ignorer, répondre"
+       },
+       {
+        "id": "2876774f-5c7d-582d-9de7-af849752ce1b",
+        "position": 4,
+        "label": "Téléphoner, écrire, fermer"
+       }
+      ],
+      "correct": [
+       "d9a0d012-90a1-50f6-971c-dba53c7473e5"
+      ],
+      "explanation": "Cette démarche garantit une expérience agréable et efficace."
+     },
+     {
+      "id": "464db1b9-42d3-5dd5-9a2c-4468e5bab74c",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que faire quand un client arrive alors qu'on est occupé ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6473f733-30d8-52e7-b938-b67f3ac3fe3a",
+        "position": 1,
+        "label": "L'ignorer"
+       },
+       {
+        "id": "1373504f-307e-5d0f-9e35-f5a8985ae057",
+        "position": 2,
+        "label": "Le saluer d'un regard ou d'un mot et lui indiquer qu'on est à lui dans un instant"
+       },
+       {
+        "id": "dd50104c-435f-506b-a360-431edcf80f83",
+        "position": 3,
+        "label": "Lui demander de revenir plus tard"
+       },
+       {
+        "id": "48be3e1b-fc56-5ff3-bb7f-002728b391fc",
+        "position": 4,
+        "label": "Le servir avant les autres"
+       }
+      ],
+      "correct": [
+       "1373504f-307e-5d0f-9e35-f5a8985ae057"
+      ],
+      "explanation": "On traite ensuite les clients dans l'ordre d'arrivée."
+     },
+     {
+      "id": "c28edd45-34e0-55c8-b56f-4b08d55b13e8",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Pourquoi le check-out est-il important ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "141e7692-f874-55f9-ba0e-c870a2ed6867",
+        "position": 1,
+        "label": "Il ne l'est pas"
+       },
+       {
+        "id": "0ec57756-38da-5380-86b8-d662b562022a",
+        "position": 2,
+        "label": "C'est le dernier souvenir du séjour"
+       },
+       {
+        "id": "e2d239f3-3b2e-5155-9adb-9ec55bf1675a",
+        "position": 3,
+        "label": "Il remplace le check-in"
+       },
+       {
+        "id": "2355c12f-eda6-564b-869c-dbea2aad6bac",
+        "position": 4,
+        "label": "Il est facultatif"
+       }
+      ],
+      "correct": [
+       "0ec57756-38da-5380-86b8-d662b562022a"
+      ],
+      "explanation": "Écoute, facture claire et remerciements laissent une bonne impression finale."
+     },
+     {
+      "id": "9b0cc576-3d82-520b-853b-420d740b6e92",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Une tenue soignée et un poste de travail rangé participent à l'image de l'établissement.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1c95324a-af47-5d4e-b1f9-1553a07f4910",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "c15a678f-ed68-5062-a765-05640d6451af",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "1c95324a-af47-5d4e-b1f9-1553a07f4910"
+      ],
+      "explanation": "Vrai : un comptoir encombré donne une impression de désordre."
+     }
+    ]
+   }
+  },
+  {
+   "id": "0366dfca-d2bd-5067-a5c7-77932f136b9d",
+   "position": 2,
+   "title": "Communiquer avec le client",
+   "description": "Téléphone, écrit, découverte des besoins et conseil.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "29c45bb4-c7a6-5824-b666-259153c60bd4",
+     "slug": "telephone",
+     "title": "L'accueil téléphonique",
+     "summary": "Décrocher, attente, message, réservation.",
+     "content_md": "## L'accueil téléphonique\n\nAu téléphone, le client ne voit ni le sourire ni l'expression du visage : tout passe par la **voix** et les **mots**. Un appel bien traité peut déboucher sur une réservation ; un appel mal traité fait fuir le client vers un concurrent.\n\n## Décrocher\n\n- Décrocher **rapidement** (idéalement avant la troisième sonnerie).\n- **Sourire** avant de décrocher : il s'entend dans la voix.\n- Se présenter avec la **formule d'accueil** de l'établissement :\n\n```text\n« Hôtel des Remparts, Sofia à votre service, bonjour. »\n```\n\n## Les règles de la communication téléphonique\n\n- Une voix **claire**, un débit **posé**, une bonne **articulation**.\n- Un ton **chaleureux** et dynamique.\n- Des mots **simples**, des phrases courtes.\n- **Écouter** sans interrompre et montrer qu'on écoute (« oui », « je comprends », « bien sûr »).\n- **Reformuler** pour vérifier la compréhension.\n- Utiliser le **nom** du client.\n- Éviter les bruits parasites (mastiquer, taper fort sur le clavier, conversations en arrière-plan).\n\n## Mettre en attente\n\n```text\n« Je vais vérifier les disponibilités. Puis-je vous mettre en attente quelques instants ? »\n(Attendre la réponse)\n« Merci de votre patience, Madame Leroy. J'ai bien une chambre disponible… »\n```\n\nOn ne laisse jamais un client en attente trop longtemps sans revenir vers lui ; si la recherche prend du temps, on propose de **rappeler**.\n\n## Transférer un appel\n\nAvant de transférer, on **annonce** le transfert au client et on présente brièvement la demande à son collègue pour que le client n'ait pas à tout répéter.\n\n## Prendre un message\n\nSi la personne demandée n'est pas disponible, Sofia prend un **message complet** :\n\n```text\nMessage pour : M. Garcia (directeur)\nDe : Mme Dubois, agence de voyages Soleil Tours\nTéléphone : 04 00 00 00 00\nDate et heure : mardi 10 h 15\nObjet : demande de tarif pour un groupe de 25 personnes en mai\nRappel souhaité : aujourd'hui avant 17 h\nPris par : Sofia\n```\n\n(Coordonnées fictives.)\n\n## La prise de réservation par téléphone\n\nSofia suit une démarche structurée : dates, nombre de personnes, type de chambre, besoins particuliers, tarif et conditions (annulation, garantie), coordonnées, récapitulatif, envoi d'une confirmation écrite.\n\n## Conclure l'appel\n\n```text\n« Je récapitule : une chambre double du 12 au 14 juin, pour deux personnes, au tarif de … par nuit,\npetit-déjeuner inclus. Vous recevrez la confirmation par email dans quelques minutes.\nAvez-vous d'autres questions ? Je vous remercie de votre appel, Madame Leroy, et à très bientôt\nà l'Hôtel des Remparts. »\n```\n\nOn laisse le client **raccrocher en premier**.\n\n## À retenir\n\n- Au téléphone, tout passe par la voix et les mots : décrocher vite, sourire, formule d'accueil.\n- Voix claire, débit posé, écoute active, reformulation et utilisation du nom du client.\n- On demande l'autorisation avant une mise en attente et on annonce les transferts.\n- Messages complets, réservations récapitulées et confirmées par écrit ; le client raccroche en premier.\n\n## Exercices\n\n### Exercice 1 — Prendre un message\n\nUn client, M. Nguyen, appelle pour parler au responsable du restaurant, absent. Il souhaite organiser un dîner pour l'anniversaire de sa femme le samedi 20 avril, pour 8 personnes, avec un gâteau. Il est joignable au 06 00 00 00 00 l'après-midi. Rédigez le message.\n\n```solution-text\nMessage pour : responsable du restaurant\nDe : M. Nguyen (client)\nTéléphone : 06 00 00 00 00, joignable l'après-midi\nDate et heure de l'appel : [date, heure]\nObjet : demande de réservation pour un dîner d'anniversaire (son épouse), samedi 20 avril, 8 personnes,\navec un gâteau d'anniversaire\nAction : rappeler M. Nguyen pour confirmer la disponibilité, le menu et le gâteau\nPris par : Sofia\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "45cd7aee-b999-591c-ad60-187b90b71942",
+     "slug": "ecrit",
+     "title": "La communication écrite",
+     "summary": "Emails, messages, avis en ligne.",
+     "content_md": "## La communication écrite\n\nUne grande partie des échanges avec les clients se fait par **écrit** : emails, messages sur les plateformes de réservation, messageries instantanées, réponses aux avis en ligne. L'écrit laisse une trace : il doit être **soigné**.\n\n## Les règles d'un email professionnel\n\n- Un **objet** clair : « Confirmation de votre réservation du 12 au 14 juin ».\n- Une **formule d'appel** adaptée : « Madame, », « Bonjour Madame Leroy, ».\n- Un message **structuré** : une idée par paragraphe, phrases courtes.\n- Les **informations essentielles** faciles à repérer (dates, prix, horaires).\n- Une **formule de politesse** et une **signature** complète (prénom, fonction, établissement, coordonnées).\n- Une **relecture** attentive (orthographe, noms, dates, montants).\n- Une réponse **rapide** (dans la journée si possible).\n\n## Exemple de confirmation\n\n```text\nObjet : Confirmation de votre réservation – Hôtel des Remparts – 12 au 14 juin\n\nBonjour Madame Leroy,\n\nNous vous remercions pour votre réservation et avons le plaisir de vous la confirmer :\n- Arrivée : mercredi 12 juin (chambre disponible à partir de 15 h)\n- Départ : vendredi 14 juin (avant 11 h)\n- Chambre double supérieure, vue sur la Cité, pour 2 personnes\n- Tarif : … € par nuit, petit-déjeuner inclus (taxe de séjour en supplément)\n- Annulation gratuite jusqu'au 10 juin à 18 h\n\nUn parking privé est disponible sur réservation. N'hésitez pas à nous indiquer votre heure d'arrivée\nou toute demande particulière.\n\nAu plaisir de vous accueillir,\n\nSofia Benali\nRéceptionniste – Hôtel des Remparts\n[adresse] – [téléphone] – [email]\n```\n\n## Répondre à une demande d'information\n\nSofia répond **précisément** à chaque question posée, dans l'ordre, et anticipe les questions suivantes. Elle évite les réponses trop vagues (« Oui, c'est possible ») qui obligent le client à réécrire.\n\n## Les messageries instantanées\n\nPour les messages via les plateformes de réservation ou les messageries, le ton peut être un peu moins formel, mais reste **professionnel** : formule de salutation, phrases complètes, pas d'abréviations familières, émojis avec parcimonie.\n\n## Les modèles de réponse\n\nSofia utilise des **modèles** pour les messages fréquents (confirmation, informations d'accès, demande d'heure d'arrivée, remerciements après le séjour), qu'elle **personnalise** à chaque fois (nom, dates, demandes particulières). Les outils d'IA peuvent aider à rédiger ou traduire, à condition de **relire** et de vérifier toutes les informations.\n\n## Répondre aux avis en ligne\n\nLes avis sur les plateformes influencent fortement les réservations. Sofia (ou la direction) répond :\n\n- aux avis **positifs** : remercier de façon personnalisée ;\n- aux avis **négatifs** : remercier, s'excuser si nécessaire, expliquer sans se justifier agressivement, indiquer les mesures prises, inviter à poursuivre l'échange en privé.\n\n```text\n« Bonjour Thomas, merci d'avoir pris le temps de partager votre avis. Nous sommes désolés que le bruit\nde la rue ait perturbé votre sommeil. Nous avons depuis équipé nos chambres côté rue de doubles vitrages\nrenforcés, et nous proposons systématiquement les chambres côté cour aux clients qui le souhaitent.\nNous serions heureux de vous accueillir à nouveau. La direction »\n```\n\nOn ne répond jamais de façon agressive, on ne révèle aucune information personnelle sur le client et on n'achète ni ne rédige de faux avis.\n\n## À retenir\n\n- L'écrit laisse une trace : objet clair, structure, informations repérables, politesse, signature, relecture.\n- On répond rapidement et précisément à chaque question, en anticipant les suivantes.\n- Les modèles et l'IA aident, à condition de personnaliser et de vérifier.\n- On répond aux avis positifs et négatifs avec courtoisie, sans agressivité ni information personnelle.\n\n## Exercices\n\n### Exercice 1 — Répondre à une demande\n\nUne cliente écrit : « Bonjour, peut-on venir avec notre chien ? Y a-t-il un parking ? » L'hôtel accepte les chiens de moins de 10 kg avec un supplément de 10 € par nuit, et dispose d'un parking privé à 12 € par nuit sur réservation. Rédigez la réponse.\n\n```solution-text\n« Bonjour Madame,\n\nMerci pour votre message. Nous accueillons avec plaisir les chiens de moins de 10 kg, avec un supplément\nde 10 € par nuit. Nous mettons à sa disposition une gamelle sur demande.\n\nNotre parking privé est également disponible au tarif de 12 € par nuit, sur réservation : n'hésitez pas à\nnous indiquer vos dates pour que nous vous réservions une place.\n\nAu plaisir de vous accueillir, vous et votre compagnon à quatre pattes.\n\nSofia Benali – Réception, Hôtel des Remparts »\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "07d7afca-a0b2-549f-927f-8b674f6a7594",
+     "slug": "conseil",
+     "title": "Découvrir les besoins et conseiller",
+     "summary": "Écoute active, questions, conseil.",
+     "content_md": "## Découvrir les besoins et conseiller\n\nAccueillir, c'est aussi **conseiller** : aider le client à trouver ce qui lui convient le mieux (une chambre, une activité, un restaurant). Pour bien conseiller, il faut d'abord **découvrir** ses besoins.\n\n## L'écoute active\n\nL'**écoute active** consiste à écouter vraiment, pour comprendre :\n\n- laisser le client **s'exprimer** sans l'interrompre ;\n- montrer son attention (regard, hochements de tête, « je vois ») ;\n- **reformuler** pour vérifier : « Si je comprends bien, vous cherchez une activité pour vos enfants, en extérieur, pas trop loin ? » ;\n- poser des **questions** pour préciser.\n\n## Les types de questions\n\n| Type | Usage | Exemple |\n|---|---|---|\n| **Questions ouvertes** | Faire parler le client, découvrir ses envies | « Qu'aimez-vous faire en vacances ? » |\n| **Questions fermées** | Obtenir une réponse précise (oui/non, choix) | « Préférez-vous une chambre côté cour ? » |\n| **Questions alternatives** | Proposer un choix | « Plutôt une visite le matin ou l'après-midi ? » |\n| **Questions de précision** | Approfondir | « Quel budget envisagez-vous pour le dîner ? » |\n\nOn commence souvent par des questions **ouvertes** pour comprendre, puis on précise avec des questions **fermées**.\n\n## Conseiller\n\nUne fois les besoins compris, Sofia propose **deux ou trois** options adaptées (pas une liste interminable), en expliquant pourquoi elles correspondent au client :\n\n```text\nClient : « Nous avons une journée de libre demain, que nous conseillez-vous ? »\nSofia : « Avec plaisir. Qu'aimez-vous : le patrimoine, la nature, la gastronomie ? »\nClient : « Plutôt la nature, et nous avons une voiture. »\nSofia : « Dans ce cas, je vous propose deux idées. Les gorges et les châteaux du pays cathare, à\nenviron une heure de route, avec de belles randonnées et des sites spectaculaires. Ou, plus près,\nune balade le long du canal du Midi, idéale si vous voulez une journée plus tranquille. Préférez-vous\nune journée sportive ou détente ? »\n```\n\n## Valoriser les services de l'établissement\n\nLe conseil est aussi l'occasion de proposer des **services** utiles : réservation d'un dîner, panier pique-nique, location de vélos, petit-déjeuner servi plus tôt pour un départ matinal. Ces propositions doivent **répondre à un besoin réel** du client, et non être des ventes forcées.\n\n## La vente additionnelle avec éthique\n\nProposer une chambre supérieure (« surclassement ») ou un service supplémentaire est légitime s'il apporte une **vraie valeur** au client : un couple qui fête un anniversaire appréciera une chambre avec vue sur la Cité. Sofia présente les avantages et le prix en toute **transparence**, et respecte le refus sans insister.\n\n## Personnaliser\n\nLes petites attentions font la différence : se souvenir du prénom, de la date d'anniversaire signalée lors de la réservation, d'une préférence exprimée lors d'un séjour précédent (oreiller supplémentaire, chambre calme). Sofia note ces informations dans le fichier client, dans le respect du RGPD (données utiles, pas d'informations sensibles inutiles).\n\n## À retenir\n\n- L'écoute active (laisser parler, montrer son attention, reformuler, questionner) permet de comprendre les besoins.\n- Questions ouvertes pour découvrir, fermées et alternatives pour préciser.\n- On propose deux ou trois options adaptées et on explique pourquoi elles conviennent.\n- La vente additionnelle doit répondre à un besoin réel, en toute transparence ; les attentions personnalisées fidélisent.\n\n## Exercices\n\n### Exercice 1 — Découvrir les besoins\n\nUne cliente demande : « Vous pourriez me conseiller un restaurant pour ce soir ? » Rédigez trois questions que Sofia pose avant de conseiller.\n\n```solution-text\n1. Question ouverte : « Avec plaisir ! Quel type de cuisine vous ferait plaisir ce soir ? »\n2. Question de précision : « Vous êtes combien et avez-vous un budget en tête ? »\n3. Question fermée ou alternative : « Préférez-vous un restaurant dans la Cité médiévale ou plutôt dans\n   la ville basse, à quelques minutes à pied ? »\nElle peut aussi demander s'il y a des contraintes alimentaires (végétarien, allergies).\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "3acd5dbf-9ced-522f-8144-708c67991774",
+    "title": "Quiz — Communiquer avec le client",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "bc186dcc-4708-53d7-9b41-a3b9f8438932",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Pourquoi sourire avant de décrocher ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "237d8f05-fd77-5685-83e5-91cd4464467d",
+        "position": 1,
+        "label": "Par habitude"
+       },
+       {
+        "id": "6c42dd40-9150-5161-a0f1-3574b4cfb848",
+        "position": 2,
+        "label": "Le sourire s'entend dans la voix"
+       },
+       {
+        "id": "5506ffbb-e271-5caa-b033-42dfde79aae2",
+        "position": 3,
+        "label": "Pour la caméra"
+       },
+       {
+        "id": "63adf847-7bd5-53bd-b9da-35ee9d5ca427",
+        "position": 4,
+        "label": "C'est obligatoire"
+       }
+      ],
+      "correct": [
+       "6c42dd40-9150-5161-a0f1-3574b4cfb848"
+      ],
+      "explanation": "La voix devient plus chaleureuse."
+     },
+     {
+      "id": "83775656-55fd-50d1-9856-5978e2cda00a",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Avant de mettre un client en attente, il faut :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9a902499-281e-5ad6-bbc5-43f5f6845c82",
+        "position": 1,
+        "label": "Raccrocher"
+       },
+       {
+        "id": "5009d3a8-63c1-5efe-972a-848dd721906c",
+        "position": 2,
+        "label": "Lui demander son autorisation"
+       },
+       {
+        "id": "8507b571-f997-5cb6-8dd2-189a10a093e8",
+        "position": 3,
+        "label": "Ne rien dire"
+       },
+       {
+        "id": "044163a4-ef70-5eb2-8064-b4ec599b73e2",
+        "position": 4,
+        "label": "Changer de voix"
+       }
+      ],
+      "correct": [
+       "5009d3a8-63c1-5efe-972a-848dd721906c"
+      ],
+      "explanation": "On ne le laisse jamais en attente trop longtemps sans revenir vers lui."
+     },
+     {
+      "id": "42d8263a-1a4c-5f3f-96da-845510649a7b",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Que contient un message téléphonique complet ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "110dac0e-6b45-5284-b617-926b33c4eb95",
+        "position": 1,
+        "label": "Le destinataire et l'appelant"
+       },
+       {
+        "id": "838eeb3c-21d2-5dc8-b540-e8e1f30313fc",
+        "position": 2,
+        "label": "Les coordonnées et l'objet"
+       },
+       {
+        "id": "9feb39d2-01c5-5420-8074-0d3beb8c69eb",
+        "position": 3,
+        "label": "L'action attendue"
+       },
+       {
+        "id": "45f17e53-7a5e-5aeb-9114-654cec72492c",
+        "position": 4,
+        "label": "L'humeur de la réceptionniste"
+       }
+      ],
+      "correct": [
+       "110dac0e-6b45-5284-b617-926b33c4eb95",
+       "838eeb3c-21d2-5dc8-b540-e8e1f30313fc",
+       "9feb39d2-01c5-5420-8074-0d3beb8c69eb"
+      ],
+      "explanation": "La date, l'heure et le nom de la personne qui a pris le message complètent le message."
+     },
+     {
+      "id": "9778de5a-aa8b-530b-8578-6f680849a78a",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Qui raccroche en premier à la fin d'un appel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e5d0877e-89b5-5e13-9d00-1151b4583128",
+        "position": 1,
+        "label": "La réceptionniste"
+       },
+       {
+        "id": "0664d7c9-917c-552f-b882-bacc714d1a38",
+        "position": 2,
+        "label": "Le client"
+       },
+       {
+        "id": "7d4bfa07-1f1a-562f-960d-0845f52913c2",
+        "position": 3,
+        "label": "Le premier qui le souhaite"
+       },
+       {
+        "id": "aa532000-c940-5e76-854e-81f829c3afba",
+        "position": 4,
+        "label": "Personne"
+       }
+      ],
+      "correct": [
+       "0664d7c9-917c-552f-b882-bacc714d1a38"
+      ],
+      "explanation": "C'est une marque de politesse et de disponibilité."
+     },
+     {
+      "id": "3e7f746a-a9ed-57e2-9350-42b973c6e96a",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quel objet choisir pour un email de confirmation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d8b52817-5cfd-530c-9344-233234f31521",
+        "position": 1,
+        "label": "« Info »"
+       },
+       {
+        "id": "cbc8f84b-3527-5295-877f-9de9654e64d1",
+        "position": 2,
+        "label": "« Confirmation de votre réservation du 12 au 14 juin »"
+       },
+       {
+        "id": "0c63745b-92a8-5ed9-a8b1-19e3e696f221",
+        "position": 3,
+        "label": "« Bonjour »"
+       },
+       {
+        "id": "f628dd90-84fa-5774-bb43-ecf614d597ed",
+        "position": 4,
+        "label": "Pas d'objet"
+       }
+      ],
+      "correct": [
+       "cbc8f84b-3527-5295-877f-9de9654e64d1"
+      ],
+      "explanation": "Un objet clair permet au client de retrouver facilement le message."
+     },
+     {
+      "id": "59cad369-9c85-56f4-a84e-08af60a9eba1",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment répondre à un avis négatif en ligne ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d3a972dc-b8ae-5c48-9619-1a63a561ee95",
+        "position": 1,
+        "label": "De façon agressive"
+       },
+       {
+        "id": "1092f66e-93c1-5bed-b6c4-906e7850dad3",
+        "position": 2,
+        "label": "Remercier, s'excuser si besoin, expliquer les mesures prises, sans information personnelle"
+       },
+       {
+        "id": "8ba5e77b-3887-5efc-87d9-e5967a721e6f",
+        "position": 3,
+        "label": "Le supprimer"
+       },
+       {
+        "id": "8b44f998-fe38-5f2f-b024-556b636ffa22",
+        "position": 4,
+        "label": "Ne jamais répondre"
+       }
+      ],
+      "correct": [
+       "1092f66e-93c1-5bed-b6c4-906e7850dad3"
+      ],
+      "explanation": "La réponse est lue par les futurs clients."
+     },
+     {
+      "id": "dc3a4d2f-d951-5452-b768-97a8118a55eb",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment utiliser des modèles de réponse ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2c16673e-d888-5cd4-af70-320d63912461",
+        "position": 1,
+        "label": "Les envoyer tels quels"
+       },
+       {
+        "id": "238574cb-32c2-5dc5-a5d1-74fc1715f987",
+        "position": 2,
+        "label": "Les personnaliser à chaque fois et vérifier les informations"
+       },
+       {
+        "id": "d5239705-c396-5626-a2f5-89d1e0f020d8",
+        "position": 3,
+        "label": "Ne jamais en utiliser"
+       },
+       {
+        "id": "c2d85508-9db4-5cf7-800c-0495e64e681f",
+        "position": 4,
+        "label": "Les copier depuis un concurrent"
+       }
+      ],
+      "correct": [
+       "238574cb-32c2-5dc5-a5d1-74fc1715f987"
+      ],
+      "explanation": "L'IA peut aussi aider, à condition de relire."
+     },
+     {
+      "id": "33465cac-b94b-571b-891a-cca10155bbc6",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle question est ouverte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "75d49a79-cf3e-52a0-aa96-4f1b0ef98b87",
+        "position": 1,
+        "label": "« Voulez-vous une chambre côté cour ? »"
+       },
+       {
+        "id": "c63783fc-d48f-50cd-9dad-55f73791a5a6",
+        "position": 2,
+        "label": "« Qu'aimez-vous faire en vacances ? »"
+       },
+       {
+        "id": "a1c4feda-7f1d-5efa-bed4-c099daa83dc4",
+        "position": 3,
+        "label": "« Avez-vous une voiture ? »"
+       },
+       {
+        "id": "dc781798-f198-52ca-adb0-e471dd7a34d4",
+        "position": 4,
+        "label": "« Est-ce pour deux nuits ? »"
+       }
+      ],
+      "correct": [
+       "c63783fc-d48f-50cd-9dad-55f73791a5a6"
+      ],
+      "explanation": "Les questions ouvertes font parler le client et révèlent ses envies."
+     },
+     {
+      "id": "1b033e79-5a78-5d13-a822-f09ecf80f821",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Combien d'options proposer lors d'un conseil ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "31c1f755-2649-52ad-91c3-21873a41572d",
+        "position": 1,
+        "label": "Une liste interminable"
+       },
+       {
+        "id": "dc561b63-71f0-5e36-bd38-a04f5ad22f62",
+        "position": 2,
+        "label": "Deux ou trois options adaptées"
+       },
+       {
+        "id": "f4dfac43-aa07-5bc2-a3b0-baef99f7ba06",
+        "position": 3,
+        "label": "Aucune"
+       },
+       {
+        "id": "a90f1377-6400-5084-8d23-0241f4bf4ac2",
+        "position": 4,
+        "label": "Une seule, sans explication"
+       }
+      ],
+      "correct": [
+       "dc561b63-71f0-5e36-bd38-a04f5ad22f62"
+      ],
+      "explanation": "On explique pourquoi chaque option correspond au client."
+     },
+     {
+      "id": "e6a5ae85-b62b-5e55-a3a4-93f49b1f2c99",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Proposer une chambre supérieure est légitime si cela répond à un besoin réel du client et que le prix est transparent.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5d1ed41f-1f83-5bcc-a3a2-77593605296b",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "15287e39-d84a-57c6-9466-2ab1aad1c429",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "5d1ed41f-1f83-5bcc-a3a2-77593605296b"
+      ],
+      "explanation": "Vrai : on respecte aussi le refus du client sans insister."
+     }
+    ]
+   }
+  },
+  {
+   "id": "27e85a05-61c2-541b-b13d-5958b8bd0f3c",
+   "position": 3,
+   "title": "Informer et servir",
+   "description": "Information touristique, réservations et accessibilité.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "f294be52-2546-5ed8-b419-774dfbd47185",
+     "slug": "information",
+     "title": "L'information touristique",
+     "summary": "Territoire, sources, itinéraires.",
+     "content_md": "## L'information touristique\n\nDans une ville touristique, les clients attendent de l'accueil qu'il soit une véritable **source d'information** : que visiter, comment s'y rendre, où manger, quels événements sont prévus. Une information **fiable** et **personnalisée** est un service très apprécié.\n\n## Connaître son territoire\n\nSofia développe sa connaissance de la région :\n\n- les **sites incontournables** : la Cité médiévale, le château comtal, les remparts, la basilique, le canal du Midi ;\n- les **horaires** et **tarifs** des sites (qui changent selon les saisons) ;\n- les **transports** : gare, navettes, bus, parkings, location de vélos, taxis ;\n- les **restaurants** et commerces de différents types et budgets ;\n- les **événements** : festivals, marchés, spectacles, feux d'artifice ;\n- les **activités** : randonnées, visites guidées, dégustations, activités pour enfants ;\n- les **services pratiques** : pharmacies, médecins de garde, distributeurs, poste.\n\nElle visite elle-même les principaux sites et restaurants qu'elle recommande, pour en parler avec conviction.\n\n## Les sources d'information\n\n- L'**office de tourisme** : brochures, plans, agenda, conseils, partenariat avec l'hôtel.\n- Les **sites officiels** des monuments et des transports (pour les horaires à jour).\n- Les **brochures** et plans à disposition à la réception.\n- L'**expérience** de l'équipe et les retours des clients.\n\nAvant de donner une information pratique (horaire, tarif), Sofia la **vérifie**, surtout en période de changement de saison. En cas de doute, elle le dit et propose de se renseigner.\n\n## Bien transmettre l'information\n\n- Adapter l'information au **client** (familles, personnes âgées, sportifs, budget).\n- Donner des informations **précises** et **concrètes** : « Le château ouvre à 9 h 30, comptez deux heures de visite ; venez tôt pour éviter l'affluence de la fin de matinée. »\n- Utiliser un **plan** et y marquer l'itinéraire.\n- Remettre une **trace écrite** (plan annoté, brochure, message) pour que le client n'ait pas à tout retenir.\n- Proposer des **alternatives** en cas de mauvais temps.\n\n```text\nItinéraire conseillé pour une demi-journée dans la Cité\n1. Entrée par la porte Narbonnaise (10 min à pied depuis l'hôtel)\n2. Visite du château comtal et des remparts (environ 1 h 30 à 2 h)\n3. Basilique Saint-Nazaire (30 min)\n4. Pause déjeuner : liste de trois restaurants à prix variés\n5. Retour par les lices (balade entre les deux enceintes)\n```\n\n## Les informations pratiques et la sécurité\n\nSofia informe aussi sur les points de **vigilance** : chaleur l'été (s'hydrater, éviter les heures chaudes), pavés glissants, affluence, vigilance face aux vols dans les zones très fréquentées. Elle connaît les numéros d'**urgence** (le 112, numéro d'urgence européen, ainsi que le 15 pour le SAMU, le 17 pour la police, le 18 pour les pompiers).\n\n## La valorisation du territoire\n\nEn recommandant des producteurs, des restaurants et des activités **locales**, Sofia participe au développement du territoire et à un **tourisme responsable** : elle peut suggérer des visites hors des heures de pointe, des transports doux (vélo, navette), des sites moins connus pour répartir la fréquentation.\n\n## À retenir\n\n- L'accueil est une source d'information : sites, horaires, transports, restaurants, événements, activités, services pratiques.\n- On s'appuie sur l'office de tourisme et les sources officielles, et on vérifie les informations pratiques.\n- L'information est adaptée au client, précise, concrète, avec un plan et une trace écrite.\n- On informe sur la sécurité et les urgences, et on valorise un tourisme local et responsable.\n\n## Exercices\n\n### Exercice 1 — Conseiller par mauvais temps\n\nUne famille avec deux enfants de 8 et 11 ans prévoyait une randonnée, mais il pleut toute la journée. Proposez trois idées d'activités et la façon de les présenter.\n\n```solution-text\nSofia présente des alternatives adaptées aux enfants et à la pluie, en vérifiant les horaires :\n1. La visite du château comtal, en grande partie couverte, avec un parcours adapté aux enfants ou une\n   visite guidée sur les chevaliers.\n2. Un musée ou un lieu couvert de la ville (exposition, musée local), avec des activités pour enfants\n   si elles existent.\n3. Un atelier ou une activité en intérieur (spectacle, atelier de cuisine ou de poterie, selon l'offre\n   locale), ou une sortie au cinéma ou à la piscine.\nElle remet un plan annoté avec les adresses, les horaires et un restaurant familial pour le déjeuner.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "fe4dedf3-1cf0-5b22-987d-24d551039047",
+     "slug": "reservations",
+     "title": "Réservations et situations courantes",
+     "summary": "Réservation, surbooking, demandes.",
+     "content_md": "## Les réservations et les situations courantes\n\nL'accueil gère de nombreuses **situations courantes** : réservations, modifications, annulations, demandes particulières, oublis d'objets. Les traiter avec méthode évite les erreurs et les mécontentements.\n\n## La prise de réservation\n\nLes informations indispensables :\n\n```text\n- Nom et coordonnées du client (téléphone, email)\n- Dates d'arrivée et de départ, nombre de nuits\n- Nombre de personnes (adultes, enfants et leur âge)\n- Type de chambre souhaité\n- Demandes particulières (lit bébé, chambre accessible, étage bas, régime alimentaire, animal)\n- Tarif, ce qu'il comprend (petit-déjeuner, taxe de séjour en supplément ou non)\n- Conditions de garantie, d'annulation et de paiement\n- Heure d'arrivée prévue\n```\n\nSofia **récapitule** toujours la réservation au client et lui envoie une **confirmation écrite**.\n\n## Les canaux de réservation\n\nLes réservations arrivent par plusieurs canaux : téléphone, email, site de l'hôtel, plateformes de réservation en ligne, agences de voyages. Le **logiciel de gestion hôtelière** centralise les réservations et les disponibilités pour éviter le **surbooking** (plus de réservations que de chambres disponibles). Sofia vérifie la cohérence des réservations venant de différents canaux.\n\n## Les modifications et annulations\n\nSofia applique les **conditions** prévues à la réservation (annulation gratuite jusqu'à une date, puis frais), avec clarté et courtoisie. En cas de situation exceptionnelle (maladie, événement grave), elle en réfère à sa hiérarchie, qui peut faire un geste commercial.\n\n## Les demandes particulières\n\nLes clients formulent souvent des demandes : chambre calme, oreiller supplémentaire, réveil, dîner tardif, organisation d'une surprise. Sofia :\n\n- note précisément la demande ;\n- transmet aux services concernés (étages, restaurant) ;\n- vérifie qu'elle a été réalisée ;\n- n'engage pas l'établissement sur ce qu'il ne peut pas garantir (« je note votre souhait d'une chambre avec vue, sous réserve de disponibilité »).\n\n## Le surbooking\n\nSi l'hôtel ne peut pas honorer une réservation (surbooking, panne dans une chambre), Sofia applique la procédure de l'établissement : **relogement** dans un hôtel de catégorie équivalente ou supérieure, prise en charge des frais de transport, excuses sincères, geste commercial. Elle informe le client **dès que possible**, avant son arrivée si elle le peut.\n\n## Les objets trouvés\n\nLes objets oubliés par les clients sont enregistrés (date, lieu, description), conservés selon la procédure de l'établissement et restitués sur justification. Sofia contacte le client si elle peut l'identifier.\n\n## La taxe de séjour\n\nDans de nombreuses communes, une **taxe de séjour** est perçue auprès des clients, en plus du prix de la chambre, selon des tarifs fixés localement. Sofia l'explique clairement (« la taxe de séjour, reversée à la commune, est de … par adulte et par nuit »), pour éviter les surprises au moment de la facture.\n\n## À retenir\n\n- Une réservation complète comprend les coordonnées, dates, personnes, chambre, demandes, tarif et conditions, puis une confirmation écrite.\n- Le logiciel de gestion centralise les canaux et évite le surbooking.\n- Modifications et annulations suivent les conditions prévues ; les cas exceptionnels remontent à la hiérarchie.\n- Les demandes particulières sont notées, transmises et vérifiées ; la taxe de séjour est expliquée clairement.\n\n## Exercices\n\n### Exercice 1 — Gérer un surbooking\n\nUn client arrive à 21 h avec une réservation confirmée, mais l'hôtel est complet à cause d'une erreur de saisie. Que fait Sofia ?\n\n```solution-text\n1. Elle s'excuse sincèrement, explique la situation calmement et assume l'erreur au nom de l'hôtel, sans\n   rejeter la faute sur un collègue ou un logiciel.\n2. Elle propose immédiatement une solution déjà préparée si possible : une chambre dans un hôtel de\n   catégorie équivalente ou supérieure à proximité, avec la prise en charge du transport (taxi).\n3. Elle applique le geste commercial prévu par l'établissement (par exemple la nuit offerte ou un\n   dédommagement) et propose au client de revenir le lendemain si son séjour continue.\n4. Elle informe la direction, note l'incident et vérifie l'origine de l'erreur pour qu'elle ne se\n   reproduise pas.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "ac86025b-0e5e-5d63-aafc-19282f9835c7",
+     "slug": "accessibilite",
+     "title": "L'accessibilité et l'accueil de tous",
+     "summary": "Handicap, bons réflexes, publics.",
+     "content_md": "## L'accessibilité et l'accueil de tous\n\nAccueillir **tous** les clients dans de bonnes conditions, quelles que soient leurs capacités, leur âge ou leur situation, est à la fois une **obligation** et une marque de qualité.\n\n## Le cadre légal\n\nEn France, les **établissements recevant du public** (ERP), dont les hôtels, doivent être **accessibles** aux personnes en situation de handicap, selon des règles qui concernent les locaux (accès, circulations, chambres adaptées, sanitaires) et l'information. Le **refus de service** fondé sur le handicap, l'origine, le sexe ou tout autre critère discriminatoire est interdit par la loi. Les chiens guides d'aveugles et chiens d'assistance doivent être acceptés.\n\n## Les différents types de handicap\n\nLe handicap n'est pas seulement moteur :\n\n| Type | Exemples de besoins |\n|---|---|\n| **Moteur** | Accès de plain-pied ou ascenseur, chambre adaptée, comptoir abaissé |\n| **Visuel** | Description orale des lieux, documents en gros caractères, accompagnement, chien guide accepté |\n| **Auditif** | Parler face à la personne, articuler, écrire, alarme lumineuse, boucle magnétique |\n| **Mental et cognitif** | Langage simple, patience, informations claires et répétées |\n| **Psychique** | Calme, bienveillance, respect du rythme |\n| **Invisible** | Certaines maladies chroniques ou douleurs qui ne se voient pas |\n\n## Les bons réflexes\n\n- S'adresser **directement** à la personne, et non à son accompagnant.\n- **Proposer** son aide, sans l'imposer, et demander comment aider : « Souhaitez-vous que je vous accompagne jusqu'à l'ascenseur ? ».\n- Pour une personne aveugle : se présenter, décrire les lieux, proposer son bras (la personne le prend), prévenir avant de partir.\n- Pour une personne sourde ou malentendante : se mettre face à elle, en pleine lumière, articuler sans exagérer, écrire si nécessaire, ne pas cacher sa bouche.\n- Pour une personne en fauteuil roulant : se placer à sa hauteur pour un échange prolongé, ne pas toucher le fauteuil sans accord.\n- Ne jamais **caresser** un chien d'assistance en service.\n- Garder un **langage naturel** et respectueux.\n\n## Les autres publics à besoins particuliers\n\n- Les **personnes âgées** : patience, informations claires, aide pour les bagages, chambre proche de l'ascenseur.\n- Les **familles** avec de jeunes enfants : équipements (lit bébé, chaise haute), informations sur les activités, sécurité.\n- Les **personnes ne parlant pas la langue** (leçon suivante).\n- Les clients aux **régimes alimentaires** particuliers (allergies, régimes religieux ou végétariens) : information précise sur les plats et les allergènes, transmission au restaurant.\n\n## L'information sur l'accessibilité\n\nSofia connaît précisément l'**accessibilité** de l'hôtel (chambres adaptées, équipements, accès) et l'indique honnêtement lors de la réservation, pour éviter les mauvaises surprises. Le **registre public d'accessibilité**, obligatoire dans les ERP, informe le public sur le degré d'accessibilité des prestations.\n\n## La formation\n\nLes personnels en contact avec le public dans certains établissements doivent être formés à l'accueil des personnes en situation de handicap. Au-delà de l'obligation, cette formation donne confiance et évite les maladresses.\n\n## À retenir\n\n- Les établissements recevant du public doivent être accessibles ; toute discrimination dans le service est interdite.\n- Le handicap peut être moteur, visuel, auditif, mental, psychique ou invisible.\n- On s'adresse directement à la personne, on propose son aide sans l'imposer et on adapte sa communication.\n- On informe honnêtement sur l'accessibilité et on prend en compte les besoins de tous les publics.\n\n## Exercices\n\n### Exercice 1 — Accueillir une personne malvoyante\n\nUne cliente malvoyante arrive avec son chien guide pour un séjour de deux nuits. Décrivez l'accueil de Sofia.\n\n```solution-text\nSofia salue la cliente en se présentant par son prénom et sa fonction, et s'adresse directement à elle.\nElle accepte naturellement le chien guide sans le caresser ni le distraire. Elle effectue l'enregistrement\nen lisant à voix haute les informations importantes. Elle propose de l'accompagner jusqu'à la chambre en\nlui offrant son bras, en décrivant le trajet (ascenseur, nombre de portes, couloir). Dans la chambre, elle\ndécrit l'agencement (lit, salle de bain, interrupteurs, téléphone, fenêtre) et indique comment joindre la\nréception. Elle l'informe du point d'eau et de l'espace où le chien peut sortir, et prévient avant de\nquitter la chambre.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "a5750fa8-9b4f-5635-9053-c74828382c71",
+    "title": "Quiz — Informer et servir",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "b1c7b4b5-2ca5-5dd4-9165-0ed9fd4c1275",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que faire avant de donner un horaire d'ouverture d'un site ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fa673987-afa3-54a0-a12c-34279802ac79",
+        "position": 1,
+        "label": "Le deviner"
+       },
+       {
+        "id": "e9c7d182-6e9a-5070-bf10-e6a66f5a9f77",
+        "position": 2,
+        "label": "Le vérifier sur une source officielle ou auprès de l'office de tourisme"
+       },
+       {
+        "id": "2944b83f-1f02-5ab9-9baa-e13afe9293b0",
+        "position": 3,
+        "label": "Donner celui de l'année dernière"
+       },
+       {
+        "id": "a18f24b0-c261-56be-a323-f1cb19962d09",
+        "position": 4,
+        "label": "Ne jamais répondre"
+       }
+      ],
+      "correct": [
+       "e9c7d182-6e9a-5070-bf10-e6a66f5a9f77"
+      ],
+      "explanation": "Les horaires changent souvent selon les saisons."
+     },
+     {
+      "id": "b7712e05-e4d9-5862-9b08-aedfb57e9951",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Pourquoi remettre une trace écrite au client ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cb43a693-371e-53a2-899e-c714574c21e8",
+        "position": 1,
+        "label": "Pour l'occuper"
+       },
+       {
+        "id": "050f2267-b1da-5507-876a-aa09e2963e9b",
+        "position": 2,
+        "label": "Pour qu'il n'ait pas à tout retenir"
+       },
+       {
+        "id": "b5cfe724-07b4-5710-947d-c71cfa9dc941",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "a92fd805-0ed3-5f02-a33b-e5d5cf941dd3",
+        "position": 4,
+        "label": "Pour économiser du papier"
+       }
+      ],
+      "correct": [
+       "050f2267-b1da-5507-876a-aa09e2963e9b"
+      ],
+      "explanation": "Un plan annoté ou une brochure facilite son séjour."
+     },
+     {
+      "id": "8c829544-f9ce-5945-815b-5cce14f99c59",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quel est le numéro d'urgence européen ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9dd92cd7-131a-58c2-b2f4-ff611c55c590",
+        "position": 1,
+        "label": "15"
+       },
+       {
+        "id": "283b7aa2-da2a-55bf-acbc-98f1aeac0282",
+        "position": 2,
+        "label": "112"
+       },
+       {
+        "id": "7b801d48-8302-5c07-93f5-0358d26ec6ba",
+        "position": 3,
+        "label": "911"
+       },
+       {
+        "id": "79e81b90-2753-5a11-a0ef-d029ea12f005",
+        "position": 4,
+        "label": "3615"
+       }
+      ],
+      "correct": [
+       "283b7aa2-da2a-55bf-acbc-98f1aeac0282"
+      ],
+      "explanation": "En France, le 15 (SAMU), le 17 (police) et le 18 (pompiers) existent aussi."
+     },
+     {
+      "id": "cc9985e6-7684-532c-a5ca-0a2c084eb46e",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Que contient une réservation complète ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "43941c4d-cdc3-538f-991f-a8ec9f202fd3",
+        "position": 1,
+        "label": "Les dates et le nombre de personnes"
+       },
+       {
+        "id": "ed395e1e-3597-5d7e-824a-9ab47cc63a7b",
+        "position": 2,
+        "label": "Le tarif et les conditions d'annulation"
+       },
+       {
+        "id": "4c64040b-87ce-5ce5-a2d2-ca9d711744f7",
+        "position": 3,
+        "label": "Les demandes particulières"
+       },
+       {
+        "id": "f813e875-3e06-5334-a603-3cb6d32ae809",
+        "position": 4,
+        "label": "La profession des parents du client"
+       }
+      ],
+      "correct": [
+       "43941c4d-cdc3-538f-991f-a8ec9f202fd3",
+       "ed395e1e-3597-5d7e-824a-9ab47cc63a7b",
+       "4c64040b-87ce-5ce5-a2d2-ca9d711744f7"
+      ],
+      "explanation": "Une confirmation écrite est ensuite envoyée au client."
+     },
+     {
+      "id": "51e81ddd-0980-51cb-95ec-e5912ce157b0",
+      "position": 5,
+      "kind": "single",
+      "prompt": "À quoi sert le logiciel de gestion hôtelière ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "af9548a2-9009-5ef2-b100-fb7d1c640e13",
+        "position": 1,
+        "label": "À jouer"
+       },
+       {
+        "id": "b81d7d13-2cb0-56db-8478-46e5623039b1",
+        "position": 2,
+        "label": "À centraliser réservations et disponibilités pour éviter le surbooking"
+       },
+       {
+        "id": "37a9631c-d5b4-562b-9e1f-464964929051",
+        "position": 3,
+        "label": "À remplacer l'accueil"
+       },
+       {
+        "id": "1e19249a-429a-5ea3-a2c0-a7686965a4ca",
+        "position": 4,
+        "label": "À écrire des avis"
+       }
+      ],
+      "correct": [
+       "b81d7d13-2cb0-56db-8478-46e5623039b1"
+      ],
+      "explanation": "Les réservations arrivent par de nombreux canaux."
+     },
+     {
+      "id": "ad8b9ff0-45cb-54a2-bf8e-ca982e11980c",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que faire en cas de surbooking ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "07423b06-f79b-5a03-87a9-2b377284b693",
+        "position": 1,
+        "label": "Refuser le client sans solution"
+       },
+       {
+        "id": "fe70ddb8-5d72-5087-b051-2150a6e31b1b",
+        "position": 2,
+        "label": "Reloger le client dans un établissement équivalent, s'excuser et faire un geste"
+       },
+       {
+        "id": "0d61eff3-d4ae-517a-9f82-e980ed7d09ef",
+        "position": 3,
+        "label": "Accuser le logiciel"
+       },
+       {
+        "id": "2ed78bad-ecb3-52a8-9b24-fa77f0b00413",
+        "position": 4,
+        "label": "Le faire attendre toute la nuit"
+       }
+      ],
+      "correct": [
+       "fe70ddb8-5d72-5087-b051-2150a6e31b1b"
+      ],
+      "explanation": "On informe le client dès que possible, idéalement avant son arrivée."
+     },
+     {
+      "id": "fdf09bf6-858b-54a5-81b1-6f25b8596004",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment présenter une demande qu'on ne peut garantir ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0368f8af-b0d1-5747-aa59-dacd1f0aa22b",
+        "position": 1,
+        "label": "La promettre"
+       },
+       {
+        "id": "c749b76a-0ed9-5c88-a6a0-e56082c63856",
+        "position": 2,
+        "label": "La noter « sous réserve de disponibilité »"
+       },
+       {
+        "id": "2966afd5-fa36-51a7-a60c-64d6a5e3d399",
+        "position": 3,
+        "label": "L'ignorer"
+       },
+       {
+        "id": "48984839-2c14-51f4-b23d-c52823bf0674",
+        "position": 4,
+        "label": "La refuser systématiquement"
+       }
+      ],
+      "correct": [
+       "c749b76a-0ed9-5c88-a6a0-e56082c63856"
+      ],
+      "explanation": "On n'engage pas l'établissement sur ce qu'il ne peut pas garantir."
+     },
+     {
+      "id": "96b92b3a-ef51-537c-b7a0-4f450686b47f",
+      "position": 8,
+      "kind": "single",
+      "prompt": "À qui s'adresser quand une personne en situation de handicap est accompagnée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "eab17f16-d260-5e71-8e7f-8f4863a942a3",
+        "position": 1,
+        "label": "À l'accompagnant uniquement"
+       },
+       {
+        "id": "1bc83a50-eca3-5872-b0e2-d8f0d434ffb7",
+        "position": 2,
+        "label": "Directement à la personne"
+       },
+       {
+        "id": "1e1f028d-5a07-5d08-bce3-fd1232eade02",
+        "position": 3,
+        "label": "À personne"
+       },
+       {
+        "id": "96f79d9e-52e1-51c4-ada1-22fa5bac8717",
+        "position": 4,
+        "label": "Au chien guide"
+       }
+      ],
+      "correct": [
+       "1bc83a50-eca3-5872-b0e2-d8f0d434ffb7"
+      ],
+      "explanation": "C'est une marque de respect élémentaire."
+     },
+     {
+      "id": "222604ec-9073-585d-955e-84692b0442ab",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Un hôtel peut-il refuser un chien guide d'aveugle ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0a15ee8d-9119-52f2-aac9-df671296e2b8",
+        "position": 1,
+        "label": "Oui, librement"
+       },
+       {
+        "id": "0424f467-5fc2-56da-aad4-090b68e52339",
+        "position": 2,
+        "label": "Non, les chiens guides et d'assistance doivent être acceptés"
+       },
+       {
+        "id": "0523efbe-efad-5d9b-b6c4-dbfd2dd8f95c",
+        "position": 3,
+        "label": "Seulement en été"
+       },
+       {
+        "id": "b40bdb09-939e-5f32-ae3d-709eb062192f",
+        "position": 4,
+        "label": "Seulement le soir"
+       }
+      ],
+      "correct": [
+       "0424f467-5fc2-56da-aad4-090b68e52339"
+      ],
+      "explanation": "Le refus constituerait une discrimination liée au handicap."
+     },
+     {
+      "id": "428d7b3e-6aff-55d9-a5d4-9425d066a225",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Pour échanger avec une personne sourde ou malentendante, il faut se placer face à elle et articuler sans exagérer.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "475ad600-8414-52bb-940c-875a8b51576c",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "566458d7-a4b1-505e-8014-c2d3c8594382",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "475ad600-8414-52bb-940c-875a8b51576c"
+      ],
+      "explanation": "Vrai : on peut aussi écrire et on évite de cacher sa bouche."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a8da7fe6-1ae6-5719-a5fa-c00e2ed12f8a",
+   "position": 4,
+   "title": "Réclamations et qualité",
+   "description": "Réclamations, clients difficiles et qualité de service.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "c54a0193-5e15-5634-b1b5-90189d929021",
+     "slug": "reclamations",
+     "title": "Traiter une réclamation",
+     "summary": "Méthode, geste commercial, suivi.",
+     "content_md": "## Traiter une réclamation\n\nMême dans un excellent établissement, des **problèmes** surviennent : chambre mal nettoyée, bruit, climatisation en panne, erreur de facturation. Une réclamation bien traitée peut transformer un client mécontent en **client fidèle**.\n\n## Pourquoi les réclamations sont précieuses\n\n- Un client qui se plaint donne une **chance** de corriger le problème avant son départ (et avant un avis négatif).\n- Les réclamations révèlent des **dysfonctionnements** à améliorer.\n- Beaucoup de clients mécontents ne se plaignent pas : ils ne reviennent simplement pas, et parlent de leur expérience autour d'eux ou en ligne.\n\n## La méthode de traitement d'une réclamation\n\n```text\n1. Accueillir et écouter : laisser le client s'exprimer entièrement, sans interrompre\n2. Montrer de l'empathie : « Je comprends votre agacement, c'est tout à fait légitime »\n3. Reformuler : « Si je comprends bien, la climatisation de votre chambre ne fonctionne pas\n   depuis hier soir et vous avez mal dormi »\n4. S'excuser au nom de l'établissement : « Je suis sincèrement désolée pour ce désagrément »\n5. Proposer une solution concrète et rapide (ou plusieurs au choix)\n6. Agir et vérifier : mettre en œuvre, puis s'assurer que le client est satisfait\n7. Remercier le client de l'avoir signalé et assurer le suivi (transmettre, noter l'incident)\n```\n\n## Exemple\n\n```text\nClient : « C'est inadmissible, la climatisation ne marche pas, il faisait 28 degrés dans la chambre,\nje n'ai pas fermé l'œil ! »\nSofia : (écoute jusqu'au bout) « Je comprends tout à fait, une nuit sans sommeil avec cette chaleur,\nc'est vraiment désagréable. Je suis sincèrement désolée. »\nSofia : « Si je comprends bien, la climatisation de la chambre 214 ne fonctionne pas depuis hier soir ? »\nClient : « Exactement. »\nSofia : « Je vous propose deux solutions : je peux vous installer immédiatement dans une autre chambre\nclimatisée, de catégorie supérieure, ou faire intervenir notre technicien dans la matinée. Et bien sûr,\nvotre petit-déjeuner de ce matin vous est offert. Que préférez-vous ? »\nClient : « Changer de chambre, s'il vous plaît. »\nSofia : « C'est entendu. Je fais transférer vos affaires si vous le souhaitez. Merci de nous l'avoir\nsignalé. »\n(En fin de journée, Sofia vérifie auprès du client que la nouvelle chambre lui convient.)\n```\n\n## Les erreurs à éviter\n\n- **Interrompre** ou minimiser (« Ce n'est pas si grave »).\n- **Se justifier** longuement ou accuser un collègue, un fournisseur, le client.\n- **Promettre** ce qu'on ne peut pas tenir.\n- Prendre la critique **personnellement**.\n- **Oublier** le suivi.\n\n## Le geste commercial\n\nSelon la gravité, un **geste commercial** peut accompagner la solution : petit-déjeuner offert, surclassement, réduction, nuit offerte. Sofia connaît sa **marge de manœuvre** et en réfère à son responsable au-delà. Le geste ne remplace pas la résolution du problème.\n\n## Le suivi\n\nSofia **enregistre** chaque réclamation (date, client, problème, solution, geste) dans le registre prévu. La direction analyse ces informations pour corriger les problèmes récurrents (une climatisation qui tombe souvent en panne doit être remplacée).\n\n## À retenir\n\n- Une réclamation est une chance de corriger un problème et de fidéliser le client.\n- Méthode : écouter, montrer de l'empathie, reformuler, s'excuser, proposer une solution, agir et vérifier, remercier et suivre.\n- On évite d'interrompre, de minimiser, de se justifier, d'accuser ou de promettre l'impossible.\n- Le geste commercial accompagne la solution ; chaque réclamation est enregistrée et analysée.\n\n## Exercices\n\n### Exercice 1 — Traiter une réclamation\n\nUne cliente se plaint au départ que le petit-déjeuner n'était plus approvisionné à 10 h (plus de pain, plus de café). Rédigez la réponse de Sofia en suivant la méthode.\n\n```solution-text\nÉcoute sans interrompre, puis : « Je comprends votre déception, arriver au petit-déjeuner et trouver un\nbuffet vide, ce n'est vraiment pas agréable. Si je comprends bien, à 10 h, il n'y avait plus de pain ni\nde café ? Je suis sincèrement désolée, ce n'est pas le service que nous voulons offrir, d'autant que le\npetit-déjeuner est servi jusqu'à 10 h 30. Je vous propose de vous rembourser ce petit-déjeuner. Je\ntransmets votre remarque au responsable de la restauration aujourd'hui même pour que le buffet soit\nréapprovisionné jusqu'à la fermeture. Merci beaucoup de nous l'avoir signalé. » Elle enregistre ensuite\nla réclamation dans le registre.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "a01d02d9-0d6b-51a4-b537-59b6de773743",
+     "slug": "clients-difficiles",
+     "title": "Gérer les clients difficiles",
+     "summary": "Émotions, désamorçage, limites.",
+     "content_md": "## Gérer les clients difficiles\n\nCertains clients sont **difficiles** : impatients, agressifs, exigeants, de mauvaise foi. Garder son **calme** et sa **professionnalité** est essentiel, pour le client, pour l'établissement et pour soi-même.\n\n## Comprendre l'émotion\n\nDerrière un comportement difficile, il y a souvent une **émotion** : fatigue d'un long voyage, stress, déception, peur (un vol, un problème de santé), sentiment d'injustice. Comprendre l'émotion aide à ne pas prendre l'agressivité personnellement et à trouver la bonne réponse.\n\n## Les techniques de désamorçage\n\n- **Rester calme** : respirer, parler doucement, avec un débit posé (une voix calme apaise souvent l'interlocuteur).\n- **Écouter** jusqu'au bout : un client qui a pu tout dire se calme souvent.\n- **Accueillir l'émotion** : « Je vois que vous êtes très contrarié, et je le comprends. »\n- **Ne pas contre-attaquer** ni hausser le ton.\n- **Recentrer sur la solution** : « Voyons ensemble ce que je peux faire pour vous. »\n- **S'isoler** : proposer de poursuivre l'échange dans un endroit plus calme, à l'écart des autres clients.\n- Utiliser le **« nous »** plutôt que le « vous » accusateur.\n\n## Les différents profils\n\n| Profil | Attitude de Sofia |\n|---|---|\n| **Le client pressé** | Efficacité, informations essentielles, rapidité |\n| **Le client bavard** | Écoute bienveillante, puis recentrage poli sur l'objet |\n| **Le client exigeant** | Rigueur, précision, propositions de qualité |\n| **Le client méfiant** | Transparence, informations écrites, preuves |\n| **Le client agressif** | Calme, fermeté polie, recherche de solution, limites claires |\n\n## Poser des limites\n\nLe respect doit être **réciproque**. Si un client devient insultant, menaçant ou violent, Sofia :\n\n1. rappelle calmement le cadre : « Je souhaite vous aider, mais je ne peux pas accepter d'être insultée. » ;\n2. propose de poursuivre plus tard ou avec un responsable ;\n3. **appelle** son responsable ou un collègue ;\n4. en cas de menace ou de violence, se met en sécurité et contacte les **secours** ou la **police** (17 ou 112).\n\nL'établissement doit protéger ses salariés. Sofia signale tout incident à sa hiérarchie.\n\n## La mauvaise foi\n\nCertains clients tentent d'obtenir des avantages injustifiés (réduction pour un problème inexistant, menace d'avis négatif). Sofia reste **courtoise et factuelle**, vérifie les faits, applique les règles de l'établissement et en réfère à sa hiérarchie si nécessaire. Elle ne cède pas au chantage mais traite toujours sérieusement les problèmes réels.\n\n## Prendre soin de soi\n\nLes situations difficiles sont éprouvantes. Après un échange tendu, Sofia prend un moment pour **souffler**, en parle avec un collègue ou son responsable, et se rappelle que l'agressivité visait la situation, pas sa personne. Une équipe soudée et des procédures claires aident à faire face.\n\n## À retenir\n\n- Derrière un comportement difficile se cache souvent une émotion : fatigue, stress, déception, peur.\n- Rester calme, écouter, accueillir l'émotion, ne pas contre-attaquer, recentrer sur la solution et s'isoler si besoin.\n- Chaque profil appelle une attitude adaptée.\n- Le respect est réciproque : on pose des limites, on appelle de l'aide et on prend soin de soi.\n\n## Exercices\n\n### Exercice 1 — Désamorcer une situation\n\nUn client arrive à minuit, épuisé, et s'énerve parce que sa réservation n'apparaît pas dans le système. Il crie devant d'autres clients. Que fait Sofia ?\n\n```solution-text\nElle reste calme et parle d'une voix posée : « Je comprends, après un long voyage, c'est la dernière\nchose dont vous aviez besoin. Je vais tout faire pour régler cela rapidement. » Elle lui propose de\ns'asseoir à l'écart et éventuellement un verre d'eau. Elle demande l'email de confirmation pour retrouver\nla réservation (autre nom, autre date, plateforme). Si la réservation est introuvable mais qu'une chambre\nest libre, elle l'installe immédiatement et règle la question administrative le lendemain. Si l'hôtel est\ncomplet, elle applique la procédure de relogement. Elle reste courtoise sans hausser le ton et, si le\nclient devient insultant, rappelle calmement le cadre et appelle le veilleur de nuit ou son responsable.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "b6367af4-9599-5ba2-bde4-ceea9ba193b9",
+     "slug": "qualite",
+     "title": "Qualité de service et fidélisation",
+     "summary": "Parcours, normes, fidélité.",
+     "content_md": "## La qualité de service et la fidélisation\n\nLa **qualité de service** ne repose pas sur un seul moment, mais sur l'ensemble du **parcours client** : de la réservation à l'avis laissé après le départ. Un service régulièrement excellent crée la **fidélité**.\n\n## Le parcours client\n\n```text\nAvant le séjour : recherche, réservation, confirmation, message de bienvenue\nArrivée : accueil, enregistrement, découverte de la chambre\nPendant le séjour : services, conseils, gestion des demandes et des problèmes\nDépart : check-out, facture, au revoir\nAprès le séjour : remerciements, demande d'avis, offres pour revenir\n```\n\nÀ chaque étape, Sofia se demande : comment rendre ce moment agréable ? Où le client risque-t-il d'être déçu ?\n\n## Les moments de vérité\n\nLes **moments de vérité** sont les instants où le client juge la qualité de l'établissement : le premier contact, l'arrivée dans la chambre, la résolution d'un problème, le moment de la facture. Les soigner particulièrement a un impact fort sur la satisfaction.\n\n## Les normes de service\n\nPour garantir une qualité **constante**, quel que soit le membre de l'équipe présent, l'établissement définit des **normes de service** :\n\n- décrocher avant la troisième sonnerie ;\n- accueillir chaque client dans les 30 secondes suivant son arrivée au comptoir ;\n- répondre aux emails dans la journée ;\n- traiter une demande d'entretien (ampoule, serviette) dans un délai défini ;\n- vérifier la satisfaction lors de chaque départ.\n\nCes normes s'inscrivent souvent dans des démarches **qualité** ou des labels (classement en étoiles, labels qualité et environnementaux du tourisme), qui encadrent les prestations.\n\n## Mesurer la satisfaction\n\n- **Questionnaires** de satisfaction après le séjour.\n- **Avis en ligne** sur les plateformes, suivis et analysés.\n- **Indicateurs** : note moyenne, taux de clients revenant, taux de recommandation.\n- **Retours directs** recueillis à l'accueil.\n\nL'équipe analyse ces données régulièrement pour améliorer le service.\n\n## Fidéliser\n\n- **Reconnaître** les clients qui reviennent (« Bon retour parmi nous, Monsieur Martin ! »).\n- Se souvenir de leurs **préférences** (dans le respect du RGPD).\n- Proposer des **avantages** aux clients fidèles (tarif préférentiel, surclassement selon disponibilité, programme de fidélité).\n- Garder le **contact** (email de remerciement, newsletter avec les événements de la saison, avec consentement pour la prospection).\n- Encourager les **avis** des clients satisfaits.\n\n## La relation avec les partenaires\n\nL'accueil travaille aussi avec des **partenaires** : office de tourisme, restaurants, guides, transporteurs, sites touristiques. De bonnes relations permettent d'offrir un meilleur service (réservations prioritaires, informations à jour, recommandations croisées).\n\n## Le travail en équipe\n\nLa qualité de service est une affaire **collective** : réception, étages, restaurant, maintenance. Sofia transmet les informations utiles lors des **relèves** (cahier de liaison ou outil numérique : arrivées particulières, demandes en cours, problèmes signalés) pour que le client n'ait jamais à répéter sa demande.\n\n## À retenir\n\n- La qualité de service couvre tout le parcours client, avant, pendant et après le séjour.\n- Les moments de vérité (premier contact, chambre, problème, facture) méritent une attention particulière.\n- Des normes de service garantissent une qualité constante ; on mesure la satisfaction pour s'améliorer.\n- La fidélisation repose sur la reconnaissance, les préférences, les avantages et le contact ; la qualité est collective.\n\n## Exercices\n\n### Exercice 1 — Fidéliser un client\n\nM. et Mme Rossi séjournent à l'hôtel pour la troisième fois. Ils avaient demandé la dernière fois une chambre côté cour et du lait d'amande au petit-déjeuner. Que peut faire Sofia pour les fidéliser ?\n\n```solution-text\nAvant leur arrivée, vérifier dans leur fiche leurs préférences et leur attribuer une chambre côté cour ;\nprévenir le service du petit-déjeuner pour le lait d'amande. À l'arrivée, les accueillir par leur nom\n(« Bon retour parmi nous, Monsieur et Madame Rossi ! »), proposer un surclassement si une chambre\nsupérieure est disponible, ou une petite attention (mot de bienvenue, boisson offerte). Pendant le séjour,\nleur proposer les événements de la saison. Au départ, les remercier de leur fidélité, leur présenter les\navantages du programme de fidélité s'il existe, et les inviter à revenir.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "323f6d31-b5fc-51f3-8274-4850a3b1e50d",
+    "title": "Quiz — Réclamations et qualité",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "e96b6dae-3399-5f01-9031-573aa080e3ff",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Pourquoi une réclamation est-elle une chance ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e5ea3859-49b7-5eef-aea9-3556437d2478",
+        "position": 1,
+        "label": "Elle ne l'est pas"
+       },
+       {
+        "id": "16ce6d33-e5b2-51a8-b621-11b360b56090",
+        "position": 2,
+        "label": "Elle permet de corriger le problème et de fidéliser le client"
+       },
+       {
+        "id": "9829e958-ea44-5393-8c4f-fac33a9eb6c7",
+        "position": 3,
+        "label": "Elle rapporte de l'argent"
+       },
+       {
+        "id": "09674a95-97d4-563a-be45-ed07bc6a2405",
+        "position": 4,
+        "label": "Elle évite le travail"
+       }
+      ],
+      "correct": [
+       "16ce6d33-e5b2-51a8-b621-11b360b56090"
+      ],
+      "explanation": "Beaucoup de clients mécontents ne se plaignent pas et ne reviennent pas."
+     },
+     {
+      "id": "f0e5e1d9-4055-5662-a7c9-0dc1dae60b36",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle est la première étape du traitement d'une réclamation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a439fb11-439c-5060-ab8f-cb0ca012ab05",
+        "position": 1,
+        "label": "Proposer un geste commercial"
+       },
+       {
+        "id": "abe39f88-d8b4-5f4e-83f2-14332b836f45",
+        "position": 2,
+        "label": "Écouter le client sans l'interrompre"
+       },
+       {
+        "id": "58c5c265-35fc-5deb-8d1c-5e51999ea869",
+        "position": 3,
+        "label": "Se justifier"
+       },
+       {
+        "id": "e2135cac-d876-5cf6-a46d-a0e9c30d0014",
+        "position": 4,
+        "label": "Appeler la police"
+       }
+      ],
+      "correct": [
+       "abe39f88-d8b4-5f4e-83f2-14332b836f45"
+      ],
+      "explanation": "Un client qui a pu tout dire est plus réceptif à la solution."
+     },
+     {
+      "id": "b7983ce6-eb3a-52db-8b7f-c733f9eaeb26",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quelles sont des erreurs à éviter face à une réclamation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "be80d661-3d71-5663-82af-edcf889f4a16",
+        "position": 1,
+        "label": "Minimiser le problème"
+       },
+       {
+        "id": "8b35b7a2-ccf0-5b5e-8ea0-764774b325fe",
+        "position": 2,
+        "label": "Accuser un collègue"
+       },
+       {
+        "id": "067a843a-0a79-5899-a37d-ed24173ae9a6",
+        "position": 3,
+        "label": "Promettre l'impossible"
+       },
+       {
+        "id": "b840316b-11cc-52ba-9ff5-0b6ebf97ef7f",
+        "position": 4,
+        "label": "Reformuler la demande"
+       }
+      ],
+      "correct": [
+       "be80d661-3d71-5663-82af-edcf889f4a16",
+       "8b35b7a2-ccf0-5b5e-8ea0-764774b325fe",
+       "067a843a-0a79-5899-a37d-ed24173ae9a6"
+      ],
+      "explanation": "La reformulation est au contraire une étape essentielle."
+     },
+     {
+      "id": "6c1372c4-91e0-5633-81ad-a9515ba2d410",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Le geste commercial :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0c7fad42-098e-5502-90f1-bbd1739f660e",
+        "position": 1,
+        "label": "Remplace la résolution du problème"
+       },
+       {
+        "id": "6f39bb85-c2d9-5cff-984b-5709e2cf9237",
+        "position": 2,
+        "label": "Accompagne la solution, dans la limite de sa marge de manœuvre"
+       },
+       {
+        "id": "efc8daf1-c6fe-56a9-8aeb-f193593d2672",
+        "position": 3,
+        "label": "Est toujours une nuit offerte"
+       },
+       {
+        "id": "b19ae1b0-93fa-51e2-b979-fd806532c8b6",
+        "position": 4,
+        "label": "Est interdit"
+       }
+      ],
+      "correct": [
+       "6f39bb85-c2d9-5cff-984b-5709e2cf9237"
+      ],
+      "explanation": "Au-delà de sa marge, on en réfère à son responsable."
+     },
+     {
+      "id": "2a7beb8c-9f67-5199-bfda-4e5796e7ca29",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Pourquoi enregistrer chaque réclamation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e6ddaa64-3c93-5b69-b39c-4658c0769c87",
+        "position": 1,
+        "label": "Pour sanctionner les clients"
+       },
+       {
+        "id": "b905ddf8-e91b-50b3-abad-22d0d86618e5",
+        "position": 2,
+        "label": "Pour analyser et corriger les problèmes récurrents"
+       },
+       {
+        "id": "54128ab9-d599-5052-8bb0-369b8019baef",
+        "position": 3,
+        "label": "Par habitude"
+       },
+       {
+        "id": "c2dbab63-23aa-51bb-99d6-65fb8e371133",
+        "position": 4,
+        "label": "Pour la publier"
+       }
+      ],
+      "correct": [
+       "b905ddf8-e91b-50b3-abad-22d0d86618e5"
+      ],
+      "explanation": "Une panne récurrente révélée par les réclamations doit être traitée à la source."
+     },
+     {
+      "id": "ec39baa0-69e0-5097-be44-26a31e7a681c",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que se cache-t-il souvent derrière un comportement difficile ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1e28f165-67dd-52ea-93e4-ad671752e355",
+        "position": 1,
+        "label": "De la méchanceté pure"
+       },
+       {
+        "id": "64493d1d-c45c-5401-b4e5-208cac2c0349",
+        "position": 2,
+        "label": "Une émotion : fatigue, stress, déception, peur"
+       },
+       {
+        "id": "cf9c0666-a479-5d31-b490-59a8e636b63d",
+        "position": 3,
+        "label": "Un jeu"
+       },
+       {
+        "id": "5809710b-315b-5a4f-92c6-52def04bfbee",
+        "position": 4,
+        "label": "Rien"
+       }
+      ],
+      "correct": [
+       "64493d1d-c45c-5401-b4e5-208cac2c0349"
+      ],
+      "explanation": "Comprendre l'émotion aide à ne pas prendre l'agressivité personnellement."
+     },
+     {
+      "id": "bbde0ecc-4f33-5f1d-bd1a-1fdec9cccd2f",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment désamorcer un client en colère ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6adedbdc-763d-5c43-8671-3b10c6ef8030",
+        "position": 1,
+        "label": "Hausser le ton"
+       },
+       {
+        "id": "afc1f1cf-6040-5e3a-88e9-63991ce201ea",
+        "position": 2,
+        "label": "Rester calme, écouter, accueillir l'émotion et recentrer sur la solution"
+       },
+       {
+        "id": "459464a7-7fe3-55ac-814d-c9a0beacf985",
+        "position": 3,
+        "label": "L'ignorer"
+       },
+       {
+        "id": "fd557355-8d82-590c-9fdc-7df21124041e",
+        "position": 4,
+        "label": "Le contredire point par point"
+       }
+      ],
+      "correct": [
+       "afc1f1cf-6040-5e3a-88e9-63991ce201ea"
+      ],
+      "explanation": "Proposer de s'isoler à l'écart des autres clients aide aussi."
+     },
+     {
+      "id": "5d31e1f7-f0d9-593b-bc2a-cdd9aeb43e00",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que faire si un client devient insultant ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "365f3aa6-3e9a-5bd7-aba4-a124938a030c",
+        "position": 1,
+        "label": "Tout accepter"
+       },
+       {
+        "id": "80c7dc15-0622-5a99-aaf6-ca5971000e4b",
+        "position": 2,
+        "label": "Rappeler calmement le cadre et faire appel à un responsable"
+       },
+       {
+        "id": "02109df1-1de8-5319-9747-9b0483ecfe9e",
+        "position": 3,
+        "label": "L'insulter en retour"
+       },
+       {
+        "id": "7af628b5-529a-563c-8073-eb3248f0198f",
+        "position": 4,
+        "label": "Partir sans rien dire"
+       }
+      ],
+      "correct": [
+       "80c7dc15-0622-5a99-aaf6-ca5971000e4b"
+      ],
+      "explanation": "En cas de menace ou de violence, on se met en sécurité et on contacte les secours."
+     },
+     {
+      "id": "9276ae04-e2f5-5fa9-a67e-22a4dbd77860",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que sont les moments de vérité ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "eb3e9009-fa88-5e0f-be44-9f19338d43f7",
+        "position": 1,
+        "label": "Les moments où l'on dit la vérité"
+       },
+       {
+        "id": "a6c1cb0f-02bb-5272-97b6-6cd9044eceb0",
+        "position": 2,
+        "label": "Les instants où le client juge la qualité de l'établissement"
+       },
+       {
+        "id": "7a7b8c30-8751-556f-a383-ad376924e183",
+        "position": 3,
+        "label": "Les inventaires"
+       },
+       {
+        "id": "0acad16c-49fc-5318-b51f-82cb2713a32c",
+        "position": 4,
+        "label": "Les réunions d'équipe"
+       }
+      ],
+      "correct": [
+       "a6c1cb0f-02bb-5272-97b6-6cd9044eceb0"
+      ],
+      "explanation": "Le premier contact, la chambre, un problème, la facture en font partie."
+     },
+     {
+      "id": "7f5e30d9-f124-52fd-87b2-3c41508c867b",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "La qualité de service est l'affaire de toute l'équipe, pas seulement de la réception.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d1ffb1a7-733e-52bc-8edb-f4d1b105378e",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "fb95e034-6c7f-5773-ab4d-e64b86f898a6",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "d1ffb1a7-733e-52bc-8edb-f4d1b105378e"
+      ],
+      "explanation": "Vrai : les relèves transmettent les informations pour que le client n'ait jamais à se répéter."
+     }
+    ]
+   }
+  },
+  {
+   "id": "46875bf6-7850-5d84-a24c-dbf760146985",
+   "position": 5,
+   "title": "L'accueil international",
+   "description": "Accueil multilingue, interculturel et mini-projet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "67012e76-f855-5501-9973-ea8cf7249b67",
+     "slug": "multilingue",
+     "title": "L'accueil multilingue",
+     "summary": "Anglais, autres langues, outils.",
+     "content_md": "## L'accueil multilingue\n\nDans une ville touristique comme Carcassonne, Sofia accueille des clients du monde entier : Espagnols, Britanniques, Allemands, Italiens, Américains, Japonais, Chinois… Savoir communiquer dans plusieurs langues, ou au moins se faire comprendre, est un atout majeur.\n\n## L'anglais, langue de communication internationale\n\nL'**anglais** est la langue la plus utilisée avec les touristes étrangers. Sofia maîtrise les phrases essentielles de l'accueil :\n\n```text\nAccueillir : « Good evening, welcome to the Hôtel des Remparts. How may I help you? »\nRéservation : « Do you have a reservation? Under which name, please? »\nPièces : « May I have your passport and a credit card, please? »\nChambre : « Your room is on the second floor. The lift is on your right. »\nPetit-déjeuner : « Breakfast is served from 7 to 10:30 a.m. in the dining room. »\nWifi : « Here is the wifi password. »\nAide : « If you need anything, please call reception. We are available 24 hours a day. »\nS'excuser : « I'm very sorry for the inconvenience. »\nConclure : « Enjoy your stay! »\n```\n\n## Les autres langues\n\nSelon la clientèle de l'établissement, d'autres langues sont utiles. Pour Carcassonne, l'**espagnol** est précieux (proximité de l'Espagne), ainsi que l'**allemand** ou l'**italien**. Même quelques mots dans la langue du client (« Buenas tardes », « Guten Abend », « Benvenuti ») créent une connexion chaleureuse.\n\n## Quand on ne parle pas la langue du client\n\n- Rester **souriant** et patient : le non-verbal est universel.\n- Parler **lentement**, avec des phrases **courtes** et des mots **simples**, sans crier.\n- Utiliser des **gestes**, des **pictogrammes**, un **plan** annoté.\n- **Écrire** les informations clés (horaires, chiffres, adresse) : les chiffres sont compris dans toutes les langues.\n- Utiliser des **documents traduits** (fiches d'information, menus, consignes de sécurité).\n- Utiliser un **outil de traduction** (application sur téléphone ou tablette) pour les échanges plus complexes, en vérifiant la compréhension et en restant prudent avec les informations sensibles.\n- Faire appel à un **collègue** qui parle la langue.\n\n## Les fiches pratiques traduites\n\nL'Hôtel des Remparts dispose de **fiches** en plusieurs langues : informations sur l'hôtel, plan de la ville, consignes de sécurité incendie, horaires des sites, numéros d'urgence. Les traductions sont relues par une personne qui maîtrise la langue, pour éviter les erreurs.\n\n## Vérifier la compréhension\n\nAvec un client qui parle mal la langue de l'échange, Sofia **vérifie** la compréhension des informations importantes (heure du départ, montant de la facture) en les répétant, en les écrivant ou en faisant reformuler, sans être condescendante.\n\n## Développer ses compétences\n\nSofia continue à progresser : cours de langues, applications, échanges avec les clients, lexique professionnel personnel. Le **compte personnel de formation** peut financer des formations certifiantes en langues.\n\n## À retenir\n\n- L'anglais est la langue internationale de l'accueil ; on en maîtrise les phrases essentielles.\n- D'autres langues sont utiles selon la clientèle ; quelques mots dans la langue du client créent du lien.\n- Sans langue commune : sourire, phrases simples, gestes, écrit, documents traduits, outils de traduction, collègues.\n- On vérifie la compréhension des informations importantes et on continue à progresser.\n\n## Exercices\n\n### Exercice 1 — Accueillir en anglais\n\nTraduisez en anglais l'échange suivant : « Bonjour, bienvenue. Avez-vous une réservation ? Votre chambre est au troisième étage. Le petit-déjeuner est servi de 7 h à 10 h 30. Bon séjour ! »\n\n```solution-text\n« Good morning (or Good afternoon / Good evening), welcome. Do you have a reservation? Your room is on\nthe third floor. Breakfast is served from 7 to 10:30 a.m. Enjoy your stay! »\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "72209ee2-882c-56af-af72-349ea28386de",
+     "slug": "interculturel",
+     "title": "La communication interculturelle",
+     "summary": "Codes culturels, stéréotypes, usages.",
+     "content_md": "## La communication interculturelle\n\nLes clients étrangers n'ont pas seulement une autre langue : ils ont parfois d'autres **codes culturels**, d'autres habitudes, d'autres attentes. Les connaître aide à éviter les malentendus et à offrir un accueil adapté, sans tomber dans les **stéréotypes**.\n\n## Les différences culturelles\n\nLes cultures peuvent différer sur de nombreux points :\n\n| Domaine | Exemples de variations |\n|---|---|\n| **Salutations** | Poignée de main, inclinaison, bise, simple salut verbal |\n| **Distance** | Certaines cultures préfèrent une distance plus grande entre les personnes |\n| **Contact visuel** | Signe de franchise pour les uns, d'insistance pour les autres |\n| **Rapport au temps** | Ponctualité stricte ou plus souple |\n| **Communication** | Directe (on dit les choses explicitement) ou indirecte (on évite le « non » direct) |\n| **Repas** | Horaires, habitudes (petit-déjeuner salé ou sucré), régimes alimentaires |\n| **Pourboire** | Usage très variable d'un pays à l'autre |\n\nPar exemple, des clients habitués à dîner tard (comme en Espagne) peuvent être surpris par des cuisines qui ferment tôt ; d'autres, habitués à dîner tôt, apprécieront qu'on leur indique les restaurants ouverts dès 18 h 30.\n\n## Éviter les stéréotypes\n\nCes tendances sont des **repères**, pas des vérités sur chaque individu. Chaque client est unique : Sofia observe, écoute et s'adapte à la personne qu'elle a en face d'elle, au lieu de supposer ses goûts à partir de sa nationalité. Elle ne fait jamais de remarque ou de plaisanterie sur l'origine, la religion ou les habitudes d'un client.\n\n## Adapter son accueil\n\n- **Observer** comment le client salue et s'adapter (tendre la main s'il la tend).\n- **Expliquer** les usages locaux quand c'est utile (horaires des repas, jours de fermeture des commerces, pourboire non obligatoire en France car le service est compris dans les prix).\n- **Proposer** sans imposer (petit-déjeuner adapté, informations sur les lieux de culte, régimes alimentaires).\n- Rester **neutre** et respectueux sur les sujets sensibles (religion, politique).\n\n## Les malentendus\n\nUn malentendu peut naître d'un geste, d'un mot ou d'une habitude. Exemples :\n\n- un client qui ne dit pas clairement qu'il est mécontent, par politesse, mais ne reviendra pas : Sofia pose des questions ouvertes au départ pour recueillir un retour sincère ;\n- un geste anodin en France mais impoli ailleurs : dans le doute, Sofia privilégie les gestes simples et ouverts.\n\nEn cas de malentendu, elle **clarifie** avec bienveillance et s'excuse si nécessaire.\n\n## Valoriser la culture locale\n\nLes touristes viennent aussi découvrir la culture **française** et **occitane** : gastronomie (cassoulet, vins du Languedoc), histoire (les cathares, la Cité médiévale), fêtes locales. Sofia partage ces richesses avec enthousiasme et pédagogie, en adaptant ses explications aux connaissances du client.\n\n## À retenir\n\n- Les codes culturels varient : salutations, distance, regard, temps, communication, repas, pourboire.\n- Ces tendances sont des repères ; chaque client est unique et on évite les stéréotypes.\n- On observe, on explique les usages locaux, on propose sans imposer et on reste neutre sur les sujets sensibles.\n- On clarifie les malentendus avec bienveillance et on valorise la culture locale.\n\n## Exercices\n\n### Exercice 1 — Expliquer un usage local\n\nUn client américain demande à Sofia combien il doit laisser de pourboire au restaurant. Que lui répond-elle ?\n\n```solution-text\n« In France, the service charge is already included in restaurant prices, so a tip is not compulsory.\nIf you were particularly happy with the service, you can leave a little extra, for example a few euros or\nrounding up the bill, but it is entirely up to you. » (En France, le service est compris dans les prix :\nle pourboire n'est pas obligatoire ; on peut laisser quelques euros ou arrondir l'addition si l'on a été\nparticulièrement satisfait, mais c'est un choix libre.)\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "261664dd-6227-5b32-8973-6a326cc71b61",
+     "slug": "mini-projet",
+     "title": "Mini-projet : votre guide d'accueil",
+     "summary": "Standards, scripts, situations.",
+     "content_md": "## Le mini-projet\n\nVous allez construire le **guide d'accueil** de l'Hôtel des Remparts (ou d'un établissement touristique de votre choix) et vous entraîner à plusieurs situations. Comptez deux heures environ.\n\n## Étape 1 : les standards d'accueil\n\nRédigez les **standards** de l'établissement :\n\n- formule d'accueil physique et téléphonique ;\n- règles de posture et de langage (cinq règles) ;\n- normes de service (délais de réponse, accueil au comptoir).\n\n## Étape 2 : les scripts\n\nRédigez les **scripts** de trois situations :\n\n- l'arrivée d'un client avec réservation ;\n- une prise de réservation par téléphone ;\n- un départ avec facturation.\n\n## Étape 3 : l'information touristique\n\nPréparez une **fiche** d'information touristique : trois sites, deux activités par mauvais temps, trois restaurants de budgets différents, les transports et les numéros d'urgence.\n\n## Étape 4 : les réclamations\n\nRédigez la réponse à **deux réclamations** (une sur la chambre, une sur la facture) en suivant la méthode, puis la réponse à un **avis négatif** en ligne.\n\n## Étape 5 : l'accueil de tous\n\nRédigez les **bons réflexes** pour accueillir une personne en fauteuil roulant, une personne sourde et une famille avec un bébé.\n\n## Étape 6 : l'accueil multilingue\n\nTraduisez en anglais les dix phrases essentielles de l'accueil et listez trois outils pour communiquer sans langue commune.\n\n## À retenir\n\n- Un guide d'accueil formalise les standards, les scripts et les informations utiles.\n- Il prépare l'équipe aux situations courantes et difficiles.\n- Il garantit une qualité constante et l'accueil de tous les publics.\n\n## Exercices\n\n### Exercice 1 — Corrigé indicatif du mini-projet\n\nVérifiez votre guide d'accueil à l'aide de cette liste de critères.\n\n```solution-text\nUn guide réussi contient : des formules d'accueil claires (« Hôtel des Remparts, Sofia à votre service,\nbonjour ») ; des règles de posture et de langage positif (sourire, regard, vouvoiement, pas de jargon ni\nde formules familières) ; des normes de service mesurables ; des scripts qui suivent les cinq temps de\nl'accueil, récapitulent les informations et respectent la confidentialité (numéro de chambre non annoncé\nà voix haute) ; une fiche touristique vérifiée et adaptée à différents publics ; des réponses aux\nréclamations qui écoutent, reformulent, s'excusent, proposent une solution et assurent le suivi ; une\nréponse courtoise à l'avis négatif sans information personnelle ; des réflexes d'accessibilité\nrespectueux (s'adresser à la personne, proposer son aide) ; des phrases en anglais correctes et des\noutils pour communiquer sans langue commune.\n```\n\nBravo : vous maîtrisez les bons réflexes de l'accueil pour offrir à chaque client une expérience mémorable.",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "b23ef746-c363-5705-a9ab-42430669acb4",
+    "title": "Quiz — L'accueil international",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "becfae50-db16-509c-bb54-33c96810ef68",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle est la langue la plus utilisée avec les touristes étrangers ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c9ab6a03-f74e-525f-ba33-810e4a84fdff",
+        "position": 1,
+        "label": "Le latin"
+       },
+       {
+        "id": "0fe13318-912d-5c32-bbed-9e85ffd23493",
+        "position": 2,
+        "label": "L'anglais"
+       },
+       {
+        "id": "9f5553f1-5945-5ee9-9aaf-0ccec935d3ba",
+        "position": 3,
+        "label": "Le russe"
+       },
+       {
+        "id": "e9ac7e59-9c13-5dc2-ae98-35b62b7b4bcd",
+        "position": 4,
+        "label": "Le grec"
+       }
+      ],
+      "correct": [
+       "0fe13318-912d-5c32-bbed-9e85ffd23493"
+      ],
+      "explanation": "D'autres langues sont utiles selon la clientèle de l'établissement."
+     },
+     {
+      "id": "059d7ef7-0fc3-58c8-9fba-ec2ca02cc63e",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment dire « Bon séjour » en anglais ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ed2598b8-8861-5c0d-895d-116ce6dc3922",
+        "position": 1,
+        "label": "« Good stay »"
+       },
+       {
+        "id": "406ec77f-9d14-501f-838e-6cd3eef455e6",
+        "position": 2,
+        "label": "« Enjoy your stay! »"
+       },
+       {
+        "id": "a8a548c7-931a-5935-bdb6-08a1a706ae88",
+        "position": 3,
+        "label": "« Nice sleep »"
+       },
+       {
+        "id": "8fc9fdfc-ba4f-52bf-9e6f-7d0f3248aee3",
+        "position": 4,
+        "label": "« Goodbye room »"
+       }
+      ],
+      "correct": [
+       "406ec77f-9d14-501f-838e-6cd3eef455e6"
+      ],
+      "explanation": "C'est la formule courante pour conclure l'accueil."
+     },
+     {
+      "id": "57c7fc54-958e-59f1-8017-1694be0fae32",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Comment communiquer sans langue commune ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c7070449-a354-5bfa-9164-1263c22fecde",
+        "position": 1,
+        "label": "Parler lentement avec des mots simples"
+       },
+       {
+        "id": "43ce22ce-f018-5077-95df-27ea1b0b44b1",
+        "position": 2,
+        "label": "Écrire les chiffres et informations clés"
+       },
+       {
+        "id": "ca0d195d-7dc7-58de-b3fd-7efa1b792095",
+        "position": 3,
+        "label": "Utiliser un plan et des pictogrammes"
+       },
+       {
+        "id": "05ba521e-4d35-5b1c-b623-8e44a4148cee",
+        "position": 4,
+        "label": "Crier plus fort"
+       }
+      ],
+      "correct": [
+       "c7070449-a354-5bfa-9164-1263c22fecde",
+       "43ce22ce-f018-5077-95df-27ea1b0b44b1",
+       "ca0d195d-7dc7-58de-b3fd-7efa1b792095"
+      ],
+      "explanation": "Les outils de traduction et les collègues peuvent aussi aider."
+     },
+     {
+      "id": "68f6a5c1-8dc4-5343-9ddc-26aed01973b0",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Pourquoi faire relire les fiches traduites ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0f88ecec-696f-509c-8807-1e03d241ad70",
+        "position": 1,
+        "label": "Par décoration"
+       },
+       {
+        "id": "a657dd3a-e779-5008-94e4-472a829669ff",
+        "position": 2,
+        "label": "Pour éviter les erreurs de traduction"
+       },
+       {
+        "id": "0ba9e28f-7658-58b6-8eb9-e3a86c22fd66",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "7cd213d9-82a7-5889-8b6b-4ef3fd2cde35",
+        "position": 4,
+        "label": "Pour les allonger"
+       }
+      ],
+      "correct": [
+       "a657dd3a-e779-5008-94e4-472a829669ff"
+      ],
+      "explanation": "Une erreur sur une consigne de sécurité pourrait avoir des conséquences."
+     },
+     {
+      "id": "6c798e3a-0868-580a-800c-632b61e8dea5",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Comment vérifier qu'un client étranger a compris une information importante ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f411003e-2d07-518b-931e-5fe084fedc68",
+        "position": 1,
+        "label": "Supposer qu'il a compris"
+       },
+       {
+        "id": "bfa2290d-29ba-5f49-b714-a259fbe759c9",
+        "position": 2,
+        "label": "La répéter, l'écrire ou faire reformuler sans condescendance"
+       },
+       {
+        "id": "32a4d8e0-a6a4-5e44-a223-f84d32d7a556",
+        "position": 3,
+        "label": "Parler plus vite"
+       },
+       {
+        "id": "78b3dffe-8944-5450-b1a8-07d6ec8e7a7d",
+        "position": 4,
+        "label": "Ne rien vérifier"
+       }
+      ],
+      "correct": [
+       "bfa2290d-29ba-5f49-b714-a259fbe759c9"
+      ],
+      "explanation": "L'heure de départ ou le montant de la facture doivent être bien compris."
+     },
+     {
+      "id": "400e55f4-fb52-5333-af89-86f07bf741c0",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment utiliser les repères culturels ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d283fb8f-378b-5e2d-8ec4-f96f271792c6",
+        "position": 1,
+        "label": "Comme des vérités sur chaque individu"
+       },
+       {
+        "id": "058ca228-cc00-52e4-b7a2-5a2028f1894e",
+        "position": 2,
+        "label": "Comme des repères, en s'adaptant à la personne en face de soi"
+       },
+       {
+        "id": "969dacf2-878c-5e55-9962-97907e2ad6f6",
+        "position": 3,
+        "label": "Pour faire des plaisanteries"
+       },
+       {
+        "id": "2f62ec72-305b-5ada-8748-4525972b5635",
+        "position": 4,
+        "label": "Pour choisir à la place du client"
+       }
+      ],
+      "correct": [
+       "058ca228-cc00-52e4-b7a2-5a2028f1894e"
+      ],
+      "explanation": "Chaque client est unique : on évite les stéréotypes."
+     },
+     {
+      "id": "7e1ab4b0-a645-56cc-892e-435a6c53bca8",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Le pourboire est-il obligatoire au restaurant en France ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9e611864-187d-5e17-bd32-19545dfd1fd7",
+        "position": 1,
+        "label": "Oui, 20 % obligatoires"
+       },
+       {
+        "id": "14ffc5a0-aa40-57c1-94ca-cdcd25f844f8",
+        "position": 2,
+        "label": "Non, le service est compris dans les prix"
+       },
+       {
+        "id": "7da9e5f4-7290-596f-9e8f-95d2482cfa51",
+        "position": 3,
+        "label": "Oui, 10 % minimum"
+       },
+       {
+        "id": "9163adcb-2695-5c01-9096-836cbf366c20",
+        "position": 4,
+        "label": "Seulement le dimanche"
+       }
+      ],
+      "correct": [
+       "14ffc5a0-aa40-57c1-94ca-cdcd25f844f8"
+      ],
+      "explanation": "Laisser un pourboire reste un choix libre du client satisfait."
+     },
+     {
+      "id": "028c3738-4c3a-5b95-abbe-72a318462c4a",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que faire face à un malentendu culturel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3f861eb6-8ac9-5fde-bccb-8c084c54a057",
+        "position": 1,
+        "label": "L'ignorer"
+       },
+       {
+        "id": "0ee28883-5b6e-567c-a5d3-72a6df60715b",
+        "position": 2,
+        "label": "Clarifier avec bienveillance et s'excuser si nécessaire"
+       },
+       {
+        "id": "5a2110a7-fa36-5028-941a-11149184be04",
+        "position": 3,
+        "label": "Se moquer"
+       },
+       {
+        "id": "198a0531-7677-59bf-b100-e5a6169fd980",
+        "position": 4,
+        "label": "Refuser de servir le client"
+       }
+      ],
+      "correct": [
+       "0ee28883-5b6e-567c-a5d3-72a6df60715b"
+      ],
+      "explanation": "Dans le doute, on privilégie les gestes simples et ouverts."
+     },
+     {
+      "id": "5cae081b-8dbd-5e98-9533-05c84c566abd",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment aborder les sujets religieux ou politiques avec les clients ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3e7c79b1-3a99-5761-9570-78d1a9c70972",
+        "position": 1,
+        "label": "En donnant son avis"
+       },
+       {
+        "id": "7938c84b-ea55-52ec-9126-262d96d169d6",
+        "position": 2,
+        "label": "En restant neutre et respectueux"
+       },
+       {
+        "id": "07f1c5b9-6078-5183-bc84-c886e6933724",
+        "position": 3,
+        "label": "En plaisantant"
+       },
+       {
+        "id": "7888250f-8f33-52cd-8fd7-02d7efc48970",
+        "position": 4,
+        "label": "En les imposant"
+       }
+      ],
+      "correct": [
+       "7938c84b-ea55-52ec-9126-262d96d169d6"
+      ],
+      "explanation": "On propose des informations utiles (lieux de culte, régimes) sans jugement."
+     },
+     {
+      "id": "69a71b14-7aad-5474-8300-530e57fd86f1",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Quelques mots dans la langue du client peuvent créer une connexion chaleureuse.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d69de9b2-f6dd-5212-8f1d-3fe658b7ef08",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "484a1bc2-d8d2-577b-9d2d-53ca01d1159b",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "d69de9b2-f6dd-5212-8f1d-3fe658b7ef08"
+      ],
+      "explanation": "Vrai : même un simple « Buenas tardes » est souvent très apprécié."
+     }
+    ]
+   }
+  }
+ ]
+}
