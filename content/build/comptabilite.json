@@ -1,0 +1,1934 @@
+{
+ "course": {
+  "slug": "comptabilite",
+  "title": "Comptabilité pour non-comptables",
+  "subtitle": "Lire et piloter ses chiffres.",
+  "description": "Comprenez les chiffres de votre entreprise sans devenir comptable : principes de la comptabilité, bilan, compte de résultat, TVA, trésorerie, marges, coûts, seuil de rentabilité, budget et tableau de bord. Vous suivez Julien, dirigeant d'une menuiserie. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 480,
+  "objectives": [
+   "Comprendre les principes et le vocabulaire de la comptabilité",
+   "Lire un bilan et un compte de résultat",
+   "Comprendre la TVA et suivre sa trésorerie",
+   "Calculer ses marges, ses coûts et son seuil de rentabilité",
+   "Construire un budget et un tableau de bord"
+  ],
+  "prerequisites": [
+   "Savoir faire des calculs simples (pourcentages)"
+  ],
+  "is_premium": true,
+  "position": 81,
+  "status": "published",
+  "id": "34978bd6-3ede-5c11-a65c-44b93ca7fefa",
+  "category_slug": "business-entrepreneuriat",
+  "topic": "Comptabilité",
+  "cover_label": "Compta"
+ },
+ "modules": [
+  {
+   "id": "c85d9df8-84d4-5668-b7b8-c1e135b0f39e",
+   "position": 1,
+   "title": "Les bases de la comptabilité",
+   "description": "Rôle, principes, partie double et opérations courantes.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "eece2918-bbdb-52ef-9343-a5dba99af294",
+     "slug": "role",
+     "title": "À quoi sert la comptabilité ?",
+     "summary": "Fonctions, acteurs, exercice, pièces.",
+     "content_md": "## À quoi sert la comptabilité ?\n\nLa **comptabilité** enregistre, classe et résume toutes les opérations financières d'une entreprise : ventes, achats, salaires, emprunts, investissements. Elle a trois grandes fonctions :\n\n- **une obligation légale** : les entreprises doivent tenir une comptabilité et produire des comptes annuels ;\n- **une base pour les impôts** : le bénéfice imposable et la TVA sont calculés à partir de la comptabilité ;\n- **un outil de pilotage** : bien lue, elle aide le dirigeant à prendre de meilleures décisions.\n\nJulien confie sa comptabilité à un expert-comptable, comme beaucoup de petites entreprises. Mais il veut comprendre ce que disent ses comptes pour ne plus découvrir les mauvaises surprises en fin d'année.\n\n## Comptabilité générale et comptabilité de gestion\n\n| | Comptabilité générale | Comptabilité de gestion (analytique) |\n|---|---|---|\n| Objectif | Donner une image fidèle de l'entreprise | Aider à décider |\n| Destinataires | État, banques, associés, administration fiscale | Dirigeant, managers |\n| Règles | Plan comptable général, obligatoires | Libres, adaptées à l'entreprise |\n| Exemple | Bilan et compte de résultat | Coût de revient d'une cuisine sur mesure |\n\nCette formation couvre les deux : savoir **lire** les documents de la comptabilité générale, puis **utiliser** les outils de gestion.\n\n## Les acteurs\n\n- Le **dirigeant** collecte les pièces (factures, relevés) et prend les décisions.\n- L'**expert-comptable** tient ou révise la comptabilité, établit les comptes annuels et les déclarations fiscales, conseille.\n- Le **commissaire aux comptes** certifie les comptes dans les entreprises qui dépassent certains seuils ou qui le choisissent.\n- L'**administration fiscale** contrôle les déclarations.\n- La **banque** et les **associés** lisent les comptes pour évaluer la santé de l'entreprise.\n\n## L'exercice comptable\n\nLa comptabilité est organisée par **exercice**, en général une période de douze mois. Pour Atelier Bois & Co, l'exercice va du 1er janvier au 31 décembre. À la fin de chaque exercice, on établit les **comptes annuels** : bilan, compte de résultat et, selon la taille, une annexe.\n\n## Les pièces justificatives\n\nChaque écriture comptable repose sur une **pièce justificative** : facture d'achat ou de vente, relevé bancaire, bulletin de paie, contrat d'emprunt. Les pièces doivent être conservées (en général dix ans pour les documents comptables en France). Avec la généralisation progressive de la **facturation électronique** entre entreprises, les factures circulent de plus en plus sous forme dématérialisée.\n\n## À retenir\n\n- La comptabilité est une obligation légale, une base fiscale et un outil de pilotage.\n- La comptabilité générale donne une image fidèle ; la comptabilité de gestion aide à décider.\n- Le dirigeant, l'expert-comptable, l'administration, la banque et les associés sont les principaux acteurs.\n- Les comptes s'établissent par exercice et chaque écriture repose sur une pièce justificative.\n\n## Exercices\n\n### Exercice 1 — Générale ou de gestion ?\n\nClassez chaque besoin de Julien : (a) déposer ses comptes annuels ; (b) savoir si les escaliers sur mesure sont rentables ; (c) calculer l'impôt sur les sociétés ; (d) comparer le coût de deux machines.\n\n```solution-text\n(a) Comptabilité générale : les comptes annuels suivent des règles obligatoires.\n(b) Comptabilité de gestion : calcul de la rentabilité d'une activité pour décider.\n(c) Comptabilité générale : le résultat fiscal part du résultat comptable.\n(d) Comptabilité de gestion : comparaison de coûts pour une décision d'investissement.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "c2d642b0-9c06-5148-8bbd-81ff1bfd17e3",
+     "slug": "partie-double",
+     "title": "La logique de la partie double",
+     "summary": "Débit, crédit, plan comptable, principes.",
+     "content_md": "## La logique de la partie double\n\nLa comptabilité repose sur un principe ancien : la **partie double**. Chaque opération a deux faces : d'où vient l'argent (ou la valeur) et où il va. Chaque écriture touche donc au moins **deux comptes**, l'un au **débit**, l'autre au **crédit**, pour le même montant.\n\nExemple : Julien achète une scie à 6 000 € et la paie par virement.\n\n```text\nCompte « Matériel »   : débit  6 000 €  (l'entreprise possède une machine de plus)\nCompte « Banque »     : crédit 6 000 €  (l'argent sort du compte bancaire)\n```\n\nLe total des débits est toujours égal au total des crédits : c'est ce qui permet de vérifier la cohérence des comptes.\n\n## Débit et crédit : pas de jugement de valeur\n\n« Débit » et « crédit » ne signifient pas « mauvais » et « bon ». Ce sont simplement les deux colonnes d'un compte. Pour un compte de banque dans la comptabilité de l'entreprise, un débit correspond à une entrée d'argent, un crédit à une sortie (c'est l'inverse de ce qu'affiche le relevé de la banque, qui tient les comptes de son point de vue).\n\n## Le plan comptable\n\nLes comptes sont classés selon le **plan comptable général** (PCG), en classes numérotées :\n\n| Classe | Contenu | Exemple |\n|---|---|---|\n| 1 | Capitaux (capital, emprunts) | 164 Emprunts bancaires |\n| 2 | Immobilisations | 2154 Matériel industriel |\n| 3 | Stocks | 31 Matières premières (bois) |\n| 4 | Tiers (clients, fournisseurs, État) | 411 Clients, 401 Fournisseurs |\n| 5 | Financier | 512 Banque |\n| 6 | Charges | 601 Achats de matières, 641 Salaires |\n| 7 | Produits | 706 Prestations de services, 701 Ventes |\n\nLes classes 1 à 5 alimentent le **bilan** ; les classes 6 et 7 alimentent le **compte de résultat**.\n\n## Le journal, le grand livre et la balance\n\n- Le **journal** enregistre les écritures dans l'ordre chronologique.\n- Le **grand livre** regroupe les écritures par compte.\n- La **balance** liste tous les comptes avec leur total débit, total crédit et solde ; elle permet de vérifier l'équilibre avant d'établir les comptes annuels.\n\nLes logiciels comptables produisent automatiquement ces documents à partir des écritures saisies ou importées des relevés bancaires.\n\n## Les grands principes\n\n- **Image fidèle** : les comptes doivent refléter la réalité.\n- **Prudence** : on enregistre une perte probable dès qu'elle est connue, mais pas un gain incertain.\n- **Indépendance des exercices** : chaque charge et chaque produit sont rattachés à l'exercice auquel ils se rapportent, quelle que soit la date de paiement.\n- **Permanence des méthodes** : on garde les mêmes méthodes d'un exercice à l'autre pour pouvoir comparer.\n\n## À retenir\n\n- Partie double : chaque opération touche au moins deux comptes, au débit et au crédit, pour le même montant.\n- Débit et crédit sont deux colonnes, sans jugement de valeur.\n- Le plan comptable classe les comptes : classes 1 à 5 pour le bilan, 6 et 7 pour le compte de résultat.\n- Journal, grand livre et balance ; principes d'image fidèle, prudence, indépendance des exercices, permanence.\n\n## Exercices\n\n### Exercice 1 — Identifier les comptes\n\nPour chaque opération, indiquez les deux comptes touchés : (a) Julien encaisse par virement le paiement d'un client ; (b) il paie une facture de bois à son fournisseur ; (c) la banque lui accorde un emprunt de 30 000 € versé sur son compte.\n\n```solution-text\n(a) Banque (débit, l'argent entre) et Clients (crédit, la créance du client disparaît).\n(b) Fournisseurs (débit, la dette disparaît) et Banque (crédit, l'argent sort).\n(c) Banque (débit, 30 000 € entrent) et Emprunts (crédit, une dette de 30 000 € apparaît).\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "83172c90-f2a7-55a5-ae89-02b900d18046",
+     "slug": "operations",
+     "title": "Les opérations courantes",
+     "summary": "Ventes, achats, investissements, salaires, emprunts.",
+     "content_md": "## Les opérations courantes\n\nToutes les opérations d'une petite entreprise se ramènent à quelques familles. Comprendre comment chacune est traitée permet de lire n'importe quel document comptable.\n\n## Les ventes\n\nQuand Julien facture une cuisine sur mesure à un client, deux événements se produisent souvent à des dates différentes :\n\n1. **La facture** : le chiffre d'affaires est enregistré (produit) et une **créance client** apparaît (le client doit de l'argent).\n2. **Le paiement** : la créance disparaît et la banque augmente.\n\n```text\n15 mars : facture de 12 000 € HT, soit 14 400 € TTC (TVA à 20 %)\n  Clients 14 400 € / Ventes 12 000 € / TVA collectée 2 400 €\n15 avril : le client paie\n  Banque 14 400 € / Clients 14 400 €\n```\n\nLe chiffre d'affaires est compté en mars, même si l'argent arrive en avril : c'est le principe d'**indépendance des exercices**. Le chiffre d'affaires est toujours exprimé **hors taxes**.\n\n## Les achats et les charges\n\nDe la même manière, un achat de bois crée une **charge** et une **dette fournisseur**, réglée plus tard. Les charges courantes : achats de matières, sous-traitance, loyer, énergie, assurances, honoraires, salaires et cotisations sociales, impôts et taxes, intérêts d'emprunt.\n\n## Les investissements\n\nUn achat de bien durable (une machine, un véhicule, un logiciel) n'est pas une charge de l'année : c'est une **immobilisation**, inscrite au bilan. Son coût est réparti sur sa durée d'utilisation par l'**amortissement**. Une scie à 6 000 € utilisée 5 ans génère une charge d'amortissement de 1 200 € par an.\n\nCertains petits équipements de faible valeur peuvent être directement passés en charges, selon des seuils fixés par l'administration fiscale.\n\n## Les salaires\n\nLe coût d'un salarié comprend le **salaire brut** et les **cotisations patronales**. Le salarié perçoit son salaire **net**, après déduction des cotisations salariales et du prélèvement à la source. Pour l'entreprise, la charge totale est le salaire brut plus les cotisations patronales : c'est le **coût employeur**.\n\n## Les emprunts\n\nUn emprunt n'est pas un produit : c'est une **dette**. À chaque échéance, on distingue :\n\n- le **capital remboursé**, qui réduit la dette (bilan) ;\n- les **intérêts**, qui sont une charge (compte de résultat).\n\n## Les opérations de fin d'exercice\n\nÀ la clôture, l'expert-comptable réalise des écritures d'**inventaire** : comptage du stock, calcul des amortissements, provisions pour risques (un client qui ne paiera probablement pas), rattachement des charges et produits au bon exercice (une facture d'électricité de décembre reçue en janvier).\n\n## À retenir\n\n- Une vente crée un chiffre d'affaires HT et une créance client, soldée au paiement.\n- Un achat crée une charge et une dette fournisseur.\n- Un investissement est une immobilisation amortie sur sa durée d'utilisation.\n- Le coût d'un salarié inclut les cotisations patronales ; seuls les intérêts d'un emprunt sont des charges.\n\n## Exercices\n\n### Exercice 1 — Charge ou immobilisation ?\n\nClassez chaque dépense : (a) une raboteuse à 9 000 € utilisée plusieurs années ; (b) une facture de bois de 3 500 € ; (c) une échéance d'emprunt de 800 € dont 120 € d'intérêts ; (d) l'assurance annuelle de l'atelier.\n\n```solution-text\n(a) Immobilisation, amortie sur sa durée d'utilisation (par exemple 1 800 € par an sur 5 ans).\n(b) Charge (achat de matières premières).\n(c) 680 € de remboursement de capital (réduction de la dette au bilan) et 120 € de charge d'intérêts.\n(d) Charge de l'exercice.\n```",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "63aacca5-e24f-568c-86bc-d74c83975a15",
+    "title": "Quiz — Les bases de la comptabilité",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "be1309b1-6f39-5a07-aa70-2572dd05c541",
+      "position": 1,
+      "kind": "multiple",
+      "prompt": "Quelles sont les fonctions de la comptabilité ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f890cfce-8c72-5a1e-8b64-7bba6ecc5bc4",
+        "position": 1,
+        "label": "Une obligation légale"
+       },
+       {
+        "id": "48e5b1ae-1b2c-5838-a132-5b088797efa3",
+        "position": 2,
+        "label": "Une base pour les impôts"
+       },
+       {
+        "id": "0db10b8a-5235-519a-8754-dc2a9b0153a8",
+        "position": 3,
+        "label": "Un outil de pilotage"
+       },
+       {
+        "id": "a1d53d87-a289-5bbc-aa48-be74760ce4d2",
+        "position": 4,
+        "label": "Un outil de recrutement"
+       }
+      ],
+      "correct": [
+       "f890cfce-8c72-5a1e-8b64-7bba6ecc5bc4",
+       "48e5b1ae-1b2c-5838-a132-5b088797efa3",
+       "0db10b8a-5235-519a-8754-dc2a9b0153a8"
+      ],
+      "explanation": "Bien lue, la comptabilité aide aussi le dirigeant à prendre de meilleures décisions."
+     },
+     {
+      "id": "9df54dde-6454-5c25-8e69-bc94ae09ad92",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel est l'objectif de la comptabilité de gestion ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a16361fa-21f6-5776-be23-10484809f87c",
+        "position": 1,
+        "label": "Respecter le plan comptable"
+       },
+       {
+        "id": "4bbe9f3f-b6b1-57c1-9ac6-3faecb9b842c",
+        "position": 2,
+        "label": "Aider à décider"
+       },
+       {
+        "id": "08c8fb26-b9db-5f6d-8e06-f8dff2c015cf",
+        "position": 3,
+        "label": "Calculer la TVA"
+       },
+       {
+        "id": "5c9ac5dc-5d8a-5e3b-a2b5-8c1640721947",
+        "position": 4,
+        "label": "Remplacer l'expert-comptable"
+       }
+      ],
+      "correct": [
+       "4bbe9f3f-b6b1-57c1-9ac6-3faecb9b842c"
+      ],
+      "explanation": "Elle est libre et adaptée à l'entreprise : coûts de revient, rentabilité par activité."
+     },
+     {
+      "id": "64b42eeb-d5eb-5fc5-b66f-10e125ae0d3a",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un exercice comptable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a5687eb6-1a04-5a1b-b90d-24e31d184d9a",
+        "position": 1,
+        "label": "Un entraînement"
+       },
+       {
+        "id": "fdb39407-2133-5b0d-a761-1ed839ff26f0",
+        "position": 2,
+        "label": "La période, généralement de douze mois, sur laquelle sont établis les comptes"
+       },
+       {
+        "id": "4e3c90f0-4388-56bc-a0ee-9c84fe621ce5",
+        "position": 3,
+        "label": "Une déclaration fiscale"
+       },
+       {
+        "id": "e985bebf-7baa-5128-ab48-814dd0db556d",
+        "position": 4,
+        "label": "Un contrôle"
+       }
+      ],
+      "correct": [
+       "fdb39407-2133-5b0d-a761-1ed839ff26f0"
+      ],
+      "explanation": "À la fin de chaque exercice, on établit les comptes annuels."
+     },
+     {
+      "id": "ae35cc27-100b-5e5a-a88b-8e190135937a",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Selon la partie double, chaque opération touche :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "83e83101-4e7d-50c0-a4de-3b7ecfb3994e",
+        "position": 1,
+        "label": "Un seul compte"
+       },
+       {
+        "id": "a3e10f2f-66f4-5e02-afab-77bfd55a2ce8",
+        "position": 2,
+        "label": "Au moins deux comptes, au débit et au crédit, pour le même montant"
+       },
+       {
+        "id": "d9381f58-9ee8-54bb-97c0-dd446ea9bbd2",
+        "position": 3,
+        "label": "Uniquement la banque"
+       },
+       {
+        "id": "a6ad2298-5296-55c7-94b7-4276fb998fa8",
+        "position": 4,
+        "label": "Le capital"
+       }
+      ],
+      "correct": [
+       "a3e10f2f-66f4-5e02-afab-77bfd55a2ce8"
+      ],
+      "explanation": "Le total des débits est toujours égal au total des crédits."
+     },
+     {
+      "id": "193060dc-6f19-5c13-9fe3-8b3d5a204c7d",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que signifie « débit » en comptabilité ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "dd7165af-2de1-5406-b58b-5a07aba2873f",
+        "position": 1,
+        "label": "Une perte"
+       },
+       {
+        "id": "99c679a1-6cb7-5742-a8ce-b8311cfc81e5",
+        "position": 2,
+        "label": "Une des deux colonnes d'un compte, sans jugement de valeur"
+       },
+       {
+        "id": "416d0707-3bca-5856-b882-4df447b7a598",
+        "position": 3,
+        "label": "Une dette"
+       },
+       {
+        "id": "a1a113b0-d4dd-5be6-a4f9-e344a44e8880",
+        "position": 4,
+        "label": "Un vol"
+       }
+      ],
+      "correct": [
+       "99c679a1-6cb7-5742-a8ce-b8311cfc81e5"
+      ],
+      "explanation": "Débit et crédit sont simplement deux colonnes."
+     },
+     {
+      "id": "1749f1ef-3e4e-5e15-a78c-419af7157e54",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quelles classes du plan comptable alimentent le compte de résultat ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9f157de1-cecb-5192-bfa1-340c61dab3c9",
+        "position": 1,
+        "label": "1 et 2"
+       },
+       {
+        "id": "4724d469-f074-58d9-8c31-c991c4ac499a",
+        "position": 2,
+        "label": "6 et 7"
+       },
+       {
+        "id": "32b1b96f-fbf2-5c65-b504-2e4c29407d10",
+        "position": 3,
+        "label": "3 et 4"
+       },
+       {
+        "id": "216eaf63-67b2-5cb8-8690-1b5431950018",
+        "position": 4,
+        "label": "5 uniquement"
+       }
+      ],
+      "correct": [
+       "4724d469-f074-58d9-8c31-c991c4ac499a"
+      ],
+      "explanation": "La classe 6 regroupe les charges, la classe 7 les produits ; les classes 1 à 5 forment le bilan."
+     },
+     {
+      "id": "f67ccec2-32d0-5189-a979-af5fccfc5365",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que dit le principe de prudence ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1928f2f5-5613-56ed-8b73-241d6d994987",
+        "position": 1,
+        "label": "On enregistre tous les gains espérés"
+       },
+       {
+        "id": "29a1bae6-00b3-5240-9464-177b3d76969a",
+        "position": 2,
+        "label": "On enregistre une perte probable dès qu'elle est connue, mais pas un gain incertain"
+       },
+       {
+        "id": "b86f402a-8dc5-5731-8257-a4fa5688a7d5",
+        "position": 3,
+        "label": "On ne publie rien"
+       },
+       {
+        "id": "d8873ad0-93b2-57f7-bb0b-1671c8eef1a9",
+        "position": 4,
+        "label": "On garde tout en trésorerie"
+       }
+      ],
+      "correct": [
+       "29a1bae6-00b3-5240-9464-177b3d76969a"
+      ],
+      "explanation": "Ce principe évite de présenter une situation plus favorable que la réalité."
+     },
+     {
+      "id": "9b33796f-daa1-5895-9523-31006cfd8eb2",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Le chiffre d'affaires est enregistré :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ee4490bd-746c-5151-8ee9-215d24c9838a",
+        "position": 1,
+        "label": "Au paiement du client"
+       },
+       {
+        "id": "7e54254a-2d64-523f-bcf3-f33e570339b1",
+        "position": 2,
+        "label": "À la facturation, hors taxes"
+       },
+       {
+        "id": "e8e20b75-dd7b-5e64-b3ee-53b1e58ec946",
+        "position": 3,
+        "label": "Toutes taxes comprises"
+       },
+       {
+        "id": "afcfc795-8b45-5b68-8246-37bdfc79e2d7",
+        "position": 4,
+        "label": "En fin d'année seulement"
+       }
+      ],
+      "correct": [
+       "7e54254a-2d64-523f-bcf3-f33e570339b1"
+      ],
+      "explanation": "Principe d'indépendance des exercices : le produit est rattaché à la période de la vente."
+     },
+     {
+      "id": "5022e58b-37ee-5a74-934b-51c2d3195848",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment traite-t-on l'achat d'une machine utilisée plusieurs années ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6273cc45-4008-5565-b0b5-a91fa321bada",
+        "position": 1,
+        "label": "En charge de l'année"
+       },
+       {
+        "id": "f3ee4b29-96c2-5108-a760-70c2064cb825",
+        "position": 2,
+        "label": "En immobilisation amortie sur sa durée d'utilisation"
+       },
+       {
+        "id": "b2067f8a-06ce-5661-93ab-232339824672",
+        "position": 3,
+        "label": "En stock"
+       },
+       {
+        "id": "a9f1ba54-6d39-59b1-9f04-396126d7dca9",
+        "position": 4,
+        "label": "En capital"
+       }
+      ],
+      "correct": [
+       "f3ee4b29-96c2-5108-a760-70c2064cb825"
+      ],
+      "explanation": "Son coût est réparti sur les années d'utilisation par l'amortissement."
+     },
+     {
+      "id": "07453300-302f-52b2-bf4e-9d63afac6b5d",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Le remboursement du capital d'un emprunt est une charge du compte de résultat.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "25bdc885-aca7-558c-ba2a-2619dd940fe3",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "a7caf14b-d896-5663-87d3-cc0fa2fd7770",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "a7caf14b-d896-5663-87d3-cc0fa2fd7770"
+      ],
+      "explanation": "Faux : il réduit la dette au bilan ; seuls les intérêts sont des charges."
+     }
+    ]
+   }
+  },
+  {
+   "id": "7aa5b347-a4c2-59fc-af31-380433f64fbd",
+   "position": 2,
+   "title": "Lire les comptes annuels",
+   "description": "Bilan, compte de résultat et soldes intermédiaires de gestion.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "22da8a69-99fc-5b14-b031-8843ec73e3c6",
+     "slug": "bilan",
+     "title": "Le bilan",
+     "summary": "Actif, passif, solidité, liquidité.",
+     "content_md": "## Le bilan, une photographie\n\nLe **bilan** est une **photographie** du patrimoine de l'entreprise à une date donnée (la clôture de l'exercice). Il présente :\n\n- à gauche, l'**actif** : ce que l'entreprise possède et ce qu'on lui doit ;\n- à droite, le **passif** : comment ces biens sont financés (ressources propres et dettes).\n\nL'actif est toujours égal au passif : tout ce que l'entreprise possède a été financé d'une façon ou d'une autre.\n\n## Le bilan simplifié d'Atelier Bois & Co au 31 décembre\n\n| Actif | € | Passif | € |\n|---|---|---|---|\n| **Actif immobilisé** | | **Capitaux propres** | |\n| Machines et outillage (net) | 48 000 | Capital | 20 000 |\n| Véhicule utilitaire (net) | 18 000 | Réserves | 25 000 |\n| **Actif circulant** | | Résultat de l'exercice | 15 000 |\n| Stock de bois | 22 000 | **Dettes** | |\n| Créances clients | 35 000 | Emprunts bancaires | 45 000 |\n| Disponibilités (banque) | 12 000 | Dettes fournisseurs | 18 000 |\n| | | Dettes fiscales et sociales | 12 000 |\n| **Total actif** | **135 000** | **Total passif** | **135 000** |\n\n## L'actif\n\n- L'**actif immobilisé** : les biens durables (machines, véhicules, locaux, logiciels), inscrits pour leur **valeur nette** (valeur d'achat moins les amortissements cumulés).\n- L'**actif circulant** : les éléments qui tournent au rythme de l'activité : stocks, créances clients, trésorerie.\n\n## Le passif\n\n- Les **capitaux propres** : les ressources apportées par les associés (capital) et les bénéfices conservés dans l'entreprise (réserves, résultat de l'exercice). Ils appartiennent aux associés.\n- Les **dettes** : emprunts bancaires (souvent à long terme), dettes fournisseurs, dettes fiscales (TVA à reverser, impôts) et sociales (cotisations, salaires dus), généralement à court terme.\n\n## Ce que le bilan révèle\n\nEn lisant le bilan, Julien et son banquier vérifient :\n\n- la **solidité financière** : les capitaux propres (60 000 €) représentent 44 % du total du bilan, une proportion confortable ;\n- l'**endettement** : 45 000 € d'emprunts pour 60 000 € de capitaux propres ;\n- la **liquidité** : l'actif circulant (69 000 €) couvre largement les dettes à court terme (30 000 €).\n\nDes capitaux propres négatifs, ou des dettes à court terme supérieures à l'actif circulant, sont des signaux d'alerte.\n\n## À retenir\n\n- Le bilan est une photographie du patrimoine à la date de clôture ; actif = passif.\n- L'actif comprend l'actif immobilisé (valeur nette) et l'actif circulant (stocks, créances, trésorerie).\n- Le passif comprend les capitaux propres (capital, réserves, résultat) et les dettes.\n- Le bilan renseigne sur la solidité, l'endettement et la liquidité.\n\n## Exercices\n\n### Exercice 1 — Classer au bilan\n\nClassez à l'actif ou au passif, en précisant la rubrique : (a) une camionnette ; (b) une facture client non encore payée ; (c) la TVA due à l'État ; (d) le capital apporté par Julien ; (e) les planches de chêne en stock.\n\n```solution-text\n(a) Actif immobilisé (véhicule, pour sa valeur nette).\n(b) Actif circulant (créances clients).\n(c) Passif, dettes fiscales et sociales.\n(d) Passif, capitaux propres (capital).\n(e) Actif circulant (stocks).\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "7d9acba2-cdb8-5750-b96f-6734057cd87f",
+     "slug": "compte-resultat",
+     "title": "Le compte de résultat",
+     "summary": "Produits, charges, résultat.",
+     "content_md": "## Le compte de résultat, un film\n\nSi le bilan est une photographie, le **compte de résultat** est un **film** de l'année : il récapitule tous les **produits** (ce que l'entreprise a gagné) et toutes les **charges** (ce qu'elle a consommé) de l'exercice. La différence est le **résultat** : un **bénéfice** si les produits dépassent les charges, une **perte** dans le cas contraire.\n\n## Les trois parties\n\nLe compte de résultat distingue trois natures d'opérations :\n\n| Partie | Produits | Charges |\n|---|---|---|\n| **Exploitation** (l'activité courante) | Chiffre d'affaires, subventions d'exploitation | Achats, charges externes, salaires, impôts et taxes, amortissements |\n| **Financière** | Intérêts reçus | Intérêts d'emprunt |\n| **Exceptionnelle** | Vente d'une ancienne machine | Pénalités, charges inhabituelles |\n\n## Le compte de résultat simplifié d'Atelier Bois & Co\n\n```text\nChiffre d'affaires                                 320 000\nAchats de bois et fournitures (variation de stock comprise)  -110 000\nCharges externes (loyer, énergie, sous-traitance, assurances) -45 000\nImpôts et taxes                                     -5 000\nSalaires et cotisations                           -130 000\nDotations aux amortissements                       -10 000\n= Résultat d'exploitation                           20 000\nCharges financières (intérêts)                      -2 000\n= Résultat courant avant impôt                      18 000\nRésultat exceptionnel                                1 000\nImpôt sur les sociétés                              -4 000\n= Résultat net (bénéfice)                           15 000\n```\n\nLe résultat net de 15 000 € se retrouve au passif du bilan, dans les capitaux propres : c'est le lien entre les deux documents.\n\n## La variation de stock\n\nSi Julien achète 115 000 € de bois mais que son stock augmente de 5 000 € entre le début et la fin de l'année, il n'a **consommé** que 110 000 € : la différence est restée en stock. Le compte de résultat retient la **consommation**, grâce à la variation de stock.\n\n## Résultat et trésorerie : attention\n\nUn bénéfice ne signifie pas que la trésorerie a augmenté d'autant :\n\n- les **amortissements** sont des charges sans sortie d'argent cette année ;\n- le **remboursement du capital** d'un emprunt sort de la trésorerie sans être une charge ;\n- les clients peuvent ne pas avoir encore payé leurs factures ;\n- un **investissement** consomme de la trésorerie sans être une charge de l'année.\n\nC'est pourquoi on suit aussi la trésorerie (module 3).\n\n## Le bénéfice : que devient-il ?\n\nLes associés décident, lors de l'approbation des comptes, de l'**affectation du résultat** : le conserver dans l'entreprise (réserves) pour financer son développement, ou le distribuer en partie sous forme de **dividendes**. Une partie doit parfois obligatoirement être mise en réserve légale.\n\n## À retenir\n\n- Le compte de résultat est le film de l'année : produits moins charges égale résultat.\n- Il distingue exploitation, financier et exceptionnel.\n- On retient la consommation (achats corrigés de la variation de stock).\n- Un bénéfice n'est pas de la trésorerie ; les associés décident de l'affectation du résultat.\n\n## Exercices\n\n### Exercice 1 — Calculer un résultat\n\nUne entreprise a réalisé 200 000 € de chiffre d'affaires, 70 000 € d'achats consommés, 30 000 € de charges externes, 80 000 € de salaires et cotisations, 6 000 € d'amortissements, 1 500 € d'intérêts d'emprunt. Calculez le résultat d'exploitation et le résultat courant avant impôt.\n\n```solution-text\nRésultat d'exploitation = 200 000 - 70 000 - 30 000 - 80 000 - 6 000 = 14 000 €.\nRésultat courant avant impôt = 14 000 - 1 500 = 12 500 €.\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "786829d0-0cf5-5a92-b976-5da1772addbd",
+     "slug": "sig",
+     "title": "Les soldes intermédiaires de gestion",
+     "summary": "Marge, valeur ajoutée, EBE, CAF, ratios.",
+     "content_md": "## Les soldes intermédiaires de gestion\n\nLe résultat net seul ne dit pas tout. Les **soldes intermédiaires de gestion** (SIG) décomposent le compte de résultat en étapes, pour comprendre **où** l'entreprise crée de la valeur et **où** elle la perd.\n\n## Les principaux soldes\n\n```text\nChiffre d'affaires                              320 000\n- Consommation de matières et marchandises     -110 000\n= Marge brute (ou marge sur consommation)       210 000\n- Charges externes                              -45 000\n= Valeur ajoutée                                165 000\n- Impôts et taxes                                -5 000\n- Salaires et cotisations                      -130 000\n= Excédent brut d'exploitation (EBE)             30 000\n- Dotations aux amortissements                  -10 000\n= Résultat d'exploitation                        20 000\n```\n\n## La marge brute\n\nC'est ce qui reste après avoir payé les matières consommées. Pour Atelier Bois & Co : 210 000 €, soit **65,6 %** du chiffre d'affaires. Si la marge brute baisse d'une année sur l'autre, Julien doit vérifier ses prix de vente ou le coût de ses achats de bois.\n\n## La valeur ajoutée\n\nC'est la richesse créée par l'entreprise grâce à son travail et à ses moyens, après déduction de tout ce qu'elle a acheté à l'extérieur. Elle sert à rémunérer les salariés, l'État, les prêteurs et les associés, et à renouveler les équipements.\n\n## L'excédent brut d'exploitation (EBE)\n\nL'**EBE** est un indicateur clé : il mesure la performance de l'activité **avant** les amortissements, les intérêts et l'impôt. Il est proche de la trésorerie générée par l'exploitation. Les banquiers le regardent en priorité pour juger si l'entreprise peut rembourser ses emprunts. Un EBE négatif signifie que l'activité courante consomme de l'argent : c'est un signal d'alerte majeur.\n\n## La capacité d'autofinancement\n\nLa **capacité d'autofinancement** (CAF) mesure les ressources que l'entreprise dégage par son activité pour financer ses investissements, rembourser ses emprunts et verser des dividendes. En simplifiant : résultat net + dotations aux amortissements et provisions (charges sans sortie d'argent).\n\n```text\nCAF simplifiée = 15 000 + 10 000 = 25 000 €\nRemboursement annuel du capital des emprunts : 9 000 €\nReste pour investir ou distribuer : 16 000 €\n```\n\n## Les ratios utiles\n\n| Ratio | Calcul | Atelier Bois & Co |\n|---|---|---|\n| Taux de marge brute | Marge brute / CA | 65,6 % |\n| Taux d'EBE | EBE / CA | 9,4 % |\n| Rentabilité nette | Résultat net / CA | 4,7 % |\n| Poids des salaires | Salaires et cotisations / CA | 40,6 % |\n\nCes ratios prennent tout leur sens quand on les **compare** : d'une année sur l'autre, ou avec des entreprises du même secteur (les experts-comptables et organisations professionnelles publient des moyennes sectorielles).\n\n## À retenir\n\n- Les SIG décomposent le compte de résultat : marge brute, valeur ajoutée, EBE, résultat d'exploitation.\n- La marge brute mesure ce qui reste après les matières ; la valeur ajoutée, la richesse créée.\n- L'EBE, avant amortissements, intérêts et impôt, est l'indicateur clé des banquiers.\n- La CAF finance investissements et remboursements ; les ratios se comparent dans le temps et au secteur.\n\n## Exercices\n\n### Exercice 1 — Calculer les SIG\n\nChiffre d'affaires 150 000 €, consommations 45 000 €, charges externes 25 000 €, impôts et taxes 3 000 €, salaires et cotisations 60 000 €, amortissements 7 000 €. Calculez la marge brute, la valeur ajoutée, l'EBE et le résultat d'exploitation, puis le taux d'EBE.\n\n```solution-text\nMarge brute = 150 000 - 45 000 = 105 000 €.\nValeur ajoutée = 105 000 - 25 000 = 80 000 €.\nEBE = 80 000 - 3 000 - 60 000 = 17 000 €.\nRésultat d'exploitation = 17 000 - 7 000 = 10 000 €.\nTaux d'EBE = 17 000 / 150 000 ≈ 11,3 %.\n```",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "c8815ea4-55b2-5a5f-9972-92b72f0e3797",
+    "title": "Quiz — Lire les comptes annuels",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "d0f50810-de69-58f8-b081-d6d65e3be2b8",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Le bilan est :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fec8dcb1-4fb7-53f4-8db8-af9685082649",
+        "position": 1,
+        "label": "Un film de l'année"
+       },
+       {
+        "id": "dfb9371c-9a34-5e4a-b3ae-04e9cf6bd132",
+        "position": 2,
+        "label": "Une photographie du patrimoine à une date donnée"
+       },
+       {
+        "id": "38ec4dc0-f16d-54c0-93ab-06810ab7e457",
+        "position": 3,
+        "label": "Un budget"
+       },
+       {
+        "id": "f88753e9-54a3-5d21-a334-3366da2657b6",
+        "position": 4,
+        "label": "Une facture"
+       }
+      ],
+      "correct": [
+       "dfb9371c-9a34-5e4a-b3ae-04e9cf6bd132"
+      ],
+      "explanation": "Il présente l'actif et le passif à la date de clôture."
+     },
+     {
+      "id": "32992d90-42a5-5cf3-b6b5-8ea0b87e5d33",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle égalité est toujours vraie ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "923ef6ad-d2cc-5304-abb8-667eeaf5d3de",
+        "position": 1,
+        "label": "Actif = passif"
+       },
+       {
+        "id": "5eaa2037-819c-540e-8fe2-56a4da1be06c",
+        "position": 2,
+        "label": "Actif = résultat"
+       },
+       {
+        "id": "9999fd03-6623-5292-8d9b-d0bcc810e08d",
+        "position": 3,
+        "label": "Passif = chiffre d'affaires"
+       },
+       {
+        "id": "33d8bc3f-3097-5bca-b3ae-41c9d23e520e",
+        "position": 4,
+        "label": "Charges = produits"
+       }
+      ],
+      "correct": [
+       "923ef6ad-d2cc-5304-abb8-667eeaf5d3de"
+      ],
+      "explanation": "Tout ce que l'entreprise possède a été financé par des capitaux propres ou des dettes."
+     },
+     {
+      "id": "fa2b5455-8d8f-5802-b6ab-ac897af33888",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Qu'est-ce qui figure à l'actif circulant ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f04fa194-790b-5e1b-9853-fd0f64059357",
+        "position": 1,
+        "label": "Les stocks"
+       },
+       {
+        "id": "26270b3f-0331-5403-993e-586f0498477f",
+        "position": 2,
+        "label": "Les créances clients"
+       },
+       {
+        "id": "149222c6-691b-518c-b296-1dd1f8ca3daf",
+        "position": 3,
+        "label": "La trésorerie"
+       },
+       {
+        "id": "bd7b085f-1a21-5a7a-b2fa-5ad26389d676",
+        "position": 4,
+        "label": "Le capital"
+       }
+      ],
+      "correct": [
+       "f04fa194-790b-5e1b-9853-fd0f64059357",
+       "26270b3f-0331-5403-993e-586f0498477f",
+       "149222c6-691b-518c-b296-1dd1f8ca3daf"
+      ],
+      "explanation": "Le capital figure au passif, dans les capitaux propres."
+     },
+     {
+      "id": "845801aa-53a9-58da-909d-43b90af65001",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Où figure la TVA due à l'État ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "10fc7e07-2c42-5e11-9448-85f4b68306cb",
+        "position": 1,
+        "label": "À l'actif"
+       },
+       {
+        "id": "b02102a0-eea3-55aa-a0e4-3ec96070a737",
+        "position": 2,
+        "label": "Au passif, dans les dettes fiscales et sociales"
+       },
+       {
+        "id": "5325e89c-3e45-550c-9e5a-db9909184aa8",
+        "position": 3,
+        "label": "Dans le chiffre d'affaires"
+       },
+       {
+        "id": "e0553b88-6902-572b-a893-e42e32dc1c2b",
+        "position": 4,
+        "label": "Dans les stocks"
+       }
+      ],
+      "correct": [
+       "b02102a0-eea3-55aa-a0e4-3ec96070a737"
+      ],
+      "explanation": "C'est une dette envers l'État, à reverser à l'échéance."
+     },
+     {
+      "id": "6c0522c8-c342-5886-a76d-f45874e44401",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que mesure le compte de résultat ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1452bf4d-2f73-5eb2-8f8a-0d0581afd816",
+        "position": 1,
+        "label": "Le patrimoine"
+       },
+       {
+        "id": "a0b13dcb-d628-5a98-a7c8-396883140c86",
+        "position": 2,
+        "label": "Les produits et charges de l'exercice, et le résultat"
+       },
+       {
+        "id": "4615ec46-b19c-5f61-b750-9cbc260e0b75",
+        "position": 3,
+        "label": "La trésorerie uniquement"
+       },
+       {
+        "id": "ffbb8abb-7b77-5fcf-b7a2-dbf138a77fdb",
+        "position": 4,
+        "label": "Le capital"
+       }
+      ],
+      "correct": [
+       "a0b13dcb-d628-5a98-a7c8-396883140c86"
+      ],
+      "explanation": "C'est le film de l'année ; le résultat rejoint ensuite les capitaux propres du bilan."
+     },
+     {
+      "id": "f8b39ab7-a6c8-554d-8d6c-bbfad900c297",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Pourquoi un bénéfice ne correspond-il pas à la trésorerie ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "087a591d-7cfa-574a-a729-c0a4af74e2b8",
+        "position": 1,
+        "label": "C'est une erreur"
+       },
+       {
+        "id": "7c3c2a50-c54b-5c9c-84cd-dca14c36811e",
+        "position": 2,
+        "label": "Amortissements, remboursements d'emprunt, délais clients et investissements créent des écarts"
+       },
+       {
+        "id": "0a7b239d-ccbf-5c1b-960c-2f205a9a204e",
+        "position": 3,
+        "label": "La TVA est incluse"
+       },
+       {
+        "id": "cb602d57-81b8-588f-bd19-a973181ffc48",
+        "position": 4,
+        "label": "Le bénéfice est toujours égal à la trésorerie"
+       }
+      ],
+      "correct": [
+       "7c3c2a50-c54b-5c9c-84cd-dca14c36811e"
+      ],
+      "explanation": "Le résultat et la trésorerie suivent des logiques différentes."
+     },
+     {
+      "id": "16ce898c-1204-5322-98e6-b0b7220e641b",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment calcule-t-on la marge brute ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e43b5e44-910e-5bd1-bc21-d1726797313b",
+        "position": 1,
+        "label": "CA - salaires"
+       },
+       {
+        "id": "863ab8a1-9f25-5caa-8bc9-88f73b575ca6",
+        "position": 2,
+        "label": "CA - consommations de matières et marchandises"
+       },
+       {
+        "id": "7651f28a-42a9-5dc7-bdf9-71a951ce64f9",
+        "position": 3,
+        "label": "CA - impôts"
+       },
+       {
+        "id": "3d302e3f-2119-563a-bb06-96da95c50b97",
+        "position": 4,
+        "label": "Résultat + amortissements"
+       }
+      ],
+      "correct": [
+       "863ab8a1-9f25-5caa-8bc9-88f73b575ca6"
+      ],
+      "explanation": "C'est ce qui reste après avoir payé les matières consommées."
+     },
+     {
+      "id": "dc6bafb3-5ecc-5f55-9434-489402a9841d",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Pourquoi les banquiers regardent-ils l'EBE ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5027c1fa-3ae6-5585-9223-c56964ddae04",
+        "position": 1,
+        "label": "Il inclut l'impôt"
+       },
+       {
+        "id": "28aa6a80-ee66-5f19-9ec0-4a8c7dd59144",
+        "position": 2,
+        "label": "Il mesure la performance de l'activité avant amortissements, intérêts et impôt"
+       },
+       {
+        "id": "8b1acbc3-139d-5887-945b-9cdf30a98e74",
+        "position": 3,
+        "label": "Il est toujours positif"
+       },
+       {
+        "id": "e165f018-c765-5f32-9f30-7d8a10d342f8",
+        "position": 4,
+        "label": "Il est obligatoire"
+       }
+      ],
+      "correct": [
+       "28aa6a80-ee66-5f19-9ec0-4a8c7dd59144"
+      ],
+      "explanation": "Proche de la trésorerie générée par l'exploitation, il indique la capacité à rembourser."
+     },
+     {
+      "id": "769aab89-cb5e-51b1-ba2b-1f1314a15490",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Résultat net 15 000 €, amortissements 10 000 € : quelle CAF simplifiée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "38103740-3609-5bb9-b363-fabce192aaab",
+        "position": 1,
+        "label": "5 000 €"
+       },
+       {
+        "id": "98674781-1a0a-5dd9-8155-f64f2af782d4",
+        "position": 2,
+        "label": "25 000 €"
+       },
+       {
+        "id": "86418bb9-f826-5742-8e00-452ce3912d32",
+        "position": 3,
+        "label": "15 000 €"
+       },
+       {
+        "id": "161b6524-e280-59d2-b150-74e94d1c1490",
+        "position": 4,
+        "label": "10 000 €"
+       }
+      ],
+      "correct": [
+       "98674781-1a0a-5dd9-8155-f64f2af782d4"
+      ],
+      "explanation": "CAF simplifiée = résultat net + amortissements = 25 000 €."
+     },
+     {
+      "id": "2b1e49d7-9b21-5650-8a15-1e7549454c2a",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Comment donner du sens à un ratio ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bd8ff2f9-5193-5b89-87b3-d42a87b404a7",
+        "position": 1,
+        "label": "Le regarder isolément"
+       },
+       {
+        "id": "70e50338-e9dd-572f-969a-7fe6b4970914",
+        "position": 2,
+        "label": "Le comparer dans le temps et au secteur"
+       },
+       {
+        "id": "fa84ebbc-9c3c-59dd-835b-f936009396a3",
+        "position": 3,
+        "label": "Le cacher"
+       },
+       {
+        "id": "b09e29a2-b21a-5ecf-8424-df0b330f07f6",
+        "position": 4,
+        "label": "L'arrondir"
+       }
+      ],
+      "correct": [
+       "70e50338-e9dd-572f-969a-7fe6b4970914"
+      ],
+      "explanation": "Les moyennes sectorielles et l'évolution annuelle permettent d'interpréter un ratio."
+     }
+    ]
+   }
+  },
+  {
+   "id": "7d8e9dbb-bfd3-5e7b-b707-75a47fa56c12",
+   "position": 3,
+   "title": "TVA et trésorerie",
+   "description": "TVA, besoin en fonds de roulement et plan de trésorerie.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "551eb9f0-74a1-5ac8-bb24-217b163ce921",
+     "slug": "tva",
+     "title": "Comprendre la TVA",
+     "summary": "Collectée, déductible, régimes.",
+     "content_md": "## La TVA, un impôt collecté pour l'État\n\nLa **taxe sur la valeur ajoutée** (TVA) est un impôt sur la consommation, payé au final par le **consommateur**. L'entreprise assujettie ne fait que la **collecter** pour le compte de l'État : elle n'est pas une charge pour elle (sauf exceptions).\n\n## Les taux en France\n\nPlusieurs taux existent en France métropolitaine, notamment :\n\n| Taux | Exemples d'application |\n|---|---|\n| 20 % (taux normal) | La plupart des biens et services, dont les meubles neufs |\n| 10 % (taux intermédiaire) | Restauration sur place, certains travaux de rénovation dans les logements de plus de deux ans |\n| 5,5 % (taux réduit) | Produits alimentaires de base, certains travaux d'amélioration énergétique |\n| 2,1 % (taux particulier) | Certains médicaments, presse |\n\nLes règles d'application sont précises et évoluent : on vérifie sur **impots.gouv.fr**. Pour Atelier Bois & Co, la fabrication de meubles est au taux normal ; certains travaux de pose dans un logement ancien peuvent relever du taux de 10 %, sous conditions.\n\n## Le mécanisme : TVA collectée et TVA déductible\n\n- Sur ses **ventes**, l'entreprise facture la TVA à ses clients : c'est la **TVA collectée**.\n- Sur ses **achats**, elle paie la TVA à ses fournisseurs : c'est la **TVA déductible**, qu'elle récupère.\n- Elle reverse à l'État la différence : **TVA à payer = TVA collectée - TVA déductible**.\n\n```text\nMars :\nVentes : 25 000 € HT → TVA collectée (20 %) : 5 000 €\nAchats de bois et fournitures : 9 000 € HT → TVA déductible : 1 800 €\nAchat d'une machine : 4 000 € HT → TVA déductible : 800 €\nTVA à reverser : 5 000 - 1 800 - 800 = 2 400 €\n```\n\nSi la TVA déductible dépasse la TVA collectée (lors d'un gros investissement), l'entreprise dispose d'un **crédit de TVA**, qu'elle peut reporter ou dont elle peut demander le remboursement.\n\n## HT, TVA, TTC\n\n```text\nTTC = HT x (1 + taux)       HT = TTC / (1 + taux)       TVA = HT x taux\nExemple : 14 400 € TTC à 20 % → HT = 14 400 / 1,2 = 12 000 € ; TVA = 2 400 €\n```\n\n## Les régimes et les déclarations\n\nSelon son chiffre d'affaires et ses choix, l'entreprise déclare la TVA **mensuellement**, **trimestriellement** ou selon un **régime simplifié** (acomptes et déclaration annuelle). Les petites entreprises peuvent bénéficier de la **franchise en base** : elles ne facturent pas de TVA et ne la récupèrent pas, tant qu'elles restent sous certains seuils, fixés par la loi et régulièrement révisés.\n\n## Le piège de trésorerie\n\nLa TVA collectée n'appartient pas à l'entreprise : c'est de l'argent dû à l'État. Un dirigeant qui considère son solde bancaire sans tenir compte de la TVA à reverser risque une mauvaise surprise à l'échéance. Julien met de côté, chaque mois, la TVA qu'il devra reverser.\n\n## À retenir\n\n- La TVA est payée par le consommateur final ; l'entreprise la collecte pour l'État.\n- TVA à payer = TVA collectée sur les ventes - TVA déductible sur les achats.\n- TTC = HT x (1 + taux) ; HT = TTC / (1 + taux).\n- Déclarations mensuelles, trimestrielles ou régime simplifié ; la TVA collectée n'appartient pas à l'entreprise.\n\n## Exercices\n\n### Exercice 1 — Calculer la TVA à payer\n\nAu trimestre, Julien a vendu pour 84 000 € TTC (TVA à 20 %) et acheté pour 30 000 € HT de bois et fournitures (TVA à 20 %). Calculez le chiffre d'affaires HT, la TVA collectée, la TVA déductible et la TVA à reverser.\n\n```solution-text\nCA HT = 84 000 / 1,2 = 70 000 € ; TVA collectée = 14 000 €.\nTVA déductible = 30 000 x 0,20 = 6 000 €.\nTVA à reverser = 14 000 - 6 000 = 8 000 €.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "61f8c620-ea7f-581c-8e93-173d49347188",
+     "slug": "bfr",
+     "title": "Trésorerie et BFR",
+     "summary": "BFR, fonds de roulement, délais.",
+     "content_md": "## La trésorerie, nerf de la guerre\n\nUne entreprise peut être rentable et pourtant manquer d'argent pour payer ses fournisseurs ou ses salaires. Beaucoup d'entreprises en difficulté le sont d'abord par **manque de trésorerie**. Suivre sa trésorerie est donc vital.\n\n## Le besoin en fonds de roulement\n\nL'activité crée des **décalages** entre les décaissements et les encaissements :\n\n- Julien achète le bois et paie ses salariés **avant** de livrer les meubles ;\n- ses clients le paient **après** la livraison (souvent à 30 jours) ;\n- son stock de bois immobilise de l'argent.\n\nCe décalage crée un **besoin en fonds de roulement** (BFR) :\n\n```text\nBFR = stocks + créances clients - dettes fournisseurs - dettes fiscales et sociales\nBFR d'Atelier Bois & Co = 22 000 + 35 000 - 18 000 - 12 000 = 27 000 €\n```\n\nCe montant doit être financé en permanence. Quand l'activité augmente, le BFR augmente aussi : une croissance rapide peut provoquer des tensions de trésorerie.\n\n## Le fonds de roulement\n\nLe **fonds de roulement** (FR) correspond aux ressources stables (capitaux propres et emprunts à long terme) qui restent disponibles après avoir financé les immobilisations :\n\n```text\nFR = (capitaux propres + emprunts à long terme) - actif immobilisé\nFR = (60 000 + 45 000) - 66 000 = 39 000 €\n```\n\n## La relation fondamentale\n\n```text\nTrésorerie nette = fonds de roulement - besoin en fonds de roulement\nTrésorerie = 39 000 - 27 000 = 12 000 €\n```\n\nOn retrouve bien les 12 000 € du compte bancaire au bilan. Si le BFR dépasse le fonds de roulement, la trésorerie devient négative : l'entreprise vit à découvert.\n\n## Réduire le BFR\n\n- **Accélérer les encaissements** : demander un acompte à la commande (Julien demande 30 % à la signature d'une cuisine), facturer rapidement, relancer les retards.\n- **Négocier les délais fournisseurs**, dans les limites légales des délais de paiement.\n- **Réduire les stocks** : acheter le bois au plus près des besoins, sans risquer les ruptures.\n\n## Les délais de paiement\n\nEn France, les délais de paiement entre entreprises sont encadrés par la loi (en règle générale, pas plus de 60 jours à compter de la date de la facture, ou 45 jours fin de mois si c'est convenu). En cas de retard, des **pénalités** et une **indemnité forfaitaire** de recouvrement sont dues. Les factures doivent mentionner les conditions de paiement.\n\n## Les indicateurs de délai\n\n```text\nDélai moyen de paiement des clients = créances clients / CA TTC x 365\n= 35 000 / 384 000 x 365 ≈ 33 jours\n```\n\nSi ce délai s'allonge, les clients paient plus tard et la trésorerie se tend.\n\n## À retenir\n\n- Une entreprise rentable peut manquer de trésorerie à cause des décalages de paiement.\n- BFR = stocks + créances clients - dettes d'exploitation ; il augmente avec l'activité.\n- Trésorerie = fonds de roulement - BFR.\n- Acomptes, relances, négociation des délais et maîtrise des stocks réduisent le BFR.\n\n## Exercices\n\n### Exercice 1 — Calculer BFR et trésorerie\n\nStocks 15 000 €, créances clients 28 000 €, dettes fournisseurs 12 000 €, dettes fiscales et sociales 9 000 €. Capitaux propres 40 000 €, emprunts à long terme 30 000 €, actif immobilisé 55 000 €. Calculez le BFR, le fonds de roulement et la trésorerie.\n\n```solution-text\nBFR = 15 000 + 28 000 - 12 000 - 9 000 = 22 000 €.\nFR = (40 000 + 30 000) - 55 000 = 15 000 €.\nTrésorerie = 15 000 - 22 000 = -7 000 € : l'entreprise est à découvert. Elle doit réduire son BFR\n(acomptes, relances, stocks) ou renforcer ses ressources stables.\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "526ba654-39a0-5780-8b69-b746db5b4e55",
+     "slug": "plan-tresorerie",
+     "title": "Le plan de trésorerie",
+     "summary": "Construire, lire, anticiper.",
+     "content_md": "## Le plan de trésorerie\n\nLe **plan de trésorerie** prévoit, mois par mois, les **encaissements** et les **décaissements** réels, pour anticiper les périodes tendues. C'est l'outil de pilotage le plus utile au quotidien pour un dirigeant de petite entreprise.\n\n## Construire le plan\n\nOn raisonne en **flux d'argent réels**, TTC, à la date où l'argent entre ou sort :\n\n```text\n                              Janvier   Février   Mars\nTrésorerie de début de mois    12 000     6 500    3 200\nEncaissements\n  Paiements clients (TTC)      28 000    24 000   36 000\n  Acomptes reçus                4 000     6 000    5 000\nDécaissements\n  Fournisseurs (TTC)          -12 000   -10 000  -14 000\n  Salaires nets               -8 500    -8 500   -8 500\n  Cotisations sociales         -4 000    -4 000   -4 000\n  Loyer et charges             -2 500    -2 500   -2 500\n  TVA à reverser               -6 000    -5 800   -4 900\n  Échéance d'emprunt (capital et intérêts)  -900   -900  -900\n  Achat d'une machine (TTC)        -       -       -7 200\n  Autres (assurances, énergie) -3 600    -1 600   -1 800\nTrésorerie de fin de mois       6 500     3 200      400\n```\n\n## Lire le plan\n\nLe plan montre que la trésorerie de Julien chute à 400 € fin mars à cause de l'achat de la machine. Il peut anticiper :\n\n- **décaler** l'achat de la machine à avril ;\n- **financer** la machine par un emprunt ou un crédit-bail plutôt que sur la trésorerie ;\n- **relancer** les clients en retard pour avancer des encaissements ;\n- négocier une **facilité de caisse** avec sa banque, à l'avance, plutôt qu'en urgence.\n\n## La saisonnalité\n\nBeaucoup d'activités sont **saisonnières**. Atelier Bois & Co a plus de commandes au printemps et à l'automne. Le plan de trésorerie, construit sur douze mois, révèle les mois creux et permet de constituer des réserves.\n\n## Les échéances à ne pas oublier\n\nCertaines sorties d'argent sont **irrégulières** et souvent oubliées :\n\n- les acomptes et le solde d'**impôt sur les sociétés** ;\n- la **cotisation foncière des entreprises** ;\n- les **primes d'assurance** annuelles ;\n- le treizième mois ou les primes des salariés ;\n- les congés payés.\n\n## Suivre et ajuster\n\nLe plan de trésorerie se met à jour **chaque mois** (ou chaque semaine en période tendue) : on remplace les prévisions par les montants réels et on réajuste les mois suivants. Un simple tableur suffit ; de nombreux logiciels de gestion se connectent aussi au compte bancaire.\n\n## À retenir\n\n- Le plan de trésorerie prévoit mois par mois les encaissements et décaissements réels, en TTC.\n- Il révèle les mois tendus et permet d'agir à l'avance : décaler, financer, relancer, négocier.\n- Il intègre la saisonnalité et les échéances irrégulières (impôts, assurances, primes).\n- Il se met à jour chaque mois en remplaçant les prévisions par le réel.\n\n## Exercices\n\n### Exercice 1 — Compléter un plan\n\nTrésorerie début avril : 400 €. Encaissements clients : 30 000 €. Décaissements : fournisseurs 11 000 €, salaires 8 500 €, cotisations 4 000 €, loyer 2 500 €, TVA 5 200 €, emprunt 900 €, acompte d'impôt sur les sociétés 1 000 €. Calculez la trésorerie fin avril et commentez.\n\n```solution-text\nTotal des décaissements : 11 000 + 8 500 + 4 000 + 2 500 + 5 200 + 900 + 1 000 = 33 100 €.\nTrésorerie fin avril = 400 + 30 000 - 33 100 = -2 700 €.\nLa trésorerie devient négative : Julien doit agir dès maintenant (relancer les clients, demander des\nacomptes, décaler une dépense non urgente ou négocier une facilité de caisse avec sa banque).\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "fdd09316-1cd7-557c-99a4-10954beae187",
+    "title": "Quiz — TVA et trésorerie",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "c7b7029f-3084-52aa-97a0-fa823593c9e3",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Qui supporte finalement la TVA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e6efad36-9250-5739-8989-02297728aac5",
+        "position": 1,
+        "label": "L'entreprise"
+       },
+       {
+        "id": "9ff90005-c029-5c6c-b41f-ca65423a9665",
+        "position": 2,
+        "label": "Le consommateur final"
+       },
+       {
+        "id": "7b5ced3d-8ffc-553d-85be-3885aabc52de",
+        "position": 3,
+        "label": "La banque"
+       },
+       {
+        "id": "65e5f727-bb89-5297-b792-25ebbfb759dc",
+        "position": 4,
+        "label": "Le fournisseur"
+       }
+      ],
+      "correct": [
+       "9ff90005-c029-5c6c-b41f-ca65423a9665"
+      ],
+      "explanation": "L'entreprise assujettie collecte la TVA et la reverse à l'État."
+     },
+     {
+      "id": "b4826332-4fd7-5b39-b9d2-c9a046cbbeea",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment calcule-t-on la TVA à reverser ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ba1b5f79-dfa7-5104-9325-87816d357b4d",
+        "position": 1,
+        "label": "TVA collectée + TVA déductible"
+       },
+       {
+        "id": "be2591be-f713-547b-b1fd-d0da46c713e1",
+        "position": 2,
+        "label": "TVA collectée - TVA déductible"
+       },
+       {
+        "id": "009d53ee-3b96-5fe9-b89b-c015a4936938",
+        "position": 3,
+        "label": "CA x 20 %"
+       },
+       {
+        "id": "4bbcba86-0f19-58a5-94b9-4a1a7bb10f59",
+        "position": 4,
+        "label": "Achats x 20 %"
+       }
+      ],
+      "correct": [
+       "be2591be-f713-547b-b1fd-d0da46c713e1"
+      ],
+      "explanation": "On reverse la différence entre la TVA facturée aux clients et celle payée aux fournisseurs."
+     },
+     {
+      "id": "179a6a8b-2bf7-590e-9139-4ac452a166ad",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Un montant de 14 400 € TTC à 20 % correspond à combien HT ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a5b9c34c-28f5-5255-9f9b-38761bd76a04",
+        "position": 1,
+        "label": "11 520 €"
+       },
+       {
+        "id": "dc5d5588-a119-5d02-ab89-49ec94a22a8a",
+        "position": 2,
+        "label": "12 000 €"
+       },
+       {
+        "id": "8541d286-b4b6-5784-88ae-6a18961bd513",
+        "position": 3,
+        "label": "12 400 €"
+       },
+       {
+        "id": "4b67f918-a705-5579-9061-ac5619401038",
+        "position": 4,
+        "label": "17 280 €"
+       }
+      ],
+      "correct": [
+       "dc5d5588-a119-5d02-ab89-49ec94a22a8a"
+      ],
+      "explanation": "HT = TTC / 1,2 = 12 000 €, soit 2 400 € de TVA."
+     },
+     {
+      "id": "3e8ef612-c49d-5e37-b642-402b6e40fda1",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Qu'est-ce que le BFR ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6c65b08d-76e8-56cd-836f-d83510191341",
+        "position": 1,
+        "label": "Le bénéfice"
+       },
+       {
+        "id": "128ce87d-3e98-5a2b-b9ad-04e14acb10d4",
+        "position": 2,
+        "label": "Le besoin de financement créé par les décalages de l'activité"
+       },
+       {
+        "id": "f1a71f30-f2a7-5d81-aa95-ed3c2fc71913",
+        "position": 3,
+        "label": "Un emprunt"
+       },
+       {
+        "id": "acdb9329-71f2-50b6-8bcc-ac7941867fc8",
+        "position": 4,
+        "label": "Le capital"
+       }
+      ],
+      "correct": [
+       "128ce87d-3e98-5a2b-b9ad-04e14acb10d4"
+      ],
+      "explanation": "BFR = stocks + créances clients - dettes fournisseurs et dettes fiscales et sociales."
+     },
+     {
+      "id": "385c1b42-c021-5832-a7c9-891ec38794d1",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que se passe-t-il quand l'activité croît rapidement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "19ae3fd4-119e-5a0f-ab7a-4fa65b33e91e",
+        "position": 1,
+        "label": "Le BFR diminue"
+       },
+       {
+        "id": "95c50690-19b8-5a38-81d0-7aef14480445",
+        "position": 2,
+        "label": "Le BFR augmente, ce qui peut tendre la trésorerie"
+       },
+       {
+        "id": "eb9b7ecf-fe39-5732-99a7-fd985df46acd",
+        "position": 3,
+        "label": "La trésorerie augmente toujours"
+       },
+       {
+        "id": "bb9070f3-178f-5102-9e43-7d8d746f0967",
+        "position": 4,
+        "label": "Rien"
+       }
+      ],
+      "correct": [
+       "95c50690-19b8-5a38-81d0-7aef14480445"
+      ],
+      "explanation": "Plus de ventes signifie plus de stocks et de créances à financer."
+     },
+     {
+      "id": "c9769e28-3aed-565d-b901-fad364915e46",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quelle relation lie FR, BFR et trésorerie ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "19a99f72-0a66-5d31-9347-3daff9777ef5",
+        "position": 1,
+        "label": "Trésorerie = FR + BFR"
+       },
+       {
+        "id": "37dc081f-63f0-5e68-a154-283c2b3125a3",
+        "position": 2,
+        "label": "Trésorerie = FR - BFR"
+       },
+       {
+        "id": "b6802894-e2c0-592a-9a42-1535beba4c62",
+        "position": 3,
+        "label": "Trésorerie = BFR - FR"
+       },
+       {
+        "id": "a4ac8e58-5cf3-552e-b9d6-686d1a9a43b9",
+        "position": 4,
+        "label": "Aucune"
+       }
+      ],
+      "correct": [
+       "37dc081f-63f0-5e68-a154-283c2b3125a3"
+      ],
+      "explanation": "Si le BFR dépasse le fonds de roulement, la trésorerie devient négative."
+     },
+     {
+      "id": "c62a74c0-538d-576c-89ee-df042c1307f6",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Comment réduire le BFR ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a90f7d2e-a6de-5b34-963c-6508f37ed554",
+        "position": 1,
+        "label": "Demander des acomptes"
+       },
+       {
+        "id": "1627f4d2-1f90-5083-9481-910582c27cd5",
+        "position": 2,
+        "label": "Relancer les retards de paiement"
+       },
+       {
+        "id": "fea75c32-0058-5267-828b-5713a5a64ab5",
+        "position": 3,
+        "label": "Réduire les stocks"
+       },
+       {
+        "id": "66a600e1-6d50-5112-97a2-0925342083f4",
+        "position": 4,
+        "label": "Allonger les délais accordés aux clients"
+       }
+      ],
+      "correct": [
+       "a90f7d2e-a6de-5b34-963c-6508f37ed554",
+       "1627f4d2-1f90-5083-9481-910582c27cd5",
+       "fea75c32-0058-5267-828b-5713a5a64ab5"
+      ],
+      "explanation": "Allonger les délais clients augmenterait au contraire le BFR."
+     },
+     {
+      "id": "9124a27a-32c2-50b3-b110-62ab0d8e0285",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Dans un plan de trésorerie, on raisonne :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a3708f00-4566-5d21-81ae-6a002e957afb",
+        "position": 1,
+        "label": "En HT, à la date de facture"
+       },
+       {
+        "id": "22f9bcc8-979e-5779-ba22-812ac830a2c1",
+        "position": 2,
+        "label": "En flux réels TTC, à la date où l'argent entre ou sort"
+       },
+       {
+        "id": "768d3335-d6ce-5b87-aa3e-9ea95be2247d",
+        "position": 3,
+        "label": "En résultat"
+       },
+       {
+        "id": "a72ebde5-6a0a-5139-a3bb-8c11f463be3e",
+        "position": 4,
+        "label": "En amortissements"
+       }
+      ],
+      "correct": [
+       "22f9bcc8-979e-5779-ba22-812ac830a2c1"
+      ],
+      "explanation": "Le plan suit l'argent réellement encaissé et décaissé."
+     },
+     {
+      "id": "a22e10ac-7849-5d76-b303-2d5de4275926",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Le plan révèle une trésorerie négative dans trois mois. Que faire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c4662d9a-c394-507d-8e0a-578342158fbf",
+        "position": 1,
+        "label": "Attendre"
+       },
+       {
+        "id": "f3b67aab-0817-53a7-88c4-5edd36deaecc",
+        "position": 2,
+        "label": "Agir dès maintenant : décaler, financer, relancer ou négocier une facilité"
+       },
+       {
+        "id": "927a5ad7-5a8c-59eb-9b94-2d02c30a8553",
+        "position": 3,
+        "label": "Fermer l'entreprise"
+       },
+       {
+        "id": "465a7ace-3bea-5c53-98aa-62373eb9fdd7",
+        "position": 4,
+        "label": "Ignorer"
+       }
+      ],
+      "correct": [
+       "f3b67aab-0817-53a7-88c4-5edd36deaecc"
+      ],
+      "explanation": "L'intérêt du plan est justement d'anticiper."
+     },
+     {
+      "id": "3b68ad9b-4f4a-5347-9299-3e6414bfcbca",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Les primes d'assurance annuelles et l'impôt sur les sociétés sont des échéances à intégrer au plan de trésorerie.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e3994fb1-4ad4-54d9-9222-3741965afb02",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "b2306107-ed57-5302-bbf4-7b4f887fc49f",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "e3994fb1-4ad4-54d9-9222-3741965afb02"
+      ],
+      "explanation": "Vrai : ces échéances irrégulières sont souvent oubliées et créent des mauvaises surprises."
+     }
+    ]
+   }
+  },
+  {
+   "id": "3b52ea4d-8255-5788-9a3f-eaaf25c80796",
+   "position": 4,
+   "title": "Coûts et marges",
+   "description": "Coûts fixes et variables, seuil de rentabilité, coût de revient, marges.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "35aa544c-7c9e-5852-8a86-549bb111cd6b",
+     "slug": "seuil",
+     "title": "Coûts et seuil de rentabilité",
+     "summary": "MCV, seuil, point mort, marge de sécurité.",
+     "content_md": "## Coûts fixes et coûts variables\n\nPour prendre de bonnes décisions (fixer un prix, accepter une commande, embaucher), il faut comprendre comment les **coûts** réagissent au niveau d'activité.\n\n- Les **coûts variables** évoluent avec l'activité : bois, quincaillerie, vernis, sous-traitance, commissions.\n- Les **coûts fixes** restent stables quel que soit le volume, dans une certaine limite : loyer, salaires permanents, assurances, amortissements, abonnements.\n\nCertains coûts sont **semi-variables** : l'électricité a une part fixe (abonnement) et une part variable (consommation des machines).\n\n## La marge sur coûts variables\n\nLa **marge sur coûts variables** (MCV) est ce qui reste du chiffre d'affaires après déduction des coûts variables. Elle sert à couvrir les coûts fixes, puis à dégager un bénéfice.\n\n```text\nChiffre d'affaires                    320 000\n- Coûts variables                    -128 000   (40 % du CA)\n= Marge sur coûts variables           192 000   (60 % du CA)\n- Coûts fixes                        -172 000\n= Résultat                             20 000\n```\n\nLe **taux de marge sur coûts variables** est ici de 60 % : chaque euro de chiffre d'affaires supplémentaire rapporte 0,60 € pour couvrir les coûts fixes.\n\n## Le seuil de rentabilité\n\nLe **seuil de rentabilité** est le chiffre d'affaires pour lequel le résultat est nul : la marge sur coûts variables couvre exactement les coûts fixes.\n\n```text\nSeuil de rentabilité = coûts fixes / taux de marge sur coûts variables\n                     = 172 000 / 0,60 ≈ 286 700 €\n```\n\nEn dessous de 286 700 € de chiffre d'affaires, Atelier Bois & Co perd de l'argent ; au-dessus, elle en gagne.\n\n## Le point mort et la marge de sécurité\n\n- Le **point mort** est la date à laquelle le seuil est atteint. Avec un chiffre d'affaires régulier, 286 700 / 320 000 x 12 ≈ 10,75 mois, soit vers le 22 novembre.\n- La **marge de sécurité** est l'écart entre le chiffre d'affaires réel et le seuil : 320 000 - 286 700 = 33 300 €, soit environ 10 % du chiffre d'affaires. Le chiffre d'affaires peut baisser de 10 % avant que l'entreprise ne devienne déficitaire.\n\n## Utiliser ces outils pour décider\n\nUn client propose à Julien une commande de 20 000 € de bibliothèques, avec une remise importante. Les coûts variables de cette commande sont de 9 000 €, et l'atelier a de la capacité disponible (pas de coût fixe supplémentaire).\n\n```text\nMarge sur coûts variables de la commande = 20 000 - 9 000 = 11 000 €\n```\n\nLa commande améliore le résultat de 11 000 € : elle est intéressante, à condition de ne pas créer un précédent sur les prix pour les autres clients et de bien disposer de la capacité de production.\n\n## À retenir\n\n- Les coûts variables suivent l'activité ; les coûts fixes restent stables.\n- La marge sur coûts variables couvre les coûts fixes puis dégage le bénéfice.\n- Seuil de rentabilité = coûts fixes / taux de marge sur coûts variables.\n- Point mort, marge de sécurité et raisonnement à la marge aident à décider.\n\n## Exercices\n\n### Exercice 1 — Seuil et marge de sécurité\n\nUne entreprise réalise 500 000 € de chiffre d'affaires, avec des coûts variables de 300 000 € et des coûts fixes de 160 000 €. Calculez le taux de marge sur coûts variables, le seuil de rentabilité, la marge de sécurité et le point mort (activité régulière).\n\n```solution-text\nMCV = 500 000 - 300 000 = 200 000 € ; taux = 200 000 / 500 000 = 40 %.\nSeuil = 160 000 / 0,40 = 400 000 €.\nMarge de sécurité = 500 000 - 400 000 = 100 000 €, soit 20 % du chiffre d'affaires.\nPoint mort = 400 000 / 500 000 x 12 = 9,6 mois, soit vers le 18 octobre.\n```",
+     "duration_minutes": 35,
+     "position": 1
+    },
+    {
+     "id": "b3ef005d-1365-5a52-a23f-2926d70d16ed",
+     "slug": "cout-revient",
+     "title": "Calculer un coût de revient",
+     "summary": "Coûts directs, indirects, coût horaire.",
+     "content_md": "## Calculer un coût de revient\n\nLe **coût de revient** est l'ensemble des coûts nécessaires pour produire un bien ou réaliser une prestation. Le connaître permet de fixer des prix rentables et de savoir quels produits rapportent vraiment.\n\n## Coûts directs et coûts indirects\n\n- Les **coûts directs** peuvent être affectés sans ambiguïté à un produit : le bois et la quincaillerie d'une cuisine, les heures des menuisiers passées dessus.\n- Les **coûts indirects** concernent plusieurs produits : loyer de l'atelier, électricité, amortissement des machines, temps administratif de Julien. On les **répartit** entre les produits selon une clé de répartition (heures de main-d'œuvre, heures machine, chiffre d'affaires).\n\n## Le coût horaire de l'atelier\n\nJulien calcule un **coût horaire complet** de ses menuisiers, qui intègre les coûts indirects :\n\n```text\nCoûts annuels de l'atelier hors matières : 172 000 € (coûts fixes)\nHeures productives facturables : 4 menuisiers x 1 400 heures = 5 600 heures\nCoût horaire complet = 172 000 / 5 600 ≈ 30,70 €\n```\n\nLes heures productives sont inférieures aux heures payées : congés, formation, déplacements, rangement, temps commercial. Les surestimer conduit à sous-estimer le coût horaire.\n\n## Le coût de revient d'une cuisine\n\n```text\nBois et panneaux                         2 800 €\nQuincaillerie, électroménager fourni     1 900 €\nMain-d'œuvre : 60 heures x 30,70 €       1 842 €\nLivraison et pose (sous-traitance)         400 €\nCoût de revient                          6 942 €\nPrix de vente HT                         9 500 €\nMarge                                    2 558 €  (27 % du prix)\n```\n\n## Analyser la rentabilité par produit\n\nJulien compare ses trois familles de produits :\n\n| Famille | CA | Coût de revient | Marge | Taux de marge |\n|---|---|---|---|---|\n| Cuisines | 160 000 € | 118 000 € | 42 000 € | 26 % |\n| Escaliers | 90 000 € | 79 000 € | 11 000 € | 12 % |\n| Petits meubles | 70 000 € | 69 000 € | 1 000 € | 1 % |\n\nLes petits meubles rapportent presque rien. Julien peut **augmenter leurs prix**, **réduire leur temps de fabrication** (gabarits, séries), ou les **réserver** à des clients qui commandent aussi une cuisine. Attention : supprimer une activité ne supprime pas forcément ses coûts indirects, qui seraient alors répartis sur les autres produits.\n\n## Fixer un prix\n\nLe prix se fixe en croisant :\n\n- le **coût de revient** (prix plancher) ;\n- les **prix de la concurrence** ;\n- la **valeur perçue** par le client (une cuisine sur mesure en chêne massif).\n\n## À retenir\n\n- Le coût de revient regroupe coûts directs et coûts indirects répartis.\n- Le coût horaire complet se calcule sur les heures réellement productives.\n- L'analyse par produit révèle les activités peu rentables.\n- Le prix croise coût de revient, concurrence et valeur perçue.\n\n## Exercices\n\n### Exercice 1 — Coût de revient d'un escalier\n\nUn escalier demande 1 100 € de bois, 150 € de fournitures et 35 heures de main-d'œuvre, avec un coût horaire complet de 30,70 €. Calculez le coût de revient, puis le prix HT pour obtenir une marge de 25 % du prix de vente.\n\n```solution-text\nMain-d'œuvre : 35 x 30,70 = 1 074,50 €.\nCoût de revient = 1 100 + 150 + 1 074,50 = 2 324,50 €.\nPrix HT = 2 324,50 / (1 - 0,25) = 2 324,50 / 0,75 ≈ 3 099 €.\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "3b8e72a9-d960-587b-ad1a-1a6df36abc51",
+     "slug": "marges",
+     "title": "Marges, coefficients et remises",
+     "summary": "Taux de marge, taux de marque, remises.",
+     "content_md": "## Marges et taux\n\nLes notions de marge reviennent sans cesse dans la gestion d'une entreprise. Il faut les manier sans confusion.\n\n## Marge, taux de marge et taux de marque\n\nPour un produit acheté 60 € HT et revendu 100 € HT :\n\n```text\nMarge = prix de vente HT - coût d'achat HT = 100 - 60 = 40 €\nTaux de marge = marge / coût d'achat = 40 / 60 ≈ 66,7 %\nTaux de marque = marge / prix de vente = 40 / 100 = 40 %\n```\n\nLe **taux de marque** (rapporté au prix de vente) est souvent plus parlant pour le dirigeant : sur 100 € vendus, il reste 40 € pour couvrir les autres charges. Le **taux de marge** (rapporté au coût) est utile pour calculer un prix à partir d'un coût.\n\n## Le coefficient multiplicateur\n\nLe **coefficient multiplicateur** permet de passer directement du coût d'achat HT au prix de vente HT (ou TTC) :\n\n```text\nPrix de vente HT = coût d'achat HT x coefficient\nCoefficient pour un taux de marque de 40 % = 1 / (1 - 0,40) ≈ 1,667\nPrix TTC = prix HT x 1,2 (TVA 20 %) → coefficient TTC = 1,667 x 1,2 = 2\n```\n\nLes commerçants utilisent souvent un coefficient : « je multiplie mon prix d'achat par 2 pour obtenir mon prix TTC ».\n\n## L'effet d'une remise\n\nUne remise réduit le prix, mais pas le coût : elle réduit donc la marge **beaucoup plus** que le prix.\n\n```text\nPrix 100 €, coût 60 €, marge 40 €.\nRemise de 10 % : prix 90 €, marge 30 € → la marge baisse de 25 %.\nPour garder la même marge totale, il faut vendre 40 / 30 = 1,33 fois plus, soit +33 % de volume.\n```\n\nJulien se méfie donc des remises systématiques : une remise de 10 % sur une cuisine à 27 % de taux de marque fait perdre plus d'un tiers de la marge.\n\n## L'effet d'une hausse des coûts\n\nSi le prix du chêne augmente de 15 % et que Julien ne revoit pas ses prix, sa marge diminue d'autant. Il surveille donc l'évolution de ses coûts d'achat et révise ses **devis** (en précisant une durée de validité) et ses tarifs régulièrement.\n\n## Marge et volume\n\nAugmenter le chiffre d'affaires n'augmente le bénéfice que si la marge est positive et que les coûts fixes ne s'envolent pas. Vendre plus à perte, ou au prix d'embauches supplémentaires mal anticipées, détériore le résultat.\n\n## À retenir\n\n- Marge = prix de vente HT - coût d'achat HT.\n- Taux de marge = marge / coût ; taux de marque = marge / prix de vente.\n- Le coefficient multiplicateur passe du coût au prix de vente.\n- Une remise réduit la marge bien plus que le prix ; les hausses de coûts doivent être répercutées.\n\n## Exercices\n\n### Exercice 1 — Calculer marges et remises\n\nUn plan de travail est acheté 200 € HT et revendu 320 € HT. Calculez la marge, le taux de marge et le taux de marque. Puis calculez la marge après une remise de 15 % sur le prix de vente.\n\n```solution-text\nMarge = 320 - 200 = 120 € ; taux de marge = 120 / 200 = 60 % ; taux de marque = 120 / 320 = 37,5 %.\nAprès remise : prix = 320 x 0,85 = 272 € ; marge = 272 - 200 = 72 €.\nLa marge baisse de 40 % (de 120 € à 72 €) pour une remise de seulement 15 %.\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "a14bc836-5c2c-5225-aabd-c713077ed941",
+    "title": "Quiz — Coûts et marges",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "fdea9bc8-0d35-56d6-aeb1-82c5dd8c0b41",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Lequel est un coût variable pour une menuiserie ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6cfe1008-2ea0-5619-bf9c-e9805a2b080e",
+        "position": 1,
+        "label": "Le loyer"
+       },
+       {
+        "id": "8b76031f-fee9-5a6e-8c35-87a36904c001",
+        "position": 2,
+        "label": "Le bois"
+       },
+       {
+        "id": "15aa8e93-d4ba-5919-b483-cf3813ab9eb8",
+        "position": 3,
+        "label": "L'assurance"
+       },
+       {
+        "id": "c5bdd0a1-98f2-597c-9540-9dd373e1564e",
+        "position": 4,
+        "label": "L'amortissement des machines"
+       }
+      ],
+      "correct": [
+       "8b76031f-fee9-5a6e-8c35-87a36904c001"
+      ],
+      "explanation": "Le bois consommé augmente avec le nombre de meubles fabriqués."
+     },
+     {
+      "id": "8e27d9ec-a3dd-5a75-bdf2-d4ae2370b140",
+      "position": 2,
+      "kind": "single",
+      "prompt": "À quoi sert la marge sur coûts variables ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "55314526-76fa-5817-8783-3e16e0a8d3e6",
+        "position": 1,
+        "label": "À payer la TVA"
+       },
+       {
+        "id": "50577078-b336-55b3-8461-88e0e5fc92e2",
+        "position": 2,
+        "label": "À couvrir les coûts fixes puis dégager un bénéfice"
+       },
+       {
+        "id": "a30d2f20-0a5e-5437-a7dc-a5cba5701dc3",
+        "position": 3,
+        "label": "À rien"
+       },
+       {
+        "id": "f322e509-3754-5c2a-9d25-87ce2e3269b7",
+        "position": 4,
+        "label": "À rembourser le capital"
+       }
+      ],
+      "correct": [
+       "50577078-b336-55b3-8461-88e0e5fc92e2"
+      ],
+      "explanation": "Chaque euro de marge couvre d'abord les coûts fixes."
+     },
+     {
+      "id": "a3d87d8c-fe65-50bc-8a14-60fe2ef7b97a",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Coûts fixes 172 000 €, taux de MCV 60 % : quel seuil de rentabilité ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a5801932-6824-5e5e-8448-9379c4758d8b",
+        "position": 1,
+        "label": "103 200 €"
+       },
+       {
+        "id": "7578badf-e43f-55dc-a912-ecce15be6759",
+        "position": 2,
+        "label": "Environ 286 700 €"
+       },
+       {
+        "id": "262474cc-95b8-5935-af2f-15bddea57b82",
+        "position": 3,
+        "label": "172 000 €"
+       },
+       {
+        "id": "f5ac4c0e-49b2-5018-ad03-123ef75d3cd2",
+        "position": 4,
+        "label": "430 000 €"
+       }
+      ],
+      "correct": [
+       "7578badf-e43f-55dc-a912-ecce15be6759"
+      ],
+      "explanation": "Seuil = 172 000 / 0,60 ≈ 286 700 €."
+     },
+     {
+      "id": "7c0a3691-939b-511b-9e28-b6ae82b2cdbc",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Qu'est-ce que la marge de sécurité ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "76f3d211-9a7a-59a4-849b-b2cdf8eff8bf",
+        "position": 1,
+        "label": "Le bénéfice"
+       },
+       {
+        "id": "edad10d7-6d0d-5be4-bc7f-fa83018a2703",
+        "position": 2,
+        "label": "L'écart entre le CA réel et le seuil de rentabilité"
+       },
+       {
+        "id": "471b440b-bf9b-5b31-bf31-85a951b35ee1",
+        "position": 3,
+        "label": "Un stock de secours"
+       },
+       {
+        "id": "a2587e78-e9c4-505b-a1a3-dd63c1bc9432",
+        "position": 4,
+        "label": "Une assurance"
+       }
+      ],
+      "correct": [
+       "edad10d7-6d0d-5be4-bc7f-fa83018a2703"
+      ],
+      "explanation": "Elle indique de combien le CA peut baisser avant une perte."
+     },
+     {
+      "id": "ccf51840-67f0-5b34-b4ea-ce08c3c47d57",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Une commande avec de la capacité disponible est intéressante si :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b6dd914d-c12d-5626-a51b-9f83e71965eb",
+        "position": 1,
+        "label": "Son prix dépasse le coût complet"
+       },
+       {
+        "id": "bd3740d8-ad7d-542b-a6ea-9871d15b9374",
+        "position": 2,
+        "label": "Elle dégage une marge sur coûts variables positive, sans créer de coûts fixes"
+       },
+       {
+        "id": "20e50709-1f59-5b93-acf9-e58fb66b3d5b",
+        "position": 3,
+        "label": "Elle est grande"
+       },
+       {
+        "id": "b0e607dd-1fdb-531e-aaf1-431f9175e3c4",
+        "position": 4,
+        "label": "Le client est connu"
+       }
+      ],
+      "correct": [
+       "bd3740d8-ad7d-542b-a6ea-9871d15b9374"
+      ],
+      "explanation": "Raisonner à la marge permet de décider, en veillant à l'effet sur les autres prix."
+     },
+     {
+      "id": "05cb5d70-ac42-5d43-833f-18beaf446601",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Pourquoi calculer le coût horaire sur les heures productives ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fa4d55e9-ce16-5400-b27a-4e5edc91fa3f",
+        "position": 1,
+        "label": "Pour le réduire artificiellement"
+       },
+       {
+        "id": "88995f36-963b-5309-9ed0-1e054400cb9d",
+        "position": 2,
+        "label": "Parce que congés, formation et temps non facturé ne génèrent pas de chiffre d'affaires"
+       },
+       {
+        "id": "99ba73b5-92a9-5fcf-a0ce-fc553d811a0c",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "cce93c4e-73fa-5c04-b998-a3fb638bce82",
+        "position": 4,
+        "label": "Pour payer moins d'impôts"
+       }
+      ],
+      "correct": [
+       "88995f36-963b-5309-9ed0-1e054400cb9d"
+      ],
+      "explanation": "Surestimer les heures facturables conduit à sous-estimer le coût horaire."
+     },
+     {
+      "id": "e106aa57-24e5-51b7-93a7-1188bd2d2757",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que faut-il savoir avant de supprimer une activité peu rentable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ae8c5e4b-2984-5561-b979-e7de6c6902b9",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "2c4cd6c5-21f2-501c-9f16-a35d9e0ae77d",
+        "position": 2,
+        "label": "Que ses coûts indirects ne disparaissent pas forcément"
+       },
+       {
+        "id": "795bc2fb-cfbb-51ab-82de-b71f918e01be",
+        "position": 3,
+        "label": "Qu'elle est obligatoire"
+       },
+       {
+        "id": "972e5895-1d76-5431-adbd-f4f0bcf42b48",
+        "position": 4,
+        "label": "Que la TVA augmente"
+       }
+      ],
+      "correct": [
+       "2c4cd6c5-21f2-501c-9f16-a35d9e0ae77d"
+      ],
+      "explanation": "Les coûts indirects seraient alors répartis sur les autres produits."
+     },
+     {
+      "id": "38200e76-e51d-513e-96ac-78a1e594d727",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Produit acheté 60 € et vendu 100 € HT : quel taux de marque ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5ed2d788-2a8f-52a0-aa78-0d35573669dc",
+        "position": 1,
+        "label": "66,7 %"
+       },
+       {
+        "id": "fa91ab3d-98c4-5037-8614-555eaf302238",
+        "position": 2,
+        "label": "40 %"
+       },
+       {
+        "id": "00b9b2e6-a2ac-57a3-944f-694d3cbe913e",
+        "position": 3,
+        "label": "60 %"
+       },
+       {
+        "id": "a578dc50-43c5-5d5a-a057-f113455df6e7",
+        "position": 4,
+        "label": "100 %"
+       }
+      ],
+      "correct": [
+       "fa91ab3d-98c4-5037-8614-555eaf302238"
+      ],
+      "explanation": "Taux de marque = marge / prix de vente = 40 / 100 = 40 %."
+     },
+     {
+      "id": "3d37923c-e875-55e6-bfd7-89bb1c06976a",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Une remise de 10 % sur un prix de 100 € (coût 60 €) réduit la marge de :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "78f8d95a-ed54-54f0-a999-cc81f69cb222",
+        "position": 1,
+        "label": "10 %"
+       },
+       {
+        "id": "367a3177-9501-54d8-87f4-a0fe2249dac3",
+        "position": 2,
+        "label": "25 %"
+       },
+       {
+        "id": "e86e1d73-b210-5735-93f9-0d2a51cb8ddd",
+        "position": 3,
+        "label": "40 %"
+       },
+       {
+        "id": "4bb87d12-0676-5e68-9858-833a03bd6a83",
+        "position": 4,
+        "label": "5 %"
+       }
+      ],
+      "correct": [
+       "367a3177-9501-54d8-87f4-a0fe2249dac3"
+      ],
+      "explanation": "La marge passe de 40 € à 30 €, soit une baisse de 25 %."
+     },
+     {
+      "id": "87d96efa-ed46-595b-a115-1da9dbc57def",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Quels éléments croiser pour fixer un prix ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e9e474d6-d56c-5e43-9eea-b36176888d7d",
+        "position": 1,
+        "label": "Le coût de revient"
+       },
+       {
+        "id": "1c661c2c-5ddb-57d5-9ae2-5498faaa5704",
+        "position": 2,
+        "label": "Les prix de la concurrence"
+       },
+       {
+        "id": "393f06d3-b752-57c2-b9d1-cc03b1a53d3f",
+        "position": 3,
+        "label": "La valeur perçue par le client"
+       },
+       {
+        "id": "c0475996-38c7-58aa-92cf-8f89853384c6",
+        "position": 4,
+        "label": "La couleur du logo"
+       }
+      ],
+      "correct": [
+       "e9e474d6-d56c-5e43-9eea-b36176888d7d",
+       "1c661c2c-5ddb-57d5-9ae2-5498faaa5704",
+       "393f06d3-b752-57c2-b9d1-cc03b1a53d3f"
+      ],
+      "explanation": "Le coût donne le plancher ; concurrence et valeur perçue orientent le prix final."
+     }
+    ]
+   }
+  },
+  {
+   "id": "13f53a1d-6be4-5d90-817e-d7a451d8a99c",
+   "position": 5,
+   "title": "Piloter avec les chiffres",
+   "description": "Budget, investissements, tableau de bord et mini-projet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "531c078b-5e41-5875-88df-d47ce35769e4",
+     "slug": "budget",
+     "title": "Construire un budget",
+     "summary": "Hypothèses, budgets, investissements.",
+     "content_md": "## Construire un budget\n\nLe **budget** traduit en chiffres les objectifs de l'année à venir : chiffre d'affaires attendu, charges prévues, investissements, résultat visé. Il sert de **référence** pour suivre l'activité et réagir rapidement aux écarts.\n\n## Les étapes\n\n1. **Partir du réel** : les comptes de l'année écoulée, analysés poste par poste.\n2. **Fixer les hypothèses** : évolution des ventes (carnet de commandes, tendances), hausses de prix prévues, embauches, évolution du coût du bois, investissements.\n3. **Construire le budget des ventes**, base de tout le reste.\n4. **Construire les budgets de charges** : achats (proportionnels aux ventes), salaires, charges externes, amortissements.\n5. **En déduire le résultat prévisionnel** et le **plan de trésorerie** associé.\n6. **Mensualiser** : répartir chaque poste sur les douze mois, en tenant compte de la saisonnalité.\n\n## Le budget 2027 d'Atelier Bois & Co\n\n```text\nHypothèses :\n- Chiffre d'affaires : +8 % (hausse de prix de 4 % et +4 % de volume grâce au carnet de commandes)\n- Coûts variables : 40 % du CA, comme en 2026\n- Embauche d'un apprenti en septembre\n- Hausse du loyer de 3 %\n\n                          Réel 2026    Budget 2027\nChiffre d'affaires         320 000       345 600\nCoûts variables (40 %)    -128 000      -138 240\nMarge sur coûts variables  192 000       207 360\nCoûts fixes               -172 000      -180 000\nRésultat d'exploitation     20 000        27 360\n```\n\n## Les qualités d'un bon budget\n\n- **Réaliste** : fondé sur des hypothèses argumentées, ni trop optimiste ni trop prudent.\n- **Complet** : aucun poste oublié (formation, renouvellement de matériel, hausse des cotisations).\n- **Mensualisé** : pour pouvoir le comparer au réel chaque mois.\n- **Partagé** : les personnes concernées (chef d'atelier, commercial) participent à son élaboration et s'y engagent.\n\n## Le budget d'investissement\n\nÀ côté du budget d'exploitation, Julien prévoit ses **investissements** : une nouvelle machine à commande numérique de 45 000 €. Il étudie son financement (emprunt, crédit-bail, autofinancement) et son impact sur la trésorerie et les amortissements.\n\n## Évaluer un investissement\n\nPour décider, Julien estime les **gains** de la machine (heures de main-d'œuvre économisées, nouvelles commandes possibles) et calcule le **délai de récupération** :\n\n```text\nInvestissement : 45 000 €\nGain net annuel estimé (économies et marge supplémentaire) : 15 000 €\nDélai de récupération = 45 000 / 15 000 = 3 ans\n```\n\nUn délai court par rapport à la durée de vie de la machine (8 à 10 ans) rend l'investissement intéressant, sous réserve que les hypothèses de gain soient réalistes.\n\n## À retenir\n\n- Le budget traduit les objectifs de l'année en chiffres et sert de référence.\n- On part du réel, on fixe des hypothèses, on construit ventes puis charges, résultat et trésorerie.\n- Un bon budget est réaliste, complet, mensualisé et partagé.\n- Le budget d'investissement s'accompagne d'une étude du financement et du délai de récupération.\n\n## Exercices\n\n### Exercice 1 — Construire un budget simple\n\nUn artisan a réalisé 180 000 € de chiffre d'affaires, avec des coûts variables de 45 % et 85 000 € de coûts fixes. Il prévoit +10 % de chiffre d'affaires et 6 000 € de coûts fixes supplémentaires. Calculez le résultat réel et le résultat budgété.\n\n```solution-text\nRéel : MCV = 180 000 x 0,55 = 99 000 € ; résultat = 99 000 - 85 000 = 14 000 €.\nBudget : CA = 198 000 € ; MCV = 198 000 x 0,55 = 108 900 € ; coûts fixes = 91 000 € ;\nrésultat = 108 900 - 91 000 = 17 900 €.\n```",
+     "duration_minutes": 35,
+     "position": 1
+    },
+    {
+     "id": "054a62b3-c7c0-588e-9db0-abf1de298eec",
+     "slug": "tableau-de-bord",
+     "title": "Le tableau de bord",
+     "summary": "Indicateurs, écarts, actions.",
+     "content_md": "## Le tableau de bord\n\nLe **tableau de bord** rassemble chaque mois quelques **indicateurs clés** qui permettent au dirigeant de piloter son entreprise sans attendre les comptes annuels. Il doit tenir sur une page et se lire en quelques minutes.\n\n## Choisir ses indicateurs\n\nUn bon indicateur est **utile** (il conduit à une décision), **simple** à calculer, **disponible rapidement** et **fiable**. Cinq à dix indicateurs suffisent. Julien retient :\n\n| Domaine | Indicateur |\n|---|---|\n| Activité | Chiffre d'affaires du mois et cumulé, carnet de commandes (en semaines de travail) |\n| Rentabilité | Taux de marge sur les chantiers terminés |\n| Trésorerie | Solde bancaire, prévision à trois mois |\n| Clients | Créances en retard de plus de 30 jours |\n| Production | Taux d'occupation de l'atelier (heures facturées / heures disponibles) |\n\n## Comparer : réel, budget, année précédente\n\nUn chiffre seul ne dit rien. Le tableau de bord compare le **réel** au **budget** et à la même période de l'année précédente :\n\n```text\nAvril 2027               Réel     Budget    Écart    Avril 2026\nChiffre d'affaires      26 500    28 800    -8 %      25 100\nCarnet de commandes     9 sem.    8 sem.    +1 sem.   7 sem.\nTaux de marge chantiers  24 %      27 %     -3 pts     26 %\nTrésorerie fin de mois  14 200    11 000   +3 200     9 800\nCréances > 30 jours      6 800     3 000   +3 800     4 100\nTaux d'occupation        82 %      88 %     -6 pts     85 %\n```\n\n## Analyser les écarts\n\nJulien cherche l'explication de chaque écart significatif :\n\n- **Chiffre d'affaires en baisse de 8 %** et **taux d'occupation en baisse** : un chantier a été reporté par un client ; le carnet de commandes est bon, le chiffre d'affaires devrait se rattraper en mai.\n- **Taux de marge en baisse de 3 points** : le prix du chêne a augmenté et deux devis signés en janvier ne l'intégraient pas. Action : réviser le tarif et réduire la durée de validité des devis.\n- **Créances en retard en hausse** : un gros client paie avec retard. Action : relance téléphonique puis lettre de rappel avec mention des pénalités.\n\n## Visualiser\n\nDes graphiques simples aident à repérer les tendances : courbe du chiffre d'affaires cumulé comparée au budget, histogramme de la trésorerie mois par mois. Un code couleur (vert, orange, rouge) attire l'attention sur les écarts importants.\n\n## Le rôle de l'expert-comptable\n\nL'expert-comptable peut fournir des **situations intermédiaires** (trimestrielles ou semestrielles) et aider à construire le tableau de bord. De nombreux logiciels de gestion et de comptabilité produisent automatiquement une partie des indicateurs.\n\n## À retenir\n\n- Le tableau de bord rassemble chaque mois cinq à dix indicateurs clés, sur une page.\n- Un bon indicateur est utile, simple, rapide et fiable.\n- On compare le réel au budget et à l'année précédente, et on analyse chaque écart significatif.\n- Chaque écart conduit à une explication et, si nécessaire, à une action.\n\n## Exercices\n\n### Exercice 1 — Analyser un tableau de bord\n\nEn juin, le chiffre d'affaires d'une boulangerie est conforme au budget, mais la trésorerie est inférieure de 5 000 € à la prévision et le taux de marge a baissé de 4 points. Proposez une explication et une action pour chaque écart.\n\n```solution-text\nTrésorerie : une échéance non prévue (impôt, assurance annuelle) ou un achat de stock plus important.\nAction : vérifier les décaissements du mois et mettre à jour le plan de trésorerie.\nTaux de marge : hausse du prix de la farine ou du beurre non répercutée, ou pertes (invendus) en\nhausse. Action : analyser les coûts matières, revoir les prix et ajuster les quantités produites.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "090d55a8-ea9e-574a-ab11-483d2025b152",
+     "slug": "mini-projet",
+     "title": "Mini-projet : diagnostic financier",
+     "summary": "Analyser une entreprise.",
+     "content_md": "## Le mini-projet\n\nVous allez réaliser le **diagnostic financier** d'une petite entreprise et construire son tableau de bord. Utilisez les données ci-dessous (une entreprise de plomberie de trois salariés) ou les comptes d'une entreprise que vous connaissez. Comptez environ deux heures.\n\n## Les données\n\n```text\nCompte de résultat (en euros)            N-1        N\nChiffre d'affaires                     240 000   260 000\nAchats consommés                       -84 000   -98 000\nCharges externes                       -30 000   -32 000\nImpôts et taxes                         -4 000    -4 000\nSalaires et cotisations               -100 000  -104 000\nAmortissements                          -8 000    -9 000\nCharges financières                     -2 000    -1 800\nImpôt sur les sociétés                  -2 000    -1 900\n\nBilan au 31 décembre N\nActif immobilisé net 40 000 ; stocks 12 000 ; créances clients 48 000 ; banque 5 000\nCapitaux propres 45 000 ; emprunts à long terme 25 000 ; fournisseurs 20 000 ;\ndettes fiscales et sociales 15 000\n```\n\n## Étape 1 : les soldes intermédiaires de gestion\n\nCalculez, pour les deux années, la marge brute, la valeur ajoutée, l'EBE, le résultat d'exploitation et le résultat net, ainsi que les taux correspondants rapportés au chiffre d'affaires.\n\n## Étape 2 : l'analyse de la rentabilité\n\nComparez les deux années : le chiffre d'affaires progresse, mais qu'en est-il des marges ? Identifiez la cause principale de l'évolution.\n\n## Étape 3 : l'analyse du bilan\n\nCalculez le fonds de roulement, le BFR et la trésorerie. Calculez le délai moyen de paiement des clients (chiffre d'affaires TTC, TVA à 20 %).\n\n## Étape 4 : les recommandations\n\nFormulez trois recommandations concrètes au dirigeant.\n\n## Étape 5 : le tableau de bord\n\nProposez un tableau de bord mensuel de six indicateurs pour cette entreprise.\n\n## À retenir\n\n- Un diagnostic financier combine l'analyse de la rentabilité (SIG) et de l'équilibre financier (bilan).\n- Les comparaisons dans le temps révèlent les tendances.\n- Les recommandations doivent être concrètes et liées aux constats.\n\n## Corrigé indicatif\n\n```solution-text\nSIG N-1 : marge brute 156 000 (65 %) ; VA 126 000 ; EBE 22 000 (9,2 %) ; résultat d'exploitation 14 000 ;\nrésultat net 10 000.\nSIG N : marge brute 162 000 (62,3 %) ; VA 130 000 ; EBE 22 000 (8,5 %) ; résultat d'exploitation 13 000 ;\nrésultat net 9 300.\nAnalyse : le CA progresse de 8,3 %, mais le taux de marge brute recule de 2,7 points (hausse du coût des\nachats non répercutée), si bien que l'EBE stagne et que le résultat net baisse.\nBilan : FR = 70 000 - 40 000 = 30 000 ; BFR = 12 000 + 48 000 - 20 000 - 15 000 = 25 000 ;\ntrésorerie = 5 000. Délai clients = 48 000 / 312 000 x 365 ≈ 56 jours, élevé.\nRecommandations : réviser les prix et les devis pour répercuter le coût des matériaux ; réduire le délai\nclients (acomptes, facturation immédiate, relances) ; suivre la marge par chantier.\nTableau de bord : CA mensuel vs budget, taux de marge brute, trésorerie et prévision à 3 mois, créances\nde plus de 30 jours, carnet de commandes, taux d'occupation des techniciens.\n```\n\nBravo : vous savez maintenant lire et piloter les chiffres d'une entreprise.",
+     "duration_minutes": 50,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "b2bac5d7-7f9a-5697-982e-0edc9cd81914",
+    "title": "Quiz — Piloter avec les chiffres",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "1d7c0a5c-ab42-58b6-a5ec-ae6291769738",
+      "position": 1,
+      "kind": "single",
+      "prompt": "À quoi sert le budget ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5113a7b8-bc40-5b84-a03c-6fbeae1da567",
+        "position": 1,
+        "label": "À remplacer la comptabilité"
+       },
+       {
+        "id": "6a920982-0dc3-5469-ac1b-d378e72c8a04",
+        "position": 2,
+        "label": "À traduire les objectifs de l'année en chiffres et servir de référence"
+       },
+       {
+        "id": "8d126432-70b4-548b-bf35-aba7b65be810",
+        "position": 3,
+        "label": "À payer les impôts"
+       },
+       {
+        "id": "d87637c9-5c89-5cf4-b224-fa4413af8ee9",
+        "position": 4,
+        "label": "À recruter"
+       }
+      ],
+      "correct": [
+       "6a920982-0dc3-5469-ac1b-d378e72c8a04"
+      ],
+      "explanation": "Il permet de suivre l'activité et de réagir vite aux écarts."
+     },
+     {
+      "id": "87b987f6-df5b-58de-aad4-11caa5c02b5b",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Par quel budget commence-t-on ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2f75f4a7-7677-5d94-ba7e-2d3efa4a49da",
+        "position": 1,
+        "label": "Le budget des salaires"
+       },
+       {
+        "id": "0c65af0f-b4d3-5afe-b1b0-281bd47e25ab",
+        "position": 2,
+        "label": "Le budget des ventes"
+       },
+       {
+        "id": "225b3e15-1cec-5f46-be54-37faf5ba87be",
+        "position": 3,
+        "label": "Le budget d'investissement"
+       },
+       {
+        "id": "6585ffe3-7fc6-5236-8c35-86d99ef8a1a4",
+        "position": 4,
+        "label": "Le budget de communication"
+       }
+      ],
+      "correct": [
+       "0c65af0f-b4d3-5afe-b1b0-281bd47e25ab"
+      ],
+      "explanation": "Les ventes déterminent la plupart des autres postes."
+     },
+     {
+      "id": "264ee2dc-0909-564b-ba1e-b54d7b02f1ca",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quelles sont les qualités d'un bon budget ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9c3064cd-f4e6-5640-aedb-949a009127e8",
+        "position": 1,
+        "label": "Réaliste"
+       },
+       {
+        "id": "0f08b9ee-2860-509f-880d-e30df97ae095",
+        "position": 2,
+        "label": "Mensualisé"
+       },
+       {
+        "id": "38baa664-e70c-5c15-a5b5-ef720b8b2e78",
+        "position": 3,
+        "label": "Partagé"
+       },
+       {
+        "id": "30f012d4-49bd-5680-8b1f-a0149262fcda",
+        "position": 4,
+        "label": "Gardé secret par le dirigeant"
+       }
+      ],
+      "correct": [
+       "9c3064cd-f4e6-5640-aedb-949a009127e8",
+       "0f08b9ee-2860-509f-880d-e30df97ae095",
+       "38baa664-e70c-5c15-a5b5-ef720b8b2e78"
+      ],
+      "explanation": "Les personnes concernées participent à son élaboration et s'y engagent."
+     },
+     {
+      "id": "440501d7-c6a1-580c-8ccf-217575ebb61d",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Investissement de 45 000 € et gain net annuel de 15 000 € : quel délai de récupération ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b396a895-3104-5593-9c9c-f49e0ea5d351",
+        "position": 1,
+        "label": "1 an"
+       },
+       {
+        "id": "870f53e5-4aaf-528c-9e8a-84418750872d",
+        "position": 2,
+        "label": "3 ans"
+       },
+       {
+        "id": "38b80bb7-902c-56aa-9c7c-f2c0851b6e49",
+        "position": 3,
+        "label": "5 ans"
+       },
+       {
+        "id": "c49183cb-73cc-596c-a6bd-a4e947a556ce",
+        "position": 4,
+        "label": "15 ans"
+       }
+      ],
+      "correct": [
+       "870f53e5-4aaf-528c-9e8a-84418750872d"
+      ],
+      "explanation": "45 000 / 15 000 = 3 ans, à comparer à la durée de vie de la machine."
+     },
+     {
+      "id": "2a9866cc-fb06-5d26-8c97-5fd559b848ea",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Combien d'indicateurs dans un tableau de bord ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fc0f659f-4b01-5c63-b4a6-14103f247052",
+        "position": 1,
+        "label": "Une centaine"
+       },
+       {
+        "id": "c8738ec3-4e7b-51f6-9f1f-4aa2ac9aa0b4",
+        "position": 2,
+        "label": "Cinq à dix, sur une page"
+       },
+       {
+        "id": "22ea908c-3e07-5962-8362-aed2ffa2ef48",
+        "position": 3,
+        "label": "Un seul"
+       },
+       {
+        "id": "e5e6941e-a50f-5a42-b9ad-f871926b3cfa",
+        "position": 4,
+        "label": "Aucun"
+       }
+      ],
+      "correct": [
+       "c8738ec3-4e7b-51f6-9f1f-4aa2ac9aa0b4"
+      ],
+      "explanation": "Le tableau de bord doit se lire en quelques minutes."
+     },
+     {
+      "id": "b8259f61-7727-5394-b72b-bc7a7c2b3918",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un bon indicateur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a6d44f50-b2e9-5f3f-969f-2f0a2d2ddf4b",
+        "position": 1,
+        "label": "Compliqué"
+       },
+       {
+        "id": "2e5d5a08-f22b-5290-951c-c25a9636ddfd",
+        "position": 2,
+        "label": "Utile, simple, rapide et fiable"
+       },
+       {
+        "id": "f938f6e1-8335-5443-a8c5-930cafd475c3",
+        "position": 3,
+        "label": "Rare"
+       },
+       {
+        "id": "49254f49-7850-5758-b6a2-96881a817661",
+        "position": 4,
+        "label": "Calculé une fois par an"
+       }
+      ],
+      "correct": [
+       "2e5d5a08-f22b-5290-951c-c25a9636ddfd"
+      ],
+      "explanation": "Il doit conduire à une décision."
+     },
+     {
+      "id": "48869265-849e-586c-b837-600400ef4fda",
+      "position": 7,
+      "kind": "single",
+      "prompt": "À quoi compare-t-on le réel dans un tableau de bord ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3b445174-d3fd-588f-a68b-37a93061ab15",
+        "position": 1,
+        "label": "À rien"
+       },
+       {
+        "id": "a2086d42-678c-5a3c-b636-7aa22d93bcee",
+        "position": 2,
+        "label": "Au budget et à la même période de l'année précédente"
+       },
+       {
+        "id": "a9a057d7-213c-5909-b831-9f937ae5cd98",
+        "position": 3,
+        "label": "Aux concurrents uniquement"
+       },
+       {
+        "id": "d77df138-73b0-54a3-9eb7-7d56da0db5c7",
+        "position": 4,
+        "label": "Au capital"
+       }
+      ],
+      "correct": [
+       "a2086d42-678c-5a3c-b636-7aa22d93bcee"
+      ],
+      "explanation": "Un chiffre seul ne dit rien : la comparaison révèle les écarts."
+     },
+     {
+      "id": "d2b8ab33-93fa-5175-b153-3ca09961ea85",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Le taux de marge baisse de 3 points. Quelle analyse ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "aa18c215-6a93-506f-bd4a-db28963a0a7e",
+        "position": 1,
+        "label": "L'ignorer"
+       },
+       {
+        "id": "c4e87226-95c2-527c-ba5a-c13571018807",
+        "position": 2,
+        "label": "Rechercher la cause (hausse des coûts, devis anciens) et agir"
+       },
+       {
+        "id": "c167aaba-8505-5686-ae9d-46286ed58c06",
+        "position": 3,
+        "label": "Baisser les prix"
+       },
+       {
+        "id": "f71f7428-747f-572b-889b-b022d31dcb8d",
+        "position": 4,
+        "label": "Licencier"
+       }
+      ],
+      "correct": [
+       "c4e87226-95c2-527c-ba5a-c13571018807"
+      ],
+      "explanation": "Chaque écart significatif conduit à une explication et, si nécessaire, à une action."
+     },
+     {
+      "id": "712be6b4-e231-5102-9461-85f153662dae",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quel indicateur suit les retards de paiement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b96bfa3c-faaf-51cc-aee3-7eafe462d872",
+        "position": 1,
+        "label": "Le capital"
+       },
+       {
+        "id": "ac032b2d-b1b3-5490-906f-2081a00f64ce",
+        "position": 2,
+        "label": "Les créances clients en retard de plus de 30 jours"
+       },
+       {
+        "id": "eccbb19d-1d49-5113-a3b5-5e1a69c16ef1",
+        "position": 3,
+        "label": "Le taux de TVA"
+       },
+       {
+        "id": "011e4a58-fcce-5fdf-b6d6-33cf98c97ca6",
+        "position": 4,
+        "label": "Les amortissements"
+       }
+      ],
+      "correct": [
+       "ac032b2d-b1b3-5490-906f-2081a00f64ce"
+      ],
+      "explanation": "Une hausse des créances en retard appelle des relances."
+     },
+     {
+      "id": "8cc38305-8adc-5fcd-9321-410281194cf0",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Un diagnostic financier combine :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7d51fe75-15eb-56d7-a4a6-f2cc6e53c6db",
+        "position": 1,
+        "label": "La rentabilité et l'équilibre financier"
+       },
+       {
+        "id": "619ead88-f4bf-5fe3-b006-ae8341ecd47d",
+        "position": 2,
+        "label": "Uniquement la TVA"
+       },
+       {
+        "id": "25df7e3a-3f88-56cd-abb7-5d8c3621d511",
+        "position": 3,
+        "label": "Uniquement le CA"
+       },
+       {
+        "id": "c2a41bcf-22ba-5002-8719-138990387aca",
+        "position": 4,
+        "label": "Les salaires et les congés"
+       }
+      ],
+      "correct": [
+       "7d51fe75-15eb-56d7-a4a6-f2cc6e53c6db"
+      ],
+      "explanation": "Les SIG analysent la rentabilité, le bilan l'équilibre financier et la trésorerie."
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-64 formations publiées. 6 gratuites en entier, 58 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+65 formations publiées. 6 gratuites en entier, 59 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -547,6 +547,14 @@ Débouchés visés : .
 - Prérequis : Aucun prérequis
 - Programme : 1. Les fondamentaux de la vente → 2. Découvrir et argumenter → 3. Objections et conclusion → 4. Négocier et fidéliser → 5. Outils et mise en pratique
 - Compétences acquises : Préparer un rendez-vous et prospecter avec méthode; Mener un entretien de découverte et reformuler le besoin; Argumenter en bénéfices et traiter les objections; Conclure une vente et fidéliser le client; Négocier en préservant sa marge
+
+### Comptabilité pour non-comptables
+
+- Statut : **Premium** — module de découverte offert : « Les bases de la comptabilité »
+- Niveau : Débutant · durée estimée : 8 h · 15 leçons, 5 quiz
+- Prérequis : Savoir faire des calculs simples (pourcentages)
+- Programme : 1. Les bases de la comptabilité → 2. Lire les comptes annuels → 3. TVA et trésorerie → 4. Coûts et marges → 5. Piloter avec les chiffres
+- Compétences acquises : Comprendre les principes et le vocabulaire de la comptabilité; Lire un bilan et un compte de résultat; Comprendre la TVA et suivre sa trésorerie; Calculer ses marges, ses coûts et son seuil de rentabilité; Construire un budget et un tableau de bord
 
 ## gestion-de-projet
 
