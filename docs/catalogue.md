@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-74 formations publiées. 6 gratuites en entier, 68 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+75 formations publiées. 6 gratuites en entier, 69 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -591,6 +591,14 @@ Débouchés visés : .
 - Prérequis : Aucun prérequis
 - Programme : 1. Les bases du design → 2. Couleurs, typographie et images → 3. Créer avec Canva → 4. Maquetter avec Figma → 5. Finaliser ses projets
 - Compétences acquises : Appliquer les règles de composition et de hiérarchie visuelle; Choisir des couleurs, des typographies et des images adaptées; Créer des visuels avec Canva dans le respect d'une charte; Maquetter une interface avec Figma; Préparer et exporter ses fichiers selon les usages
+
+### Créer et monter des vidéos courtes
+
+- Statut : **Premium** — module de découverte offert : « Comprendre la vidéo courte »
+- Niveau : Débutant · durée estimée : 5 h · 15 leçons, 5 quiz
+- Prérequis : Disposer d'un smartphone récent
+- Programme : 1. Comprendre la vidéo courte → 2. Préparer et filmer → 3. Son et montage → 4. Publier et analyser → 5. Aller plus loin
+- Compétences acquises : Comprendre les codes des vidéos courtes verticales; Trouver des idées et scénariser une vidéo courte; Filmer avec un téléphone : cadrage, lumière et son; Monter, sous-titrer et habiller une vidéo; Publier, analyser et améliorer ses vidéos
 
 ## gestion-de-projet
 

@@ -1,0 +1,1904 @@
+{
+ "course": {
+  "slug": "video-courte",
+  "title": "Créer et monter des vidéos courtes",
+  "subtitle": "Reels, TikTok et Shorts.",
+  "description": "Réalisez des vidéos courtes efficaces avec votre smartphone : comprendre les formats verticaux, trouver des idées, écrire une accroche et un scénario, filmer avec une bonne lumière et un bon son, monter, sous-titrer, ajouter musique et effets dans le respect des droits, publier et analyser vos résultats. Vous suivez Yanis, qui gère la communication d'une boulangerie-pâtisserie. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 300,
+  "objectives": [
+   "Comprendre les codes des vidéos courtes verticales",
+   "Trouver des idées et scénariser une vidéo courte",
+   "Filmer avec un téléphone : cadrage, lumière et son",
+   "Monter, sous-titrer et habiller une vidéo",
+   "Publier, analyser et améliorer ses vidéos"
+  ],
+  "prerequisites": [
+   "Disposer d'un smartphone récent"
+  ],
+  "is_premium": true,
+  "position": 89,
+  "status": "published",
+  "id": "bbf5873c-33d2-543f-a8fd-226b22830f84",
+  "category_slug": "design-creation",
+  "topic": "Vidéo",
+  "cover_label": "Vidéo"
+ },
+ "modules": [
+  {
+   "id": "64e326f4-9601-547d-aaf9-9bbe7d032485",
+   "position": 1,
+   "title": "Comprendre la vidéo courte",
+   "description": "Codes du format, idées et accroches.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "13ab0cf8-84f8-557f-a8e5-54b9683f9614",
+     "slug": "format",
+     "title": "Le format vidéo court",
+     "summary": "Plateformes, familles, matériel.",
+     "content_md": "## Le format vidéo court\n\nLes **vidéos courtes verticales** sont devenues l'un des formats les plus regardés sur les réseaux sociaux : **Reels** sur Instagram et Facebook, vidéos **TikTok**, **Shorts** sur YouTube. Elles durent généralement de quelques secondes à quelques minutes, mais les plus efficaces vont souvent droit au but.\n\nPour Atelier Pâte & Four, elles permettent de montrer ce qui donne envie : la pâte qui lève, les croissants qui dorent, le glaçage qui coule, l'ambiance des cours de pâtisserie.\n\n## Pourquoi ce format fonctionne\n\n- Les plateformes le **mettent en avant** et le montrent à des personnes qui ne suivent pas encore le compte.\n- Il se regarde **sur téléphone**, en quelques secondes, dans les moments creux.\n- Il est **immersif** : plein écran, son, mouvement.\n- Il favorise l'**authenticité** : pas besoin de production coûteuse, une vidéo sincère filmée au téléphone peut très bien fonctionner.\n\n## Les caractéristiques techniques\n\n| Élément | Valeur courante |\n|---|---|\n| **Format** | Vertical 9:16 |\n| **Résolution** | 1080 x 1920 pixels (Full HD vertical) ou plus |\n| **Fréquence d'images** | 25 ou 30 images par seconde (60 pour des ralentis) |\n| **Durée** | Variable selon les plateformes ; les durées maximales autorisées évoluent |\n| **Son** | Essentiel : beaucoup de vidéos sont regardées avec le son, mais une part importante sans |\n\nLes durées maximales et les recommandations changent régulièrement : Yanis vérifie les règles de chaque plateforme.\n\n## Les grandes familles de vidéos courtes\n\n| Famille | Exemple pour la boulangerie |\n|---|---|\n| **Éducative** (tutoriel, astuce) | « 3 erreurs qui font retomber vos macarons » |\n| **Coulisses** | « 4 h du matin : la préparation des croissants » |\n| **Divertissante** | Un moment drôle en cuisine, une tendance adaptée |\n| **Satisfaisante** (ASMR, gestes précis) | Le feuilletage qui craque, la découpe d'un fraisier |\n| **Storytelling** | L'histoire de la recette de la grand-mère du pâtissier |\n| **Promotionnelle** | Annonce du cours de pâtisserie du samedi |\n\nUne majorité de vidéos qui **apportent quelque chose** (apprendre, être ému, se divertir) et une minorité de vidéos directement promotionnelles : c'est ce qui fait revenir le public.\n\n## Le matériel minimum\n\n- Un **smartphone** récent (la qualité vidéo des téléphones actuels est excellente).\n- De la **lumière** (une fenêtre suffit souvent).\n- Un **trépied** ou un support pour stabiliser.\n- Un **micro** simple (micro-cravate sans fil) si l'on parle face caméra.\n- Une **application de montage**.\n\n## À retenir\n\n- Les vidéos courtes verticales (Reels, TikTok, Shorts) sont mises en avant et se regardent sur téléphone.\n- Format vertical 9:16, résolution 1080 x 1920, son soigné ; les durées maximales évoluent.\n- Éducatives, coulisses, divertissantes, satisfaisantes, storytelling, promotionnelles : on privilégie la valeur.\n- Un smartphone, de la lumière, un trépied, un micro simple et une application de montage suffisent.\n\n## Exercices\n\n### Exercice 1 — Classer des idées\n\nClassez ces idées de vidéos par famille : (a) « Comment réussir une pâte à choux » ; (b) le chef qui goûte et réagit à une nouvelle recette ratée ; (c) le glaçage miroir versé sur un entremets ; (d) « Inscrivez-vous au cours de pâtisserie de samedi ».\n\n```solution-text\n(a) Éducative (tutoriel).\n(b) Divertissante (et coulisses).\n(c) Satisfaisante (geste précis et visuel).\n(d) Promotionnelle.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "652fbf19-ae1e-5118-86f4-fb1f60a905e9",
+     "slug": "idees",
+     "title": "Trouver des idées",
+     "summary": "Piliers, séries, tendances, calendrier.",
+     "content_md": "## Trouver des idées\n\nLe plus difficile n'est souvent pas de filmer, mais de **trouver quoi filmer** régulièrement. Yanis s'organise pour ne jamais manquer d'idées.\n\n## Les sources d'idées\n\n- **Les questions des clients** : « Comment garder un pain frais plus longtemps ? », « Pourquoi mes cookies s'étalent ? ».\n- **Le quotidien** de l'entreprise : fournées, livraisons de farine, nouvelle recette, préparation d'une commande spéciale.\n- **Les temps forts** : galette des rois, Pâques, fête des mères, Noël, rentrée.\n- **Les tendances** : formats, sons, défis du moment, à adapter à son univers.\n- **Les commentaires** sous les vidéos précédentes.\n- **Les vidéos qui ont bien fonctionné** : en faire des suites ou des variantes.\n- **L'observation** d'autres créateurs, sans copier.\n\n## Les piliers de contenu\n\nYanis définit trois piliers récurrents, pour garder une ligne cohérente :\n\n```text\n1. Savoir-faire : gestes, techniques, astuces de pâtissier (40 %)\n2. Coulisses et équipe : la vie de l'atelier, les personnes (35 %)\n3. Offre : produits du moment, cours de pâtisserie, événements (25 %)\n```\n\n## Les séries\n\nLes **séries** récurrentes fidélisent et facilitent la production :\n\n- « L'erreur de la semaine » : une erreur fréquente en pâtisserie et sa solution ;\n- « 4 h du mat' » : les coulisses de la première fournée ;\n- « Avant / après » : de la pâte crue au produit fini ;\n- « Vos questions » : réponse en vidéo à un commentaire.\n\n## La banque d'idées\n\nYanis tient une **banque d'idées** dans son téléphone (application de notes ou tableur) qu'il enrichit dès qu'une idée surgit. Chaque idée comporte : le sujet, le pilier, l'accroche possible, le format, les plans à filmer.\n\n```text\nIdée : pourquoi les croissants sont feuilletés\nPilier : savoir-faire\nAccroche : « Voici pourquoi votre croissant a 27 couches »\nFormat : explication rapide + gros plans du tourage\nPlans : beurre, pliage, coupe d'un croissant en gros plan\n```\n\n## Adapter une tendance\n\nUne tendance (un son, un format) peut donner de la visibilité, à condition de l'**adapter** :\n\n- vérifier qu'elle convient à la marque et au public ;\n- y apporter son **angle** propre (la tendance « une journée dans ma vie » devient « une journée dans la vie d'un pâtissier ») ;\n- agir **vite**, car les tendances passent ;\n- vérifier que le son est **autorisé** pour un compte professionnel.\n\n## Le calendrier\n\nYanis planifie ses publications sur un **calendrier** mensuel : un rythme réaliste (trois vidéos par semaine), les temps forts anticipés, de la place pour l'actualité. Il produit **par lots** : une matinée de tournage par semaine pour plusieurs vidéos.\n\n## À retenir\n\n- Les idées viennent des questions des clients, du quotidien, des temps forts, des tendances et des commentaires.\n- Des piliers de contenu et des séries récurrentes donnent une ligne cohérente et fidélisent.\n- Une banque d'idées toujours alimentée évite la page blanche.\n- Les tendances s'adaptent à sa marque ; un calendrier réaliste et la production par lots organisent le travail.\n\n## Exercices\n\n### Exercice 1 — Proposer une série\n\nProposez une série récurrente pour une fleuriste et décrivez trois épisodes.\n\n```solution-text\nSérie : « Le bouquet de la semaine en 30 secondes ».\nÉpisode 1 : composition d'un bouquet de tulipes de saison, avec une astuce pour qu'elles durent plus\nlongtemps.\nÉpisode 2 : bouquet champêtre pour un anniversaire, du choix des fleurs au papier d'emballage.\nÉpisode 3 : bouquet réalisé à partir de la question d'un abonné (« Que choisir pour une fête des mères à\nmoins de 30 € ? »).\nChaque épisode suit la même structure : accroche, composition accélérée, résultat final, astuce.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "51f6490b-5446-5863-8cbd-09e329418d6f",
+     "slug": "accroche",
+     "title": "L'accroche et la structure",
+     "summary": "Accroches, rythme, fin, durée.",
+     "content_md": "## L'accroche et la structure\n\nDans un fil de vidéos qui défile, le spectateur décide **en une ou deux secondes** s'il continue à regarder. L'**accroche** est donc décisive. Ensuite, la **structure** doit retenir son attention jusqu'à la fin.\n\n## Les types d'accroches\n\n| Type | Exemple |\n|---|---|\n| **Le résultat d'abord** | Montrer le fraisier terminé, puis « Voici comment je l'ai fait » |\n| **La question** | « Pourquoi votre pain n'est jamais aussi croustillant qu'en boulangerie ? » |\n| **L'erreur** | « Arrêtez de mettre vos croissants au réfrigérateur » |\n| **La promesse** | « Une pâte à crêpes sans grumeaux en 30 secondes » |\n| **Le chiffre** | « 3 secrets de pâtissier pour des choux qui gonflent » |\n| **La curiosité** | « Ce que personne ne vous dit sur le beurre » |\n| **Le mouvement fort** | Un geste spectaculaire dès la première image |\n\nL'accroche combine souvent **l'image**, le **texte à l'écran** et la **voix**. Elle doit être **honnête** : promettre ce que la vidéo tient réellement.\n\n## La structure d'une vidéo courte\n\n```text\n1. Accroche (0-2 s) : capter l'attention\n2. Contexte (2-5 s) : pourquoi regarder (le problème, l'enjeu)\n3. Développement : les étapes, l'explication, l'histoire, avec un rythme soutenu\n4. Résultat ou révélation : la satisfaction attendue\n5. Fin : appel à l'action ou boucle\n```\n\n## Le rythme\n\n- **Couper** tous les temps morts : un plan dure rarement plus de deux ou trois secondes.\n- Varier les **plans** (large, moyen, gros plan).\n- Garder **une seule idée** par vidéo.\n- Créer une **tension** : le spectateur veut voir le résultat final.\n\n## La fin\n\n- Un **appel à l'action** naturel : « Enregistrez la recette », « Dites-moi en commentaire votre viennoiserie préférée », « Le cours de samedi est dans la bio ».\n- Une **boucle** : la fin s'enchaîne avec le début, ce qui incite à revoir la vidéo (et augmente le temps de visionnage).\n- Éviter les fins trop longues (logo pendant cinq secondes) : le spectateur décroche.\n\n## La durée idéale\n\nIl n'existe pas de durée parfaite : une vidéo doit durer **le temps nécessaire et pas plus**. Une astuce tient en 15 secondes, un tutoriel peut demander une minute ou plus. Ce qui compte : que le spectateur regarde **jusqu'au bout**. Yanis teste plusieurs durées et observe le taux de rétention.\n\n## L'exemple de Yanis\n\n```text\nVidéo : « Pourquoi vos choux ne gonflent pas »\n0-2 s : gros plan sur des choux ratés et plats → texte « Vos choux ressemblent à ça ? »\n2-5 s : le pâtissier face caméra : « C'est presque toujours à cause d'une de ces 3 erreurs. »\n5-20 s : erreur 1 (pâte trop liquide), erreur 2 (four ouvert trop tôt), erreur 3 (température), avec\n         plans rapides de démonstration\n20-25 s : une plaque de choux parfaitement gonflés sort du four\n25-28 s : « Enregistrez pour votre prochaine fournée » + réponse dans les commentaires\n```\n\n## À retenir\n\n- L'accroche décide en une ou deux secondes : résultat d'abord, question, erreur, promesse, chiffre, curiosité, mouvement.\n- Structure : accroche, contexte, développement, résultat, fin.\n- Le rythme repose sur des plans courts et variés, une seule idée et une tension vers le résultat.\n- La fin propose un appel à l'action ou une boucle ; la vidéo dure le temps nécessaire, pas plus.\n\n## Exercices\n\n### Exercice 1 — Écrire trois accroches\n\nProposez trois accroches différentes pour une vidéo montrant comment faire une brioche moelleuse.\n\n```solution-text\n1. Résultat d'abord : la brioche dorée qu'on déchire, filante et moelleuse, avec le texte « La brioche la\n   plus moelleuse de ma vie (et elle est facile) ».\n2. Erreur : « Si votre brioche est sèche, c'est sûrement à cause de cette étape. »\n3. Chiffre : « 3 secrets de boulanger pour une brioche qui file. »\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "3f5ff5b0-eb55-524a-a63e-3c60e787d456",
+    "title": "Quiz — Comprendre la vidéo courte",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "0093825f-9c49-52ba-835e-98dcb5d482a5",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel format utiliser pour les vidéos courtes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "456df5a6-0066-58c7-b62f-93eee058313b",
+        "position": 1,
+        "label": "Horizontal 16:9"
+       },
+       {
+        "id": "39c784d2-0124-52af-8343-aa377c462512",
+        "position": 2,
+        "label": "Vertical 9:16"
+       },
+       {
+        "id": "42e00cba-db73-57a8-b5ea-a78f2ada4357",
+        "position": 3,
+        "label": "Carré obligatoire"
+       },
+       {
+        "id": "b83c9c44-7d1c-598b-a712-bfe34fc0e5ad",
+        "position": 4,
+        "label": "4:3"
+       }
+      ],
+      "correct": [
+       "39c784d2-0124-52af-8343-aa377c462512"
+      ],
+      "explanation": "Reels, TikTok et Shorts se regardent en plein écran vertical sur téléphone."
+     },
+     {
+      "id": "5760725a-0b24-59c7-a968-bbc02da8c95d",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Pourquoi les vidéos courtes sont-elles intéressantes pour une petite entreprise ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "67071c71-8799-59c6-b9a4-39a67c92d285",
+        "position": 1,
+        "label": "Elles sont réservées aux grandes marques"
+       },
+       {
+        "id": "7f78105e-f274-5bcf-8429-e739bbe2bbff",
+        "position": 2,
+        "label": "Elles peuvent être montrées à des personnes qui ne suivent pas encore le compte"
+       },
+       {
+        "id": "b8406b7d-84df-56e1-a209-f0f61eed49ba",
+        "position": 3,
+        "label": "Elles ne demandent aucune idée"
+       },
+       {
+        "id": "6b0d7653-adcc-52fd-b9a4-bd9e6630deef",
+        "position": 4,
+        "label": "Elles sont toujours payantes"
+       }
+      ],
+      "correct": [
+       "7f78105e-f274-5bcf-8429-e739bbe2bbff"
+      ],
+      "explanation": "Les plateformes mettent en avant ce format de découverte."
+     },
+     {
+      "id": "7713b5ac-cc8a-57ff-8135-1b1e5a20ac63",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quel matériel minimum suffit pour démarrer ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ff8b3f5c-6af8-5cad-925e-18c7dd1a2ca3",
+        "position": 1,
+        "label": "Un smartphone récent"
+       },
+       {
+        "id": "3ac0910d-f9b8-5836-9750-58965892de08",
+        "position": 2,
+        "label": "De la lumière"
+       },
+       {
+        "id": "ed1b8bb5-faa2-53b8-8de0-dac541648ac8",
+        "position": 3,
+        "label": "Un trépied"
+       },
+       {
+        "id": "0086b6e4-ec46-599e-871c-88021251587d",
+        "position": 4,
+        "label": "Une caméra de cinéma"
+       }
+      ],
+      "correct": [
+       "ff8b3f5c-6af8-5cad-925e-18c7dd1a2ca3",
+       "3ac0910d-f9b8-5836-9750-58965892de08",
+       "ed1b8bb5-faa2-53b8-8de0-dac541648ac8"
+      ],
+      "explanation": "Un micro simple et une application de montage complètent l'équipement."
+     },
+     {
+      "id": "f80d42d5-9fc2-59ce-a3b9-fb8adde7844c",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle part des vidéos devrait être directement promotionnelle ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "501d9393-91ce-51fe-8c85-315ed82fd422",
+        "position": 1,
+        "label": "La totalité"
+       },
+       {
+        "id": "5f5eb7ef-97e2-541d-a421-6bfd3056f641",
+        "position": 2,
+        "label": "Une minorité"
+       },
+       {
+        "id": "7bdd872f-5e1c-59bc-b6f0-69feb2baefe2",
+        "position": 3,
+        "label": "Aucune"
+       },
+       {
+        "id": "82d3a24d-96ad-5f07-8be9-149e1371e750",
+        "position": 4,
+        "label": "La moitié exactement"
+       }
+      ],
+      "correct": [
+       "5f5eb7ef-97e2-541d-a421-6bfd3056f641"
+      ],
+      "explanation": "Les vidéos qui apportent de la valeur font revenir le public."
+     },
+     {
+      "id": "caa4b38e-4a74-5cfa-9a2c-30cf3500a1b9",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quelle est une excellente source d'idées ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "48c1dfb6-4e4b-5113-8853-48032ae54ddc",
+        "position": 1,
+        "label": "Les questions des clients"
+       },
+       {
+        "id": "8352bb0f-5899-5686-a209-abddf4cc2c1c",
+        "position": 2,
+        "label": "Copier un autre créateur"
+       },
+       {
+        "id": "7cef865d-c58b-5761-be1d-a06036754f60",
+        "position": 3,
+        "label": "Le hasard"
+       },
+       {
+        "id": "087f4172-518d-5346-8d7b-ad26d26a644b",
+        "position": 4,
+        "label": "Les publicités télévisées"
+       }
+      ],
+      "correct": [
+       "48c1dfb6-4e4b-5113-8853-48032ae54ddc"
+      ],
+      "explanation": "Les questions récurrentes correspondent à de vrais besoins."
+     },
+     {
+      "id": "47452a80-186c-52cd-9308-44b369c04476",
+      "position": 6,
+      "kind": "single",
+      "prompt": "À quoi servent les séries récurrentes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a5b6d03e-2e14-5890-9ace-0632e0ad3363",
+        "position": 1,
+        "label": "À lasser l'audience"
+       },
+       {
+        "id": "a0811386-ddcd-503d-836b-852e7d5e3dee",
+        "position": 2,
+        "label": "À fidéliser et faciliter la production"
+       },
+       {
+        "id": "7a585b84-5d48-5edb-9c0c-1e87e3e9889a",
+        "position": 3,
+        "label": "À tromper l'algorithme"
+       },
+       {
+        "id": "44c2148e-d694-55e1-956d-ac8983059fb1",
+        "position": 4,
+        "label": "À rien"
+       }
+      ],
+      "correct": [
+       "a0811386-ddcd-503d-836b-852e7d5e3dee"
+      ],
+      "explanation": "Elles créent un rendez-vous et une structure réutilisable."
+     },
+     {
+      "id": "88039bb7-1fff-5fb5-b20f-50ff561bcdb6",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment utiliser une tendance ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e58db456-aab7-53ee-aac6-f93702fc611e",
+        "position": 1,
+        "label": "La copier telle quelle"
+       },
+       {
+        "id": "e390663d-e25f-5a05-95d9-e1dc5aaeb7ba",
+        "position": 2,
+        "label": "L'adapter à sa marque avec son propre angle, vite et avec un son autorisé"
+       },
+       {
+        "id": "e7d6601a-7bd7-58c4-ae3c-5c6f1a65447d",
+        "position": 3,
+        "label": "L'ignorer toujours"
+       },
+       {
+        "id": "f9efb1cd-552b-521c-882c-8dd5d082eace",
+        "position": 4,
+        "label": "Attendre un an"
+       }
+      ],
+      "correct": [
+       "e390663d-e25f-5a05-95d9-e1dc5aaeb7ba"
+      ],
+      "explanation": "Une tendance sans rapport avec l'activité attire des vues mais pas des clients."
+     },
+     {
+      "id": "d0480428-7561-5459-b266-015e55c4cb6f",
+      "position": 8,
+      "kind": "single",
+      "prompt": "En combien de temps le spectateur décide-t-il de continuer à regarder ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ab565ad2-e181-5c9c-b1ac-e5550dae7bce",
+        "position": 1,
+        "label": "Une minute"
+       },
+       {
+        "id": "3be40adb-8fe0-5e2d-8fc5-61a7c1ef934f",
+        "position": 2,
+        "label": "Une ou deux secondes"
+       },
+       {
+        "id": "1d1a4e95-01c6-55de-99d5-b4b8b48b18ab",
+        "position": 3,
+        "label": "Dix secondes"
+       },
+       {
+        "id": "b6668cea-36b8-5da7-889c-8efa9ea95ed3",
+        "position": 4,
+        "label": "À la fin de la vidéo"
+       }
+      ],
+      "correct": [
+       "3be40adb-8fe0-5e2d-8fc5-61a7c1ef934f"
+      ],
+      "explanation": "L'accroche des premières secondes est donc décisive."
+     },
+     {
+      "id": "6183428e-0231-58de-b561-be5a191b5d96",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'une fin en boucle ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "89ec5925-16a3-5ac3-8549-542196d0bf45",
+        "position": 1,
+        "label": "Une fin très longue"
+       },
+       {
+        "id": "140cd9dd-aa1c-572f-a190-198b26e540a7",
+        "position": 2,
+        "label": "Une fin qui s'enchaîne avec le début et incite à revoir"
+       },
+       {
+        "id": "a668c873-3e04-5a97-8ae7-14081b615a08",
+        "position": 3,
+        "label": "Un logo de cinq secondes"
+       },
+       {
+        "id": "70cf0fc5-eb01-5dc0-b5e9-21b11c4e6290",
+        "position": 4,
+        "label": "Une fin sans son"
+       }
+      ],
+      "correct": [
+       "140cd9dd-aa1c-572f-a190-198b26e540a7"
+      ],
+      "explanation": "Elle augmente le temps de visionnage."
+     },
+     {
+      "id": "cb4e878a-73ec-59ba-944d-e4b7af765f0c",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "La durée idéale d'une vidéo courte est le temps nécessaire pour transmettre son idée, sans longueur.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f9ccf6e8-2e62-55d3-9b7a-fd40e2414cff",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "b7b0c249-9780-5f79-a8c9-c2e4ebb68460",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "f9ccf6e8-2e62-55d3-9b7a-fd40e2414cff"
+      ],
+      "explanation": "Vrai : ce qui compte est que le spectateur regarde jusqu'au bout."
+     }
+    ]
+   }
+  },
+  {
+   "id": "4cf76056-1762-58de-afda-89a35f895002",
+   "position": 2,
+   "title": "Préparer et filmer",
+   "description": "Scénario, cadrage et lumière.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "1b03042b-443e-5ef0-af0f-5b34b4dbb91a",
+     "slug": "scenario",
+     "title": "Écrire le scénario",
+     "summary": "Trois colonnes, liste des plans, voix off.",
+     "content_md": "## Écrire le scénario\n\nMême pour une vidéo de 30 secondes, un **scénario** fait gagner du temps au tournage et au montage. Il évite d'oublier des plans et garantit une vidéo structurée.\n\n## Le scénario simplifié\n\nPour les vidéos courtes, Yanis utilise un format en **trois colonnes** : temps, image, son et texte.\n\n```text\nVidéo : « La galette des rois en 30 secondes »\nTemps   | Image                                   | Son / texte à l'écran\n0-2 s   | Gros plan : couteau qui coupe la galette | Texte : « 48 heures de travail pour ça »\n2-6 s   | Pâte feuilletée qu'on étale              | Voix : « Tout commence par la pâte feuilletée »\n6-12 s  | Tourage du beurre, pliages               | Texte : « 6 tours, 729 couches »\n12-18 s | Frangipane étalée, fève déposée          | Voix : « La frangipane maison »\n18-24 s | Dorure, motif au couteau                 | Musique qui monte\n24-28 s | Sortie du four, galette dorée            | Son du feuilletage qui craque\n28-30 s | Logo discret + « En boutique jusqu'au 31 » | Texte\n```\n\n## La liste des plans\n\nÀ partir du scénario, Yanis dresse la **liste des plans** (shot list) à tourner, regroupés par lieu et par moment pour tourner efficacement :\n\n```text\nPlans plan de travail (lumière fenêtre, matin)\n1. Gros plan : pâte qu'on étale au rouleau (vue de dessus)\n2. Plan moyen : pliage de la pâte\n3. Gros plan : frangipane étalée\n4. Très gros plan : fève déposée\n5. Gros plan : dorure au pinceau\nPlans four\n6. Plan moyen : enfournement\n7. Gros plan : galette qui dore (à travers la vitre)\n8. Plan moyen : sortie du four\nPlans finaux\n9. Gros plan : découpe (son du feuilletage)\n```\n\n## Écrire pour la voix off\n\nSi la vidéo comporte une **voix off** ou une prise de parole face caméra :\n\n- phrases **courtes**, langage parlé ;\n- un message clair par phrase ;\n- lire le texte à voix haute pour vérifier la durée (en moyenne, on prononce environ deux à trois mots par seconde) ;\n- garder un ton naturel : apprendre les idées plutôt que réciter mot à mot.\n\n## Les vidéos sans scénario précis\n\nLes vidéos de **coulisses** ou spontanées n'ont pas besoin d'un scénario détaillé, mais d'une **intention** claire (« montrer l'ambiance de 4 h du matin ») et de quelques plans prévus (l'arrivée, le pétrin, le four, les premières baguettes). Yanis filme ensuite largement et construit l'histoire au montage.\n\n## Penser au son\n\nLe scénario indique aussi le **son** : voix, musique, sons naturels (le craquement du pain, le bruit du batteur). Les sons naturels rendent les vidéos de cuisine particulièrement vivantes.\n\n## Penser aux personnes filmées\n\nSi des salariés ou des clients apparaissent, Yanis recueille leur **accord écrit** (droit à l'image), et celui des **parents** pour les enfants filmés pendant un cours de pâtisserie.\n\n## À retenir\n\n- Un scénario, même court, fait gagner du temps et structure la vidéo.\n- Le format temps / image / son et texte suffit pour les vidéos courtes ; la liste des plans organise le tournage.\n- La voix off utilise des phrases courtes et un langage parlé ; on vérifie la durée à voix haute.\n- Les vidéos spontanées nécessitent une intention et quelques plans prévus ; on prévoit le son et le droit à l'image.\n\n## Exercices\n\n### Exercice 1 — Rédiger une liste de plans\n\nRédigez la liste de six plans pour une vidéo « Une journée au cours de pâtisserie du samedi ».\n\n```solution-text\n1. Plan large : les participants qui arrivent et mettent leur tablier (avec leur accord écrit).\n2. Plan moyen : le chef qui explique la recette.\n3. Gros plan : les mains d'un participant qui pochent la pâte à choux.\n4. Gros plan : les choux qui gonflent dans le four.\n5. Plan moyen : la dégustation, les sourires.\n6. Plan final : les participants qui montrent leurs créations, avec le texte « Prochain cours : samedi\n   15 mars, lien dans la bio ».\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "c353eee9-988c-5b00-b127-99099dd15274",
+     "slug": "cadrage",
+     "title": "Le cadrage et les plans",
+     "summary": "Valeurs de plan, angles, mouvements.",
+     "content_md": "## Le cadrage et les plans\n\nLe **cadrage** détermine ce que le spectateur voit et comment il le perçoit. Varier les plans rend la vidéo dynamique et claire.\n\n## Filmer en vertical\n\nPour les vidéos courtes, on filme **en vertical** (téléphone tenu debout), au format 9:16. Recadrer une vidéo horizontale en vertical fait perdre de la qualité et coupe souvent le sujet.\n\n## Les valeurs de plan\n\n| Plan | Ce qu'il montre | Usage |\n|---|---|---|\n| **Plan large** | L'environnement entier | Situer la scène (la boutique, l'atelier) |\n| **Plan moyen** | Une personne en entier ou à mi-corps | Une action, une personne qui parle |\n| **Gros plan** | Un visage, des mains, un objet | L'émotion, le détail d'un geste |\n| **Très gros plan** | Un détail | La texture d'une pâte, une goutte de caramel |\n\nEn vertical, les **gros plans** et les **plans moyens** fonctionnent particulièrement bien : l'écran du téléphone est petit, les détails doivent être visibles.\n\n## Les angles\n\n- **À hauteur des yeux** : neutre, naturel, pour parler face caméra.\n- **Vue de dessus** (plongée verticale) : idéale pour les recettes (les mains qui travaillent sur le plan de travail).\n- **Contre-plongée** (caméra en dessous) : donne de la grandeur (une pièce montée).\n- **Plan subjectif** (point de vue) : comme si le spectateur faisait le geste lui-même.\n\n## La composition\n\n- Appliquer la **règle des tiers** (activer la grille de l'appareil photo) : placer le sujet sur une ligne ou une intersection.\n- Laisser de l'**espace** dans la direction du regard ou du mouvement.\n- Garder un **arrière-plan** propre et cohérent (ranger le plan de travail, éviter les objets qui distraient).\n- Penser aux **zones de l'interface** : en haut et en bas de l'écran, les noms, légendes et boutons des applications masquent une partie de l'image ; on garde l'essentiel au centre.\n\n## Les mouvements de caméra\n\n- **Plan fixe** sur trépied : stable, idéal pour les gestes et les prises de parole.\n- **Panoramique** lent (la caméra pivote) : découvrir un étalage.\n- **Travelling** (la caméra se déplace) : avancer vers le four.\n- **Révélation** : partir d'un détail ou d'un objet au premier plan pour révéler le sujet.\n\nLes mouvements doivent être **lents** et **fluides**. La stabilisation intégrée des téléphones aide, mais un **stabilisateur** (gimbal) ou des mouvements maîtrisés donnent un résultat plus professionnel.\n\n## Filmer pour le montage\n\n- Filmer chaque plan **quelques secondes de plus** que nécessaire, avant et après l'action, pour avoir de la marge au montage.\n- Filmer des **plans de coupe** (détails, ambiance) pour dynamiser et masquer les coupes.\n- Garder une **cohérence** de direction et de lumière entre les plans d'une même séquence.\n\n## À retenir\n\n- On filme en vertical au format 9:16.\n- Plans larges, moyens, gros plans et très gros plans ; en vertical, les plans serrés fonctionnent bien.\n- Vue de dessus pour les recettes, règle des tiers, arrière-plan propre et sujet loin des zones d'interface.\n- Mouvements lents et fluides ; on filme avec de la marge et des plans de coupe.\n\n## Exercices\n\n### Exercice 1 — Choisir les plans\n\nPour une vidéo montrant la décoration d'un gâteau d'anniversaire, proposez un plan pour chaque étape : présentation de la pâtissière, étalage de la crème, pose des fruits, écriture du prénom, résultat final.\n\n```solution-text\nPrésentation : plan moyen face caméra, à hauteur des yeux.\nÉtalage de la crème : vue de dessus sur le gâteau, plan fixe sur trépied.\nPose des fruits : gros plan sur les mains et les fruits.\nÉcriture du prénom : très gros plan sur la poche à douille.\nRésultat final : léger mouvement de révélation ou contre-plongée sur le gâteau terminé, puis plan moyen de\nla pâtissière qui le présente.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "4b6500ff-a735-593c-97bb-cfaf0704ddbe",
+     "slug": "lumiere",
+     "title": "La lumière",
+     "summary": "Naturelle, artificielle, réglages.",
+     "content_md": "## La lumière\n\nLa **lumière** est l'élément qui fait le plus de différence entre une vidéo amateur et une vidéo professionnelle. Un smartphone filme très bien… à condition d'avoir suffisamment de lumière, et de la bonne lumière.\n\n## La lumière naturelle\n\nLa **lumière du jour** est gratuite et flatteuse :\n\n- se placer **face à une fenêtre** (le sujet regarde la fenêtre) pour une lumière douce sur le visage ;\n- éviter le **soleil direct**, qui crée des ombres dures et des zones brûlées ; un voilage ou un rideau fin diffuse la lumière ;\n- éviter le **contre-jour** (fenêtre derrière le sujet) qui rend le sujet sombre, sauf effet voulu ;\n- tourner aux heures où la lumière est **stable** pour garder une cohérence entre les plans.\n\n## La lumière artificielle\n\nQuand la lumière naturelle ne suffit pas (atelier à 4 h du matin, hiver) :\n\n- un **panneau LED** ou un **anneau lumineux** (ring light) apporte une lumière contrôlée ;\n- une **lumière douce** (diffusée) est plus flatteuse qu'une lumière dure ;\n- attention au **mélange** de lumières de couleurs différentes (néons bleutés, ampoules jaunes, fenêtre) qui donne des teintes incohérentes ; on choisit une source dominante et on ajuste la température de couleur si possible.\n\n## L'éclairage en trois points\n\nLe schéma classique de l'éclairage :\n\n```text\n1. Lumière principale (key light) : la source la plus forte, de côté-face\n2. Lumière d'appoint (fill light) : de l'autre côté, plus faible, pour adoucir les ombres\n   (un simple réflecteur blanc ou un carton peut suffire)\n3. Contre-jour (back light) : derrière le sujet, pour le détacher du fond (facultatif)\n```\n\nPour les vidéos de recettes en vue de dessus, une source douce sur le côté et un réflecteur de l'autre côté suffisent souvent.\n\n## Les réglages du téléphone\n\n- **Nettoyer l'objectif** (les traces de doigts rendent l'image floue et laiteuse, fréquent en cuisine).\n- **Verrouiller la mise au point et l'exposition** (appui long sur le sujet sur la plupart des téléphones) pour éviter les variations pendant le plan.\n- Ajuster l'**exposition** si l'image est trop claire ou trop sombre.\n- Choisir une **résolution** et une **fréquence d'images** cohérentes (par exemple 1080p ou 4K à 30 images par seconde ; 60 images par seconde pour des ralentis).\n- Éviter le **zoom numérique** qui dégrade l'image : se rapprocher plutôt.\n- Utiliser l'**objectif principal** du téléphone, souvent le meilleur, plutôt que la caméra frontale pour les plans importants (selon les modèles).\n\n## Mettre en valeur les produits\n\nPour la nourriture, la lumière de côté ou de trois-quarts arrière fait ressortir les **textures** (le feuilletage, le brillant d'un glaçage). Yanis évite la lumière trop dure qui écrase les volumes, et filme les produits encore chauds pour capter la vapeur.\n\n## À retenir\n\n- La lumière fait la différence : face à une fenêtre, sans soleil direct ni contre-jour subi.\n- Panneau LED ou anneau lumineux complètent ; on évite le mélange de lumières de couleurs différentes.\n- L'éclairage en trois points : lumière principale, appoint (réflecteur), contre-jour.\n- Objectif propre, mise au point et exposition verrouillées, pas de zoom numérique ; lumière de côté pour les textures.\n\n## Exercices\n\n### Exercice 1 — Corriger un tournage\n\nYanis filme le chef face caméra devant une grande fenêtre ensoleillée : le visage est sombre et le fond complètement blanc. Que doit-il changer ?\n\n```solution-text\nLe chef est en contre-jour. Yanis le place face à la fenêtre (ou de trois-quarts face à elle), de façon\nque la lumière éclaire son visage, avec un fond sans fenêtre. Si le soleil est direct, il le diffuse avec\nun voilage. Il peut ajouter un réflecteur blanc de l'autre côté pour adoucir les ombres, puis verrouiller\nla mise au point et l'exposition sur le visage du chef.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "7d5bc812-cda4-5736-8889-a9c55898e076",
+    "title": "Quiz — Préparer et filmer",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "9b25f724-f946-5a4e-83dd-154a922afb8e",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel format de scénario convient aux vidéos courtes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "21633b66-f013-507d-b404-db770a5225c7",
+        "position": 1,
+        "label": "Un roman"
+       },
+       {
+        "id": "6fd59408-c361-5be5-82c6-fad86b7252dc",
+        "position": 2,
+        "label": "Trois colonnes : temps, image, son et texte"
+       },
+       {
+        "id": "e5f21721-3b8d-5ed8-b63f-3ff6db46eb70",
+        "position": 3,
+        "label": "Aucun scénario"
+       },
+       {
+        "id": "87180f58-a825-5305-ad02-69df1a60951b",
+        "position": 4,
+        "label": "Un tableur financier"
+       }
+      ],
+      "correct": [
+       "6fd59408-c361-5be5-82c6-fad86b7252dc"
+      ],
+      "explanation": "Il évite d'oublier des plans et structure la vidéo."
+     },
+     {
+      "id": "e7b63372-c403-581b-95ea-7114945f6cd9",
+      "position": 2,
+      "kind": "single",
+      "prompt": "À quoi sert la liste des plans ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c46e4bb6-d1d8-5f5e-840c-89672d12cc12",
+        "position": 1,
+        "label": "À facturer le client"
+       },
+       {
+        "id": "51dd5ac1-e656-5b01-80e2-f5685dd105d6",
+        "position": 2,
+        "label": "À organiser le tournage en regroupant les plans par lieu et moment"
+       },
+       {
+        "id": "fffb38ef-dca3-56e1-90ce-6a393533257f",
+        "position": 3,
+        "label": "À écrire la légende"
+       },
+       {
+        "id": "dc5a2edb-e50e-5273-8d59-d274ab09d872",
+        "position": 4,
+        "label": "À choisir la musique"
+       }
+      ],
+      "correct": [
+       "51dd5ac1-e656-5b01-80e2-f5685dd105d6"
+      ],
+      "explanation": "Elle fait gagner beaucoup de temps le jour du tournage."
+     },
+     {
+      "id": "64180367-39c4-57e7-a088-1257f7b088b7",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Combien de mots prononce-t-on en moyenne par seconde ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5185d530-6fc2-59cc-a7e1-6d512d7ecd8a",
+        "position": 1,
+        "label": "Environ deux à trois"
+       },
+       {
+        "id": "e420d981-da0c-5a74-a700-d723246b573e",
+        "position": 2,
+        "label": "Environ dix"
+       },
+       {
+        "id": "15f0883e-4189-5787-943f-e1a4ff8c8e7b",
+        "position": 3,
+        "label": "Un mot toutes les cinq secondes"
+       },
+       {
+        "id": "a0bacdc5-b17e-5b86-a6f0-42bfca6fefd0",
+        "position": 4,
+        "label": "Cinquante"
+       }
+      ],
+      "correct": [
+       "5185d530-6fc2-59cc-a7e1-6d512d7ecd8a"
+      ],
+      "explanation": "Lire le texte à voix haute permet de vérifier la durée."
+     },
+     {
+      "id": "d3338cdf-e6cb-5810-836b-4b6c8e1cf449",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quel plan convient le mieux pour montrer les mains qui travaillent une recette ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "83a018d1-a09f-5f53-b41b-1d91dee3597b",
+        "position": 1,
+        "label": "Plan très large"
+       },
+       {
+        "id": "072fb160-2f98-5cf7-b14c-38a4a047ba73",
+        "position": 2,
+        "label": "Vue de dessus"
+       },
+       {
+        "id": "5a99afa4-a00d-5937-94c1-ef55c9a393ee",
+        "position": 3,
+        "label": "Contre-plongée lointaine"
+       },
+       {
+        "id": "c3506e0b-e946-56b0-96b7-7ba3005b1141",
+        "position": 4,
+        "label": "Plan de la rue"
+       }
+      ],
+      "correct": [
+       "072fb160-2f98-5cf7-b14c-38a4a047ba73"
+      ],
+      "explanation": "La vue de dessus est idéale pour les recettes."
+     },
+     {
+      "id": "3be1bcd0-6881-527f-826d-f7a5de97ae9c",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Pourquoi garder le sujet au centre de l'écran en vertical ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9e8d4c4f-a408-5d55-bb02-d96670077af9",
+        "position": 1,
+        "label": "Par habitude"
+       },
+       {
+        "id": "f08d177c-b4c3-5318-9534-7ce65f71feb4",
+        "position": 2,
+        "label": "Le haut et le bas sont recouverts par l'interface de l'application"
+       },
+       {
+        "id": "c8e8202f-d69e-52a8-9431-2d354edd42c1",
+        "position": 3,
+        "label": "Pour économiser de la batterie"
+       },
+       {
+        "id": "0ac43136-06b4-5afd-ad21-4f3026ede5ab",
+        "position": 4,
+        "label": "Par obligation légale"
+       }
+      ],
+      "correct": [
+       "f08d177c-b4c3-5318-9534-7ce65f71feb4"
+      ],
+      "explanation": "Noms, légendes et boutons masquent une partie de l'image."
+     },
+     {
+      "id": "0979f263-e498-5295-9a5d-763695ca7f41",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment doivent être les mouvements de caméra ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4b8ddd8a-da0a-5129-ac6d-dce71e1af345",
+        "position": 1,
+        "label": "Rapides et saccadés"
+       },
+       {
+        "id": "a9e26300-9445-5bb8-b9fb-56375135a7b4",
+        "position": 2,
+        "label": "Lents et fluides"
+       },
+       {
+        "id": "b516142f-b85b-5035-9e34-c1c8dc83c26f",
+        "position": 3,
+        "label": "Inexistants"
+       },
+       {
+        "id": "ce760b83-57cb-5f89-a3b8-55ac916abd18",
+        "position": 4,
+        "label": "Toujours circulaires"
+       }
+      ],
+      "correct": [
+       "a9e26300-9445-5bb8-b9fb-56375135a7b4"
+      ],
+      "explanation": "La stabilisation ou un stabilisateur améliorent le rendu."
+     },
+     {
+      "id": "fa69eb03-971d-520c-b79b-b518cecd47e3",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Comment filmer pour faciliter le montage ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6306895c-af4d-594b-8018-bd8719be2264",
+        "position": 1,
+        "label": "Filmer quelques secondes avant et après l'action"
+       },
+       {
+        "id": "85bd4903-f245-5ea8-b1f2-59f9f4b069bb",
+        "position": 2,
+        "label": "Filmer des plans de coupe"
+       },
+       {
+        "id": "fa71b947-121f-5a88-b5c3-3207a0360c69",
+        "position": 3,
+        "label": "Garder une cohérence de lumière"
+       },
+       {
+        "id": "e94eae56-ccd9-58bf-8de1-96ccd411366b",
+        "position": 4,
+        "label": "Filmer uniquement en horizontal"
+       }
+      ],
+      "correct": [
+       "6306895c-af4d-594b-8018-bd8719be2264",
+       "85bd4903-f245-5ea8-b1f2-59f9f4b069bb",
+       "fa71b947-121f-5a88-b5c3-3207a0360c69"
+      ],
+      "explanation": "On filme en vertical pour les vidéos courtes."
+     },
+     {
+      "id": "aacdfb10-ebf3-552b-bda4-7f634c714de5",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Où placer le sujet par rapport à une fenêtre ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "63992f33-2112-5892-873e-5175e93b0d17",
+        "position": 1,
+        "label": "Dos à la fenêtre"
+       },
+       {
+        "id": "e998c9ae-a40a-5d53-8c79-a96667f5723f",
+        "position": 2,
+        "label": "Face à la fenêtre"
+       },
+       {
+        "id": "41f43c60-a384-50cb-be80-91fc417c3cfb",
+        "position": 3,
+        "label": "Dans le noir"
+       },
+       {
+        "id": "89629d3d-bebb-5ca2-a68e-5e9f8d83b653",
+        "position": 4,
+        "label": "Sous le soleil direct"
+       }
+      ],
+      "correct": [
+       "e998c9ae-a40a-5d53-8c79-a96667f5723f"
+      ],
+      "explanation": "Le contre-jour rend le sujet sombre."
+     },
+     {
+      "id": "2726c02d-69e5-5563-84f1-1daff696a274",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Pourquoi éviter le zoom numérique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d28ad92a-5eb0-5b63-9b2d-74fb8060033c",
+        "position": 1,
+        "label": "Il est interdit"
+       },
+       {
+        "id": "2d172e88-e9be-5eb6-9ac6-37108c4613f0",
+        "position": 2,
+        "label": "Il dégrade l'image ; mieux vaut se rapprocher"
+       },
+       {
+        "id": "46f94c54-d897-50fb-9d34-1b4b09f75bca",
+        "position": 3,
+        "label": "Il consomme du son"
+       },
+       {
+        "id": "5646b925-6db7-5485-a498-5a2a7e9ede60",
+        "position": 4,
+        "label": "Il change les couleurs"
+       }
+      ],
+      "correct": [
+       "2d172e88-e9be-5eb6-9ac6-37108c4613f0"
+      ],
+      "explanation": "On utilise de préférence l'objectif principal du téléphone."
+     },
+     {
+      "id": "aae94e71-aba7-52f2-b44b-0d2dcc760699",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Un objectif de téléphone sale peut rendre l'image floue et laiteuse.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ee05d85b-7c99-5076-bc20-6f3b59455b93",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "72fb1fab-a3f3-50db-ac45-d0c5b5dbaf89",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "ee05d85b-7c99-5076-bc20-6f3b59455b93"
+      ],
+      "explanation": "Vrai : on le nettoie avant chaque tournage, surtout en cuisine."
+     }
+    ]
+   }
+  },
+  {
+   "id": "478f12a4-a750-57ef-b73a-1ec3a2122fee",
+   "position": 3,
+   "title": "Son et montage",
+   "description": "Prise de son, montage et habillage.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "a46024ff-ddcc-567c-9dd9-3a29fd16eb98",
+     "slug": "son",
+     "title": "Le son",
+     "summary": "Voix, voix off, sons naturels.",
+     "content_md": "## Le son\n\nLe spectateur pardonne une image moyenne, mais beaucoup moins un **son** de mauvaise qualité : voix inaudible, écho, bruit de fond. Le son est la moitié de la vidéo.\n\n## Les sources de son\n\n- **La voix** (face caméra ou voix off).\n- **Les sons naturels** (ambiance) : le craquement du pain, le batteur, le four qui s'ouvre. Ils rendent les vidéos culinaires immersives.\n- **La musique**.\n- **Les effets sonores** (avec modération).\n\n## Bien enregistrer la voix\n\n- Se placer dans un endroit **calme** : couper les machines bruyantes si possible (hotte, batteur, radio) pendant la prise de parole.\n- Éviter les pièces vides et carrelées qui créent de l'**écho** ; les tissus, rideaux et meubles absorbent le son.\n- Rapprocher le micro de la bouche : le micro du téléphone placé à deux mètres capte surtout la pièce.\n- Utiliser un **micro-cravate** (filaire ou sans fil, compatible avec le téléphone) pour une voix claire et constante.\n- Faire un **test** et écouter au casque avant de tourner toute la séquence.\n- Garder un niveau sonore **constant** : parler sans crier, à distance régulière du micro.\n\n## La voix off\n\nLa **voix off** est enregistrée séparément, puis placée sur les images au montage. Avantages : on peut réenregistrer jusqu'à obtenir une bonne prise, sans refaire les images. Yanis l'enregistre dans un endroit calme (une voiture à l'arrêt ou un placard rempli de vêtements font d'excellentes « cabines »), téléphone ou micro à une vingtaine de centimètres.\n\n## Les sons naturels\n\nYanis enregistre des **sons d'ambiance** et des sons de détail en plus des images : quelques secondes de silence de l'atelier (utile au montage), le croustillant d'une baguette qu'on casse micro tout proche. Ces sons sont souvent plus percutants que la musique pour les vidéos de cuisine.\n\n## Le son et l'accessibilité\n\nUne part importante des vidéos est regardée **sans le son** (transports, bureau) ; certaines personnes sont sourdes ou malentendantes. Les **sous-titres** et le texte à l'écran sont donc indispensables (module suivant).\n\n## Les problèmes fréquents\n\n| Problème | Solution |\n|---|---|\n| Voix trop faible | Rapprocher le micro, micro-cravate |\n| Écho | Pièce moins vide, tissus, micro plus proche |\n| Bruit de fond (hotte, rue) | Couper la source, changer de lieu, réduire le bruit au montage avec modération |\n| Vent en extérieur | Bonnette (protection en mousse ou fourrure) sur le micro |\n| Saturation (son qui grésille) | Parler moins fort ou éloigner légèrement le micro |\n\n## À retenir\n\n- Le son compte autant que l'image : voix claire, sons naturels, musique, effets avec modération.\n- Pour la voix : lieu calme, sans écho, micro proche (micro-cravate), test au casque.\n- La voix off et les sons naturels enregistrés à part enrichissent le montage.\n- Les sous-titres sont indispensables pour les visionnages sans son et l'accessibilité.\n\n## Exercices\n\n### Exercice 1 — Résoudre un problème de son\n\nLors d'un tournage au cours de pâtisserie, la voix du chef est couverte par le bruit des batteurs et résonne dans la cuisine carrelée. Proposez trois solutions.\n\n```solution-text\n1. Équiper le chef d'un micro-cravate sans fil, proche de la bouche, pour capter sa voix plutôt que la\n   pièce.\n2. Demander une courte pause des batteurs pendant les explications importantes, et filmer les gestes\n   avec les batteurs à un autre moment.\n3. Enregistrer les explications en voix off dans un endroit calme après le cours et les placer sur les\n   images au montage, en conservant le son des batteurs en fond, à faible volume, comme ambiance.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "85740f0b-b732-54c2-a7ca-7bc98a9052ae",
+     "slug": "montage",
+     "title": "Le montage",
+     "summary": "Outils, étapes, coupes, rythme.",
+     "content_md": "## Le montage\n\nLe **montage** transforme les plans bruts en une vidéo rythmée et cohérente. C'est souvent là que la vidéo prend vie.\n\n## Les outils de montage\n\n| Type | Exemples | Usage |\n|---|---|---|\n| **Éditeurs intégrés** des plateformes | Éditeurs d'Instagram, TikTok, YouTube | Montages simples, accès direct aux sons et effets de la plateforme |\n| **Applications mobiles** de montage | CapCut, InShot, VN et d'autres | Montage complet sur téléphone, sous-titres automatiques, modèles |\n| **Logiciels sur ordinateur** | DaVinci Resolve (version gratuite), Adobe Premiere Pro, Final Cut Pro | Montages plus avancés, étalonnage, son |\n\nYanis monte la plupart de ses vidéos sur une application mobile, et ses vidéos plus élaborées sur ordinateur. Il vérifie les **conditions d'utilisation** des applications (droits sur les contenus, utilisation commerciale des modèles, sons et effets).\n\n## Les étapes du montage\n\n```text\n1. Importer et trier les plans (supprimer les ratés)\n2. Construire la trame selon le scénario (le « bout à bout »)\n3. Couper : garder uniquement les meilleurs moments, supprimer les temps morts\n4. Ajuster le rythme (durée de chaque plan, coupes sur le mouvement ou le temps fort de la musique)\n5. Ajouter les textes et les sous-titres\n6. Travailler le son (voix, sons naturels, musique, niveaux)\n7. Ajuster les couleurs (étalonnage léger)\n8. Relire, corriger, exporter\n```\n\n## Couper efficacement\n\n- **Couper dans le mouvement** : passer d'un plan à l'autre pendant un geste donne une impression de continuité.\n- **Couper les respirations** et les hésitations dans une prise de parole (« jump cuts » acceptés dans les vidéos courtes).\n- **Commencer fort** : la première image est la plus importante.\n- **Accélérer** les étapes longues (pétrissage, cuisson) en accéléré (timelapse) ou en ne gardant que des extraits.\n- Utiliser des **ralentis** pour les moments satisfaisants (le chocolat qui coule).\n\n## Les transitions\n\nLa transition la plus utilisée est la **coupe franche** (passage direct d'un plan à l'autre). Les transitions spectaculaires (tourbillons, glissements) sont à utiliser avec **parcimonie** : elles peuvent paraître datées et distraire. Les transitions **créatives** filmées (la main qui passe devant l'objectif, un objet qui sort du cadre et entre dans le suivant) sont souvent plus élégantes.\n\n## Le rythme et la musique\n\nCaler les coupes sur le **rythme** de la musique (les temps forts) rend la vidéo plus dynamique. Le rythme s'adapte au contenu : rapide pour une vidéo énergique, plus posé pour un tutoriel où il faut comprendre les gestes.\n\n## L'étalonnage\n\nL'**étalonnage** (correction des couleurs) harmonise les plans : luminosité, contraste, saturation, température de couleur. Pour la nourriture, on garde des couleurs **fidèles** et appétissantes, sans saturation excessive ni filtre qui dénature les produits.\n\n## Revoir avant d'exporter\n\nYanis revoit sa vidéo **sur téléphone**, au moins une fois avec le son et une fois sans, en se demandant : l'accroche est-elle forte ? Y a-t-il des longueurs ? Les textes sont-ils lisibles et sans faute ? Il fait parfois relire par un collègue.\n\n## À retenir\n\n- Éditeurs intégrés, applications mobiles ou logiciels sur ordinateur selon le niveau de complexité.\n- Étapes : trier, construire la trame, couper, rythmer, textes, son, couleurs, relecture.\n- On coupe dans le mouvement, on supprime les temps morts, on commence fort, on accélère les étapes longues.\n- Coupes franches et transitions créatives plutôt qu'effets spectaculaires ; étalonnage fidèle ; relecture sur téléphone.\n\n## Exercices\n\n### Exercice 1 — Monter une séquence\n\nYanis dispose de 4 minutes de rushes sur la fabrication de pains au chocolat. Il veut une vidéo de 30 secondes. Décrivez son approche de montage.\n\n```solution-text\n1. Trier les rushes et repérer les meilleurs moments : tourage, découpe, roulage avec les barres de\n   chocolat, dorure, sortie du four, pain au chocolat coupé qui fume.\n2. Commencer par le résultat (pain au chocolat coupé, chocolat fondant) comme accroche.\n3. Enchaîner les étapes en plans de 1 à 2 secondes, avec des coupes dans le mouvement ; accélérer le\n   tourage et la cuisson.\n4. Ajouter les textes clés (« 3 jours de préparation », « 27 couches de feuilletage ») et les sous-titres\n   de la voix éventuelle.\n5. Caler les coupes sur la musique, garder les sons naturels du feuilletage.\n6. Finir sur un appel à l'action (« Dispo dès 7 h en boutique ») ou une boucle avec l'image du début.\n7. Revoir sur téléphone avec et sans son, puis exporter.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "3d3a193c-f9d8-5473-a0d6-526207e02548",
+     "slug": "habillage",
+     "title": "Sous-titres, textes et musique",
+     "summary": "Lisibilité, droits, cohérence.",
+     "content_md": "## Sous-titres, textes et musique\n\nL'**habillage** de la vidéo (textes, sous-titres, musique, effets) renforce le message et l'accessibilité, à condition de rester lisible et de respecter les droits.\n\n## Les sous-titres\n\nLes **sous-titres** sont indispensables :\n\n- une part importante des vidéos est regardée **sans le son** ;\n- ils rendent la vidéo **accessible** aux personnes sourdes ou malentendantes ;\n- ils aident à **retenir** l'attention et la compréhension ;\n- les plateformes peuvent analyser le texte affiché et les sous-titres pour comprendre le sujet.\n\nLes applications de montage et les plateformes proposent des **sous-titres automatiques** : pratiques, mais à **relire systématiquement** (erreurs de transcription, noms propres, termes techniques comme « frangipane » ou « tourage »).\n\nRègles de lisibilité :\n\n- **taille** suffisante et police lisible ;\n- **contraste** fort (texte blanc avec contour ou fond sombre) ;\n- **une ou deux lignes** à la fois, phrases découpées logiquement ;\n- placement au **centre** de l'écran, hors des zones recouvertes par l'interface de l'application ;\n- **synchronisation** précise avec la voix.\n\n## Le texte à l'écran\n\nEn plus des sous-titres, des **textes** courts structurent la vidéo :\n\n- l'**accroche** écrite dans les premières secondes ;\n- les **étapes** (« Étape 1 : le tourage ») ;\n- les **chiffres clés** ;\n- l'**appel à l'action** final.\n\nUn texte doit rester affiché **assez longtemps** pour être lu (règle pratique : environ une seconde pour trois à quatre mots, au minimum).\n\n## La musique\n\nLa musique crée l'**ambiance** et le rythme. Mais elle est protégée par le **droit d'auteur** :\n\n- les plateformes proposent des **bibliothèques** de musiques, mais pour les **comptes professionnels**, l'accès aux musiques commerciales populaires peut être limité ; on utilise alors les bibliothèques prévues pour un usage commercial ;\n- les musiques **libres de droits** ou sous licence (achetées pour un usage commercial) peuvent être utilisées selon les conditions de leur licence ;\n- utiliser une musique sans droits peut entraîner la **suppression** de la vidéo, la coupure du son ou des sanctions sur le compte.\n\nLe **volume** de la musique doit rester **inférieur** à celui de la voix : la musique accompagne, elle ne couvre pas.\n\n## Les effets et autocollants\n\nÉmojis, autocollants, effets sonores, filtres : ils peuvent apporter de l'humour ou souligner un moment, mais leur excès fait perdre en crédibilité. Yanis les utilise avec **parcimonie**, en cohérence avec l'image de la boulangerie.\n\n## La cohérence de marque\n\nYanis définit un **style** récurrent : mêmes polices pour les textes, mêmes couleurs (celles de la boulangerie), même style de sous-titres, éventuellement un court élément d'identité (logo discret, signature sonore). Ses vidéos sont reconnaissables au premier coup d'œil.\n\n## Les couvertures\n\nLa **couverture** (miniature) apparaît sur le profil : Yanis choisit une image attractive avec un titre court, dans un style cohérent pour que son profil soit harmonieux.\n\n## À retenir\n\n- Les sous-titres sont indispensables ; les sous-titres automatiques se relisent toujours.\n- Sous-titres et textes : taille suffisante, contraste fort, une ou deux lignes, centre de l'écran, durée de lecture suffisante.\n- La musique est protégée : bibliothèques autorisées pour les comptes professionnels ou licences commerciales ; volume inférieur à la voix.\n- Effets avec parcimonie, style de marque cohérent et couvertures soignées.\n\n## Exercices\n\n### Exercice 1 — Corriger un habillage\n\nUne vidéo de Yanis comporte des sous-titres automatiques non relus (« la franche le pane » au lieu de « la frangipane »), un texte jaune fin sur fond clair placé tout en bas de l'écran et une chanson populaire non autorisée pour les comptes professionnels. Que corriger ?\n\n```solution-text\n1. Relire et corriger les sous-titres (« la frangipane »), en vérifiant les termes techniques et la\n   synchronisation.\n2. Remplacer le texte jaune fin par un texte blanc plus épais avec contour ou fond sombre, et le placer\n   au centre de l'écran, hors des zones recouvertes par l'interface.\n3. Remplacer la chanson par une musique de la bibliothèque autorisée pour un usage commercial ou par une\n   musique sous licence, avec un volume inférieur à celui de la voix.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "4abe85b0-99ee-51d0-b154-117bc79bb17c",
+    "title": "Quiz — Son et montage",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "6d64f0a5-e11f-547e-b360-fbb4ee8cdb6e",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel est le meilleur moyen d'obtenir une voix claire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1ba821be-9a22-597c-823a-cdc4c8875bed",
+        "position": 1,
+        "label": "Le micro du téléphone à deux mètres"
+       },
+       {
+        "id": "5b3d5951-4522-591c-af64-8afbdf975469",
+        "position": 2,
+        "label": "Un micro-cravate proche de la bouche"
+       },
+       {
+        "id": "032f8465-131c-5a9f-9802-049363450ee2",
+        "position": 3,
+        "label": "Crier"
+       },
+       {
+        "id": "73676124-f3e1-5372-afa7-e1bda9e9abc5",
+        "position": 4,
+        "label": "Filmer à côté de la hotte"
+       }
+      ],
+      "correct": [
+       "5b3d5951-4522-591c-af64-8afbdf975469"
+      ],
+      "explanation": "Un micro proche capte la voix plutôt que la pièce."
+     },
+     {
+      "id": "4a6349c8-9c6d-55c8-8d1d-79104152755e",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Qu'est-ce qui provoque de l'écho ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f6bdc284-a8c3-5ce8-9cf3-32b9410a2d22",
+        "position": 1,
+        "label": "Une pièce remplie de tissus"
+       },
+       {
+        "id": "d762af13-26ba-54b6-a0d1-c49b85e7df7e",
+        "position": 2,
+        "label": "Une pièce vide et carrelée"
+       },
+       {
+        "id": "d999332d-7e7f-528f-beb1-aa01735d07f8",
+        "position": 3,
+        "label": "Un micro-cravate"
+       },
+       {
+        "id": "0b81e9e0-bbe6-59f8-a5f3-d8f2657de03a",
+        "position": 4,
+        "label": "Une voiture à l'arrêt"
+       }
+      ],
+      "correct": [
+       "d762af13-26ba-54b6-a0d1-c49b85e7df7e"
+      ],
+      "explanation": "Les tissus et les meubles absorbent le son."
+     },
+     {
+      "id": "0d9c3782-f955-5d24-a3b7-d97a77659ca8",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Pourquoi enregistrer des sons naturels ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "203cf92f-6fc9-5444-b418-3a369994c301",
+        "position": 1,
+        "label": "Ils sont obligatoires"
+       },
+       {
+        "id": "39d89de8-3dfa-5c90-8298-b8f3e2621793",
+        "position": 2,
+        "label": "Ils rendent les vidéos immersives, en particulier en cuisine"
+       },
+       {
+        "id": "736c31e2-ae55-55a4-b515-0e7feed482b5",
+        "position": 3,
+        "label": "Ils remplacent les sous-titres"
+       },
+       {
+        "id": "d8517790-a81f-5e2a-98f1-c7f3cca13a74",
+        "position": 4,
+        "label": "Ils accélèrent le montage"
+       }
+      ],
+      "correct": [
+       "39d89de8-3dfa-5c90-8298-b8f3e2621793"
+      ],
+      "explanation": "Le croustillant du pain est souvent plus percutant que la musique."
+     },
+     {
+      "id": "18013066-d6f9-5de4-a63a-8b5b25437381",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle est la transition la plus utilisée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ffdea073-f795-596c-aad2-c56d6eaf3508",
+        "position": 1,
+        "label": "Le tourbillon"
+       },
+       {
+        "id": "82b63113-d8c3-5b47-9f58-8d03e18bd1c1",
+        "position": 2,
+        "label": "La coupe franche"
+       },
+       {
+        "id": "d3a77009-2913-586b-a2c1-76b3f286068d",
+        "position": 3,
+        "label": "Le fondu de 5 secondes"
+       },
+       {
+        "id": "f732421e-c2df-511c-b644-7c7261f40248",
+        "position": 4,
+        "label": "L'explosion"
+       }
+      ],
+      "correct": [
+       "82b63113-d8c3-5b47-9f58-8d03e18bd1c1"
+      ],
+      "explanation": "Les transitions spectaculaires s'utilisent avec parcimonie."
+     },
+     {
+      "id": "296e6cf9-b75d-5fd2-92e7-ef2b97a9d8bf",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que signifie « couper dans le mouvement » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6d6aa5d1-6c12-5610-9514-86a05577bffc",
+        "position": 1,
+        "label": "Couper la vidéo en deux"
+       },
+       {
+        "id": "c0479f1e-bfc6-5559-a43b-88124b9a5c2a",
+        "position": 2,
+        "label": "Passer d'un plan à l'autre pendant un geste pour donner une impression de continuité"
+       },
+       {
+        "id": "6dbbf45b-be97-5bc3-8376-3ea6da60948b",
+        "position": 3,
+        "label": "Supprimer le mouvement"
+       },
+       {
+        "id": "f059cfdc-1da9-5260-ada9-9b6e0d45dd4b",
+        "position": 4,
+        "label": "Accélérer la vidéo"
+       }
+      ],
+      "correct": [
+       "c0479f1e-bfc6-5559-a43b-88124b9a5c2a"
+      ],
+      "explanation": "C'est une technique de montage fluide et dynamique."
+     },
+     {
+      "id": "281341e1-92cb-57bf-a8c5-ac9b047443c6",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que faire des étapes longues comme le pétrissage ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "eb22a175-201a-52d7-a98d-f61bd0d77436",
+        "position": 1,
+        "label": "Les montrer en entier"
+       },
+       {
+        "id": "224b8f8f-1632-523a-b9b2-894a936aff44",
+        "position": 2,
+        "label": "Les accélérer ou n'en garder que des extraits"
+       },
+       {
+        "id": "378decef-85bf-57fa-bffc-a6060da6a5fe",
+        "position": 3,
+        "label": "Les supprimer toujours"
+       },
+       {
+        "id": "ba461c1f-4ff8-5596-b418-b2da6d6893cf",
+        "position": 4,
+        "label": "Les ralentir"
+       }
+      ],
+      "correct": [
+       "224b8f8f-1632-523a-b9b2-894a936aff44"
+      ],
+      "explanation": "Le rythme doit rester soutenu."
+     },
+     {
+      "id": "f1e4dd48-dab0-57c9-a2d0-36a6a4aabde4",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que faire des sous-titres automatiques ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cf9aab7d-4185-5ab9-88ef-18e4b5e0e466",
+        "position": 1,
+        "label": "Les publier sans relire"
+       },
+       {
+        "id": "3a15c143-3f92-5e51-9fbf-195673496e2c",
+        "position": 2,
+        "label": "Les relire et corriger systématiquement"
+       },
+       {
+        "id": "0b530977-768b-5a65-86a2-93cbca1aa0d5",
+        "position": 3,
+        "label": "Les supprimer"
+       },
+       {
+        "id": "277f8b69-d131-59b8-b494-93f08155fca7",
+        "position": 4,
+        "label": "Les traduire en anglais"
+       }
+      ],
+      "correct": [
+       "3a15c143-3f92-5e51-9fbf-195673496e2c"
+      ],
+      "explanation": "Les noms propres et termes techniques sont souvent mal transcrits."
+     },
+     {
+      "id": "3a618ce8-dda8-579f-b56d-7b2f84232b1c",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quelles règles pour des sous-titres lisibles ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8d26bdd7-1831-5f4f-b31f-b7f531780b5f",
+        "position": 1,
+        "label": "Contraste fort"
+       },
+       {
+        "id": "54bdae86-ec39-5a38-b260-06a59fde24c6",
+        "position": 2,
+        "label": "Une ou deux lignes à la fois"
+       },
+       {
+        "id": "cdb2e6f2-812c-51e8-a328-579169cdc695",
+        "position": 3,
+        "label": "Placement au centre de l'écran"
+       },
+       {
+        "id": "144a2ca9-f348-569a-a12a-db6923ec0ea4",
+        "position": 4,
+        "label": "Texte jaune fin sur fond clair"
+       }
+      ],
+      "correct": [
+       "8d26bdd7-1831-5f4f-b31f-b7f531780b5f",
+       "54bdae86-ec39-5a38-b260-06a59fde24c6",
+       "cdb2e6f2-812c-51e8-a328-579169cdc695"
+      ],
+      "explanation": "La synchronisation avec la voix doit aussi être précise."
+     },
+     {
+      "id": "22015b37-c50d-57e3-bc17-005d6c0ec376",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quelle musique utiliser sur un compte professionnel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ea429eda-9887-5a48-bc58-09e71be63bb2",
+        "position": 1,
+        "label": "N'importe quel morceau populaire"
+       },
+       {
+        "id": "785c25bd-8436-525b-ad6b-dde24e6a5701",
+        "position": 2,
+        "label": "Une musique autorisée pour un usage commercial ou sous licence"
+       },
+       {
+        "id": "14f29cf7-cd97-52f1-a341-c65a1630ae5c",
+        "position": 3,
+        "label": "La radio enregistrée"
+       },
+       {
+        "id": "f5f7e075-3333-5290-b1ed-f31d4aa2e88e",
+        "position": 4,
+        "label": "Aucune règle"
+       }
+      ],
+      "correct": [
+       "785c25bd-8436-525b-ad6b-dde24e6a5701"
+      ],
+      "explanation": "Une musique non autorisée peut entraîner la suppression de la vidéo."
+     },
+     {
+      "id": "fcc52400-3c46-527d-b63f-8d7d9af09b73",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "La musique doit être plus forte que la voix pour captiver le spectateur.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d3abbb17-477c-5e8f-9335-a04805d3e7ac",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "b39b90f6-f981-5180-9227-a36ba2385402",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "b39b90f6-f981-5180-9227-a36ba2385402"
+      ],
+      "explanation": "Faux : la musique accompagne et reste à un volume inférieur à celui de la voix."
+     }
+    ]
+   }
+  },
+  {
+   "id": "e6a2c33c-c53c-5b69-8bef-eee4cb622c2c",
+   "position": 4,
+   "title": "Publier et analyser",
+   "description": "Publication, statistiques, éthique et droits.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "38613296-815e-5541-9289-7dd4fcd28620",
+     "slug": "publier",
+     "title": "Publier sa vidéo",
+     "summary": "Export, légende, couverture, réglages.",
+     "content_md": "## Publier sa vidéo\n\nUne bonne vidéo mérite une publication soignée : texte d'accompagnement, couverture, réglages, moment de publication.\n\n## L'export\n\nLes réglages d'export courants pour une vidéo courte :\n\n```text\nFormat : vertical 9:16, 1080 x 1920 pixels (ou 4K si l'application et la plateforme le permettent)\nFréquence d'images : identique à celle du tournage (25, 30 ou 60 i/s)\nFormat de fichier : MP4 (codec H.264 le plus souvent compatible)\nDébit : élevé pour préserver la qualité (les plateformes recompressent la vidéo)\n```\n\nYanis conserve une copie **sans filigrane** de chaque vidéo : certaines plateformes réduisent la visibilité des vidéos portant le logo d'une application concurrente.\n\n## La légende\n\nLa légende accompagne la vidéo :\n\n- une **première phrase** qui donne envie (souvent seule visible avant « plus ») ;\n- le **contexte** ou une information utile (la recette, l'astuce, l'horaire) ;\n- un **appel à l'action** (« Enregistrez la recette », « Réservez votre cours, lien dans la bio ») ;\n- quelques **mots-clés** et hashtags pertinents (pâtisserie, Lille, recette).\n\n```text\nVos choux ne gonflent jamais ? 😩\nVoici les 3 erreurs les plus fréquentes (et comment les éviter) 👇\n1. Une pâte trop liquide\n2. Un four ouvert trop tôt\n3. Une température trop basse\n📌 Enregistrez pour votre prochaine fournée\nCours de pâtisserie spécial choux le 22 mars, places limitées → lien en bio\n#patisserie #recettefacile #lille\n```\n\n## La couverture\n\nLa **couverture** est l'image affichée sur le profil (et parfois dans les recherches). Yanis choisit un **moment fort** de la vidéo ou une image dédiée, avec un **titre court** lisible, dans un style cohérent avec ses autres vidéos.\n\n## Les réglages\n\n- **Identifier** les personnes ou comptes concernés (avec leur accord).\n- Ajouter le **lieu** (utile pour une boulangerie locale).\n- Mentionner clairement les **partenariats commerciaux** (fonction « partenariat rémunéré » ou mention « collaboration commerciale »), conformément aux règles des plateformes et à la loi française sur l'influence commerciale.\n- Indiquer les contenus **générés ou fortement modifiés par l'IA** quand la plateforme le demande pour les contenus réalistes.\n- Vérifier les paramètres de **commentaires** et de partage.\n\n## Le moment de publication\n\nIl n'y a pas d'horaire magique universel. Yanis consulte les **statistiques** de son compte (moments où son audience est connectée), teste différents horaires et garde ceux qui fonctionnent. La **régularité** compte plus qu'un horaire parfait.\n\n## Publier sur plusieurs plateformes\n\nUne même vidéo peut être publiée sur TikTok, Instagram et YouTube Shorts, en **adaptant** : légende, hashtags, sons propres à chaque plateforme, texte à l'écran placé en tenant compte des interfaces différentes. Yanis publie à partir de son fichier original sans filigrane.\n\n## Les premières heures\n\nAprès la publication, Yanis reste disponible pour **répondre aux commentaires** : les interactions des premières heures encouragent la diffusion et créent la relation avec la communauté.\n\n## À retenir\n\n- Export en 9:16, 1080 x 1920 ou plus, MP4, débit élevé, copie sans filigrane conservée.\n- La légende associe une première phrase forte, une information utile, un appel à l'action et quelques mots-clés.\n- Couverture attractive et cohérente ; réglages : identifications, lieu, mentions de partenariat et d'IA.\n- On teste les horaires selon ses statistiques, on adapte la vidéo à chaque plateforme et on répond aux commentaires.\n\n## Exercices\n\n### Exercice 1 — Rédiger une légende\n\nRédigez la légende d'une vidéo montrant la préparation de la galette des rois, disponible en boutique jusqu'au 31 janvier.\n\n```solution-text\n« 48 heures de travail pour une seule galette 👑\nPâte feuilletée maison, 729 couches de beurre et une frangipane aux amandes de Provence.\nLa fève de cette année a été dessinée par notre apprentie Léa 🎨\n📍 Disponible en boutique jusqu'au 31 janvier, à partir de 4 parts\nEt vous, team frangipane ou team brioche ? Dites-le en commentaire 👇\n#galettedesrois #patisserie #lille »\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "e982c1a7-4a5e-542b-a61e-64eef3a7cf04",
+     "slug": "analyser",
+     "title": "Analyser les performances",
+     "summary": "Indicateurs, rétention, tests.",
+     "content_md": "## Analyser les performances\n\nLes **statistiques** des plateformes indiquent ce qui fonctionne. Les analyser permet de progresser vidéo après vidéo au lieu de publier au hasard.\n\n## Les indicateurs clés\n\n| Indicateur | Ce qu'il indique |\n|---|---|\n| **Vues** | Nombre de lectures (la définition d'une « vue » varie selon les plateformes) |\n| **Comptes touchés / portée** | Nombre de personnes différentes ayant vu la vidéo |\n| **Durée moyenne de visionnage** | Temps moyen passé sur la vidéo |\n| **Taux de rétention** | Part de la vidéo regardée ; courbe qui montre où les spectateurs décrochent |\n| **Vidéos regardées en entier / revues** | Capacité à captiver et à donner envie de revoir |\n| **J'aime, commentaires, partages, enregistrements** | Engagement ; les partages et enregistrements signalent une forte valeur |\n| **Abonnés gagnés** | Capacité à convertir les spectateurs en abonnés |\n| **Clics sur le lien / visites du profil** | Intérêt pour l'offre |\n| **Sources de trafic** | Recommandations, abonnés, recherche, profil |\n\n## La courbe de rétention\n\nLa **courbe de rétention** est l'outil le plus précieux pour améliorer ses vidéos :\n\n```text\nVidéo « Pourquoi vos choux ne gonflent pas »\n0 s : 100 % des spectateurs\n2 s : 62 % → 38 % sont partis dès l'accroche\n10 s : 48 %\n20 s : 41 %\n28 s (fin) : 35 %\nRemontée à la fin : certains revoient le moment des choux qui sortent du four\n```\n\n- Une **chute forte au début** signale une accroche à améliorer.\n- Une **chute au milieu** révèle une longueur ou un passage confus.\n- Une **remontée** montre un moment que les spectateurs revoient : un point fort à réutiliser.\n\n## Comparer ses vidéos\n\nYanis compare ses vidéos **entre elles** (pas avec celles des grands créateurs) dans un tableau mensuel :\n\n```text\nVidéo                         Vues    Rétention moy.  Partages  Enregistr.  Abonnés\nChoux qui ne gonflent pas     12 400  58 %            210       890         +140\nGalette en 30 s                8 100  64 %            95        120         +60\nAnnonce cours de pâtisserie    1 900  31 %            8         15          +5\nUne nuit à la boulangerie     15 800  71 %            340       150         +220\n```\n\nEnseignements : les coulisses et les astuces fonctionnent très bien ; l'annonce purement promotionnelle beaucoup moins. Yanis intègre désormais l'annonce des cours à la fin de vidéos utiles.\n\n## Relier aux objectifs\n\nLes vues ne sont pas une fin en soi. Pour la boulangerie, les objectifs sont la **fréquentation** de la boutique et les **inscriptions** aux cours. Yanis suit les clics vers la page des cours, utilise un code promotionnel spécifique et demande en boutique « Comment nous avez-vous connus ? ».\n\n## Expérimenter\n\nYanis teste **un élément à la fois** : deux accroches différentes pour un sujet proche, une durée plus courte, un horaire de publication, un format. Il note les résultats et garde ce qui fonctionne. Les résultats d'une seule vidéo peuvent être dus au hasard : il observe les **tendances** sur plusieurs vidéos.\n\n## À retenir\n\n- Vues, portée, durée de visionnage, rétention, interactions, abonnés et clics mesurent la performance.\n- La courbe de rétention révèle les accroches faibles, les longueurs et les moments forts.\n- On compare ses vidéos entre elles et on relie les statistiques aux objectifs réels.\n- On expérimente en changeant un élément à la fois et on observe les tendances sur plusieurs vidéos.\n\n## Exercices\n\n### Exercice 1 — Interpréter une courbe\n\nUne vidéo de 40 secondes garde 75 % des spectateurs à 3 secondes, mais chute à 30 % entre la 15e et la 20e seconde, où le pâtissier explique longuement la température du four. Que conclure et que faire ?\n\n```solution-text\nL'accroche fonctionne (75 % de rétention à 3 secondes), mais le passage explicatif sur la température\nest trop long ou trop statique et fait décrocher les spectateurs. Yanis doit raccourcir cette explication\n(une phrase et un texte à l'écran avec la température), l'illustrer avec des plans dynamiques (le\nthermomètre, le four) et garder le rythme. Pour les prochaines vidéos, il limite les passages explicatifs\nà quelques secondes ou les place dans la légende.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "b2c359dd-bd92-5e9a-a6e5-9f6758570a7c",
+     "slug": "ethique",
+     "title": "Éthique, droits et sécurité",
+     "summary": "Droit à l'image, droits d'auteur, loyauté.",
+     "content_md": "## Éthique, droits et sécurité\n\nCréer des vidéos pour une entreprise implique des **responsabilités** : respecter les personnes, les droits des autres créateurs, la loi et sa communauté.\n\n## Le droit à l'image\n\nToute personne a un droit sur son image. Pour filmer et diffuser :\n\n- obtenir l'**accord écrit** des salariés, clients ou participants filmés de façon reconnaissable, en précisant l'usage (réseaux sociaux de l'entreprise, durée) ;\n- pour les **mineurs**, l'autorisation des **parents** (ou représentants légaux) est nécessaire ; Yanis est particulièrement prudent avec les enfants des cours de pâtisserie (cadrages sur les mains, pas de prénom ni d'information permettant de les localiser) ;\n- respecter le **refus** de quelqu'un d'apparaître, y compris en arrière-plan ;\n- permettre à une personne de demander le **retrait** d'une vidéo.\n\n## Le droit d'auteur\n\n- Musiques : uniquement des musiques autorisées pour l'usage commercial.\n- Vidéos et images d'autres créateurs : pas de reprise sans autorisation.\n- Les fonctions de **duo** ou de **réponse vidéo** des plateformes permettent de réagir à une vidéo dans le cadre prévu par les règles de la plateforme.\n- Les **recettes** : citer l'inspiration quand une recette est empruntée à un autre chef, et ne pas reprendre mot pour mot un livre de cuisine.\n\n## Les règles des plateformes\n\nChaque plateforme publie des **règles communautaires** : contenus dangereux, trompeurs, haineux, nudité, droits d'auteur, contenus commerciaux. Les vidéos qui les enfreignent peuvent être supprimées ou moins diffusées, et le compte sanctionné. Yanis évite par exemple les défis dangereux et les allégations de santé non prouvées.\n\n## La loyauté envers le public\n\n- Ne pas tromper : un produit montré doit correspondre au produit vendu (pas de gâteau retouché à l'extrême pour un produit vendu en boutique).\n- Signaler clairement les **partenariats** (loi française sur l'influence commerciale).\n- Indiquer les contenus **générés ou modifiés par l'IA** de façon réaliste quand les règles l'exigent.\n- Ne pas acheter de vues, d'abonnés ou de commentaires : c'est contraire aux règles et cela fausse les statistiques.\n\n## La sécurité du compte\n\n- Mot de passe **robuste** et unique, **double authentification** activée.\n- Accès partagés via les **fonctions de gestion** des plateformes plutôt qu'en partageant le mot de passe.\n- Méfiance face aux **messages frauduleux** (faux avertissements de violation de droits, fausses offres de partenariat) qui cherchent à voler les identifiants.\n\n## Prendre soin de soi\n\nCréer régulièrement du contenu peut devenir **épuisant** : pression des chiffres, commentaires négatifs, sollicitations permanentes. Yanis se fixe un **rythme tenable**, produit par lots, se déconnecte en dehors des heures prévues, et ne mesure pas sa valeur au nombre de vues d'une vidéo. Il modère les commentaires insultants et ne répond pas aux provocations.\n\n## À retenir\n\n- Le droit à l'image impose l'accord écrit des personnes filmées et celui des parents pour les mineurs.\n- On respecte le droit d'auteur (musiques, vidéos, recettes) et les règles communautaires.\n- On reste loyal envers le public : produits fidèles, partenariats signalés, contenus IA indiqués, pas de faux engagement.\n- On sécurise son compte et on adopte un rythme de création tenable.\n\n## Exercices\n\n### Exercice 1 — Préparer un tournage avec du public\n\nYanis veut filmer le cours de pâtisserie pour enfants de mercredi. Quelles précautions prend-il ?\n\n```solution-text\n1. Prévenir les familles à l'avance et recueillir l'autorisation écrite des parents, en précisant\n   l'usage (réseaux sociaux de la boulangerie) et la durée de diffusion.\n2. Ne filmer de façon reconnaissable que les enfants dont les parents ont donné leur accord ; pour les\n   autres, cadrer sur les mains et les réalisations.\n3. Ne pas mentionner de prénoms, d'école ou d'informations permettant de localiser les enfants.\n4. Montrer la vidéo aux parents qui le souhaitent avant publication et retirer une vidéo sur simple\n   demande.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "db4f2b5f-52ac-550f-8209-77b3e3bbaedb",
+    "title": "Quiz — Publier et analyser",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "bb5269ed-8594-5f82-aeb8-633b0ddf3dd6",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel format de fichier exporter le plus souvent ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5db7ff5e-39ba-518f-881e-326fa0cb4a27",
+        "position": 1,
+        "label": "MP4"
+       },
+       {
+        "id": "92a660e3-f3d5-58f3-998e-00a325d819dd",
+        "position": 2,
+        "label": "DOCX"
+       },
+       {
+        "id": "e1d81a85-a790-541c-82b7-2d097e18861a",
+        "position": 3,
+        "label": "PNG"
+       },
+       {
+        "id": "1b90db81-1706-5fb8-a901-eebcfbc1ea08",
+        "position": 4,
+        "label": "TXT"
+       }
+      ],
+      "correct": [
+       "5db7ff5e-39ba-518f-881e-326fa0cb4a27"
+      ],
+      "explanation": "Le MP4 avec le codec H.264 est largement compatible."
+     },
+     {
+      "id": "e20f96c1-5498-50ee-9b7e-a4ee6d8d4f73",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Pourquoi conserver une version sans filigrane ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bcde06e5-ab94-52eb-b76b-e2283b9cec69",
+        "position": 1,
+        "label": "Par esthétique uniquement"
+       },
+       {
+        "id": "b68b35b1-47e9-5901-a8f2-e2280eab0deb",
+        "position": 2,
+        "label": "Certaines plateformes réduisent la visibilité des vidéos portant le logo d'une application concurrente"
+       },
+       {
+        "id": "6be00768-f358-5480-9b4b-f55f5f5738f2",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "f8f086f9-4a37-527f-b7d8-eb000fec1d66",
+        "position": 4,
+        "label": "Pour réduire la taille"
+       }
+      ],
+      "correct": [
+       "b68b35b1-47e9-5901-a8f2-e2280eab0deb"
+      ],
+      "explanation": "On publie ainsi sur chaque plateforme à partir du fichier original."
+     },
+     {
+      "id": "ca99321c-202a-5581-8cab-b523035b372f",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Que contient une bonne légende ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "deae49e5-89c8-57da-ac81-21eed0cbc38b",
+        "position": 1,
+        "label": "Une première phrase qui donne envie"
+       },
+       {
+        "id": "a0ab8bd2-d5ad-5466-a755-86b46ab33f03",
+        "position": 2,
+        "label": "Une information utile"
+       },
+       {
+        "id": "3c8f4bb4-5144-5736-9b47-fe0798562e0a",
+        "position": 3,
+        "label": "Un appel à l'action"
+       },
+       {
+        "id": "3a40609a-e74b-544f-96e9-9992327a346f",
+        "position": 4,
+        "label": "Trente hashtags génériques"
+       }
+      ],
+      "correct": [
+       "deae49e5-89c8-57da-ac81-21eed0cbc38b",
+       "a0ab8bd2-d5ad-5466-a755-86b46ab33f03",
+       "3c8f4bb4-5144-5736-9b47-fe0798562e0a"
+      ],
+      "explanation": "Quelques mots-clés pertinents suffisent."
+     },
+     {
+      "id": "6172c2ff-44f8-5712-9eb0-324a55764f17",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Comment signaler un partenariat rémunéré ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d68ed3c1-5c65-543f-a5d3-2a8560de8083",
+        "position": 1,
+        "label": "Ne rien dire"
+       },
+       {
+        "id": "55444471-2483-54b2-8e02-20b98beace13",
+        "position": 2,
+        "label": "Avec la fonction dédiée ou la mention claire « collaboration commerciale »"
+       },
+       {
+        "id": "d103da98-e876-536a-9705-60d53a6011af",
+        "position": 3,
+        "label": "En petits caractères à la fin"
+       },
+       {
+        "id": "b0286fd4-7126-5c9d-8bad-169f17c1de00",
+        "position": 4,
+        "label": "Dans un commentaire"
+       }
+      ],
+      "correct": [
+       "55444471-2483-54b2-8e02-20b98beace13"
+      ],
+      "explanation": "La loi française sur l'influence commerciale l'impose."
+     },
+     {
+      "id": "95ccc86d-cc9f-5bf4-8609-deb3ec68deff",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quel horaire de publication choisir ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c5456a4f-51ee-558c-8451-c44581482778",
+        "position": 1,
+        "label": "Toujours 12 h"
+       },
+       {
+        "id": "a7e91983-5575-5fa3-a343-a172a91bd61b",
+        "position": 2,
+        "label": "Celui que révèlent ses statistiques et ses tests"
+       },
+       {
+        "id": "3b4d276a-16c4-5f87-9984-f9200410c7d0",
+        "position": 3,
+        "label": "Minuit obligatoire"
+       },
+       {
+        "id": "a499044f-d90e-5fb4-b271-1ef51f2d3fd5",
+        "position": 4,
+        "label": "Peu importe la régularité"
+       }
+      ],
+      "correct": [
+       "a7e91983-5575-5fa3-a343-a172a91bd61b"
+      ],
+      "explanation": "La régularité compte plus qu'un horaire parfait."
+     },
+     {
+      "id": "be923d79-91d6-5b72-ad1c-c5d33f039f7e",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que révèle une forte chute de rétention dans les deux premières secondes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3eaec630-1add-5b97-8283-9f1d5de9ddc9",
+        "position": 1,
+        "label": "Une fin trop longue"
+       },
+       {
+        "id": "869bf92d-d1a0-5b53-854c-8aa6ec17ae43",
+        "position": 2,
+        "label": "Une accroche à améliorer"
+       },
+       {
+        "id": "f072346e-37e7-532f-969d-7fb767132a82",
+        "position": 3,
+        "label": "Une musique trop forte"
+       },
+       {
+        "id": "cfb24007-295d-5d76-be0e-8b6b06f737b2",
+        "position": 4,
+        "label": "Une bonne vidéo"
+       }
+      ],
+      "correct": [
+       "869bf92d-d1a0-5b53-854c-8aa6ec17ae43"
+      ],
+      "explanation": "Une chute au milieu révèlerait plutôt une longueur."
+     },
+     {
+      "id": "733fe4a2-b172-58ef-bb60-8b9c58fd52e3",
+      "position": 7,
+      "kind": "single",
+      "prompt": "À qui comparer ses vidéos ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9199dfb0-6108-5958-bee4-c5ae6a245f42",
+        "position": 1,
+        "label": "Aux plus grands créateurs mondiaux"
+       },
+       {
+        "id": "6750a85b-5092-57c3-9f39-f0c9d09a5792",
+        "position": 2,
+        "label": "À ses propres vidéos précédentes"
+       },
+       {
+        "id": "cd56e517-9913-5d14-9aad-1b2a6ab418bd",
+        "position": 3,
+        "label": "À la télévision"
+       },
+       {
+        "id": "115d6570-504b-5d75-aab6-5d52963ba88e",
+        "position": 4,
+        "label": "À personne"
+       }
+      ],
+      "correct": [
+       "6750a85b-5092-57c3-9f39-f0c9d09a5792"
+      ],
+      "explanation": "La comparaison avec ses propres résultats révèle les progrès et les formats efficaces."
+     },
+     {
+      "id": "b27e9cef-b964-5871-975c-5966ef552a1f",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Comment expérimenter efficacement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b9009b21-ec77-5bbf-9483-002537e6c0e3",
+        "position": 1,
+        "label": "Changer tout à la fois"
+       },
+       {
+        "id": "8978a97f-3b8e-5031-8828-a8e4a22c00a6",
+        "position": 2,
+        "label": "Changer un élément à la fois et observer sur plusieurs vidéos"
+       },
+       {
+        "id": "9f735e6f-b9b5-58c6-bcfb-34cb3da6a152",
+        "position": 3,
+        "label": "Ne jamais rien changer"
+       },
+       {
+        "id": "63f8886e-972d-5689-a7e1-9d0effcbc58b",
+        "position": 4,
+        "label": "Supprimer les vidéos qui marchent"
+       }
+      ],
+      "correct": [
+       "8978a97f-3b8e-5031-8828-a8e4a22c00a6"
+      ],
+      "explanation": "Le résultat d'une seule vidéo peut être dû au hasard."
+     },
+     {
+      "id": "b63c611e-f422-5229-8b17-865f568df4a3",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que faut-il pour filmer des enfants lors d'un cours ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "86b1e176-820f-5536-b326-a33cf6133d55",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "b04f9ae0-f9ab-52b5-8a81-4ed6594e7d59",
+        "position": 2,
+        "label": "L'autorisation écrite de leurs parents"
+       },
+       {
+        "id": "029c1f6d-e835-5b32-b6f6-202f24aa337b",
+        "position": 3,
+        "label": "L'accord oral des enfants seulement"
+       },
+       {
+        "id": "3362bbff-714b-5b11-bd34-f4d8abec2414",
+        "position": 4,
+        "label": "Un abonnement payant"
+       }
+      ],
+      "correct": [
+       "b04f9ae0-f9ab-52b5-8a81-4ed6594e7d59"
+      ],
+      "explanation": "On évite aussi toute information permettant de les localiser."
+     },
+     {
+      "id": "9fc2688e-3b3c-50f2-821d-ed030ebba403",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Acheter des vues et des abonnés est une bonne façon de lancer un compte professionnel.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "75f8472e-d50a-5704-9e52-f70ca57d27a8",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "66f4e83d-677f-5fd9-aaf6-5961e9640663",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "66f4e83d-677f-5fd9-aaf6-5961e9640663"
+      ],
+      "explanation": "Faux : c'est contraire aux règles des plateformes et cela fausse les statistiques."
+     }
+    ]
+   }
+  },
+  {
+   "id": "902a3077-3ae6-58e5-9ddb-2153517ed320",
+   "position": 5,
+   "title": "Aller plus loin",
+   "description": "Face caméra, stratégie et mini-projet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "0ad5fda6-a7dd-51db-bbfa-a686ed6f8438",
+     "slug": "face-camera",
+     "title": "Se filmer face caméra",
+     "summary": "Préparation, cadrage, posture, trac.",
+     "content_md": "## Se filmer face caméra\n\nLes vidéos où une personne **parle face caméra** créent un lien fort avec le public : on voit qui se cache derrière l'entreprise. Mais l'exercice intimide souvent. Quelques techniques aident à être naturel et convaincant.\n\n## Préparer sa prise de parole\n\n- Savoir **ce que l'on veut dire** : un message principal, deux ou trois points maximum.\n- Préparer des **mots-clés** plutôt qu'un texte à réciter : le texte appris par cœur sonne faux.\n- Commencer par l'**accroche**, sans introduction (« Bonjour à tous, aujourd'hui je vais vous parler de… » fait partir les spectateurs).\n- Répéter **à voix haute** une ou deux fois.\n\n## Le cadrage face caméra\n\n- Téléphone sur **trépied**, objectif à **hauteur des yeux**.\n- Regarder **l'objectif**, pas l'écran (c'est l'objectif qui crée le contact visuel avec le spectateur).\n- Cadrage en **plan poitrine** (de la poitrine au-dessus de la tête), avec un peu d'espace au-dessus de la tête.\n- **Lumière** face à soi (fenêtre ou panneau LED), arrière-plan rangé et cohérent (la boutique, l'atelier).\n- **Micro-cravate** pour une voix claire.\n\n## La posture et la voix\n\n- Se tenir **droit**, épaules détendues.\n- **Sourire** (cela s'entend dans la voix).\n- Parler **plus lentement** et articuler davantage qu'au quotidien.\n- Varier l'**intonation** pour éviter la monotonie.\n- Utiliser des **gestes** naturels, dans le cadre.\n- Montrer de l'**énergie** : à l'écran, l'énergie paraît atténuée ; il faut donc en mettre un peu plus que dans une conversation.\n\n## Les techniques de tournage\n\n- Tourner en **plusieurs prises courtes** : une phrase ou une idée par prise. On assemble au montage (les coupes rapides sont acceptées dans les vidéos courtes).\n- Recommencer sans stress : personne ne réussit du premier coup.\n- Filmer des **plans de coupe** (gestes de pâtisserie, produits) pour illustrer les propos et dynamiser.\n- Utiliser éventuellement un **téléprompteur** (applications qui font défiler le texte près de l'objectif), en gardant un ton naturel.\n\n## Dépasser le trac\n\n- Commencer par des vidéos **courtes** et des sujets que l'on maîtrise parfaitement (son métier).\n- S'imaginer parler à **un client précis** plutôt qu'à une foule.\n- Accepter l'**imperfection** : l'authenticité compte plus que la perfection.\n- Regarder ses vidéos pour progresser, sans se juger trop sévèrement.\n\n## Faire parler d'autres personnes\n\nLe chef pâtissier, l'apprentie, une cliente fidèle (avec son accord) : varier les visages enrichit la chaîne. Yanis les prépare en leur posant des **questions** simples plutôt qu'en leur demandant de réciter un texte (« Quel est ton geste préféré dans la journée ? »).\n\n## À retenir\n\n- On prépare un message principal et des mots-clés, et on commence directement par l'accroche.\n- Trépied à hauteur des yeux, regard vers l'objectif, plan poitrine, lumière de face, micro-cravate.\n- Posture droite, sourire, débit lent, intonation variée et un peu plus d'énergie qu'au quotidien.\n- Prises courtes, plans de coupe, acceptation de l'imperfection ; on peut faire parler d'autres personnes en les interrogeant.\n\n## Exercices\n\n### Exercice 1 — Préparer une prise de parole\n\nPréparez les mots-clés d'une vidéo face caméra de 30 secondes dans laquelle le chef présente le cours de pâtisserie « spécial choux ».\n\n```solution-text\nAccroche : « Les choux, c'est la pâtisserie qui fait peur à tout le monde. »\nPoint 1 : « En 2 heures, vous apprenez la pâte à choux, la cuisson et le garnissage. »\nPoint 2 : « Petits groupes de 8, tout le matériel est fourni. »\nPoint 3 : « Vous repartez avec votre boîte de choux. »\nAppel à l'action : « Samedi 22 mars, il reste 4 places, le lien est dans la bio. »\nPlans de coupe : pâte à choux pochée, choux qui gonflent, participants souriants (avec accord).\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "da40cb96-8c29-56b5-8706-721b7d3a3b97",
+     "slug": "strategie",
+     "title": "Une stratégie vidéo durable",
+     "summary": "Objectifs, rythme, réutilisation.",
+     "content_md": "## Une stratégie vidéo durable\n\nPublier une vidéo de temps en temps ne suffit pas : pour obtenir des résultats, il faut une **stratégie** et une **organisation** durables.\n\n## Les objectifs\n\nYanis relie ses vidéos aux objectifs de la boulangerie :\n\n- **notoriété** locale : être connu des Lillois amateurs de pâtisserie ;\n- **fréquentation** de la boutique ;\n- **remplissage** des cours de pâtisserie ;\n- **image employeur** : attirer des apprentis.\n\nChaque vidéo sert au moins un objectif, et les indicateurs suivis correspondent à ces objectifs.\n\n## Le rythme de publication\n\nYanis choisit un rythme **tenable** sur la durée : trois vidéos par semaine plutôt qu'une par jour pendant un mois puis plus rien. La **régularité** aide l'audience à prendre l'habitude de ses contenus.\n\n## L'organisation hebdomadaire\n\n```text\nLundi : planification (idées, scénarios, listes de plans) – 1 h\nMardi matin : tournage par lots (3 à 4 vidéos) pendant la production – 2 h\nMercredi : montage – 2 h\nPublication : mardi, jeudi, samedi\nChaque jour : réponses aux commentaires – 15 min\nFin de mois : analyse des statistiques et ajustements – 1 h\n```\n\n## Réutiliser les contenus\n\nUn même tournage peut nourrir plusieurs contenus :\n\n- une **vidéo courte** principale ;\n- une **version** différente pour une autre plateforme ;\n- des **extraits** pour les stories ;\n- des **photos** tirées des plans pour les publications ;\n- une **compilation** mensuelle ;\n- une **vidéo plus longue** pour YouTube (le tutoriel complet).\n\n## Travailler en équipe\n\nYanis implique l'équipe : le chef propose des idées de gestes à montrer, l'apprentie participe aux tournages, les vendeuses notent les questions des clients. Il prévoit un **groupe** pour partager les idées et une **charte** simple (style, musique autorisée, règles de droit à l'image).\n\n## Les vidéos et l'IA\n\nLes outils d'IA peuvent aider à trouver des idées, rédiger des scripts, générer des sous-titres, traduire ou proposer des montages automatiques. Yanis les utilise comme **assistants**, en vérifiant le résultat, en gardant sa voix et l'authenticité de la boulangerie, et en respectant les règles d'indication des contenus générés par IA.\n\n## La collaboration avec des créateurs\n\nCollaborer avec des **créateurs de contenu** locaux (gastronomie, bonnes adresses lilloises) peut faire découvrir la boulangerie à de nouvelles personnes. Yanis respecte les règles de la loi sur l'influence commerciale : mention claire de la collaboration, contrat écrit au-delà des seuils prévus, liberté créative du créateur.\n\n## Évaluer et ajuster\n\nChaque trimestre, Yanis fait le point : quels piliers et formats fonctionnent ? Les objectifs progressent-ils ? Le rythme est-il tenable ? Il ajuste sa stratégie en conséquence.\n\n## À retenir\n\n- Chaque vidéo sert un objectif (notoriété, fréquentation, inscriptions, image employeur).\n- Un rythme régulier et tenable, une organisation hebdomadaire et la production par lots rendent la démarche durable.\n- Un tournage nourrit plusieurs contenus ; l'équipe participe avec une charte simple.\n- L'IA assiste sans remplacer l'authenticité ; les collaborations respectent la loi ; on évalue et on ajuste chaque trimestre.\n\n## Exercices\n\n### Exercice 1 — Réutiliser un tournage\n\nYanis a filmé une matinée de préparation de la bûche de Noël. Proposez cinq contenus différents à partir de ce tournage.\n\n```solution-text\n1. Une vidéo courte « La bûche de Noël en 30 secondes » pour Instagram et TikTok.\n2. Un Short YouTube centré sur le geste le plus spectaculaire (le glaçage ou la décoration).\n3. Des stories avec un sondage « Bûche chocolat ou bûche fruits rouges ? » et le lien de précommande.\n4. Une publication photo avec la bûche terminée et les informations de précommande.\n5. Un tutoriel plus long pour YouTube expliquant la recette simplifiée pour la faire à la maison, ou une\n   vidéo face caméra du chef racontant l'histoire de cette bûche.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "22142428-8499-5c3f-993d-50c443e74984",
+     "slug": "mini-projet",
+     "title": "Mini-projet : votre vidéo courte",
+     "summary": "De l'idée à l'analyse.",
+     "content_md": "## Le mini-projet\n\nVous allez concevoir, tourner, monter et publier (ou préparer à la publication) **une vidéo courte complète** pour Atelier Pâte & Four ou pour votre propre activité, puis planifier un mois de vidéos. Comptez deux à trois heures.\n\n## Étape 1 : l'idée et l'objectif\n\n- Choisissez un sujet et un **pilier** de contenu.\n- Précisez l'**objectif** de la vidéo et l'indicateur qui permettra de mesurer son succès.\n\n## Étape 2 : l'accroche et le scénario\n\n- Écrivez **trois accroches** et choisissez la meilleure.\n- Rédigez le **scénario** en trois colonnes (temps, image, son et texte) pour 20 à 40 secondes.\n- Dressez la **liste des plans**.\n\n## Étape 3 : le tournage\n\n- Préparez le lieu : **lumière**, arrière-plan, son.\n- Filmez en **vertical**, avec des plans variés, de la marge avant et après chaque action et des plans de coupe.\n- Recueillez les **autorisations** de droit à l'image si des personnes apparaissent.\n\n## Étape 4 : le montage\n\n- Montez la vidéo : accroche forte, coupes dans le mouvement, rythme, sons naturels.\n- Ajoutez et **relisez** les sous-titres et textes (lisibilité, zones de sécurité).\n- Ajoutez une **musique autorisée** pour un usage commercial, à un volume inférieur à la voix.\n- Revoyez sur téléphone avec et sans son.\n\n## Étape 5 : la publication\n\n- Rédigez la **légende** et choisissez la **couverture**.\n- Indiquez les réglages (lieu, identifications, mentions éventuelles).\n\n## Étape 6 : l'analyse et le plan\n\n- Après publication, relevez les statistiques à 48 heures et analysez la **courbe de rétention**.\n- Planifiez **un mois de vidéos** (12 idées réparties sur vos piliers, avec le rythme et l'organisation de production).\n\n## À retenir\n\n- Une vidéo réussie part d'une idée, d'un objectif et d'une accroche forte.\n- Scénario, liste de plans, lumière, son, montage rythmé et sous-titres relus font la qualité.\n- L'analyse des statistiques guide les vidéos suivantes.\n\n## Corrigé indicatif\n\n```solution-text\nUn projet réussi présente : un objectif clair et mesurable ; une accroche visible dès la première seconde\n(résultat, question ou erreur) ; un scénario structuré (accroche, contexte, développement, résultat, fin) ;\ndes plans variés filmés en vertical avec une bonne lumière et un son clair ; un montage sans temps mort,\navec des coupes dans le mouvement ; des sous-titres relus, lisibles et placés au centre ; une musique\nautorisée à faible volume ; une légende avec appel à l'action ; une analyse de la rétention qui identifie\nau moins une amélioration ; un plan mensuel réaliste réparti sur les piliers et organisé en tournage par\nlots. Erreurs fréquentes : introduction trop longue, son inaudible, sous-titres automatiques non relus,\nmusique non autorisée, rythme intenable.\n```\n\nBravo : vous savez créer, monter et publier des vidéos courtes efficaces avec votre smartphone.",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "daf06b53-595e-5788-8ebd-27a599dd2740",
+    "title": "Quiz — Aller plus loin",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "6e4e0c04-c564-5b1e-ab85-6ee185508fb1",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Où regarder quand on parle face caméra ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "321ee546-1a53-5efb-93c6-7a1c21c3fb10",
+        "position": 1,
+        "label": "L'écran"
+       },
+       {
+        "id": "4840912d-3fd8-54b9-98cb-2615f1e8c819",
+        "position": 2,
+        "label": "L'objectif"
+       },
+       {
+        "id": "f902a1e5-0050-5c51-8239-901c93302130",
+        "position": 3,
+        "label": "Le sol"
+       },
+       {
+        "id": "cc661cfc-f8ed-5d7d-a488-b1d72e2afb16",
+        "position": 4,
+        "label": "La personne qui filme"
+       }
+      ],
+      "correct": [
+       "4840912d-3fd8-54b9-98cb-2615f1e8c819"
+      ],
+      "explanation": "C'est l'objectif qui crée le contact visuel avec le spectateur."
+     },
+     {
+      "id": "dd934ca2-9e46-5c35-b222-07934169d7ec",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment préparer sa prise de parole ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3907da13-d496-5b8f-9c27-4f12b9b3f4c7",
+        "position": 1,
+        "label": "Apprendre un long texte par cœur"
+       },
+       {
+        "id": "7aa1f6ac-7a05-5073-8dd2-77f3d074a68e",
+        "position": 2,
+        "label": "Préparer un message principal et des mots-clés"
+       },
+       {
+        "id": "d438a9d2-65a2-59c5-8c6c-b0c1769e0cf6",
+        "position": 3,
+        "label": "Improviser sans aucune idée"
+       },
+       {
+        "id": "0933ba79-052b-5e78-9c3e-fc5e2b4544c8",
+        "position": 4,
+        "label": "Lire un document à l'écran"
+       }
+      ],
+      "correct": [
+       "7aa1f6ac-7a05-5073-8dd2-77f3d074a68e"
+      ],
+      "explanation": "Un texte récité sonne souvent faux."
+     },
+     {
+      "id": "7dfc60ba-ebba-5e4a-bf53-473100a7eb84",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Comment commencer une vidéo face caméra ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6e21ebfa-cf0b-5fdc-a710-6a0f051e6fbd",
+        "position": 1,
+        "label": "« Bonjour à tous, aujourd'hui je vais vous parler de… »"
+       },
+       {
+        "id": "4ada7d8a-d5db-5dda-87bd-d7d5dddff5be",
+        "position": 2,
+        "label": "Directement par l'accroche"
+       },
+       {
+        "id": "82694b5a-5103-5622-bda8-3bba15df3abc",
+        "position": 3,
+        "label": "Par le logo pendant cinq secondes"
+       },
+       {
+        "id": "577ae87d-359a-5221-bf7f-59f75d695b59",
+        "position": 4,
+        "label": "Par un silence"
+       }
+      ],
+      "correct": [
+       "4ada7d8a-d5db-5dda-87bd-d7d5dddff5be"
+      ],
+      "explanation": "Les introductions longues font partir les spectateurs."
+     },
+     {
+      "id": "31557130-e204-5a96-a459-45c2fc95202f",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Qu'est-ce qui améliore une prise de parole à l'écran ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d4d2b1ac-850c-52ef-8223-07239e8ee1a8",
+        "position": 1,
+        "label": "Un débit plus lent"
+       },
+       {
+        "id": "3f5395c3-8275-59f4-aff0-140256ee8f4a",
+        "position": 2,
+        "label": "Une intonation variée"
+       },
+       {
+        "id": "1af6aba7-f161-51a5-a611-c712daecb5bb",
+        "position": 3,
+        "label": "Un peu plus d'énergie qu'au quotidien"
+       },
+       {
+        "id": "c966e89b-e066-54fd-b1a8-d0c288f3f3a9",
+        "position": 4,
+        "label": "Une voix monotone"
+       }
+      ],
+      "correct": [
+       "d4d2b1ac-850c-52ef-8223-07239e8ee1a8",
+       "3f5395c3-8275-59f4-aff0-140256ee8f4a",
+       "1af6aba7-f161-51a5-a611-c712daecb5bb"
+      ],
+      "explanation": "Le sourire s'entend aussi dans la voix."
+     },
+     {
+      "id": "109b15da-d61a-565c-9eb3-bdc23390c86d",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Comment tourner une prise de parole sans stress ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8716eb22-dbf0-590a-87ee-eca8d5b9e6ac",
+        "position": 1,
+        "label": "En une seule prise parfaite"
+       },
+       {
+        "id": "bd8380f1-43bf-5bfb-b071-4fdb51e851f1",
+        "position": 2,
+        "label": "En plusieurs prises courtes assemblées au montage"
+       },
+       {
+        "id": "9b0e8ce5-a606-5306-aaa8-a9aedf29344e",
+        "position": 3,
+        "label": "Sans répéter"
+       },
+       {
+        "id": "bd54d5e2-45ce-524b-8b49-6f8a5d2bc8eb",
+        "position": 4,
+        "label": "En direct uniquement"
+       }
+      ],
+      "correct": [
+       "bd8380f1-43bf-5bfb-b071-4fdb51e851f1"
+      ],
+      "explanation": "Les coupes rapides sont acceptées dans les vidéos courtes."
+     },
+     {
+      "id": "501bfd33-021a-5246-ac6f-a751d345f59d",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quel rythme de publication choisir ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0954f68c-e096-5968-a88e-b042dc1072b2",
+        "position": 1,
+        "label": "Une vidéo par heure"
+       },
+       {
+        "id": "1cd6b72f-e847-50e4-9cae-b44e4c161195",
+        "position": 2,
+        "label": "Un rythme régulier et tenable sur la durée"
+       },
+       {
+        "id": "fc6bfa60-710c-52b5-82bb-c2cae0570226",
+        "position": 3,
+        "label": "Au hasard"
+       },
+       {
+        "id": "5078b983-fff7-5e2c-aae7-c8d3918816c8",
+        "position": 4,
+        "label": "Une fois par an"
+       }
+      ],
+      "correct": [
+       "1cd6b72f-e847-50e4-9cae-b44e4c161195"
+      ],
+      "explanation": "La régularité aide l'audience à prendre l'habitude des contenus."
+     },
+     {
+      "id": "1745bf65-1d05-5402-b869-5b53bddf8c6a",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment tirer le meilleur parti d'un tournage ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "525bad29-76ec-5c10-91e8-622751bb23a1",
+        "position": 1,
+        "label": "Ne publier qu'une seule vidéo"
+       },
+       {
+        "id": "70a69a6b-3357-5dac-b8b8-afbddfb564ae",
+        "position": 2,
+        "label": "Décliner plusieurs contenus : vidéo courte, stories, photos, version longue"
+       },
+       {
+        "id": "0f591703-548e-55ef-939e-c4140e7a586d",
+        "position": 3,
+        "label": "Supprimer les rushes"
+       },
+       {
+        "id": "12ee6995-dcbd-5eea-b7dd-275b43f6fd64",
+        "position": 4,
+        "label": "Le garder secret"
+       }
+      ],
+      "correct": [
+       "70a69a6b-3357-5dac-b8b8-afbddfb564ae"
+      ],
+      "explanation": "Un tournage peut nourrir plusieurs plateformes et formats."
+     },
+     {
+      "id": "889f11f9-2e32-56ee-9beb-a196cdeae4ba",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Comment utiliser l'IA dans la création vidéo ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "60d8ce6c-6f6c-536e-832c-e0b685f2cde7",
+        "position": 1,
+        "label": "Pour tout produire sans vérifier"
+       },
+       {
+        "id": "9228c976-887f-5a48-8c70-4d185228e845",
+        "position": 2,
+        "label": "Comme assistant, en vérifiant et en gardant l'authenticité"
+       },
+       {
+        "id": "e7d1e8c7-e364-5716-9f07-b4c1c623a25a",
+        "position": 3,
+        "label": "Jamais"
+       },
+       {
+        "id": "08895a71-4537-59e9-b705-8e0463645f47",
+        "position": 4,
+        "label": "Pour copier d'autres créateurs"
+       }
+      ],
+      "correct": [
+       "9228c976-887f-5a48-8c70-4d185228e845"
+      ],
+      "explanation": "Les règles d'indication des contenus générés par IA s'appliquent."
+     },
+     {
+      "id": "e4f82fa6-2700-5ef0-868c-8893acfe6360",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Pourquoi relier les vidéos à des objectifs ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a30acaa1-640d-556f-8f0c-1576c312f5cf",
+        "position": 1,
+        "label": "Pour rien"
+       },
+       {
+        "id": "e04ac26e-469a-53f2-a1d0-3a0265c7b935",
+        "position": 2,
+        "label": "Pour mesurer leur utilité réelle pour l'entreprise"
+       },
+       {
+        "id": "c7b1554b-59f4-5052-9665-f02441923c8b",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "8a3f325b-f02f-5713-98e4-b828e3261ac6",
+        "position": 4,
+        "label": "Pour avoir plus de hashtags"
+       }
+      ],
+      "correct": [
+       "e04ac26e-469a-53f2-a1d0-3a0265c7b935"
+      ],
+      "explanation": "Notoriété, fréquentation et inscriptions guident le choix des indicateurs."
+     },
+     {
+      "id": "b0c6feeb-7e45-56ac-ac60-f6b3dd4ea904",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Se fixer un rythme tenable et se déconnecter aide à éviter l'épuisement lié à la création de contenu.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b01fc3fb-24ac-5d52-bd88-45d6a0ef130a",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "24c3c9f5-c3a1-561a-ae58-9f2d3dadb855",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "b01fc3fb-24ac-5d52-bd88-45d6a0ef130a"
+      ],
+      "explanation": "Vrai : la création régulière peut devenir épuisante sans organisation."
+     }
+    ]
+   }
+  }
+ ]
+}
