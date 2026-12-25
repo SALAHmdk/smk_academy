@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-69 formations publiées. 6 gratuites en entier, 63 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+70 formations publiées. 6 gratuites en entier, 64 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -527,6 +527,14 @@ Débouchés visés : .
 - Prérequis : Utiliser couramment un tableur et une messagerie
 - Programme : 1. Penser automatisation → 2. Manipuler les données → 3. Connecter ses outils → 4. IA, erreurs et sécurité → 5. Faire vivre ses automatisations
 - Compétences acquises : Repérer les tâches à automatiser et concevoir un scénario; Comprendre déclencheurs, actions et transformation des données; Connecter formulaires, tableurs, emails et messageries; Ajouter conditions, boucles et étapes d'IA; Surveiller, sécuriser et maintenir une automatisation
+
+### Prompt engineering et IA générative
+
+- Statut : **Premium** — module de découverte offert : « Les fondamentaux »
+- Niveau : Intermédiaire · durée estimée : 5 h · 15 leçons, 5 quiz
+- Prérequis : Avoir déjà utilisé un assistant d'IA générative
+- Programme : 1. Les fondamentaux → 2. Techniques avancées → 3. Chaînes, documents et outils → 4. Qualité et responsabilité → 5. Assistants spécialisés
+- Compétences acquises : Comprendre le fonctionnement et les limites des modèles de langage; Structurer des consignes complexes et imposer des formats; Enchaîner des prompts et travailler avec des documents; Évaluer la qualité des réponses et réduire les erreurs; Créer des assistants spécialisés fiables
 
 ## business-entrepreneuriat
 
