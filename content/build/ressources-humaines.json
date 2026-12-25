@@ -1,0 +1,1934 @@
+{
+ "course": {
+  "slug": "ressources-humaines",
+  "title": "Ressources humaines : recrutement et paie",
+  "subtitle": "Les bases de la fonction RH.",
+  "description": "Découvrez les fondamentaux de la fonction RH en France : recruter sans discriminer, choisir et rédiger un contrat de travail, intégrer, gérer le temps de travail et les absences, comprendre un bulletin de paie, accompagner la formation et gérer les fins de contrat. Vous suivez Camille, assistante RH dans une PME de logistique. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 360,
+  "objectives": [
+   "Conduire un recrutement dans le respect du droit",
+   "Choisir le bon contrat de travail et réussir l'intégration",
+   "Gérer le temps de travail, les congés et les absences",
+   "Lire et vérifier un bulletin de paie",
+   "Connaître les règles essentielles de la vie du contrat et de sa fin"
+  ],
+  "prerequisites": [
+   "Aucun prérequis"
+  ],
+  "is_premium": true,
+  "position": 84,
+  "status": "published",
+  "id": "a5675a29-9d2b-57c1-971e-90d0a511501a",
+  "category_slug": "management-rh",
+  "topic": "RH",
+  "cover_label": "RH"
+ },
+ "modules": [
+  {
+   "id": "3470a771-196d-5d2a-bba9-2aed3d623f56",
+   "position": 1,
+   "title": "Fonction RH et recrutement",
+   "description": "Missions RH, sources du droit, besoin et sélection.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "05ee5118-0514-5a40-a07b-6173cfb85254",
+     "slug": "fonction-rh",
+     "title": "La fonction ressources humaines",
+     "summary": "Missions, sources du droit, RGPD.",
+     "content_md": "## La fonction ressources humaines\n\nLa fonction **ressources humaines** (RH) accompagne les salariés tout au long de leur parcours dans l'entreprise : du recrutement au départ. Elle veille à ce que l'entreprise dispose des **bonnes compétences**, au **bon moment**, dans le **respect du droit** et dans de bonnes conditions de travail.\n\nChez Fraîcheur Express, Camille travaille avec Sophie, responsable administrative et financière, et avec les managers des équipes de préparateurs et de livreurs.\n\n## Les grandes missions RH\n\n| Mission | Exemples chez Fraîcheur Express |\n|---|---|\n| Recrutement et intégration | Recruter des préparateurs de commandes, des chauffeurs-livreurs |\n| Administration du personnel | Contrats, déclarations, registre du personnel, dossiers salariés |\n| Paie | Préparer les éléments variables, vérifier les bulletins |\n| Temps de travail | Plannings, heures supplémentaires, congés, absences |\n| Formation et compétences | Plan de développement des compétences, entretiens professionnels |\n| Relations sociales | Comité social et économique (CSE), dialogue avec les représentants |\n| Santé et sécurité | Prévention des risques, visites médicales, document unique |\n| Fin de contrat | Démissions, ruptures, licenciements, documents de fin de contrat |\n\n## Les sources du droit du travail\n\nLes règles applicables à un salarié viennent de plusieurs sources, qui s'articulent entre elles :\n\n- le **Code du travail** : les règles légales (durée du travail, SMIC, congés, licenciement) ;\n- la **convention collective** de la branche : elle complète ou adapte la loi pour un secteur (pour Fraîcheur Express, celle du transport routier ou du commerce de gros selon son activité principale) ;\n- les **accords d'entreprise** négociés avec les représentants du personnel ;\n- le **contrat de travail** de chaque salarié ;\n- le **règlement intérieur** (obligatoire à partir de 50 salariés), qui fixe les règles d'hygiène, de sécurité et de discipline.\n\nEn principe, la règle la plus favorable au salarié s'applique, mais les accords d'entreprise peuvent primer sur la convention de branche dans de nombreux domaines : on vérifie toujours la règle applicable.\n\n## Où trouver l'information fiable\n\n- **code.travail.gouv.fr** : informations officielles du ministère du Travail, simulateurs, conventions collectives ;\n- **service-public.fr** et **entreprendre.service-public.fr** : fiches pratiques ;\n- **urssaf.fr** : cotisations sociales et déclarations ;\n- **Légifrance** : textes de loi et conventions collectives.\n\n## La confidentialité et les données personnelles\n\nLa fonction RH manipule des **données personnelles** sensibles : adresse, numéro de sécurité sociale, salaire, arrêts maladie, situation familiale. Le **RGPD** impose de ne collecter que les données nécessaires, de les protéger, d'en limiter l'accès et de ne pas les conserver au-delà de la durée utile. Camille range les dossiers dans un espace sécurisé auquel seules les personnes habilitées ont accès.\n\n## À retenir\n\n- La fonction RH accompagne les salariés du recrutement au départ, dans le respect du droit.\n- Missions : recrutement, administration, paie, temps de travail, formation, relations sociales, santé, fin de contrat.\n- Code du travail, convention collective, accords d'entreprise, contrat et règlement intérieur s'articulent.\n- Les données RH sont sensibles : le RGPD impose minimisation, protection et confidentialité.\n\n## Exercices\n\n### Exercice 1 — Identifier la source\n\nOù Camille doit-elle chercher en priorité : (a) la durée de la période d'essai d'un préparateur ; (b) les horaires précis de Mehdi ; (c) les règles disciplinaires en cas de non-port des chaussures de sécurité ?\n\n```solution-text\n(a) Dans le Code du travail (durées maximales) et la convention collective (qui peut prévoir des durées\nplus courtes), puis dans le contrat de travail, qui doit mentionner la période d'essai.\n(b) Dans le contrat de travail et les plannings, dans le respect de la durée du travail légale et\nconventionnelle.\n(c) Dans le règlement intérieur, qui fixe les règles de sécurité et l'échelle des sanctions.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "9373764d-adf6-592c-8157-d358e1737566",
+     "slug": "besoin-annonce",
+     "title": "Définir le besoin et l'annonce",
+     "summary": "Fiche de poste, annonce, canaux.",
+     "content_md": "## Définir le besoin\n\nUn recrutement réussi commence **avant** la publication de l'annonce. Fraîcheur Express doit remplacer un préparateur de commandes et créer un poste de chauffeur-livreur.\n\nCamille et le manager se posent les bonnes questions :\n\n- Faut-il **remplacer à l'identique** ou faire évoluer le poste ?\n- Le besoin est-il **permanent** ou **temporaire** (pic d'activité, remplacement d'une absence) ?\n- Peut-on le pourvoir **en interne** (mobilité, promotion) ?\n\n## La fiche de poste\n\nLa **fiche de poste** décrit le poste :\n\n```text\nIntitulé : Préparateur de commandes (H/F)\nRattachement : responsable d'entrepôt\nMissions : préparer les commandes à l'aide d'un terminal, contrôler la qualité et la température\ndes produits frais, charger les camions, participer aux inventaires\nHoraires : du lundi au vendredi, 5 h – 12 h, 35 heures hebdomadaires\nConditions : travail en environnement froid (4 °C), port de charges, équipements fournis\nCompétences : rigueur, respect des règles d'hygiène et de sécurité ; CACES (chariots) apprécié\nRémunération : selon convention collective et expérience\n```\n\n## Le profil recherché\n\nOn distingue :\n\n- les **compétences indispensables** (critères éliminatoires) : le permis C pour un chauffeur poids lourd ;\n- les **compétences souhaitées** : une expérience en logistique du froid ;\n- les **qualités professionnelles** utiles au poste : ponctualité, rigueur, travail en équipe.\n\nExiger trop de critères non nécessaires réduit le nombre de candidats et peut exclure des profils capables d'apprendre.\n\n## L'annonce\n\nUne bonne annonce est **claire**, **attractive** et **non discriminatoire** :\n\n- intitulé précis, mention « H/F » ;\n- présentation de l'entreprise et de ses atouts ;\n- missions, horaires, lieu, type de contrat ;\n- rémunération ou fourchette (la transparence attire les candidats ; les règles européennes de transparence salariale renforcent cette tendance) ;\n- modalités de candidature.\n\nElle ne doit contenir aucune mention discriminatoire (âge, sexe, origine, situation de famille…) et doit être rédigée en français.\n\n## Les canaux de diffusion\n\n- **France Travail** et les sites d'emploi généralistes ou spécialisés en logistique ;\n- les **réseaux sociaux professionnels** ;\n- la **cooptation** (recommandation par les salariés), souvent efficace ;\n- les **écoles** et centres de formation (pour les apprentis et les métiers techniques) ;\n- les **agences d'intérim** et cabinets de recrutement ;\n- le **site carrière** de l'entreprise.\n\n## Le coût d'un mauvais recrutement\n\nUn recrutement raté coûte cher : temps passé, formation perdue, désorganisation de l'équipe, nouveau recrutement. D'où l'importance de bien définir le besoin et de soigner la sélection et l'intégration.\n\n## À retenir\n\n- On définit le besoin avant de recruter : remplacement, évolution, permanent ou temporaire, interne ou externe.\n- La fiche de poste décrit missions, conditions et compétences ; on distingue l'indispensable du souhaitable.\n- L'annonce est claire, attractive, en français, et sans aucune mention discriminatoire.\n- On diversifie les canaux : France Travail, sites d'emploi, cooptation, écoles, intérim.\n\n## Exercices\n\n### Exercice 1 — Corriger une annonce\n\nRepérez les problèmes de cette annonce et proposez une correction : « Cherche jeune livreur dynamique, 25-35 ans, sans enfants, disponible tôt le matin, permis B. »\n\n```solution-text\nProblèmes : « jeune » et « 25-35 ans » (âge), « livreur » au seul masculin (sexe), « sans enfants »\n(situation de famille) : ce sont des critères discriminatoires interdits. L'annonce manque aussi\nd'informations (contrat, horaires, rémunération, lieu).\nCorrection : « Chauffeur-livreur (H/F) en CDI à Lyon – permis B exigé. Tournées de livraison de produits\nfrais du lundi au vendredi, prise de poste à 5 h. Rémunération selon convention collective et expérience.\nCandidature par email. »\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "fc4db354-bac8-5d3f-a4d0-f24e8d498dbc",
+     "slug": "selection",
+     "title": "Sélectionner sans discriminer",
+     "summary": "Entretien, questions interdites, vérifications.",
+     "content_md": "## Sélectionner les candidatures\n\nPour l'offre de préparateur, Camille reçoit 60 candidatures. Elle les trie selon les **critères définis à l'avance** dans la fiche de poste, de manière identique pour tous. Une grille de présélection garantit l'équité et facilite la justification des choix.\n\n## L'entretien de recrutement\n\nL'entretien vérifie les compétences, la motivation et l'adéquation au poste. Une structure **identique pour tous les candidats** permet de les comparer objectivement :\n\n1. **Accueil** et présentation du déroulé.\n2. **Présentation** de l'entreprise et du poste (horaires, froid, port de charges : dire la vérité évite les départs rapides).\n3. **Parcours** du candidat, à partir d'**exemples concrets** : « Racontez-moi une situation où vous avez dû travailler vite sans faire d'erreur. »\n4. **Mise en situation** : visite de l'entrepôt, test de préparation sur terminal.\n5. **Questions du candidat**.\n6. **Conclusion** : prochaines étapes et délai de réponse.\n\n## Les questions interdites\n\nLe Code du travail interdit toute **discrimination** à l'embauche. Les informations demandées doivent avoir un **lien direct et nécessaire** avec le poste et les aptitudes professionnelles. Sont notamment interdites les questions sur :\n\n- l'origine, la nationalité (sauf vérification de l'autorisation de travail), le nom ;\n- le sexe, l'orientation sexuelle, l'identité de genre ;\n- l'âge, la situation de famille, la grossesse, le projet d'enfant ;\n- l'état de santé, le handicap (sauf adaptation du poste à la demande du candidat) ;\n- les opinions politiques, l'activité syndicale, les convictions religieuses ;\n- l'apparence physique, le lieu de résidence.\n\nLe candidat n'est pas tenu de répondre à une question discriminatoire. L'employeur s'expose à des sanctions pénales et civiles.\n\n## Évaluer objectivement\n\nAprès chaque entretien, Camille complète une **grille d'évaluation** avec les mêmes critères pour tous, notés à partir de faits observés. Elle se méfie des **biais** : la première impression, la ressemblance avec soi, l'effet de halo (une qualité marquante qui masque le reste).\n\n## Les vérifications\n\n- **Les diplômes et permis** exigés pour le poste (copie du permis C pour un chauffeur).\n- **L'autorisation de travail** pour un candidat étranger hors Union européenne : l'employeur doit la vérifier auprès de l'administration avant l'embauche.\n- **Les références** : un contact avec un ancien employeur, avec l'accord du candidat.\n\n## Répondre à tous les candidats\n\nInformer les candidats non retenus est une marque de respect et protège l'image de l'employeur. Les candidatures non retenues sont conservées pour une durée limitée (une durée de deux ans est souvent recommandée), avec l'information du candidat, conformément au RGPD.\n\n## À retenir\n\n- Les candidatures sont triées selon des critères définis à l'avance, identiques pour tous.\n- L'entretien est structuré, fondé sur des exemples concrets et complété par une mise en situation.\n- Les questions doivent avoir un lien direct avec le poste ; les critères discriminatoires sont interdits.\n- Grille d'évaluation, vérifications (diplômes, autorisation de travail) et réponse à tous les candidats.\n\n## Exercices\n\n### Exercice 1 — Questions légales\n\nReformulez en questions légales et utiles : (a) « Vous êtes marié ? Vos enfants sont gardés le matin ? » ; (b) « Vous avez des problèmes de dos ? »\n\n```solution-text\n(a) Interdite (situation de famille). Question possible : « Le poste commence à 5 h du lundi au vendredi.\nCes horaires sont-ils compatibles avec votre organisation ? »\n(b) Interdite (état de santé). Question possible : « Le poste implique du port de charges et un travail\nau froid. Avez-vous déjà occupé un poste avec ces conditions ? Avez-vous des questions sur les équipements\nfournis ? » L'aptitude médicale relève de la médecine du travail.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "d0c1d2af-0732-5911-a936-a793e340e783",
+    "title": "Quiz — Fonction RH et recrutement",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "925f6f58-df93-5628-8177-68b1571df70b",
+      "position": 1,
+      "kind": "multiple",
+      "prompt": "Quelles sont des missions de la fonction RH ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "41185118-0fd3-5af6-8679-8b8a0d648470",
+        "position": 1,
+        "label": "Le recrutement"
+       },
+       {
+        "id": "5d0cfcc8-e262-5b88-83cc-b0a52e0fa696",
+        "position": 2,
+        "label": "La paie"
+       },
+       {
+        "id": "3898a30e-7b07-5968-aac8-d35f4583a011",
+        "position": 3,
+        "label": "La santé et la sécurité"
+       },
+       {
+        "id": "c2d703ad-8347-5817-9259-5a55b2044076",
+        "position": 4,
+        "label": "La fixation des prix de vente"
+       }
+      ],
+      "correct": [
+       "41185118-0fd3-5af6-8679-8b8a0d648470",
+       "5d0cfcc8-e262-5b88-83cc-b0a52e0fa696",
+       "3898a30e-7b07-5968-aac8-d35f4583a011"
+      ],
+      "explanation": "La fonction RH accompagne les salariés du recrutement au départ."
+     },
+     {
+      "id": "ae2dd3a8-78a3-59b6-8306-b68da6ad75a7",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel document complète ou adapte la loi pour un secteur d'activité ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e0ad65ec-23d9-5f3e-9193-d19873ce263c",
+        "position": 1,
+        "label": "Le contrat de travail"
+       },
+       {
+        "id": "836d3878-51a2-5e2e-8c09-b82e3fce429a",
+        "position": 2,
+        "label": "La convention collective"
+       },
+       {
+        "id": "c35ad219-7030-5cf6-8568-0b53f50868c5",
+        "position": 3,
+        "label": "Le bulletin de paie"
+       },
+       {
+        "id": "f2022104-38ef-5cb3-9db3-23a644b5cca7",
+        "position": 4,
+        "label": "La DPAE"
+       }
+      ],
+      "correct": [
+       "836d3878-51a2-5e2e-8c09-b82e3fce429a"
+      ],
+      "explanation": "La convention collective de branche s'applique aux entreprises du secteur."
+     },
+     {
+      "id": "360b87f2-0235-5973-92d5-3c114126266c",
+      "position": 3,
+      "kind": "single",
+      "prompt": "À partir de quel effectif le règlement intérieur est-il obligatoire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cb2e2594-474b-5817-a7d5-87d69e046fa3",
+        "position": 1,
+        "label": "11 salariés"
+       },
+       {
+        "id": "a4746cd8-121b-557a-86b1-6a6fdc58897a",
+        "position": 2,
+        "label": "50 salariés"
+       },
+       {
+        "id": "907f683b-d6fb-5cfe-9d37-73939f817f40",
+        "position": 3,
+        "label": "250 salariés"
+       },
+       {
+        "id": "7d306d50-82e2-527d-a8c0-05d58c3b726a",
+        "position": 4,
+        "label": "1 salarié"
+       }
+      ],
+      "correct": [
+       "a4746cd8-121b-557a-86b1-6a6fdc58897a"
+      ],
+      "explanation": "Il fixe notamment les règles d'hygiène, de sécurité et de discipline."
+     },
+     {
+      "id": "167f800f-b80c-5eab-9b59-dab391fa0d81",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que prévoit le RGPD pour les données RH ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9d7ade5b-ae45-5a79-8b42-57777de7af76",
+        "position": 1,
+        "label": "Les collecter toutes"
+       },
+       {
+        "id": "6b9c3e17-b8cc-53f2-b94e-e7eea7a78b4f",
+        "position": 2,
+        "label": "Ne collecter que les données nécessaires et les protéger"
+       },
+       {
+        "id": "9aabeec6-9fcd-5ddb-98e8-5b066865b897",
+        "position": 3,
+        "label": "Les publier"
+       },
+       {
+        "id": "81c951c8-feea-593d-9e4c-8343f1a31a7e",
+        "position": 4,
+        "label": "Les conserver indéfiniment"
+       }
+      ],
+      "correct": [
+       "6b9c3e17-b8cc-53f2-b94e-e7eea7a78b4f"
+      ],
+      "explanation": "Minimisation, sécurité, accès limité et durée de conservation limitée."
+     },
+     {
+      "id": "08e20f03-db19-5a64-a4e1-5d0e3c2ea0f0",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que faut-il faire avant de publier une annonce ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a9f40287-bae5-5644-b2df-f3955e317b6b",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "31d4d11e-2289-53ac-a520-0fafaf10b9e8",
+        "position": 2,
+        "label": "Définir le besoin et rédiger la fiche de poste"
+       },
+       {
+        "id": "325bcd56-82cc-562c-8279-5fe8c2edee78",
+        "position": 3,
+        "label": "Choisir le candidat"
+       },
+       {
+        "id": "371b5328-f963-55d6-ac84-9a3a4f0ff025",
+        "position": 4,
+        "label": "Signer le contrat"
+       }
+      ],
+      "correct": [
+       "31d4d11e-2289-53ac-a520-0fafaf10b9e8"
+      ],
+      "explanation": "On vérifie s'il faut remplacer, faire évoluer le poste ou recruter en interne."
+     },
+     {
+      "id": "efdbc1cc-2485-5b61-b33d-abcaeb4c5c8f",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Laquelle de ces mentions est interdite dans une annonce ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3f3bb8b8-bba5-503b-a51a-7ebc2be7395f",
+        "position": 1,
+        "label": "« H/F »"
+       },
+       {
+        "id": "cde4a976-7c38-5b55-92c6-7153bd1d19e0",
+        "position": 2,
+        "label": "« 25-35 ans »"
+       },
+       {
+        "id": "93239686-576e-5e2e-97f3-f7e7d954e933",
+        "position": 3,
+        "label": "« Permis B exigé »"
+       },
+       {
+        "id": "55a5e732-9381-569b-bd59-93c8d49d0964",
+        "position": 4,
+        "label": "« CDI à Lyon »"
+       }
+      ],
+      "correct": [
+       "cde4a976-7c38-5b55-92c6-7153bd1d19e0"
+      ],
+      "explanation": "L'âge est un critère discriminatoire."
+     },
+     {
+      "id": "4424aa78-9930-5d37-b91e-1c0203f31841",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Pourquoi distinguer compétences indispensables et souhaitées ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2598d905-6aed-59a5-8a7f-a42bcb1aa8b4",
+        "position": 1,
+        "label": "Pour compliquer"
+       },
+       {
+        "id": "fc26462a-b98d-5664-8396-71f2ef944543",
+        "position": 2,
+        "label": "Pour ne pas exclure inutilement des candidats capables d'apprendre"
+       },
+       {
+        "id": "1b2d7ec4-b9c5-5d2b-9261-11f553a99ac8",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "fc3a4728-6bd4-5952-828f-b9e952133cb4",
+        "position": 4,
+        "label": "Pour payer moins"
+       }
+      ],
+      "correct": [
+       "fc26462a-b98d-5664-8396-71f2ef944543"
+      ],
+      "explanation": "Trop de critères non nécessaires réduisent le vivier de candidats."
+     },
+     {
+      "id": "26be6b50-c395-5f81-bac7-1a556ed041d2",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle est la règle pour les questions en entretien ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "563ca1a7-b625-51f5-aeb6-5fb9cd4d6e2e",
+        "position": 1,
+        "label": "Toutes sont permises"
+       },
+       {
+        "id": "01341560-1697-5570-961f-3c59766dec40",
+        "position": 2,
+        "label": "Elles doivent avoir un lien direct et nécessaire avec le poste"
+       },
+       {
+        "id": "ed093fe6-a476-516a-89e8-8f15f3d8d2f5",
+        "position": 3,
+        "label": "Elles portent sur la vie privée"
+       },
+       {
+        "id": "89994542-cd0f-56c0-ae57-c55befeb1eb9",
+        "position": 4,
+        "label": "Elles sont libres"
+       }
+      ],
+      "correct": [
+       "01341560-1697-5570-961f-3c59766dec40"
+      ],
+      "explanation": "Les questions sur la famille, la santé, l'origine ou les opinions sont interdites."
+     },
+     {
+      "id": "0616a0fd-54e7-5ff0-bb10-593954599560",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que doit vérifier l'employeur pour un candidat étranger hors Union européenne ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "afd8902b-9786-52bb-ada6-086d15314c5a",
+        "position": 1,
+        "label": "Sa religion"
+       },
+       {
+        "id": "a1fae584-7cd0-58fb-a2fa-7cfb95c28069",
+        "position": 2,
+        "label": "Son autorisation de travail auprès de l'administration"
+       },
+       {
+        "id": "793f239c-1373-5aff-a30e-99c1f85c10b2",
+        "position": 3,
+        "label": "Sa situation familiale"
+       },
+       {
+        "id": "17fde3ea-615c-58c4-a2e5-5bf5547afdbf",
+        "position": 4,
+        "label": "Rien"
+       }
+      ],
+      "correct": [
+       "a1fae584-7cd0-58fb-a2fa-7cfb95c28069"
+      ],
+      "explanation": "Cette vérification est obligatoire avant l'embauche."
+     },
+     {
+      "id": "f3db249f-9652-54d6-9ad3-d6a0f04b9e86",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Il est recommandé de répondre aussi aux candidats non retenus.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9f40fbaa-e1f7-5fd2-84b4-b1329dcdf8c6",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "1640b2a7-f9bb-5214-81a9-0882b52b0c40",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "9f40fbaa-e1f7-5fd2-84b4-b1329dcdf8c6"
+      ],
+      "explanation": "Vrai : c'est une marque de respect qui protège l'image de l'employeur."
+     }
+    ]
+   }
+  },
+  {
+   "id": "c3d504ba-ec18-5ccb-9118-2efc9180017d",
+   "position": 2,
+   "title": "Contrats et intégration",
+   "description": "Contrats de travail, formalités d'embauche et intégration.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "000c7f82-855f-5d7e-a8cf-8994a55dd616",
+     "slug": "contrats",
+     "title": "Les contrats de travail",
+     "summary": "CDI, CDD, intérim, temps partiel, alternance.",
+     "content_md": "## Les principaux contrats de travail\n\nLe choix du contrat dépend de la nature du besoin. En France, le **contrat à durée indéterminée** (CDI) est la forme normale et générale de la relation de travail ; les autres contrats ne peuvent être utilisés que dans des cas précis.\n\n## Le CDI\n\nLe **CDI** n'a pas de date de fin. Il peut être à temps plein ou à temps partiel. Il peut prévoir une **période d'essai**, dont la durée maximale dépend de la catégorie du salarié (Code du travail et convention collective), renouvelable une fois si un accord de branche le prévoit et si le contrat le mentionne.\n\n## Le CDD\n\nLe **contrat à durée déterminée** (CDD) est réservé à des **cas limitativement énumérés** par la loi, notamment :\n\n- le **remplacement** d'un salarié absent (congé maladie, congé maternité) ;\n- l'**accroissement temporaire d'activité** (pic saisonnier, commande exceptionnelle) ;\n- les **emplois saisonniers** ;\n- certains secteurs où il est d'usage de ne pas recourir au CDI.\n\nIl ne peut pas pourvoir durablement un emploi lié à l'activité normale et permanente de l'entreprise. Il doit être **écrit**, préciser son motif, et être remis au salarié dans les délais légaux. Sa durée maximale et le nombre de renouvellements sont encadrés. À la fin du contrat, le salarié perçoit en principe une **indemnité de fin de contrat** (prime de précarité), sauf exceptions (CDD saisonnier, embauche en CDI à l'issue, refus d'un CDI équivalent…).\n\nUn CDD irrégulier (sans motif valable ou sans écrit) peut être **requalifié en CDI** par le conseil de prud'hommes.\n\n## Le travail temporaire (intérim)\n\nL'entreprise fait appel à une **agence d'intérim**, qui emploie et rémunère le salarié et le met à disposition. Les cas de recours sont les mêmes que pour le CDD. Fraîcheur Express y recourt pour les pics d'activité de fin d'année.\n\n## Le temps partiel\n\nLe contrat à **temps partiel** prévoit une durée inférieure à la durée légale ou conventionnelle. Il doit être écrit et préciser la durée, sa répartition entre les jours de la semaine, et les conditions de modification. Une durée minimale hebdomadaire s'applique en principe, sauf exceptions (demande du salarié, accord de branche).\n\n## L'alternance\n\n- Le **contrat d'apprentissage** associe formation en centre (CFA) et travail en entreprise, pour préparer un diplôme ou un titre professionnel.\n- Le **contrat de professionnalisation** vise une qualification professionnelle.\n\nLes apprentis ont un statut de salarié, avec une rémunération qui dépend de leur âge et de leur année de formation. Des aides à l'embauche d'alternants existent ; leurs montants évoluent régulièrement.\n\n## Les mentions et la forme\n\nLe CDI à temps plein peut en théorie être verbal, mais l'employeur doit remettre au salarié des **informations écrites** sur les éléments essentiels de la relation de travail (identité des parties, lieu, poste, date de début, durée de l'essai, rémunération, durée du travail, congés, convention collective…). En pratique, un contrat écrit est toujours recommandé.\n\n## À retenir\n\n- Le CDI est la forme normale ; il peut prévoir une période d'essai encadrée.\n- Le CDD est écrit et réservé à des cas précis ; mal utilisé, il peut être requalifié en CDI.\n- L'intérim répond aux mêmes cas de recours ; le temps partiel doit être écrit et détaillé.\n- L'apprentissage et le contrat de professionnalisation associent travail et formation.\n\n## Exercices\n\n### Exercice 1 — Choisir le contrat\n\nQuel contrat Camille propose-t-elle : (a) remplacer Leïla pendant son congé maternité ; (b) un poste de comptable unique dans l'entreprise ; (c) renforcer l'équipe pendant les trois semaines de pic de Noël ; (d) former un jeune au CAP conducteur livreur ?\n\n```solution-text\n(a) Un CDD de remplacement, qui précise le nom et le poste de la salariée remplacée.\n(b) Un CDI : le poste correspond à l'activité normale et permanente de l'entreprise.\n(c) Un CDD pour accroissement temporaire d'activité ou un recours à l'intérim.\n(d) Un contrat d'apprentissage, en lien avec un CFA.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "034d626f-a9b6-5e2f-a4c1-aa4fc268d242",
+     "slug": "formalites",
+     "title": "Les formalités d'embauche",
+     "summary": "DPAE, registre, suivi médical, mutuelle.",
+     "content_md": "## Les formalités d'embauche\n\nAvant et lors de l'arrivée d'un salarié, l'employeur doit accomplir plusieurs **formalités obligatoires**. Camille utilise une check-list pour ne rien oublier.\n\n## La déclaration préalable à l'embauche\n\nLa **déclaration préalable à l'embauche** (DPAE) doit être effectuée auprès de l'**URSSAF** (ou de la MSA pour le régime agricole) **avant** la prise de poste, au plus tôt huit jours avant. Elle permet notamment l'immatriculation du salarié et la demande de visite d'information et de prévention. L'absence de DPAE est considérée comme du **travail dissimulé**, lourdement sanctionné.\n\n## Le registre unique du personnel\n\nChaque établissement tient un **registre unique du personnel**, qui recense tous les salariés dans l'ordre des embauches, avec des mentions obligatoires (nom, emploi, qualification, dates d'entrée et de sortie, nature du contrat…). Il peut être tenu sous forme numérique.\n\n## Le suivi médical\n\nLe salarié bénéficie d'une **visite d'information et de prévention** auprès du service de prévention et de santé au travail, dans les délais prévus après la prise de poste. Pour les postes à **risques particuliers** (par exemple certains travaux exposant à des risques spécifiques), un **examen médical d'aptitude** est réalisé avant l'affectation, avec un suivi renforcé.\n\n## La mutuelle et la prévoyance\n\nL'employeur du secteur privé doit proposer une **complémentaire santé collective** à ses salariés et financer au moins la moitié de la cotisation. Des cas de dispense existent (par exemple un salarié déjà couvert par la mutuelle obligatoire de son conjoint). La convention collective peut aussi imposer une **prévoyance** (incapacité, invalidité, décès).\n\n## Les documents remis au salarié\n\n- Le **contrat de travail** signé (ou les informations écrites obligatoires).\n- Le **règlement intérieur** et les notes de service (sécurité, hygiène).\n- La notice d'information sur la mutuelle et la prévoyance.\n- Les informations sur la convention collective applicable.\n- Les consignes de sécurité propres au poste.\n\n## Les informations collectées\n\nCamille demande au salarié les informations nécessaires à la paie et à l'administration : pièce d'identité, numéro de sécurité sociale, RIB, éventuellement titre de séjour autorisant à travailler, copies des diplômes ou permis requis. Elle ne demande rien de plus que ce qui est utile.\n\n## Le dossier du salarié\n\nLes documents sont classés dans le **dossier du salarié**, protégé et accessible aux seules personnes habilitées. Certains documents doivent être conservés plusieurs années après le départ (bulletins de paie, registre, documents de fin de contrat), selon des durées légales.\n\n## À retenir\n\n- La DPAE se fait auprès de l'URSSAF avant la prise de poste ; son absence relève du travail dissimulé.\n- Registre unique du personnel, suivi médical, mutuelle obligatoire et prévoyance éventuelle.\n- On remet au salarié le contrat, le règlement intérieur, les notices et les consignes de sécurité.\n- On ne collecte que les informations nécessaires et on protège le dossier du salarié.\n\n## Exercices\n\n### Exercice 1 — Check-list d'embauche\n\nMehdi, chauffeur-livreur, commence lundi en CDI. Listez dans l'ordre les formalités que Camille doit accomplir.\n\n```solution-text\n1. Avant lundi : effectuer la DPAE auprès de l'URSSAF ; vérifier le permis et, le cas échéant,\n   l'autorisation de travail ; préparer le contrat de travail.\n2. Le jour de l'arrivée : faire signer le contrat, remettre le règlement intérieur, les consignes de\n   sécurité et la notice de la mutuelle ; recueillir les informations nécessaires à la paie.\n3. Inscrire Mehdi au registre unique du personnel.\n4. Organiser la visite d'information et de prévention auprès du service de santé au travail dans les\n   délais prévus.\n5. Classer les documents dans son dossier protégé.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "5847c6fb-9c0f-5db3-8e3e-79d68e135add",
+     "slug": "integration",
+     "title": "Réussir l'intégration",
+     "summary": "Accueil, tutorat, période d'essai.",
+     "content_md": "## Réussir l'intégration\n\nL'**intégration** (ou onboarding) est la période pendant laquelle le nouveau salarié découvre son poste, son équipe et l'entreprise. Une intégration négligée est une cause fréquente de départs pendant la période d'essai. Chez Fraîcheur Express, plusieurs préparateurs quittaient l'entreprise dans les premières semaines : Camille a construit un parcours d'intégration.\n\n## Avant l'arrivée\n\n- Envoyer un message de bienvenue avec les informations pratiques : horaires, adresse, accès, tenue, personne à demander.\n- Préparer le poste : équipements de protection (vêtements isothermes, chaussures de sécurité, gants), badge, accès informatiques, casier.\n- Prévenir l'équipe de l'arrivée.\n- Désigner un **tuteur** ou un parrain.\n\n## Le premier jour\n\n```text\n5 h 00  Accueil par le responsable d'entrepôt et le tuteur\n5 h 15  Visite de l'entrepôt : zones, circuits, issues de secours\n5 h 45  Formation sécurité : froid, port de charges, chariots, gestes et postures\n6 h 30  Présentation à l'équipe\n7 h 00  Préparation de commandes en binôme avec le tuteur\n11 h 30 Point de fin de journée avec le responsable\n```\n\nLa **formation à la sécurité** est une obligation de l'employeur, adaptée aux risques du poste.\n\n## Les premières semaines\n\n- **Progression** : commandes simples, puis plus complexes, puis autonomie.\n- **Points réguliers** : à la fin de la première semaine, puis du premier mois, avec le manager.\n- Un **livret d'accueil** : présentation de l'entreprise, organigramme, règles, contacts utiles, avantages (mutuelle, CSE).\n\n## La période d'essai\n\nLa **période d'essai** permet à l'employeur d'évaluer les compétences du salarié, et au salarié de vérifier que le poste lui convient. Elle doit être **prévue dans le contrat** (ou la lettre d'engagement) pour exister. Chacun peut y mettre fin, en respectant un **délai de prévenance** qui dépend de la durée de présence. L'employeur ne peut pas y mettre fin pour un motif sans rapport avec les compétences professionnelles (un motif discriminatoire, par exemple).\n\nLe bilan de fin de période d'essai, mené par le manager, est l'occasion de confirmer l'embauche et de fixer les premiers objectifs.\n\n## Mesurer l'intégration\n\nCamille suit quelques indicateurs : taux de départ pendant la période d'essai, retours des nouveaux arrivants (court questionnaire après un mois), délai pour atteindre l'autonomie. Depuis la mise en place du parcours, les départs précoces ont nettement diminué.\n\n## À retenir\n\n- L'intégration commence avant l'arrivée : message de bienvenue, poste et équipements prêts, tuteur.\n- Le premier jour inclut accueil, visite, formation sécurité obligatoire et travail en binôme.\n- Progression, points réguliers et livret d'accueil accompagnent les premières semaines.\n- La période d'essai doit être prévue au contrat ; sa rupture respecte un délai de prévenance.\n\n## Exercices\n\n### Exercice 1 — Livret d'accueil\n\nListez six rubriques du livret d'accueil de Fraîcheur Express.\n\n```solution-text\n1. Présentation de l'entreprise : histoire, activité, clients, valeurs.\n2. Organigramme et contacts utiles (RH, responsable, CSE, sauveteurs secouristes).\n3. Horaires, pointage, pauses et procédure en cas d'absence ou de retard.\n4. Règles de sécurité et d'hygiène (froid, port de charges, chaîne du froid), équipements de protection.\n5. Rémunération et avantages : date de paie, mutuelle, prévoyance, activités du CSE.\n6. Règlement intérieur et consignes en cas d'accident ou d'incendie.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "051cc85f-77c0-5be5-9938-cadab14bf26e",
+    "title": "Quiz — Contrats et intégration",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "6b57ffc3-71b3-58eb-a18a-635889f428d6",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle est la forme normale du contrat de travail ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4e1af672-66d9-5377-97e4-9c2fd3030a1e",
+        "position": 1,
+        "label": "Le CDD"
+       },
+       {
+        "id": "74146531-2fba-5d52-9553-01068c976cca",
+        "position": 2,
+        "label": "Le CDI"
+       },
+       {
+        "id": "8fa2fc52-2f90-5b42-b381-ffa6844220c1",
+        "position": 3,
+        "label": "L'intérim"
+       },
+       {
+        "id": "2f433881-47cf-5378-9d4b-645709dc3851",
+        "position": 4,
+        "label": "Le stage"
+       }
+      ],
+      "correct": [
+       "74146531-2fba-5d52-9553-01068c976cca"
+      ],
+      "explanation": "Le CDI est la forme normale et générale de la relation de travail."
+     },
+     {
+      "id": "b57bd90b-fe3b-5acc-ac4b-341bc3b8ada5",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Dans quel cas peut-on recourir au CDD ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "352d3ec0-10a2-5a46-b44a-e3a7cdef501b",
+        "position": 1,
+        "label": "Pour tout poste permanent"
+       },
+       {
+        "id": "9f100182-1952-583e-885e-70d0a3d2bcab",
+        "position": 2,
+        "label": "Dans des cas précis, comme le remplacement d'un salarié absent"
+       },
+       {
+        "id": "b3bc21a6-0694-5c5b-8b56-62b4b7af2524",
+        "position": 3,
+        "label": "Pour éviter le CDI"
+       },
+       {
+        "id": "f8fc93bb-e136-555a-8418-bf6677660f9f",
+        "position": 4,
+        "label": "Sans motif"
+       }
+      ],
+      "correct": [
+       "9f100182-1952-583e-885e-70d0a3d2bcab"
+      ],
+      "explanation": "Le CDD ne peut pas pourvoir durablement un emploi permanent."
+     },
+     {
+      "id": "1d7270e5-e7e0-545f-ab94-a1173dbae551",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que risque un CDD sans motif valable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3e03f3fc-5ee4-512d-a725-1824cf2f3898",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "80deab16-13d1-5c62-993c-8b3da6eecb8b",
+        "position": 2,
+        "label": "Une requalification en CDI"
+       },
+       {
+        "id": "8f225e28-28e4-531b-8a96-1e3d69d415bf",
+        "position": 3,
+        "label": "Une amende pour le salarié"
+       },
+       {
+        "id": "b241926a-b71e-5574-83ab-3cf437e8836a",
+        "position": 4,
+        "label": "Une prolongation automatique"
+       }
+      ],
+      "correct": [
+       "80deab16-13d1-5c62-993c-8b3da6eecb8b"
+      ],
+      "explanation": "Le conseil de prud'hommes peut requalifier un CDD irrégulier."
+     },
+     {
+      "id": "d2bf05c2-96a2-557b-b26f-1d352de727f2",
+      "position": 4,
+      "kind": "single",
+      "prompt": "La période d'essai existe si :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c9cf9388-4e39-5746-99ac-1ec1e42a3cf6",
+        "position": 1,
+        "label": "Elle est toujours automatique"
+       },
+       {
+        "id": "b1e65cfa-0bf4-576f-8e8b-827b026d17b1",
+        "position": 2,
+        "label": "Elle est prévue dans le contrat ou la lettre d'engagement"
+       },
+       {
+        "id": "57f6a05c-9000-5862-a68f-d842ef401f15",
+        "position": 3,
+        "label": "Le salarié la demande"
+       },
+       {
+        "id": "dcc8c287-6b33-5d9a-a1c4-5252dbc27ce0",
+        "position": 4,
+        "label": "Le CSE l'accepte"
+       }
+      ],
+      "correct": [
+       "b1e65cfa-0bf4-576f-8e8b-827b026d17b1"
+      ],
+      "explanation": "Sans mention écrite, il n'y a pas de période d'essai."
+     },
+     {
+      "id": "e2cfa5ec-1bd8-5547-8d28-e0e6acab646c",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quand doit être faite la DPAE ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c49975e8-ff44-5ce6-9b94-d208ee76b754",
+        "position": 1,
+        "label": "Après la première paie"
+       },
+       {
+        "id": "ec0d0a8f-28cb-5257-9f3d-80fc8d9b63a0",
+        "position": 2,
+        "label": "Avant la prise de poste"
+       },
+       {
+        "id": "953937f5-5b13-5246-871c-ad90515b88c0",
+        "position": 3,
+        "label": "À la fin de la période d'essai"
+       },
+       {
+        "id": "eb0082f0-a1dd-57ed-8f0f-136fe88d0eef",
+        "position": 4,
+        "label": "Jamais"
+       }
+      ],
+      "correct": [
+       "ec0d0a8f-28cb-5257-9f3d-80fc8d9b63a0"
+      ],
+      "explanation": "Son absence est assimilée à du travail dissimulé."
+     },
+     {
+      "id": "543c2bed-21c2-5af7-929b-1188e766a8b1",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quelle part de la mutuelle collective l'employeur doit-il financer au minimum ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7a64f783-9ea3-55f3-bb74-3ab4e5cbda8d",
+        "position": 1,
+        "label": "Aucune"
+       },
+       {
+        "id": "4126944e-d185-51a3-abf0-fae36ff95e1c",
+        "position": 2,
+        "label": "La moitié"
+       },
+       {
+        "id": "a348c342-5075-58b5-a68b-c68941c8e0b6",
+        "position": 3,
+        "label": "Le quart"
+       },
+       {
+        "id": "4e96531a-1bb3-5e7d-a186-42e81822d257",
+        "position": 4,
+        "label": "La totalité"
+       }
+      ],
+      "correct": [
+       "4126944e-d185-51a3-abf0-fae36ff95e1c"
+      ],
+      "explanation": "L'employeur finance au moins 50 % de la complémentaire santé collective."
+     },
+     {
+      "id": "2384442a-c6e1-5755-9f64-1cda13154329",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Que remet-on au salarié à son arrivée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "19e1172c-9b99-5929-b0db-161eaabcf5a2",
+        "position": 1,
+        "label": "Le contrat de travail"
+       },
+       {
+        "id": "f483169e-f698-5bcc-b50e-ca9a1df4fa2e",
+        "position": 2,
+        "label": "Le règlement intérieur"
+       },
+       {
+        "id": "e175ec3c-5f01-5813-9e15-ca17e54726e8",
+        "position": 3,
+        "label": "Les consignes de sécurité"
+       },
+       {
+        "id": "b26b92b0-d6f5-59fb-b8be-125e70440057",
+        "position": 4,
+        "label": "Les bulletins de ses collègues"
+       }
+      ],
+      "correct": [
+       "19e1172c-9b99-5929-b0db-161eaabcf5a2",
+       "f483169e-f698-5bcc-b50e-ca9a1df4fa2e",
+       "e175ec3c-5f01-5813-9e15-ca17e54726e8"
+      ],
+      "explanation": "Les informations salariales des collègues sont strictement confidentielles."
+     },
+     {
+      "id": "ca945f2c-c047-59b3-8fe2-f2cf92164898",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Pourquoi désigner un tuteur à un nouvel arrivant ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c96a2dac-ed63-53f6-847d-2fc65ba8ad9d",
+        "position": 1,
+        "label": "Pour le surveiller"
+       },
+       {
+        "id": "66f7b903-fe2b-5514-a942-515707ff655c",
+        "position": 2,
+        "label": "Pour l'accompagner et faciliter son intégration"
+       },
+       {
+        "id": "78d43202-cccf-54b6-9509-9b8be44cd08b",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "e741f3be-4e03-5ee5-9593-792ceeeb6979",
+        "position": 4,
+        "label": "Pour remplacer le manager"
+       }
+      ],
+      "correct": [
+       "66f7b903-fe2b-5514-a942-515707ff655c"
+      ],
+      "explanation": "Le tuteur transmet un savoir-faire concret et rassure le nouvel arrivant."
+     },
+     {
+      "id": "6a692333-f955-5b85-aea8-e70127148cd5",
+      "position": 9,
+      "kind": "single",
+      "prompt": "La formation à la sécurité au poste est :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cc48bb44-8811-5545-8ca1-0de68d2ccb59",
+        "position": 1,
+        "label": "Facultative"
+       },
+       {
+        "id": "8982f747-4c4c-585a-88bb-6682044565d9",
+        "position": 2,
+        "label": "Une obligation de l'employeur"
+       },
+       {
+        "id": "a7fc495d-cc3b-5b5e-820a-2b37819b0834",
+        "position": 3,
+        "label": "Réservée aux cadres"
+       },
+       {
+        "id": "a8e82ad3-0c9e-5b95-9e9d-b442ef686f25",
+        "position": 4,
+        "label": "Payante pour le salarié"
+       }
+      ],
+      "correct": [
+       "8982f747-4c4c-585a-88bb-6682044565d9"
+      ],
+      "explanation": "Elle est adaptée aux risques du poste."
+     },
+     {
+      "id": "e061d687-5ca4-534d-8f05-305676ad0dce",
+      "position": 10,
+      "kind": "single",
+      "prompt": "L'employeur peut-il rompre la période d'essai pour un motif discriminatoire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "eab4d3aa-3996-56e7-bd1d-e008895efd40",
+        "position": 1,
+        "label": "Oui"
+       },
+       {
+        "id": "603365d5-fb89-5eb3-852b-286b57539560",
+        "position": 2,
+        "label": "Non, la rupture doit être liée aux compétences professionnelles"
+       },
+       {
+        "id": "0f508881-03a3-5521-bf2a-a3950df71858",
+        "position": 3,
+        "label": "Oui, sans délai"
+       },
+       {
+        "id": "58ad9e1a-c945-5743-9ca9-797ba11370c4",
+        "position": 4,
+        "label": "Seulement le lundi"
+       }
+      ],
+      "correct": [
+       "603365d5-fb89-5eb3-852b-286b57539560"
+      ],
+      "explanation": "La rupture respecte aussi un délai de prévenance."
+     }
+    ]
+   }
+  },
+  {
+   "id": "de8beace-db94-54a6-8889-b134a50e805a",
+   "position": 3,
+   "title": "Temps de travail et santé",
+   "description": "Durée du travail, congés, absences, santé et sécurité.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "8f2bc698-a62b-59e4-b0a7-418f27aceeeb",
+     "slug": "duree-travail",
+     "title": "La durée du travail",
+     "summary": "35 heures, maximales, heures supplémentaires.",
+     "content_md": "## La durée du travail\n\nEn France, la **durée légale** du travail est fixée à **35 heures par semaine** pour un salarié à temps plein. Ce n'est pas un maximum : c'est le seuil au-delà duquel les heures sont des **heures supplémentaires**.\n\n## Les durées maximales et les repos\n\nLe Code du travail fixe notamment, sauf dérogations prévues par la loi ou un accord :\n\n| Règle | Limite générale |\n|---|---|\n| Durée quotidienne maximale | 10 heures |\n| Durée hebdomadaire maximale | 48 heures sur une semaine, 44 heures en moyenne sur 12 semaines |\n| Repos quotidien minimal | 11 heures consécutives |\n| Repos hebdomadaire minimal | 24 heures, plus les 11 heures de repos quotidien (35 heures consécutives) |\n| Pause | 20 minutes dès 6 heures de travail |\n\nDes règles spécifiques s'appliquent à certains secteurs (comme le transport routier, avec des temps de conduite et de repos propres aux conducteurs), aux jeunes travailleurs de moins de 18 ans et au travail de nuit.\n\n## Les heures supplémentaires\n\nLes heures effectuées au-delà de 35 heures par semaine, à la demande ou avec l'accord de l'employeur, sont des heures supplémentaires. Elles donnent lieu à une **majoration** de salaire (en l'absence d'accord : 25 % pour les huit premières heures, 50 % au-delà) ou, si un accord le prévoit, à un **repos compensateur de remplacement**. Un accord peut fixer un taux différent, sans descendre sous 10 %.\n\nUn **contingent annuel** d'heures supplémentaires s'applique ; au-delà, une contrepartie obligatoire en repos est due.\n\n```text\nMehdi travaille 41 heures cette semaine, taux horaire brut : 13 €\n35 heures normales : 35 x 13 = 455 €\n6 heures supplémentaires majorées à 25 % : 6 x 13 x 1,25 = 97,50 €\nSalaire brut de la semaine : 552,50 €\n```\n\n## L'aménagement du temps de travail\n\nUn accord d'entreprise ou de branche peut organiser la durée du travail sur une période **supérieure à la semaine** (jusqu'à l'année) : les semaines hautes compensent les semaines basses, et les heures supplémentaires se calculent sur la période. Fraîcheur Express utilise ce dispositif pour absorber les variations d'activité saisonnières.\n\n## Le forfait jours\n\nCertains cadres autonomes peuvent être soumis à un **forfait annuel en jours** (dans une limite fixée par la loi), prévu par un accord collectif et une convention individuelle écrite. L'employeur doit alors veiller à la charge de travail et au respect des repos.\n\n## Le décompte du temps de travail\n\nL'employeur doit pouvoir **justifier** des heures effectuées par chaque salarié : pointage, plannings, relevés. Ce décompte est indispensable pour calculer les heures supplémentaires et respecter les durées maximales. Le **temps de travail effectif** est le temps pendant lequel le salarié est à la disposition de l'employeur et se conforme à ses directives.\n\n## À retenir\n\n- La durée légale est de 35 heures par semaine ; au-delà, ce sont des heures supplémentaires.\n- Durées maximales, repos quotidien de 11 heures, repos hebdomadaire et pauses s'imposent.\n- Les heures supplémentaires sont majorées (25 % puis 50 % à défaut d'accord) ou compensées en repos.\n- L'aménagement sur l'année et le forfait jours supposent un accord ; l'employeur décompte les heures.\n\n## Exercices\n\n### Exercice 1 — Calculer des heures supplémentaires\n\nUne préparatrice payée 12,50 € brut de l'heure travaille 46 heures une semaine (sans accord particulier). Calculez son salaire brut de la semaine.\n\n```solution-text\n35 heures normales : 35 x 12,50 = 437,50 €.\n8 premières heures supplémentaires (de la 36e à la 43e) à 25 % : 8 x 12,50 x 1,25 = 125 €.\n3 heures suivantes (44e à 46e) à 50 % : 3 x 12,50 x 1,5 = 56,25 €.\nTotal : 437,50 + 125 + 56,25 = 618,75 € brut.\nCamille vérifie aussi que la durée maximale hebdomadaire de 48 heures est respectée.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "17ce2945-adf8-57d0-936b-31eb8f87c436",
+     "slug": "conges",
+     "title": "Congés et absences",
+     "summary": "Congés payés, jours fériés, maladie.",
+     "content_md": "## Les congés payés\n\nTout salarié acquiert des **congés payés**, quel que soit son contrat (CDI, CDD, temps plein ou partiel). Le principe général : **2,5 jours ouvrables par mois** de travail effectif, soit **30 jours ouvrables** (cinq semaines) pour une année complète.\n\n## La période de référence et la prise des congés\n\n- La **période d'acquisition** court en général du 1er juin de l'année précédente au 31 mai de l'année en cours, sauf accord prévoyant une autre période.\n- La **période de prise** inclut obligatoirement la période du 1er mai au 31 octobre. Le salarié doit pouvoir prendre un congé principal d'au moins 12 jours ouvrables continus pendant cette période.\n- L'employeur fixe l'**ordre des départs**, en tenant compte de critères comme la situation de famille, l'ancienneté, l'activité chez un autre employeur.\n\nDepuis une évolution législative récente, les salariés acquièrent aussi des congés pendant leurs **arrêts maladie**, selon des règles spécifiques : Camille vérifie les règles en vigueur sur code.travail.gouv.fr.\n\n## Jours ouvrables et jours ouvrés\n\n- Les **jours ouvrables** : tous les jours sauf le jour de repos hebdomadaire (souvent le dimanche) et les jours fériés chômés, soit six jours par semaine.\n- Les **jours ouvrés** : les jours habituellement travaillés dans l'entreprise, souvent cinq par semaine.\n\nCinq semaines de congés correspondent à 30 jours ouvrables ou 25 jours ouvrés.\n\n## L'indemnité de congés payés\n\nPendant ses congés, le salarié perçoit une **indemnité** calculée selon la méthode la plus favorable entre :\n\n- le **maintien de salaire** (ce qu'il aurait gagné s'il avait travaillé) ;\n- la règle du **dixième** (un dixième de la rémunération brute perçue pendant la période de référence).\n\n## Les jours fériés\n\nLa France compte onze jours fériés légaux. Seul le **1er mai** est obligatoirement chômé et payé pour tous les salariés (avec des exceptions pour les activités qui ne peuvent pas s'interrompre, où il est alors payé double). Pour les autres jours fériés, la convention collective ou l'usage de l'entreprise détermine s'ils sont chômés.\n\n## Les autres congés\n\n- **Congés pour événements familiaux** : mariage ou PACS, naissance, décès d'un proche, annonce d'un handicap chez un enfant, avec des durées minimales légales souvent améliorées par la convention collective.\n- **Congé de maternité, de paternité et d'accueil de l'enfant, d'adoption** : durées légales indemnisées par la Sécurité sociale.\n- **Congé parental d'éducation**, **congé de proche aidant**, **congé sabbatique**, **congé pour création d'entreprise** : sous conditions.\n\n## Les absences\n\nEn cas d'**arrêt maladie**, le salarié doit prévenir l'employeur et transmettre l'arrêt de travail dans les délais. Il perçoit des **indemnités journalières** de la Sécurité sociale (après un délai de carence), éventuellement complétées par l'employeur (maintien de salaire légal ou conventionnel, sous conditions d'ancienneté). L'employeur effectue une **déclaration** pour permettre le versement des indemnités. Les **accidents du travail** obéissent à des règles particulières : déclaration par l'employeur dans des délais courts, indemnisation plus favorable.\n\n## À retenir\n\n- Les congés payés s'acquièrent à raison de 2,5 jours ouvrables par mois, soit cinq semaines par an.\n- La période de prise inclut le 1er mai – 31 octobre ; l'employeur fixe l'ordre des départs.\n- L'indemnité de congés suit la méthode la plus favorable : maintien de salaire ou dixième.\n- Le 1er mai est chômé ; congés familiaux, maternité, paternité ; arrêts maladie et accidents du travail obéissent à des règles précises.\n\n## Exercices\n\n### Exercice 1 — Calculer des congés acquis\n\nInès est entrée chez Fraîcheur Express le 1er décembre. Combien de jours ouvrables de congés a-t-elle acquis au 31 mai suivant ? Et en jours ouvrés (semaine de cinq jours) ?\n\n```solution-text\nDe décembre à mai : 6 mois x 2,5 jours = 15 jours ouvrables.\nEn jours ouvrés : 15 x 5 / 6 = 12,5 jours ouvrés (souvent arrondis à 13 selon les règles de l'entreprise,\nl'arrondi se faisant toujours en faveur du salarié).\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "95c2c6c0-b76d-5b15-8298-6f1d7c3e86c5",
+     "slug": "sante-securite",
+     "title": "Santé et sécurité au travail",
+     "summary": "Prévention, document unique, EPI.",
+     "content_md": "## Santé et sécurité au travail\n\nL'employeur a une **obligation de sécurité** : il doit prendre les mesures nécessaires pour assurer la sécurité et protéger la santé physique et mentale des salariés. Dans une entreprise de logistique du froid, les risques sont nombreux : manutention, chariots élévateurs, froid, circulation des camions, horaires matinaux, risques routiers pour les livreurs.\n\n## Les principes de prévention\n\nLa démarche de prévention suit des principes définis par le Code du travail, parmi lesquels :\n\n1. **Éviter** les risques.\n2. **Évaluer** les risques qui ne peuvent pas être évités.\n3. **Combattre les risques à la source** (un quai de chargement à la bonne hauteur plutôt que du port de charges).\n4. **Adapter le travail à l'homme** (postes, équipements, rythmes).\n5. Tenir compte de l'évolution de la technique.\n6. Remplacer ce qui est dangereux par ce qui l'est moins.\n7. **Planifier** la prévention.\n8. Privilégier les **protections collectives** sur les protections individuelles.\n9. Donner les **instructions** appropriées aux salariés.\n\n## Le document unique d'évaluation des risques\n\nToute entreprise doit établir un **document unique d'évaluation des risques professionnels** (DUERP), qui recense les risques de chaque unité de travail et les actions de prévention. Il est mis à jour régulièrement (au moins une fois par an dans les entreprises d'au moins onze salariés) et lors de tout changement important.\n\n```text\nUnité : préparation des commandes\nRisque : troubles musculo-squelettiques liés au port de charges\nÉvaluation : fréquent, gravité moyenne\nActions : tables élévatrices, limitation du poids des colis, formation gestes et postures,\nrotation des tâches\n```\n\n## Les équipements de protection\n\nL'employeur fournit gratuitement les **équipements de protection individuelle** (EPI) nécessaires : vêtements isothermes, chaussures de sécurité, gants, gilets haute visibilité. Il veille à leur bon état et à leur utilisation. Le salarié doit les porter, conformément aux instructions et au règlement intérieur.\n\n## Les risques psychosociaux\n\nLes **risques psychosociaux** (stress, épuisement professionnel, harcèlement moral ou sexuel, violences) font partie de l'obligation de sécurité. L'employeur doit les prévenir (charge de travail, organisation, relations) et réagir à tout signalement. Un **référent harcèlement sexuel et agissements sexistes** doit être désigné dans les entreprises d'au moins 250 salariés, et par le CSE dans toutes les entreprises qui en ont un.\n\n## Les acteurs de la prévention\n\n- L'**employeur**, responsable de la sécurité.\n- Le **service de prévention et de santé au travail** (médecin du travail, infirmiers, préventeurs).\n- Le **CSE**, qui dispose de prérogatives en matière de santé, sécurité et conditions de travail.\n- Les **sauveteurs secouristes du travail**.\n- L'**inspection du travail**, qui contrôle l'application de la réglementation.\n\n## L'accident du travail\n\nEn cas d'accident du travail, le salarié prévient l'employeur, qui doit le **déclarer** à la caisse d'assurance maladie dans un délai court (48 heures, hors dimanches et jours fériés). Camille analyse ensuite chaque accident avec le manager pour éviter qu'il se reproduise.\n\n## À retenir\n\n- L'employeur a une obligation de sécurité pour la santé physique et mentale des salariés.\n- La prévention suit des principes : éviter, évaluer, combattre à la source, protections collectives d'abord.\n- Le document unique recense les risques et les actions de prévention ; il est mis à jour régulièrement.\n- EPI fournis gratuitement, prévention des risques psychosociaux, déclaration des accidents du travail.\n\n## Exercices\n\n### Exercice 1 — Compléter le document unique\n\nPour l'unité « livraison », identifiez deux risques et proposez deux actions de prévention pour chacun.\n\n```solution-text\nRisque routier (accidents de la circulation) : formation à l'écoconduite et à la conduite préventive ;\nplanification des tournées réaliste qui évite la précipitation et interdit le téléphone au volant.\nRisque de manutention (chutes, troubles musculo-squelettiques lors des livraisons) : équipement des\nvéhicules de hayons élévateurs et de diables ; limitation du poids des colis et formation gestes et\npostures.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "ea58ed82-9232-546e-85e0-e7b4a951816d",
+    "title": "Quiz — Temps de travail et santé",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "58e1d658-22c1-5114-8a20-54568c3bc99f",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle est la durée légale du travail en France ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8704ed46-0506-5c29-8254-b35e8536032b",
+        "position": 1,
+        "label": "32 heures"
+       },
+       {
+        "id": "590f5ad9-0145-5dd9-a968-f179b8589d61",
+        "position": 2,
+        "label": "35 heures par semaine"
+       },
+       {
+        "id": "152ec04e-07ba-5d4e-bf3b-5d2c86738de9",
+        "position": 3,
+        "label": "39 heures"
+       },
+       {
+        "id": "b299e2d8-54a4-5705-8ed3-f5afe6b7eab2",
+        "position": 4,
+        "label": "48 heures"
+       }
+      ],
+      "correct": [
+       "590f5ad9-0145-5dd9-a968-f179b8589d61"
+      ],
+      "explanation": "Au-delà de 35 heures, les heures sont des heures supplémentaires."
+     },
+     {
+      "id": "10ae68a7-8168-551a-8c8a-e09765736649",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel repos quotidien minimal s'impose en règle générale ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "184b3e77-403f-5a53-a083-3faeadf95908",
+        "position": 1,
+        "label": "8 heures"
+       },
+       {
+        "id": "474c84b5-ec5c-505c-8a23-00c73e8445f1",
+        "position": 2,
+        "label": "11 heures consécutives"
+       },
+       {
+        "id": "5d728df4-0c8f-5f7b-a727-876d03d5a468",
+        "position": 3,
+        "label": "6 heures"
+       },
+       {
+        "id": "d231ba59-8431-5cd7-b218-274316037541",
+        "position": 4,
+        "label": "24 heures"
+       }
+      ],
+      "correct": [
+       "474c84b5-ec5c-505c-8a23-00c73e8445f1"
+      ],
+      "explanation": "Le repos hebdomadaire s'y ajoute, pour 35 heures consécutives au total."
+     },
+     {
+      "id": "de85c6c0-eb80-5af4-ad45-b360e1fde2c2",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Sans accord, quelle majoration pour les 8 premières heures supplémentaires ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6ff25bef-5383-51b1-abfb-e0809ef4bd81",
+        "position": 1,
+        "label": "10 %"
+       },
+       {
+        "id": "c496dcfe-2b12-57a1-a34d-113874f815cc",
+        "position": 2,
+        "label": "25 %"
+       },
+       {
+        "id": "6652a2fe-4e50-53fc-aca2-cdfa050aef70",
+        "position": 3,
+        "label": "50 %"
+       },
+       {
+        "id": "5f3c47d3-a21a-5b3a-9f7a-8de85493f8c8",
+        "position": 4,
+        "label": "100 %"
+       }
+      ],
+      "correct": [
+       "c496dcfe-2b12-57a1-a34d-113874f815cc"
+      ],
+      "explanation": "25 % de la 36e à la 43e heure, puis 50 % au-delà."
+     },
+     {
+      "id": "86159034-d915-5870-8fca-7ae9d6eeb87e",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Combien de jours ouvrables de congés payés s'acquièrent par mois ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ea14c0e0-a4da-5e0b-932f-2da75fcbda96",
+        "position": 1,
+        "label": "1,5"
+       },
+       {
+        "id": "7fcc839c-7c8e-5daa-a290-610be78073f3",
+        "position": 2,
+        "label": "2,5"
+       },
+       {
+        "id": "c767df14-9129-5148-9341-ca9884d3e557",
+        "position": 3,
+        "label": "3"
+       },
+       {
+        "id": "934e8065-9c3b-536e-8d8f-c08dd034d0b6",
+        "position": 4,
+        "label": "5"
+       }
+      ],
+      "correct": [
+       "7fcc839c-7c8e-5daa-a290-610be78073f3"
+      ],
+      "explanation": "Soit 30 jours ouvrables (cinq semaines) pour une année complète."
+     },
+     {
+      "id": "d3882066-b410-566c-b9e3-1f39aaa7dbf8",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quel jour férié est obligatoirement chômé pour tous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f2dcd72a-afa6-5237-b593-cf2ad72ad79c",
+        "position": 1,
+        "label": "Le 14 juillet"
+       },
+       {
+        "id": "96fb966f-6c01-55e1-a236-65ff00c90b4b",
+        "position": 2,
+        "label": "Le 1er mai"
+       },
+       {
+        "id": "21333aae-a63d-5839-a8b6-fbeb8f9e94f6",
+        "position": 3,
+        "label": "Le 11 novembre"
+       },
+       {
+        "id": "974efc36-42fe-5131-92df-b800e96e7b76",
+        "position": 4,
+        "label": "Le lundi de Pentecôte"
+       }
+      ],
+      "correct": [
+       "96fb966f-6c01-55e1-a236-65ff00c90b4b"
+      ],
+      "explanation": "Le 1er mai est chômé et payé, sauf activités qui ne peuvent s'interrompre."
+     },
+     {
+      "id": "2f35967b-572f-5fa0-9cca-07391a3794de",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment est calculée l'indemnité de congés payés ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b1876e2f-1c69-5b16-8f3b-857d14d47e53",
+        "position": 1,
+        "label": "Toujours au dixième"
+       },
+       {
+        "id": "190d150d-2c8c-5c00-b764-880737812fa5",
+        "position": 2,
+        "label": "Selon la méthode la plus favorable : maintien de salaire ou dixième"
+       },
+       {
+        "id": "9cf2583a-dd77-5ff6-89d4-169e13cef99b",
+        "position": 3,
+        "label": "Au SMIC"
+       },
+       {
+        "id": "278e415b-669c-50cc-af2c-12bf64e1efcc",
+        "position": 4,
+        "label": "Au choix de l'employeur"
+       }
+      ],
+      "correct": [
+       "190d150d-2c8c-5c00-b764-880737812fa5"
+      ],
+      "explanation": "On compare les deux méthodes et on retient la plus avantageuse pour le salarié."
+     },
+     {
+      "id": "76b574ba-556f-5fea-a810-bb829e242713",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que doit faire l'employeur en cas d'accident du travail ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "781c44ea-3f58-5dde-99e8-cd01be522278",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "3225fbfd-cd2d-59d2-9602-a2f085686778",
+        "position": 2,
+        "label": "Le déclarer à la caisse d'assurance maladie dans un délai court"
+       },
+       {
+        "id": "d5b24a59-4487-5f00-a2a6-8a38f39df650",
+        "position": 3,
+        "label": "Attendre la fin de l'année"
+       },
+       {
+        "id": "55a869df-719d-5582-b323-2b40cfeb7e92",
+        "position": 4,
+        "label": "Sanctionner le salarié"
+       }
+      ],
+      "correct": [
+       "3225fbfd-cd2d-59d2-9602-a2f085686778"
+      ],
+      "explanation": "La déclaration intervient dans les 48 heures, hors dimanches et jours fériés."
+     },
+     {
+      "id": "f5b0fbfc-bb5e-53b0-8039-687c4303aeee",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Qu'est-ce que le DUERP ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a56a8e6b-b5a2-5c78-b6b9-4cceb0c32f0f",
+        "position": 1,
+        "label": "Un contrat"
+       },
+       {
+        "id": "0e327816-e2a2-5d28-950b-be7603311fa7",
+        "position": 2,
+        "label": "Le document unique d'évaluation des risques professionnels"
+       },
+       {
+        "id": "832b6853-8985-57af-ab51-814113f5bc96",
+        "position": 3,
+        "label": "Un bulletin de paie"
+       },
+       {
+        "id": "51e54889-e9cd-51b4-9e5a-be2e27680427",
+        "position": 4,
+        "label": "Une déclaration d'embauche"
+       }
+      ],
+      "correct": [
+       "0e327816-e2a2-5d28-950b-be7603311fa7"
+      ],
+      "explanation": "Il recense les risques et les actions de prévention, et se met à jour régulièrement."
+     },
+     {
+      "id": "2caa76fb-f8d2-59f9-968d-1c5041b0a785",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quels sont des principes de prévention ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "72c89594-4104-5cb5-a61f-af3a37d9d21b",
+        "position": 1,
+        "label": "Éviter les risques"
+       },
+       {
+        "id": "df609892-24ed-5a25-b24c-ff62aaaa28ad",
+        "position": 2,
+        "label": "Combattre les risques à la source"
+       },
+       {
+        "id": "6ecbaa21-c456-59c3-9b8f-74a8bac99f76",
+        "position": 3,
+        "label": "Privilégier les protections collectives"
+       },
+       {
+        "id": "9196ed97-1e32-5a2e-9b01-08d1ebc0886d",
+        "position": 4,
+        "label": "Compter uniquement sur les EPI"
+       }
+      ],
+      "correct": [
+       "72c89594-4104-5cb5-a61f-af3a37d9d21b",
+       "df609892-24ed-5a25-b24c-ff62aaaa28ad",
+       "6ecbaa21-c456-59c3-9b8f-74a8bac99f76"
+      ],
+      "explanation": "Les protections collectives passent avant les protections individuelles."
+     },
+     {
+      "id": "d51944a7-c5b0-5d0c-8f3b-f2e1ed84f383",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Les équipements de protection individuelle sont fournis gratuitement par l'employeur.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "04d95c88-1063-539e-ad81-23817da09de0",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "5df279e2-4d90-5e49-a05c-fb8fef6efa4c",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "04d95c88-1063-539e-ad81-23817da09de0"
+      ],
+      "explanation": "Vrai : l'employeur les fournit, veille à leur état, et le salarié doit les porter."
+     }
+    ]
+   }
+  },
+  {
+   "id": "8b81d8a2-ac9e-5e5b-8f7d-9479da2fe49b",
+   "position": 4,
+   "title": "La paie",
+   "description": "Bulletin de paie, cotisations et contrôle de la paie.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "cf48f9b0-592e-5da9-ad6a-608781ed1e55",
+     "slug": "bulletin",
+     "title": "Lire un bulletin de paie",
+     "summary": "Structure, brut, SMIC, net.",
+     "content_md": "## Le bulletin de paie\n\nLe **bulletin de paie** (ou fiche de paie) est remis au salarié à chaque versement de salaire. Il détaille le calcul de la rémunération, des cotisations et du net à payer. L'employeur peut le remettre sous **format électronique**, sauf opposition du salarié. Le salarié doit pouvoir le consulter pendant de nombreuses années ; il est utile pour ses droits (retraite, chômage).\n\n## La structure d'un bulletin\n\nLe bulletin de paie suit une présentation **simplifiée et harmonisée**, organisée en grands blocs :\n\n```text\n1. En-tête : employeur (raison sociale, SIRET, code APE), salarié (nom, emploi, classification),\n   convention collective, période de paie\n2. Rémunération brute : salaire de base, heures supplémentaires, primes, absences\n3. Cotisations et contributions sociales, regroupées par risque :\n   santé, accidents du travail, retraite, famille, assurance chômage, CSG/CRDS...\n4. Net social et net à payer avant impôt\n5. Impôt sur le revenu prélevé à la source (taux, montant)\n6. Net à payer, date de paiement\n7. Informations complémentaires : congés payés acquis et pris, coût total pour l'employeur,\n   allègements de cotisations\n```\n\n## Le salaire brut\n\nLe **salaire brut** comprend :\n\n- le **salaire de base** (salaire mensuel convenu) ;\n- les **heures supplémentaires** majorées ;\n- les **primes** (prime d'ancienneté, prime de froid, prime de nuit, selon la convention collective et le contrat) ;\n- les **avantages en nature** (véhicule de fonction utilisé à titre privé, logement) ;\n- moins les **retenues pour absence** non rémunérée.\n\n## La mensualisation\n\nPour un salarié à temps plein, le salaire de base est **mensualisé** : il est identique chaque mois, quel que soit le nombre de jours du mois. 35 heures par semaine correspondent à **151,67 heures** par mois (35 x 52 / 12).\n\n```text\nTaux horaire brut : 13 € → salaire mensuel de base = 151,67 x 13 = 1 971,71 €\n```\n\n## Le SMIC et les minima conventionnels\n\nLe salaire ne peut pas être inférieur au **SMIC** (salaire minimum interprofessionnel de croissance), revalorisé au moins une fois par an, ni aux **minima** prévus par la convention collective pour la classification du salarié. Camille vérifie les montants à jour sur service-public.fr et dans la grille de la convention collective.\n\n## Le net à payer\n\nLe salarié ne perçoit pas son salaire brut. Le passage du brut au net comporte deux étapes :\n\n1. Le **brut** moins les **cotisations salariales** donne le **net à payer avant impôt**.\n2. Ce net moins le **prélèvement à la source** de l'impôt sur le revenu donne le **net à payer**, versé sur le compte du salarié.\n\n## Le net social\n\nLe bulletin mentionne aussi un **montant net social**, utilisé notamment pour le calcul de certaines prestations sociales (comme la prime d'activité ou le RSA), afin de simplifier les démarches des salariés.\n\n## À retenir\n\n- Le bulletin de paie, remis à chaque paie, peut être électronique sauf opposition du salarié.\n- Il présente l'en-tête, le brut, les cotisations par risque, le net, l'impôt prélevé à la source et les congés.\n- Le brut comprend salaire de base, heures supplémentaires, primes, avantages, moins les absences.\n- Temps plein mensualisé = 151,67 heures ; le salaire respecte le SMIC et les minima conventionnels.\n\n## Exercices\n\n### Exercice 1 — Calculer un salaire brut\n\nMehdi a un taux horaire brut de 13 €, à temps plein. Ce mois-ci, il a effectué 8 heures supplémentaires majorées à 25 % et perçoit une prime de froid de 60 €. Calculez son salaire brut.\n\n```solution-text\nSalaire de base : 151,67 x 13 = 1 971,71 €.\nHeures supplémentaires : 8 x 13 x 1,25 = 130 €.\nPrime de froid : 60 €.\nSalaire brut = 1 971,71 + 130 + 60 = 2 161,71 €.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "c45465f9-4e56-5162-afa5-03464473a94b",
+     "slug": "cotisations",
+     "title": "Les cotisations sociales",
+     "summary": "Risques, brut au net, coût employeur, DSN.",
+     "content_md": "## Les cotisations sociales\n\nLes **cotisations sociales** financent la protection sociale : santé, retraite, famille, chômage, accidents du travail. Elles sont calculées sur le salaire brut, avec une part à la charge du **salarié** (déduite de son brut) et une part à la charge de l'**employeur** (qui s'ajoute au brut).\n\n## Les principales cotisations\n\n| Risque | Ce qu'elle finance | Part salariale | Part patronale |\n|---|---|---|---|\n| Santé (maladie, maternité) | Remboursements de soins, indemnités | Non (en général) | Oui |\n| Accidents du travail | Soins et indemnités des accidents | Non | Oui, taux propre à l'entreprise |\n| Retraite de base et complémentaire | Pensions de retraite | Oui | Oui |\n| Famille | Allocations familiales | Non | Oui |\n| Assurance chômage | Allocations des demandeurs d'emploi | Non (en général) | Oui |\n| CSG / CRDS | Financement de la protection sociale et de la dette sociale | Oui | Non |\n| Complémentaire santé, prévoyance | Mutuelle et prévoyance collectives | Oui | Oui (au moins 50 % pour la mutuelle) |\n\nLes taux évoluent régulièrement et certains dépendent de **plafonds** (le plafond de la Sécurité sociale) ou de la taille de l'entreprise. Les logiciels de paie appliquent les taux à jour ; Camille ne les calcule pas à la main mais sait les vérifier.\n\n## La CSG et la CRDS\n\nLa **CSG** (contribution sociale généralisée) et la **CRDS** (contribution au remboursement de la dette sociale) sont calculées sur une base légèrement différente du brut (98,25 % du salaire dans la plupart des cas). Une partie de la CSG est **déductible** du revenu imposable, l'autre non.\n\n## Les allègements de cotisations\n\nDes **réductions de cotisations patronales** s'appliquent sur les bas salaires, notamment autour du SMIC. Elles diminuent le coût du travail pour l'employeur. Leur mode de calcul a été réformé à plusieurs reprises ; le logiciel de paie les intègre.\n\n## Du brut au net : ordre de grandeur\n\nPour un salarié non-cadre du secteur privé, les cotisations salariales représentent en général **environ 20 à 25 %** du salaire brut. Le net avant impôt correspond donc à environ **75 à 80 %** du brut.\n\n```text\nSalaire brut : 2 000 €\nCotisations salariales (environ 22 %) : -440 €\nNet à payer avant impôt : environ 1 560 €\nPrélèvement à la source (taux personnalisé 3 %) : -47 €\nNet versé : environ 1 513 €\n```\n\n## Le coût employeur\n\nLe **coût total** pour l'employeur comprend le salaire brut et les cotisations patronales, diminuées des allègements. Ce montant figure sur le bulletin.\n\n```text\nCoût employeur = salaire brut + cotisations patronales - allègements\n```\n\n## La déclaration sociale nominative\n\nChaque mois, l'employeur transmet la **déclaration sociale nominative** (DSN), générée par le logiciel de paie. Elle remplace la plupart des déclarations sociales : elle communique aux organismes (URSSAF, caisses de retraite, assurance maladie, administration fiscale, France Travail) les rémunérations, les cotisations et les événements (arrêts maladie, fins de contrat). L'employeur verse ensuite les cotisations aux échéances.\n\n## À retenir\n\n- Les cotisations financent santé, retraite, famille, chômage et accidents du travail.\n- Elles ont une part salariale (déduite du brut) et une part patronale (ajoutée au coût).\n- Le net avant impôt représente environ 75 à 80 % du brut pour un non-cadre ; les taux évoluent.\n- Coût employeur = brut + cotisations patronales - allègements ; la DSN est transmise chaque mois.\n\n## Exercices\n\n### Exercice 1 — Brut, net et coût\n\nUn salarié a un salaire brut de 2 400 €. En retenant des cotisations salariales de 22 %, des cotisations patronales de 30 % et des allègements de 100 €, estimez son net avant impôt et le coût employeur.\n\n```solution-text\nCotisations salariales : 2 400 x 0,22 = 528 € ; net avant impôt = 2 400 - 528 = 1 872 €.\nCotisations patronales : 2 400 x 0,30 = 720 € ; coût employeur = 2 400 + 720 - 100 = 3 020 €.\nCes taux sont des ordres de grandeur : le logiciel de paie applique les taux réels en vigueur.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "582cdef6-9f1a-5e7a-a625-9b5aa0c3bf87",
+     "slug": "controle-paie",
+     "title": "Préparer et contrôler la paie",
+     "summary": "Calendrier, variables, contrôles.",
+     "content_md": "## Préparer et contrôler la paie\n\nLa paie est une activité **régulière**, **sensible** et **contrôlée** : une erreur touche directement le salarié et peut entraîner des redressements. Chez Fraîcheur Express, la paie est réalisée avec un logiciel ; Camille prépare les éléments variables et vérifie les bulletins avant leur validation par Sophie.\n\n## Le calendrier de paie\n\n```text\nJ-10 : collecte des éléments variables (heures supplémentaires, absences, primes, entrées et sorties)\nJ-7  : saisie dans le logiciel\nJ-5  : contrôle des bulletins\nJ-3  : validation par la responsable, ordre de virement\nJ    : versement des salaires\nPuis : transmission de la DSN et paiement des cotisations aux échéances\n```\n\nLes salaires doivent être versés au moins **une fois par mois** pour les salariés mensualisés, à date fixe.\n\n## Les éléments variables\n\nChaque mois, Camille collecte auprès des managers et des outils de pointage :\n\n- les **heures supplémentaires** et les heures de nuit ;\n- les **absences** : congés payés, maladie, accidents du travail, absences injustifiées ;\n- les **primes** et indemnités du mois ;\n- les **entrées et sorties** de salariés ;\n- les changements de situation (nouveau taux, changement de poste, temps partiel).\n\n## Les retenues pour absence\n\nUne absence non rémunérée réduit le salaire. Plusieurs méthodes de calcul existent (heures réelles du mois, jours ouvrés, jours ouvrables, jours calendaires) ; la jurisprudence impose une méthode qui ne pénalise pas le salarié de manière disproportionnée. La méthode des **heures réelles** est fréquemment utilisée :\n\n```text\nSalaire mensuel : 1 971,71 € ; horaire réel du mois : 161 heures (23 jours x 7 heures)\nAbsence injustifiée d'un jour (7 heures)\nRetenue = 1 971,71 x 7 / 161 ≈ 85,73 €\n```\n\n## Les points de contrôle\n\nAvant validation, Camille vérifie systématiquement :\n\n- les **informations du salarié** : nom, poste, classification, date d'entrée ;\n- le **salaire de base**, comparé au SMIC et aux minima conventionnels ;\n- les **heures supplémentaires** et leur majoration ;\n- les **absences** et leur traitement (indemnités journalières, maintien de salaire) ;\n- le **taux du prélèvement à la source** transmis par l'administration ;\n- les **congés payés** acquis et pris ;\n- la cohérence avec le **mois précédent** : un écart important doit avoir une explication.\n\n## Les erreurs fréquentes\n\n- Une prime oubliée ou versée deux fois.\n- Une absence non déduite, ou déduite deux fois.\n- Un changement de taux horaire non saisi.\n- Un salarié sorti qui reçoit encore un salaire.\n- Une heure supplémentaire non majorée.\n\nEn cas d'erreur, l'employeur régularise sur le bulletin suivant. Le salarié dispose d'un délai pour réclamer un rappel de salaire (trois ans en règle générale).\n\n## La confidentialité\n\nLa paie contient des informations très personnelles. Les bulletins sont remis individuellement, les fichiers sont protégés, et seules les personnes habilitées y ont accès. Camille ne communique jamais d'information sur le salaire d'un collègue.\n\n## À retenir\n\n- La paie suit un calendrier : collecte des variables, saisie, contrôle, validation, versement, DSN.\n- Les éléments variables (heures, absences, primes, entrées et sorties) sont collectés chaque mois.\n- Les retenues pour absence suivent une méthode qui ne pénalise pas excessivement le salarié.\n- Contrôles systématiques, régularisation des erreurs et stricte confidentialité.\n\n## Exercices\n\n### Exercice 1 — Contrôler un bulletin\n\nEn comparant le bulletin de Léa à celui du mois précédent, Camille constate que son net a augmenté de 400 € sans raison apparente. Quelles vérifications fait-elle ?\n\n```solution-text\nElle vérifie les éléments variables du mois : heures supplémentaires saisies, primes exceptionnelles\n(une prime versée deux fois ?), absences non déduites, changement de taux horaire ou de classification,\nrégularisation d'un mois précédent, taux de prélèvement à la source modifié. Elle compare avec les\nrelevés de pointage et les informations transmises par le manager. Si c'est une erreur, elle la corrige\navant validation ; sinon, elle note l'explication.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "229ea283-e5ec-5c4f-9adc-56d96b1cb312",
+    "title": "Quiz — La paie",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "f3d820a3-ba67-51c8-ad3f-c5292989afdb",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Combien d'heures mensuelles correspondent à 35 heures par semaine ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6c41ddcc-44ff-5c90-adf2-4f9c34a97ba0",
+        "position": 1,
+        "label": "140"
+       },
+       {
+        "id": "19683784-77dd-5e0b-acb5-a008fa3426f0",
+        "position": 2,
+        "label": "151,67"
+       },
+       {
+        "id": "bc297602-27cc-5aa4-84d8-26730a3cf7d3",
+        "position": 3,
+        "label": "160"
+       },
+       {
+        "id": "025bf4db-cf6e-596e-98dc-45892c5b492a",
+        "position": 4,
+        "label": "175"
+       }
+      ],
+      "correct": [
+       "19683784-77dd-5e0b-acb5-a008fa3426f0"
+      ],
+      "explanation": "35 x 52 / 12 = 151,67 heures, base de la mensualisation."
+     },
+     {
+      "id": "a9cd1e16-5fb1-5e11-98af-ab8e2d91c8b9",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Le salaire ne peut pas être inférieur :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "05efbf6e-eae0-5b3c-b7b0-0bc68e1a25d0",
+        "position": 1,
+        "label": "Au salaire moyen"
+       },
+       {
+        "id": "eb91bc37-1561-5737-a124-7bf75802d06d",
+        "position": 2,
+        "label": "Au SMIC et aux minima conventionnels"
+       },
+       {
+        "id": "742f89ee-2a71-57df-b940-9af047583458",
+        "position": 3,
+        "label": "Au salaire du manager"
+       },
+       {
+        "id": "325cf5d0-f0cf-506b-a13b-f9744b01fdef",
+        "position": 4,
+        "label": "À 1 000 €"
+       }
+      ],
+      "correct": [
+       "eb91bc37-1561-5737-a124-7bf75802d06d"
+      ],
+      "explanation": "On vérifie les montants à jour et la grille de la convention collective."
+     },
+     {
+      "id": "d19c9004-67e9-5ba8-b842-f68a5c2f256d",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Comment passe-t-on du brut au net avant impôt ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "74394d3f-f839-51d7-a6d4-5fa0fd0ed361",
+        "position": 1,
+        "label": "En ajoutant les cotisations patronales"
+       },
+       {
+        "id": "ac1fcb03-de00-5f83-b131-477082488756",
+        "position": 2,
+        "label": "En retirant les cotisations salariales"
+       },
+       {
+        "id": "23289b29-8a24-5395-affe-c905d5b3662e",
+        "position": 3,
+        "label": "En retirant l'impôt"
+       },
+       {
+        "id": "ad22674f-a6a3-5287-8b4e-c80bac2ad15d",
+        "position": 4,
+        "label": "En divisant par deux"
+       }
+      ],
+      "correct": [
+       "ac1fcb03-de00-5f83-b131-477082488756"
+      ],
+      "explanation": "L'impôt prélevé à la source est ensuite déduit pour obtenir le net versé."
+     },
+     {
+      "id": "1e5e1ae3-5148-5f04-bc9b-47ef172487d2",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Pour un non-cadre, le net avant impôt représente environ :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d1396b32-f6cd-58e9-ac01-2d567bd3fa4b",
+        "position": 1,
+        "label": "50 % du brut"
+       },
+       {
+        "id": "92cb44da-24b2-5ea4-97fd-3b15174e6196",
+        "position": 2,
+        "label": "75 à 80 % du brut"
+       },
+       {
+        "id": "16f05e35-baa6-5f1f-9ffb-799a282b692e",
+        "position": 3,
+        "label": "95 % du brut"
+       },
+       {
+        "id": "60b6e008-3694-524b-b6ef-fe372e721dc4",
+        "position": 4,
+        "label": "Plus que le brut"
+       }
+      ],
+      "correct": [
+       "92cb44da-24b2-5ea4-97fd-3b15174e6196"
+      ],
+      "explanation": "C'est un ordre de grandeur ; les taux réels dépendent de la situation."
+     },
+     {
+      "id": "8b7e30b3-efac-5540-b251-0ddb740ecc27",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que comprend le coût employeur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0d9d2809-4dea-5694-b0a8-e2e39016452d",
+        "position": 1,
+        "label": "Le net"
+       },
+       {
+        "id": "3a7a2939-ee3e-54df-815e-7aca90a58570",
+        "position": 2,
+        "label": "Le brut + les cotisations patronales - les allègements"
+       },
+       {
+        "id": "31e64d35-b7e2-51c6-bf09-d7e731668bff",
+        "position": 3,
+        "label": "Le brut uniquement"
+       },
+       {
+        "id": "9fa7a2c7-078d-57a7-a4a8-f81b3eba9223",
+        "position": 4,
+        "label": "Le net + l'impôt"
+       }
+      ],
+      "correct": [
+       "3a7a2939-ee3e-54df-815e-7aca90a58570"
+      ],
+      "explanation": "Ce montant figure sur le bulletin de paie."
+     },
+     {
+      "id": "4083266b-0261-5d07-8f2f-28d65de27bb5",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Qu'est-ce que la DSN ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "073686e3-48f9-5b1c-9b50-491d545fb58d",
+        "position": 1,
+        "label": "Un contrat"
+       },
+       {
+        "id": "6161b3df-8179-5a8f-aafc-4be583201c0f",
+        "position": 2,
+        "label": "La déclaration sociale nominative transmise chaque mois"
+       },
+       {
+        "id": "a7066ca1-ef66-511c-bf35-6ddcc7745bf7",
+        "position": 3,
+        "label": "Une prime"
+       },
+       {
+        "id": "cd55aaf8-cfdc-57f2-a2ac-a1c78244d75f",
+        "position": 4,
+        "label": "Un congé"
+       }
+      ],
+      "correct": [
+       "6161b3df-8179-5a8f-aafc-4be583201c0f"
+      ],
+      "explanation": "Elle communique rémunérations, cotisations et événements aux organismes."
+     },
+     {
+      "id": "2da273ba-b961-537f-867c-597d970a4cf8",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Quels éléments variables Camille collecte-t-elle chaque mois ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b38194a2-aa73-501b-83b2-c8d19532edda",
+        "position": 1,
+        "label": "Heures supplémentaires"
+       },
+       {
+        "id": "e37d7405-4f82-547e-91c8-86b5a20dcc39",
+        "position": 2,
+        "label": "Absences"
+       },
+       {
+        "id": "37c349e5-453c-5452-9859-de490caac694",
+        "position": 3,
+        "label": "Primes"
+       },
+       {
+        "id": "0fef63a8-d5f5-5942-a5f9-b046de20f9ed",
+        "position": 4,
+        "label": "Les préférences alimentaires"
+       }
+      ],
+      "correct": [
+       "b38194a2-aa73-501b-83b2-c8d19532edda",
+       "e37d7405-4f82-547e-91c8-86b5a20dcc39",
+       "37c349e5-453c-5452-9859-de490caac694"
+      ],
+      "explanation": "S'y ajoutent les entrées et sorties et les changements de situation."
+     },
+     {
+      "id": "ad64c952-0ab5-56ae-bed9-e95add3f6a98",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que vérifier si le net d'un salarié augmente fortement sans raison ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c62959ef-5d84-5c49-998d-99b54b0d74cf",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "0a0aba5c-2063-598b-a08b-a49a16292a11",
+        "position": 2,
+        "label": "Les éléments variables : primes, heures, absences, taux"
+       },
+       {
+        "id": "65b4aa4f-61a1-5e78-a9fc-f729b5424466",
+        "position": 3,
+        "label": "Uniquement le nom"
+       },
+       {
+        "id": "516875ad-5ae0-5f18-95ee-4781b695bcef",
+        "position": 4,
+        "label": "Le logo"
+       }
+      ],
+      "correct": [
+       "0a0aba5c-2063-598b-a08b-a49a16292a11"
+      ],
+      "explanation": "Une erreur doit être corrigée avant validation."
+     },
+     {
+      "id": "ace07b77-2fbb-51ff-8850-51bc71796274",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment corriger une erreur de paie ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "52a3b9b9-ed6b-533e-b8f6-1204c6c7761c",
+        "position": 1,
+        "label": "L'ignorer"
+       },
+       {
+        "id": "b14bb5ea-f447-5359-9d75-a36a93d4a623",
+        "position": 2,
+        "label": "La régulariser sur le bulletin suivant"
+       },
+       {
+        "id": "89be31c0-6129-5c41-bff8-074d85e7cdb4",
+        "position": 3,
+        "label": "Licencier le salarié"
+       },
+       {
+        "id": "d8d42902-bab0-58cf-bd54-aba6516044c9",
+        "position": 4,
+        "label": "Supprimer le bulletin"
+       }
+      ],
+      "correct": [
+       "b14bb5ea-f447-5359-9d75-a36a93d4a623"
+      ],
+      "explanation": "Le salarié dispose en général de trois ans pour réclamer un rappel de salaire."
+     },
+     {
+      "id": "2532010c-a704-5004-9ea9-f54509175bcf",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Le bulletin de paie peut-il être électronique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2c14442a-e873-57ed-a795-64be7e95e616",
+        "position": 1,
+        "label": "Non, jamais"
+       },
+       {
+        "id": "3d822214-2ebe-5104-955f-a675d104144d",
+        "position": 2,
+        "label": "Oui, sauf opposition du salarié"
+       },
+       {
+        "id": "80e6aa5d-11d0-5b85-a6fd-8afdd8ecbb8b",
+        "position": 3,
+        "label": "Seulement pour les cadres"
+       },
+       {
+        "id": "05a01bbd-9836-5f97-a2f1-cdc57c7b189e",
+        "position": 4,
+        "label": "Seulement en cas d'accord du CSE"
+       }
+      ],
+      "correct": [
+       "3d822214-2ebe-5104-955f-a675d104144d"
+      ],
+      "explanation": "Le salarié doit pouvoir le consulter pendant de longues années."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2d7835be-c4fe-5c19-b56d-0c5871470097",
+   "position": 5,
+   "title": "Évolution et fin du contrat",
+   "description": "Formation, vie du contrat, dialogue social et fin du contrat.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "172c891e-6c3e-5c0d-a1d8-a83338cd4871",
+     "slug": "formation",
+     "title": "Formation et compétences",
+     "summary": "Plan, CPF, entretien professionnel.",
+     "content_md": "## La formation et le développement des compétences\n\nLa formation permet aux salariés de **s'adapter** à leur poste, de **développer** leurs compétences et d'**évoluer**. L'employeur a une obligation d'**adaptation** des salariés à leur poste de travail et de maintien de leur **capacité à occuper un emploi**.\n\n## Le plan de développement des compétences\n\nLe **plan de développement des compétences** rassemble les actions de formation organisées à l'initiative de l'employeur. Chez Fraîcheur Express, il comprend notamment :\n\n- les formations **obligatoires** liées à la sécurité : conduite de chariots élévateurs (avec autorisation de conduite délivrée par l'employeur, souvent après un CACES), sauveteur secouriste du travail, formations réglementaires des conducteurs routiers ;\n- les formations d'**adaptation** : nouveau logiciel de gestion d'entrepôt ;\n- les formations de **développement** : management pour les chefs d'équipe.\n\nLes formations obligatoires suivies sur le temps de travail constituent du temps de travail effectif et sont rémunérées.\n\n## Le compte personnel de formation\n\nChaque salarié dispose d'un **compte personnel de formation** (CPF), alimenté en euros chaque année, qu'il peut utiliser pour suivre une formation **certifiante** de son choix (diplôme, titre professionnel, certification, permis de conduire, bilan de compétences, VAE…). Il gère son compte sur le site **moncompteformation.gouv.fr**. Une participation financière du titulaire peut être demandée selon les règles en vigueur. Si la formation a lieu sur le temps de travail, l'accord de l'employeur est nécessaire.\n\n## L'entretien professionnel\n\nL'**entretien professionnel** est obligatoire. Il est consacré aux **perspectives d'évolution** du salarié (qualifications, emploi, formation) et non à l'évaluation de son travail. Il a lieu à une périodicité fixée par la loi (et pouvant être aménagée par accord), et à la reprise après certaines absences longues (congé maternité, congé parental, arrêt de longue maladie…). Tous les six ans, un **état des lieux récapitulatif** du parcours du salarié est réalisé. Le cadre de cet entretien a fait l'objet de réformes récentes : Camille vérifie le calendrier applicable.\n\n## Les autres dispositifs\n\n- La **validation des acquis de l'expérience** (VAE) : obtenir tout ou partie d'un diplôme grâce à son expérience.\n- Le **bilan de compétences** : faire le point sur ses compétences et construire un projet professionnel.\n- La **reconversion** ou promotion par alternance (Pro-A) et les **projets de transition professionnelle**, pour changer de métier.\n\n## Les opérateurs\n\nLes **opérateurs de compétences** (OPCO) accompagnent les entreprises, notamment les plus petites, dans leurs besoins de formation et financent certaines actions (alternance, formations dans les entreprises de moins de 50 salariés). Les entreprises versent une contribution à la formation professionnelle.\n\n## Construire le plan\n\nCamille recense les besoins à partir des entretiens professionnels, des obligations réglementaires, des projets de l'entreprise (nouvel entrepôt, nouveaux véhicules) et des demandes des managers. Elle priorise, établit un calendrier et un budget, et consulte le CSE comme le prévoit la loi.\n\n## À retenir\n\n- L'employeur doit adapter les salariés à leur poste et maintenir leur employabilité.\n- Le plan de développement des compétences inclut formations obligatoires, d'adaptation et de développement.\n- Le CPF finance des formations certifiantes choisies par le salarié.\n- L'entretien professionnel, obligatoire, porte sur les perspectives d'évolution ; VAE, bilan de compétences et OPCO complètent le dispositif.\n\n## Exercices\n\n### Exercice 1 — Orienter un salarié\n\nKarim, préparateur depuis quatre ans, souhaite devenir chef d'équipe et, à terme, passer le permis poids lourd. Quels dispositifs Camille peut-elle lui présenter ?\n\n```solution-text\nPour devenir chef d'équipe : une formation au management d'équipe dans le plan de développement des\ncompétences, à l'initiative de l'employeur, en lien avec un projet d'évolution discuté lors de\nl'entretien professionnel.\nPour le permis poids lourd : son CPF, qui peut financer des formations au permis, éventuellement\ncomplété par l'entreprise si ce permis répond à un besoin (chauffeurs) ; ou une formation prise en\ncharge dans le plan si l'entreprise souhaite le faire évoluer vers un poste de chauffeur.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "78cf1d72-3c6e-5160-95c7-33b5f992783b",
+     "slug": "vie-contrat",
+     "title": "Vie du contrat et dialogue social",
+     "summary": "Modification, discipline, CSE.",
+     "content_md": "## La vie du contrat et le dialogue social\n\nAu fil du temps, la relation de travail évolue : changements de poste, de lieu, d'horaires, discipline. La fonction RH accompagne ces évolutions dans le respect des règles et du dialogue social.\n\n## Modifier le contrat ou les conditions de travail\n\nOn distingue :\n\n- la **modification du contrat de travail** (rémunération, qualification, durée du travail, changement important de lieu hors clause de mobilité valable) : elle nécessite l'**accord** du salarié, en principe formalisé par un avenant ;\n- le **changement des conditions de travail** (horaires dans la même amplitude, tâches correspondant à la qualification, déménagement dans le même secteur géographique) : il relève du pouvoir de direction de l'employeur.\n\nLa frontière entre les deux est parfois délicate : Camille s'appuie sur la jurisprudence et, en cas de doute, sur un conseil juridique.\n\n## Le pouvoir disciplinaire\n\nL'employeur peut sanctionner un **comportement fautif** (non-respect des règles de sécurité, retards répétés, insubordination). Les sanctions possibles figurent dans le **règlement intérieur** : avertissement, blâme, mise à pied disciplinaire, mutation, rétrogradation, licenciement.\n\nLa procédure est encadrée :\n\n- l'employeur dispose d'un **délai de deux mois** à partir du jour où il a connaissance des faits pour engager une procédure ;\n- pour les sanctions autres qu'un simple avertissement, il convoque le salarié à un **entretien préalable**, où celui-ci peut se faire assister ;\n- la sanction est **notifiée par écrit** et motivée, dans les délais légaux ;\n- la sanction doit être **proportionnée** à la faute ; les sanctions pécuniaires (amendes) sont interdites.\n\n## Le comité social et économique\n\nDans les entreprises d'au moins **11 salariés**, des représentants du personnel sont élus au **comité social et économique** (CSE). Ses attributions dépendent de l'effectif :\n\n- de 11 à 49 salariés : présenter les réclamations individuelles et collectives, contribuer à la santé et à la sécurité ;\n- à partir de 50 salariés : attributions plus larges, avec la personnalité civile, l'information et la consultation sur la marche de l'entreprise (organisation, formation, conditions de travail…), un budget de fonctionnement et un budget des activités sociales et culturelles.\n\nFraîcheur Express, avec 45 salariés, a un CSE dont les membres présentent les réclamations des salariés et participent à la prévention des risques. Camille prépare les réunions avec la direction.\n\n## La négociation collective\n\nLes **accords d'entreprise** sont négociés avec les **délégués syndicaux** ou, à défaut, selon des modalités adaptées à la taille de l'entreprise (élus du CSE, salariés mandatés, consultation des salariés dans les plus petites entreprises). Ils portent sur des sujets comme le temps de travail, la rémunération, l'égalité professionnelle, la qualité de vie au travail.\n\n## L'égalité professionnelle\n\nL'employeur doit assurer l'**égalité de rémunération** entre les femmes et les hommes pour un même travail ou un travail de valeur égale. Les entreprises d'au moins 50 salariés calculent et publient chaque année un **index de l'égalité professionnelle**. Les règles européennes de **transparence salariale** renforcent progressivement ces obligations.\n\n## À retenir\n\n- Modifier un élément du contrat exige l'accord du salarié ; changer les conditions de travail relève du pouvoir de direction.\n- La sanction disciplinaire suit une procédure : délai de deux mois, entretien préalable, notification écrite, proportionnalité.\n- Le CSE existe dès 11 salariés ; ses attributions s'élargissent à partir de 50.\n- Les accords d'entreprise se négocient selon la taille de l'entreprise ; l'égalité professionnelle est une obligation.\n\n## Exercices\n\n### Exercice 1 — Modification ou changement ?\n\nPour chaque situation, indiquez s'il s'agit d'une modification du contrat (accord nécessaire) ou d'un changement des conditions de travail : (a) passer Mehdi de 35 à 28 heures par semaine ; (b) décaler l'horaire d'une équipe de 5 h – 12 h à 5 h 30 – 12 h 30 ; (c) réduire le salaire de base de Léa.\n\n```solution-text\n(a) Modification du contrat : la durée du travail est un élément du contrat ; l'accord de Mehdi est\nnécessaire, formalisé par un avenant.\n(b) En principe un changement des conditions de travail, relevant du pouvoir de direction, si cela reste\ndans une amplitude comparable et sans bouleverser la vie personnelle (sous réserve des stipulations du\ncontrat).\n(c) Modification du contrat : la rémunération ne peut pas être réduite sans l'accord de la salariée.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "c75836be-5295-56d7-b1f0-c3c03eae5c80",
+     "slug": "fin-contrat",
+     "title": "La fin du contrat et mini-projet",
+     "summary": "Ruptures, indemnités, documents.",
+     "content_md": "## La fin du contrat de travail\n\nLe contrat de travail peut prendre fin de plusieurs façons, chacune avec ses règles. La fonction RH doit les connaître pour sécuriser chaque départ.\n\n## Les principaux modes de rupture\n\n| Mode | Initiative | Points clés |\n|---|---|---|\n| **Démission** | Salarié | Volonté claire et non équivoque ; préavis selon la convention collective |\n| **Rupture conventionnelle** | Commune (CDI) | Entretien(s), convention signée, délai de rétractation, homologation par l'administration, indemnité au moins égale à l'indemnité légale de licenciement |\n| **Licenciement pour motif personnel** | Employeur | Cause réelle et sérieuse (insuffisance professionnelle, faute), procédure : convocation, entretien préalable, notification motivée |\n| **Licenciement pour motif économique** | Employeur | Difficultés économiques, mutations technologiques, réorganisation, cessation d'activité ; obligations de reclassement et procédures spécifiques |\n| **Fin de CDD** | Automatique | À l'échéance du terme ; indemnité de fin de contrat sauf exceptions |\n| **Départ ou mise à la retraite** | Salarié ou employeur | Conditions d'âge et indemnités propres |\n\n## Le préavis\n\nSauf faute grave ou lourde, ou dispense, un **préavis** s'applique en cas de démission ou de licenciement. Sa durée dépend de l'ancienneté, de la loi, de la convention collective et du contrat. Si l'employeur dispense le salarié de préavis, il doit lui verser une **indemnité compensatrice**.\n\n## Les indemnités\n\nSelon le mode de rupture, le salarié peut percevoir :\n\n- l'**indemnité légale (ou conventionnelle) de licenciement**, à partir d'une certaine ancienneté, sauf faute grave ou lourde ;\n- l'**indemnité compensatrice de congés payés** pour les congés acquis et non pris ;\n- l'**indemnité compensatrice de préavis** si le préavis n'est pas effectué à la demande de l'employeur ;\n- l'**indemnité de fin de contrat** pour un CDD, sauf exceptions ;\n- l'**indemnité spécifique de rupture conventionnelle**.\n\n## Les documents de fin de contrat\n\nÀ la fin du contrat, l'employeur remet au salarié :\n\n- le **certificat de travail** (dates d'entrée et de sortie, emplois occupés) ;\n- l'**attestation destinée à France Travail**, transmise de manière dématérialisée, qui permet l'étude des droits à l'allocation chômage ;\n- le **reçu pour solde de tout compte**, qui récapitule les sommes versées.\n\nIl effectue aussi les démarches liées à la **portabilité** de la mutuelle et de la prévoyance : le salarié qui bénéficie de l'assurance chômage peut conserver ces garanties pendant une durée limitée.\n\n## L'entretien de départ\n\nCamille propose un **entretien de départ** aux salariés qui démissionnent : pourquoi partent-ils ? Qu'auraient-ils aimé voir changer ? Ces retours aident à améliorer l'organisation, l'intégration et la fidélisation. Elle suit le **taux de rotation** (turnover) et ses causes.\n\n## Le contentieux\n\nUn salarié qui conteste la rupture de son contrat peut saisir le **conseil de prud'hommes**, dans des délais de prescription fixés par la loi. Une procédure respectée, des motifs réels et des écrits précis sont la meilleure protection de l'employeur. Pour les licenciements, Camille s'appuie systématiquement sur la direction et, si besoin, sur un conseil juridique.\n\n## À retenir\n\n- Démission, rupture conventionnelle, licenciement personnel ou économique, fin de CDD, retraite : chaque mode a ses règles.\n- Préavis, indemnités de licenciement, de congés payés et de fin de contrat selon les cas.\n- Certificat de travail, attestation France Travail et reçu pour solde de tout compte sont remis au salarié.\n- L'entretien de départ aide à fidéliser ; une procédure respectée protège en cas de contentieux.\n\n## Exercices\n\n### Exercice 1 — Les documents de fin de contrat\n\nLe CDD de Yanis se termine vendredi, sans proposition de CDI. Listez ce que Camille doit préparer.\n\n```solution-text\n1. Le dernier bulletin de paie, avec l'indemnité de fin de contrat (si aucune exception ne s'applique)\n   et l'indemnité compensatrice des congés payés acquis et non pris.\n2. Le certificat de travail.\n3. L'attestation destinée à France Travail, transmise de façon dématérialisée.\n4. Le reçu pour solde de tout compte.\n5. L'information sur la portabilité de la mutuelle et de la prévoyance.\n6. La mise à jour du registre unique du personnel (date de sortie) et la DSN.\n```\n\n## Mini-projet de synthèse\n\nPréparez le **parcours RH complet** d'un nouveau chauffeur-livreur chez Fraîcheur Express : fiche de poste et annonce non discriminatoire, grille d'entretien, choix du contrat, check-list des formalités d'embauche, programme du premier jour, calcul de son salaire brut un mois avec heures supplémentaires, deux risques du document unique pour son poste, et un plan de formation pour sa première année.\n\n```solution-text\nUn parcours réussi comprend : une fiche de poste précise et une annonce « H/F » sans critère\ndiscriminatoire ; une grille d'entretien identique pour tous, fondée sur des exemples concrets et une mise\nen situation ; un CDI (besoin permanent) avec période d'essai prévue au contrat ; la DPAE avant l'arrivée,\nle registre, la visite d'information et de prévention, la mutuelle ; un premier jour avec formation\nsécurité ; un calcul de paie correct (151,67 h, majoration des heures supplémentaires) ; les risques routier\net de manutention avec leurs actions ; un plan de formation (conduite préventive, gestes et postures,\nsauveteur secouriste).\n```",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "40a8716a-68cc-5bca-a262-48d974773877",
+    "title": "Quiz — Évolution et fin du contrat",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "90050ca4-64df-534a-ab03-ee3e45d2aa95",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle obligation l'employeur a-t-il en matière de formation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c7c22702-0c8f-571c-adaa-1d4df788112c",
+        "position": 1,
+        "label": "Aucune"
+       },
+       {
+        "id": "016903a2-20b1-5fd9-81e6-2ddbfe0b8511",
+        "position": 2,
+        "label": "Adapter les salariés à leur poste et maintenir leur employabilité"
+       },
+       {
+        "id": "6d694ac7-12f8-5b9d-ae40-824770216310",
+        "position": 3,
+        "label": "Payer toutes les formations demandées"
+       },
+       {
+        "id": "5373357f-4c74-5a0d-b3a4-feee656c73a1",
+        "position": 4,
+        "label": "Former uniquement les cadres"
+       }
+      ],
+      "correct": [
+       "016903a2-20b1-5fd9-81e6-2ddbfe0b8511"
+      ],
+      "explanation": "Le plan de développement des compétences traduit cette obligation."
+     },
+     {
+      "id": "8f68feac-5215-5353-b249-e498b94fcc7c",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Qu'est-ce que le CPF ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a9e5e334-7418-59b8-8cbe-de540ef1d019",
+        "position": 1,
+        "label": "Un contrat"
+       },
+       {
+        "id": "0d6e01b1-f05b-5513-be62-907add9e7f05",
+        "position": 2,
+        "label": "Un compte en euros pour suivre des formations certifiantes"
+       },
+       {
+        "id": "fa0e256b-98cb-5e95-8b68-f27a07e9881b",
+        "position": 3,
+        "label": "Une prime"
+       },
+       {
+        "id": "42eda4b6-aa1a-5139-8236-baf0191b96b5",
+        "position": 4,
+        "label": "Une cotisation"
+       }
+      ],
+      "correct": [
+       "0d6e01b1-f05b-5513-be62-907add9e7f05"
+      ],
+      "explanation": "Le salarié le gère sur moncompteformation.gouv.fr."
+     },
+     {
+      "id": "4e000301-a086-52ba-8f7d-6181155b9ad5",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Sur quoi porte l'entretien professionnel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6caf3426-4f2a-5b06-b525-e64b8e56e927",
+        "position": 1,
+        "label": "L'évaluation des résultats"
+       },
+       {
+        "id": "f3981065-a431-52f4-9f52-7642610ad4f5",
+        "position": 2,
+        "label": "Les perspectives d'évolution professionnelle"
+       },
+       {
+        "id": "4ad42639-b3a4-5d03-a999-b9924b821bee",
+        "position": 3,
+        "label": "Les sanctions"
+       },
+       {
+        "id": "691b32ec-870f-508e-baa5-0117d4fc0634",
+        "position": 4,
+        "label": "Le salaire du manager"
+       }
+      ],
+      "correct": [
+       "f3981065-a431-52f4-9f52-7642610ad4f5"
+      ],
+      "explanation": "Il est distinct de l'entretien d'évaluation."
+     },
+     {
+      "id": "d1090057-4bca-5b40-857e-276fade51192",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Réduire le salaire d'un salarié nécessite :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b7186f92-c93d-56ba-9016-a57bf5f74b94",
+        "position": 1,
+        "label": "Une simple note de service"
+       },
+       {
+        "id": "0f897f7b-581b-5c09-9405-113126c605de",
+        "position": 2,
+        "label": "Son accord, par avenant"
+       },
+       {
+        "id": "6fd89b52-8921-54fa-91b0-b5581cf7ee7c",
+        "position": 3,
+        "label": "L'accord du CSE"
+       },
+       {
+        "id": "1a32361e-abc9-5598-b07c-a0a230fea5c2",
+        "position": 4,
+        "label": "Rien"
+       }
+      ],
+      "correct": [
+       "0f897f7b-581b-5c09-9405-113126c605de"
+      ],
+      "explanation": "La rémunération est un élément du contrat de travail."
+     },
+     {
+      "id": "55a8b69e-f0e0-592e-943f-c2b41b5e5016",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Dans quel délai l'employeur doit-il engager une procédure disciplinaire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d5432d21-c295-5e44-b228-e036c81ec227",
+        "position": 1,
+        "label": "Un an"
+       },
+       {
+        "id": "052dd2c1-fcfb-5822-a349-a83694dc0b30",
+        "position": 2,
+        "label": "Deux mois après la connaissance des faits"
+       },
+       {
+        "id": "d8ea0b4b-ee07-5745-b642-694c33741db2",
+        "position": 3,
+        "label": "Une semaine"
+       },
+       {
+        "id": "f1e0abc1-f0fb-5a07-9b38-9ea1bee721c2",
+        "position": 4,
+        "label": "Il n'y a pas de délai"
+       }
+      ],
+      "correct": [
+       "052dd2c1-fcfb-5822-a349-a83694dc0b30"
+      ],
+      "explanation": "Au-delà, la faute ne peut plus être sanctionnée en principe."
+     },
+     {
+      "id": "092355b8-b97e-560d-a34a-cd2466c9c405",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quelle sanction est interdite ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "803950c0-46c2-563b-ae15-3ec2da72c082",
+        "position": 1,
+        "label": "L'avertissement"
+       },
+       {
+        "id": "13498abe-1cb0-5d62-9f5c-6e14b6e20730",
+        "position": 2,
+        "label": "L'amende retenue sur le salaire"
+       },
+       {
+        "id": "a3b52451-5f94-5b53-af0b-c14d45f1e22a",
+        "position": 3,
+        "label": "La mise à pied disciplinaire"
+       },
+       {
+        "id": "2ebce913-02e2-53be-bfa2-9eef4e71baf9",
+        "position": 4,
+        "label": "Le blâme"
+       }
+      ],
+      "correct": [
+       "13498abe-1cb0-5d62-9f5c-6e14b6e20730"
+      ],
+      "explanation": "Les sanctions pécuniaires sont interdites."
+     },
+     {
+      "id": "5c4bf93d-ac64-569c-9478-6f0dcdfc6676",
+      "position": 7,
+      "kind": "single",
+      "prompt": "À partir de quel effectif un CSE est-il mis en place ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3b5c95c1-dfc9-5516-b7c3-27f5f41ed064",
+        "position": 1,
+        "label": "5 salariés"
+       },
+       {
+        "id": "7d7215c2-106e-5828-a3b7-a5def76f261a",
+        "position": 2,
+        "label": "11 salariés"
+       },
+       {
+        "id": "104ea5be-87b2-5d8f-8e4d-c5eeaddbcd9b",
+        "position": 3,
+        "label": "50 salariés"
+       },
+       {
+        "id": "a5b4653d-3a5c-5058-9aae-4264ced27e9c",
+        "position": 4,
+        "label": "300 salariés"
+       }
+      ],
+      "correct": [
+       "7d7215c2-106e-5828-a3b7-a5def76f261a"
+      ],
+      "explanation": "Ses attributions s'élargissent à partir de 50 salariés."
+     },
+     {
+      "id": "4d1038a8-b45f-50e5-82da-2e0a8afd483e",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle procédure suppose une homologation par l'administration ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "88f6fa2b-e4c5-59ba-a97e-5b69e34eb3d5",
+        "position": 1,
+        "label": "La démission"
+       },
+       {
+        "id": "ae8e486e-d220-5f31-8a25-156c332ef312",
+        "position": 2,
+        "label": "La rupture conventionnelle"
+       },
+       {
+        "id": "004c5747-0c01-56eb-bb5a-e8f6ea0df5a6",
+        "position": 3,
+        "label": "La fin de CDD"
+       },
+       {
+        "id": "17254c9b-7c5f-5520-b070-7e286a834ff2",
+        "position": 4,
+        "label": "L'avertissement"
+       }
+      ],
+      "correct": [
+       "ae8e486e-d220-5f31-8a25-156c332ef312"
+      ],
+      "explanation": "Elle comporte aussi un délai de rétractation."
+     },
+     {
+      "id": "cc6e4e8c-450e-5f41-9183-92fac05209bc",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quels documents sont remis en fin de contrat ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "636610df-81d6-5b64-be10-27281b37665d",
+        "position": 1,
+        "label": "Le certificat de travail"
+       },
+       {
+        "id": "b7dd4222-ee0f-5cd0-90b4-a4cd2a641464",
+        "position": 2,
+        "label": "L'attestation destinée à France Travail"
+       },
+       {
+        "id": "0cf5ce47-b3c3-57c5-ac83-a600d5aff361",
+        "position": 3,
+        "label": "Le reçu pour solde de tout compte"
+       },
+       {
+        "id": "eb749c11-5dc4-55eb-9a5f-e84bcbeef353",
+        "position": 4,
+        "label": "Le document unique"
+       }
+      ],
+      "correct": [
+       "636610df-81d6-5b64-be10-27281b37665d",
+       "b7dd4222-ee0f-5cd0-90b4-a4cd2a641464",
+       "0cf5ce47-b3c3-57c5-ac83-a600d5aff361"
+      ],
+      "explanation": "Le document unique d'évaluation des risques reste dans l'entreprise."
+     },
+     {
+      "id": "c2165431-c1ee-526f-ad8b-350da62978f7",
+      "position": 10,
+      "kind": "single",
+      "prompt": "À quoi sert l'entretien de départ ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "debc401e-2132-5dea-8671-776a865a283d",
+        "position": 1,
+        "label": "À retenir le salarié de force"
+       },
+       {
+        "id": "1644da4a-2881-5370-902e-4d9ed5364613",
+        "position": 2,
+        "label": "À comprendre les raisons du départ pour améliorer la fidélisation"
+       },
+       {
+        "id": "3d5fe273-f352-5d6b-a286-fbb60964afdf",
+        "position": 3,
+        "label": "À sanctionner"
+       },
+       {
+        "id": "e39b9815-edc5-57a4-bfac-0b1ae4736e13",
+        "position": 4,
+        "label": "À rien"
+       }
+      ],
+      "correct": [
+       "1644da4a-2881-5370-902e-4d9ed5364613"
+      ],
+      "explanation": "Ces retours aident à améliorer l'organisation et l'intégration."
+     }
+    ]
+   }
+  }
+ ]
+}

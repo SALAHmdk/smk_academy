@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-65 formations publiées. 6 gratuites en entier, 59 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+66 formations publiées. 6 gratuites en entier, 60 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -579,6 +579,14 @@ Débouchés visés : .
 - Prérequis : Une première expérience professionnelle
 - Programme : 1. Devenir manager → 2. Piloter l'activité → 3. Accompagner et motiver → 4. Entretiens et développement → 5. Situations difficiles
 - Compétences acquises : Trouver sa posture de manager et réussir sa prise de poste; Fixer des objectifs clairs et organiser le travail; Déléguer et adapter son style à chaque collaborateur; Donner du feedback et conduire les entretiens; Gérer les conflits et les situations difficiles
+
+### Ressources humaines : recrutement et paie
+
+- Statut : **Premium** — module de découverte offert : « Fonction RH et recrutement »
+- Niveau : Débutant · durée estimée : 6 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Fonction RH et recrutement → 2. Contrats et intégration → 3. Temps de travail et santé → 4. La paie → 5. Évolution et fin du contrat
+- Compétences acquises : Conduire un recrutement dans le respect du droit; Choisir le bon contrat de travail et réussir l'intégration; Gérer le temps de travail, les congés et les absences; Lire et vérifier un bulletin de paie; Connaître les règles essentielles de la vie du contrat et de sa fin
 
 ### Prise de parole et présentations
 
