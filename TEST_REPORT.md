@@ -179,3 +179,18 @@ sans doublon) ; typecheck, lint, 51 tests, build OK. Aucune migration : lecture 
 liens https uniquement, doublons, tri) ; format réel de l'API Jobicy vérifié ; typecheck, lint, 55 tests, build OK.
 **Non exécutés** : appels réels depuis Render (le bac à sable n'a pas accès à ces API) ; France Travail et Adzuna
 inactifs tant que leurs clés ne sont pas dans Render ; format Remotive non vérifié (robots.txt bloque la lecture).
+
+## 24-25/12/2026 — Tarifs et rédaction des 22 nouvelles formations
+
+**Exécutés** : tarifs Premium en mode test (2,99 €/mois, 14,99 €/an, annuel « Recommandé ») ; pour chacune des
+22 formations des nouveaux domaines (ia-au-travail, bureautique, automatisation-no-code, prompt-engineering,
+marketing-digital, reseaux-sociaux, seo, e-commerce, entrepreneuriat, freelancing, vente-negociation, comptabilite,
+commerce-international, management, ressources-humaines, prise-de-parole, gestion-projet-agile, logistique,
+design-graphique, video-courte, accueil-tourisme, fle-debutant) : `scripts/validate_course.py` OK (5 modules ×
+3 leçons de 2 500 à 16 000 caractères, sections « À retenir » et « Exercices », 10 questions par module dont au
+moins une à choix multiples, explications ≥ 30 caractères, aucun marqueur de brouillon), 55 tests Vitest OK ;
+import automatique confirmé en base pour 21 formations (status published, 5 modules, 15 leçons chacune) ;
+fle-debutant poussée en dernier, import à confirmer après le déploiement Render.
+**Non exécutés** : relecture humaine des contenus (droit, fiscalité, santé : les leçons renvoient vers les sites
+officiels car les taux et seuils évoluent) ; parcours complet sur le site Render pour ces formations (le bac à
+sable ne joint pas onrender.com).
