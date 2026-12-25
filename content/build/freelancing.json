@@ -1,0 +1,1936 @@
+{
+ "course": {
+  "slug": "freelancing",
+  "title": "Devenir freelance",
+  "subtitle": "Trouver ses clients et fixer ses prix.",
+  "description": "Lancez votre activité indépendante avec méthode : choisir un statut, construire une offre, fixer un tarif rentable, trouver des clients, rédiger devis, contrats et factures conformes, puis gérer sa trésorerie pour durer. Vous suivez Léa, développeuse web junior qui se lance en freelance. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 300,
+  "objectives": [
+   "Choisir un statut adapté et accomplir les démarches de création",
+   "Construire une offre claire et calculer un tarif journalier rentable",
+   "Trouver ses premiers clients par les plateformes, le réseau et la prospection",
+   "Rédiger un devis, un contrat et des factures conformes",
+   "Gérer sa trésorerie, ses charges et la relation client dans la durée"
+  ],
+  "prerequisites": [
+   "Une compétence à proposer (développement, design, rédaction, marketing…)"
+  ],
+  "is_premium": true,
+  "position": 79,
+  "status": "published",
+  "id": "bb20f02b-8212-5311-9b60-e7663c2b4df7",
+  "category_slug": "business-entrepreneuriat",
+  "topic": "Freelance",
+  "cover_label": "Free"
+ },
+ "modules": [
+  {
+   "id": "b4585d71-9c71-5732-aea3-2f399bb4d000",
+   "position": 1,
+   "title": "Se lancer",
+   "description": "Le métier de freelance, le choix du statut et les démarches de création.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "7aabe810-a164-5589-ab62-596b1c6e0210",
+     "slug": "etre-freelance",
+     "title": "Être freelance",
+     "summary": "Avantages, contraintes, salariat déguisé.",
+     "content_md": "## Qu'est-ce qu'un freelance ?\n\nUn **freelance** (ou travailleur indépendant) vend ses compétences à plusieurs clients, sous forme de missions, sans lien de subordination. Il choisit ses clients, ses horaires et ses méthodes, mais il porte aussi les risques : pas de salaire garanti, pas de congés payés, pas d'assurance chômage dans la plupart des cas.\n\nLéa vient de terminer sa formation de développeuse web. Elle a deux options : un premier CDI, ou se lancer en freelance avec un ancien maître de stage qui lui propose déjà une mission. Avant de décider, elle pèse le pour et le contre.\n\n## Avantages et contraintes\n\n| Avantages | Contraintes |\n|---|---|\n| Liberté de choisir ses projets et ses clients | Revenus irréguliers, surtout au début |\n| Rémunération potentiellement plus élevée | Prospection, administratif, comptabilité à gérer soi-même |\n| Variété des missions, apprentissage rapide | Protection sociale moins favorable qu'un salarié |\n| Organisation du temps | Isolement, risque de travailler trop |\n\nUn freelance ne facture pas 100 % de son temps : une partie est consacrée à **trouver des clients**, à la **gestion** et à la **formation**. C'est la principale erreur des débutants dans le calcul de leur tarif.\n\n## Freelance ou salarié déguisé ?\n\nSi un client impose des horaires, un lieu, donne des ordres comme à un salarié et que le freelance n'a qu'un seul client, la relation peut être **requalifiée en contrat de travail** par un juge. On parle de **salariat déguisé**. C'est un risque pour le client (rappel de cotisations) et une situation fragile pour le freelance. Avoir plusieurs clients et rester maître de son organisation protège les deux parties.\n\n## Les métiers qui se prêtent au freelancing\n\nDéveloppement web et mobile, design graphique, rédaction, traduction, marketing digital, community management, montage vidéo, data, conseil, formation… Les métiers les plus demandés sont ceux où le résultat est **livrable et mesurable** : un site, une maquette, un article, une campagne.\n\n## Se lancer progressivement\n\nBeaucoup commencent en **cumulant** une activité indépendante avec un emploi salarié ou des études, ce qui est généralement possible sous réserve de respecter son contrat de travail (loyauté, clause d'exclusivité éventuelle). D'autres attendent d'avoir une première mission signée. Une réserve de trésorerie de trois à six mois de dépenses personnelles est un repère prudent.\n\n## À retenir\n\n- Le freelance vend ses compétences à plusieurs clients, sans subordination, et porte le risque.\n- Une partie du temps n'est pas facturable : prospection, gestion, formation.\n- Un seul client qui impose horaires et ordres expose à une requalification en salariat.\n- Se lancer progressivement ou avec une réserve de trésorerie limite le risque.\n\n## Exercices\n\n### Exercice 1 — Indépendant ou salarié déguisé ?\n\nLéa travaille cinq jours par semaine dans les locaux d'un unique client, de 9 h à 18 h, sous les ordres d'un chef de projet qui valide ses congés. Est-ce une situation de freelance saine ? Que lui conseillez-vous ?\n\n```solution-text\nNon : horaires imposés, lieu imposé, ordres et validation des congés, client unique sont des indices\nde subordination. La relation pourrait être requalifiée en contrat de travail.\nConseils : diversifier les clients, définir dans le contrat un livrable et non des horaires, garder\nla maîtrise de son organisation (lieu, horaires) et, si le client veut réellement un salarié, discuter\nd'un contrat de travail.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "dc1607c6-539b-51bb-ac6d-22ac27313db4",
+     "slug": "choisir-statut",
+     "title": "Choisir son statut",
+     "summary": "Micro-entreprise, réel, société, portage.",
+     "content_md": "## Plusieurs façons d'exercer\n\nEn France, un freelance peut exercer sous plusieurs formes. Les plus courantes :\n\n| Forme | Principe | Pour qui ? |\n|---|---|---|\n| **Micro-entreprise** | Entreprise individuelle au régime simplifié : cotisations proportionnelles au chiffre d'affaires | Démarrage, chiffre d'affaires modeste, peu de frais |\n| **Entreprise individuelle au réel** | Imposition sur le bénéfice (recettes moins charges) | Frais importants à déduire |\n| **Société (EURL, SASU)** | Une personne morale distincte, avec ses propres règles | Activité plus importante, besoin de protéger son patrimoine, d'associés |\n| **Portage salarial** | Une société de portage facture le client et verse un salaire au freelance | Garder une protection de salarié, en échange de frais de gestion |\n\n## La micro-entreprise en pratique\n\nC'est le choix de la majorité des débutants, dont Léa :\n\n- **création gratuite** en ligne ;\n- **cotisations sociales** calculées en pourcentage du chiffre d'affaires encaissé, déclarées chaque mois ou chaque trimestre (si vous n'encaissez rien, vous ne payez pas de cotisations) ;\n- **comptabilité simplifiée** : un livre des recettes, et un registre des achats pour certaines activités ;\n- un **plafond de chiffre d'affaires** annuel, au-delà duquel on sort du régime ;\n- une **franchise de TVA** sous certains seuils : on facture alors sans TVA, avec une mention spécifique.\n\nLes **taux de cotisation, les plafonds et les seuils de TVA changent régulièrement**. Vérifiez toujours les valeurs en vigueur sur **autoentrepreneur.urssaf.fr** et **impots.gouv.fr** avant de faire vos calculs.\n\n## Le principal inconvénient\n\nEn micro-entreprise, **on ne déduit pas ses charges** : les cotisations portent sur le chiffre d'affaires, pas sur le bénéfice. Si Léa achète un ordinateur à 2 000 € et des logiciels, ces dépenses ne réduisent pas ses cotisations. Quand les frais deviennent importants, le régime réel ou une société peut devenir plus intéressant : c'est le moment de consulter un expert-comptable.\n\n## Les aides au démarrage\n\nSelon votre situation (demandeur d'emploi, moins de 26 ans…), des dispositifs existent, par exemple une exonération partielle de cotisations la première année (ACRE) ou le maintien d'une partie des allocations chômage. Les conditions évoluent : renseignez-vous auprès de France Travail et de l'URSSAF.\n\n## À retenir\n\n- Micro-entreprise, entreprise individuelle au réel, société ou portage salarial : chaque forme a ses avantages.\n- La micro-entreprise est simple : cotisations proportionnelles au chiffre d'affaires encaissé.\n- Ses charges ne sont pas déductibles ; quand les frais sont élevés, un autre régime peut être préférable.\n- Taux, plafonds et seuils évoluent : vérifiez-les sur les sites officiels.\n\n## Exercices\n\n### Exercice 1 — Choisir une forme\n\nTrois profils : (a) Léa, développeuse, peu de frais, premier chiffre d'affaires attendu modeste ; (b) Thomas, photographe, 15 000 € de matériel à acheter dès la première année ; (c) Nadia, consultante senior, veut garder une protection proche du salariat sans gérer l'administratif. Quelle forme suggérez-vous à chacun ?\n\n```solution-text\n(a) Micro-entreprise : simple, peu de frais à déduire, cotisations proportionnelles à ce qu'elle encaisse.\n(b) Entreprise individuelle au réel ou société : ses frais importants seraient déductibles ; à étudier\n    avec un expert-comptable.\n(c) Portage salarial : statut de salariée, gestion administrative déléguée, en échange de frais de gestion.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "842a1b5c-d9db-5b4b-a067-3e32a8e4092b",
+     "slug": "creer-activite",
+     "title": "Créer son activité",
+     "summary": "Guichet unique, SIRET, indispensables.",
+     "content_md": "## Créer son activité\n\nLa création d'une micro-entreprise se fait en ligne sur le **guichet unique** des formalités d'entreprises, géré par l'INPI (formalites.entreprises.gouv.fr). Il faut indiquer :\n\n- son identité et son adresse (le domicile est possible) ;\n- l'**activité exercée**, décrite précisément ;\n- l'option pour le versement libératoire de l'impôt sur le revenu, si l'on y a droit ;\n- la date de début d'activité.\n\nQuelques jours à quelques semaines plus tard, on reçoit son **numéro SIREN** (identifiant de l'entreprise) et son **SIRET** (identifiant de l'établissement), indispensables pour facturer.\n\n## Activité libérale ou commerciale ?\n\nL'activité déterminée à la création fixe le régime social et fiscal. Le développement web, le design, le conseil ou la rédaction relèvent en général des **professions libérales non réglementées** (bénéfices non commerciaux, BNC). L'achat-revente de marchandises est une activité **commerciale** (BIC). Une erreur de catégorie se corrige, mais il vaut mieux bien décrire son activité dès le départ.\n\n## Les indispensables après la création\n\n1. **Un compte bancaire dédié** : obligatoire en micro-entreprise dès que le chiffre d'affaires dépasse un certain montant deux années de suite, et vivement conseillé dès le premier jour pour séparer vie professionnelle et personnelle.\n2. **Une assurance responsabilité civile professionnelle** : pas toujours obligatoire, mais fortement recommandée. Si une erreur de Léa fait perdre des données ou des ventes à un client, l'assurance couvre les dommages.\n3. **Un espace sur autoentrepreneur.urssaf.fr** pour déclarer son chiffre d'affaires et payer ses cotisations.\n4. **Un outil de facturation** conforme (de nombreux logiciels proposent une offre adaptée aux indépendants).\n5. **Un calendrier** des échéances : déclarations URSSAF, impôts, cotisation foncière des entreprises (CFE) due à partir de la deuxième année en général.\n\n## La facturation électronique\n\nLa France généralise progressivement la **facture électronique** entre entreprises : obligation de pouvoir en recevoir, puis d'en émettre, selon un calendrier qui dépend de la taille de l'entreprise. Les micro-entrepreneurs sont concernés. Suivez le calendrier sur impots.gouv.fr et choisissez dès maintenant un outil de facturation qui s'y prépare.\n\n## À retenir\n\n- La création se fait en ligne sur le guichet unique ; on obtient un SIREN et un SIRET.\n- La catégorie d'activité (libérale, commerciale) fixe le régime ; décrivez-la précisément.\n- Compte dédié, assurance RC pro, espace URSSAF, outil de facturation et calendrier des échéances sont indispensables.\n- La facturation électronique devient progressivement obligatoire entre entreprises.\n\n## Exercices\n\n### Exercice 1 — Checklist de lancement\n\nLéa a obtenu son SIRET. Rédigez sa liste des cinq actions à faire dans la semaine, dans l'ordre.\n\n```solution-text\n1. Ouvrir un compte bancaire dédié à l'activité.\n2. Souscrire une assurance responsabilité civile professionnelle.\n3. Activer son espace sur autoentrepreneur.urssaf.fr et noter la périodicité de déclaration.\n4. Choisir un outil de facturation conforme (et compatible avec la facturation électronique).\n5. Créer un calendrier des échéances (déclarations, CFE) et un tableau de suivi des recettes.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "4d6c3d29-1f70-581f-b09b-5e465c232cf8",
+    "title": "Quiz — Se lancer",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "edc97607-7731-5f4b-8e79-a4097aa438ba",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Qu'est-ce qui caractérise un freelance ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f77b24f8-5106-579f-b109-1af227a0e7d6",
+        "position": 1,
+        "label": "Un salaire fixe"
+       },
+       {
+        "id": "c4c48741-f4f6-5997-b4ca-1d2f173bd386",
+        "position": 2,
+        "label": "La vente de ses compétences à plusieurs clients sans subordination"
+       },
+       {
+        "id": "cbe9290e-3d28-5041-a2f2-bbb821f0ce0f",
+        "position": 3,
+        "label": "Un seul employeur"
+       },
+       {
+        "id": "5c883392-64ec-569f-89f0-53f839b946e4",
+        "position": 4,
+        "label": "Des congés payés garantis"
+       }
+      ],
+      "correct": [
+       "c4c48741-f4f6-5997-b4ca-1d2f173bd386"
+      ],
+      "explanation": "Le freelance travaille pour plusieurs clients, maître de son organisation, et porte le risque économique."
+     },
+     {
+      "id": "4cdf933e-4b04-5fb8-a3c5-a01f39506b59",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Pourquoi un freelance ne facture-t-il pas 100 % de son temps ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "380e0ba0-76b3-5f43-b180-2d935a57ba13",
+        "position": 1,
+        "label": "Par choix de confort"
+       },
+       {
+        "id": "0a98c887-d536-5b84-8545-a70b9c42b90f",
+        "position": 2,
+        "label": "Il consacre du temps à la prospection, la gestion et la formation"
+       },
+       {
+        "id": "b2544443-e4b0-5fd3-97e7-d89000d10f44",
+        "position": 3,
+        "label": "La loi l'interdit"
+       },
+       {
+        "id": "c8621a21-7a70-55ca-8a3f-813e97199a3f",
+        "position": 4,
+        "label": "Les clients refusent"
+       }
+      ],
+      "correct": [
+       "0a98c887-d536-5b84-8545-a70b9c42b90f"
+      ],
+      "explanation": "Une part importante du temps n'est pas facturable ; l'oublier conduit à des tarifs trop bas."
+     },
+     {
+      "id": "cbafe803-3b3d-57fc-8ffc-4455b56d9a92",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quels indices peuvent faire requalifier une mission en contrat de travail ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "58d3e902-e8eb-55f2-974e-f3d80b365ac4",
+        "position": 1,
+        "label": "Horaires imposés"
+       },
+       {
+        "id": "4b9ea825-c370-564a-9d7a-f47f66c44d68",
+        "position": 2,
+        "label": "Ordres et contrôle comme un salarié"
+       },
+       {
+        "id": "ea9bcc68-4425-54dc-a9a3-c695a88c10dd",
+        "position": 3,
+        "label": "Client unique"
+       },
+       {
+        "id": "f7deae3a-c9eb-5a45-825c-87270e758dc0",
+        "position": 4,
+        "label": "Plusieurs clients et un livrable défini"
+       }
+      ],
+      "correct": [
+       "58d3e902-e8eb-55f2-974e-f3d80b365ac4",
+       "4b9ea825-c370-564a-9d7a-f47f66c44d68",
+       "ea9bcc68-4425-54dc-a9a3-c695a88c10dd"
+      ],
+      "explanation": "Subordination, horaires et lieu imposés, client unique sont des indices de salariat déguisé."
+     },
+     {
+      "id": "b344191b-f8c2-59be-994c-428efed61106",
+      "position": 4,
+      "kind": "single",
+      "prompt": "En micro-entreprise, les cotisations sociales sont calculées :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "27bbe62b-c5ed-5d82-850f-4c70830f0049",
+        "position": 1,
+        "label": "Sur le bénéfice"
+       },
+       {
+        "id": "288a2fe4-2d05-5b41-b0ed-c6ebb29ffdd2",
+        "position": 2,
+        "label": "En pourcentage du chiffre d'affaires encaissé"
+       },
+       {
+        "id": "a375ea7f-9343-5080-ad83-c2dec87a7b9a",
+        "position": 3,
+        "label": "Selon un forfait fixe"
+       },
+       {
+        "id": "3058db2e-09c4-5e3d-a4e6-b7996e6e1700",
+        "position": 4,
+        "label": "Sur le patrimoine"
+       }
+      ],
+      "correct": [
+       "288a2fe4-2d05-5b41-b0ed-c6ebb29ffdd2"
+      ],
+      "explanation": "Elles sont proportionnelles au chiffre d'affaires encaissé ; sans encaissement, pas de cotisations."
+     },
+     {
+      "id": "88facd17-dd18-5b8c-a9cc-114ee765a593",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quel est le principal inconvénient de la micro-entreprise ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "adc180d5-59d7-55c5-9b2c-e72ff32cfc20",
+        "position": 1,
+        "label": "La création est payante"
+       },
+       {
+        "id": "536a292b-8afc-50c8-9673-be88f3f836b4",
+        "position": 2,
+        "label": "Les charges ne sont pas déductibles"
+       },
+       {
+        "id": "a1b742c5-dae4-5fce-8d78-26a699b0da78",
+        "position": 3,
+        "label": "On ne peut pas facturer"
+       },
+       {
+        "id": "41f8aa29-97a1-5280-9f49-97b3cd2f5b15",
+        "position": 4,
+        "label": "Elle est réservée aux commerçants"
+       }
+      ],
+      "correct": [
+       "536a292b-8afc-50c8-9673-be88f3f836b4"
+      ],
+      "explanation": "Les cotisations portent sur le chiffre d'affaires : les frais professionnels ne les réduisent pas."
+     },
+     {
+      "id": "7f6e6da3-d737-5c8e-b935-5c5c02392f66",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Qu'est-ce que le portage salarial ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2cce99d7-9b6c-5447-aef2-b89784270b61",
+        "position": 1,
+        "label": "Un prêt bancaire"
+       },
+       {
+        "id": "baa87f17-d1a6-537b-96ca-5c0cb9311d45",
+        "position": 2,
+        "label": "Une société qui facture le client et verse un salaire au freelance"
+       },
+       {
+        "id": "8c4b70e5-d1af-5446-a04b-e9b09192509b",
+        "position": 3,
+        "label": "Une plateforme de missions"
+       },
+       {
+        "id": "7e821b87-a837-591c-87d6-546533f73a15",
+        "position": 4,
+        "label": "Un contrat d'apprentissage"
+       }
+      ],
+      "correct": [
+       "baa87f17-d1a6-537b-96ca-5c0cb9311d45"
+      ],
+      "explanation": "Le freelance garde un statut de salarié ; la société de portage prélève des frais de gestion."
+     },
+     {
+      "id": "79e60264-0e6f-5f1c-8918-090903f9cc81",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Où vérifier les taux de cotisation et plafonds de la micro-entreprise ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8cf1bb97-dc6f-56d9-9446-7caebf831fa2",
+        "position": 1,
+        "label": "Sur un forum"
+       },
+       {
+        "id": "84c80455-a118-5903-9dab-63d08b5bb5e8",
+        "position": 2,
+        "label": "Sur autoentrepreneur.urssaf.fr et impots.gouv.fr"
+       },
+       {
+        "id": "362f773c-97f0-58ca-809d-7a82c194d615",
+        "position": 3,
+        "label": "Dans un ancien livre"
+       },
+       {
+        "id": "3baf2702-bff2-5371-9c1e-56ea81f953f5",
+        "position": 4,
+        "label": "Auprès d'un client"
+       }
+      ],
+      "correct": [
+       "84c80455-a118-5903-9dab-63d08b5bb5e8"
+      ],
+      "explanation": "Ces valeurs évoluent régulièrement ; les sites officiels font foi."
+     },
+     {
+      "id": "13685a94-9688-5447-8c35-30fc782847b8",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quel numéro est indispensable pour facturer ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3bf8b1c4-9f5f-5ca7-ae93-8d84b67d6728",
+        "position": 1,
+        "label": "Le numéro de sécurité sociale"
+       },
+       {
+        "id": "2986c2d8-12e6-5d0f-925a-6caa4ff98e9d",
+        "position": 2,
+        "label": "Le SIRET"
+       },
+       {
+        "id": "2456354f-5f2e-597d-94ba-fa303a50b094",
+        "position": 3,
+        "label": "Le numéro fiscal du client"
+       },
+       {
+        "id": "c999a903-5969-5ae3-8911-8db53e2aa384",
+        "position": 4,
+        "label": "Le numéro de carte bancaire"
+       }
+      ],
+      "correct": [
+       "2986c2d8-12e6-5d0f-925a-6caa4ff98e9d"
+      ],
+      "explanation": "Le SIRET identifie l'établissement et doit figurer sur les factures."
+     },
+     {
+      "id": "ffd38d26-d35d-5af5-9139-a0d2edb96b55",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Que faut-il mettre en place juste après la création ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a48ea101-1f70-5d9d-9865-527ba0c348f3",
+        "position": 1,
+        "label": "Un compte bancaire dédié"
+       },
+       {
+        "id": "81a9a209-d066-5db7-a688-3525e1c6f980",
+        "position": 2,
+        "label": "Une assurance RC professionnelle"
+       },
+       {
+        "id": "4e36b19a-79c1-5fd5-a1c0-d62a6df82ae4",
+        "position": 3,
+        "label": "Un outil de facturation conforme"
+       },
+       {
+        "id": "a07d761d-4e1b-5c85-a841-0f1f274df4e2",
+        "position": 4,
+        "label": "Un bail commercial obligatoire"
+       }
+      ],
+      "correct": [
+       "a48ea101-1f70-5d9d-9865-527ba0c348f3",
+       "81a9a209-d066-5db7-a688-3525e1c6f980",
+       "4e36b19a-79c1-5fd5-a1c0-d62a6df82ae4"
+      ],
+      "explanation": "Compte dédié, assurance, espace URSSAF et outil de facturation ; le bail commercial n'est pas nécessaire pour travailler chez soi."
+     },
+     {
+      "id": "91da218f-63fd-5cb9-b153-db1b9d9dfd6e",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Les micro-entrepreneurs ne sont pas concernés par la facturation électronique.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d625d6bc-b9ff-5f3f-9a05-d66825db6f5f",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "d3fef455-7fa5-5bda-b066-ccb47d1782e3",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "d3fef455-7fa5-5bda-b066-ccb47d1782e3"
+      ],
+      "explanation": "Faux : la généralisation progressive de la facture électronique entre entreprises les concerne aussi."
+     }
+    ]
+   }
+  },
+  {
+   "id": "9299b55a-9d47-559b-a539-39092840422a",
+   "position": 2,
+   "title": "Construire son offre",
+   "description": "Niche, offre packagée, calcul du tarif et portfolio.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "387cf624-902c-590c-b4e8-63af0ee7fbdc",
+     "slug": "niche-offre",
+     "title": "Trouver sa niche et son offre",
+     "summary": "Spécialisation, forfaits, récurrence.",
+     "content_md": "## Pourquoi se spécialiser\n\n« Je fais des sites web » : des milliers de freelances disent la même chose. Un client choisit plus facilement quelqu'un qui **répond précisément à son problème**. Se spécialiser ne veut pas dire refuser tout le reste ; cela veut dire **être identifiable**.\n\nLéa hésite entre trois positionnements :\n\n| Positionnement | Concurrence | Valeur perçue |\n|---|---|---|\n| « Développeuse web » | Très forte | Faible |\n| « Développeuse React » | Forte | Moyenne |\n| « Sites de réservation en ligne pour restaurants et hôtels » | Faible | Élevée |\n\nLe troisième parle directement aux restaurateurs, avec leur vocabulaire et leurs problèmes : tables vides, commissions des plateformes, réservations par téléphone.\n\n## Trouver sa niche\n\nUne bonne niche se trouve au croisement de :\n\n1. ce que vous **savez faire** (compétences) ;\n2. ce que vous **aimez** faire (pour durer) ;\n3. ce pour quoi des clients **paient** (un vrai besoin, un budget).\n\nSources d'idées : vos expériences passées (Léa a été serveuse pendant ses études), vos réseaux, les secteurs où vous avez déjà des contacts.\n\n## Formuler son offre\n\nUne offre claire répond à quatre questions :\n\n```text\nPour qui : restaurants et petits hôtels indépendants des Hauts-de-France\nProblème : trop de réservations perdues ou payées cher aux plateformes\nSolution : un site rapide avec réservation en ligne intégrée, géré par le restaurateur\nRésultat : plus de réservations directes, moins de commissions\n```\n\n## Proposer des offres packagées\n\nPlutôt que de facturer uniquement au temps, Léa propose des **forfaits** :\n\n| Offre | Contenu | Prix |\n|---|---|---|\n| Essentiel | Site vitrine 3 pages + réservation | 1 800 € |\n| Complet | Site 6 pages, réservation, menu modifiable, référencement local | 3 200 € |\n| Maintenance | Mises à jour, sauvegardes, petites modifications | 90 € par mois |\n\nLes forfaits rassurent le client (prix connu) et récompensent l'efficacité du freelance. La maintenance mensuelle crée un **revenu récurrent**, précieux pour la trésorerie.\n\n## À retenir\n\n- Se spécialiser rend identifiable et augmente la valeur perçue.\n- Une niche croise compétences, envie et besoin solvable.\n- Une offre claire dit pour qui, quel problème, quelle solution, quel résultat.\n- Des forfaits et une offre récurrente rassurent les clients et stabilisent les revenus.\n\n## Exercices\n\n### Exercice 1 — Formuler une offre\n\nUn graphiste qui a travaillé dans une salle de sport veut se spécialiser. Formulez son offre en quatre lignes (pour qui, problème, solution, résultat).\n\n```solution-text\nPour qui : salles de sport et coachs indépendants.\nProblème : une image vieillotte et des réseaux sociaux qui n'attirent pas de nouveaux adhérents.\nSolution : identité visuelle et kit de publications prêtes à l'emploi pour Instagram.\nRésultat : une marque reconnaissable et des publications régulières qui attirent des essais gratuits.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "e9a24340-b2e6-5e91-b930-dae4a320b6ed",
+     "slug": "fixer-prix",
+     "title": "Fixer son prix",
+     "summary": "Calcul du TJM, forfait ou temps passé.",
+     "content_md": "## Le tarif journalier moyen (TJM)\n\nBeaucoup de freelances raisonnent en **TJM** : le prix d'une journée de travail. Pour le calculer, on part de ses **besoins**, pas de ce que facturent les autres.\n\n## Étape 1 : combien de jours facturables ?\n\n```text\nJours dans l'année                    365\n- Week-ends                          -104\n- Congés (5 semaines)                 -25\n- Jours fériés                        -10\n= Jours ouvrés                        226\n- Prospection, gestion, formation    -66  (environ 30 %)\n= Jours facturables                  160\n```\n\n160 jours facturables est un ordre de grandeur réaliste au début. Compter 220 jours facturables est l'erreur classique qui mène à des tarifs trop bas.\n\n## Étape 2 : quel chiffre d'affaires viser ?\n\nLéa veut un revenu net d'environ **2 000 € par mois**, soit 24 000 € par an. Elle doit ajouter :\n\n- les **cotisations sociales**, qui en micro-entreprise représentent un pourcentage du chiffre d'affaires (vérifiez le taux de votre activité sur autoentrepreneur.urssaf.fr) ; prenons pour l'exemple une hypothèse de 25 % ;\n- ses **frais professionnels** : matériel, logiciels, assurance, comptabilité, formation, soit environ 3 000 € par an ;\n- une **marge de sécurité** pour les mois creux.\n\n```text\nChiffre d'affaires nécessaire = (revenu net + frais) / (1 - taux de cotisation)\n= (24 000 + 3 000) / 0,75 = 36 000 € par an\nTJM minimum = 36 000 / 160 = 225 € par jour\n```\n\nCe calcul donne un **plancher**. L'impôt sur le revenu s'ajoute selon la situation de chacun.\n\n## Étape 3 : confronter au marché\n\nLéa regarde ensuite les tarifs pratiqués par des profils comparables (plateformes, réseaux, échanges avec d'autres freelances). Si le marché est à 300 € pour un développeur junior spécialisé, elle peut viser 280-320 €. Si son plancher dépassait nettement le marché, il faudrait revoir l'offre, la niche ou les dépenses.\n\n## Prix au temps ou au forfait ?\n\n| Méthode | Avantage | Risque |\n|---|---|---|\n| Au temps (jour, heure) | Simple, couvre les imprévus | Le client craint une facture qui s'envole |\n| Au forfait | Prix rassurant, valorise l'efficacité | Dépassements à la charge du freelance si le périmètre est flou |\n\nLe forfait exige un **périmètre très précis** (voir le module 4). Sinon, chaque demande supplémentaire réduit la rentabilité.\n\n## À retenir\n\n- Le TJM se calcule à partir des besoins : jours facturables, revenu visé, cotisations, frais.\n- 160 jours facturables par an est un repère prudent pour débuter.\n- Le résultat est un plancher, à confronter aux tarifs du marché.\n- Le forfait rassure le client mais exige un périmètre précis.\n\n## Exercices\n\n### Exercice 1 — Calculer un TJM\n\nUne rédactrice vise 1 800 € net par mois, a 2 400 € de frais annuels et 150 jours facturables. Avec une hypothèse de cotisations de 25 % du chiffre d'affaires, calculez son chiffre d'affaires annuel nécessaire et son TJM minimum.\n\n```solution-text\nRevenu net annuel = 1 800 x 12 = 21 600 €.\nChiffre d'affaires nécessaire = (21 600 + 2 400) / 0,75 = 24 000 / 0,75 = 32 000 €.\nTJM minimum = 32 000 / 150 ≈ 213 € par jour.\nElle vérifie ensuite le taux de cotisation réel de son activité et les tarifs du marché.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "d366a67e-870c-5af2-8e29-f34c7ad36de8",
+     "slug": "portfolio-profils",
+     "title": "Portfolio et profils en ligne",
+     "summary": "Preuves, LinkedIn, témoignages.",
+     "content_md": "## Le portfolio, votre meilleure preuve\n\nUn client ne prend pas le risque d'un inconnu. Le **portfolio** montre ce que vous savez faire. Pour un débutant sans clients, trois solutions :\n\n1. présenter les **projets de formation** (Léa a réalisé un site de réservation dans son mini-projet SMK) ;\n2. réaliser un ou deux **projets fictifs mais réalistes** pour sa niche (« refonte du site d'un restaurant lillois ») ;\n3. proposer une première mission à prix réduit à une **association** ou à un proche, en échange d'un témoignage.\n\n## Présenter un projet\n\nChaque projet du portfolio suit la même structure :\n\n```text\nClient : Bistrot des Halles (Lille), 40 couverts\nProblème : 30 % des réservations perdues au téléphone pendant le service\nCe que j'ai fait : site rapide, module de réservation, menu modifiable par l'équipe\nRésultat : 120 réservations en ligne le premier mois, téléphone libéré pendant le service\nTémoignage : « Nous ne perdons plus de clients pendant le coup de feu. » - Paul, gérant\n```\n\nLe **résultat** et le **témoignage** comptent plus que la description technique.\n\n## Les profils en ligne\n\nLe client cherchera votre nom. Il doit trouver une image cohérente :\n\n- un **profil LinkedIn** avec un titre orienté client (« Je crée des sites de réservation pour restaurants et hôtels ») plutôt qu'un intitulé générique ;\n- un **site personnel** simple, même d'une page : offre, portfolio, témoignages, contact ;\n- un profil sur une ou deux **plateformes de freelances** adaptées à votre métier (module 3) ;\n- une **photo professionnelle** et les mêmes informations partout.\n\n## La preuve sociale\n\nLes **témoignages**, les **logos** de clients (avec leur accord), les **notes** sur les plateformes et les **recommandations** LinkedIn rassurent. Demandez systématiquement un témoignage à la fin de chaque mission réussie : c'est le moment où le client est le plus satisfait.\n\n## Les certifications et formations\n\nUne attestation de réussite, une certification reconnue dans votre domaine ou une formation récente montrent que vous êtes à jour. Elles complètent le portfolio mais ne le remplacent pas : le client achète d'abord des **résultats**.\n\n## À retenir\n\n- Le portfolio est la preuve principale ; un débutant peut s'appuyer sur ses projets de formation et des projets fictifs réalistes.\n- Chaque projet présente client, problème, réalisation, résultat et témoignage.\n- LinkedIn, site personnel et plateformes doivent donner une image cohérente et orientée client.\n- Demandez un témoignage à la fin de chaque mission réussie.\n\n## Exercices\n\n### Exercice 1 — Réécrire un titre LinkedIn\n\nLe titre LinkedIn de Léa est : « Développeuse web junior | HTML CSS JavaScript React | Ouverte aux opportunités ». Proposez un titre orienté client.\n\n```solution-text\n« J'aide les restaurants et hôtels indépendants à recevoir plus de réservations directes grâce\nà un site rapide | Développeuse web freelance à Lille »\nLe titre dit pour qui, quel résultat, et ensuite seulement le métier ; les technologies peuvent figurer\ndans la section « Infos » ou « Compétences ».\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "afcb9968-9e38-58e7-b167-20afa281939b",
+    "title": "Quiz — Construire son offre",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "84a2a192-1e5c-5e42-b4ea-b68ed8df25ec",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Pourquoi se spécialiser ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f218de55-d5b6-5a4c-a36f-84a94a15e418",
+        "position": 1,
+        "label": "Pour travailler moins"
+       },
+       {
+        "id": "4a915b2b-88d5-5b54-a746-92e370541a28",
+        "position": 2,
+        "label": "Pour être identifiable et augmenter la valeur perçue"
+       },
+       {
+        "id": "1b2fe115-cd45-5b86-b3a6-517f2d38dcfc",
+        "position": 3,
+        "label": "Parce que c'est obligatoire"
+       },
+       {
+        "id": "7189ce62-8d78-58be-9adf-e16ddac3ffb9",
+        "position": 4,
+        "label": "Pour éviter de facturer"
+       }
+      ],
+      "correct": [
+       "4a915b2b-88d5-5b54-a746-92e370541a28"
+      ],
+      "explanation": "Un client choisit plus facilement un spécialiste de son problème qu'un généraliste parmi des milliers."
+     },
+     {
+      "id": "d29ac6a4-d3bc-5248-9347-49e2c9a8a15b",
+      "position": 2,
+      "kind": "multiple",
+      "prompt": "Une bonne niche croise :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "881ec737-3441-5d20-b523-e13a4ee76f06",
+        "position": 1,
+        "label": "Ce que vous savez faire"
+       },
+       {
+        "id": "24147fd8-5070-5564-918d-0c7e855dfd0e",
+        "position": 2,
+        "label": "Ce que vous aimez faire"
+       },
+       {
+        "id": "b7579172-d64a-55c2-a66a-c4216c311966",
+        "position": 3,
+        "label": "Un besoin pour lequel des clients paient"
+       },
+       {
+        "id": "ebb14c5b-192b-5dfb-8da6-b57cd4d23ca0",
+        "position": 4,
+        "label": "La mode du moment uniquement"
+       }
+      ],
+      "correct": [
+       "881ec737-3441-5d20-b523-e13a4ee76f06",
+       "24147fd8-5070-5564-918d-0c7e855dfd0e",
+       "b7579172-d64a-55c2-a66a-c4216c311966"
+      ],
+      "explanation": "Compétences, envie et besoin solvable : sans l'un des trois, la niche ne tient pas dans la durée."
+     },
+     {
+      "id": "cdd672be-c2b3-576e-a1d4-12f57073cf75",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quel est l'intérêt d'une offre de maintenance mensuelle ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1db22a18-613d-5a56-beff-24a33b702b48",
+        "position": 1,
+        "label": "Elle évite les contrats"
+       },
+       {
+        "id": "1b2db139-83ca-533c-859a-b4b493204fd6",
+        "position": 2,
+        "label": "Elle crée un revenu récurrent"
+       },
+       {
+        "id": "560cfb5d-a316-509f-ad09-01df088492d4",
+        "position": 3,
+        "label": "Elle remplace le devis"
+       },
+       {
+        "id": "9f1ed624-eec0-51a0-920e-821e947b8037",
+        "position": 4,
+        "label": "Elle supprime les impôts"
+       }
+      ],
+      "correct": [
+       "1b2db139-83ca-533c-859a-b4b493204fd6"
+      ],
+      "explanation": "Un revenu récurrent stabilise la trésorerie entre deux grandes missions."
+     },
+     {
+      "id": "5a8332e7-670c-5326-a575-700e6e20e305",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Combien de jours facturables par an est un repère prudent pour débuter ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4191b214-20b1-509c-9fec-56c44d0899ef",
+        "position": 1,
+        "label": "Environ 160"
+       },
+       {
+        "id": "fd63934a-6ad6-558a-9c6a-c0d6fafa9aaa",
+        "position": 2,
+        "label": "365"
+       },
+       {
+        "id": "b1694e5e-05cd-5f89-bbd5-24d4e3cf1f15",
+        "position": 3,
+        "label": "Environ 260"
+       },
+       {
+        "id": "236c1c55-76ad-5a84-9f3e-e1beb6c56445",
+        "position": 4,
+        "label": "Environ 50"
+       }
+      ],
+      "correct": [
+       "4191b214-20b1-509c-9fec-56c44d0899ef"
+      ],
+      "explanation": "Après week-ends, congés, fériés et temps non facturable, environ 160 jours restent facturables."
+     },
+     {
+      "id": "787e8b55-ab75-55d3-aa59-0b20ca53add9",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Revenu net 24 000 €, frais 3 000 €, cotisations 25 % : quel chiffre d'affaires viser ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c9a0e777-617c-5169-95b4-3f903122b181",
+        "position": 1,
+        "label": "27 000 €"
+       },
+       {
+        "id": "d372032d-be9a-5898-a843-f2e62ade5c19",
+        "position": 2,
+        "label": "30 000 €"
+       },
+       {
+        "id": "426d0631-4303-5ca0-abba-bfb7b8a95291",
+        "position": 3,
+        "label": "36 000 €"
+       },
+       {
+        "id": "c5b3808a-5fd8-5032-9ce8-c96bc0498079",
+        "position": 4,
+        "label": "24 000 €"
+       }
+      ],
+      "correct": [
+       "426d0631-4303-5ca0-abba-bfb7b8a95291"
+      ],
+      "explanation": "(24 000 + 3 000) / 0,75 = 36 000 € de chiffre d'affaires annuel."
+     },
+     {
+      "id": "828eb731-7de3-523c-ad1b-4c71df5af099",
+      "position": 6,
+      "kind": "single",
+      "prompt": "36 000 € de chiffre d'affaires sur 160 jours : quel TJM minimum ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e366e46b-daef-55d6-abdf-562925fb47a7",
+        "position": 1,
+        "label": "150 €"
+       },
+       {
+        "id": "cc76fbd5-9f14-5028-8e72-47356231b6b6",
+        "position": 2,
+        "label": "225 €"
+       },
+       {
+        "id": "6f8fd90d-454f-5d3a-9b17-122898e605f3",
+        "position": 3,
+        "label": "300 €"
+       },
+       {
+        "id": "8efa546b-8c0c-5e92-ae4a-c982b7487ffc",
+        "position": 4,
+        "label": "360 €"
+       }
+      ],
+      "correct": [
+       "cc76fbd5-9f14-5028-8e72-47356231b6b6"
+      ],
+      "explanation": "36 000 / 160 = 225 € par jour : c'est un plancher à confronter au marché."
+     },
+     {
+      "id": "49772c76-c8bf-5e6b-be61-7d6495b549ca",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quel est le risque du prix au forfait ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3f39ffba-3b02-5aef-a634-ebdd14f6a4ac",
+        "position": 1,
+        "label": "Le client ne connaît pas le prix"
+       },
+       {
+        "id": "ffc0b6af-7eed-575f-b3d0-b1eae18794ae",
+        "position": 2,
+        "label": "Les dépassements sont à la charge du freelance si le périmètre est flou"
+       },
+       {
+        "id": "165a7df5-4147-52d2-a364-da262e113f31",
+        "position": 3,
+        "label": "Il est interdit en micro-entreprise"
+       },
+       {
+        "id": "a71de1b7-9598-5be8-8c44-2d4141aa7c32",
+        "position": 4,
+        "label": "Il oblige à facturer à l'heure"
+       }
+      ],
+      "correct": [
+       "ffc0b6af-7eed-575f-b3d0-b1eae18794ae"
+      ],
+      "explanation": "Le forfait exige un périmètre précis ; sinon chaque demande supplémentaire réduit la rentabilité."
+     },
+     {
+      "id": "41f2374b-a659-54f6-8e7b-318c68d1f537",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Sans client, comment construire un portfolio ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4a30f4a4-5aff-52f9-ba08-3b7292139aca",
+        "position": 1,
+        "label": "Copier les travaux d'autres freelances"
+       },
+       {
+        "id": "c0ded4af-0873-5018-b98a-3c59808e4850",
+        "position": 2,
+        "label": "Présenter ses projets de formation et des projets fictifs réalistes"
+       },
+       {
+        "id": "e22d0551-a962-590d-a69a-6cef5a272e23",
+        "position": 3,
+        "label": "Attendre d'avoir des clients"
+       },
+       {
+        "id": "d6e1d0bd-fb94-5942-bc98-c04b8b0ecb95",
+        "position": 4,
+        "label": "Inventer des clients"
+       }
+      ],
+      "correct": [
+       "c0ded4af-0873-5018-b98a-3c59808e4850"
+      ],
+      "explanation": "Projets de formation, projets fictifs présentés comme tels et missions associatives sont des preuves honnêtes."
+     },
+     {
+      "id": "ed0482bc-5716-5b32-8971-b15118b5e0c6",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Dans la présentation d'un projet, qu'est-ce qui compte le plus ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "013e8da1-387a-5f1f-9a76-9830dc89a7b3",
+        "position": 1,
+        "label": "La liste des technologies"
+       },
+       {
+        "id": "877ef3e0-c048-51dd-95c1-c0ac6254dc6c",
+        "position": 2,
+        "label": "Le résultat obtenu et le témoignage"
+       },
+       {
+        "id": "c183a4ed-2198-5d6a-9e62-45e908248a68",
+        "position": 3,
+        "label": "La durée du projet"
+       },
+       {
+        "id": "7ca3ba53-bb4c-5202-aff6-cb2cb9778d9f",
+        "position": 4,
+        "label": "Le prix payé"
+       }
+      ],
+      "correct": [
+       "877ef3e0-c048-51dd-95c1-c0ac6254dc6c"
+      ],
+      "explanation": "Le client achète des résultats : le bénéfice obtenu et la parole d'un client convainquent davantage."
+     },
+     {
+      "id": "49f00533-5e3b-56b5-a767-056efb6d2281",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Quand demander un témoignage ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c643de86-f16f-5972-ab10-a48d0c0c7e88",
+        "position": 1,
+        "label": "Avant la mission"
+       },
+       {
+        "id": "bc1b3873-8103-5b9f-87c8-ac76b4f82223",
+        "position": 2,
+        "label": "À la fin d'une mission réussie"
+       },
+       {
+        "id": "7ba5996f-c3bc-53d0-a433-9d37f4f2f18b",
+        "position": 3,
+        "label": "Un an après"
+       },
+       {
+        "id": "2ac41315-2278-5b8e-bdc8-e4fbf7e5c39f",
+        "position": 4,
+        "label": "Jamais"
+       }
+      ],
+      "correct": [
+       "bc1b3873-8103-5b9f-87c8-ac76b4f82223"
+      ],
+      "explanation": "C'est le moment où le client est le plus satisfait et se souvient du travail."
+     }
+    ]
+   }
+  },
+  {
+   "id": "5e6f8fe6-49a9-54e7-acf2-bc865e33ae91",
+   "position": 3,
+   "title": "Trouver des clients",
+   "description": "Plateformes, réseau, LinkedIn, prospection et proposition commerciale.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "6b805fc8-d9af-568c-834b-7bb5a4c2042d",
+     "slug": "plateformes",
+     "title": "Les plateformes de freelances",
+     "summary": "Choisir, se démarquer, répondre.",
+     "content_md": "## Le rôle des plateformes\n\nLes **plateformes de freelances** mettent en relation des clients et des indépendants. Elles aident à trouver ses premières missions, sécurisent souvent le paiement et apportent une visibilité immédiate. En échange, elles prélèvent une **commission** et la concurrence y est forte.\n\nExemples en France et à l'international : Malt (généraliste, très utilisée par les entreprises françaises), Crème de la crème (profils sélectionnés), Codeur.com (appels d'offres), Upwork et Fiverr (international, souvent en anglais), ainsi que des plateformes spécialisées par métier. Les conditions et commissions évoluent : comparez-les au moment de vous inscrire.\n\n## Choisir une ou deux plateformes\n\nNe vous dispersez pas. Choisissez selon :\n\n- **le type de clients** présents (start-up, PME, grands comptes, particuliers) ;\n- **votre métier** (certaines plateformes sont spécialisées) ;\n- **la langue et la zone** (France, international) ;\n- **le mode de mise en relation** : les clients vous contactent, ou vous répondez à des appels d'offres.\n\nLéa choisit Malt pour les entreprises françaises et Codeur.com pour répondre à des projets de sites.\n\n## Un profil qui se démarque\n\nSur une plateforme, le client compare des dizaines de profils en quelques secondes. Le profil de Léa reprend son positionnement :\n\n```text\nTitre : Développeuse de sites de réservation pour restaurants et hôtels\nRésumé : J'aide les restaurants indépendants à recevoir plus de réservations directes.\nSite rapide, réservation intégrée, menu modifiable par votre équipe. Livraison en 3 semaines.\nRéalisations : 3 projets avec résultats chiffrés\nTarif : affiché clairement, cohérent avec son calcul de TJM\n```\n\nLes premières **évaluations** comptent énormément. Pour les obtenir, Léa accepte deux petites missions bien cadrées et soigne chaque détail.\n\n## Répondre à une annonce\n\nUne réponse efficace est **courte et personnalisée** :\n\n1. reformuler le besoin du client avec ses mots ;\n2. montrer une réalisation proche ;\n3. proposer une approche ou poser une question pertinente ;\n4. finir par une proposition d'échange.\n\n```text\nBonjour Sophie, vous souhaitez permettre la réservation en ligne pour votre crêperie et\nafficher votre carte qui change chaque semaine. J'ai réalisé un projet très proche pour le\nBistrot des Halles (120 réservations en ligne le premier mois). Une question : prenez-vous\nles réservations pour les groupes ? Je vous propose un appel de 15 minutes cette semaine.\nLéa\n```\n\nLes messages copiés-collés identiques pour toutes les annonces sont repérés immédiatement.\n\n## À retenir\n\n- Les plateformes apportent visibilité et sécurité de paiement, contre une commission et une forte concurrence.\n- Choisissez une ou deux plateformes selon vos clients, votre métier et votre zone.\n- Un profil orienté client et des premières évaluations soignées font la différence.\n- Une réponse courte reformule le besoin, montre une preuve, pose une question et propose un échange.\n\n## Exercices\n\n### Exercice 1 — Répondre à une annonce\n\nAnnonce : « Hôtel de 12 chambres cherche quelqu'un pour refaire son site, qui est lent et pas adapté au mobile. » Rédigez la réponse de Léa en cinq lignes maximum.\n\n```solution-text\n« Bonjour, votre site actuel est lent et difficile à utiliser sur mobile, alors que la plupart de vos\nclients réservent depuis leur téléphone. J'ai créé pour un bistrot lillois un site qui s'affiche en moins\nde deux secondes avec la réservation intégrée. Souhaitez-vous aussi relier vos disponibilités de chambres ?\nJe vous propose un échange de 15 minutes cette semaine. Léa »\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "eee87d3a-eae0-57d8-9e92-8d6b58179cee",
+     "slug": "reseau-prospection",
+     "title": "Réseau et prospection",
+     "summary": "Bouche-à-oreille, LinkedIn, messages.",
+     "content_md": "## Le réseau, première source de missions\n\nPour beaucoup de freelances, la majorité des missions vient du **bouche-à-oreille** et du **réseau** : anciens collègues, maîtres de stage, camarades de formation, clients satisfaits. Le réseau coûte moins cher qu'une plateforme et les clients qui viennent recommandés font davantage confiance.\n\nLéa fait la liste de 50 personnes de son entourage professionnel et leur envoie un message simple et personnel annonçant son lancement, avec son offre en une phrase et une demande : « Si tu connais un restaurateur qui veut plus de réservations directes, je serais ravie que tu penses à moi. »\n\n## LinkedIn, vitrine et outil de prospection\n\nSur LinkedIn, Léa combine :\n\n- **la publication régulière** : une fois par semaine, un conseil utile pour les restaurateurs, un avant/après de site, un retour d'expérience ;\n- **l'interaction** : commenter intelligemment les publications de restaurateurs, d'associations de commerçants, d'agences locales ;\n- **les messages directs**, personnalisés et sans vente agressive.\n\n## La prospection directe\n\nProspecter, c'est contacter des clients potentiels qui ne vous ont rien demandé. C'est inconfortable, mais efficace s'il est fait avec respect.\n\n```text\nMauvais message : « Bonjour, je suis développeuse freelance, je fais des sites web,\nvoici mes tarifs. »\n\nBon message : « Bonjour Paul, j'ai réservé chez vous samedi : excellent repas ! En voulant\nréserver, j'ai remarqué que votre site ne s'affiche pas bien sur téléphone et qu'il faut\nappeler. J'aide les restaurants à recevoir des réservations en ligne. Seriez-vous ouvert\nà un échange de 10 minutes ? Léa »\n```\n\nLe bon message est **personnalisé**, montre que l'on a observé un problème réel, apporte une valeur et propose une petite étape.\n\n## Les règles à respecter\n\n- La prospection par email vers des professionnels est possible si le message concerne leur activité professionnelle, avec une possibilité de s'opposer à tout nouvel envoi.\n- Pas d'achat de fichiers douteux, pas de relances en rafale.\n- Une relance polie au bout d'une semaine est acceptable ; au-delà de deux relances sans réponse, on passe à autre chose.\n\n## Les autres canaux\n\nÉvénements locaux (associations de commerçants, salons, rencontres d'entrepreneurs), partenariats avec des agences qui sous-traitent, collaborations avec d'autres freelances complémentaires (une graphiste qui cherche une développeuse pour ses clients) : ces canaux apportent souvent des missions de qualité.\n\n## À retenir\n\n- Le réseau et le bouche-à-oreille sont souvent la première source de missions.\n- LinkedIn combine publication régulière, interactions et messages personnalisés.\n- Une prospection efficace est personnalisée, observe un vrai problème et propose une petite étape.\n- Respectez les règles de prospection et limitez les relances.\n\n## Exercices\n\n### Exercice 1 — Message de prospection\n\nRédigez un message de prospection LinkedIn de Léa à la gérante d'un petit hôtel dont le site ne propose pas la réservation directe.\n\n```solution-text\n« Bonjour Claire, j'ai découvert votre hôtel en cherchant un séjour à Lille : les chambres sont\nsuperbes. J'ai remarqué que la réservation renvoie uniquement vers des plateformes qui prennent une\ncommission. J'aide les hôtels indépendants à recevoir des réservations directes sur leur propre site.\nSeriez-vous partante pour un échange de 10 minutes la semaine prochaine ? Léa »\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "19dad5b9-7b90-567b-acae-daa5ab99edcf",
+     "slug": "proposition",
+     "title": "De l'appel à la proposition",
+     "summary": "Entretien de découverte, proposition commerciale.",
+     "content_md": "## L'entretien de découverte\n\nAvant de proposer un prix, il faut **comprendre le besoin**. L'entretien de découverte (15 à 30 minutes) sert à cela. Léa prépare ses questions :\n\n1. **Contexte** : « Parlez-moi de votre établissement et de vos clients. »\n2. **Problème** : « Qu'est-ce qui ne fonctionne pas aujourd'hui ? Depuis quand ? »\n3. **Enjeu** : « Combien de réservations pensez-vous perdre chaque semaine ? »\n4. **Objectif** : « À quoi ressemblerait un succès dans trois mois ? »\n5. **Contraintes** : « Avez-vous une date limite ? Un budget prévu ? »\n6. **Décision** : « Qui d'autre participe à la décision ? »\n\nLa règle : **écouter 70 % du temps**. Plus le client parle de son problème, mieux vous pourrez y répondre, et plus il sera convaincu que vous l'avez compris.\n\n## Parler budget sans gêne\n\nBeaucoup de débutants évitent la question du budget. Pourtant, elle évite de perdre du temps :\n\n```text\n« Pour vous proposer la solution la plus adaptée, avez-vous une enveloppe en tête ?\nPour vous donner un ordre d'idée, les projets de ce type se situent en général\nentre 1 800 et 3 500 € selon les options. »\n```\n\nDonner une **fourchette** permet au client de se situer et à Léa d'adapter sa proposition.\n\n## La proposition commerciale\n\nAprès l'entretien, Léa envoie sous 48 heures une proposition claire (deux à quatre pages) :\n\n1. **Votre situation** : le besoin reformulé avec les mots du client ;\n2. **Objectifs** : les résultats visés ;\n3. **Solution proposée** : ce qui sera livré, étape par étape ;\n4. **Planning** : les grandes étapes et dates ;\n5. **Investissement** : une ou plusieurs options de prix ;\n6. **Pourquoi moi** : réalisations proches, témoignages ;\n7. **Prochaine étape** : signer le devis, verser l'acompte, fixer la date de lancement.\n\nProposer **trois options** (essentielle, recommandée, complète) aide souvent le client à choisir l'option du milieu plutôt qu'à se demander s'il doit dire oui ou non.\n\n## Traiter les objections\n\n| Objection | Réponse possible |\n|---|---|\n| « C'est trop cher. » | Revenir à l'enjeu (réservations perdues), proposer l'option essentielle ou un paiement en plusieurs fois |\n| « Je dois réfléchir. » | « Bien sûr. Qu'est-ce qui vous fait hésiter ? » puis convenir d'une date de rappel |\n| « Mon neveu peut le faire. » | Mettre en avant la garantie, le délai, la maintenance, les résultats déjà obtenus |\n\nBaisser son prix sans contrepartie est une mauvaise habitude : on réduit plutôt le **périmètre**.\n\n## À retenir\n\n- L'entretien de découverte explore contexte, problème, enjeu, objectif, contraintes et décision.\n- Abordez le budget avec une fourchette indicative.\n- Une proposition reformule le besoin, décrit la solution, le planning, le prix et la prochaine étape.\n- Face à une objection, on revient à l'enjeu ou on ajuste le périmètre plutôt que le prix seul.\n\n## Exercices\n\n### Exercice 1 — Répondre à « c'est trop cher »\n\nLe client trouve le forfait « Complet » à 3 200 € trop cher. Il perd selon lui une dizaine de réservations par semaine (panier moyen 30 € par couvert, 2 couverts par réservation). Que répond Léa ?\n\n```solution-text\nElle revient à l'enjeu : 10 réservations x 2 couverts x 30 € = 600 € de chiffre d'affaires perdu par\nsemaine, soit environ 2 400 € par mois. Si le site récupère seulement la moitié de ces réservations, il\nest rentabilisé en moins de trois mois. Elle peut aussi proposer l'offre « Essentiel » à 1 800 € avec les\noptions ajoutées plus tard, ou un paiement en plusieurs fois, sans baisser le prix du forfait complet.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "8fe21f6f-5216-5c49-a0ec-8850d7b6b43d",
+    "title": "Quiz — Trouver des clients",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "0f72d40a-43ad-5613-8ce9-7cfc5ad4e009",
+      "position": 1,
+      "kind": "multiple",
+      "prompt": "Que proposent généralement les plateformes de freelances ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e5945771-90c5-5443-a128-b3d943516b17",
+        "position": 1,
+        "label": "Une visibilité immédiate"
+       },
+       {
+        "id": "1ec7d539-d8c1-549b-8aa4-1eee215e8288",
+        "position": 2,
+        "label": "Une sécurisation du paiement"
+       },
+       {
+        "id": "970a6d3a-bf29-550f-bd5d-600f2cf3a695",
+        "position": 3,
+        "label": "Une commission sur les missions"
+       },
+       {
+        "id": "ae7d1916-c568-5c62-ba23-6e6b7d9ebdda",
+        "position": 4,
+        "label": "Un salaire garanti"
+       }
+      ],
+      "correct": [
+       "e5945771-90c5-5443-a128-b3d943516b17",
+       "1ec7d539-d8c1-549b-8aa4-1eee215e8288",
+       "970a6d3a-bf29-550f-bd5d-600f2cf3a695"
+      ],
+      "explanation": "Elles mettent en relation et sécurisent souvent le paiement, en échange d'une commission ; aucun revenu n'est garanti."
+     },
+     {
+      "id": "8c57264a-d810-5dcf-aec0-54c69e94377a",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Combien de plateformes choisir au départ ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c2c292a2-4228-5522-84fa-3dc0d81183e1",
+        "position": 1,
+        "label": "Toutes"
+       },
+       {
+        "id": "8aa89cf2-6a0f-5353-b532-3fa78d08a62c",
+        "position": 2,
+        "label": "Une ou deux, adaptées à son métier et ses clients"
+       },
+       {
+        "id": "c4a71eac-b7a5-5fc8-bbde-151e7aa24be5",
+        "position": 3,
+        "label": "Aucune"
+       },
+       {
+        "id": "07763fb4-5b6f-5bc8-8e9a-f16434f5cbc1",
+        "position": 4,
+        "label": "Au moins dix"
+       }
+      ],
+      "correct": [
+       "8aa89cf2-6a0f-5353-b532-3fa78d08a62c"
+      ],
+      "explanation": "Se disperser sur trop de plateformes empêche de soigner son profil et ses premières évaluations."
+     },
+     {
+      "id": "c79e1eb0-8897-5dd9-8318-f01589914e7e",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que contient une bonne réponse à une annonce ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "26cac253-8443-5bc7-9d35-164c5d367a8c",
+        "position": 1,
+        "label": "Un message type identique pour tous"
+       },
+       {
+        "id": "0791cfc5-500a-53e1-b50b-33342354d249",
+        "position": 2,
+        "label": "La reformulation du besoin, une preuve, une question et une proposition d'échange"
+       },
+       {
+        "id": "add55beb-93b6-5ee5-a33e-34f0e37e1e98",
+        "position": 3,
+        "label": "Uniquement le tarif"
+       },
+       {
+        "id": "35c6efab-bcf9-5c1b-b66c-bcfc88faeb42",
+        "position": 4,
+        "label": "Le CV complet"
+       }
+      ],
+      "correct": [
+       "0791cfc5-500a-53e1-b50b-33342354d249"
+      ],
+      "explanation": "Une réponse courte et personnalisée montre que l'on a compris le besoin du client."
+     },
+     {
+      "id": "762e33e8-71a1-5453-a774-05815acd6bd9",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle est souvent la première source de missions d'un freelance ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "84fe6b7b-1eed-5a3a-814c-2731ecaef938",
+        "position": 1,
+        "label": "La publicité télévisée"
+       },
+       {
+        "id": "9acf62c9-ada9-5561-9d29-4c21bafc5ca8",
+        "position": 2,
+        "label": "Le réseau et le bouche-à-oreille"
+       },
+       {
+        "id": "337326d3-f34b-5bc4-b1da-7c7150cdc587",
+        "position": 3,
+        "label": "Le démarchage par téléphone en masse"
+       },
+       {
+        "id": "b643914b-2bd8-590f-9217-ac4a9ba0da0c",
+        "position": 4,
+        "label": "Les annuaires papier"
+       }
+      ],
+      "correct": [
+       "9acf62c9-ada9-5561-9d29-4c21bafc5ca8"
+      ],
+      "explanation": "Anciens collègues, maîtres de stage et clients satisfaits apportent des missions et de la confiance."
+     },
+     {
+      "id": "a73fc3e3-0414-56ed-8064-15cb10ab25bc",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Un bon message de prospection :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "62970dab-d400-54ba-aac4-393128949f30",
+        "position": 1,
+        "label": "Présente immédiatement tous ses tarifs"
+       },
+       {
+        "id": "b338393f-ccd2-5a76-bbd0-79110b160a88",
+        "position": 2,
+        "label": "Est personnalisé, observe un vrai problème et propose une petite étape"
+       },
+       {
+        "id": "5d837022-53c0-5414-b0c4-c91b2457cb22",
+        "position": 3,
+        "label": "Est envoyé à 500 personnes identiques"
+       },
+       {
+        "id": "33f63e93-91e6-57fa-9e04-98aaacbd56e6",
+        "position": 4,
+        "label": "Relance chaque jour"
+       }
+      ],
+      "correct": [
+       "b338393f-ccd2-5a76-bbd0-79110b160a88"
+      ],
+      "explanation": "La personnalisation et une première étape légère (appel de 10 minutes) suscitent des réponses."
+     },
+     {
+      "id": "dbaf6733-d815-58df-b64f-4d44afa71d9c",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Combien de relances sans réponse avant de passer à autre chose ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f91f646f-4d9f-57b2-a8b7-e453c5fadcc9",
+        "position": 1,
+        "label": "Aucune"
+       },
+       {
+        "id": "b77f4f2d-f540-5b7a-87e3-67c8a31b4e55",
+        "position": 2,
+        "label": "Une ou deux"
+       },
+       {
+        "id": "d87f6971-cc2e-5c1e-9173-556fa23cdeca",
+        "position": 3,
+        "label": "Dix"
+       },
+       {
+        "id": "63c09165-db31-5f4e-b114-300337c5debb",
+        "position": 4,
+        "label": "Une par jour pendant un mois"
+       }
+      ],
+      "correct": [
+       "b77f4f2d-f540-5b7a-87e3-67c8a31b4e55"
+      ],
+      "explanation": "Une relance polie est acceptable ; au-delà de deux sans réponse, on respecte le silence du prospect."
+     },
+     {
+      "id": "109fb29b-f26a-5582-94b8-af864df220b1",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Dans un entretien de découverte, quelle part du temps faut-il écouter ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "06c17800-01b6-5a88-8653-1705738624b6",
+        "position": 1,
+        "label": "10 %"
+       },
+       {
+        "id": "662cded9-e582-5690-b30d-40d9c4a0b056",
+        "position": 2,
+        "label": "Environ 70 %"
+       },
+       {
+        "id": "68fbbb77-95d8-5a05-ad5e-eaa7f70aebfb",
+        "position": 3,
+        "label": "0 %"
+       },
+       {
+        "id": "bcbc5232-bea8-5dc6-940c-a4dff0aa49f0",
+        "position": 4,
+        "label": "100 %, sans poser de questions"
+       }
+      ],
+      "correct": [
+       "662cded9-e582-5690-b30d-40d9c4a0b056"
+      ],
+      "explanation": "On pose des questions et on écoute : plus le client parle de son problème, mieux on peut y répondre."
+     },
+     {
+      "id": "1da53216-90fd-5132-bf9a-3a75deb1881d",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Pourquoi donner une fourchette de prix pendant l'entretien ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a9b1fcf8-c653-5ada-b6bb-0007983038bc",
+        "position": 1,
+        "label": "Pour impressionner"
+       },
+       {
+        "id": "a6ff1aff-e19f-5e0a-aaff-9825fe2089d1",
+        "position": 2,
+        "label": "Pour que le client se situe et éviter de perdre du temps"
+       },
+       {
+        "id": "4856eb24-b313-5766-ac00-583aca56a318",
+        "position": 3,
+        "label": "Parce que c'est obligatoire"
+       },
+       {
+        "id": "670cfb49-2036-56f6-b8b2-c8220b371cb0",
+        "position": 4,
+        "label": "Pour éviter de faire un devis"
+       }
+      ],
+      "correct": [
+       "a6ff1aff-e19f-5e0a-aaff-9825fe2089d1"
+      ],
+      "explanation": "Une fourchette indicative permet de vérifier l'adéquation entre budget et projet."
+     },
+     {
+      "id": "c8a5f354-5cb6-5706-a527-f986f1a25af1",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Pourquoi proposer trois options dans une proposition ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f6cd303f-83ec-58c0-a864-d8b9ce09398f",
+        "position": 1,
+        "label": "Pour compliquer le choix"
+       },
+       {
+        "id": "9edad9ac-f587-5e88-937d-5375f8fb5342",
+        "position": 2,
+        "label": "Pour aider le client à choisir une option plutôt qu'à se demander s'il dit oui"
+       },
+       {
+        "id": "618eae6b-22b6-5346-8cf8-488e021b6727",
+        "position": 3,
+        "label": "Pour facturer trois fois"
+       },
+       {
+        "id": "61657e26-c4e9-537d-9b81-932edfa1552d",
+        "position": 4,
+        "label": "Par obligation légale"
+       }
+      ],
+      "correct": [
+       "9edad9ac-f587-5e88-937d-5375f8fb5342"
+      ],
+      "explanation": "Le choix entre options remplace la question binaire oui ou non ; l'option du milieu est souvent retenue."
+     },
+     {
+      "id": "db0c7c0f-04f9-571d-83f1-37127aa41d7c",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Face à « c'est trop cher », que faire de préférence ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f5b8873d-1874-5f3e-9253-ce4c86c7152a",
+        "position": 1,
+        "label": "Baisser le prix sans contrepartie"
+       },
+       {
+        "id": "9fefb3aa-ea65-5dff-9f0e-d37b3e138b03",
+        "position": 2,
+        "label": "Revenir à l'enjeu ou réduire le périmètre"
+       },
+       {
+        "id": "5c18e630-3e16-57c0-a884-2e69f6f1f89d",
+        "position": 3,
+        "label": "Insister lourdement"
+       },
+       {
+        "id": "f80c9403-d497-51af-8360-4ed6a0f6f0e1",
+        "position": 4,
+        "label": "Abandonner"
+       }
+      ],
+      "correct": [
+       "9fefb3aa-ea65-5dff-9f0e-d37b3e138b03"
+      ],
+      "explanation": "On rappelle la valeur (l'enjeu chiffré) ou on adapte le périmètre ; baisser le prix seul dévalorise l'offre."
+     }
+    ]
+   }
+  },
+  {
+   "id": "e15d208c-8936-524a-81e3-fa808c91ae77",
+   "position": 4,
+   "title": "Devis, contrat et facturation",
+   "description": "Cadrer une mission, se protéger et se faire payer.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "871ac1d3-6b85-56ae-b350-7b20329cb5d9",
+     "slug": "devis",
+     "title": "Le devis",
+     "summary": "Périmètre, mentions, acompte.",
+     "content_md": "## Le devis, un engagement\n\nUn **devis** décrit précisément la prestation et son prix. Une fois signé par le client (avec la mention « bon pour accord »), il a la valeur d'un **contrat** : le client s'engage à payer, le freelance à réaliser ce qui est décrit, ni plus ni moins.\n\n## Décrire le périmètre\n\nLa plupart des conflits naissent d'un **périmètre flou**. Comparez :\n\n```text\nFlou : « Création d'un site internet pour le restaurant. »\n\nPrécis :\n- Site de 5 pages : Accueil, Carte, Réservation, Galerie, Contact\n- Module de réservation en ligne avec confirmation par email\n- Carte modifiable par le restaurant via une interface simple\n- Adaptation mobile, optimisation de la vitesse\n- 2 séries de modifications incluses après la première maquette\n- Formation de l'équipe : 1 heure en visio\nNon inclus : rédaction des textes, photos professionnelles, nom de domaine et hébergement\n```\n\nLa liste de ce qui **n'est pas inclus** est aussi importante que celle de ce qui l'est. Le nombre d'**allers-retours** de modification doit être précisé.\n\n## Les mentions à faire figurer\n\nUn devis professionnel comporte notamment : la date, la durée de validité de l'offre, l'identité et le SIRET du freelance, l'identité du client, le détail des prestations avec prix unitaires et quantités, le total hors taxes et le régime de TVA, les conditions de paiement, les délais d'exécution. Les modèles des logiciels de facturation intègrent ces mentions.\n\n## L'acompte et l'échéancier\n\nDemander un **acompte** à la signature est une pratique courante et saine (30 % est un repère fréquent). Pour un projet long, Léa propose un **échéancier** :\n\n| Étape | Part |\n|---|---|\n| Signature du devis | 30 % |\n| Validation de la maquette | 40 % |\n| Mise en ligne | 30 % |\n\nL'acompte prouve l'engagement du client et finance le début du travail.\n\n## Les demandes supplémentaires\n\nQuand le client demande « juste une petite page en plus » en cours de projet, Léa répond toujours de la même façon : « Avec plaisir, ce n'était pas prévu dans le devis, je vous envoie un devis complémentaire. » Accepter gratuitement chaque ajout est la meilleure façon de travailler à perte.\n\n## À retenir\n\n- Un devis signé « bon pour accord » vaut contrat.\n- Le périmètre précise ce qui est inclus, ce qui ne l'est pas et le nombre de modifications.\n- Le devis comporte les mentions obligatoires, la validité, les conditions de paiement et les délais.\n- Acompte et échéancier sécurisent le freelance ; tout ajout fait l'objet d'un devis complémentaire.\n\n## Exercices\n\n### Exercice 1 — Préciser un périmètre\n\nUn client demande « un logo pour mon salon de coiffure ». Rédigez le périmètre du devis d'une graphiste : ce qui est inclus et ce qui ne l'est pas.\n\n```solution-text\nInclus : 3 propositions de pistes graphiques ; 2 séries de modifications sur la piste choisie ;\nfichiers finaux en couleur, noir et blanc, et versions pour réseaux sociaux (PNG, SVG, PDF) ;\nune page de règles d'utilisation (couleurs, typographie).\nNon inclus : carte de visite, enseigne, site web, impression, dépôt de la marque à l'INPI.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "be5b74d9-6840-5609-9c3a-baf6b9434574",
+     "slug": "contrat",
+     "title": "Contrat et conditions générales",
+     "summary": "Clauses essentielles, propriété intellectuelle.",
+     "content_md": "## Pourquoi un contrat en plus du devis ?\n\nPour une petite mission, un devis détaillé accompagné de **conditions générales de vente** (CGV) suffit souvent. Pour une mission longue ou à fort enjeu, un **contrat de prestation** précise davantage les droits et obligations de chacun.\n\n## Les conditions générales de vente\n\nLes CGV s'appliquent à toutes vos prestations. Elles sont jointes au devis ou accessibles sur votre site, et le client les accepte en signant. Elles traitent notamment :\n\n- des modalités de commande et de paiement ;\n- des **pénalités de retard** de paiement et, entre professionnels, de l'**indemnité forfaitaire pour frais de recouvrement** (40 € à ce jour) ;\n- des conditions d'annulation ;\n- de la responsabilité et de ses limites ;\n- de la propriété intellectuelle.\n\nPour vendre à des professionnels, communiquer ses CGV à tout client qui les demande est une obligation.\n\n## Les clauses essentielles d'un contrat\n\n| Clause | Ce qu'elle règle |\n|---|---|\n| Objet et livrables | Ce qui est réalisé, avec renvoi au devis |\n| Délais | Planning, conséquences d'un retard du client (contenus non fournis) |\n| Prix et paiement | Montants, échéancier, pénalités |\n| Propriété intellectuelle | Ce qui est cédé au client, quand, pour quels usages |\n| Confidentialité | Protection des informations du client |\n| Responsabilité | Limites, assurance |\n| Résiliation | Comment arrêter la mission et ce qui est dû |\n\n## La propriété intellectuelle, point clé\n\nEn France, l'auteur d'une création (code, design, texte) en est en principe **propriétaire**. Le client n'en devient titulaire des droits que si une **cession** est écrite, précisant les droits cédés (reproduction, adaptation…), la durée, le territoire et les supports. Léa prévoit dans son contrat que les droits sur le site sont cédés au client **après paiement complet**, ce qui l'incite aussi à payer.\n\nAttention aux éléments tiers : bibliothèques open source, polices, photos de banques d'images ont leurs propres licences, que le freelance doit respecter et signaler.\n\n## Faire relire\n\nUn modèle de contrat trouvé en ligne doit être adapté. Pour des missions importantes, une relecture par un avocat ou les ressources d'une organisation professionnelle de freelances est un bon investissement.\n\n## À retenir\n\n- Devis et CGV suffisent souvent ; un contrat précise les missions longues ou à fort enjeu.\n- Les CGV prévoient pénalités de retard et indemnité forfaitaire de recouvrement entre professionnels.\n- Le contrat règle livrables, délais, prix, propriété intellectuelle, confidentialité, responsabilité et résiliation.\n- Les droits d'auteur ne sont transférés qu'avec une cession écrite ; on peut la conditionner au paiement complet.\n\n## Exercices\n\n### Exercice 1 — Rédiger une clause\n\nRédigez en deux phrases la clause de propriété intellectuelle du contrat de Léa pour un site web.\n\n```solution-text\n« Sous réserve du paiement intégral du prix, la Prestataire cède au Client, à titre exclusif, les droits\nde reproduction, de représentation et d'adaptation sur les éléments graphiques et le code spécifiques\ncréés pour le site, pour une exploitation sur Internet, dans le monde entier et pour la durée légale\ndes droits d'auteur. Les composants tiers (bibliothèques open source, polices, images) restent soumis\nà leurs licences respectives, listées en annexe. »\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "8ceabf0d-f1b9-53c4-8dac-a0c62c54276d",
+     "slug": "factures-relances",
+     "title": "Factures et relances",
+     "summary": "Mentions obligatoires, délais, impayés.",
+     "content_md": "## La facture, document obligatoire\n\nPour toute prestation à un professionnel, le freelance doit émettre une **facture**. Elle comporte des **mentions obligatoires**, notamment :\n\n- un **numéro unique**, selon une suite chronologique continue (F-2026-001, F-2026-002…) ;\n- la **date** d'émission ;\n- l'identité du freelance : nom, adresse, **SIREN ou SIRET**, et la mention « EI » ou « Entrepreneur individuel » ;\n- l'identité et l'adresse du client ;\n- la **désignation** précise des prestations, les quantités et les prix unitaires hors taxes ;\n- le total hors taxes, la TVA ou, en franchise, la mention **« TVA non applicable, art. 293 B du CGI »** ;\n- la **date d'échéance** du paiement, le taux des **pénalités de retard** et, entre professionnels, l'**indemnité forfaitaire de 40 €** pour frais de recouvrement.\n\nUne facture ne se supprime jamais : en cas d'erreur, on émet un **avoir**. Vérifiez la liste complète des mentions sur service-public.fr ou dans votre logiciel de facturation.\n\n## Les délais de paiement\n\nEntre professionnels, sauf accord différent, le délai est de **30 jours** après l'exécution de la prestation. Le délai convenu ne peut pas dépasser **60 jours** après la date de la facture (ou 45 jours fin de mois si le contrat le prévoit). Léa indique 30 jours sur ses factures et demande un acompte pour sécuriser le début du projet.\n\n## Relancer un impayé\n\nLéa suit ses factures dans un tableau et applique une procédure progressive :\n\n```text\nJ+1 après l'échéance : rappel courtois par email (« sauf erreur de ma part… »)\nJ+8 : appel téléphonique, puis email récapitulatif\nJ+15 : relance écrite ferme, rappel des pénalités prévues\nJ+30 : mise en demeure par lettre recommandée avec accusé de réception\nEnsuite : injonction de payer (procédure judiciaire simplifiée) ou médiation\n```\n\nLa plupart des retards sont des oublis et se règlent dès le premier ou le deuxième rappel. Rester courtois préserve la relation.\n\n## Prévenir plutôt que guérir\n\n- Acompte à la signature et échéancier.\n- Cession des droits après paiement complet.\n- Facture envoyée **le jour même** de la livraison, au bon interlocuteur (service comptable).\n- Coordonnées bancaires et moyens de paiement clairement indiqués.\n\n## À retenir\n\n- La facture comporte des mentions obligatoires : numéro chronologique, SIRET, détail, TVA ou mention de franchise, échéance, pénalités.\n- Une erreur se corrige par un avoir, jamais par suppression.\n- Délai par défaut de 30 jours entre professionnels, plafonné à 60 jours après la facture.\n- Relances progressives, de courtoises à formelles, et prévention par l'acompte et l'envoi rapide.\n\n## Exercices\n\n### Exercice 1 — Repérer les erreurs\n\nLa facture de Léa indique : « Facture n° 7 », sans date, « Création site web : 1 800 € », sans SIRET, sans échéance. Listez les corrections.\n\n```solution-text\nAjouter : une numérotation chronologique continue (ex. F-2026-007), la date d'émission, son SIRET et la\nmention EI, l'identité et l'adresse du client, le détail de la prestation (pages, module de réservation)\navec le prix hors taxes, la mention « TVA non applicable, art. 293 B du CGI » si elle est en franchise,\nla date d'échéance, le taux des pénalités de retard et l'indemnité forfaitaire de 40 €.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "63b35fa1-13d5-54fb-9ec6-e8312a456c1a",
+    "title": "Quiz — Devis, contrat et facturation",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "28da8fbe-5c62-5a0a-914f-6c37ccda5a37",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Un devis signé « bon pour accord » :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e68e2bc2-d831-52bd-a5c3-c2b87fc94720",
+        "position": 1,
+        "label": "N'a aucune valeur"
+       },
+       {
+        "id": "df1bb884-0961-5edc-b763-cb22d6ff5e13",
+        "position": 2,
+        "label": "A la valeur d'un contrat"
+       },
+       {
+        "id": "b112b0c0-0c58-5a1c-9c92-f178464f4c02",
+        "position": 3,
+        "label": "Doit être enregistré au tribunal"
+       },
+       {
+        "id": "3b520f96-299f-5333-afd6-b6a5d5dae999",
+        "position": 4,
+        "label": "Remplace la facture"
+       }
+      ],
+      "correct": [
+       "df1bb884-0961-5edc-b763-cb22d6ff5e13"
+      ],
+      "explanation": "Le devis signé engage les deux parties sur la prestation décrite et son prix."
+     },
+     {
+      "id": "1ea1e175-9841-5d53-9d35-1822cc22b7fb",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Pourquoi indiquer ce qui n'est pas inclus dans un devis ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8eb790b5-b15b-5015-a765-9d6c3d27563d",
+        "position": 1,
+        "label": "Pour allonger le devis"
+       },
+       {
+        "id": "21b7916d-bb58-5161-9aa6-15c8b2501a11",
+        "position": 2,
+        "label": "Pour éviter les malentendus et les demandes gratuites"
+       },
+       {
+        "id": "ffeeb5b0-f9e7-5cd2-912e-973b56f48c74",
+        "position": 3,
+        "label": "Par obligation fiscale"
+       },
+       {
+        "id": "eda9ef41-7eb4-535b-85b1-17bf9a2595f4",
+        "position": 4,
+        "label": "Pour baisser le prix"
+       }
+      ],
+      "correct": [
+       "21b7916d-bb58-5161-9aa6-15c8b2501a11"
+      ],
+      "explanation": "La plupart des conflits naissent d'un périmètre flou ; les exclusions le rendent clair."
+     },
+     {
+      "id": "2dd118ad-bfb4-52b8-ae09-1e44338c112f",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quelle est la bonne réponse à une demande supplémentaire en cours de projet ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1e9d6e65-e1b7-5cca-9ade-39ad63aa7ef7",
+        "position": 1,
+        "label": "L'accepter gratuitement"
+       },
+       {
+        "id": "da9a6179-f06a-542e-9d82-961e4493ce37",
+        "position": 2,
+        "label": "Proposer un devis complémentaire"
+       },
+       {
+        "id": "6838a036-b364-5b37-8bc8-3f1cfe18c3c8",
+        "position": 3,
+        "label": "Refuser sèchement"
+       },
+       {
+        "id": "125c9f58-c38d-5952-a1a6-bbe13f734e86",
+        "position": 4,
+        "label": "L'ignorer"
+       }
+      ],
+      "correct": [
+       "da9a6179-f06a-542e-9d82-961e4493ce37"
+      ],
+      "explanation": "Tout ajout hors périmètre fait l'objet d'un devis complémentaire, sans quoi on travaille à perte."
+     },
+     {
+      "id": "a0a3021c-dddc-59fa-9bfa-9fa65eb03eae",
+      "position": 4,
+      "kind": "single",
+      "prompt": "À quoi sert l'acompte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e611e6a9-9b58-5e25-aff6-831b37bae544",
+        "position": 1,
+        "label": "À payer les impôts"
+       },
+       {
+        "id": "9dc84cdf-560d-5084-a2be-6d9f2df33044",
+        "position": 2,
+        "label": "À prouver l'engagement du client et financer le début du travail"
+       },
+       {
+        "id": "c7ae104b-a31a-597d-b48b-5257411fbce4",
+        "position": 3,
+        "label": "À remplacer le contrat"
+       },
+       {
+        "id": "760f430c-4993-54cd-9cde-ca4bfa4cc1f1",
+        "position": 4,
+        "label": "À éviter de facturer"
+       }
+      ],
+      "correct": [
+       "9dc84cdf-560d-5084-a2be-6d9f2df33044"
+      ],
+      "explanation": "L'acompte sécurise le freelance et engage le client dès la signature."
+     },
+     {
+      "id": "f50b52dc-427a-52a5-9fb2-cb5630a02e6e",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Entre professionnels, quel est le montant de l'indemnité forfaitaire pour frais de recouvrement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1d23cf3f-b5ff-5c08-8b40-450b3840de81",
+        "position": 1,
+        "label": "10 €"
+       },
+       {
+        "id": "cf57c85f-d6d2-561f-91d1-711c8b39973e",
+        "position": 2,
+        "label": "40 €"
+       },
+       {
+        "id": "39a58dff-5466-5844-befa-3d1fd885ca21",
+        "position": 3,
+        "label": "100 €"
+       },
+       {
+        "id": "a0135503-2276-572d-9952-de2062a20792",
+        "position": 4,
+        "label": "Aucune"
+       }
+      ],
+      "correct": [
+       "cf57c85f-d6d2-561f-91d1-711c8b39973e"
+      ],
+      "explanation": "Une indemnité forfaitaire de 40 € est due en cas de retard de paiement entre professionnels et doit figurer sur les factures."
+     },
+     {
+      "id": "f6838a57-b05c-578c-b199-7526121638b5",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Sans cession écrite, qui détient les droits d'auteur sur une création ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "19fc13b7-8728-5873-988b-ec4c42156474",
+        "position": 1,
+        "label": "Le client qui a payé"
+       },
+       {
+        "id": "2e792ba2-9600-54d2-812d-7d612397d1e8",
+        "position": 2,
+        "label": "L'auteur"
+       },
+       {
+        "id": "146966cd-09c7-5a92-a61f-b3283ac87d7d",
+        "position": 3,
+        "label": "La plateforme"
+       },
+       {
+        "id": "67d8621e-fa01-555e-b1b3-4744df7bacd2",
+        "position": 4,
+        "label": "L'État"
+       }
+      ],
+      "correct": [
+       "2e792ba2-9600-54d2-812d-7d612397d1e8"
+      ],
+      "explanation": "L'auteur reste titulaire des droits ; seule une cession écrite les transfère au client."
+     },
+     {
+      "id": "d716239b-4e37-59fa-97f9-ed7561081997",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Pourquoi conditionner la cession des droits au paiement complet ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e6ffbd14-5458-536b-9439-2d90f9dc7bc0",
+        "position": 1,
+        "label": "Pour retarder la livraison"
+       },
+       {
+        "id": "9ecfc725-f526-58a0-aee7-828be3559b99",
+        "position": 2,
+        "label": "Pour sécuriser le paiement"
+       },
+       {
+        "id": "a9d36b56-2634-5ed2-b876-bbe3a3ecf2b7",
+        "position": 3,
+        "label": "Par obligation"
+       },
+       {
+        "id": "227912ae-fa64-5d57-b932-e7aa7228a1b1",
+        "position": 4,
+        "label": "Pour éviter les impôts"
+       }
+      ],
+      "correct": [
+       "9ecfc725-f526-58a0-aee7-828be3559b99"
+      ],
+      "explanation": "Le client a intérêt à payer intégralement pour obtenir les droits d'exploitation."
+     },
+     {
+      "id": "8e87dd62-34fd-5408-b48e-c63c4c6e2f18",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quelles mentions doivent figurer sur une facture ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e2cf481f-24c0-507c-bc79-bd7e4ace7310",
+        "position": 1,
+        "label": "Un numéro chronologique unique"
+       },
+       {
+        "id": "af21ec69-4f0b-5664-8e73-0fd41457f72f",
+        "position": 2,
+        "label": "Le SIREN ou SIRET"
+       },
+       {
+        "id": "11de2e7d-83c0-5352-bbd6-93408f4ca7f6",
+        "position": 3,
+        "label": "La date d'échéance et les pénalités de retard"
+       },
+       {
+        "id": "b6112d08-9d89-500e-961a-33dcd0101604",
+        "position": 4,
+        "label": "Le mot de passe du client"
+       }
+      ],
+      "correct": [
+       "e2cf481f-24c0-507c-bc79-bd7e4ace7310",
+       "af21ec69-4f0b-5664-8e73-0fd41457f72f",
+       "11de2e7d-83c0-5352-bbd6-93408f4ca7f6"
+      ],
+      "explanation": "Numérotation, identité, détail, TVA ou mention de franchise, échéance et pénalités font partie des mentions obligatoires."
+     },
+     {
+      "id": "c4ac72f1-ccd1-5ef4-93c5-eaf0807c3d52",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment corriger une facture erronée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1536249b-33a2-55e5-ba1a-8f427b412092",
+        "position": 1,
+        "label": "La supprimer"
+       },
+       {
+        "id": "645303bf-94ca-5963-8af1-fde2f20c4299",
+        "position": 2,
+        "label": "Émettre un avoir"
+       },
+       {
+        "id": "4ca69f11-b36d-51f3-b4bd-9364fd71ef5c",
+        "position": 3,
+        "label": "Modifier le PDF"
+       },
+       {
+        "id": "c9eded65-cb6b-54e4-acc0-891d15dd8443",
+        "position": 4,
+        "label": "Changer son numéro"
+       }
+      ],
+      "correct": [
+       "645303bf-94ca-5963-8af1-fde2f20c4299"
+      ],
+      "explanation": "Une facture ne se supprime jamais ; un avoir annule ou corrige tout ou partie de la facture."
+     },
+     {
+      "id": "8c6d4aee-a7e9-50f1-8955-5d031911c2b6",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Quel est le délai de paiement par défaut entre professionnels ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "20089240-a67a-5795-854d-ed0f015013ad",
+        "position": 1,
+        "label": "7 jours"
+       },
+       {
+        "id": "7116f6e5-1216-5af4-b602-b0514ec252e5",
+        "position": 2,
+        "label": "30 jours après l'exécution"
+       },
+       {
+        "id": "9a8b818d-9a7b-53ff-9fa0-9ef379ec7c64",
+        "position": 3,
+        "label": "90 jours"
+       },
+       {
+        "id": "4850e39c-dffa-581e-95fb-5bad6a0291c9",
+        "position": 4,
+        "label": "1 an"
+       }
+      ],
+      "correct": [
+       "7116f6e5-1216-5af4-b602-b0514ec252e5"
+      ],
+      "explanation": "Sauf accord contraire, le délai est de 30 jours ; il ne peut dépasser 60 jours après la facture."
+     }
+    ]
+   }
+  },
+  {
+   "id": "79e55443-305c-5f5d-9776-e8776b026b33",
+   "position": 5,
+   "title": "Durer en freelance",
+   "description": "Relation client, gestion, trésorerie et plan de lancement.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "f8f20a51-8873-5aba-b7ed-8212184c967f",
+     "slug": "relation-client",
+     "title": "La relation client",
+     "summary": "Communication, imprévus, fidélisation.",
+     "content_md": "## Un client satisfait est un client qui revient\n\nTrouver un nouveau client coûte beaucoup plus cher que garder un client existant. Un client satisfait **revient**, **recommande** et accepte plus facilement une hausse de tarif. La relation client est donc un investissement.\n\n## Communiquer avant qu'on vous le demande\n\nLes clients s'inquiètent surtout du **silence**. Léa envoie un point d'avancement chaque vendredi :\n\n```text\nObjet : Site Bistrot des Halles - point du vendredi 14\nFait cette semaine : pages Accueil et Carte terminées, module de réservation installé\nSemaine prochaine : page Galerie, tests sur mobile\nJ'attends de votre part : les photos des plats (avant mercredi)\nPlanning : mise en ligne toujours prévue le 28\n```\n\nCe format court rassure, rappelle ce que le client doit fournir et documente le projet en cas de désaccord.\n\n## Gérer les imprévus\n\nUn retard, un bug, une erreur ? La règle : **prévenir tôt, proposer une solution**. « La connexion avec votre outil de caisse prend plus de temps que prévu ; je vous propose de mettre le site en ligne le 28 comme prévu, et d'ajouter cette connexion le 5. » Le client accepte bien mieux un imprévu annoncé avec une solution qu'une mauvaise surprise le jour de la livraison.\n\n## Savoir dire non\n\nCertains clients ou projets ne sont pas bons pour vous : budget trop faible, demandes hors de vos compétences, comportement irrespectueux. Refuser poliment est professionnel :\n\n```text\n« Merci pour votre confiance. Ce projet demande des compétences en application mobile\nnative qui ne sont pas mon cœur de métier ; je vous recommande de vous adresser à un\nspécialiste. Je reste disponible pour la partie site web si besoin. »\n```\n\n## Fidéliser\n\n- Proposer une **offre de maintenance** à la livraison.\n- Faire un **bilan** un mois après la mise en ligne : chiffres, retours, améliorations possibles.\n- Garder le contact : un message pour la nouvelle année, un conseil utile, une idée d'amélioration.\n- Demander un **témoignage** et, si le client est ravi, des **recommandations** de contacts.\n\n## Augmenter ses tarifs\n\nAvec l'expérience, les tarifs doivent évoluer. Léa augmente ses prix pour les **nouveaux clients** d'abord, puis annonce aux clients existants une hausse modérée avec un préavis de deux ou trois mois, en rappelant la valeur apportée.\n\n## À retenir\n\n- Garder un client coûte moins cher qu'en trouver un nouveau.\n- Un point d'avancement régulier rassure et documente le projet.\n- Face à un imprévu : prévenir tôt et proposer une solution.\n- Savoir refuser, fidéliser par la maintenance et le bilan, augmenter ses tarifs avec préavis.\n\n## Exercices\n\n### Exercice 1 — Annoncer un retard\n\nLéa n'a toujours pas reçu les textes du client, ce qui décale la mise en ligne prévue dans cinq jours. Rédigez son message.\n\n```solution-text\n« Bonjour Paul, petit point sur le site : tout est prêt techniquement, mais il me manque les textes des\npages Accueil et À propos. Pour tenir la mise en ligne du 28, j'en aurais besoin d'ici mercredi midi.\nSinon, deux options : je mets en ligne le 28 avec des textes provisoires que vous validez, ou nous\ndécalons au 5. Qu'est-ce qui vous convient le mieux ? Léa »\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "342ba612-de2f-5746-91c5-c4bd3e02e602",
+     "slug": "gestion-tresorerie",
+     "title": "Gestion et trésorerie",
+     "summary": "Déclarations, réserve, organisation.",
+     "content_md": "## Les obligations régulières\n\nUn freelance en micro-entreprise doit, au minimum :\n\n- **déclarer son chiffre d'affaires** encaissé chaque mois ou chaque trimestre sur autoentrepreneur.urssaf.fr, même s'il est nul, et payer les cotisations correspondantes ;\n- tenir un **livre des recettes** (date, client, montant, mode de paiement) ;\n- déclarer ses revenus chaque année dans sa déclaration d'impôt ;\n- payer la **cotisation foncière des entreprises** (CFE) à partir de la deuxième année en général ;\n- surveiller les **seuils** de chiffre d'affaires (franchise de TVA, plafond de la micro-entreprise).\n\nUn oubli de déclaration entraîne des pénalités. Léa bloque une heure le premier jour ouvré de chaque mois pour son administratif.\n\n## Gérer sa trésorerie\n\nLa **trésorerie** est l'argent réellement disponible. Un freelance peut avoir un bon chiffre d'affaires sur l'année et se retrouver sans argent un mois donné, à cause d'un client qui paie en retard ou d'une période creuse.\n\nLes règles de Léa :\n\n1. **Mettre de côté** à chaque encaissement le montant des cotisations (et une provision pour l'impôt) sur un compte séparé.\n2. Constituer une **réserve** de trois mois de dépenses.\n3. Se verser un **revenu régulier** (par exemple 2 000 € par mois) au lieu de tout dépenser les bons mois.\n4. Suivre un tableau de trésorerie sur trois mois : encaissements attendus, dépenses prévues.\n\n```text\nEncaissement de 3 000 € :\n- 25 % mis de côté pour les cotisations (hypothèse, taux à vérifier) : 750 €\n- provision impôt (selon situation) : 150 €\n- disponible pour la réserve et le revenu : 2 100 €\n```\n\n## S'organiser\n\n- Un **outil de suivi** des projets (tableau, application de gestion de tâches).\n- Des **plages fixes** : production le matin, rendez-vous et prospection l'après-midi, administratif le vendredi.\n- Un **temps de prospection** maintenu même quand on est très occupé, pour éviter le creux après la fin d'une grosse mission : c'est l'effet « montagnes russes » bien connu des freelances.\n- Des **limites** : horaires, jours off, délai de réponse annoncé aux clients.\n\n## Se faire accompagner\n\nUn expert-comptable (utile dès que l'activité grandit ou qu'on change de régime), des communautés de freelances, des formations régulières : on ne reste pas seul face aux questions.\n\n## À retenir\n\n- Déclarations URSSAF régulières, livre des recettes, impôt sur le revenu, CFE et surveillance des seuils.\n- Mettre de côté les cotisations à chaque encaissement et constituer une réserve.\n- Se verser un revenu régulier et suivre sa trésorerie sur trois mois.\n- Plages fixes, prospection continue et limites claires évitent l'épuisement et les creux.\n\n## Exercices\n\n### Exercice 1 — Plan de trésorerie\n\nLéa prévoit d'encaisser 4 000 € en avril, 0 € en mai et 3 500 € en juin. Elle dépense 1 900 € par mois (revenu compris) et met de côté 25 % de chaque encaissement pour les cotisations. Elle commence avril avec 2 000 € disponibles. Calculez son disponible à la fin de chaque mois.\n\n```solution-text\nAvril : 2 000 + 4 000 - 1 000 (25 %) - 1 900 = 3 100 €.\nMai : 3 100 + 0 - 0 - 1 900 = 1 200 €.\nJuin : 1 200 + 3 500 - 875 - 1 900 = 1 925 €.\nMai est le mois tendu : sans la réserve de départ, Léa n'aurait pas pu se verser son revenu.\nElle doit intensifier la prospection dès avril.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "976932dc-d401-565f-93a2-d76dbb9693a9",
+     "slug": "mini-projet",
+     "title": "Mini-projet : votre plan de lancement",
+     "summary": "30 jours pour signer votre première mission.",
+     "content_md": "## Le mini-projet\n\nVous allez construire **votre plan de lancement sur 30 jours** pour signer une première mission. Prenez votre propre métier, ou celui de Léa si vous préférez. Comptez environ deux heures.\n\n## Semaine 1 : fondations\n\n- Formulez votre **offre** en quatre lignes (pour qui, problème, solution, résultat).\n- Calculez votre **TJM plancher** et fixez vos tarifs ou forfaits.\n- Choisissez votre **forme d'exercice** et listez les démarches à accomplir.\n\n## Semaine 2 : vitrine\n\n- Rédigez votre **titre** et votre résumé LinkedIn orientés client.\n- Préparez **trois projets** de portfolio (formation, fictifs réalistes, associatifs), au format client, problème, réalisation, résultat.\n- Créez votre profil sur **une plateforme**.\n\n## Semaine 3 : prospection\n\n- Envoyez un message d'annonce à **30 personnes** de votre réseau.\n- Identifiez **20 clients potentiels** de votre niche et envoyez 10 messages personnalisés.\n- Répondez à **5 annonces** sur votre plateforme.\n\n## Semaine 4 : conversion\n\n- Préparez votre **guide d'entretien de découverte**.\n- Préparez vos modèles : **proposition commerciale**, **devis** avec périmètre précis, **CGV**, **facture**.\n- Faites le bilan : messages envoyés, réponses, entretiens, propositions, signatures.\n\n## Suivre ses chiffres\n\n```text\nMessages envoyés : 45  ->  Réponses : 9  ->  Entretiens : 4  ->  Propositions : 3  ->  Signature : 1\n```\n\nCes chiffres montrent où progresser : peu de réponses signifie un message à retravailler ; des entretiens sans signature, une offre ou un prix à revoir.\n\n## À retenir\n\n- Un lancement se prépare en quatre temps : fondations, vitrine, prospection, conversion.\n- Les modèles prêts à l'emploi (proposition, devis, CGV, facture) font gagner du temps et du sérieux.\n- Le suivi des chiffres de prospection indique où s'améliorer.\n\n## Corrigé indicatif\n\n```solution-text\nUn plan réussi contient : une offre en quatre lignes ; un TJM plancher calculé et des forfaits ; la liste\ndes démarches ; un titre LinkedIn orienté client ; trois projets de portfolio structurés ; des messages de\nprospection personnalisés ; un guide d'entretien ; des modèles de devis (avec ce qui n'est pas inclus),\nde CGV (pénalités, indemnité de 40 €, propriété intellectuelle) et de facture (mentions obligatoires) ;\nun tableau de suivi de la prospection. Erreurs fréquentes : offre trop large, TJM calculé sur 220 jours,\ndevis sans limites de périmètre.\n```\n\nBravo : vous avez toutes les clés pour lancer votre activité de freelance et la faire durer.",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "e0d34813-4857-5c71-9a10-ef826c91039c",
+    "title": "Quiz — Durer en freelance",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "24db4851-137f-5480-b926-6858db9785cb",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Pourquoi soigner la relation avec ses clients actuels ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "43befaeb-a3ac-5d38-bb38-66898470506d",
+        "position": 1,
+        "label": "Par politesse uniquement"
+       },
+       {
+        "id": "265f5210-cc97-548b-b521-1881ac126729",
+        "position": 2,
+        "label": "Garder un client coûte moins cher qu'en trouver un nouveau"
+       },
+       {
+        "id": "39b4f9fb-fb1a-564f-b548-a7df6954d9f9",
+        "position": 3,
+        "label": "C'est obligatoire"
+       },
+       {
+        "id": "92170d5c-b1a1-5cfa-ac8f-3df9bbf23cf3",
+        "position": 4,
+        "label": "Pour éviter de facturer"
+       }
+      ],
+      "correct": [
+       "265f5210-cc97-548b-b521-1881ac126729"
+      ],
+      "explanation": "Un client satisfait revient, recommande et accepte plus facilement une évolution de tarif."
+     },
+     {
+      "id": "23384ae1-e79c-5e83-9e4e-3b22a104c8df",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que contient un bon point d'avancement hebdomadaire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bd13f170-1552-5476-95ef-0132f2174323",
+        "position": 1,
+        "label": "Ce qui est fait, ce qui vient, ce qu'on attend du client et le planning"
+       },
+       {
+        "id": "54181bad-117d-54bc-b00d-25e04e409be6",
+        "position": 2,
+        "label": "Uniquement la facture"
+       },
+       {
+        "id": "0ca7ab22-b4c7-5e18-8648-02b5240f8e36",
+        "position": 3,
+        "label": "Un long rapport technique"
+       },
+       {
+        "id": "214d7cf5-6377-5c13-b029-9e2cac05a390",
+        "position": 4,
+        "label": "Rien, le silence rassure"
+       }
+      ],
+      "correct": [
+       "bd13f170-1552-5476-95ef-0132f2174323"
+      ],
+      "explanation": "Ce format court rassure, rappelle les éléments attendus et documente le projet."
+     },
+     {
+      "id": "631c6740-488a-5d63-8ead-ea7582b71253",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Face à un imprévu, que faire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6096cbaf-188c-583a-a0b5-401c5c87c926",
+        "position": 1,
+        "label": "Le cacher jusqu'à la livraison"
+       },
+       {
+        "id": "e6f8c6cb-dfe4-5ffd-980c-e374d5c106c4",
+        "position": 2,
+        "label": "Prévenir tôt et proposer une solution"
+       },
+       {
+        "id": "54e0039e-6896-5b22-b4cb-f410aa8344fc",
+        "position": 3,
+        "label": "Abandonner le projet"
+       },
+       {
+        "id": "0ddb4906-0ce4-565f-85d8-13d4d96f991e",
+        "position": 4,
+        "label": "Augmenter le prix"
+       }
+      ],
+      "correct": [
+       "e6f8c6cb-dfe4-5ffd-980c-e374d5c106c4"
+      ],
+      "explanation": "Un imprévu annoncé tôt avec une solution est bien mieux accepté qu'une mauvaise surprise."
+     },
+     {
+      "id": "a437e13d-c6ce-5da4-8638-54c8588003c8",
+      "position": 4,
+      "kind": "true_false",
+      "prompt": "Refuser un projet hors de ses compétences est un comportement professionnel.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e0fe0c2c-ab7c-5198-b8db-9f798120d064",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "5f876a74-d0ef-5397-8952-a7880f65e945",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "e0fe0c2c-ab7c-5198-b8db-9f798120d064"
+      ],
+      "explanation": "Vrai : refuser poliment et orienter vers un spécialiste préserve la qualité et la réputation."
+     },
+     {
+      "id": "17a21f87-7376-5ea4-8cde-b871b3bbd4d1",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Comment augmenter ses tarifs ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "62a038f1-8624-55f0-acbe-7832217029ef",
+        "position": 1,
+        "label": "Sans prévenir"
+       },
+       {
+        "id": "69eb27e7-e4dd-54fb-8a21-00e5453fd3de",
+        "position": 2,
+        "label": "D'abord pour les nouveaux clients, puis avec préavis pour les existants"
+       },
+       {
+        "id": "1f3ce30d-e6d2-530f-afcb-baf42699ecb5",
+        "position": 3,
+        "label": "Jamais"
+       },
+       {
+        "id": "26955032-8575-5242-81df-e2f454d36fe5",
+        "position": 4,
+        "label": "Uniquement en fin de projet"
+       }
+      ],
+      "correct": [
+       "69eb27e7-e4dd-54fb-8a21-00e5453fd3de"
+      ],
+      "explanation": "Appliquer la hausse aux nouveaux clients puis l'annoncer aux autres avec un préavis préserve la relation."
+     },
+     {
+      "id": "4a120b6e-a73f-5209-b033-43530fc7d8c0",
+      "position": 6,
+      "kind": "single",
+      "prompt": "En micro-entreprise, faut-il déclarer un chiffre d'affaires nul ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "96c2adc6-6800-596e-8483-74c0b4c3d626",
+        "position": 1,
+        "label": "Non, jamais"
+       },
+       {
+        "id": "b4260dea-1fdd-59ac-8d1b-c798398f3a69",
+        "position": 2,
+        "label": "Oui, la déclaration reste obligatoire"
+       },
+       {
+        "id": "e28f479b-84e4-51fd-93b3-db4587760a1b",
+        "position": 3,
+        "label": "Seulement en décembre"
+       },
+       {
+        "id": "ac21f1fb-bb9b-5919-92b2-101bdc54ef83",
+        "position": 4,
+        "label": "Seulement si on a des salariés"
+       }
+      ],
+      "correct": [
+       "b4260dea-1fdd-59ac-8d1b-c798398f3a69"
+      ],
+      "explanation": "La déclaration est due à chaque échéance, même si le chiffre d'affaires est nul."
+     },
+     {
+      "id": "2ffab2d4-5d8e-51b0-9e0f-d199b9ffa7a1",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Quelles bonnes pratiques de trésorerie appliquer ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "33a31301-e0d6-5a37-a21d-ee89dd82784f",
+        "position": 1,
+        "label": "Mettre de côté les cotisations à chaque encaissement"
+       },
+       {
+        "id": "e895ad68-9166-573d-8ae4-22e0262300bd",
+        "position": 2,
+        "label": "Se verser un revenu régulier"
+       },
+       {
+        "id": "e6983916-e274-5d39-83f4-1233d2af80b6",
+        "position": 3,
+        "label": "Suivre un tableau de trésorerie sur trois mois"
+       },
+       {
+        "id": "fbff3020-79a3-5fa5-b362-42dcfb06d834",
+        "position": 4,
+        "label": "Tout dépenser les bons mois"
+       }
+      ],
+      "correct": [
+       "33a31301-e0d6-5a37-a21d-ee89dd82784f",
+       "e895ad68-9166-573d-8ae4-22e0262300bd",
+       "e6983916-e274-5d39-83f4-1233d2af80b6"
+      ],
+      "explanation": "Provisionner les cotisations, lisser son revenu et anticiper sur trois mois évitent les mois difficiles."
+     },
+     {
+      "id": "460da824-a9de-5d36-9ccb-e3c7f45b4e50",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle réserve de trésorerie est recommandée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ee896234-d503-5c33-9a80-df4c2bf1fd97",
+        "position": 1,
+        "label": "Aucune"
+       },
+       {
+        "id": "1d02fa13-d63a-59f1-b68b-fd143f1c0c66",
+        "position": 2,
+        "label": "Environ trois mois de dépenses"
+       },
+       {
+        "id": "8e3767b2-d5db-5a20-a1e1-03e4a8d099a7",
+        "position": 3,
+        "label": "Une semaine"
+       },
+       {
+        "id": "4596a062-a24f-5a11-871c-d07650c17891",
+        "position": 4,
+        "label": "Dix ans"
+       }
+      ],
+      "correct": [
+       "1d02fa13-d63a-59f1-b68b-fd143f1c0c66"
+      ],
+      "explanation": "Une réserve de trois mois absorbe un retard de paiement ou un mois creux."
+     },
+     {
+      "id": "75350b2e-a3ec-52d3-80b4-0a16fdea9710",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Qu'est-ce que l'effet « montagnes russes » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b6a77150-205c-5412-9075-8ee8a197218c",
+        "position": 1,
+        "label": "Un bug informatique"
+       },
+       {
+        "id": "71385c08-07d9-59b7-9de1-a74985c483da",
+        "position": 2,
+        "label": "Alterner surcharge et creux faute de prospecter pendant les périodes chargées"
+       },
+       {
+        "id": "c1f5cc33-dacd-522e-b5e8-7b9ade4f2866",
+        "position": 3,
+        "label": "Une méthode de facturation"
+       },
+       {
+        "id": "cbf053be-54eb-569f-89d3-1e6a69b8af12",
+        "position": 4,
+        "label": "Un type de contrat"
+       }
+      ],
+      "correct": [
+       "71385c08-07d9-59b7-9de1-a74985c483da"
+      ],
+      "explanation": "Continuer à prospecter même occupé évite le creux après la fin d'une grosse mission."
+     },
+     {
+      "id": "249c7277-b21c-5717-96b8-c1156a290f81",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Peu de réponses à vos messages de prospection indique surtout :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e377d2ec-172b-5ad6-a935-c6930236137c",
+        "position": 1,
+        "label": "Un prix trop bas"
+       },
+       {
+        "id": "65e45045-bb73-585d-8216-fe12c5e5c05c",
+        "position": 2,
+        "label": "Un message à retravailler"
+       },
+       {
+        "id": "f9c308c6-53bf-54e5-9939-9aa81c072918",
+        "position": 3,
+        "label": "Un problème de facture"
+       },
+       {
+        "id": "26b9b4a9-617d-5714-b197-4d182d46dd3f",
+        "position": 4,
+        "label": "Un statut inadapté"
+       }
+      ],
+      "correct": [
+       "65e45045-bb73-585d-8216-fe12c5e5c05c"
+      ],
+      "explanation": "Le taux de réponse mesure la qualité du message ; les signatures mesurent l'offre et le prix."
+     }
+    ]
+   }
+  }
+ ]
+}
