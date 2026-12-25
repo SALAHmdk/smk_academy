@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-61 formations publiées. 6 gratuites en entier, 55 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+62 formations publiées. 6 gratuites en entier, 56 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -551,6 +551,18 @@ Débouchés visés : .
 - Prérequis : Aucun prérequis
 - Programme : 1. Comprendre la gestion de projet → 2. Scrum et le backlog → 3. Vivre un sprint → 4. Kanban et outils → 5. Piloter le projet
 - Compétences acquises : Cadrer un projet : objectifs, périmètre, parties prenantes; Comprendre les valeurs agiles, Scrum et Kanban; Rédiger des user stories et prioriser un backlog; Animer les événements d'un sprint; Suivre l'avancement et gérer les risques
+
+## management-rh
+
+Débouchés visés : .
+
+### Prise de parole et présentations
+
+- Statut : **Premium** — module de découverte offert : « Construire son message »
+- Niveau : Débutant · durée estimée : 4 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Construire son message → 2. Gérer le trac → 3. Voix, corps et attention → 4. Questions et réunions → 5. Situations particulières
+- Compétences acquises : Structurer un message clair et adapté à son public; Gérer le trac et gagner en assurance; Utiliser sa voix, son regard et sa posture; Répondre aux questions et aux objections; Animer une réunion, en présentiel comme à distance
 
 ## marketing-digital
 

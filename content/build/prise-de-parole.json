@@ -1,0 +1,1934 @@
+{
+ "course": {
+  "slug": "prise-de-parole",
+  "title": "Prise de parole et présentations",
+  "subtitle": "Parler avec aisance.",
+  "description": "Structurez un message clair, gérez le trac, maîtrisez votre voix et votre posture, captez l'attention, répondez aux questions et animez des réunions, en salle comme en visio. Vous suivez Mehdi, nouveau chef d'équipe qui doit apprendre à prendre la parole. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 240,
+  "objectives": [
+   "Structurer un message clair et adapté à son public",
+   "Gérer le trac et gagner en assurance",
+   "Utiliser sa voix, son regard et sa posture",
+   "Répondre aux questions et aux objections",
+   "Animer une réunion, en présentiel comme à distance"
+  ],
+  "prerequisites": [
+   "Aucun prérequis"
+  ],
+  "is_premium": true,
+  "position": 85,
+  "status": "published",
+  "id": "d0b274fa-d38f-55be-98a7-61e4c825f108",
+  "category_slug": "management-rh",
+  "topic": "Communication",
+  "cover_label": "Oral"
+ },
+ "modules": [
+  {
+   "id": "cc74bbf4-ede8-58e2-94c9-2a92f19cfdf1",
+   "position": 1,
+   "title": "Construire son message",
+   "description": "Public, objectif, structure et illustrations.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "3cd4f3f7-df82-5681-899b-6077d3f45326",
+     "slug": "public-objectif",
+     "title": "Partir du public",
+     "summary": "Objectif, message principal, choix des idées.",
+     "content_md": "## Partir du public\n\nUne prise de parole réussie ne commence pas par « qu'est-ce que je veux dire ? » mais par « **qui** va m'écouter, et que doit-il retenir ? ». Le même sujet se présente très différemment à la direction, à son équipe ou à des clients.\n\nMehdi vient d'être nommé chef d'une équipe de huit techniciens dans un entrepôt. Lundi, il doit présenter en dix minutes au comité de direction un projet de réorganisation des horaires de maintenance.\n\n## Les trois questions de préparation\n\n1. **Qui est le public ?** Ce qu'il sait déjà, ce qui l'intéresse, ses inquiétudes possibles. La direction s'intéresse aux coûts, aux risques et aux résultats ; elle n'a pas besoin du détail technique des machines.\n2. **Quel est l'objectif ?** Informer, convaincre, obtenir une décision, former, motiver ? Mehdi veut **obtenir l'accord** de la direction.\n3. **Quel est le message principal ?** Une seule phrase que le public doit retenir.\n\n```text\nMessage principal de Mehdi : « En décalant la maintenance préventive la nuit, nous réduisons\nde 30 % les arrêts de production en journée, sans coût supplémentaire. »\n```\n\nSi vous ne pouvez pas résumer votre message en une phrase, votre public ne le pourra pas non plus.\n\n## Le contexte\n\n- **Durée** : dix minutes ne permettent pas de tout dire ; il faut choisir.\n- **Lieu** : salle de réunion, amphithéâtre, visioconférence, atelier bruyant.\n- **Moment** : un lundi matin après un week-end chargé ou en fin de journée, l'attention n'est pas la même.\n- **Supports** : diapositives, tableau blanc, document distribué, aucun support.\n\n## Choisir ce que l'on ne dira pas\n\nLe réflexe du débutant est de tout dire pour montrer son travail. Le public retient en général **trois idées** au maximum. Mehdi a dix arguments ; il garde les trois qui comptent pour la direction (moins d'arrêts, coût nul, sécurité préservée) et met les autres en annexe, prêts pour les questions.\n\n## À retenir\n\n- On part du public : ce qu'il sait, ce qui l'intéresse, ce qui l'inquiète.\n- On fixe l'objectif : informer, convaincre, obtenir une décision, former, motiver.\n- Le message principal tient en une phrase.\n- On choisit trois idées et on garde le reste pour les questions.\n\n## Exercices\n\n### Exercice 1 — Adapter le message\n\nMehdi doit présenter le même projet de maintenance de nuit à son équipe de techniciens. Quel est le message principal adapté à ce public et quelles inquiétudes doit-il anticiper ?\n\n```solution-text\nMessage possible : « La maintenance préventive passe la nuit, avec des équipes volontaires, une prime de\nnuit et un planning connu un mois à l'avance. »\nInquiétudes à anticiper : impact sur la vie personnelle, rémunération, volontariat ou obligation, sécurité\ndu travail de nuit, rotation entre les techniciens. Le message porte sur ce qui change pour eux, pas sur\nles gains de production qui intéressent la direction.\n```",
+     "duration_minutes": 15,
+     "position": 1
+    },
+    {
+     "id": "57ea3124-0e8c-527f-9e97-b49961bc8d70",
+     "slug": "structure",
+     "title": "Structurer son intervention",
+     "summary": "Introduction, développement, conclusion.",
+     "content_md": "## Une structure qui guide le public\n\nÀ l'oral, le public ne peut pas revenir en arrière comme dans un texte. La **structure** doit donc être simple et annoncée. La plus universelle : **introduction, développement, conclusion**.\n\n## L'introduction (10 à 15 % du temps)\n\nElle a trois fonctions :\n\n1. **Capter l'attention** avec une accroche : une question, un chiffre frappant, une anecdote, une situation concrète.\n2. **Annoncer le sujet et l'enjeu** : pourquoi le public doit-il écouter ?\n3. **Annoncer le plan** : « Je vais vous présenter le constat, notre proposition, puis ce que nous vous demandons. »\n\n```text\n« Le mois dernier, la ligne 2 s'est arrêtée onze fois en pleine journée pour de la\nmaintenance. Onze fois, c'est 22 heures de production perdues. Je vais vous montrer\ncomment les éviter sans dépenser un euro de plus : d'abord le constat, puis notre\nproposition, enfin la décision que nous attendons de vous. »\n```\n\n## Le développement (70 à 80 % du temps)\n\nTrois parties au maximum, dans un ordre logique. Quelques plans classiques :\n\n| Plan | Usage |\n|---|---|\n| Problème, causes, solution | Proposer un changement |\n| Situation, complication, résolution | Raconter une évolution |\n| Passé, présent, futur | Faire un bilan et des perspectives |\n| Avantages, inconvénients, recommandation | Aider à décider |\n\nChaque partie défend **une idée**, illustrée par un exemple ou un chiffre. Les **transitions** relient les parties : « Voilà pour le constat. Que proposons-nous ? »\n\n## La conclusion (10 % du temps)\n\nOn ne finit jamais par « voilà, c'est tout » ou « des questions ? ». La conclusion :\n\n- **résume** les idées clés en une ou deux phrases ;\n- **rappelle le message principal** ;\n- **appelle à l'action** : « Nous vous demandons de valider le test de trois mois sur la ligne 2. »\n\nLe public retient particulièrement le début et la fin : ce sont les moments à soigner en priorité.\n\n## La règle des trois\n\nTrois idées, trois exemples, trois arguments : le chiffre trois structure naturellement un discours et se retient facilement. Au-delà, le public se perd.\n\n## À retenir\n\n- Introduction : accroche, enjeu, annonce du plan.\n- Développement : trois parties au plus, une idée chacune, reliées par des transitions.\n- Conclusion : résumé, message principal, appel à l'action.\n- Le début et la fin sont les moments les plus retenus ; la règle des trois aide à structurer.\n\n## Exercices\n\n### Exercice 1 — Rédiger une accroche et une conclusion\n\nMehdi présente à son équipe les résultats sécurité du trimestre : zéro accident, contre trois au trimestre précédent. Rédigez une accroche et une conclusion.\n\n```solution-text\nAccroche : « Il y a trois mois, trois d'entre nous ont été blessés. Ce trimestre : zéro accident.\nJe vais vous expliquer ce qui a changé et ce que nous devons garder. »\nConclusion : « Zéro accident, ce n'est pas de la chance : c'est la vérification des protections avant\nchaque intervention et le signalement des presque-accidents. Continuons : dès demain, chacun signale\nau moins une situation à risque cette semaine. »\n```",
+     "duration_minutes": 15,
+     "position": 2
+    },
+    {
+     "id": "6930d495-e901-5824-8259-876da64c16f6",
+     "slug": "illustrer",
+     "title": "Illustrer pour convaincre",
+     "summary": "Exemples, chiffres, histoires.",
+     "content_md": "## Illustrer pour convaincre\n\nUn discours composé uniquement d'idées abstraites ennuie et convainc peu. Les **illustrations** rendent le message concret et mémorable.\n\n## Les exemples concrets\n\n« Nous perdons du temps » ne frappe personne. « Jeudi dernier, Julien a attendu 45 minutes une pièce de rechange rangée dans le mauvais entrepôt » parle à tout le monde. Un exemple précis, avec des noms (anonymisés si besoin), des lieux et des chiffres, vaut mieux que dix généralités.\n\n## Les chiffres\n\nLes chiffres convainquent, à condition d'être **peu nombreux** et **parlants** :\n\n- arrondir : « près d'un tiers » plutôt que « 31,7 % » ;\n- comparer : « 22 heures perdues, soit presque trois jours de production » ;\n- ramener à l'échelle humaine : « l'équivalent du salaire annuel d'un technicien ».\n\nUn seul chiffre clé par idée suffit souvent. Trop de chiffres noient le message.\n\n## Les histoires\n\nLe cerveau retient mieux les **histoires** que les listes. Une histoire courte suit un schéma simple : une situation, un problème, une action, un résultat.\n\n```text\n« En mars, à 14 h, la ligne 2 s'arrête : courroie usée. Production bloquée, camions qui\nattendent, client furieux. Nous avons changé la courroie en deux heures. Si nous l'avions\ncontrôlée la nuit précédente, rien de tout cela ne serait arrivé. C'est exactement ce que\npropose la maintenance de nuit. »\n```\n\n## Les comparaisons et les images\n\nUne comparaison rend une idée complexe accessible : « La maintenance préventive, c'est comme le contrôle technique d'une voiture : mieux vaut une heure au garage qu'une panne sur l'autoroute. » Choisissez des images issues de l'univers du public.\n\n## Les supports visuels\n\nUn support visuel (diapositive, schéma au tableau, objet réel) aide la compréhension, à condition de **soutenir** le discours sans le remplacer. Mehdi apporte la courroie usée en réunion : l'objet frappe plus qu'une photo. Pour les diapositives, la formation **Word, PowerPoint et Google Workspace** donne les règles de conception.\n\n## Vérifier ses sources\n\nUn chiffre faux ou une anecdote inventée ruine la crédibilité si quelqu'un le relève. Mehdi vérifie chaque chiffre dans le logiciel de maintenance et garde ses sources à portée de main pour les questions.\n\n## À retenir\n\n- Un exemple précis vaut mieux que dix généralités.\n- Peu de chiffres, arrondis, comparés et ramenés à l'échelle humaine.\n- Une histoire courte : situation, problème, action, résultat.\n- Comparaisons tirées de l'univers du public, supports qui soutiennent le discours, sources vérifiées.\n\n## Exercices\n\n### Exercice 1 — Rendre concret\n\nTransformez cette phrase abstraite en illustration concrète : « Le rangement des pièces de rechange n'est pas optimal et génère des pertes de temps. »\n\n```solution-text\n« La semaine dernière, Julien a cherché 45 minutes un roulement de 20 euros, rangé dans l'entrepôt B\nau lieu de l'entrepôt A. Pendant ce temps, la ligne 3 était arrêtée. Multipliez par une dizaine de\nrecherches par semaine : c'est presque une journée de travail perdue chaque semaine. »\n```",
+     "duration_minutes": 15,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "dbfb87f3-9860-579d-b491-3b2d189ca7b2",
+    "title": "Quiz — Construire son message",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "3f0b6ed7-5ab5-5ba1-a963-946253dfdd15",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Par quoi commence la préparation d'une prise de parole ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f262ae13-0aad-5b11-9c72-6b922fcdd94b",
+        "position": 1,
+        "label": "Le choix des diapositives"
+       },
+       {
+        "id": "4c226072-c2d6-58e6-a6c6-c672be63f963",
+        "position": 2,
+        "label": "L'analyse du public et de l'objectif"
+       },
+       {
+        "id": "b1d840aa-e4db-5236-8d00-8583ab13b3bf",
+        "position": 3,
+        "label": "La police de caractères"
+       },
+       {
+        "id": "1daec2bd-f584-5819-a6ef-ee564c76e0d9",
+        "position": 4,
+        "label": "Les blagues"
+       }
+      ],
+      "correct": [
+       "4c226072-c2d6-58e6-a6c6-c672be63f963"
+      ],
+      "explanation": "On part de qui écoute et de ce qu'il doit retenir avant de choisir quoi dire."
+     },
+     {
+      "id": "b248055e-ab71-53fd-8828-cbcd1a283cd9",
+      "position": 2,
+      "kind": "single",
+      "prompt": "En combien de phrases doit tenir le message principal ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "56d42ee5-847c-5676-8760-bc937e5a2cd3",
+        "position": 1,
+        "label": "Une"
+       },
+       {
+        "id": "86a8239d-3782-5b18-88a4-cdc7d20bcd41",
+        "position": 2,
+        "label": "Cinq"
+       },
+       {
+        "id": "c793645c-bb32-5b76-89b5-a7970ca0d6e8",
+        "position": 3,
+        "label": "Dix"
+       },
+       {
+        "id": "6ec5aa49-8347-56da-ab63-e27dd6c65d4d",
+        "position": 4,
+        "label": "Autant que nécessaire"
+       }
+      ],
+      "correct": [
+       "56d42ee5-847c-5676-8760-bc937e5a2cd3"
+      ],
+      "explanation": "Si l'orateur ne peut pas le résumer en une phrase, le public ne le pourra pas non plus."
+     },
+     {
+      "id": "0bc2b5a0-4897-56cb-a3a8-f8dfc051150e",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Combien d'idées un public retient-il généralement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cd5f4024-ed9d-5783-abdd-deae8b7cea06",
+        "position": 1,
+        "label": "Une vingtaine"
+       },
+       {
+        "id": "589b9700-0280-5fb5-b04d-b79418798ef2",
+        "position": 2,
+        "label": "Environ trois"
+       },
+       {
+        "id": "a080dc46-85e7-5ecc-a5f1-0e13cc19ab3a",
+        "position": 3,
+        "label": "Aucune"
+       },
+       {
+        "id": "0f51b6c8-703c-5cc5-bc94-a28bbe8a7398",
+        "position": 4,
+        "label": "Toutes"
+       }
+      ],
+      "correct": [
+       "589b9700-0280-5fb5-b04d-b79418798ef2"
+      ],
+      "explanation": "On garde trois idées et on réserve le reste pour les questions."
+     },
+     {
+      "id": "7f3c2d84-3644-52ae-a13b-4147868bcf51",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Quelles sont les fonctions de l'introduction ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "86587bd9-6375-508f-a258-abd9e8408b7a",
+        "position": 1,
+        "label": "Capter l'attention"
+       },
+       {
+        "id": "6996a783-1455-50a6-a3ae-b396a1742350",
+        "position": 2,
+        "label": "Annoncer l'enjeu"
+       },
+       {
+        "id": "660c0479-6471-5f45-9892-6ddf243dbfdc",
+        "position": 3,
+        "label": "Annoncer le plan"
+       },
+       {
+        "id": "b67f8b83-579d-5ff2-9b33-052b4ac1222c",
+        "position": 4,
+        "label": "Lire toutes les annexes"
+       }
+      ],
+      "correct": [
+       "86587bd9-6375-508f-a258-abd9e8408b7a",
+       "6996a783-1455-50a6-a3ae-b396a1742350",
+       "660c0479-6471-5f45-9892-6ddf243dbfdc"
+      ],
+      "explanation": "L'introduction accroche, explique pourquoi écouter et annonce le déroulé."
+     },
+     {
+      "id": "5e50511b-0e05-5173-b2ae-404252d8260a",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Comment ne faut-il pas conclure ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "abfc0f33-b650-56c5-bf93-51db30272e66",
+        "position": 1,
+        "label": "Par un résumé"
+       },
+       {
+        "id": "81691598-e92b-5810-9715-aab5286e8f68",
+        "position": 2,
+        "label": "Par un appel à l'action"
+       },
+       {
+        "id": "01836852-d4b0-533b-85ff-f6f4ec2977b7",
+        "position": 3,
+        "label": "Par « voilà, c'est tout »"
+       },
+       {
+        "id": "1c121cfc-4eee-5da9-9e9f-c58c62d61441",
+        "position": 4,
+        "label": "Par le message principal"
+       }
+      ],
+      "correct": [
+       "01836852-d4b0-533b-85ff-f6f4ec2977b7"
+      ],
+      "explanation": "La conclusion résume, rappelle le message et appelle à une action précise."
+     },
+     {
+      "id": "da0ca4c6-daa2-5b3d-b686-b0750146e30a",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quel plan convient pour proposer un changement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "40746017-fe17-5876-92f2-3962c0c5afb4",
+        "position": 1,
+        "label": "Problème, causes, solution"
+       },
+       {
+        "id": "35b1f5cb-2886-5496-94d2-dc218fb6bf7d",
+        "position": 2,
+        "label": "Alphabétique"
+       },
+       {
+        "id": "8021f834-ed12-5322-ac80-0aa59bfddf2a",
+        "position": 3,
+        "label": "Aléatoire"
+       },
+       {
+        "id": "49b12e08-6158-57fc-bf83-e4e37eef2546",
+        "position": 4,
+        "label": "Chronologie de sa carrière"
+       }
+      ],
+      "correct": [
+       "40746017-fe17-5876-92f2-3962c0c5afb4"
+      ],
+      "explanation": "Ce plan mène logiquement du constat à la proposition."
+     },
+     {
+      "id": "b683391c-90ef-5626-bd2b-ec402427c777",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quels moments d'une présentation le public retient-il le mieux ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "99ba933f-7da3-5c80-809a-f934cb895b5d",
+        "position": 1,
+        "label": "Le milieu"
+       },
+       {
+        "id": "dc18ed20-2c4b-5944-9cb2-d83ec8fae419",
+        "position": 2,
+        "label": "Le début et la fin"
+       },
+       {
+        "id": "8978117b-9ead-5f6b-9c66-e341f3aa3f65",
+        "position": 3,
+        "label": "Les annexes"
+       },
+       {
+        "id": "1acd61e6-fd30-5901-87de-7969fa3c6c35",
+        "position": 4,
+        "label": "Les transitions"
+       }
+      ],
+      "correct": [
+       "dc18ed20-2c4b-5944-9cb2-d83ec8fae419"
+      ],
+      "explanation": "Introduction et conclusion méritent donc le plus de soin."
+     },
+     {
+      "id": "db6621cb-fa63-5c8f-9d31-b28ba096365a",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Comment rendre un chiffre parlant ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "635e991b-8813-5b36-92da-b009a2ba8f04",
+        "position": 1,
+        "label": "Donner trois décimales"
+       },
+       {
+        "id": "064286aa-ceab-53a3-bbbd-ea11edd36c6b",
+        "position": 2,
+        "label": "L'arrondir et le comparer à une réalité concrète"
+       },
+       {
+        "id": "d1608bdd-1857-57c7-86cc-c68d8cde6f06",
+        "position": 3,
+        "label": "Le répéter dix fois"
+       },
+       {
+        "id": "82819bcb-04be-5c70-8f2e-404b2fade0ba",
+        "position": 4,
+        "label": "Le cacher"
+       }
+      ],
+      "correct": [
+       "064286aa-ceab-53a3-bbbd-ea11edd36c6b"
+      ],
+      "explanation": "« Près d'un tiers » ou « presque trois jours de production » marquent davantage."
+     },
+     {
+      "id": "48dff066-4e81-5c54-8924-20f3fe830dc2",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quelle est la structure d'une histoire courte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7ccc6374-d76f-521b-856e-f8ff47feb098",
+        "position": 1,
+        "label": "Situation, problème, action, résultat"
+       },
+       {
+        "id": "75b93543-2457-5480-8ea2-38728cc02865",
+        "position": 2,
+        "label": "Titre, sommaire, annexe"
+       },
+       {
+        "id": "86933948-7099-59c0-b7dc-b0a425121e92",
+        "position": 3,
+        "label": "Question, réponse, question"
+       },
+       {
+        "id": "81bfc767-8d6c-58ae-8673-d811f248ac62",
+        "position": 4,
+        "label": "Début, fin"
+       }
+      ],
+      "correct": [
+       "7ccc6374-d76f-521b-856e-f8ff47feb098"
+      ],
+      "explanation": "Ce schéma simple rend l'histoire mémorable et utile au message."
+     },
+     {
+      "id": "63bdaa40-2ae1-58b1-b580-6e8b75e22190",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Inventer une anecdote est acceptable si elle illustre bien le propos.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "322d3827-1e81-5528-a9cf-c44add90a073",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "88477309-a19c-57c1-90e2-f3c35723dcdb",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "88477309-a19c-57c1-90e2-f3c35723dcdb"
+      ],
+      "explanation": "Faux : une anecdote ou un chiffre inventés ruinent la crédibilité s'ils sont découverts."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ae28d4b8-4c14-56ae-87f2-47db43883c93",
+   "position": 2,
+   "title": "Gérer le trac",
+   "description": "Comprendre le trac, techniques corporelles et confiance.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "2c2b9fab-a63c-52a2-8470-16d016e7422a",
+     "slug": "comprendre-trac",
+     "title": "Comprendre et préparer",
+     "summary": "Peurs, préparation, visualisation.",
+     "content_md": "## Le trac, une réaction normale\n\nLe **trac** est la peur ressentie avant ou pendant une prise de parole : cœur qui bat, mains moites, gorge sèche, trous de mémoire. C'est une réaction physiologique normale : le corps se prépare à un défi en libérant de l'adrénaline. Même les orateurs expérimentés le ressentent.\n\nL'objectif n'est pas de supprimer le trac, mais de le **canaliser**. Une dose modérée d'adrénaline rend plus vif et plus présent.\n\nMehdi, lui, a les jambes qui tremblent rien qu'en pensant à la réunion de lundi.\n\n## Comprendre ses peurs\n\nLe trac se nourrit souvent de pensées comme :\n\n- « Je vais avoir un trou de mémoire. »\n- « Ils vont voir que je suis stressé. »\n- « Ils vont me poser une question à laquelle je ne saurai pas répondre. »\n- « Je ne suis pas légitime. »\n\nPour chaque peur, une réponse concrète :\n\n| Peur | Réponse |\n|---|---|\n| Trou de mémoire | Des notes avec le plan et les mots-clés |\n| Le stress se voit | Le public perçoit beaucoup moins le stress qu'on ne le croit |\n| Question difficile | « Je ne sais pas, je vérifie et je vous réponds demain » est une réponse professionnelle |\n| Pas légitime | On vous a demandé de parler parce que vous connaissez le sujet |\n\n## La préparation, premier antidote\n\nLe meilleur remède au trac est la **préparation**. Un orateur qui connaît son sujet, son plan, son introduction et sa conclusion a beaucoup moins de raisons d'avoir peur.\n\n- **Répéter à voix haute**, au moins trois fois, idéalement debout.\n- **Apprendre par cœur l'introduction** : les premières phrases sont les plus stressantes ; une fois lancé, le trac diminue.\n- **Se filmer** avec son téléphone pour repérer ses tics.\n- **Répéter devant une personne** de confiance.\n- **Reconnaître les lieux** à l'avance si possible.\n\n## La visualisation\n\nVisualiser mentalement la présentation qui se passe bien (entrer dans la salle, prononcer l'introduction, voir les visages attentifs, répondre aux questions) prépare le cerveau. Cette technique est utilisée par de nombreux sportifs avant une compétition.\n\n## À retenir\n\n- Le trac est une réaction normale qu'on canalise plutôt qu'on supprime.\n- Chaque peur a une réponse concrète.\n- La préparation est le premier antidote : répéter, apprendre l'introduction, se filmer.\n- La visualisation prépare mentalement le succès.\n\n## Exercices\n\n### Exercice 1 — Plan anti-trac\n\nMehdi présente lundi à 9 h au comité de direction. Rédigez son plan de préparation de jeudi à lundi.\n\n```solution-text\nJeudi : finaliser le plan, le message principal et rédiger l'introduction et la conclusion mot pour mot.\nVendredi : répéter deux fois à voix haute, debout, chronomètre en main ; apprendre l'introduction par cœur.\nSamedi ou dimanche : se filmer une fois et corriger un ou deux tics ; visualiser la présentation réussie.\nLundi matin : arriver tôt, vérifier la salle et le matériel, faire les exercices de respiration, relire\nuniquement ses notes de plan. Préparer aussi trois réponses aux questions les plus probables.\n```",
+     "duration_minutes": 15,
+     "position": 1
+    },
+    {
+     "id": "f2b6dd36-0bb7-5d9c-a0a9-8a6672b7d444",
+     "slug": "techniques-corps",
+     "title": "Respiration et détente",
+     "summary": "Respirer, se détendre, rebondir.",
+     "content_md": "## Agir sur le corps pour calmer l'esprit\n\nLe trac se manifeste dans le corps ; on peut donc agir sur lui **par le corps**. Quelques techniques simples, à pratiquer avant de prendre la parole.\n\n## La respiration\n\nSous le stress, la respiration devient courte et haute. Une **respiration lente et profonde** apaise le rythme cardiaque.\n\n```text\nRespiration en carré (à faire 3 à 5 fois) :\n- inspirer par le nez en comptant jusqu'à 4 ;\n- bloquer en comptant jusqu'à 4 ;\n- expirer par la bouche en comptant jusqu'à 4 ;\n- bloquer en comptant jusqu'à 4.\n```\n\nUne variante : faire l'expiration plus longue que l'inspiration (inspirer sur 4 temps, expirer sur 6 ou 8), ce qui favorise la détente. Ces exercices se pratiquent discrètement, même assis dans la salle juste avant son tour.\n\n## La détente musculaire\n\n- Contracter fortement les poings, les épaules, les jambes pendant cinq secondes, puis relâcher.\n- Faire rouler les épaules, bouger la nuque doucement.\n- Secouer les mains et les bras pour évacuer la tension.\n\n## L'échauffement de la voix\n\nComme un sportif s'échauffe, l'orateur prépare sa voix :\n\n- bâiller pour détendre la gorge ;\n- faire vibrer les lèvres (comme un « brrr ») ;\n- articuler exagérément quelques phrases ou virelangues (« Un chasseur sachant chasser… ») ;\n- boire de l'eau à température ambiante plutôt que glacée.\n\n## L'ancrage et la posture\n\nDebout, les pieds écartés de la largeur des épaules, bien ancrés au sol, le poids réparti sur les deux jambes : cette posture stable donne une sensation de solidité. Mehdi prend cette position avant d'entrer et au début de sa présentation.\n\n## Pendant la prise de parole\n\n- **Ralentir** : le stress accélère le débit ; parler un peu plus lentement que naturellement.\n- **Marquer des pauses** : elles permettent de respirer et de réfléchir.\n- **Regarder des visages bienveillants** au début : il y en a toujours dans le public.\n- **Avoir de l'eau** à portée de main.\n- **Accepter les petites erreurs** : un mot qui accroche, une hésitation passent inaperçus si on continue calmement.\n\n## Le trou de mémoire\n\nSi un trou de mémoire survient : respirer, regarder ses notes, reformuler ce qu'on vient de dire (« Je disais donc que… »), ou passer au point suivant. Le public ne connaît pas votre plan : il ne remarque pas l'oubli.\n\n## À retenir\n\n- La respiration lente (en carré, expiration longue) apaise le stress.\n- Détente musculaire et échauffement de la voix avant de parler.\n- Une posture ancrée donne une sensation de stabilité.\n- Ralentir, faire des pauses, accepter les petites erreurs, savoir rebondir après un trou de mémoire.\n\n## Exercices\n\n### Exercice 1 — Routine de cinq minutes\n\nComposez une routine de cinq minutes que Mehdi peut faire dans le couloir avant d'entrer en réunion.\n\n```solution-text\n1 minute : respiration en carré, quatre cycles.\n1 minute : contracter et relâcher poings et épaules, rouler les épaules, secouer les mains.\n1 minute : bâiller, vibrer les lèvres, articuler la première phrase de l'introduction.\n1 minute : posture ancrée, pieds à largeur d'épaules, visualiser l'entrée dans la salle et le début réussi.\n1 minute : boire un peu d'eau, relire le plan sur ses notes, sourire et entrer.\n```",
+     "duration_minutes": 15,
+     "position": 2
+    },
+    {
+     "id": "eaed8480-37d7-5980-847d-ed289aafb3aa",
+     "slug": "confiance",
+     "title": "Construire sa confiance",
+     "summary": "Pratique, discours intérieur, retours.",
+     "content_md": "## La confiance se construit\n\nL'assurance à l'oral n'est pas un don : elle se **construit** par la pratique. Chaque prise de parole, même courte, renforce la confiance pour la suivante.\n\n## Commencer petit\n\nMehdi ne commence pas par une conférence devant cent personnes. Il multiplie les petites occasions :\n\n- prendre la parole une fois à chaque réunion d'équipe ;\n- présenter un point de deux minutes au briefing du matin ;\n- poser une question lors d'une réunion plus large ;\n- animer un quart d'heure sécurité.\n\nCes petites victoires s'accumulent.\n\n## Changer son discours intérieur\n\nLe discours intérieur influence la performance. On remplace les pensées négatives par des pensées réalistes et encourageantes :\n\n| Pensée négative | Pensée réaliste |\n|---|---|\n| « Je vais être nul. » | « J'ai préparé, je connais mon sujet. » |\n| « Tout le monde va voir que je tremble. » | « Le public se concentre sur ce que je dis, pas sur mes mains. » |\n| « Si je me trompe, c'est une catastrophe. » | « Une erreur se corrige, ce n'est pas grave. » |\n| « Ils vont me juger. » | « Ils veulent que ma présentation soit utile. » |\n\n## Le public est rarement hostile\n\nLa plupart du temps, le public souhaite que l'orateur réussisse : personne n'aime assister à une présentation ratée. Les participants sont souvent préoccupés par leurs propres sujets. Ce constat aide à relativiser l'enjeu.\n\n## Demander des retours\n\nAprès chaque prise de parole, Mehdi demande un retour à une personne de confiance, avec deux questions précises :\n\n- « Qu'est-ce qui a bien fonctionné ? »\n- « Qu'est-ce que je pourrais améliorer en priorité ? »\n\nIl travaille ensuite **un seul point** à la fois : ralentir le débit, puis regarder davantage le public, puis réduire les « euh ».\n\n## Les tics de langage\n\nLes « euh », « en fait », « du coup », « voilà » sont des tics très répandus. Pour les réduire :\n\n- en prendre conscience (s'enregistrer, compter) ;\n- remplacer le tic par un **silence** : une pause paraît plus assurée qu'un « euh » ;\n- mieux préparer les transitions, où les tics apparaissent souvent.\n\n## Célébrer les progrès\n\nNoter après chaque prise de parole ce qui s'est bien passé permet de mesurer ses progrès. Au bout de quelques mois, Mehdi constate qu'il anime ses réunions sans y penser la veille.\n\n## À retenir\n\n- L'assurance se construit par la pratique, en commençant par de petites prises de parole.\n- Remplacer les pensées négatives par des pensées réalistes.\n- Le public souhaite généralement que l'orateur réussisse.\n- Demander des retours précis, travailler un point à la fois, remplacer les tics par des silences.\n\n## Exercices\n\n### Exercice 1 — Plan de progression\n\nProposez à Mehdi un plan de progression sur un mois pour gagner en assurance, avec une action par semaine.\n\n```solution-text\nSemaine 1 : prendre la parole deux minutes à chaque briefing du matin pour présenter le planning du jour.\nSemaine 2 : animer le quart d'heure sécurité de l'équipe, en s'enregistrant pour repérer ses tics.\nSemaine 3 : présenter un point de cinq minutes lors de la réunion des chefs d'équipe, puis demander un\nretour précis à un collègue.\nSemaine 4 : travailler le point d'amélioration identifié (par exemple remplacer les « euh » par des pauses)\nlors de deux nouvelles prises de parole, et noter les progrès constatés.\n```",
+     "duration_minutes": 15,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "8d063d79-76d6-5794-a43c-4c3eb0925146",
+    "title": "Quiz — Gérer le trac",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "aa21391d-3492-5a5c-8a4a-58af97d38d67",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Qu'est-ce que le trac ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "400329ca-dde7-5bd9-8460-f4ab1683d15e",
+        "position": 1,
+        "label": "Une maladie grave"
+       },
+       {
+        "id": "1613fd88-af2f-55e9-af03-a88ea0601650",
+        "position": 2,
+        "label": "Une réaction physiologique normale face à un défi"
+       },
+       {
+        "id": "1da878c3-aa6c-5a5f-bf6b-00f6f2cf42ae",
+        "position": 3,
+        "label": "Un manque de compétence"
+       },
+       {
+        "id": "0ce5cdae-a6bd-5925-84c5-0279774deceb",
+        "position": 4,
+        "label": "Un défaut rare"
+       }
+      ],
+      "correct": [
+       "1613fd88-af2f-55e9-af03-a88ea0601650"
+      ],
+      "explanation": "Le corps libère de l'adrénaline ; même les orateurs expérimentés le ressentent."
+     },
+     {
+      "id": "e1cef827-d58d-5f9f-83a0-5f7907b99c78",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel est le premier antidote au trac ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b539bcb3-6691-5f9e-a9dc-8b1c47dc0f04",
+        "position": 1,
+        "label": "L'improvisation totale"
+       },
+       {
+        "id": "46e19d34-d96e-5a4e-aefb-f5923030ee72",
+        "position": 2,
+        "label": "La préparation"
+       },
+       {
+        "id": "f76fbe66-541e-5149-ae71-1ad0f13628cc",
+        "position": 3,
+        "label": "Éviter de parler"
+       },
+       {
+        "id": "756e732d-2008-523f-8f21-5c124184ed81",
+        "position": 4,
+        "label": "Boire un café"
+       }
+      ],
+      "correct": [
+       "46e19d34-d96e-5a4e-aefb-f5923030ee72"
+      ],
+      "explanation": "Connaître son sujet, son plan, son introduction et sa conclusion réduit fortement la peur."
+     },
+     {
+      "id": "a1f09d54-0821-5551-9c99-35894682d481",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que faut-il apprendre par cœur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7896a63e-81c6-5ea7-b0ba-12788a6af075",
+        "position": 1,
+        "label": "Toute la présentation"
+       },
+       {
+        "id": "21f0f584-405b-541a-9de3-9a61d7ff7e65",
+        "position": 2,
+        "label": "L'introduction"
+       },
+       {
+        "id": "7b77dd7c-3305-5300-b1e1-a1ebf5b8ca65",
+        "position": 3,
+        "label": "Les annexes"
+       },
+       {
+        "id": "21ed6f0c-ee0c-5985-af2d-10a5d0f18ac1",
+        "position": 4,
+        "label": "Rien"
+       }
+      ],
+      "correct": [
+       "21f0f584-405b-541a-9de3-9a61d7ff7e65"
+      ],
+      "explanation": "Les premières phrases sont les plus stressantes ; une fois lancé, le trac diminue."
+     },
+     {
+      "id": "99e70939-b00e-57dc-adea-3f5972d33293",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Comment se pratique la respiration en carré ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3a61ac60-d5b7-595c-9178-5d4e397deb5c",
+        "position": 1,
+        "label": "Inspirer, bloquer, expirer, bloquer sur 4 temps chacun"
+       },
+       {
+        "id": "e7a46809-61ed-59d9-b5c6-cf847bb00391",
+        "position": 2,
+        "label": "Respirer très vite"
+       },
+       {
+        "id": "0f00930a-8ef0-50dc-a074-4769ca880a15",
+        "position": 3,
+        "label": "Retenir son souffle une minute"
+       },
+       {
+        "id": "a386cfa5-db59-5789-bb08-6cc4c657a950",
+        "position": 4,
+        "label": "Souffler dans un sac"
+       }
+      ],
+      "correct": [
+       "3a61ac60-d5b7-595c-9178-5d4e397deb5c"
+      ],
+      "explanation": "Ces cycles lents apaisent le rythme cardiaque."
+     },
+     {
+      "id": "fc923f9f-8a77-54af-a86b-2666d457b06d",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Comment échauffer sa voix ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1db2542b-b6bd-5ea1-8e19-7823ee61f609",
+        "position": 1,
+        "label": "Bâiller"
+       },
+       {
+        "id": "05ddd5f6-11cb-5e1d-b390-00dbb286cfd7",
+        "position": 2,
+        "label": "Faire vibrer les lèvres"
+       },
+       {
+        "id": "ad8c5a0b-7f1e-5500-b98a-f1ace9f3b2db",
+        "position": 3,
+        "label": "Articuler des virelangues"
+       },
+       {
+        "id": "a237317f-ea77-5eea-9a6e-1b8f7eef8f30",
+        "position": 4,
+        "label": "Boire de l'eau glacée"
+       }
+      ],
+      "correct": [
+       "1db2542b-b6bd-5ea1-8e19-7823ee61f609",
+       "05ddd5f6-11cb-5e1d-b390-00dbb286cfd7",
+       "ad8c5a0b-7f1e-5500-b98a-f1ace9f3b2db"
+      ],
+      "explanation": "On préfère l'eau à température ambiante ; bâillements, vibrations et articulation préparent la voix."
+     },
+     {
+      "id": "c5149298-e17e-5c15-a2be-1ed2ca583ea4",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Un trou de mémoire survient. Que faire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e51ea007-fa01-56db-8579-3794e153db29",
+        "position": 1,
+        "label": "S'excuser longuement"
+       },
+       {
+        "id": "14ea67bb-d15f-5be0-9d0f-b16db7dfd6c1",
+        "position": 2,
+        "label": "Respirer, regarder ses notes, reformuler ou passer au point suivant"
+       },
+       {
+        "id": "83f52edc-2161-550d-bfde-a597a1d24397",
+        "position": 3,
+        "label": "Quitter la salle"
+       },
+       {
+        "id": "d3024189-ae7c-534f-ba4b-8aae9eea1caf",
+        "position": 4,
+        "label": "Improviser un autre sujet"
+       }
+      ],
+      "correct": [
+       "14ea67bb-d15f-5be0-9d0f-b16db7dfd6c1"
+      ],
+      "explanation": "Le public ne connaît pas votre plan et remarque rarement l'oubli."
+     },
+     {
+      "id": "5ee2ce81-3acc-576e-987c-c19e8be0a8ea",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Le stress tend à :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2969bd49-7451-5bfb-bedf-067dc2469fa9",
+        "position": 1,
+        "label": "Ralentir le débit"
+       },
+       {
+        "id": "3576ece4-d158-5892-9765-ba0fd9422c8e",
+        "position": 2,
+        "label": "Accélérer le débit"
+       },
+       {
+        "id": "e2d1c211-9ea4-5e1b-8db3-2ce8607f627f",
+        "position": 3,
+        "label": "Supprimer la voix"
+       },
+       {
+        "id": "cefd0858-a9ad-54ff-9cef-f802a8a85900",
+        "position": 4,
+        "label": "Améliorer l'articulation"
+       }
+      ],
+      "correct": [
+       "3576ece4-d158-5892-9765-ba0fd9422c8e"
+      ],
+      "explanation": "Il faut volontairement ralentir et marquer des pauses."
+     },
+     {
+      "id": "b256d5af-125b-5010-b396-25e3f8ec3943",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Comment remplacer un tic de langage comme « euh » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5d2c684d-d64b-5fe0-abf1-0ff67744f2bb",
+        "position": 1,
+        "label": "Par un autre mot"
+       },
+       {
+        "id": "6ad32819-39e6-519c-930c-3a03017e7f23",
+        "position": 2,
+        "label": "Par un silence"
+       },
+       {
+        "id": "3cf8306b-d1f0-51e4-acff-efad4e35eefc",
+        "position": 3,
+        "label": "En parlant plus vite"
+       },
+       {
+        "id": "92bc452f-9b97-517f-9d11-e0b8a6133c1e",
+        "position": 4,
+        "label": "En toussant"
+       }
+      ],
+      "correct": [
+       "6ad32819-39e6-519c-930c-3a03017e7f23"
+      ],
+      "explanation": "Une pause paraît plus assurée qu'un « euh »."
+     },
+     {
+      "id": "e27189c9-15ac-5ac9-9f5f-934ed739b580",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment construire l'assurance à l'oral ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9edcde08-97a7-505c-a8bc-cd4f22f2b443",
+        "position": 1,
+        "label": "Attendre d'être prêt"
+       },
+       {
+        "id": "4e293f15-b620-5269-9131-cc39fa98a591",
+        "position": 2,
+        "label": "Multiplier les petites prises de parole"
+       },
+       {
+        "id": "aab84c97-0496-5afe-97d4-fc15173a23fa",
+        "position": 3,
+        "label": "Ne parler qu'en grand public"
+       },
+       {
+        "id": "0b05cd0b-e0e4-5d9d-abfd-95303f82ec4e",
+        "position": 4,
+        "label": "Lire ses notes"
+       }
+      ],
+      "correct": [
+       "4e293f15-b620-5269-9131-cc39fa98a591"
+      ],
+      "explanation": "Chaque petite victoire renforce la confiance pour la suivante."
+     },
+     {
+      "id": "815b81c8-07e3-5610-9a28-451d0c94df86",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Le public souhaite généralement que l'orateur réussisse.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9e09fe4b-a91f-536c-8b6a-d870b8f059d5",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "e61b19ae-27dc-5e9c-aa86-64536398b6d3",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "9e09fe4b-a91f-536c-8b6a-d870b8f059d5"
+      ],
+      "explanation": "Vrai : personne n'aime assister à une présentation ratée ; ce constat aide à relativiser."
+     }
+    ]
+   }
+  },
+  {
+   "id": "e07df43c-da63-5723-9016-acc6df34e6e9",
+   "position": 3,
+   "title": "Voix, corps et attention",
+   "description": "Voix, langage du corps et maintien de l'attention.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "3b567938-d5f9-5f2c-af3c-0f12009ff797",
+     "slug": "voix",
+     "title": "La voix",
+     "summary": "Volume, débit, articulation, pauses.",
+     "content_md": "## La voix, premier instrument\n\nÀ l'oral, la **voix** porte le message autant que les mots. Une voix monotone endort, une voix trop rapide perd le public, une voix trop faible n'atteint pas le fond de la salle. Quatre paramètres se travaillent.\n\n## Le volume\n\nParler assez fort pour être entendu par la **dernière rangée**, sans crier. Le volume vient de la respiration, pas de la gorge : une respiration abdominale (le ventre se gonfle à l'inspiration) donne une voix plus posée et plus puissante, et fatigue moins.\n\nVarier le volume crée du relief : baisser légèrement la voix pour une confidence attire l'attention ; la monter pour un point fort le souligne.\n\n## Le débit\n\nLe stress accélère le débit. Un débit d'environ 130 à 150 mots par minute est souvent cité comme confortable pour une présentation. Ralentir sur les idées importantes, les chiffres et les noms propres. Accélérer légèrement sur les éléments secondaires.\n\n## L'articulation\n\nBien articuler, c'est prononcer distinctement chaque syllabe, en ouvrant la bouche. C'est essentiel dans une grande salle, en visioconférence ou devant un public dont le français n'est pas la langue maternelle. L'exercice classique : lire un texte à voix haute avec un stylo tenu horizontalement entre les dents, puis le relire sans : l'articulation est nettement plus claire.\n\n## L'intonation et les pauses\n\nL'**intonation** est la mélodie de la voix. Une intonation variée maintient l'attention ; une intonation plate endort. On monte en fin de question, on descend en fin d'affirmation pour paraître sûr de soi.\n\nLes **pauses** sont un outil puissant :\n\n- avant une idée importante, pour créer l'attente ;\n- après une idée importante, pour la laisser s'installer ;\n- entre deux parties, pour marquer la transition.\n\n```text\n« Le mois dernier, la ligne 2 s'est arrêtée... (pause) onze fois. (pause)\nOnze fois en pleine journée. »\n```\n\nUne pause de deux secondes paraît très longue à l'orateur, mais naturelle au public.\n\n## Entretenir sa voix\n\nBoire de l'eau, éviter de forcer sur une voix enrouée, s'échauffer avant une longue intervention, et faire des pauses lors des journées de réunions.\n\n## À retenir\n\n- Volume suffisant pour la dernière rangée, porté par la respiration abdominale.\n- Débit posé, ralenti sur les idées et chiffres importants.\n- Articulation claire, intonation variée, affirmation qui descend en fin de phrase.\n- Les pauses créent l'attente et laissent s'installer les idées.\n\n## Exercices\n\n### Exercice 1 — Placer les pauses\n\nIndiquez où Mehdi doit placer des pauses et quels mots accentuer dans cette phrase : « Grâce à la maintenance de nuit, nous avons réduit les arrêts de production de trente pour cent, sans dépenser un euro de plus. »\n\n```solution-text\n« Grâce à la maintenance de nuit, (pause) nous avons réduit les arrêts de production (pause courte)\nde TRENTE pour cent, (pause) sans dépenser UN euro de plus. (pause longue) »\nOn ralentit et on accentue le chiffre et l'argument du coût, puis on laisse le silence installer l'idée.\n```",
+     "duration_minutes": 15,
+     "position": 1
+    },
+    {
+     "id": "b52134a5-a674-57b4-b2cf-3767a77fd09d",
+     "slug": "corps",
+     "title": "Le langage du corps",
+     "summary": "Posture, gestes, regard.",
+     "content_md": "## Le langage du corps\n\nLe public perçoit l'attitude de l'orateur avant même d'entendre ses mots. La **posture**, les **gestes** et le **regard** renforcent ou affaiblissent le message.\n\n## La posture\n\nDebout, de préférence : on respire mieux, la voix porte davantage et l'on a plus d'énergie.\n\n- Pieds écartés de la largeur des épaules, bien ancrés.\n- Dos droit, épaules relâchées, tête droite.\n- Éviter de se balancer d'un pied sur l'autre, de s'appuyer sur la table ou de croiser les jambes.\n- Se déplacer avec intention (pour se rapprocher du public lors d'une question, pour changer de partie), puis s'arrêter pour parler.\n\n## Les gestes\n\nLes mains accompagnent naturellement la parole. Quelques repères :\n\n- garder les mains **visibles**, à hauteur de la taille, dans une zone entre la taille et les épaules ;\n- des gestes **ouverts** (paumes visibles) inspirent confiance ;\n- illustrer : compter sur ses doigts pour trois arguments, montrer une taille, une évolution ;\n- éviter les gestes parasites : jouer avec un stylo, les mains dans les poches, les bras croisés, se toucher le visage.\n\nSi les mains tremblent ou ne savent pas où se placer, tenir légèrement ses notes ou une télécommande aide.\n\n## Le regard\n\nLe **regard** crée le lien avec le public :\n\n- balayer toute la salle, sans oublier les côtés et le fond ;\n- regarder une personne le temps d'une phrase ou d'une idée, puis passer à une autre ;\n- ne pas fixer l'écran, ses notes ou le plafond ;\n- face à un petit groupe, regarder chacun ; face à un grand public, regarder des zones.\n\n## Le visage et le sourire\n\nUn visage expressif et un sourire sincère, quand le sujet le permet, mettent le public à l'aise. Pour un sujet grave (un accident, une restructuration), l'expression reste sérieuse : la cohérence entre le message et le visage est essentielle.\n\n## La cohérence\n\nLe langage du corps doit être **cohérent** avec les mots. Dire « je suis ravi d'être ici » les bras croisés en regardant ses chaussures sonne faux. Quand les mots et le corps se contredisent, le public croit le corps.\n\n## La tenue\n\nUne tenue adaptée au contexte et au public (ni trop décontractée, ni déguisée) permet d'être à l'aise et crédible. Pour Mehdi, devant la direction : une tenue propre et sobre, celle d'un chef d'équipe, sans chercher à imiter le costume du directeur.\n\n## À retenir\n\n- Debout, ancré, dos droit ; se déplacer avec intention.\n- Mains visibles, gestes ouverts et illustratifs, sans gestes parasites.\n- Balayer la salle du regard, une personne par idée.\n- Expression et tenue cohérentes avec le message et le contexte.\n\n## Exercices\n\n### Exercice 1 — Corriger l'attitude\n\nLors de sa répétition filmée, Mehdi constate qu'il parle les mains dans les poches, regarde l'écran la plupart du temps et se balance d'avant en arrière. Proposez une correction pour chaque point.\n\n```solution-text\nMains dans les poches : les sortir et les garder à hauteur de taille, en tenant éventuellement ses notes\nou une télécommande ; utiliser des gestes pour compter ses trois arguments.\nRegard vers l'écran : connaître ses diapositives, jeter un bref coup d'œil puis se retourner vers le public\npour parler, en regardant une personne par idée.\nBalancement : prendre une posture ancrée, pieds à largeur d'épaules, et ne se déplacer qu'avec intention.\n```",
+     "duration_minutes": 15,
+     "position": 2
+    },
+    {
+     "id": "610fc20a-6f02-5331-84a5-517f8c635e56",
+     "slug": "attention",
+     "title": "Capter l'attention",
+     "summary": "Accroches, interaction, temps.",
+     "content_md": "## Capter et garder l'attention\n\nL'attention du public baisse naturellement au fil d'une présentation. Les orateurs efficaces la **relancent** régulièrement.\n\n## Les techniques d'accroche\n\nPour démarrer, ou relancer l'attention au milieu :\n\n- une **question** au public : « Qui parmi vous a déjà attendu une pièce plus de trente minutes ? » (mains levées) ;\n- un **chiffre** surprenant ;\n- une **anecdote** vécue ;\n- un **objet** montré (la courroie usée) ;\n- une **citation** courte et pertinente ;\n- une **situation** à imaginer : « Imaginez : jeudi, 14 h, la ligne s'arrête… ».\n\n## Impliquer le public\n\nUn public actif reste attentif :\n\n- poser des questions et attendre réellement les réponses ;\n- faire voter à main levée ;\n- demander un exemple vécu ;\n- proposer un court échange entre voisins (deux minutes) lors d'une formation ;\n- utiliser un sondage en ligne en visioconférence.\n\n## Varier le rythme\n\nToutes les sept à dix minutes environ, changer quelque chose : passer d'une explication à un exemple, d'une diapositive à un schéma au tableau, de l'orateur à une question au public, d'un ton sérieux à une touche d'humour. Ce changement relance l'attention.\n\n## L'humour, avec prudence\n\nL'humour détend et rapproche, à condition d'être :\n\n- **naturel** (ne pas forcer si ce n'est pas son style) ;\n- **bienveillant** (jamais aux dépens d'une personne ou d'un groupe) ;\n- **adapté** au public et au sujet.\n\nL'autodérision légère fonctionne souvent bien. En cas de doute, on s'abstient.\n\n## Lire les signaux du public\n\nRegards fuyants, téléphones sortis, bâillements : le public décroche. Plutôt que de continuer comme prévu, l'orateur réagit : poser une question, raccourcir une partie, passer à un exemple, proposer une courte pause si la séance est longue.\n\n## Gérer son temps\n\nDépasser son temps est l'une des fautes les plus mal perçues, surtout devant une direction. Mehdi prévoit :\n\n- une présentation de huit minutes pour un créneau de dix ;\n- des parties « accordéon » qu'il peut raccourcir si le temps manque ;\n- une montre posée devant lui (ou un chronomètre en mode Présentateur).\n\nS'il manque de temps, il saute directement à la conclusion plutôt que d'accélérer : la conclusion et l'appel à l'action sont essentiels.\n\n## À retenir\n\n- Questions, chiffres, anecdotes, objets et situations captent l'attention.\n- Impliquer le public par des questions, des votes et des échanges.\n- Varier le rythme toutes les sept à dix minutes ; humour naturel et bienveillant.\n- Lire les signaux de décrochage et toujours respecter son temps.\n\n## Exercices\n\n### Exercice 1 — Relancer l'attention\n\nÀ la cinquième minute de sa présentation à l'équipe, Mehdi voit trois techniciens regarder leur téléphone. Proposez deux façons de relancer l'attention.\n\n```solution-text\n1. Poser une question directe et ouverte : « Qui a déjà dû intervenir en urgence en pleine production\n   ce mois-ci ? Racontez-nous », puis s'appuyer sur la réponse pour illustrer le point suivant.\n2. Changer de support et de rythme : sortir la courroie usée et la faire passer, ou dessiner au tableau\n   le nouveau planning, en invitant l'équipe à repérer les créneaux qui posent problème.\n```",
+     "duration_minutes": 15,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "3a42a04f-8c20-50d3-a40d-5ba3926b02a6",
+    "title": "Quiz — Voix, corps et attention",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "3e881bd2-ce95-5339-9b4c-f0b8a5a7ef23",
+      "position": 1,
+      "kind": "single",
+      "prompt": "D'où doit venir le volume de la voix ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0d62539b-5e45-500f-80b4-98dede896a10",
+        "position": 1,
+        "label": "De la gorge"
+       },
+       {
+        "id": "6ed5969f-3292-5d78-be16-1a9876c4dc3a",
+        "position": 2,
+        "label": "De la respiration abdominale"
+       },
+       {
+        "id": "2a8ad60b-23c1-5c66-a2ce-efe60b08d638",
+        "position": 3,
+        "label": "Des épaules"
+       },
+       {
+        "id": "1a208bdd-1f76-5d21-b954-14f3d937d709",
+        "position": 4,
+        "label": "Du nez"
+       }
+      ],
+      "correct": [
+       "6ed5969f-3292-5d78-be16-1a9876c4dc3a"
+      ],
+      "explanation": "Une respiration abdominale donne une voix posée et puissante sans forcer."
+     },
+     {
+      "id": "1a4624be-1e1f-5df0-90bf-6f51224e6e0e",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quand faut-il ralentir le débit ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f7c72580-7f16-5837-bb64-e62032901788",
+        "position": 1,
+        "label": "Sur les éléments secondaires"
+       },
+       {
+        "id": "b28d0a21-7df8-56cc-b4c9-e9caf93e6bcd",
+        "position": 2,
+        "label": "Sur les idées, chiffres et noms importants"
+       },
+       {
+        "id": "9c762506-3381-5bd1-85f4-2c5b505fba9b",
+        "position": 3,
+        "label": "Jamais"
+       },
+       {
+        "id": "8b6dc6f3-92bf-50b4-8f8f-4275333939ab",
+        "position": 4,
+        "label": "En conclusion uniquement"
+       }
+      ],
+      "correct": [
+       "b28d0a21-7df8-56cc-b4c9-e9caf93e6bcd"
+      ],
+      "explanation": "Ralentir sur l'essentiel aide le public à le retenir."
+     },
+     {
+      "id": "fa849344-46cc-55da-bf49-59af0c5c4747",
+      "position": 3,
+      "kind": "single",
+      "prompt": "À quoi sert une pause après une idée importante ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "315bafa0-8128-52a9-89e0-2f4785d70b3c",
+        "position": 1,
+        "label": "À chercher ses notes"
+       },
+       {
+        "id": "3fb5b379-b82b-56ec-9e87-28bfbcbfc0f9",
+        "position": 2,
+        "label": "À laisser l'idée s'installer"
+       },
+       {
+        "id": "3ea15acb-e7a3-5c99-93e8-ddde54fd34ac",
+        "position": 3,
+        "label": "À montrer qu'on a oublié"
+       },
+       {
+        "id": "e139aa92-391c-5d3a-a054-865401d99eb2",
+        "position": 4,
+        "label": "À rien"
+       }
+      ],
+      "correct": [
+       "3fb5b379-b82b-56ec-9e87-28bfbcbfc0f9"
+      ],
+      "explanation": "Le silence donne du poids à ce qui vient d'être dit."
+     },
+     {
+      "id": "6fd9ac12-9f35-5b6d-bf7a-461ed8dc5e2a",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Pour paraître sûr de soi, l'intonation en fin d'affirmation doit :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "30412d6a-4168-599d-bb9d-fc46e0b32b90",
+        "position": 1,
+        "label": "Monter"
+       },
+       {
+        "id": "b065f945-8a6a-5433-96d6-82c6f0e88f12",
+        "position": 2,
+        "label": "Descendre"
+       },
+       {
+        "id": "02783304-f1cf-53e1-b396-a0cc8848ef8d",
+        "position": 3,
+        "label": "Rester plate"
+       },
+       {
+        "id": "42d02971-6726-5f97-8bb8-4eaa3e435fbe",
+        "position": 4,
+        "label": "Disparaître"
+       }
+      ],
+      "correct": [
+       "b065f945-8a6a-5433-96d6-82c6f0e88f12"
+      ],
+      "explanation": "Une intonation qui monte en fin d'affirmation donne l'impression d'une question ou d'un doute."
+     },
+     {
+      "id": "700ffee4-5951-56d2-a007-ebb5601f87b0",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Quels gestes renforcent le message ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "036389fa-035e-514b-bb2a-ca6cc7ec574f",
+        "position": 1,
+        "label": "Mains visibles"
+       },
+       {
+        "id": "c7ea34c7-3a28-57b7-8da0-638c62f86032",
+        "position": 2,
+        "label": "Gestes ouverts, paumes visibles"
+       },
+       {
+        "id": "00802529-03eb-5e7c-a39f-063f749c9da8",
+        "position": 3,
+        "label": "Compter ses arguments sur ses doigts"
+       },
+       {
+        "id": "3a4e81f1-3d10-501f-a1d5-545b28927c71",
+        "position": 4,
+        "label": "Mains dans les poches"
+       }
+      ],
+      "correct": [
+       "036389fa-035e-514b-bb2a-ca6cc7ec574f",
+       "c7ea34c7-3a28-57b7-8da0-638c62f86032",
+       "00802529-03eb-5e7c-a39f-063f749c9da8"
+      ],
+      "explanation": "Les mains dans les poches, les bras croisés ou un stylo manipulé sont des gestes parasites."
+     },
+     {
+      "id": "c9dab8b6-9a82-52e1-903f-9ee275c9eab3",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment utiliser son regard face à un public ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "387346ed-1a7c-5c1e-9bf6-a0fa27d29617",
+        "position": 1,
+        "label": "Fixer l'écran"
+       },
+       {
+        "id": "73c0b5cc-93e8-5c5b-86f2-aa59fe9eff91",
+        "position": 2,
+        "label": "Balayer la salle et regarder une personne par idée"
+       },
+       {
+        "id": "7377e041-e32a-5820-9c6e-1a6d70a8cea9",
+        "position": 3,
+        "label": "Regarder le plafond"
+       },
+       {
+        "id": "a93421dc-692e-5e7f-88c7-5279ff5d75ef",
+        "position": 4,
+        "label": "Fixer une seule personne"
+       }
+      ],
+      "correct": [
+       "73c0b5cc-93e8-5c5b-86f2-aa59fe9eff91"
+      ],
+      "explanation": "Le regard crée le lien avec tout le public, y compris les côtés et le fond."
+     },
+     {
+      "id": "2d399386-b692-5b2f-8d36-3eb1f7e423e8",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quand les mots et le corps se contredisent, le public croit :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0437489f-9d65-5ddc-bf1c-d8af03bc085b",
+        "position": 1,
+        "label": "Les mots"
+       },
+       {
+        "id": "aa6c09a5-c65e-54f3-a2a4-714f94d8c195",
+        "position": 2,
+        "label": "Le corps"
+       },
+       {
+        "id": "246bc678-7d35-5b48-981c-4f308877c528",
+        "position": 3,
+        "label": "Les diapositives"
+       },
+       {
+        "id": "0ff7a5a7-aad0-5701-804a-1c8932d454cf",
+        "position": 4,
+        "label": "Personne"
+       }
+      ],
+      "correct": [
+       "aa6c09a5-c65e-54f3-a2a4-714f94d8c195"
+      ],
+      "explanation": "La cohérence entre message, gestes et expression est essentielle."
+     },
+     {
+      "id": "b7f1db3c-3f2a-566a-823e-5e0d770e5e18",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Toutes les combien de minutes environ faut-il relancer l'attention ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "739266d5-ec76-583d-a5d9-6bbf004f63cb",
+        "position": 1,
+        "label": "Toutes les 30 secondes"
+       },
+       {
+        "id": "21909b43-28be-521c-aab4-2f419a59be3a",
+        "position": 2,
+        "label": "Toutes les 7 à 10 minutes"
+       },
+       {
+        "id": "ef11690d-f853-5879-b3af-47287b84ca58",
+        "position": 3,
+        "label": "Toutes les heures"
+       },
+       {
+        "id": "d044c5e9-2f00-56b9-abcd-5b23f9379940",
+        "position": 4,
+        "label": "Jamais"
+       }
+      ],
+      "correct": [
+       "21909b43-28be-521c-aab4-2f419a59be3a"
+      ],
+      "explanation": "Changer de rythme ou de support relance l'attention qui baisse naturellement."
+     },
+     {
+      "id": "3953d46d-7dff-5872-a0cf-4add8e1f3db9",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quel humour éviter ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "165abdae-e8dd-5fb5-a422-368bbeef451f",
+        "position": 1,
+        "label": "L'autodérision légère"
+       },
+       {
+        "id": "607631f1-fd6f-5536-a2b5-ce9990302290",
+        "position": 2,
+        "label": "L'humour aux dépens d'une personne ou d'un groupe"
+       },
+       {
+        "id": "c76adfb9-cefd-5511-a279-12c6691086eb",
+        "position": 3,
+        "label": "Une anecdote amusante liée au sujet"
+       },
+       {
+        "id": "9c9a8fc0-bae7-50f3-806d-d67b16569912",
+        "position": 4,
+        "label": "Un sourire"
+       }
+      ],
+      "correct": [
+       "607631f1-fd6f-5536-a2b5-ce9990302290"
+      ],
+      "explanation": "L'humour doit rester naturel, bienveillant et adapté au public."
+     },
+     {
+      "id": "26d8abda-7d6b-507c-9a8a-05e61716a82d",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Le temps manque. Que faire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "30cefb46-be4b-5722-a80d-3bf03738200a",
+        "position": 1,
+        "label": "Accélérer fortement"
+       },
+       {
+        "id": "4f4901b3-1d41-5a6a-8595-1aade1a3f43d",
+        "position": 2,
+        "label": "Sauter à la conclusion et à l'appel à l'action"
+       },
+       {
+        "id": "1e4c3b98-5390-511e-bf18-e13a9c6c36a1",
+        "position": 3,
+        "label": "Dépasser largement"
+       },
+       {
+        "id": "57e0d012-5b29-52dd-a35d-5649d7280561",
+        "position": 4,
+        "label": "S'arrêter sans conclure"
+       }
+      ],
+      "correct": [
+       "4f4901b3-1d41-5a6a-8595-1aade1a3f43d"
+      ],
+      "explanation": "La conclusion est essentielle ; on raccourcit le développement plutôt que de la sacrifier."
+     }
+    ]
+   }
+  },
+  {
+   "id": "08cbfddb-a181-5f95-8c8f-f1ce898c0664",
+   "position": 4,
+   "title": "Questions et réunions",
+   "description": "Répondre aux questions, aux objections et animer des réunions.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "319fe7cf-3d21-560a-bee0-c081cd878a17",
+     "slug": "questions",
+     "title": "Répondre aux questions",
+     "summary": "Anticiper, méthode, savoir dire je ne sais pas.",
+     "content_md": "## Les questions, une opportunité\n\nLa séance de **questions** fait souvent peur. Pourtant, elle montre que le public s'intéresse au sujet, et elle permet de préciser, de convaincre et de lever les doutes. Elle se prépare.\n\n## Anticiper les questions\n\nAvant sa présentation, Mehdi liste les questions probables, en se mettant à la place de chaque participant :\n\n| Participant | Question probable |\n|---|---|\n| Directeur financier | « Combien coûte la prime de nuit ? » |\n| Responsable production | « Que se passe-t-il si une panne survient malgré tout en journée ? » |\n| Responsable RH | « Les techniciens sont-ils volontaires ? Qu'en pense le CSE ? » |\n| Directeur de site | « Quand peut-on commencer et comment mesurer le résultat ? » |\n\nPour chacune, il prépare une réponse courte, avec un chiffre ou une preuve. Les éléments mis en annexe servent ici.\n\n## La méthode pour répondre\n\n1. **Écouter** la question jusqu'au bout, sans interrompre, en regardant la personne.\n2. **Remercier ou valoriser** si c'est sincère (« Bonne question, c'est un point important »), sans en faire une formule systématique.\n3. **Reformuler** si la question est longue ou si la salle ne l'a pas entendue : cela permet de vérifier la compréhension et de gagner quelques secondes de réflexion.\n4. **Répondre** brièvement et précisément.\n5. **Vérifier** : « Cela répond-il à votre question ? »\n\n## Répondre à toute la salle\n\nOn commence sa réponse en regardant la personne qui a posé la question, puis on élargit le regard à toute la salle : la réponse intéresse tout le monde.\n\n## Quand on ne sait pas\n\nIl est tout à fait acceptable de ne pas connaître une réponse. L'erreur serait d'inventer.\n\n```text\n« Je n'ai pas ce chiffre en tête. Je vérifie auprès du service paie et je vous l'envoie\ncet après-midi. »\n```\n\nEt on **tient sa promesse** : envoyer la réponse dans le délai annoncé renforce la crédibilité.\n\n## Organiser le temps des questions\n\n- Annoncer au début quand les questions seront prises (pendant ou à la fin).\n- Prévoir du temps dans son créneau.\n- S'il n'y a pas de question, en lancer une soi-même : « On me demande souvent… ».\n- Terminer par la **conclusion** et l'appel à l'action, pas par la dernière question : on garde la main sur la fin.\n\n## À retenir\n\n- Les questions montrent l'intérêt du public et se préparent en se mettant à sa place.\n- Écouter, valoriser si c'est sincère, reformuler, répondre brièvement, vérifier.\n- Répondre en regardant toute la salle.\n- Savoir dire « je ne sais pas, je reviens vers vous » et tenir sa promesse ; finir par sa conclusion.\n\n## Exercices\n\n### Exercice 1 — Préparer des réponses\n\nRédigez la réponse courte de Mehdi à la question du responsable production : « Que se passe-t-il si une panne survient malgré tout en journée ? »\n\n```solution-text\n« Une panne imprévue reste possible : la maintenance de nuit concerne la maintenance préventive, pas les\ndépannages. Un technicien d'astreinte reste présent en journée pour les urgences, comme aujourd'hui. Notre\nobjectif est de réduire les arrêts dus à l'entretien programmé, qui représentent plus de la moitié des\narrêts actuels. Cela répond-il à votre question ? »\n```",
+     "duration_minutes": 15,
+     "position": 1
+    },
+    {
+     "id": "f7c2ef86-038a-5a88-b7a9-14ace2c89425",
+     "slug": "questions-difficiles",
+     "title": "Les questions difficiles",
+     "summary": "Agressivité, hors sujet, objections.",
+     "content_md": "## Les questions difficiles\n\nCertaines questions mettent l'orateur en difficulté : questions hors sujet, agressives, pièges, trop techniques, ou personnes qui monopolisent la parole. Le principe général : **rester calme et courtois**, quelle que soit la forme de la question.\n\n## La question agressive\n\n« Encore un projet de la direction pour nous faire travailler la nuit ! » Le réflexe de se défendre est naturel, mais une réponse sur le même ton envenime la situation.\n\n1. **Accueillir l'émotion** sans la juger : « Je comprends que le travail de nuit inquiète. »\n2. **Reformuler en question neutre** : « La question est de savoir si ce sera imposé ou volontaire. »\n3. **Répondre sur le fond** : « Le dispositif repose sur le volontariat, avec une prime et une rotation. »\n4. Si besoin, **proposer d'en reparler** en dehors de la réunion.\n\nOn répond au contenu, pas au ton.\n\n## La question hors sujet\n\n« Et pour le parking, vous comptez faire quelque chose ? » Mehdi reconnaît l'importance du sujet, explique qu'il ne relève pas de la présentation et propose une suite : « C'est un vrai sujet, mais pas celui d'aujourd'hui. Je le note et je le transmets aux services généraux. »\n\n## La question piège ou très technique\n\nPour une question piège (« Donc vous reconnaissez que l'organisation actuelle était mauvaise ? »), on évite de reprendre les termes négatifs et on reformule positivement : « L'organisation actuelle a fonctionné ; nous proposons de l'améliorer. »\n\nPour une question très technique devant un public non spécialiste, on donne une réponse courte et on propose d'approfondir en aparté.\n\n## La personne qui monopolise la parole\n\nUn participant enchaîne les questions et les commentaires. Mehdi le remercie, puis ouvre aux autres : « Merci pour ces remarques. Je vous propose qu'on en parle à la fin ; avant, d'autres personnes ont-elles des questions ? »\n\n## Les objections\n\nUne **objection** n'est pas une attaque : c'est un doute légitime qui mérite une réponse. La méthode : écouter, reconnaître ce qui est juste dans l'objection (« Vous avez raison, le travail de nuit est plus fatigant »), puis apporter les éléments qui y répondent (« C'est pourquoi le dispositif limite à deux nuits par semaine et prévoit un repos compensateur »).\n\n## Garder la maîtrise de soi\n\n- Respirer avant de répondre.\n- Ne jamais prendre une question comme une attaque personnelle.\n- Ne pas se justifier longuement : une réponse courte paraît plus assurée.\n- Si l'on s'est trompé, le reconnaître simplement : « Vous avez raison, je corrige ce chiffre. »\n\n## À retenir\n\n- Rester calme et courtois, répondre au contenu et non au ton.\n- Question agressive : accueillir l'émotion, reformuler en question neutre, répondre.\n- Hors sujet, piège, technique ou monopolisation : reconnaître, recadrer, proposer une suite.\n- Une objection est un doute légitime : reconnaître ce qui est juste, puis répondre.\n\n## Exercices\n\n### Exercice 1 — Désamorcer une question agressive\n\nUn technicien lance : « De toute façon, vos réunions ne servent à rien, rien ne change jamais ! » Rédigez la réponse de Mehdi.\n\n```solution-text\n« Je comprends la frustration : on a parfois eu l'impression de parler sans voir de changement.\nLa vraie question, c'est : qu'est-ce qui va concrètement changer cette fois ? Aujourd'hui, nous fixons\ntrois actions avec un responsable et une date chacune, et je vous ferai le point sur leur avancement à la\nréunion du mois prochain. Si une action n'avance pas, je vous le dirai et nous verrons pourquoi. »\n```",
+     "duration_minutes": 15,
+     "position": 2
+    },
+    {
+     "id": "fc24df04-eeb2-57ec-8e42-9a7be6cd18e2",
+     "slug": "animer-reunion",
+     "title": "Animer une réunion",
+     "summary": "Avant, pendant, après.",
+     "content_md": "## Animer une réunion efficace\n\nEn devenant chef d'équipe, Mehdi anime désormais plusieurs réunions par semaine. Une réunion mal préparée fait perdre du temps à tout le monde ; une réunion bien animée produit des décisions.\n\n## Avant la réunion\n\n- **Se demander si la réunion est utile** : une information simple peut passer par un message.\n- Définir l'**objectif** : informer, décider, résoudre un problème, faire le point.\n- Inviter les **bonnes personnes**, et seulement elles.\n- Envoyer un **ordre du jour** avec la durée de chaque point et les documents à lire.\n\n```text\nRéunion d'équipe maintenance - mardi 8 h 30 (30 minutes)\n1. Bilan sécurité de la semaine (5 min) - informer\n2. Planning de nuit de mars (15 min) - décider\n3. Questions diverses (10 min)\nÀ lire avant : le projet de planning (lien)\n```\n\n## Pendant la réunion\n\n- **Commencer à l'heure**, rappeler l'objectif et l'ordre du jour.\n- **Distribuer la parole** : solliciter les personnes discrètes (« Julien, qu'en penses-tu ? »), canaliser les bavards.\n- **Recentrer** quand la discussion dérive : « C'est un sujet important ; je le note pour une prochaine réunion. Revenons au planning. »\n- **Reformuler** régulièrement les points d'accord.\n- **Gérer le temps** de chaque point.\n- **Conclure chaque point** par une décision ou une action claire.\n\n## Les rôles\n\nDans une réunion importante, on peut répartir les rôles : un **animateur** (Mehdi), un **gardien du temps**, un **secrétaire** qui note les décisions. Cela permet à l'animateur de se concentrer sur les échanges.\n\n## Après la réunion\n\nEnvoyer dans les 24 heures un **compte rendu** court :\n\n| Action | Responsable | Échéance |\n|---|---|---|\n| Afficher le planning de nuit | Mehdi | Vendredi |\n| Vérifier le stock de courroies | Julien | Jeudi |\n| Proposer deux volontaires supplémentaires | Équipe | Lundi |\n\nLes actions avec un responsable et une date sont la meilleure mesure de l'utilité d'une réunion. À la réunion suivante, on commence par faire le point sur ces actions.\n\n## Les réunions courtes debout\n\nPour un point quotidien (briefing), une réunion **debout** de dix à quinze minutes, toujours à la même heure, devant le tableau de l'équipe, est très efficace : on partage les priorités et les problèmes, et on traite les sujets longs à part.\n\n## À retenir\n\n- Avant : vérifier l'utilité, fixer l'objectif, inviter les bonnes personnes, envoyer un ordre du jour.\n- Pendant : commencer à l'heure, distribuer la parole, recentrer, conclure chaque point par une décision.\n- Répartir les rôles d'animateur, gardien du temps et secrétaire.\n- Après : un compte rendu avec actions, responsables et échéances, suivi à la réunion suivante.\n\n## Exercices\n\n### Exercice 1 — Recentrer une réunion\n\nPendant le point « Planning de nuit », la discussion dérive depuis cinq minutes sur le choix du nouveau fournisseur de pièces. Que dit Mehdi ?\n\n```solution-text\n« Le choix du fournisseur est un vrai sujet, et je vois que plusieurs d'entre vous ont des avis. Je le note\npour notre réunion de jeudi, avec un temps dédié. Il nous reste dix minutes pour le planning de nuit :\npouvons-nous décider qui fait les nuits de la première semaine de mars ? » Il note le sujet dans le compte\nrendu et le met à l'ordre du jour de la réunion suivante.\n```",
+     "duration_minutes": 15,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "a576e9a1-ef4e-5f41-a632-6ec5a4849dd8",
+    "title": "Quiz — Questions et réunions",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "e2c311e4-e634-50af-b9a6-ab18fb1164d5",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Comment préparer la séance de questions ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3257f660-9c34-594f-9579-ee4325f2c0cc",
+        "position": 1,
+        "label": "En espérant qu'il n'y en ait pas"
+       },
+       {
+        "id": "66c93b90-453a-5c15-83ba-620b08bab9d2",
+        "position": 2,
+        "label": "En anticipant les questions de chaque participant"
+       },
+       {
+        "id": "53715f79-537f-5971-8b2b-ea464971cdec",
+        "position": 3,
+        "label": "En refusant les questions"
+       },
+       {
+        "id": "a958cfbc-5ccf-57a5-9110-98e0e1efd8a0",
+        "position": 4,
+        "label": "En apprenant des blagues"
+       }
+      ],
+      "correct": [
+       "66c93b90-453a-5c15-83ba-620b08bab9d2"
+      ],
+      "explanation": "Se mettre à la place de chaque participant permet de préparer des réponses courtes et précises."
+     },
+     {
+      "id": "0828d6a7-4838-539a-8b02-afc586b147a7",
+      "position": 2,
+      "kind": "multiple",
+      "prompt": "Quelles sont les étapes pour répondre à une question ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a801a678-8347-5d9a-93ce-f7a82ddccb20",
+        "position": 1,
+        "label": "Écouter jusqu'au bout"
+       },
+       {
+        "id": "b0900174-193e-5237-8a53-1256acd5f2d6",
+        "position": 2,
+        "label": "Reformuler si nécessaire"
+       },
+       {
+        "id": "1e4308e5-6a8b-5e70-bbb3-c703be1ad0c4",
+        "position": 3,
+        "label": "Répondre brièvement puis vérifier"
+       },
+       {
+        "id": "62ae70a5-4399-5286-a02f-37bb392218bf",
+        "position": 4,
+        "label": "Interrompre dès qu'on a compris"
+       }
+      ],
+      "correct": [
+       "a801a678-8347-5d9a-93ce-f7a82ddccb20",
+       "b0900174-193e-5237-8a53-1256acd5f2d6",
+       "1e4308e5-6a8b-5e70-bbb3-c703be1ad0c4"
+      ],
+      "explanation": "Écouter, reformuler, répondre brièvement, vérifier."
+     },
+     {
+      "id": "8745a7af-a692-53b9-9909-e0db9f558605",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que faire quand on ne connaît pas la réponse ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7048523b-8b10-514a-9b67-e1701a9f9dcc",
+        "position": 1,
+        "label": "Inventer"
+       },
+       {
+        "id": "17ff3e23-17a5-5c27-aa80-c4cbde758950",
+        "position": 2,
+        "label": "Dire qu'on vérifie et revenir vers la personne"
+       },
+       {
+        "id": "05279a5d-574c-522f-9d8c-83293069a1fb",
+        "position": 3,
+        "label": "Changer de sujet"
+       },
+       {
+        "id": "bafeffd4-4bca-52d2-a6fc-841742107b7c",
+        "position": 4,
+        "label": "Ignorer la question"
+       }
+      ],
+      "correct": [
+       "17ff3e23-17a5-5c27-aa80-c4cbde758950"
+      ],
+      "explanation": "Et tenir sa promesse dans le délai annoncé : la crédibilité en sort renforcée."
+     },
+     {
+      "id": "3191188a-d7c5-5e5b-a25f-a3f7ac971a6a",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Par quoi terminer la présentation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "586b1bf2-1d83-51bd-b391-cc8121df4dce",
+        "position": 1,
+        "label": "Par la dernière question"
+       },
+       {
+        "id": "97fbed12-d3fb-5e9c-94d9-67026b55775b",
+        "position": 2,
+        "label": "Par la conclusion et l'appel à l'action"
+       },
+       {
+        "id": "ad1c6b65-9123-5cb0-978c-f855eb65f9ab",
+        "position": 3,
+        "label": "Par un silence"
+       },
+       {
+        "id": "a5b87ad7-0619-55ca-8597-529883a21df4",
+        "position": 4,
+        "label": "Par les annexes"
+       }
+      ],
+      "correct": [
+       "97fbed12-d3fb-5e9c-94d9-67026b55775b"
+      ],
+      "explanation": "On garde la main sur la fin en revenant à son message."
+     },
+     {
+      "id": "2ca462fc-f879-5648-805e-c4daef467643",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Face à une question agressive, on répond :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "19ee634d-9dda-5d2e-a493-96bef4c582ba",
+        "position": 1,
+        "label": "Sur le même ton"
+       },
+       {
+        "id": "7777e866-fc43-53cf-aada-afc85973f3fc",
+        "position": 2,
+        "label": "Au contenu, pas au ton"
+       },
+       {
+        "id": "e50d2889-231a-5421-897a-cf3addfaf127",
+        "position": 3,
+        "label": "Par une contre-attaque"
+       },
+       {
+        "id": "a8c337af-559a-5ce2-a4dc-1590c5faa0e0",
+        "position": 4,
+        "label": "En quittant la salle"
+       }
+      ],
+      "correct": [
+       "7777e866-fc43-53cf-aada-afc85973f3fc"
+      ],
+      "explanation": "Accueillir l'émotion, reformuler en question neutre et répondre sur le fond."
+     },
+     {
+      "id": "c069ac61-6c39-5c61-a125-7bd43f4e5f53",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment traiter une question hors sujet ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "51da8b22-a222-5ed6-bd22-61f8723fb255",
+        "position": 1,
+        "label": "Y répondre longuement"
+       },
+       {
+        "id": "79f64a42-5e0f-59d4-a279-473bca5d5fda",
+        "position": 2,
+        "label": "Reconnaître le sujet, recadrer et proposer une suite"
+       },
+       {
+        "id": "da02dd98-1846-57c6-9995-14b94e5d4d16",
+        "position": 3,
+        "label": "Se moquer de la question"
+       },
+       {
+        "id": "6fb05666-c400-56be-af71-2935bb1e97a8",
+        "position": 4,
+        "label": "L'ignorer"
+       }
+      ],
+      "correct": [
+       "79f64a42-5e0f-59d4-a279-473bca5d5fda"
+      ],
+      "explanation": "On note le sujet et on propose de le traiter ailleurs."
+     },
+     {
+      "id": "8a2ce85b-b9ef-5dfb-843f-e0d02c6d674e",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Une objection est :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4ddfc496-eb68-5ed5-b5f2-b3eb7c28d783",
+        "position": 1,
+        "label": "Une attaque personnelle"
+       },
+       {
+        "id": "bd7b45bb-2e7e-540d-a72c-701f85677222",
+        "position": 2,
+        "label": "Un doute légitime qui mérite une réponse"
+       },
+       {
+        "id": "0bd4c70f-0999-58c9-a451-aadb2a7beeaa",
+        "position": 3,
+        "label": "Une perte de temps"
+       },
+       {
+        "id": "108a2eb8-8313-5612-8242-6ffcc0efaa9f",
+        "position": 4,
+        "label": "Une insulte"
+       }
+      ],
+      "correct": [
+       "bd7b45bb-2e7e-540d-a72c-701f85677222"
+      ],
+      "explanation": "On reconnaît ce qui est juste dans l'objection, puis on apporte les éléments de réponse."
+     },
+     {
+      "id": "9aca876c-7f6d-537d-80be-60b75f4e63fb",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle action vient avant la réunion ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d9f5efe6-80b6-5e36-931d-083106531388",
+        "position": 1,
+        "label": "Rédiger le compte rendu"
+       },
+       {
+        "id": "f331aa18-0115-5801-b851-ad77bb93275f",
+        "position": 2,
+        "label": "Envoyer un ordre du jour avec les durées"
+       },
+       {
+        "id": "1a7d54e7-5c1b-5a23-8dde-72b1f3bc6864",
+        "position": 3,
+        "label": "Distribuer les actions"
+       },
+       {
+        "id": "3a948135-db22-5484-90f9-7c9820e2afe7",
+        "position": 4,
+        "label": "Faire le bilan"
+       }
+      ],
+      "correct": [
+       "f331aa18-0115-5801-b851-ad77bb93275f"
+      ],
+      "explanation": "L'ordre du jour permet aux participants de se préparer."
+     },
+     {
+      "id": "8ac5115d-e9b7-51ca-b70a-a588a6011cdc",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment conclure chaque point de réunion ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6881c3ca-a183-5d83-bc95-b95d470a24ba",
+        "position": 1,
+        "label": "Par une décision ou une action claire"
+       },
+       {
+        "id": "9867ad06-7ffa-59c0-b677-fb93eae6119b",
+        "position": 2,
+        "label": "Par un vote obligatoire"
+       },
+       {
+        "id": "6c27a062-9e3a-572b-85e6-61c3c28acf2a",
+        "position": 3,
+        "label": "Sans conclusion"
+       },
+       {
+        "id": "41ce3106-cdc6-5677-81f3-8d44f976d623",
+        "position": 4,
+        "label": "Par une pause café"
+       }
+      ],
+      "correct": [
+       "6881c3ca-a183-5d83-bc95-b95d470a24ba"
+      ],
+      "explanation": "Les décisions et actions sont la mesure de l'utilité d'une réunion."
+     },
+     {
+      "id": "8eff8f73-72ab-54be-b653-7ff20d931e71",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Que contient un bon compte rendu ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1c74d707-2f3b-5105-898c-400dc2b80b56",
+        "position": 1,
+        "label": "Toutes les paroles prononcées"
+       },
+       {
+        "id": "3f348210-3023-5746-9449-40f58a543304",
+        "position": 2,
+        "label": "Les actions avec responsable et échéance"
+       },
+       {
+        "id": "49b43ecd-9be5-5cc9-b490-76e68b999076",
+        "position": 3,
+        "label": "Uniquement la liste des présents"
+       },
+       {
+        "id": "7bf8d892-bdb6-5f1f-92d2-1421e2878b9a",
+        "position": 4,
+        "label": "Des opinions personnelles"
+       }
+      ],
+      "correct": [
+       "3f348210-3023-5746-9449-40f58a543304"
+      ],
+      "explanation": "Un compte rendu court centré sur les décisions et actions, envoyé sous 24 heures."
+     }
+    ]
+   }
+  },
+  {
+   "id": "b3fdd64d-6dc6-5177-b57a-186a09bbd899",
+   "position": 5,
+   "title": "Situations particulières",
+   "description": "Visioconférence, pitch, improvisation et mini-projet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "98a3ddca-f37a-5265-b30d-a08cc75ec1ca",
+     "slug": "visio",
+     "title": "Parler à distance",
+     "summary": "Visioconférence et réunions hybrides.",
+     "content_md": "## Prendre la parole à distance\n\nLa visioconférence est devenue un mode de réunion courant. Elle demande des adaptations : le public voit l'orateur en petit, est souvent distrait par d'autres fenêtres, et les signaux non verbaux passent moins bien.\n\n## Préparer son environnement\n\n- **Connexion** : tester la connexion et privilégier une connexion filaire si possible.\n- **Caméra** : à hauteur des yeux (surélever l'ordinateur portable), visage bien cadré, à environ un bras de distance.\n- **Lumière** : face à une fenêtre ou à une lampe, jamais à contre-jour.\n- **Son** : un casque ou des écouteurs avec micro améliorent nettement la qualité ; couper les notifications.\n- **Fond** : neutre et rangé, ou un fond flou si nécessaire.\n- **Tenue** : la même que pour une réunion en présentiel.\n\n## Captiver à travers l'écran\n\n- **Regarder la caméra** quand on parle : c'est l'équivalent du regard dans les yeux. Placer ses notes près de la caméra aide.\n- Garder une voix **énergique** et **variée** : l'écran aplatit l'énergie.\n- Faire des **phrases courtes** et marquer des pauses : le décalage de transmission peut couper la parole.\n- **Interagir souvent** : interpeller les participants par leur prénom, utiliser la discussion écrite, un sondage, les réactions.\n- Demander aux participants d'**allumer leur caméra** quand c'est possible et pertinent, sans l'imposer brutalement.\n\n## Partager un support\n\n- Partager uniquement la **fenêtre** utile, pas tout l'écran (pour éviter d'afficher des emails ou des notifications).\n- Fermer les applications inutiles.\n- Vérifier régulièrement que le partage fonctionne : « Vous voyez bien la diapositive du planning ? »\n- Arrêter le partage pendant les échanges pour revenir aux visages.\n\n## Gérer les incidents\n\nCoupure de connexion, son qui grésille, participant qui oublie de couper son micro : on garde son calme, on prévoit un **plan B** (numéro de téléphone pour rejoindre en audio, support envoyé à l'avance en PDF) et on désigne quelqu'un pour suivre la discussion écrite.\n\n## La réunion hybride\n\nUne partie des participants est en salle, une autre à distance. Le risque : oublier les participants à distance. Mehdi leur donne la parole en premier à chaque point, s'assure qu'ils entendent bien ceux de la salle et utilise un tableau numérique visible par tous plutôt qu'un tableau blanc que seule la salle voit.\n\n## À retenir\n\n- Préparer connexion, caméra à hauteur des yeux, lumière de face, son et fond.\n- Regarder la caméra, voix énergique, phrases courtes, interactions fréquentes.\n- Partager uniquement la fenêtre utile et revenir aux visages pendant les échanges.\n- Prévoir un plan B ; en hybride, donner la priorité aux participants à distance.\n\n## Exercices\n\n### Exercice 1 — Checklist de visioconférence\n\nMehdi présente demain en visio le bilan sécurité au directeur régional. Rédigez sa checklist de préparation en six points.\n\n```solution-text\n1. Tester la connexion, la caméra et le micro avec l'outil de visio la veille.\n2. Placer la caméra à hauteur des yeux, s'installer face à la lumière, fond neutre.\n3. Utiliser un casque avec micro et couper toutes les notifications.\n4. Préparer le partage de la seule fenêtre du diaporama et fermer les applications inutiles.\n5. Envoyer le support en PDF à l'avance (plan B) et noter un numéro pour rejoindre par téléphone.\n6. Placer ses notes près de la caméra pour garder le regard vers l'objectif.\n```",
+     "duration_minutes": 15,
+     "position": 1
+    },
+    {
+     "id": "671186b2-cf4e-59e7-90f3-a77a5629de36",
+     "slug": "situations",
+     "title": "Pitch, improvisation et annonces",
+     "summary": "Se présenter, improviser, annoncer.",
+     "content_md": "## Les prises de parole particulières\n\nAu-delà des présentations et des réunions, Mehdi rencontre d'autres situations de prise de parole.\n\n## Le pitch : se présenter en une minute\n\nLe **pitch** est une présentation très courte (30 secondes à deux minutes) : se présenter lors d'un événement, présenter un projet à un décideur croisé dans un couloir (on parle de « pitch d'ascenseur »), ou se présenter en entretien.\n\n```text\nStructure en quatre temps :\n1. Qui je suis : « Je suis Mehdi, chef d'équipe maintenance à l'entrepôt de Lyon. »\n2. Le problème : « Nos arrêts de production pour maintenance coûtent 22 heures par mois. »\n3. La solution : « Nous proposons de faire la maintenance préventive la nuit. »\n4. L'appel à l'action : « Pourrais-je vous présenter le projet dix minutes la semaine prochaine ? »\n```\n\nUn pitch se répète jusqu'à pouvoir le dire naturellement, sans paraître récité.\n\n## L'improvisation\n\nOn demande parfois de parler sans préparation : « Mehdi, tu peux nous dire où en est la ligne 2 ? ». Une structure simple aide à improviser :\n\n- **Passé, présent, futur** : ce qui s'est passé, où on en est, ce qui va se passer.\n- **Point, raison, exemple, point** : donner son avis, l'expliquer, l'illustrer, le rappeler.\n\nPrendre deux secondes pour respirer et choisir sa structure avant de parler.\n\n## L'entretien d'embauche ou d'évaluation\n\nLes mêmes principes s'appliquent : préparer les questions probables, structurer ses réponses avec des exemples concrets (la méthode **STAR** : situation, tâche, action, résultat), soigner sa posture et son regard, et préparer ses propres questions.\n\n## Le discours d'occasion\n\nAccueillir un nouveau collègue, souhaiter une bonne retraite, féliciter l'équipe : un discours court (une à trois minutes), personnel et sincère, avec une anecdote et un message chaleureux, vaut mieux qu'un long discours convenu. On évite l'humour aux dépens de la personne.\n\n## Annoncer une mauvaise nouvelle\n\nAnnoncer un changement difficile (suppression de la prime, réorganisation) demande une préparation particulière :\n\n1. annoncer la nouvelle **clairement et rapidement**, sans détour excessif ;\n2. **expliquer** les raisons, honnêtement ;\n3. laisser de la place aux **réactions** et les écouter ;\n4. présenter les **mesures d'accompagnement** et la suite ;\n5. rester **disponible** pour des échanges individuels.\n\nLe ton est sérieux et respectueux. On ne minimise pas l'impact pour les personnes.\n\n## À retenir\n\n- Le pitch se structure en quatre temps : qui je suis, problème, solution, appel à l'action.\n- Pour improviser : passé, présent, futur, ou point, raison, exemple, point.\n- En entretien, la méthode STAR structure les exemples.\n- Discours d'occasion court et sincère ; mauvaise nouvelle annoncée clairement, expliquée, avec écoute et accompagnement.\n\n## Exercices\n\n### Exercice 1 — Improviser\n\nEn pleine réunion, le directeur demande à Mehdi : « Où en est le remplacement de la machine d'emballage ? » Rédigez une réponse improvisée d'une trentaine de secondes avec la structure passé, présent, futur.\n\n```solution-text\n« Le mois dernier, nous avons validé le choix de la nouvelle machine avec le fournisseur. Aujourd'hui,\nla livraison est confirmée pour le 12 avril et l'équipe a suivi la formation théorique. Ensuite, nous\nprévoyons l'installation un week-end pour ne pas arrêter la production, puis deux semaines de rodage\navec le technicien du fournisseur. »\n```",
+     "duration_minutes": 15,
+     "position": 2
+    },
+    {
+     "id": "1054ad17-c8d8-567c-9038-1846adbb7de5",
+     "slug": "mini-projet",
+     "title": "Mini-projet : votre présentation",
+     "summary": "Préparer, répéter, s'évaluer.",
+     "content_md": "## Le mini-projet\n\nVous allez préparer, répéter et évaluer **une présentation de cinq minutes** sur un sujet professionnel de votre choix : présenter un projet, un bilan, une proposition d'amélioration, ou le projet de maintenance de nuit de Mehdi. Comptez environ deux heures.\n\n## Étape 1 : préparation du message\n\n- Public, objectif et message principal en une phrase.\n- Trois idées maximum, avec pour chacune un exemple ou un chiffre.\n- Les questions probables et vos réponses courtes.\n\n## Étape 2 : structure\n\nRédigez :\n\n- une **introduction** mot pour mot (accroche, enjeu, plan) ;\n- les **transitions** entre les parties ;\n- une **conclusion** mot pour mot (résumé, message, appel à l'action).\n\nPour le développement, n'écrivez que des **mots-clés** sur une fiche : vous parlerez, sans lire.\n\n## Étape 3 : support\n\nPréparez trois à cinq diapositives (titres-messages, peu de texte) ou un objet, un schéma, ou aucun support si c'est plus adapté.\n\n## Étape 4 : répétitions\n\n- Répétez trois fois à voix haute, debout, chronomètre en main.\n- Filmez la troisième répétition.\n- Pratiquez votre routine anti-trac avant la répétition filmée.\n\n## Étape 5 : auto-évaluation\n\nEn regardant la vidéo, évaluez-vous de 1 à 4 sur dix critères :\n\n```text\n1. Message principal clair         6. Regard vers le public (caméra)\n2. Accroche efficace               7. Gestes ouverts, posture ancrée\n3. Structure annoncée et suivie    8. Peu de tics de langage\n4. Exemples concrets               9. Temps respecté (5 minutes)\n5. Voix : volume, débit, pauses    10. Conclusion avec appel à l'action\n```\n\nChoisissez **un** point d'amélioration prioritaire et refaites une répétition en vous concentrant uniquement sur ce point.\n\n## À retenir\n\n- Une présentation réussie se prépare : message, structure, support, réponses aux questions.\n- Introduction et conclusion s'écrivent mot pour mot ; le développement se parle à partir de mots-clés.\n- Répéter, se filmer, s'évaluer et travailler un point à la fois.\n\n## Corrigé indicatif\n\n```solution-text\nUne présentation réussie contient : un message principal compréhensible en une phrase ; une accroche\nconcrète (chiffre, anecdote, question) ; un plan annoncé en trois parties maximum avec des transitions ;\nau moins un exemple précis par idée ; une conclusion qui résume et appelle à une action précise ;\nle temps respecté. À la vidéo, les progrès les plus rapides viennent en général du débit (ralentir),\ndes pauses à la place des « euh » et du regard vers le public plutôt que vers l'écran.\n```\n\nBravo : vous disposez maintenant d'une méthode complète pour prendre la parole avec aisance.",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "e96a4cfa-4be2-5ab1-a065-93b15209f088",
+    "title": "Quiz — Situations particulières",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "91422462-539e-50ec-a4c5-ca3d26d87c73",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Où placer la caméra en visioconférence ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ad359c12-f28a-516c-a1cb-0db4c55c42f9",
+        "position": 1,
+        "label": "Sous le menton"
+       },
+       {
+        "id": "4eadb196-dab7-511b-87c0-cd928c3067ca",
+        "position": 2,
+        "label": "À hauteur des yeux"
+       },
+       {
+        "id": "6cc6d25c-afe3-52a5-ac8c-62050f559e84",
+        "position": 3,
+        "label": "Au plafond"
+       },
+       {
+        "id": "8aeed652-1ebb-57ee-9d09-c1f6b3200db5",
+        "position": 4,
+        "label": "Derrière soi"
+       }
+      ],
+      "correct": [
+       "4eadb196-dab7-511b-87c0-cd928c3067ca"
+      ],
+      "explanation": "Une caméra à hauteur des yeux donne un cadrage naturel et un regard direct."
+     },
+     {
+      "id": "85d26914-9812-59e1-98a9-d927ac1429c1",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Où regarder quand on parle en visio ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5f1b0d9a-eae2-55b2-8d47-5b9350df960a",
+        "position": 1,
+        "label": "Son propre visage à l'écran"
+       },
+       {
+        "id": "a4cede53-750e-5a47-806d-213fcf0f817c",
+        "position": 2,
+        "label": "La caméra"
+       },
+       {
+        "id": "78f84d65-b8ea-57de-9073-db111c8bc234",
+        "position": 3,
+        "label": "Le clavier"
+       },
+       {
+        "id": "36b079a6-3e69-5234-ae2e-6dff6e3fbeef",
+        "position": 4,
+        "label": "Une autre fenêtre"
+       }
+      ],
+      "correct": [
+       "a4cede53-750e-5a47-806d-213fcf0f817c"
+      ],
+      "explanation": "Regarder la caméra équivaut à regarder les participants dans les yeux."
+     },
+     {
+      "id": "4855e179-33c5-5f5c-a7bc-bd29b8863da5",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que partager pendant une présentation à distance ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a759aeaf-042e-5761-8a9f-bb5057fe09dc",
+        "position": 1,
+        "label": "Tout l'écran avec les emails"
+       },
+       {
+        "id": "4a93d0f3-e0b8-58cf-8f5c-0c729679be63",
+        "position": 2,
+        "label": "Uniquement la fenêtre utile"
+       },
+       {
+        "id": "98e2bf1d-2c6e-5b08-9df6-218769c291a4",
+        "position": 3,
+        "label": "Rien"
+       },
+       {
+        "id": "a0148d20-207b-5552-beeb-90dce8b53a15",
+        "position": 4,
+        "label": "Son bureau personnel"
+       }
+      ],
+      "correct": [
+       "4a93d0f3-e0b8-58cf-8f5c-0c729679be63"
+      ],
+      "explanation": "Partager une fenêtre évite d'afficher des notifications ou des informations confidentielles."
+     },
+     {
+      "id": "aa1abf7f-f45e-5500-aca1-1082fb301b65",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Que prévoir comme plan B en visio ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f0b8d604-3e2b-58be-93dc-ebc6d531dd71",
+        "position": 1,
+        "label": "Un numéro pour rejoindre par téléphone"
+       },
+       {
+        "id": "76bb4e1f-92b7-5966-adc7-029f4883660e",
+        "position": 2,
+        "label": "Le support envoyé en PDF à l'avance"
+       },
+       {
+        "id": "36824ff7-5bb3-563a-985c-0bb6654c1652",
+        "position": 3,
+        "label": "Une personne qui suit la discussion écrite"
+       },
+       {
+        "id": "e9b3ef8b-d929-5fc6-a75b-38a4562437df",
+        "position": 4,
+        "label": "Aucun"
+       }
+      ],
+      "correct": [
+       "f0b8d604-3e2b-58be-93dc-ebc6d531dd71",
+       "76bb4e1f-92b7-5966-adc7-029f4883660e",
+       "36824ff7-5bb3-563a-985c-0bb6654c1652"
+      ],
+      "explanation": "Un incident technique se gère calmement si un plan B est prêt."
+     },
+     {
+      "id": "94f72585-d704-5d7d-aa82-392c042b2119",
+      "position": 5,
+      "kind": "single",
+      "prompt": "En réunion hybride, à qui donner la parole en premier ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "59e511db-9d74-5912-92a2-1209c2fb1652",
+        "position": 1,
+        "label": "À la salle"
+       },
+       {
+        "id": "dc19ffdd-ec42-54a2-a22b-a3b89885fdf9",
+        "position": 2,
+        "label": "Aux participants à distance"
+       },
+       {
+        "id": "7c42c38c-b493-521a-aeed-00ebbc8dcf0a",
+        "position": 3,
+        "label": "Au plus ancien"
+       },
+       {
+        "id": "7d3c1a9b-f41a-5105-adc7-a0dd38c4769c",
+        "position": 4,
+        "label": "À personne"
+       }
+      ],
+      "correct": [
+       "dc19ffdd-ec42-54a2-a22b-a3b89885fdf9"
+      ],
+      "explanation": "Les participants à distance risquent d'être oubliés ; on les sollicite en priorité."
+     },
+     {
+      "id": "07e16899-06ab-5d1f-afc1-109a67f97476",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quelle est la structure d'un pitch ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "af3deee6-8d0e-545b-9164-5176187d91f3",
+        "position": 1,
+        "label": "Qui je suis, problème, solution, appel à l'action"
+       },
+       {
+        "id": "d02e74c1-f65e-5de4-b4a0-82e8af49892d",
+        "position": 2,
+        "label": "Historique complet de l'entreprise"
+       },
+       {
+        "id": "69ceddb4-5cb9-5fd5-b09c-140d35a10403",
+        "position": 3,
+        "label": "Liste de compétences"
+       },
+       {
+        "id": "1aab45bb-2bc8-5a62-b507-ee67c1e3149c",
+        "position": 4,
+        "label": "Question, silence"
+       }
+      ],
+      "correct": [
+       "af3deee6-8d0e-545b-9164-5176187d91f3"
+      ],
+      "explanation": "En moins de deux minutes, on va droit à l'essentiel et on demande une suite."
+     },
+     {
+      "id": "af3d8ebd-922d-570f-a89f-ccedcc5458a1",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quelle structure aide à improviser ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c55df16b-808c-5695-a5dc-c26e14528e73",
+        "position": 1,
+        "label": "Passé, présent, futur"
+       },
+       {
+        "id": "3d612af9-fe64-5dc5-b2e1-db181fcad6b3",
+        "position": 2,
+        "label": "Introduction de dix minutes"
+       },
+       {
+        "id": "176fea46-9592-5b8e-a0b5-98ef2174d61b",
+        "position": 3,
+        "label": "Liste aléatoire"
+       },
+       {
+        "id": "e40d4825-da3a-5e65-ba70-db34db8c35df",
+        "position": 4,
+        "label": "Lecture des notes"
+       }
+      ],
+      "correct": [
+       "c55df16b-808c-5695-a5dc-c26e14528e73"
+      ],
+      "explanation": "Une structure simple choisie en deux secondes organise une réponse improvisée."
+     },
+     {
+      "id": "50d2da10-6bd7-560b-8748-bf010f3e63b4",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que signifie STAR en entretien ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b653eafa-221a-573f-85a5-0ad4f946da44",
+        "position": 1,
+        "label": "Situation, tâche, action, résultat"
+       },
+       {
+        "id": "13da373c-c181-5107-90dc-41ac705aa340",
+        "position": 2,
+        "label": "Style, ton, accent, rythme"
+       },
+       {
+        "id": "cb4e3b78-95aa-572a-b627-f5beadd5ce99",
+        "position": 3,
+        "label": "Salaire, temps, avantages, retraite"
+       },
+       {
+        "id": "5e213f96-d705-5358-bfc5-c2a5b13a9809",
+        "position": 4,
+        "label": "Sourire, tenue, attitude, regard"
+       }
+      ],
+      "correct": [
+       "b653eafa-221a-573f-85a5-0ad4f946da44"
+      ],
+      "explanation": "La méthode STAR structure des exemples concrets et convaincants."
+     },
+     {
+      "id": "06cf301d-a4b5-5d91-8018-18fd5183b2c5",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment annoncer une mauvaise nouvelle ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "25dd02ea-f1a7-560b-b3d3-20496e920023",
+        "position": 1,
+        "label": "Par un long détour"
+       },
+       {
+        "id": "d4f7835f-0a69-5258-93bd-355e1d826784",
+        "position": 2,
+        "label": "Clairement, avec les raisons, l'écoute des réactions et l'accompagnement"
+       },
+       {
+        "id": "73b444b2-87ca-58cc-bc8f-c2eafab73dcb",
+        "position": 3,
+        "label": "En minimisant l'impact"
+       },
+       {
+        "id": "2ebb534a-c3da-5ee5-831c-d1ede87afb80",
+        "position": 4,
+        "label": "Par email sans explication"
+       }
+      ],
+      "correct": [
+       "d4f7835f-0a69-5258-93bd-355e1d826784"
+      ],
+      "explanation": "La clarté, l'honnêteté et l'écoute respectent les personnes concernées."
+     },
+     {
+      "id": "6ace9cf3-337c-5fe2-a030-7ebc3bcecaa0",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Après l'auto-évaluation filmée, que faire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "01a89270-be93-5844-a7fb-af281e31553b",
+        "position": 1,
+        "label": "Tout changer d'un coup"
+       },
+       {
+        "id": "39eb0323-3319-512e-81a4-c321eee6d431",
+        "position": 2,
+        "label": "Choisir un point prioritaire et le travailler"
+       },
+       {
+        "id": "6721b1b5-648a-589a-a1ab-c5172ce7cda6",
+        "position": 3,
+        "label": "Arrêter les répétitions"
+       },
+       {
+        "id": "843cd6cd-74d0-5089-840e-03a2331f685b",
+        "position": 4,
+        "label": "Ne rien changer"
+       }
+      ],
+      "correct": [
+       "39eb0323-3319-512e-81a4-c321eee6d431"
+      ],
+      "explanation": "Travailler un point à la fois permet des progrès rapides et durables."
+     }
+    ]
+   }
+  }
+ ]
+}
