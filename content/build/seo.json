@@ -1,0 +1,1914 @@
+{
+ "course": {
+  "slug": "seo",
+  "title": "Référencement naturel (SEO)",
+  "subtitle": "Être trouvé sur Google.",
+  "description": "Améliorez la visibilité de votre site dans les moteurs de recherche : comprendre le fonctionnement de Google, choisir ses mots-clés, optimiser ses pages, créer des contenus utiles, soigner la technique, développer sa popularité, réussir son référencement local et suivre ses positions. Vous suivez Hugo, responsable marketing d'un atelier de vélos. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "intermediaire",
+  "duration_minutes": 480,
+  "objectives": [
+   "Comprendre le fonctionnement des moteurs de recherche",
+   "Choisir ses mots-clés selon l'intention de recherche",
+   "Optimiser une page et créer des contenus utiles",
+   "Corriger les problèmes techniques et développer sa popularité",
+   "Réussir son référencement local et suivre son positionnement"
+  ],
+  "prerequisites": [
+   "Savoir modifier le contenu d'un site (CMS comme WordPress, Shopify ou équivalent)"
+  ],
+  "is_premium": true,
+  "position": 76,
+  "status": "published",
+  "id": "81b9d867-7adb-502c-9819-9d4f04c1e1a3",
+  "category_slug": "marketing-digital",
+  "topic": "SEO",
+  "cover_label": "SEO"
+ },
+ "modules": [
+  {
+   "id": "88d338c3-5d7c-5e7c-89d8-375e6cd415a0",
+   "position": 1,
+   "title": "Comprendre la recherche",
+   "description": "Fonctionnement des moteurs, intention de recherche et mots-clés.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "4bcb32cf-f5a3-520a-bc31-81ca8fb1c774",
+     "slug": "moteurs",
+     "title": "Qu'est-ce que le SEO ?",
+     "summary": "Exploration, indexation, classement.",
+     "content_md": "## Qu'est-ce que le SEO ?\n\nLe **SEO** (Search Engine Optimization), ou **référencement naturel**, regroupe les techniques qui permettent d'améliorer la position d'un site dans les **résultats non payants** des moteurs de recherche. Il se distingue du **SEA** (Search Engine Advertising), c'est-à-dire les annonces payantes affichées dans les résultats.\n\n| | SEO | SEA |\n|---|---|---|\n| Coût | Pas de paiement au clic, mais du temps et des compétences | Paiement au clic |\n| Délai | Résultats progressifs, souvent plusieurs mois | Visibilité immédiate |\n| Durée | Effets durables | S'arrête quand le budget s'arrête |\n| Confiance | Les résultats naturels inspirent souvent confiance | Annonces identifiées comme telles |\n\nLes deux sont complémentaires. Hugo veut d'abord construire une visibilité **durable** grâce au SEO.\n\n## Comment fonctionne un moteur de recherche\n\nGoogle (et les autres moteurs) suit trois grandes étapes :\n\n1. **L'exploration (crawl)** : des robots (Googlebot) parcourent le web en suivant les liens et découvrent les pages.\n2. **L'indexation** : les pages sont analysées (texte, images, structure) et stockées dans un immense index.\n3. **Le classement** : pour chaque recherche, l'algorithme sélectionne et ordonne les pages les plus **pertinentes** et **utiles**, en fonction de très nombreux signaux.\n\nUne page qui n'est pas explorée ou pas indexée ne peut pas apparaître dans les résultats.\n\n## Les grands piliers du SEO\n\n- **La technique** : le site doit être accessible, rapide, explorable et indexable.\n- **Le contenu** : des pages utiles qui répondent aux recherches des internautes.\n- **La popularité** : des liens et des mentions provenant d'autres sites, signe de confiance.\n- **L'expérience utilisateur** : un site agréable, lisible et rapide sur mobile.\n\n## La page de résultats\n\nLes résultats de recherche ne sont plus une simple liste de dix liens. On y trouve : annonces, résultats naturels, **carte et fiches d'établissements** (pour les recherches locales), images, vidéos, questions associées, extraits enrichis et, de plus en plus, des **réponses générées par l'IA** (comme les aperçus IA de Google) qui résument et citent des sources.\n\nPour Hugo, cela signifie : être présent dans les résultats locaux, proposer des contenus clairs et fiables susceptibles d'être cités, et viser les recherches où les internautes cliquent vers un site (réserver une réparation, acheter un vélo).\n\n## Les recommandations de Google\n\nGoogle publie des **consignes** (Google Search Essentials) et des recommandations : créer des contenus **utiles, fiables et conçus pour les personnes** plutôt que pour les moteurs, et éviter les pratiques manipulatrices (contenus copiés, bourrage de mots-clés, liens achetés, contenus générés en masse sans valeur ajoutée). Hugo s'appuie sur ces recommandations plutôt que sur des « astuces ».\n\n## À retenir\n\n- Le SEO améliore la visibilité dans les résultats naturels ; le SEA concerne les annonces payantes.\n- Un moteur explore, indexe puis classe les pages selon leur pertinence et leur utilité.\n- Les piliers du SEO : technique, contenu, popularité et expérience utilisateur.\n- Les résultats intègrent cartes, extraits et réponses générées par l'IA ; on suit les recommandations officielles.\n\n## Exercices\n\n### Exercice 1 — SEO ou SEA ?\n\nHugo lance une offre de révision à prix réduit valable deux semaines et veut aussi être durablement visible sur « réparation vélo Lyon ». Que lui conseiller ?\n\n```solution-text\nPour l'offre limitée de deux semaines : des annonces payantes (SEA), qui donnent une visibilité immédiate\npendant la durée de l'offre.\nPour « réparation vélo Lyon » : le SEO (page de service optimisée, fiche d'établissement, avis,\ncontenus utiles), dont les effets sont plus lents mais durables. Les deux approches se complètent.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "4ec40b91-ef75-5f67-9e60-4ac7ef98c965",
+     "slug": "intention",
+     "title": "L'intention de recherche",
+     "summary": "Types d'intention, parcours, questions.",
+     "content_md": "## Comprendre l'intention de recherche\n\nDerrière chaque recherche se cache une **intention** : ce que l'internaute veut vraiment obtenir. Le SEO consiste à proposer la page qui répond le mieux à cette intention.\n\n## Les principaux types d'intention\n\n| Intention | Ce que veut l'internaute | Exemple | Page adaptée |\n|---|---|---|---|\n| **Informationnelle** | Apprendre, comprendre | « comment régler ses freins de vélo » | Guide, tutoriel |\n| **Navigationnelle** | Trouver un site précis | « vélo atelier lyon » | Page d'accueil |\n| **Commerciale** | Comparer avant d'acheter | « meilleur vélo électrique pour aller au travail » | Comparatif, guide d'achat |\n| **Transactionnelle** | Acheter ou réserver | « acheter antivol vélo » | Fiche produit, page de réservation |\n| **Locale** | Trouver un service à proximité | « réparation vélo près de moi » | Fiche d'établissement, page locale |\n\n## Observer les résultats\n\nLa meilleure façon de comprendre l'intention : **taper la requête** et observer ce que Google affiche déjà en première page. Si les résultats sont des guides, Google estime que l'intention est informationnelle ; si ce sont des fiches produits, elle est transactionnelle.\n\n```text\nRequête : « crevaison vélo »\nRésultats observés : tutoriels « comment réparer une crevaison », vidéos, quelques kits de réparation\n→ intention majoritairement informationnelle : un guide avec vidéo est adapté,\n  avec un lien vers les kits de réparation et le service de réparation\n```\n\n## Une page, une intention principale\n\nChaque page vise une **intention principale** et un groupe de mots-clés proches. Hugo évite de créer plusieurs pages qui répondent à la même intention (elles se concurrenceraient : on parle de **cannibalisation**) et évite de mélanger sur une même page des intentions très différentes.\n\n## Le parcours de recherche\n\nUn même client passe souvent par plusieurs intentions :\n\n```text\n1. « pourquoi mon vélo grince » (informationnelle) → guide d'Hugo\n2. « révision vélo prix » (commerciale) → page tarifs\n3. « réparation vélo lyon 7 » (locale et transactionnelle) → fiche d'établissement et page de réservation\n```\n\nUn site bien construit couvre ces différentes étapes et relie les pages entre elles.\n\n## Penser aux questions des clients\n\nLes questions posées en boutique, au téléphone ou par email sont une mine d'or : « Combien coûte une révision ? », « Faut-il prendre rendez-vous ? », « Réparez-vous les vélos électriques ? ». Elles correspondent souvent à de vraies recherches et peuvent devenir des pages ou des sections de foire aux questions.\n\n## À retenir\n\n- Chaque recherche a une intention : informationnelle, navigationnelle, commerciale, transactionnelle ou locale.\n- Observer la première page de résultats révèle l'intention perçue par Google.\n- Une page vise une intention principale ; on évite la cannibalisation entre pages.\n- Le site couvre les étapes du parcours de recherche ; les questions des clients inspirent les contenus.\n\n## Exercices\n\n### Exercice 1 — Identifier l'intention\n\nClassez chaque requête et proposez le type de page adapté : (a) « vélo cargo occasion lyon » ; (b) « comment choisir la taille de son vélo » ; (c) « vélo atelier lyon horaires » ; (d) « vélo électrique ou vélo musculaire pour 10 km ».\n\n```solution-text\n(a) Transactionnelle et locale : page catalogue des vélos cargo d'occasion disponibles en boutique.\n(b) Informationnelle : guide avec tableau des tailles et lien vers les vélos en vente.\n(c) Navigationnelle et locale : fiche d'établissement à jour et page contact avec horaires.\n(d) Commerciale : comparatif argumenté, avec lien vers les vélos et la possibilité d'essai en boutique.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "eee0fb68-fd0e-5ced-83b5-65897dad3ef3",
+     "slug": "mots-cles",
+     "title": "La recherche de mots-clés",
+     "summary": "Idées, critères, longue traîne.",
+     "content_md": "## La recherche de mots-clés\n\nUn **mot-clé** (ou requête) est l'expression tapée par l'internaute. La recherche de mots-clés consiste à identifier les requêtes **pertinentes** pour son activité, avec un **volume** de recherche suffisant et une **concurrence** accessible.\n\n## Trouver des idées\n\n- **Brainstorming** à partir de l'activité : services, produits, problèmes résolus, lieux.\n- **Questions des clients**.\n- **Suggestions de Google** : la saisie semi-automatique, les « autres questions posées » et les recherches associées en bas de page.\n- **Outils** : le planificateur de mots-clés de Google Ads (gratuit avec un compte), la Search Console (requêtes qui génèrent déjà des impressions), et des outils spécialisés (payants ou en version limitée).\n- **Concurrents** : sur quels mots-clés apparaissent-ils ?\n\n## Les critères de sélection\n\n| Critère | Question |\n|---|---|\n| **Pertinence** | Le mot-clé correspond-il à mon offre et à ma cible ? |\n| **Volume** | Combien de recherches par mois (ordre de grandeur) ? |\n| **Difficulté** | Les pages déjà classées sont-elles très puissantes ? |\n| **Intention** | Correspond-elle à une page que je peux proposer ? |\n| **Valeur** | Ce mot-clé peut-il amener des clients ? |\n\n## La longue traîne\n\nLes requêtes **générales** (« vélo ») ont un gros volume mais une concurrence très forte et une intention floue. Les requêtes **longues et précises** (« réparation vélo électrique Lyon 7 sans rendez-vous ») ont moins de volume, mais elles sont plus faciles à atteindre et convertissent souvent mieux. C'est la **longue traîne** : additionnées, ces nombreuses requêtes précises représentent une part importante du trafic.\n\n## Le tableau de mots-clés d'Hugo\n\n```text\nMot-clé                           Volume*   Difficulté  Intention         Page cible\nréparation vélo lyon              moyen     moyenne     locale/transact.  /reparation-velo-lyon\nrévision vélo prix                faible    faible      commerciale       /tarifs\nréparation vélo électrique lyon   faible    faible      locale/transact.  /reparation-velo-electrique\ncomment régler dérailleur         moyen     moyenne     informationnelle  /guides/regler-derailleur\nvélo cargo occasion lyon          faible    faible      transactionnelle  /velos-cargo-occasion\n* ordres de grandeur issus des outils, à recouper\n```\n\nLes volumes indiqués par les outils sont des **estimations** : Hugo les utilise pour comparer, pas comme des chiffres exacts.\n\n## Regrouper les mots-clés\n\nLes mots-clés proches (synonymes, variantes, singulier/pluriel) sont **regroupés** autour d'une même page : « réparation vélo Lyon », « réparateur vélo Lyon », « atelier réparation vélo Lyon » visent la même page. Les moteurs comprennent les synonymes et le sens des requêtes : inutile de créer une page par variante.\n\n## Prioriser\n\nHugo commence par les mots-clés à **forte valeur** (ceux qui amènent des clients) et **accessibles** : les pages de services locales. Il construit ensuite les contenus informationnels qui renforcent son expertise.\n\n## À retenir\n\n- La recherche de mots-clés identifie des requêtes pertinentes, avec du volume et une concurrence accessible.\n- Idées : activité, questions des clients, suggestions de Google, outils, concurrents.\n- La longue traîne regroupe des requêtes précises, plus faciles et qui convertissent souvent mieux.\n- On regroupe les variantes autour d'une page et on priorise les mots-clés à forte valeur et accessibles.\n\n## Exercices\n\n### Exercice 1 — Construire une liste\n\nProposez cinq mots-clés de longue traîne pour une boulangerie artisanale du quartier de la Croix-Rousse à Lyon, avec l'intention de chacun.\n\n```solution-text\n1. « boulangerie croix rousse pain au levain » – locale/transactionnelle.\n2. « commander gâteau anniversaire croix rousse » – transactionnelle et locale.\n3. « boulangerie ouverte le lundi croix rousse » – locale.\n4. « pain sans gluten lyon 4 » – locale/transactionnelle (si la boulangerie en propose).\n5. « comment conserver le pain au levain » – informationnelle (guide qui renforce l'expertise).\n```",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "2b828c81-0e6c-5afb-9737-21a95c12537c",
+    "title": "Quiz — Comprendre la recherche",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "4adb94ed-50ed-5985-a08e-051ebb97eeb8",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que désigne le SEO ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "108d1424-5a56-5d87-8a3a-6279fae7d313",
+        "position": 1,
+        "label": "Les annonces payantes"
+       },
+       {
+        "id": "2fc4c794-1030-5548-8c90-7f0ae5841edf",
+        "position": 2,
+        "label": "Le référencement naturel dans les résultats non payants"
+       },
+       {
+        "id": "93f0e07c-951d-5d3e-8e38-d672d253e625",
+        "position": 3,
+        "label": "Les réseaux sociaux"
+       },
+       {
+        "id": "b001f613-a94d-54f8-a620-5a5841384433",
+        "position": 4,
+        "label": "L'emailing"
+       }
+      ],
+      "correct": [
+       "2fc4c794-1030-5548-8c90-7f0ae5841edf"
+      ],
+      "explanation": "Le SEA concerne les annonces payantes des moteurs de recherche."
+     },
+     {
+      "id": "de1ef320-fe65-5f6a-b049-8ffca03a222f",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelles sont les trois grandes étapes d'un moteur de recherche ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "879b1fa3-30c4-518a-85ec-7f929b769820",
+        "position": 1,
+        "label": "Écrire, publier, vendre"
+       },
+       {
+        "id": "f8a6217f-d474-5a0a-8a8c-a2b19037dde5",
+        "position": 2,
+        "label": "Explorer, indexer, classer"
+       },
+       {
+        "id": "24e31301-4930-5926-a4e1-2585b45b4ebd",
+        "position": 3,
+        "label": "Acheter, cliquer, payer"
+       },
+       {
+        "id": "944cdf74-593d-5c99-8059-d878d6c88ace",
+        "position": 4,
+        "label": "Traduire, résumer, afficher"
+       }
+      ],
+      "correct": [
+       "f8a6217f-d474-5a0a-8a8c-a2b19037dde5"
+      ],
+      "explanation": "Une page non explorée ou non indexée ne peut pas apparaître dans les résultats."
+     },
+     {
+      "id": "62f18bb1-d282-5fef-80a7-8d8908c94da3",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quels sont les piliers du SEO ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fb906e28-ffd0-5027-bc4e-7c51700be3fa",
+        "position": 1,
+        "label": "La technique"
+       },
+       {
+        "id": "c652f287-82ba-5318-90a1-c0dd6f871b49",
+        "position": 2,
+        "label": "Le contenu"
+       },
+       {
+        "id": "ffdb2481-fcb2-527f-a39c-6d051f0f7cda",
+        "position": 3,
+        "label": "La popularité"
+       },
+       {
+        "id": "6fce5cf7-717c-5cc7-b358-5f84ac51eb89",
+        "position": 4,
+        "label": "Le prix des produits"
+       }
+      ],
+      "correct": [
+       "fb906e28-ffd0-5027-bc4e-7c51700be3fa",
+       "c652f287-82ba-5318-90a1-c0dd6f871b49",
+       "ffdb2481-fcb2-527f-a39c-6d051f0f7cda"
+      ],
+      "explanation": "L'expérience utilisateur complète ces piliers."
+     },
+     {
+      "id": "74be9e31-36db-56d9-96d0-b4dbb3425533",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que recommande Google pour les contenus ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ddf03594-975c-5107-9b87-eb0aa6ae19af",
+        "position": 1,
+        "label": "Les écrire pour les robots"
+       },
+       {
+        "id": "37dc0bd9-d063-564b-933e-5c56593486eb",
+        "position": 2,
+        "label": "Créer des contenus utiles, fiables et conçus pour les personnes"
+       },
+       {
+        "id": "f0148fcf-21a4-5ff3-b1c2-e4a1d60e0fcf",
+        "position": 3,
+        "label": "Répéter les mots-clés"
+       },
+       {
+        "id": "6409d4e0-8c0c-5ce1-95f1-24b60e451c53",
+        "position": 4,
+        "label": "Copier les meilleurs sites"
+       }
+      ],
+      "correct": [
+       "37dc0bd9-d063-564b-933e-5c56593486eb"
+      ],
+      "explanation": "Les pratiques manipulatrices sont contraires à ses consignes."
+     },
+     {
+      "id": "41848014-d4e7-5778-aaa7-3db1301348e2",
+      "position": 5,
+      "kind": "single",
+      "prompt": "« Comment régler ses freins de vélo » relève d'une intention :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "020fc1d1-5b5f-5474-9883-fe7e29e836c3",
+        "position": 1,
+        "label": "Transactionnelle"
+       },
+       {
+        "id": "537362db-3e01-5d19-a4a1-b4525edd7939",
+        "position": 2,
+        "label": "Informationnelle"
+       },
+       {
+        "id": "6ce6326a-0647-5d9a-9b90-07797daa2a61",
+        "position": 3,
+        "label": "Navigationnelle"
+       },
+       {
+        "id": "f837a7c9-12b9-5a2c-886a-ad210ba633e8",
+        "position": 4,
+        "label": "Locale"
+       }
+      ],
+      "correct": [
+       "537362db-3e01-5d19-a4a1-b4525edd7939"
+      ],
+      "explanation": "L'internaute veut apprendre : un guide ou un tutoriel est adapté."
+     },
+     {
+      "id": "118377e4-5079-563a-aab9-6c92804d8ff8",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment comprendre l'intention perçue par Google pour une requête ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "34a1f50e-169d-5d5c-a4d6-a09a839443be",
+        "position": 1,
+        "label": "Deviner"
+       },
+       {
+        "id": "522b44b1-c5f2-5f65-9279-d712e0764f07",
+        "position": 2,
+        "label": "Observer la première page de résultats"
+       },
+       {
+        "id": "b0eaddbb-8a9f-5613-a98a-d575728ee6c7",
+        "position": 3,
+        "label": "Demander à un concurrent"
+       },
+       {
+        "id": "f9d594b0-4040-594c-8324-c1a2e0bac396",
+        "position": 4,
+        "label": "Regarder le nombre de mots"
+       }
+      ],
+      "correct": [
+       "522b44b1-c5f2-5f65-9279-d712e0764f07"
+      ],
+      "explanation": "Le type de pages affichées révèle l'intention dominante."
+     },
+     {
+      "id": "bd57d99a-79df-5a20-b343-076a2f350d9b",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Qu'est-ce que la cannibalisation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b960b1cd-ae6d-5277-9b38-6d31f1f2c37e",
+        "position": 1,
+        "label": "Un piratage"
+       },
+       {
+        "id": "e755bbcf-292a-575d-9905-235a423b2f32",
+        "position": 2,
+        "label": "Plusieurs pages du même site qui visent la même intention et se concurrencent"
+       },
+       {
+        "id": "b190c30c-b109-57e8-911e-f6ea5c988b0c",
+        "position": 3,
+        "label": "Un lien cassé"
+       },
+       {
+        "id": "984dce07-a821-5c5b-a03c-61bd00c4702b",
+        "position": 4,
+        "label": "Une page lente"
+       }
+      ],
+      "correct": [
+       "e755bbcf-292a-575d-9905-235a423b2f32"
+      ],
+      "explanation": "Une page doit viser une intention principale."
+     },
+     {
+      "id": "8762903e-2ca1-5057-9e7f-78023e71bf22",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Qu'est-ce que la longue traîne ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c05cb6a8-0cd0-5471-9913-c2f4776a49b6",
+        "position": 1,
+        "label": "Les mots-clés très généraux"
+       },
+       {
+        "id": "2bbd0484-2df1-58f9-8d60-f8e663d474fa",
+        "position": 2,
+        "label": "Les requêtes longues et précises, plus faciles et qui convertissent souvent mieux"
+       },
+       {
+        "id": "66e47aaa-d410-5729-bccf-9136afc196ea",
+        "position": 3,
+        "label": "Les pages lentes"
+       },
+       {
+        "id": "6d0e1ff3-126e-526c-a5ac-fa2aa39103bb",
+        "position": 4,
+        "label": "Les liens payants"
+       }
+      ],
+      "correct": [
+       "2bbd0484-2df1-58f9-8d60-f8e663d474fa"
+      ],
+      "explanation": "Additionnées, ces requêtes représentent une part importante du trafic."
+     },
+     {
+      "id": "0b6f5529-2d04-5ebb-9c71-83ce1f1e5549",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment utiliser les volumes de recherche des outils ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9a909465-ee3a-541b-985d-3b9185a47463",
+        "position": 1,
+        "label": "Comme des chiffres exacts"
+       },
+       {
+        "id": "7cfa242a-db40-51ac-b43d-d7f5b58c74e9",
+        "position": 2,
+        "label": "Comme des estimations pour comparer"
+       },
+       {
+        "id": "a3961b70-1eec-5d56-a364-c678e879b769",
+        "position": 3,
+        "label": "Les ignorer complètement"
+       },
+       {
+        "id": "e231e9a0-3e86-575e-8a53-fd2d4d542241",
+        "position": 4,
+        "label": "Les publier"
+       }
+      ],
+      "correct": [
+       "7cfa242a-db40-51ac-b43d-d7f5b58c74e9"
+      ],
+      "explanation": "On les recoupe et on les utilise pour prioriser."
+     },
+     {
+      "id": "77127485-f0e0-51c1-98d2-3a43b724261d",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Il faut créer une page différente pour chaque variante d'un mot-clé (singulier, pluriel, synonyme).",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e0ce6e52-54d1-5c81-b47c-d4aeaf6df1ab",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "c9893fd0-03b1-5e52-946f-f8840559542d",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "c9893fd0-03b1-5e52-946f-f8840559542d"
+      ],
+      "explanation": "Faux : les moteurs comprennent les synonymes ; on regroupe les variantes autour d'une page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "3ba0e3f2-51e3-505c-9664-183e88769022",
+   "position": 2,
+   "title": "Contenus et pages",
+   "description": "Optimisation on-page, contenus utiles et architecture.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "4e63b563-4d36-54c8-a06e-a36a258d7fc7",
+     "slug": "on-page",
+     "title": "Optimiser une page",
+     "summary": "Title, méta-description, Hn, images, liens.",
+     "content_md": "## Optimiser une page\n\nL'**optimisation on-page** consiste à structurer et rédiger chaque page pour qu'elle réponde clairement à une intention et que les moteurs comprennent son sujet.\n\n## La balise title\n\nLa **balise title** est le titre de la page affiché dans l'onglet du navigateur et, souvent, comme titre cliquable dans les résultats. C'est un élément important :\n\n- contenir le **mot-clé principal**, de préférence au début ;\n- être **unique** pour chaque page ;\n- être **attractive** pour donner envie de cliquer ;\n- rester assez **courte** pour ne pas être tronquée (en pratique, souvent autour de 50 à 60 caractères).\n\n```html\n<title>Réparation vélo à Lyon 7 – Révision en 48 h | Vélo Atelier Lyon</title>\n```\n\n## La méta-description\n\nLa **méta-description** est le court texte qui peut apparaître sous le titre dans les résultats. Elle n'est pas un facteur de classement direct, mais elle influence le **taux de clic**. Google peut choisir d'afficher un autre extrait de la page.\n\n```html\n<meta name=\"description\" content=\"Atelier de réparation vélo à Lyon 7 : révision complète,\ncrevaison, freins, vélos électriques. Réparation en 48 h, devis gratuit. Prenez rendez-vous en ligne.\">\n```\n\n## Les titres de la page (Hn)\n\nLa structure des titres organise le contenu :\n\n```text\nH1 : Réparation de vélos à Lyon 7 (un seul H1, qui résume le sujet)\n  H2 : Nos services de réparation\n    H3 : Révision complète\n    H3 : Réparation de crevaison\n    H3 : Vélos électriques\n  H2 : Nos tarifs\n  H2 : Comment prendre rendez-vous\n  H2 : Questions fréquentes\n```\n\nUne structure claire aide les lecteurs à parcourir la page et les moteurs à comprendre ses sections.\n\n## Le contenu\n\n- Répondre **complètement** à l'intention : services, prix, délais, zone, prise de rendez-vous.\n- Utiliser naturellement le mot-clé principal, ses **variantes** et le vocabulaire du sujet, sans **bourrage** (répétition artificielle).\n- Écrire pour les **personnes** : phrases claires, paragraphes courts, listes, tableaux.\n- Apporter des éléments **uniques** : photos de l'atelier, expérience, avis clients, informations précises.\n\n## L'URL\n\nUne URL courte, lisible et descriptive :\n\n```text\nBonne : https://veloatelierlyon.fr/reparation-velo-electrique\nÀ éviter : https://veloatelierlyon.fr/page.php?id=127&cat=3\n```\n\nChanger l'URL d'une page existante nécessite une **redirection 301** vers la nouvelle adresse, pour ne pas perdre le trafic et les liens.\n\n## Les images\n\n- Des **noms de fichiers** descriptifs (`atelier-reparation-velo-lyon.jpg`).\n- Un **texte alternatif** (attribut alt) qui décrit l'image, utile pour l'accessibilité et la compréhension par les moteurs.\n- Des images **compressées** et à la bonne taille pour ne pas ralentir la page.\n\n## Les liens internes\n\nRelier les pages entre elles aide les visiteurs et les moteurs : le guide « régler ses freins » renvoie vers la page « réparation de freins » avec un texte de lien explicite (« notre service de réparation de freins à Lyon »).\n\n## À retenir\n\n- La balise title, unique et attractive, contient le mot-clé principal ; la méta-description influence le clic.\n- Un seul H1 et une structure de titres claire organisent la page.\n- Le contenu répond complètement à l'intention, sans bourrage de mots-clés, avec des éléments uniques.\n- URL lisibles (redirection 301 si changement), images optimisées et liens internes explicites.\n\n## Exercices\n\n### Exercice 1 — Rédiger title et méta-description\n\nRédigez la balise title et la méta-description de la page qui présente les vélos cargo d'occasion vendus par l'atelier.\n\n```solution-text\nTitle : « Vélo cargo d'occasion à Lyon – Révisés et garantis | Vélo Atelier Lyon »\nMéta-description : « Vélos cargo d'occasion révisés par nos mécaniciens à Lyon 7 : biporteurs,\ntriporteurs, électriques. Garantie 6 mois, essai en boutique. Découvrez les modèles disponibles. »\n(Les éléments de garantie et de modèles doivent correspondre à l'offre réelle.)\n```",
+     "duration_minutes": 35,
+     "position": 1
+    },
+    {
+     "id": "5db83a51-a2dc-5d7c-850b-576e311babc0",
+     "slug": "contenus",
+     "title": "Créer des contenus utiles",
+     "summary": "E-E-A-T, structure, mise à jour, IA.",
+     "content_md": "## Créer des contenus utiles\n\nLes moteurs de recherche cherchent à mettre en avant les contenus **utiles, fiables et conçus pour les personnes**. Créer de tels contenus est la base d'un SEO durable.\n\n## Ce qu'est un contenu utile\n\nGoogle invite à se poser des questions comme :\n\n- Le contenu apporte-t-il des **informations originales**, une analyse, une expérience ?\n- Répond-il **complètement** à la question ?\n- Est-il rédigé par quelqu'un qui **connaît** le sujet ?\n- Le lecteur repart-il **satisfait**, sans avoir besoin de chercher ailleurs ?\n- A-t-il été créé d'abord pour aider les personnes, ou surtout pour attirer du trafic ?\n\n## L'expérience et l'expertise\n\nLes consignes d'évaluation de Google mettent en avant des notions résumées par **E-E-A-T** : **expérience**, **expertise**, **autorité** et **fiabilité** (trust). Pour Hugo, cela se traduit par :\n\n- des guides écrits par les **mécaniciens** de l'atelier, avec leur nom et leur expérience ;\n- des **photos** et vidéos réelles des réparations ;\n- des **conseils concrets** issus de la pratique (« Sur les vélos électriques, nous voyons souvent… ») ;\n- des informations **exactes** et à jour ;\n- des pages « À propos », « Contact » et des mentions légales complètes.\n\n## Structurer un guide\n\n```text\nGuide : « Comment réparer une crevaison de vélo »\n1. Introduction : en combien de temps, avec quel matériel (réponse rapide d'emblée)\n2. Le matériel nécessaire (liste)\n3. Les étapes (numérotées, avec photos ou vidéo)\n4. Les erreurs à éviter\n5. Quand faire appel à un professionnel (lien vers le service de réparation)\n6. Questions fréquentes\nAuteur : Karim, mécanicien depuis 12 ans à l'atelier\n```\n\n## Répondre vite, puis approfondir\n\nLes lecteurs veulent souvent une **réponse rapide**. Donner l'essentiel en début de page, puis détailler, satisfait à la fois ceux qui sont pressés et ceux qui veulent approfondir. Cette structure facilite aussi l'affichage dans les extraits et les réponses générées par l'IA.\n\n## Mettre à jour les contenus\n\nLes contenus vieillissent : prix, modèles, réglementations. Hugo planifie une **mise à jour** régulière de ses pages importantes et indique la date de mise à jour quand c'est pertinent.\n\n## L'IA et la création de contenu\n\nGoogle indique que l'usage de l'IA pour créer du contenu n'est pas en soi pénalisé ; ce qui compte est la **qualité** et l'**utilité**. En revanche, produire en masse des pages sans valeur ajoutée pour manipuler le classement est contraire à ses règles. Hugo utilise l'IA pour l'aider (plan, reformulation, idées), mais chaque contenu est **relu, vérifié et enrichi** par l'expérience de l'atelier.\n\n## Les contenus à éviter\n\n- Les contenus **copiés** d'autres sites (ou les descriptions de fabricants reprises telles quelles).\n- Les pages **creuses** créées uniquement pour viser un mot-clé.\n- Les **multiples pages quasi identiques** (une page par quartier avec le même texte).\n\n## À retenir\n\n- Un contenu utile apporte des informations originales, complètes et fiables, d'abord pour les personnes.\n- Expérience, expertise, autorité et fiabilité se démontrent par des auteurs réels, des exemples concrets et des informations exactes.\n- On répond vite puis on approfondit, et on met à jour les contenus importants.\n- L'IA peut aider si chaque contenu est relu et enrichi ; on évite contenus copiés, creux ou dupliqués.\n\n## Exercices\n\n### Exercice 1 — Améliorer un contenu\n\nLa page « Entretien vélo » d'Hugo contient 200 mots génériques copiés en partie d'un fabricant. Proposez cinq améliorations.\n\n```solution-text\n1. Réécrire entièrement le contenu avec l'expérience de l'atelier (fréquence d'entretien conseillée selon\n   l'usage, erreurs vues en atelier).\n2. Ajouter une réponse rapide en introduction et une structure claire (H2 par élément : chaîne, freins,\n   pneus, transmission).\n3. Ajouter des photos et une courte vidéo réalisées à l'atelier, avec textes alternatifs.\n4. Indiquer l'auteur (mécanicien, expérience) et la date de mise à jour.\n5. Ajouter une FAQ et des liens vers les pages de révision et de prise de rendez-vous.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "4ce81d85-2665-571d-b961-e49aa1b2f3d3",
+     "slug": "architecture",
+     "title": "L'architecture du site",
+     "summary": "Clusters, maillage, pages locales.",
+     "content_md": "## L'architecture du site\n\nL'**architecture** d'un site désigne l'organisation de ses pages et des liens entre elles. Une bonne architecture aide les visiteurs à trouver l'information et les moteurs à explorer et comprendre le site.\n\n## Une structure logique\n\n```text\nAccueil\n├── Réparation\n│   ├── Réparation vélo à Lyon (page pilier)\n│   ├── Réparation vélo électrique\n│   ├── Réparation vélo cargo\n│   └── Tarifs\n├── Vélos\n│   ├── Vélos d'occasion\n│   ├── Vélos cargo d'occasion\n│   └── Vélos électriques\n├── Boutique (accessoires)\n│   ├── Antivols\n│   ├── Éclairages\n│   └── Sacoches\n├── Guides\n│   ├── Entretien\n│   └── Réparations soi-même\n└── L'atelier (à propos, équipe, contact)\n```\n\nLes pages importantes sont accessibles en **peu de clics** depuis l'accueil.\n\n## Les pages piliers et les clusters\n\nUne approche efficace consiste à organiser les contenus en **clusters thématiques** :\n\n- une **page pilier** qui traite un sujet large (« Entretien de vélo : le guide complet ») ;\n- des **pages satellites** qui approfondissent des sous-sujets (« régler ses freins », « graisser sa chaîne », « gonfler ses pneus ») ;\n- des **liens** de la page pilier vers chaque satellite et des satellites vers la page pilier.\n\nCette organisation montre la **profondeur** de l'expertise sur un sujet.\n\n## Le maillage interne\n\nLe **maillage interne** consiste à relier les pages du site entre elles :\n\n- liens dans le **contenu**, avec des textes de lien explicites ;\n- **menu** de navigation clair ;\n- **fil d'Ariane** (Accueil > Réparation > Réparation vélo électrique) ;\n- liens vers les **contenus associés** en bas de page.\n\nLes pages qui reçoivent beaucoup de liens internes sont perçues comme plus importantes. Hugo vérifie qu'aucune page importante n'est **orpheline** (sans aucun lien interne vers elle).\n\n## Les pages locales\n\nSi l'atelier intervient dans plusieurs zones, des pages locales peuvent être utiles, à condition d'apporter un **contenu réellement spécifique** (service à domicile dans tel secteur, points de retrait, délais). Des pages identiques où seul le nom de la ville change sont considérées comme de faible qualité.\n\n## Le site e-commerce\n\nPour la boutique d'accessoires :\n\n- des **catégories** claires avec un texte d'introduction utile ;\n- des **fiches produits** avec descriptions originales (pas celles du fabricant), photos, avis ;\n- une gestion des **filtres** (couleur, taille) qui évite de créer des milliers de pages indexables inutiles (paramétrage avec l'aide du CMS ou d'un développeur) ;\n- une gestion des produits **épuisés** (page conservée avec alternatives, ou redirection si le produit est définitivement retiré).\n\n## À retenir\n\n- Une architecture logique rend les pages importantes accessibles en peu de clics.\n- Les clusters thématiques (page pilier et pages satellites reliées) montrent la profondeur de l'expertise.\n- Le maillage interne relie les pages avec des textes de lien explicites ; aucune page importante ne doit être orpheline.\n- Les pages locales doivent être réellement spécifiques ; les sites e-commerce soignent catégories, fiches et filtres.\n\n## Exercices\n\n### Exercice 1 — Construire un cluster\n\nProposez une page pilier et cinq pages satellites sur le thème « vélo électrique » pour le site d'Hugo.\n\n```solution-text\nPage pilier : « Vélo électrique : guide complet pour bien choisir, entretenir et réparer ».\nPages satellites :\n1. « Comment choisir son vélo électrique pour aller au travail »\n2. « Entretenir la batterie de son vélo électrique : nos conseils de mécanicien »\n3. « Réparation de vélo électrique à Lyon » (page de service)\n4. « Vélo électrique d'occasion : les points à vérifier avant d'acheter »\n5. « Aides à l'achat d'un vélo électrique : où se renseigner » (renvoyant vers les sources officielles)\nChaque satellite renvoie vers la page pilier, qui renvoie vers chacun d'eux.\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "ea176c9f-5a4d-511c-acb5-fd11df38f56c",
+    "title": "Quiz — Contenus et pages",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "661594cb-162f-53f6-b0c4-8adc4de29b27",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelles qualités doit avoir une balise title ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4214ec2f-2e47-5dfc-8c68-77a3f4002cba",
+        "position": 1,
+        "label": "Identique sur toutes les pages"
+       },
+       {
+        "id": "7231e5a0-3c01-5f4b-a24c-6ab49470d26e",
+        "position": 2,
+        "label": "Unique, attractive, avec le mot-clé principal et assez courte"
+       },
+       {
+        "id": "6f37ff3d-96a3-5d0e-a625-67c0e0fd95af",
+        "position": 3,
+        "label": "Très longue"
+       },
+       {
+        "id": "8b8fd395-599b-5279-ae23-e9cdf651f81c",
+        "position": 4,
+        "label": "Sans mot-clé"
+       }
+      ],
+      "correct": [
+       "7231e5a0-3c01-5f4b-a24c-6ab49470d26e"
+      ],
+      "explanation": "Elle sert souvent de titre cliquable dans les résultats."
+     },
+     {
+      "id": "83fabac8-244b-5afb-a444-6cca758f1a2a",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel est le rôle principal de la méta-description ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a03c96db-62c4-5ec7-a6cc-a9b41ce9bbfc",
+        "position": 1,
+        "label": "Un facteur de classement direct majeur"
+       },
+       {
+        "id": "99224f4f-9c68-5055-974c-cb1e00e114b9",
+        "position": 2,
+        "label": "Influencer le taux de clic dans les résultats"
+       },
+       {
+        "id": "6bfd7498-66ac-5c44-bae4-392d178539fd",
+        "position": 3,
+        "label": "Remplacer le contenu"
+       },
+       {
+        "id": "b72603d6-5bf6-5ffa-a114-67a4aa0009dc",
+        "position": 4,
+        "label": "Bloquer les robots"
+       }
+      ],
+      "correct": [
+       "99224f4f-9c68-5055-974c-cb1e00e114b9"
+      ],
+      "explanation": "Google peut aussi choisir d'afficher un autre extrait de la page."
+     },
+     {
+      "id": "bf3a8ade-a831-56f7-a760-c67dbbc046e9",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Combien de H1 recommander par page ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9924aa0e-bb26-57e3-906b-a91ec6852c20",
+        "position": 1,
+        "label": "Aucun"
+       },
+       {
+        "id": "1f5b703f-de46-50f9-ac01-501879536e04",
+        "position": 2,
+        "label": "Un seul, qui résume le sujet"
+       },
+       {
+        "id": "3b2b4094-7650-50ce-b77f-23d205def077",
+        "position": 3,
+        "label": "Dix"
+       },
+       {
+        "id": "e0d09a8a-2ef0-54cb-b77d-49aa2a8a71f4",
+        "position": 4,
+        "label": "Autant que de paragraphes"
+       }
+      ],
+      "correct": [
+       "1f5b703f-de46-50f9-ac01-501879536e04"
+      ],
+      "explanation": "Une structure de titres claire aide lecteurs et moteurs."
+     },
+     {
+      "id": "7ace579a-825a-558d-912c-1b5d51e34018",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que faire quand on change l'URL d'une page ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "417d0a29-cbb7-5711-8aa7-8ee376a3cfd0",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "5bf58efb-62c5-5d01-85ae-86e15ae5ec88",
+        "position": 2,
+        "label": "Mettre en place une redirection 301"
+       },
+       {
+        "id": "4cdeed18-5f16-5075-9fd7-15b5b7895f17",
+        "position": 3,
+        "label": "Supprimer l'ancienne page sans redirection"
+       },
+       {
+        "id": "63c385d3-2066-5146-8e31-a66c2eb272db",
+        "position": 4,
+        "label": "Ajouter un noindex"
+       }
+      ],
+      "correct": [
+       "5bf58efb-62c5-5d01-85ae-86e15ae5ec88"
+      ],
+      "explanation": "La redirection préserve le trafic et les liens acquis."
+     },
+     {
+      "id": "09ba4199-224f-52a1-bbf7-ef82be640c23",
+      "position": 5,
+      "kind": "single",
+      "prompt": "À quoi sert le texte alternatif d'une image ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f03a3fd4-c0f5-5d9b-9864-841e5e51e13b",
+        "position": 1,
+        "label": "À la décorer"
+       },
+       {
+        "id": "4f30be2a-fe11-52d4-906d-e92396e5c13e",
+        "position": 2,
+        "label": "À décrire l'image pour l'accessibilité et la compréhension par les moteurs"
+       },
+       {
+        "id": "49157196-6475-5618-871b-f337d44fd294",
+        "position": 3,
+        "label": "À l'agrandir"
+       },
+       {
+        "id": "eb207a3f-aed3-580e-9736-beb6e9a8a17a",
+        "position": 4,
+        "label": "À la masquer"
+       }
+      ],
+      "correct": [
+       "4f30be2a-fe11-52d4-906d-e92396e5c13e"
+      ],
+      "explanation": "Les images doivent aussi être compressées."
+     },
+     {
+      "id": "d27eb7d0-89fe-5732-918c-777958a21b37",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Que recouvre la notion E-E-A-T ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4c1325bb-8821-5078-a5e7-8ec89a1a1dce",
+        "position": 1,
+        "label": "Expérience"
+       },
+       {
+        "id": "b53a75a5-63c8-5332-9085-c0052146d74d",
+        "position": 2,
+        "label": "Expertise"
+       },
+       {
+        "id": "792317b8-f838-5d02-837f-1bc0e20f56c0",
+        "position": 3,
+        "label": "Fiabilité"
+       },
+       {
+        "id": "a59b8fa7-af0d-5cee-855a-f706a17b63b6",
+        "position": 4,
+        "label": "Extravagance"
+       }
+      ],
+      "correct": [
+       "4c1325bb-8821-5078-a5e7-8ec89a1a1dce",
+       "b53a75a5-63c8-5332-9085-c0052146d74d",
+       "792317b8-f838-5d02-837f-1bc0e20f56c0"
+      ],
+      "explanation": "L'autorité complète ces critères des consignes d'évaluation de Google."
+     },
+     {
+      "id": "3a803386-1a0e-55ca-8210-4d381743bbcb",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment Google considère-t-il le contenu créé avec l'aide de l'IA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f660a30c-e20f-5d30-b7e5-b34aa20bef61",
+        "position": 1,
+        "label": "Toujours pénalisé"
+       },
+       {
+        "id": "324c5a85-23b6-54f6-ad25-7ef2935ffd7f",
+        "position": 2,
+        "label": "Évalué sur sa qualité et son utilité ; la production en masse sans valeur est contraire aux règles"
+       },
+       {
+        "id": "2dc4afdd-1776-5fb1-a89f-99332d34d846",
+        "position": 3,
+        "label": "Toujours favorisé"
+       },
+       {
+        "id": "62cc18b7-13af-58c2-9611-04cf397904b7",
+        "position": 4,
+        "label": "Interdit"
+       }
+      ],
+      "correct": [
+       "324c5a85-23b6-54f6-ad25-7ef2935ffd7f"
+      ],
+      "explanation": "Chaque contenu doit être relu, vérifié et enrichi."
+     },
+     {
+      "id": "8f6da4b1-7cf8-57d9-a4b9-400d0cc3d418",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'une page pilier ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "323704d4-9400-5d5c-a416-03118420a31e",
+        "position": 1,
+        "label": "Une page d'erreur"
+       },
+       {
+        "id": "fb703185-4707-593e-9d4f-152408470c21",
+        "position": 2,
+        "label": "Une page qui traite un sujet large et renvoie vers des pages satellites"
+       },
+       {
+        "id": "8d9ba6df-b8ad-5bad-a1da-2588e060b609",
+        "position": 3,
+        "label": "Une page publicitaire"
+       },
+       {
+        "id": "55f41858-9734-5d78-af99-87deb4d54b7d",
+        "position": 4,
+        "label": "Le pied de page"
+       }
+      ],
+      "correct": [
+       "fb703185-4707-593e-9d4f-152408470c21"
+      ],
+      "explanation": "Les clusters montrent la profondeur de l'expertise."
+     },
+     {
+      "id": "ce8362f9-1d71-56f0-8e7f-78548663ce11",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'une page orpheline ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2e303dcc-45c8-5b4f-adc0-3b4d662f65ab",
+        "position": 1,
+        "label": "Une page sans image"
+       },
+       {
+        "id": "98c1c93c-11b2-5c31-9a47-20399576ca2b",
+        "position": 2,
+        "label": "Une page qui ne reçoit aucun lien interne"
+       },
+       {
+        "id": "91610e88-b75b-5296-88ac-132e42e15ac8",
+        "position": 3,
+        "label": "Une page en anglais"
+       },
+       {
+        "id": "f7e0da33-c4ff-5ad2-b3cd-355b4db53230",
+        "position": 4,
+        "label": "Une page très visitée"
+       }
+      ],
+      "correct": [
+       "98c1c93c-11b2-5c31-9a47-20399576ca2b"
+      ],
+      "explanation": "Elle est difficile à découvrir pour les visiteurs et les moteurs."
+     },
+     {
+      "id": "f56ac3eb-a005-5adc-88ae-c9843a9f6ca4",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Des pages locales identiques où seul le nom de la ville change sont considérées comme de bonne qualité.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1d613c0d-78dc-54cc-9e54-7fb14ba66aa6",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "603f8702-fd3b-5bbd-afd1-0ad657f019f6",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "603f8702-fd3b-5bbd-afd1-0ad657f019f6"
+      ],
+      "explanation": "Faux : les pages locales doivent apporter un contenu réellement spécifique."
+     }
+    ]
+   }
+  },
+  {
+   "id": "101cb834-504e-5865-935f-4635e1b15106",
+   "position": 3,
+   "title": "SEO technique",
+   "description": "Indexation, performance, mobile et données structurées.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "91dc3451-2c37-5e2e-91bf-19ae8f2b7980",
+     "slug": "technique",
+     "title": "Les bases techniques",
+     "summary": "Search Console, robots.txt, redirections.",
+     "content_md": "## Le SEO technique\n\nLe **SEO technique** garantit que les moteurs peuvent **explorer**, **indexer** et **afficher** correctement les pages du site. Sans bonnes bases techniques, même un excellent contenu peut rester invisible.\n\n## La Google Search Console\n\nLa **Google Search Console** est l'outil gratuit indispensable. Elle permet notamment de :\n\n- vérifier quelles pages sont **indexées** et pourquoi certaines ne le sont pas ;\n- voir les **requêtes** qui génèrent des impressions et des clics, avec la position moyenne ;\n- soumettre un **sitemap** ;\n- inspecter une URL et demander son indexation ;\n- être alerté des **problèmes** (erreurs d'exploration, problèmes d'ergonomie, actions manuelles, sécurité) ;\n- suivre les **signaux Web essentiels** (Core Web Vitals).\n\nHugo l'installe en priorité (vérification du site via son CMS ou son registraire de domaine).\n\n## Le fichier robots.txt\n\nLe fichier **robots.txt**, placé à la racine du site, indique aux robots les zones qu'ils ne doivent pas explorer (pages d'administration, panier, résultats de recherche interne).\n\n```text\nUser-agent: *\nDisallow: /admin/\nDisallow: /panier/\nSitemap: https://veloatelierlyon.fr/sitemap.xml\n```\n\nAttention : une erreur dans ce fichier peut **bloquer** l'exploration de tout le site. Le robots.txt n'empêche pas à lui seul l'indexation d'une page : pour exclure une page de l'index, on utilise la balise **noindex**.\n\n## Le sitemap XML\n\nLe **sitemap** est un fichier qui liste les pages importantes du site pour faciliter leur découverte. La plupart des CMS le génèrent automatiquement. Hugo le soumet dans la Search Console.\n\n## L'indexation\n\n- La balise **meta robots noindex** exclut une page de l'index (mentions légales peu utiles, pages de remerciement, pages de test).\n- La balise **canonical** indique l'URL de référence quand plusieurs URL affichent un contenu identique ou très proche (par exemple un produit accessible depuis plusieurs catégories).\n\n```html\n<meta name=\"robots\" content=\"noindex\">\n<link rel=\"canonical\" href=\"https://veloatelierlyon.fr/antivol-u-securise\">\n```\n\n## Les codes HTTP et les redirections\n\n| Code | Signification | Action |\n|---|---|---|\n| 200 | Page accessible | — |\n| 301 | Redirection permanente | À utiliser quand une page change définitivement d'URL |\n| 302 | Redirection temporaire | Pour un déplacement provisoire |\n| 404 | Page introuvable | Corriger les liens internes, rediriger si une page équivalente existe |\n| 410 | Page supprimée définitivement | Pour un contenu retiré sans remplacement |\n| 5xx | Erreur serveur | À corriger rapidement avec l'hébergeur |\n\nLors d'une **refonte** de site, un plan de redirections de toutes les anciennes URL vers les nouvelles est indispensable pour ne pas perdre le trafic acquis.\n\n## HTTPS\n\nLe site doit être servi en **HTTPS** (connexion sécurisée), un signal de confiance pour les visiteurs et pris en compte par Google. Toutes les versions (http, avec ou sans www) redirigent vers une version unique.\n\n## Les sites en JavaScript\n\nLes sites qui génèrent leur contenu avec beaucoup de JavaScript peuvent poser des difficultés d'exploration. Les contenus importants doivent être accessibles dans le HTML rendu ; on vérifie avec l'outil d'inspection d'URL de la Search Console.\n\n## À retenir\n\n- La Search Console est indispensable pour suivre l'indexation, les requêtes et les problèmes.\n- Le robots.txt bloque l'exploration de zones ; le noindex exclut une page de l'index ; le sitemap facilite la découverte.\n- La balise canonical indique l'URL de référence en cas de contenus similaires.\n- Redirections 301 lors des changements d'URL, HTTPS obligatoire et vérification des sites en JavaScript.\n\n## Exercices\n\n### Exercice 1 — Diagnostiquer une page non indexée\n\nLa Search Console indique que la page « Réparation vélo électrique » est « Exclue par la balise noindex ». Que s'est-il probablement passé et que faire ?\n\n```solution-text\nLa page contient une balise meta robots « noindex », souvent ajoutée par erreur (option du CMS cochée\nlors de la création, page restée en mode brouillon ou thème mal configuré). Hugo retire la balise noindex\n(ou décoche l'option dans le CMS), vérifie que la page n'est pas bloquée dans le robots.txt, puis utilise\nl'outil d'inspection d'URL pour demander une nouvelle indexation. Il vérifie ensuite les autres pages\npour s'assurer que le problème n'est pas généralisé.\n```",
+     "duration_minutes": 35,
+     "position": 1
+    },
+    {
+     "id": "fe4a40b9-1066-5cfa-96d2-919f07fa0b9f",
+     "slug": "performance",
+     "title": "Performance et mobile",
+     "summary": "Core Web Vitals, vitesse, accessibilité.",
+     "content_md": "## Performance et expérience mobile\n\nUn site **rapide** et **agréable sur mobile** satisfait les visiteurs et fait partie des signaux pris en compte par Google. La majorité des recherches locales se font sur smartphone.\n\n## L'indexation mobile d'abord\n\nGoogle utilise principalement la **version mobile** des pages pour l'indexation et le classement. Le site doit donc offrir sur mobile le **même contenu** que sur ordinateur, dans une mise en page **responsive** (qui s'adapte à la taille de l'écran).\n\n## Les signaux Web essentiels\n\nLes **Core Web Vitals** mesurent l'expérience réelle des utilisateurs :\n\n| Indicateur | Ce qu'il mesure | Repère « bon » (selon Google) |\n|---|---|---|\n| **LCP** (Largest Contentful Paint) | Temps d'affichage du plus grand élément visible | 2,5 secondes ou moins |\n| **INP** (Interaction to Next Paint) | Réactivité aux interactions (clic, saisie) | 200 millisecondes ou moins |\n| **CLS** (Cumulative Layout Shift) | Stabilité visuelle (éléments qui bougent pendant le chargement) | 0,1 ou moins |\n\nOn les consulte dans la Search Console (données réelles) et avec des outils comme **PageSpeed Insights** (données réelles et tests de laboratoire).\n\n## Améliorer la vitesse\n\nLes causes fréquentes de lenteur et leurs remèdes :\n\n- **Images trop lourdes** : les compresser, les redimensionner, utiliser des formats modernes (WebP, AVIF), le chargement différé (lazy loading) pour les images hors de l'écran ;\n- **trop de scripts** (extensions, outils de suivi, widgets) : supprimer ceux qui sont inutiles ;\n- **hébergement** lent : choisir un hébergement adapté, utiliser un réseau de diffusion de contenu (CDN) ;\n- **absence de cache** : activer la mise en cache ;\n- **polices** nombreuses : limiter le nombre de polices et de graisses.\n\n```text\nAudit de la page d'accueil d'Hugo\nLCP : 4,8 s (à améliorer) → cause : photo d'en-tête de 3 Mo\nAction : image redimensionnée et convertie en WebP (180 Ko) → LCP : 2,1 s\nCLS : 0,25 → cause : bandeau promotionnel qui s'insère après le chargement\nAction : espace réservé au bandeau → CLS : 0,02\n```\n\n## L'ergonomie mobile\n\n- Texte **lisible** sans zoomer.\n- Boutons et liens **assez grands** et espacés pour être touchés facilement.\n- Pas de **fenêtres intrusives** qui masquent le contenu dès l'arrivée (hors obligations légales comme le consentement aux cookies).\n- Numéro de téléphone **cliquable**, bouton de réservation visible.\n\n## L'accessibilité\n\nUn site accessible aux personnes en situation de handicap (contrastes suffisants, textes alternatifs, navigation au clavier, titres structurés) offre aussi une meilleure expérience à tous et facilite la compréhension par les moteurs. En France, des obligations d'accessibilité numérique s'appliquent à de nombreux services, dont certaines entreprises privées depuis l'entrée en vigueur des règles européennes d'accessibilité en 2025.\n\n## À retenir\n\n- Google indexe principalement la version mobile : le site doit être responsive avec le même contenu.\n- Les Core Web Vitals (LCP, INP, CLS) mesurent chargement, réactivité et stabilité visuelle.\n- Images optimisées, scripts limités, bon hébergement et cache améliorent la vitesse.\n- L'ergonomie mobile et l'accessibilité améliorent l'expérience et la compréhension par les moteurs.\n\n## Exercices\n\n### Exercice 1 — Prioriser des corrections\n\nPageSpeed Insights signale sur la fiche d'un vélo : images de 2 à 4 Mo, sept extensions de suivi dont trois inutilisées, et un CLS élevé dû à des avis clients chargés tardivement. Classez les actions par priorité.\n\n```solution-text\n1. Optimiser les images (redimensionner, compresser, format WebP, chargement différé hors écran) : impact\n   majeur sur le LCP et facile à faire.\n2. Réserver l'espace des avis clients (hauteur minimale) pour supprimer le décalage de mise en page (CLS).\n3. Supprimer les trois extensions de suivi inutilisées et vérifier l'utilité des autres.\nPuis remesurer avec PageSpeed Insights et surveiller les données réelles dans la Search Console.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "86b2fe03-5ddc-5716-8986-19876a5f1428",
+     "slug": "donnees-structurees",
+     "title": "Les données structurées",
+     "summary": "Schema.org, JSON-LD, règles.",
+     "content_md": "## Les données structurées\n\nLes **données structurées** sont un code ajouté aux pages pour décrire leur contenu de façon standardisée (vocabulaire **Schema.org**, généralement au format **JSON-LD**). Elles aident les moteurs à comprendre précisément les informations et peuvent permettre des **résultats enrichis** (étoiles d'avis, prix, disponibilité, horaires).\n\n## Les types utiles pour Hugo\n\n| Type | Usage | Résultat enrichi possible |\n|---|---|---|\n| **LocalBusiness** (ou un sous-type comme BikeStore) | Informations sur l'atelier : adresse, horaires, téléphone | Informations d'entreprise |\n| **Product** et **Offer** | Fiches produits : prix, disponibilité, avis | Prix, disponibilité, notes |\n| **Article** | Guides et articles | Meilleure compréhension de l'article |\n| **BreadcrumbList** | Fil d'Ariane | Chemin affiché dans les résultats |\n| **Organization** | Logo, réseaux sociaux | Informations sur l'entreprise |\n\nLes types de résultats enrichis proposés par Google évoluent : Hugo consulte la documentation officielle (Google Search Central) pour connaître ceux qui sont pris en charge.\n\n## Exemple en JSON-LD\n\n```json\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BikeStore\",\n  \"name\": \"Vélo Atelier Lyon\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"12 rue de l'Exemple\",\n    \"addressLocality\": \"Lyon\",\n    \"postalCode\": \"69007\",\n    \"addressCountry\": \"FR\"\n  },\n  \"telephone\": \"+33 4 00 00 00 00\",\n  \"openingHours\": [\"Tu-Fr 09:00-19:00\", \"Sa 09:00-18:00\"],\n  \"url\": \"https://veloatelierlyon.fr\"\n}\n```\n\n(Adresse et téléphone fictifs pour l'exemple.)\n\n## Les mettre en place\n\n- De nombreux **CMS** et extensions SEO génèrent automatiquement certaines données structurées (produits, fil d'Ariane, articles).\n- Pour les autres, on ajoute le code JSON-LD dans la page.\n- On **teste** avec l'outil de test des résultats enrichis de Google et on surveille les rapports correspondants dans la Search Console.\n\n## Les règles à respecter\n\n- Les données structurées doivent **correspondre au contenu visible** de la page : indiquer des avis qui n'existent pas ou un prix différent est contraire aux règles et peut entraîner une action manuelle.\n- Elles ne garantissent pas l'affichage d'un résultat enrichi : Google décide.\n- Elles ne remplacent pas un contenu de qualité.\n\n## Les données structurées et l'IA\n\nDes informations claires et structurées (horaires, prix, caractéristiques) facilitent aussi la compréhension des pages par les systèmes qui génèrent des réponses, comme les aperçus IA des moteurs. Hugo veille surtout à ce que les informations essentielles soient **exactes et cohérentes** partout : site, fiche d'établissement, annuaires.\n\n## À retenir\n\n- Les données structurées (Schema.org, JSON-LD) décrivent le contenu de façon standardisée.\n- Elles peuvent permettre des résultats enrichis : prix, disponibilité, avis, informations d'entreprise.\n- On les génère via le CMS ou on les ajoute, puis on les teste avec les outils de Google.\n- Elles doivent correspondre au contenu visible et ne garantissent pas l'affichage enrichi.\n\n## Exercices\n\n### Exercice 1 — Vérifier la conformité\n\nUn prestataire propose d'ajouter des données structurées affichant une note de 4,9 étoiles sur toutes les pages du site d'Hugo, alors que les avis sont uniquement sur la fiche Google. Est-ce une bonne idée ?\n\n```solution-text\nNon. Les données structurées d'avis doivent correspondre à des avis visibles sur la page concernée et\nrespecter les règles de Google (par exemple, les avis sur sa propre entreprise affichés sur son site\nfont l'objet de restrictions). Ajouter une note non visible ou artificielle est contraire aux consignes\net peut entraîner une action manuelle. Hugo privilégie des données structurées exactes (LocalBusiness,\nProduct avec de vrais avis produits s'ils existent sur la page) et encourage les avis sur sa fiche\nd'établissement.\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "2a6064e5-95bf-549d-9994-d3ca9c53a010",
+    "title": "Quiz — SEO technique",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "3f975f2d-ed96-515e-937e-b8d685de406c",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel outil gratuit est indispensable pour suivre l'indexation et les requêtes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9377e978-0fd1-501b-9881-bc25ff4005b0",
+        "position": 1,
+        "label": "Un tableur"
+       },
+       {
+        "id": "a0a460dd-b45c-53ad-9884-0e53254d9d11",
+        "position": 2,
+        "label": "La Google Search Console"
+       },
+       {
+        "id": "d7784643-e957-58bb-8aa7-628fcab4a007",
+        "position": 3,
+        "label": "Un logiciel de retouche"
+       },
+       {
+        "id": "2e577923-2f05-5de8-bf08-45ff38cc06f1",
+        "position": 4,
+        "label": "Une messagerie"
+       }
+      ],
+      "correct": [
+       "a0a460dd-b45c-53ad-9884-0e53254d9d11"
+      ],
+      "explanation": "Elle signale aussi les problèmes techniques et de sécurité."
+     },
+     {
+      "id": "77fde2f6-4a34-5285-b22f-9d7128834745",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que fait le fichier robots.txt ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c81fcaf0-21e6-53c2-b892-8332ba40e8e7",
+        "position": 1,
+        "label": "Il indexe les pages"
+       },
+       {
+        "id": "7479becf-6cfb-56f4-9d21-05cf4aceb4f8",
+        "position": 2,
+        "label": "Il indique aux robots les zones à ne pas explorer"
+       },
+       {
+        "id": "36d7206e-8d35-5716-a252-d346eca4a343",
+        "position": 3,
+        "label": "Il accélère le site"
+       },
+       {
+        "id": "d34b047a-0b28-582a-a401-a5ed1137255f",
+        "position": 4,
+        "label": "Il crée des liens"
+       }
+      ],
+      "correct": [
+       "7479becf-6cfb-56f4-9d21-05cf4aceb4f8"
+      ],
+      "explanation": "Pour exclure une page de l'index, on utilise la balise noindex."
+     },
+     {
+      "id": "b9eee970-aefa-5720-b4a0-0bf5f88cb7fe",
+      "position": 3,
+      "kind": "single",
+      "prompt": "À quoi sert la balise canonical ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5e80ba16-461a-509d-a771-63f7533e7eae",
+        "position": 1,
+        "label": "À bloquer une page"
+       },
+       {
+        "id": "01d60c68-70a5-567b-9847-d995d538af8b",
+        "position": 2,
+        "label": "À indiquer l'URL de référence en cas de contenus similaires"
+       },
+       {
+        "id": "515b86ee-5850-598d-93b6-509ee251e2a8",
+        "position": 3,
+        "label": "À ajouter une image"
+       },
+       {
+        "id": "258c1fad-be9c-57b5-b36b-40ea4e664a32",
+        "position": 4,
+        "label": "À traduire la page"
+       }
+      ],
+      "correct": [
+       "01d60c68-70a5-567b-9847-d995d538af8b"
+      ],
+      "explanation": "Elle aide à gérer les contenus dupliqués."
+     },
+     {
+      "id": "9ff67afc-882b-55e1-89a7-51fc5e7dd0e9",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que signifie le code HTTP 404 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f251a975-d494-592c-ab24-777613626a25",
+        "position": 1,
+        "label": "Redirection permanente"
+       },
+       {
+        "id": "a91aa072-8bcd-5d9e-bc8b-7e5f4cd956cd",
+        "position": 2,
+        "label": "Page introuvable"
+       },
+       {
+        "id": "e0b10e0a-fca7-5948-9722-6b3f8f43a863",
+        "position": 3,
+        "label": "Succès"
+       },
+       {
+        "id": "d65e60d8-e82f-5085-986d-8f299dcd2297",
+        "position": 4,
+        "label": "Erreur du serveur"
+       }
+      ],
+      "correct": [
+       "a91aa072-8bcd-5d9e-bc8b-7e5f4cd956cd"
+      ],
+      "explanation": "On corrige les liens internes ou on redirige vers une page équivalente."
+     },
+     {
+      "id": "8532d4ea-267e-56ee-b31d-60c733f6d67d",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quelle version des pages Google utilise-t-il principalement pour l'indexation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9f34b585-f573-51bd-8f42-337eed087548",
+        "position": 1,
+        "label": "La version ordinateur"
+       },
+       {
+        "id": "6e22aae4-c414-517a-a49d-d726e65b2cd6",
+        "position": 2,
+        "label": "La version mobile"
+       },
+       {
+        "id": "513df73b-93a9-5ca8-916b-16a79a734d1c",
+        "position": 3,
+        "label": "La version imprimée"
+       },
+       {
+        "id": "421d6aa2-e6a1-5986-ab78-79689fbf63a9",
+        "position": 4,
+        "label": "La version PDF"
+       }
+      ],
+      "correct": [
+       "6e22aae4-c414-517a-a49d-d726e65b2cd6"
+      ],
+      "explanation": "Le site doit offrir le même contenu sur mobile, en responsive."
+     },
+     {
+      "id": "b19a33de-880b-5603-81ba-268427586b5b",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que mesure le LCP ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "13b97575-64de-5ff5-9f74-92f83d67a606",
+        "position": 1,
+        "label": "La stabilité visuelle"
+       },
+       {
+        "id": "af50b654-3de5-534b-93d8-33dca0f6d82c",
+        "position": 2,
+        "label": "Le temps d'affichage du plus grand élément visible"
+       },
+       {
+        "id": "6c349f32-d1c7-5508-94c6-e38a7b77f219",
+        "position": 3,
+        "label": "Le nombre de liens"
+       },
+       {
+        "id": "452e4ee4-4af6-5588-bc7b-6087191d0b1a",
+        "position": 4,
+        "label": "La réactivité aux clics"
+       }
+      ],
+      "correct": [
+       "af50b654-3de5-534b-93d8-33dca0f6d82c"
+      ],
+      "explanation": "Un LCP de 2,5 secondes ou moins est considéré comme bon."
+     },
+     {
+      "id": "d33d55f9-49f3-5b05-a899-52f9931d5bbc",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que mesure le CLS ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "27254033-35ae-5d38-a722-cefe46a5def0",
+        "position": 1,
+        "label": "La vitesse du serveur"
+       },
+       {
+        "id": "9e44a80d-1ed7-5fc8-af0c-7563c898d05a",
+        "position": 2,
+        "label": "La stabilité visuelle pendant le chargement"
+       },
+       {
+        "id": "94326add-aef7-5a6f-80da-f48c7e44f2bc",
+        "position": 3,
+        "label": "Le taux de clic"
+       },
+       {
+        "id": "60247f5d-5a16-5f73-9680-2169cc1c28d9",
+        "position": 4,
+        "label": "Le nombre de pages"
+       }
+      ],
+      "correct": [
+       "9e44a80d-1ed7-5fc8-af0c-7563c898d05a"
+      ],
+      "explanation": "Des éléments qui bougent pendant le chargement dégradent l'expérience."
+     },
+     {
+      "id": "111cfc1c-31b6-5cca-8b3d-4e399032f71a",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Comment améliorer la vitesse d'un site ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ebd24068-fc3b-59fb-9305-630b0d80c43c",
+        "position": 1,
+        "label": "Compresser les images"
+       },
+       {
+        "id": "504b5ca4-5054-585e-85a0-d11165680ec1",
+        "position": 2,
+        "label": "Supprimer les scripts inutiles"
+       },
+       {
+        "id": "e091efe1-ca51-5703-9ca7-28d3a1e14e55",
+        "position": 3,
+        "label": "Activer le cache"
+       },
+       {
+        "id": "64f2bb55-6353-5a5f-91a7-65c63359965f",
+        "position": 4,
+        "label": "Ajouter des vidéos lourdes en lecture automatique"
+       }
+      ],
+      "correct": [
+       "ebd24068-fc3b-59fb-9305-630b0d80c43c",
+       "504b5ca4-5054-585e-85a0-d11165680ec1",
+       "e091efe1-ca51-5703-9ca7-28d3a1e14e55"
+      ],
+      "explanation": "Un bon hébergement et un CDN aident aussi."
+     },
+     {
+      "id": "955a19e6-af75-5d0f-8310-ce4f95105a31",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que sont les données structurées ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "808a4f44-c0e2-5780-9fc0-bc002645479b",
+        "position": 1,
+        "label": "Des mots-clés cachés"
+       },
+       {
+        "id": "6c895c6f-1024-5d46-9122-d8087fada79b",
+        "position": 2,
+        "label": "Un code standardisé (Schema.org) qui décrit le contenu de la page"
+       },
+       {
+        "id": "5607a3fa-82a7-5669-af04-f981acb404bf",
+        "position": 3,
+        "label": "Un fichier de mots de passe"
+       },
+       {
+        "id": "b1d98edf-344f-5a2a-91de-d1638a3f1ec8",
+        "position": 4,
+        "label": "Des liens payants"
+       }
+      ],
+      "correct": [
+       "6c895c6f-1024-5d46-9122-d8087fada79b"
+      ],
+      "explanation": "Elles peuvent permettre des résultats enrichis."
+     },
+     {
+      "id": "c39b6862-8621-5bf4-8e5d-437c4a906946",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Les données structurées peuvent indiquer des avis ou des prix qui ne figurent pas sur la page.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2d464022-3a39-52c4-9402-bf2c01b1aec4",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "91a7d929-9f8a-5444-80e3-6e4aab618761",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "91a7d929-9f8a-5444-80e3-6e4aab618761"
+      ],
+      "explanation": "Faux : elles doivent correspondre au contenu visible, sinon une action manuelle est possible."
+     }
+    ]
+   }
+  },
+  {
+   "id": "7f3676d0-d174-5500-90cd-131e533460f1",
+   "position": 4,
+   "title": "Popularité et local",
+   "description": "Liens, référencement local et recherche par IA.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "b2714965-3c26-5c66-b042-09a240a180c6",
+     "slug": "liens",
+     "title": "La popularité et les liens",
+     "summary": "Bons liens, pratiques interdites.",
+     "content_md": "## La popularité et les liens\n\nLes **liens** provenant d'autres sites (backlinks) sont un signal important : ils indiquent que d'autres jugent un contenu digne d'intérêt. Mais la **qualité** compte bien plus que la quantité.\n\n## Qu'est-ce qu'un bon lien ?\n\n| Critère | Bon lien | Lien faible ou risqué |\n|---|---|---|\n| Pertinence | Site lié au vélo, à la mobilité, à Lyon | Site sans rapport (casino, annuaire généraliste douteux) |\n| Fiabilité | Site reconnu, avec un vrai public | Site créé uniquement pour vendre des liens |\n| Contexte | Lien dans un contenu, recommandation naturelle | Lien caché, en pied de page de centaines de sites |\n| Origine | Obtenu grâce à la qualité ou à une relation réelle | Acheté pour manipuler le classement |\n\n## Les liens artificiels\n\nLes consignes de Google interdisent les **pratiques de liens manipulatrices** : achat ou vente de liens destinés à transmettre de la popularité, échanges de liens excessifs, réseaux de sites créés pour faire des liens, liens automatisés. Ces pratiques exposent à une baisse de visibilité ou à une **action manuelle**.\n\nLes liens **sponsorisés** ou publicitaires doivent porter l'attribut `rel=\"sponsored\"` (ou `nofollow`) ; les liens dans les contenus générés par les utilisateurs (commentaires, forums), l'attribut `rel=\"ugc\"`.\n\n## Obtenir des liens de façon légitime\n\nPour Hugo, les meilleures sources :\n\n- **Partenaires locaux** : associations cyclistes, clubs, commerçants du quartier, événements (« Fête du vélo »), qui mentionnent l'atelier sur leur site.\n- **Presse locale** et blogs : une initiative originale (atelier de réparation gratuit pour les étudiants, recyclage de vélos abandonnés) intéresse les journalistes.\n- **Contenus de référence** : un guide très complet (« Les pistes cyclables pour traverser Lyon en sécurité ») ou une étude (« Ce que nous avons appris de 2 000 réparations ») que d'autres sites citent naturellement.\n- **Annuaires** et plateformes de qualité liés à l'activité (chambre de métiers, annuaires professionnels reconnus, réseaux de réparateurs).\n- **Fournisseurs et marques** distribuées, qui listent leurs revendeurs.\n- **Interventions** : conférences, témoignages, interviews.\n\n## Les mentions de la marque\n\nMême sans lien, les **mentions** de l'entreprise (dans la presse, sur des sites, dans des avis) contribuent à sa notoriété et à la cohérence de son image en ligne.\n\n## Analyser ses liens\n\nLa Search Console indique les **sites qui renvoient** vers le site et les pages les plus liées. Des outils spécialisés offrent des analyses plus poussées, notamment pour étudier les liens des **concurrents** et trouver des opportunités.\n\n## Le désaveu\n\nL'outil de **désaveu** de liens de Google sert à indiquer des liens à ne pas prendre en compte. Google précise qu'il est rarement nécessaire et réservé à des cas particuliers (liens artificiels créés par le passé, notamment après une action manuelle). Hugo ne l'utilise pas sans raison sérieuse.\n\n## À retenir\n\n- Les liens sont un signal de confiance ; la qualité et la pertinence comptent plus que la quantité.\n- L'achat de liens et les réseaux artificiels sont contraires aux consignes et risqués.\n- Partenaires locaux, presse, contenus de référence, annuaires de qualité et fournisseurs sont des sources légitimes.\n- La Search Console permet d'analyser ses liens ; le désaveu est rarement nécessaire.\n\n## Exercices\n\n### Exercice 1 — Évaluer des propositions\n\nHugo reçoit trois propositions : (a) 500 liens pour 49 € depuis des « sites à forte autorité » ; (b) l'association Lyon Vélo Solidaire propose de mentionner l'atelier comme partenaire de ses ateliers de réparation ; (c) un blog de voyage propose un article sponsorisé avec un lien. Que faire ?\n\n```solution-text\n(a) Refuser : ces liens achetés en masse sont artificiels, contraires aux consignes de Google et\n    risquent une action manuelle.\n(b) Accepter : partenariat local réel et pertinent, lien naturel et utile pour les visiteurs.\n(c) Possible si l'audience est pertinente (cyclotourisme), mais le lien doit être signalé comme\n    sponsorisé (rel=\"sponsored\") et l'article identifié comme publicitaire ; c'est une action de\n    visibilité, pas une technique pour transmettre de la popularité.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "0a898d20-1ab4-5f4c-9947-af8a606fdab2",
+     "slug": "local",
+     "title": "Le référencement local",
+     "summary": "Fiche d'établissement, avis, NAP.",
+     "content_md": "## Le référencement local\n\nPour un commerce de proximité comme l'atelier d'Hugo, le **référencement local** est prioritaire : apparaître quand quelqu'un cherche « réparation vélo Lyon » ou « réparateur vélo près de moi », notamment dans la **carte** et les fiches d'établissements.\n\n## La fiche d'établissement Google\n\nLa **fiche Google Business Profile** (anciennement Google My Business) est l'élément central du référencement local. Elle s'affiche dans la recherche et dans Google Maps.\n\n```text\nChecklist de la fiche de Vélo Atelier Lyon\n- Nom réel de l'entreprise (sans ajout de mots-clés, contraire aux règles)\n- Catégorie principale précise (« Réparateur de vélos ») et catégories secondaires (« Magasin de vélos »)\n- Adresse exacte, zone desservie si interventions à domicile\n- Horaires à jour, y compris horaires exceptionnels (jours fériés, vacances)\n- Téléphone et site web (lien vers la page de service la plus pertinente)\n- Description claire des services\n- Services et produits renseignés, avec prix si possible\n- Photos réelles : façade, atelier, équipe, réparations\n- Attributs (accessibilité, paiement, etc.)\n- Posts réguliers : offres, actualités, événements\n- Questions et réponses\n```\n\n## Les facteurs du classement local\n\nGoogle indique que les résultats locaux reposent principalement sur :\n\n- la **pertinence** : la fiche correspond-elle à la recherche ? (catégories, services, description) ;\n- la **distance** : proximité entre l'établissement et l'internaute ou le lieu recherché ;\n- la **notoriété** (proéminence) : avis, liens, mentions, présence en ligne.\n\nOn ne peut pas changer la distance, mais on peut travailler la pertinence et la notoriété.\n\n## Les avis clients\n\nLes **avis** influencent à la fois le classement local et la décision des clients :\n\n- **demander** des avis aux clients satisfaits (lien court ou QR code au comptoir, email après la réparation) ;\n- **répondre** à tous les avis, positifs comme négatifs, de façon personnalisée et professionnelle ;\n- ne **jamais** acheter de faux avis, en rédiger soi-même ou offrir une contrepartie conditionnée à un avis positif : c'est interdit par les règles de Google et, en France, les faux avis constituent une **pratique commerciale trompeuse**.\n\n```text\nRéponse à un avis négatif :\n« Bonjour Julien, merci pour votre retour. Nous sommes désolés que la réparation ait pris plus de temps\nqu'annoncé : une pièce était en rupture chez notre fournisseur, et nous aurions dû vous prévenir plus tôt.\nNous avons revu notre façon d'informer les clients. N'hésitez pas à nous appeler pour en parler. Hugo »\n```\n\n## La cohérence des informations (NAP)\n\nLe **nom**, l'**adresse** et le **téléphone** (NAP : Name, Address, Phone) doivent être **identiques** partout : site, fiche Google, annuaires, réseaux sociaux, Pages Jaunes, plateformes de réservation. Des informations contradictoires sèment le doute chez les moteurs et les clients.\n\n## La page locale du site\n\nLa page « Réparation vélo à Lyon » du site renforce la fiche : adresse, plan, horaires, services, tarifs, photos de l'atelier, avis, accès (transports, stationnement vélos), quartier desservi.\n\n## Les autres plateformes\n\nSelon l'activité, d'autres plateformes comptent : Apple Plans, Bing Places, annuaires spécialisés, plateformes de réservation. Hugo y vérifie la présence et l'exactitude de ses informations.\n\n## À retenir\n\n- Le référencement local est prioritaire pour un commerce de proximité.\n- La fiche Google Business Profile complète et à jour est l'élément central.\n- Les résultats locaux reposent sur la pertinence, la distance et la notoriété.\n- Avis sollicités et traités (jamais de faux avis), informations NAP cohérentes et page locale renforcent la visibilité.\n\n## Exercices\n\n### Exercice 1 — Optimiser une fiche\n\nLa fiche d'Hugo s'appelle « Vélo Atelier Lyon – réparation vélo pas cher Lyon 7 », a des horaires non mis à jour pour l'été et seulement trois photos. Proposez des corrections.\n\n```solution-text\n1. Renommer la fiche avec le nom réel de l'entreprise, « Vélo Atelier Lyon » : ajouter des mots-clés au\n   nom est contraire aux règles et peut entraîner une suspension.\n2. Mettre à jour les horaires, y compris les horaires exceptionnels de l'été.\n3. Ajouter des photos réelles et récentes : façade, atelier, équipe, réparations, vélos en vente.\n4. Compléter catégories, services, prix, description et attributs.\n5. Mettre en place une demande d'avis systématique après chaque réparation et répondre à tous les avis.\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "7d0922fb-af47-5b20-b9b3-ffef17842e94",
+     "slug": "ia",
+     "title": "SEO et recherche par IA",
+     "summary": "Ce qui change, ce qui reste.",
+     "content_md": "## Le SEO et la recherche par IA\n\nLes moteurs de recherche intègrent de plus en plus l'**intelligence artificielle** : réponses générées en haut des résultats (comme les aperçus IA de Google), modes de recherche conversationnels, et assistants d'IA qui recherchent sur le web et citent des sources. Ces évolutions changent la façon dont les internautes trouvent l'information.\n\n## Ce qui change\n\n- Pour certaines questions simples, l'internaute obtient une **réponse directe** sans cliquer : le trafic sur ces requêtes informationnelles peut diminuer.\n- Les réponses générées **citent** souvent des sources : être cité apporte visibilité et crédibilité.\n- Les recherches deviennent plus **longues** et **conversationnelles** (« Quel atelier à Lyon répare les vélos cargo électriques le samedi ? »).\n- Les requêtes **transactionnelles** et **locales** (réserver, acheter, trouver un commerce) continuent de mener vers les sites et les fiches.\n\n## Ce qui ne change pas\n\nGoogle indique que les bonnes pratiques SEO restent valables pour ses fonctionnalités d'IA : il n'existe pas d'optimisation spéciale obligatoire. Les fondamentaux comptent toujours :\n\n- des pages **explorables et indexables** ;\n- des contenus **utiles, originaux et fiables**, fondés sur une expérience réelle ;\n- des informations **claires, structurées et exactes** ;\n- une **réputation** solide (avis, mentions, liens) ;\n- une bonne **expérience** sur la page.\n\n## Les bonnes pratiques renforcées\n\nHugo adapte ses contenus :\n\n- **répondre clairement** aux questions précises, avec des formulations directes (une question en titre, la réponse juste en dessous) ;\n- apporter ce que l'IA ne peut pas inventer : **expérience propre**, données issues de l'atelier, photos, avis, prix réels, informations locales ;\n- maintenir des informations **cohérentes** et à jour sur le site, la fiche d'établissement et les annuaires (horaires, services, prix), car les systèmes d'IA s'appuient sur ces sources ;\n- soigner la **marque** : une entreprise connue et recommandée est plus souvent citée.\n\n## Mesurer dans ce nouveau contexte\n\nHugo observe dans la Search Console l'évolution des **impressions** et des **clics** (les impressions issues des fonctionnalités d'IA sont incluses dans les rapports de performance). Il suit aussi les indicateurs **business** (réservations, appels, ventes), plus importants que le trafic brut, et note quand des clients disent avoir trouvé l'atelier via un assistant d'IA.\n\n## Contrôler l'usage de ses contenus\n\nLes éditeurs peuvent indiquer, via le robots.txt, certaines préférences concernant les robots d'IA (par exemple des agents distincts utilisés pour l'entraînement de modèles). Ces options évoluent et ont des conséquences différentes selon les robots : Hugo s'informe auprès des documentations officielles avant de bloquer un robot, pour ne pas réduire involontairement sa visibilité.\n\n## À retenir\n\n- Les réponses générées par l'IA modifient la recherche, surtout pour les questions informationnelles simples.\n- Les requêtes locales et transactionnelles continuent de mener vers les sites et les fiches.\n- Les fondamentaux SEO restent valables : contenus utiles et fiables, informations claires, réputation.\n- On répond clairement aux questions, on apporte de l'expérience propre, on garde des informations cohérentes et on mesure l'impact business.\n\n## Exercices\n\n### Exercice 1 — Adapter un contenu\n\nHugo constate que son guide « Quelle pression pour les pneus de vélo ? » reçoit beaucoup d'impressions mais moins de clics qu'avant. Que peut-il faire ?\n\n```solution-text\nCette question simple reçoit probablement une réponse directe dans les résultats. Hugo garde une réponse\nclaire en début de page (pour être cité), mais enrichit le guide avec ce qui donne envie de cliquer et\nque l'IA ne peut pas fournir : tableau détaillé par type de vélo et de poids, conseils issus de l'atelier,\nvidéo de démonstration, erreurs fréquentes observées. Il ajoute des liens vers le contrôle gratuit de la\npression en boutique et la vente de pompes. Il évalue surtout la page sur les actions qu'elle génère\n(visites en boutique, ventes) plutôt que sur le seul trafic.\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "a69c11f8-3a9d-5a0b-b8f2-0628f90ed5c5",
+    "title": "Quiz — Popularité et local",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "83993988-d82d-5f75-ac57-d6c1fe9d6a37",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un bon lien entrant ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9c84624b-921d-59d8-9f42-699b05fa8a66",
+        "position": 1,
+        "label": "Un lien acheté en masse"
+       },
+       {
+        "id": "98dc3a02-e0d3-5cce-9dc0-c95c7817fc99",
+        "position": 2,
+        "label": "Un lien pertinent, issu d'un site fiable, dans un contenu"
+       },
+       {
+        "id": "540ba46b-7a10-5cd2-8917-f5d673604197",
+        "position": 3,
+        "label": "Un lien caché"
+       },
+       {
+        "id": "ca4adad0-b5e7-5a59-8793-1b194851629c",
+        "position": 4,
+        "label": "Un lien depuis un site sans rapport"
+       }
+      ],
+      "correct": [
+       "98dc3a02-e0d3-5cce-9dc0-c95c7817fc99"
+      ],
+      "explanation": "La qualité compte bien plus que la quantité."
+     },
+     {
+      "id": "17f12f7e-f2aa-56f2-954b-d5288f73380a",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que risque-t-on en achetant des liens pour manipuler le classement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bb5fd8b6-5b52-5990-bddf-ade7e0d7f1ff",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "ff12688c-be47-51ee-88ca-216757d9026e",
+        "position": 2,
+        "label": "Une baisse de visibilité ou une action manuelle"
+       },
+       {
+        "id": "a5d53c78-f712-5b27-8942-ab2ef636855a",
+        "position": 3,
+        "label": "Une première position garantie"
+       },
+       {
+        "id": "1ffd4db8-95df-5d6a-8b9b-2dbd5a6a7587",
+        "position": 4,
+        "label": "Une réduction d'impôt"
+       }
+      ],
+      "correct": [
+       "ff12688c-be47-51ee-88ca-216757d9026e"
+      ],
+      "explanation": "C'est contraire aux consignes de Google."
+     },
+     {
+      "id": "4de5f406-ab08-5bfc-92e4-7d33e0393893",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quel attribut pour un lien sponsorisé ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1df6efa1-5b95-58d1-ad9a-b257abc92bc4",
+        "position": 1,
+        "label": "rel=\"friend\""
+       },
+       {
+        "id": "7273101d-ce1f-5fac-bdde-451e0d7f9a35",
+        "position": 2,
+        "label": "rel=\"sponsored\""
+       },
+       {
+        "id": "36eb2d73-bcda-51f6-91e5-5e43b64590f0",
+        "position": 3,
+        "label": "rel=\"seo\""
+       },
+       {
+        "id": "ff1e7775-696f-5267-a9f8-6698a1e79134",
+        "position": 4,
+        "label": "Aucun"
+       }
+      ],
+      "correct": [
+       "7273101d-ce1f-5fac-bdde-451e0d7f9a35"
+      ],
+      "explanation": "Les liens dans les contenus d'utilisateurs portent rel=\"ugc\"."
+     },
+     {
+      "id": "c2420866-c87a-5f13-ba5f-5a25f1277387",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Quelles sont des sources de liens légitimes pour un commerce local ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "45af4459-b2d4-5ad5-a856-e274a0f6073b",
+        "position": 1,
+        "label": "Partenaires et associations locales"
+       },
+       {
+        "id": "9c76eefd-aea7-5c6c-8130-4dc67e3cac54",
+        "position": 2,
+        "label": "Presse locale"
+       },
+       {
+        "id": "2d8ed989-bccd-58a7-82e1-628558906e48",
+        "position": 3,
+        "label": "Contenus de référence"
+       },
+       {
+        "id": "a4bc9c34-ba2f-571e-80ba-78570d6ffa22",
+        "position": 4,
+        "label": "Réseaux de sites créés pour faire des liens"
+       }
+      ],
+      "correct": [
+       "45af4459-b2d4-5ad5-a856-e274a0f6073b",
+       "9c76eefd-aea7-5c6c-8130-4dc67e3cac54",
+       "2d8ed989-bccd-58a7-82e1-628558906e48"
+      ],
+      "explanation": "Les réseaux artificiels sont contraires aux consignes."
+     },
+     {
+      "id": "854793af-45ff-5e98-a039-77fcd024dec6",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quel est l'élément central du référencement local ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "970c57f5-0d80-5a1a-b57e-978183287377",
+        "position": 1,
+        "label": "Le logo"
+       },
+       {
+        "id": "b042b13c-0301-523e-834d-b928ecefb7df",
+        "position": 2,
+        "label": "La fiche Google Business Profile"
+       },
+       {
+        "id": "2612095e-0456-579b-bcb3-428788b306d8",
+        "position": 3,
+        "label": "Le nombre de pages du site"
+       },
+       {
+        "id": "4d5565c8-bdd0-52af-b337-2e9bb0864df8",
+        "position": 4,
+        "label": "La couleur du site"
+       }
+      ],
+      "correct": [
+       "b042b13c-0301-523e-834d-b928ecefb7df"
+      ],
+      "explanation": "Elle s'affiche dans la recherche et dans Google Maps."
+     },
+     {
+      "id": "d1544f40-6c9f-5350-9f43-a747b2c27b8f",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Sur quels critères reposent principalement les résultats locaux ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "704f7b88-0524-54b7-af01-5f249c926c8d",
+        "position": 1,
+        "label": "Prix, couleur, âge"
+       },
+       {
+        "id": "b018ce14-f980-5d5f-b663-58f6d51bd202",
+        "position": 2,
+        "label": "Pertinence, distance, notoriété"
+       },
+       {
+        "id": "c9323a61-284d-5f7d-8994-6bbec72f8a87",
+        "position": 3,
+        "label": "Taille de l'entreprise uniquement"
+       },
+       {
+        "id": "762410b8-cc44-5be7-8421-b0aac1489c21",
+        "position": 4,
+        "label": "Nombre de salariés"
+       }
+      ],
+      "correct": [
+       "b018ce14-f980-5d5f-b663-58f6d51bd202"
+      ],
+      "explanation": "On travaille la pertinence et la notoriété ; la distance ne se change pas."
+     },
+     {
+      "id": "887b0850-2455-59b2-a00f-afe5328759a7",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Peut-on ajouter des mots-clés au nom de sa fiche d'établissement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b9325738-fe35-54e2-8872-d96c20902c99",
+        "position": 1,
+        "label": "Oui, c'est recommandé"
+       },
+       {
+        "id": "9a2b24e5-a2d9-5af1-8038-9070c6922167",
+        "position": 2,
+        "label": "Non, c'est contraire aux règles et peut entraîner une suspension"
+       },
+       {
+        "id": "ac834e54-07e7-5d87-b446-9d76ac1adea2",
+        "position": 3,
+        "label": "Seulement le week-end"
+       },
+       {
+        "id": "da9dd58a-5417-5c19-baed-de4b6aec503f",
+        "position": 4,
+        "label": "Seulement avec un abonnement"
+       }
+      ],
+      "correct": [
+       "9a2b24e5-a2d9-5af1-8038-9070c6922167"
+      ],
+      "explanation": "La fiche doit porter le nom réel de l'entreprise."
+     },
+     {
+      "id": "2ed40907-e3b5-5a03-bb74-09e5b759aa99",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que signifie NAP ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "21c95bac-4bd6-5a6b-96aa-7e98034bfc06",
+        "position": 1,
+        "label": "Nom, adresse, téléphone"
+       },
+       {
+        "id": "569180f6-bc6a-59cf-b7ae-741abce81b52",
+        "position": 2,
+        "label": "Nombre d'avis positifs"
+       },
+       {
+        "id": "5b7866a8-c996-500a-b250-10292752d054",
+        "position": 3,
+        "label": "Nouvelle annonce payante"
+       },
+       {
+        "id": "fb71678d-8e2d-53c3-aafb-bf35dac2d432",
+        "position": 4,
+        "label": "Navigation, accessibilité, performance"
+       }
+      ],
+      "correct": [
+       "21c95bac-4bd6-5a6b-96aa-7e98034bfc06"
+      ],
+      "explanation": "Ces informations doivent être identiques partout en ligne."
+     },
+     {
+      "id": "de0804aa-b543-5bf9-ac97-04e29a2e7ed9",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que faire face aux avis clients ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "837945c0-edd8-555c-bd48-7024042ad0ab",
+        "position": 1,
+        "label": "Acheter des avis positifs"
+       },
+       {
+        "id": "c27f7d67-e3bf-5047-a3b3-291d8b945523",
+        "position": 2,
+        "label": "Les solliciter honnêtement et répondre à tous"
+       },
+       {
+        "id": "0f8ab109-b2c9-5669-a3b5-10641f0b860e",
+        "position": 3,
+        "label": "Supprimer les négatifs"
+       },
+       {
+        "id": "ae6fd393-f60e-5f22-b7cd-c679a08fe285",
+        "position": 4,
+        "label": "Rédiger soi-même des avis"
+       }
+      ],
+      "correct": [
+       "c27f7d67-e3bf-5047-a3b3-291d8b945523"
+      ],
+      "explanation": "Les faux avis sont interdits et constituent une pratique commerciale trompeuse en France."
+     },
+     {
+      "id": "1eb08c31-9586-51d8-bf21-c3a32dbf1e4f",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Que recommande Google pour apparaître dans ses fonctionnalités d'IA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e6c1ae8b-79fd-5d69-9646-e913c2c46889",
+        "position": 1,
+        "label": "Une optimisation secrète obligatoire"
+       },
+       {
+        "id": "45b10907-d262-5442-ab23-635a46821a4f",
+        "position": 2,
+        "label": "Appliquer les bonnes pratiques SEO habituelles"
+       },
+       {
+        "id": "c4a8c876-c009-51e7-b5ac-27cb1d33b886",
+        "position": 3,
+        "label": "Bloquer tous les robots"
+       },
+       {
+        "id": "3f050610-e66a-5887-887f-b3e190d95b91",
+        "position": 4,
+        "label": "Acheter des mentions"
+       }
+      ],
+      "correct": [
+       "45b10907-d262-5442-ab23-635a46821a4f"
+      ],
+      "explanation": "Contenus utiles, informations claires et réputation restent les fondamentaux."
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2bb9229-0e3a-5553-a31a-e1c342fcae22",
+   "position": 5,
+   "title": "Mesurer et piloter",
+   "description": "Suivi, audit et mini-projet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "26e22487-730c-5807-b1d2-f7bdea796a0c",
+     "slug": "suivi",
+     "title": "Suivre son positionnement",
+     "summary": "Search Console, analyse, indicateurs.",
+     "content_md": "## Suivre son positionnement\n\nLe SEO est un travail de long terme : il faut **mesurer** régulièrement les résultats pour savoir ce qui fonctionne et ajuster sa stratégie.\n\n## Les rapports de la Search Console\n\nLe rapport **Performances** de la Search Console fournit pour chaque requête et chaque page :\n\n| Indicateur | Définition |\n|---|---|\n| **Impressions** | Nombre de fois où une page du site est apparue dans les résultats |\n| **Clics** | Nombre de clics vers le site depuis les résultats |\n| **CTR** (taux de clic) | Clics / impressions |\n| **Position moyenne** | Position moyenne du site dans les résultats pour la requête |\n\n```text\nRequête « réparation vélo lyon » – 3 derniers mois\nImpressions : 4 800 ; clics : 290 ; CTR : 6 % ; position moyenne : 7,2\n```\n\n## Interpréter les données\n\n- **Beaucoup d'impressions, peu de clics** : la page apparaît mais n'attire pas ; améliorer la balise title et la méta-description, ou vérifier si l'intention correspond.\n- **Position entre 8 et 20** : des pages « presque » en première page, sur lesquelles une amélioration du contenu et des liens internes peut avoir un effet rapide.\n- **Baisse soudaine** : problème technique (pages désindexées), mise à jour de l'algorithme, nouveau concurrent, saisonnalité.\n\n## Les outils de suivi de positions\n\nDes outils spécialisés suivent quotidiennement les positions sur une liste de mots-clés, y compris en **local** (la position varie selon l'endroit d'où l'on cherche). Les positions affichées sont des **indications** : les résultats sont personnalisés et varient selon l'appareil, le lieu et le moment.\n\n## L'analyse du trafic\n\nUn outil d'**analyse d'audience** (Google Analytics ou une alternative respectueuse de la vie privée) mesure ce que font les visiteurs venus de la recherche naturelle :\n\n- nombre de **visites** issues de la recherche organique ;\n- pages d'**entrée** les plus visitées ;\n- **engagement** (temps passé, pages vues) ;\n- **conversions** : réservations, formulaires de contact, appels, ventes.\n\nL'installation de ces outils doit respecter les règles sur les **cookies** et le **consentement** (recommandations de la CNIL).\n\n## Les indicateurs business\n\nLes positions et le trafic ne sont que des moyens. Les vrais indicateurs pour Hugo :\n\n- nombre de **réservations** de réparations depuis le site et la fiche ;\n- **appels** depuis la fiche d'établissement ;\n- demandes d'**itinéraire** vers l'atelier ;\n- **ventes** en ligne d'accessoires issues de la recherche organique.\n\n## Le tableau de bord mensuel\n\n```text\nAvril – SEO Vélo Atelier Lyon\nClics organiques (Search Console) : 1 840 (+12 % vs mars)\nRequêtes en top 3 : 14 (+3)\nPages de service : 6 sur 8 en première page sur leur requête principale\nFiche Google : 410 appels, 620 itinéraires, 95 clics vers le site\nRéservations en ligne issues de la recherche : 62\nActions du mois : optimisation des titles de 5 pages, 2 nouveaux guides, 4 nouveaux avis\n```\n\n## À retenir\n\n- La Search Console mesure impressions, clics, CTR et position moyenne par requête et par page.\n- On interprète : beaucoup d'impressions et peu de clics, pages proches de la première page, baisses soudaines.\n- L'analyse d'audience mesure le comportement et les conversions, dans le respect du consentement.\n- Les indicateurs business (réservations, appels, ventes) priment sur les positions.\n\n## Exercices\n\n### Exercice 1 — Trouver des opportunités\n\nDans la Search Console, Hugo voit : « réparation vélo cargo lyon » – 900 impressions, 9 clics, position moyenne 11. Que conclure et que faire ?\n\n```solution-text\nLa page est proche de la première page (position 11) mais génère très peu de clics (CTR de 1 %),\nprobablement parce qu'elle apparaît en deuxième page. C'est une opportunité : enrichir la page dédiée\n(ou en créer une si elle n'existe pas) avec des informations précises sur la réparation des vélos cargo\n(services, délais, tarifs, photos), améliorer la balise title et la méta-description, ajouter des liens\ninternes depuis les pages vélo cargo et réparation, et obtenir éventuellement un lien d'une association\nde familles à vélo. Puis suivre l'évolution sur deux à trois mois.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "12852466-6da9-538a-a0e6-4180613833ce",
+     "slug": "audit",
+     "title": "L'audit SEO",
+     "summary": "Check-lists, priorisation, veille.",
+     "content_md": "## L'audit SEO\n\nUn **audit SEO** fait le point sur l'état d'un site : technique, contenus, popularité, local. Il permet d'identifier les problèmes et de prioriser les actions.\n\n## La démarche\n\n```text\n1. Collecter les données : Search Console, outil d'analyse, exploration du site avec un crawler\n   (outil qui parcourt le site comme un robot), PageSpeed Insights, fiche d'établissement\n2. Analyser chaque domaine avec une check-list\n3. Lister les problèmes avec leur impact estimé\n4. Prioriser selon l'impact et l'effort\n5. Construire un plan d'action daté avec des responsables\n6. Mesurer les résultats et recommencer périodiquement\n```\n\n## La check-list technique\n\n- Le site est-il en **HTTPS**, avec une version unique (redirections) ?\n- Les pages importantes sont-elles **indexées** ? Y a-t-il des noindex ou des blocages robots.txt involontaires ?\n- Le **sitemap** est-il à jour et soumis ?\n- Y a-t-il des **erreurs 404** ou des chaînes de redirections ?\n- Les **Core Web Vitals** sont-ils bons sur mobile ?\n- Y a-t-il des **contenus dupliqués** (URL multiples pour un même contenu) ?\n\n## La check-list contenus\n\n- Chaque page importante a-t-elle une **balise title** unique et pertinente, une **méta-description**, un **H1** ?\n- Les pages répondent-elles à une **intention** claire, sans cannibalisation ?\n- Y a-t-il des pages **pauvres** ou obsolètes à enrichir, fusionner ou supprimer ?\n- Les **images** sont-elles optimisées avec des textes alternatifs ?\n- Le **maillage interne** est-il cohérent ? Y a-t-il des pages orphelines ?\n\n## La check-list popularité et local\n\n- Quels sites renvoient vers le site ? Y a-t-il des liens suspects ?\n- La **fiche d'établissement** est-elle complète, à jour, avec des avis récents et des réponses ?\n- Les informations **NAP** sont-elles cohérentes partout ?\n\n## La priorisation\n\nHugo classe les actions dans une matrice **impact / effort** :\n\n| Action | Impact | Effort | Priorité |\n|---|---|---|---|\n| Retirer le noindex de 4 pages de service | Fort | Faible | Immédiate |\n| Optimiser les titles des 10 pages principales | Fort | Faible | Haute |\n| Compresser les images du site | Moyen | Faible | Haute |\n| Créer un cluster « vélo électrique » | Fort | Élevé | Planifiée |\n| Refondre la boutique en ligne | Moyen | Très élevé | À étudier |\n\nLes **gains rapides** (fort impact, faible effort) passent en premier.\n\n## La veille\n\nLe SEO évolue : mises à jour des algorithmes, nouvelles fonctionnalités, nouvelles recommandations. Hugo suit les annonces officielles de Google (Google Search Central, blog et documentation) et quelques sources spécialisées fiables, en se méfiant des rumeurs et des promesses de résultats garantis.\n\n## Travailler avec un prestataire\n\nSi Hugo fait appel à une agence ou un consultant, il se méfie des promesses de « première position garantie » (personne ne peut la garantir), demande des **rapports clairs** sur les actions menées et les résultats, garde l'**accès** à ses outils (Search Console, analyse, fiche d'établissement) et refuse les pratiques contraires aux consignes (achat de liens, contenus générés en masse).\n\n## À retenir\n\n- Un audit SEO examine technique, contenus, popularité et local à l'aide d'outils et de check-lists.\n- On liste les problèmes, on priorise selon l'impact et l'effort, on planifie et on mesure.\n- Les gains rapides passent en premier.\n- On fait une veille sur les sources officielles et on choisit des prestataires transparents.\n\n## Exercices\n\n### Exercice 1 — Prioriser un audit\n\nL'audit révèle : (a) la page d'accueil met 6 secondes à charger sur mobile ; (b) 30 fiches produits reprennent la description du fabricant ; (c) les horaires de la fiche Google sont faux ; (d) le blog n'a pas été alimenté depuis un an. Classez ces actions par priorité et justifiez.\n\n```solution-text\n1. (c) Corriger les horaires de la fiche Google : effort très faible, impact immédiat sur les clients et\n   la confiance.\n2. (a) Accélérer la page d'accueil (images, scripts) : impact important sur l'expérience mobile et les\n   conversions, effort souvent modéré.\n3. (b) Réécrire les descriptions des fiches produits, en commençant par les produits les plus vendus :\n   impact réel, effort plus important, à étaler.\n4. (d) Relancer le blog avec un plan de contenus utiles (clusters) : important à moyen terme, mais après\n   les corrections prioritaires.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "f120276a-2828-5717-92c8-dd042fcfbe3f",
+     "slug": "mini-projet",
+     "title": "Mini-projet : votre plan SEO",
+     "summary": "Six mois de référencement.",
+     "content_md": "## Le mini-projet\n\nVous allez réaliser un **plan SEO sur six mois** pour Vélo Atelier Lyon, pour votre propre site ou pour le site d'une entreprise que vous connaissez. Comptez deux à trois heures.\n\n## Étape 1 : objectifs\n\n- Définissez deux objectifs **business** (réservations, ventes, demandes de devis) et les indicateurs SEO associés.\n\n## Étape 2 : mots-clés\n\n- Construisez un tableau d'au moins **15 mots-clés** : intention, volume estimé, difficulté, page cible.\n- Regroupez-les par page.\n\n## Étape 3 : architecture et contenus\n\n- Proposez l'**arborescence** du site.\n- Définissez un **cluster** thématique (une page pilier et quatre satellites).\n- Rédigez la balise **title**, la **méta-description** et la structure **Hn** de la page de service principale.\n\n## Étape 4 : technique\n\n- Réalisez un mini-audit technique (outils gratuits : Search Console si vous y avez accès, PageSpeed Insights, outil de test des résultats enrichis) et listez trois corrections prioritaires.\n\n## Étape 5 : popularité et local\n\n- Proposez cinq actions de **popularité** légitimes.\n- Rédigez la checklist d'optimisation de la **fiche d'établissement** et une procédure de demande et de réponse aux **avis**.\n\n## Étape 6 : plan et mesure\n\n- Construisez le **calendrier** sur six mois (actions, responsables).\n- Proposez le **tableau de bord** mensuel.\n\n## À retenir\n\n- Un plan SEO relie objectifs business, mots-clés, architecture, contenus, technique, popularité et local.\n- Il est priorisé, planifié et mesuré.\n- Le SEO est un travail de long terme qui demande régularité et patience.\n\n## Corrigé indicatif\n\n```solution-text\nUn plan réussi contient : des objectifs business mesurables (par exemple +30 % de réservations issues de\nla recherche en six mois) ; des mots-clés classés par intention et regroupés par page, avec une majorité\nde requêtes locales et de longue traîne accessibles ; une arborescence claire avec pages de service,\ncluster thématique et pages utiles ; des titles uniques et attractifs ; trois corrections techniques\nprioritaires (indexation, vitesse mobile, redirections) ; des actions de popularité légitimes\n(partenariats locaux, presse, contenus de référence) sans achat de liens ; une fiche d'établissement\ncomplète et une procédure d'avis conforme (jamais de faux avis) ; un calendrier réaliste et un tableau\nde bord combinant indicateurs SEO (clics, positions) et business (réservations, appels, ventes).\n```\n\nBravo : vous savez construire et piloter une stratégie de référencement naturel durable.",
+     "duration_minutes": 50,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "4581a27a-ab74-5655-a3b1-c15f1ebed89b",
+    "title": "Quiz — Mesurer et piloter",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "44292ada-62c2-56c2-8fb3-c3c127ccf0ef",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que mesure le CTR dans la Search Console ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9b3c30bd-f266-5d7f-a00a-1e060f947e5b",
+        "position": 1,
+        "label": "La vitesse"
+       },
+       {
+        "id": "707557fe-86a7-5252-a9d4-53469345b2ae",
+        "position": 2,
+        "label": "Le rapport entre clics et impressions"
+       },
+       {
+        "id": "cce18262-8efe-56a4-96c8-ec93cbc83c97",
+        "position": 3,
+        "label": "Le nombre de liens"
+       },
+       {
+        "id": "6f53bcbb-bb1c-5cf8-9d7e-95dda8378f16",
+        "position": 4,
+        "label": "La position"
+       }
+      ],
+      "correct": [
+       "707557fe-86a7-5252-a9d4-53469345b2ae"
+      ],
+      "explanation": "Un CTR faible peut révéler un title ou une méta-description peu attractifs."
+     },
+     {
+      "id": "5241f1b8-bd8f-5571-a2f8-adf1e53e77fd",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Une page en position moyenne 11 représente :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "df481f70-e078-5885-ae0f-50752869b9db",
+        "position": 1,
+        "label": "Un échec définitif"
+       },
+       {
+        "id": "cfb30fea-92e4-5c3d-bf16-b0df0edbe35a",
+        "position": 2,
+        "label": "Une opportunité proche de la première page"
+       },
+       {
+        "id": "6bb155fa-a425-5409-bf51-0630be968b1a",
+        "position": 3,
+        "label": "Une page non indexée"
+       },
+       {
+        "id": "4a4a8c8b-432f-5b65-b2b0-1e7c32b113e4",
+        "position": 4,
+        "label": "Une erreur technique"
+       }
+      ],
+      "correct": [
+       "cfb30fea-92e4-5c3d-bf16-b0df0edbe35a"
+      ],
+      "explanation": "Améliorer contenu et liens internes peut avoir un effet rapide."
+     },
+     {
+      "id": "6c713b85-aac9-5f52-a30d-47d25fc914f6",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que vérifier en cas de baisse soudaine de trafic ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ef68ddca-bfd1-5cc1-95ee-c9dce6f50145",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "2ef0a3b6-307b-5f57-8397-8caf66dc34b8",
+        "position": 2,
+        "label": "Problèmes techniques, mises à jour, concurrence, saisonnalité"
+       },
+       {
+        "id": "4b18e9de-2f6f-5fd0-ba82-7a626254e9a4",
+        "position": 3,
+        "label": "Uniquement la couleur du site"
+       },
+       {
+        "id": "e52cd74a-c0b6-5201-a3d9-22bd9c3bb8e9",
+        "position": 4,
+        "label": "Le nombre d'employés"
+       }
+      ],
+      "correct": [
+       "2ef0a3b6-307b-5f57-8397-8caf66dc34b8"
+      ],
+      "explanation": "La Search Console aide à repérer une désindexation ou une action manuelle."
+     },
+     {
+      "id": "18942eca-a700-545e-a6da-c13587cb3004",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quels sont les indicateurs les plus importants pour un commerce ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "708ee0d5-dde9-5f4e-983c-2ba7b337fc62",
+        "position": 1,
+        "label": "Les positions uniquement"
+       },
+       {
+        "id": "37b5c8d8-0137-5246-a928-548cf704bb33",
+        "position": 2,
+        "label": "Les indicateurs business : réservations, appels, ventes"
+       },
+       {
+        "id": "7799f1c8-d1fe-5a6a-931e-f46b046339fb",
+        "position": 3,
+        "label": "Le nombre de pages"
+       },
+       {
+        "id": "7a5f0590-3f85-55a1-a82f-e6ccc9e78d44",
+        "position": 4,
+        "label": "Le nombre de mots"
+       }
+      ],
+      "correct": [
+       "37b5c8d8-0137-5246-a928-548cf704bb33"
+      ],
+      "explanation": "Les positions et le trafic ne sont que des moyens."
+     },
+     {
+      "id": "8be69122-e432-5d1c-a24e-70511ec0c1af",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que faut-il respecter en installant un outil d'analyse d'audience ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "14ae5f7f-b73c-54ab-8760-a9d383a9ef49",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "b61c356a-d4ab-5792-a1c5-f85807b7e6ec",
+        "position": 2,
+        "label": "Les règles sur les cookies et le consentement"
+       },
+       {
+        "id": "56dfb95e-7b97-58a4-bbff-3113604249eb",
+        "position": 3,
+        "label": "Le nombre de visiteurs"
+       },
+       {
+        "id": "658a62ed-a1cd-5ca6-8f19-b0adeab743f3",
+        "position": 4,
+        "label": "La couleur des graphiques"
+       }
+      ],
+      "correct": [
+       "b61c356a-d4ab-5792-a1c5-f85807b7e6ec"
+      ],
+      "explanation": "La CNIL publie des recommandations à ce sujet."
+     },
+     {
+      "id": "d3074597-ad74-5fac-9517-4d9bac2b8390",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment prioriser les actions d'un audit SEO ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "518a04d4-9df6-5902-9068-9a1b2cf57d54",
+        "position": 1,
+        "label": "Au hasard"
+       },
+       {
+        "id": "daa02ee9-752d-58e4-b180-002b4a228a96",
+        "position": 2,
+        "label": "Selon l'impact et l'effort, gains rapides d'abord"
+       },
+       {
+        "id": "77d15938-2841-52a6-bb49-ad59d086ad4c",
+        "position": 3,
+        "label": "Par ordre alphabétique"
+       },
+       {
+        "id": "cc16c070-e5c1-5ef3-bd93-1b18a1a57eb7",
+        "position": 4,
+        "label": "Les plus coûteuses d'abord"
+       }
+      ],
+      "correct": [
+       "daa02ee9-752d-58e4-b180-002b4a228a96"
+      ],
+      "explanation": "La matrice impact / effort aide à planifier."
+     },
+     {
+      "id": "cc129ea3-16db-5ea2-b7ce-c13634e29af7",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Que contient une check-list technique d'audit ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "92331b90-3e8e-5941-8cd3-6ac3ac198d22",
+        "position": 1,
+        "label": "HTTPS et redirections"
+       },
+       {
+        "id": "35a3d5d9-2f4d-5eb1-b283-623bfda777cc",
+        "position": 2,
+        "label": "Indexation et sitemap"
+       },
+       {
+        "id": "c764cdfb-0fce-5ae2-91af-7cf4b0c0b240",
+        "position": 3,
+        "label": "Core Web Vitals"
+       },
+       {
+        "id": "b26f950f-1928-5e55-93b4-4cb92c36dd85",
+        "position": 4,
+        "label": "Le prix des concurrents"
+       }
+      ],
+      "correct": [
+       "92331b90-3e8e-5941-8cd3-6ac3ac198d22",
+       "35a3d5d9-2f4d-5eb1-b283-623bfda777cc",
+       "c764cdfb-0fce-5ae2-91af-7cf4b0c0b240"
+      ],
+      "explanation": "Les erreurs 404 et les contenus dupliqués en font aussi partie."
+     },
+     {
+      "id": "7e05923f-b249-5124-b2f9-a9e44accf518",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un crawler ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6f6e6f4e-860f-5159-a1c9-4adfbf0dc520",
+        "position": 1,
+        "label": "Un concurrent"
+       },
+       {
+        "id": "a88301ae-4bb5-5e5a-be3b-1c5aa87f444e",
+        "position": 2,
+        "label": "Un outil qui parcourt le site comme un robot pour l'analyser"
+       },
+       {
+        "id": "5e65c568-1562-551d-83bc-2476b2c91ff2",
+        "position": 3,
+        "label": "Un type de lien"
+       },
+       {
+        "id": "41a5ab36-d391-5646-9357-288e4b66c344",
+        "position": 4,
+        "label": "Une publicité"
+       }
+      ],
+      "correct": [
+       "a88301ae-4bb5-5e5a-be3b-1c5aa87f444e"
+      ],
+      "explanation": "Il révèle erreurs, redirections et balises manquantes."
+     },
+     {
+      "id": "f5b59c24-29dd-5bf5-8eaa-e89cc51cf62f",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que penser d'un prestataire qui garantit la première position ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d47d28fd-9601-52e6-971a-4b34025f904a",
+        "position": 1,
+        "label": "C'est un gage de sérieux"
+       },
+       {
+        "id": "fc021daf-4d81-5aad-9321-ee176109fd01",
+        "position": 2,
+        "label": "Il faut s'en méfier : personne ne peut la garantir"
+       },
+       {
+        "id": "d72a0bce-7702-54ed-b611-0234b0756fe3",
+        "position": 3,
+        "label": "C'est obligatoire"
+       },
+       {
+        "id": "e7c12ab4-1f2a-567c-9cc7-f3bce6830c6a",
+        "position": 4,
+        "label": "C'est gratuit"
+       }
+      ],
+      "correct": [
+       "fc021daf-4d81-5aad-9321-ee176109fd01"
+      ],
+      "explanation": "On exige des rapports clairs et des pratiques conformes."
+     },
+     {
+      "id": "b3f99443-bcb4-5eb2-a97d-5a49b31d7fc0",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Le SEO produit généralement des résultats progressifs, sur plusieurs mois.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fd500137-c8d9-529f-add7-9f6b8fea8d15",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "7f432df0-9c42-552d-bbbd-119484ba6b6d",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "fd500137-c8d9-529f-add7-9f6b8fea8d15"
+      ],
+      "explanation": "Vrai : c'est un travail de long terme qui demande régularité et patience."
+     }
+    ]
+   }
+  }
+ ]
+}

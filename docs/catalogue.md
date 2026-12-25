@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-71 formations publiées. 6 gratuites en entier, 65 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+72 formations publiées. 6 gratuites en entier, 66 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -647,3 +647,11 @@ Débouchés visés : .
 - Prérequis : Savoir utiliser un smartphone et une application de réseau social
 - Programme : 1. Stratégie et cible → 2. Ligne éditoriale → 3. Créer des contenus → 4. Communauté et visibilité → 5. Mesurer et progresser
 - Compétences acquises : Définir une stratégie social media alignée sur ses objectifs; Bâtir une ligne éditoriale et un calendrier de publication; Créer des contenus courts adaptés à chaque plateforme; Animer une communauté et collaborer avec des créateurs; Analyser ses statistiques et améliorer ses résultats
+
+### Référencement naturel (SEO)
+
+- Statut : **Premium** — module de découverte offert : « Comprendre la recherche »
+- Niveau : Intermédiaire · durée estimée : 8 h · 15 leçons, 5 quiz
+- Prérequis : Savoir modifier le contenu d'un site (CMS comme WordPress, Shopify ou équivalent)
+- Programme : 1. Comprendre la recherche → 2. Contenus et pages → 3. SEO technique → 4. Popularité et local → 5. Mesurer et piloter
+- Compétences acquises : Comprendre le fonctionnement des moteurs de recherche; Choisir ses mots-clés selon l'intention de recherche; Optimiser une page et créer des contenus utiles; Corriger les problèmes techniques et développer sa popularité; Réussir son référencement local et suivre son positionnement
