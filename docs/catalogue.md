@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-76 formations publiées. 6 gratuites en entier, 70 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+77 formations publiées. 6 gratuites en entier, 71 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -407,6 +407,14 @@ Débouchés visés : Tous métiers à dimension internationale (support, commerc
 - Prérequis : Aucun prérequis
 - Programme : 1. Premiers contacts → 2. Les mots, les nombres et le temps → 3. Le quotidien et la famille → 4. Au café, dans les magasins, au fil de la journée → 5. En ville, chez soi, au travail
 - Compétences acquises : Se présenter; Comprendre des phrases courantes; Échanger dans des situations simples
+
+### Français langue étrangère A1–B1
+
+- Statut : **Premium** — module de découverte offert : « Premiers pas (A1) »
+- Niveau : Débutant · durée estimée : 15 h · 15 leçons, 5 quiz
+- Prérequis : Savoir lire l'alphabet latin
+- Programme : 1. Premiers pas (A1) → 2. La vie quotidienne (A1) → 3. Passé, futur et logement (A2) → 4. Santé, travail et documents (A2) → 5. S'exprimer (B1)
+- Compétences acquises : Se présenter et échanger sur la vie quotidienne; Se débrouiller pour les courses, les transports, le logement et la santé; Raconter au passé et parler de ses projets; Comprendre des documents simples; Communiquer au travail et donner son opinion
 
 ## Programmation
 
