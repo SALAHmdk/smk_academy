@@ -1,0 +1,1914 @@
+{
+ "course": {
+  "slug": "reseaux-sociaux",
+  "title": "Réseaux sociaux pour les pros",
+  "subtitle": "TikTok, Instagram et LinkedIn.",
+  "description": "Utilisez les réseaux sociaux pour développer votre activité : définir vos objectifs et votre cible, choisir vos plateformes, bâtir une ligne éditoriale, créer des contenus courts efficaces, publier régulièrement, animer une communauté, collaborer avec des créateurs, lancer de petites campagnes payantes et analyser vos statistiques. Vous suivez Clara, fondatrice d'une jardinerie urbaine. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 360,
+  "objectives": [
+   "Définir une stratégie social media alignée sur ses objectifs",
+   "Bâtir une ligne éditoriale et un calendrier de publication",
+   "Créer des contenus courts adaptés à chaque plateforme",
+   "Animer une communauté et collaborer avec des créateurs",
+   "Analyser ses statistiques et améliorer ses résultats"
+  ],
+  "prerequisites": [
+   "Savoir utiliser un smartphone et une application de réseau social"
+  ],
+  "is_premium": true,
+  "position": 75,
+  "status": "published",
+  "id": "1655e643-847e-5c12-9541-b1b0119e7f60",
+  "category_slug": "marketing-digital",
+  "topic": "Réseaux sociaux",
+  "cover_label": "Social"
+ },
+ "modules": [
+  {
+   "id": "3f16baaf-6b5d-58a6-8cde-d34cec68f0c8",
+   "position": 1,
+   "title": "Stratégie et cible",
+   "description": "Objectifs, personas, plateformes et profils.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "aa8b0934-7787-5121-aa0b-133115265dda",
+     "slug": "objectifs",
+     "title": "Pourquoi les réseaux sociaux ?",
+     "summary": "Objectifs SMART, moyens, règles.",
+     "content_md": "## Pourquoi les réseaux sociaux ?\n\nPour une petite entreprise, les réseaux sociaux sont un moyen accessible de se faire connaître, de créer une relation avec ses clients et de vendre. Clara a ouvert Pousse & Co il y a deux ans : sa boutique attire les habitants du quartier, mais elle veut toucher davantage de Nantais et développer sa boutique en ligne et ses ateliers de rempotage.\n\n## Les objectifs possibles\n\nAvant de publier, il faut savoir **pourquoi** on publie. Les objectifs courants :\n\n| Objectif | Exemple pour Pousse & Co | Indicateurs |\n|---|---|---|\n| **Notoriété** | Être connue des amateurs de plantes à Nantes | Portée, impressions, abonnés |\n| **Engagement** | Créer une communauté de passionnés | Commentaires, partages, enregistrements |\n| **Trafic** | Amener des visiteurs sur la boutique en ligne | Clics sur le lien, visites du site |\n| **Conversion** | Vendre des plantes et des places d'atelier | Ventes, réservations attribuées aux réseaux |\n| **Fidélisation** | Faire revenir les clients | Clients récurrents, messages, avis |\n| **Recrutement / image employeur** | Attirer de futurs collaborateurs | Candidatures |\n\nClara choisit deux objectifs prioritaires pour les six prochains mois : **la notoriété locale** et **le remplissage des ateliers**.\n\n## Des objectifs SMART\n\nUn objectif utile est **précis, mesurable, atteignable, réaliste et daté** :\n\n```text\nVague : « Avoir plus d'abonnés. »\nSMART : « Remplir au moins 80 % des places des ateliers mensuels d'ici juin, dont un tiers des\nréservations provenant d'Instagram, mesuré grâce à un lien suivi et à la question\n« Comment nous avez-vous connus ? » lors de la réservation. »\n```\n\n## Le temps et les moyens\n\nLes réseaux sociaux prennent du **temps** : créer, publier, répondre, analyser. Clara dispose de quatre heures par semaine et d'un petit budget publicitaire. Elle construit une stratégie **réaliste** : mieux vaut deux plateformes bien tenues que cinq abandonnées.\n\n## Les réseaux sociaux ne remplacent pas le reste\n\nLes réseaux sociaux appartiennent à des entreprises qui peuvent changer leurs règles, leurs algorithmes ou suspendre un compte. Clara ne dépend pas uniquement d'eux : elle développe aussi son **site**, sa **fiche d'établissement** sur les moteurs de recherche et une **liste d'abonnés à sa newsletter**, qu'elle maîtrise.\n\n## Les règles à connaître\n\n- Respecter les **conditions d'utilisation** de chaque plateforme.\n- Respecter le **droit à l'image** (accord écrit des personnes filmées ou photographiées, en particulier pour les mineurs, pour lesquels l'autorisation des parents est requise) et le **droit d'auteur** (musiques, photos, vidéos).\n- Signaler clairement les **contenus commerciaux** et les partenariats rémunérés.\n- Respecter le **RGPD** lorsqu'on collecte des données (concours, formulaires).\n\n## À retenir\n\n- Les réseaux sociaux servent la notoriété, l'engagement, le trafic, la conversion, la fidélisation ou l'image employeur.\n- On choisit un ou deux objectifs prioritaires et on les formule de façon SMART.\n- La stratégie doit être réaliste par rapport au temps et au budget disponibles.\n- On ne dépend pas uniquement des plateformes et on respecte les règles juridiques.\n\n## Exercices\n\n### Exercice 1 — Formuler un objectif SMART\n\nUne boulangerie veut « être plus présente sur Instagram ». Proposez un objectif SMART et deux indicateurs.\n\n```solution-text\nObjectif : « Faire connaître la nouvelle gamme de pains au levain auprès des habitants du quartier en\npubliant trois contenus par semaine pendant trois mois, pour atteindre 20 % des ventes de cette gamme\nréalisées par des clients venus grâce à Instagram d'ici fin juin. »\nIndicateurs : portée locale des publications et nombre de clients répondant « Instagram » à la question\n« Comment nous avez-vous connus ? » (ou utilisation d'un code promotionnel dédié).\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "eb30e900-f7c4-51b0-a155-708718413198",
+     "slug": "cible",
+     "title": "Connaître sa cible",
+     "summary": "Personas, parcours client, proposition de valeur.",
+     "content_md": "## Connaître sa cible\n\nOn ne parle pas à tout le monde de la même façon. Pour créer des contenus qui intéressent, il faut connaître sa **cible** : ses besoins, ses habitudes, ses plateformes.\n\n## Les personas\n\nUn **persona** est un portrait fictif mais réaliste d'un client type, construit à partir de données réelles (clients, échanges, statistiques). Clara en définit trois :\n\n```text\nPersona 1 – Léa, 28 ans, cadre, appartement sans balcon à Nantes\nBesoin : des plantes faciles qui survivent à son rythme\nFrein : elle a déjà « tué » plusieurs plantes et manque de confiance\nPlateformes : Instagram, TikTok, le soir et le week-end\nContenus attendus : conseils simples, plantes faciles, avant/après\n\nPersona 2 – Marc, 45 ans, responsable des services généraux d'une entreprise\nBesoin : végétaliser les bureaux, améliorer le bien-être des salariés\nPlateformes : LinkedIn\nContenus attendus : réalisations, bénéfices, devis simple\n\nPersona 3 – Jeanne, 62 ans, passionnée de jardinage\nBesoin : des variétés originales, des échanges avec d'autres passionnés\nPlateformes : Facebook (groupes), Instagram\nContenus attendus : nouveautés, astuces avancées, ateliers\n```\n\n## Comprendre les besoins\n\nPour construire ses personas, Clara :\n\n- écoute les **questions** de ses clients en boutique (« Pourquoi les feuilles jaunissent ? ») ;\n- lit les **commentaires** et les messages reçus ;\n- observe les **statistiques** de ses comptes (âge, ville, horaires de connexion) ;\n- regarde ce qui fonctionne chez des **comptes similaires** ;\n- interroge quelques clients avec un court **questionnaire**.\n\nLes questions récurrentes deviennent des **idées de contenus**.\n\n## Le parcours client\n\nUne personne passe par plusieurs étapes avant d'acheter. Les contenus s'adaptent à chacune :\n\n| Étape | État d'esprit | Contenus |\n|---|---|---|\n| Découverte | Elle ne connaît pas Pousse & Co | Vidéos courtes divertissantes ou utiles, collaborations |\n| Considération | Elle s'intéresse | Conseils détaillés, coulisses, présentation des ateliers |\n| Décision | Elle hésite à acheter | Avis clients, offre, informations pratiques, réponse aux objections |\n| Fidélité | Elle est cliente | Conseils d'entretien, communauté, nouveautés en avant-première |\n\n## La proposition de valeur\n\nClara formule ce qui la distingue, en une phrase utilisée partout (biographie, contenus) :\n\n```text\n« Des plantes faciles à vivre et des conseils simples pour réussir sa jungle urbaine, à Nantes. »\n```\n\n## À retenir\n\n- Connaître sa cible permet de créer des contenus utiles et pertinents.\n- Les personas, construits à partir de données réelles, décrivent besoins, freins et plateformes.\n- Les questions des clients sont une source inépuisable d'idées de contenus.\n- Les contenus s'adaptent aux étapes du parcours client ; une proposition de valeur claire guide la communication.\n\n## Exercices\n\n### Exercice 1 — Construire un persona\n\nConstruisez le persona principal d'un salon de coiffure spécialisé dans les cheveux bouclés et indiquez trois contenus qui l'intéresseraient.\n\n```solution-text\nPersona : Inès, 30 ans, cheveux bouclés, fatiguée des coiffeurs qui lissent ou coupent mal ses boucles ;\ncherche des conseils de routine et un salon qui comprend ses cheveux ; utilise Instagram et TikTok.\nFreins : peur d'une mauvaise coupe, prix.\nContenus : routine de soin en trois étapes selon le type de boucles ; avant/après de coupes adaptées avec\nexplications ; réponses aux questions fréquentes (« Faut-il se laver les cheveux tous les jours ? »).\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "d894a51d-ba55-57a7-b490-77c37cc4c216",
+     "slug": "plateformes",
+     "title": "Choisir ses plateformes",
+     "summary": "Panorama, profil optimisé, cohérence.",
+     "content_md": "## Choisir ses plateformes\n\nChaque réseau social a son public, ses formats et ses codes. Il vaut mieux être **présent là où se trouve sa cible** et où l'on peut créer des contenus adaptés.\n\n## Panorama des principales plateformes\n\n| Plateforme | Formats phares | Public et usages | Intérêt pour les pros |\n|---|---|---|---|\n| **Instagram** | Reels (vidéos courtes), carrousels, stories, publications | Large, visuel, lifestyle | Commerces, mode, décoration, alimentation, artisans |\n| **TikTok** | Vidéos courtes verticales | Divertissement, découverte, tendances ; public large, notamment jeune | Forte portée possible sans beaucoup d'abonnés |\n| **LinkedIn** | Posts texte, carrousels (documents), vidéos, articles | Professionnel | B2B, expertise, recrutement, image employeur |\n| **Facebook** | Publications, groupes, événements, Marketplace | Large, souvent plus âgé, communautés locales | Commerces de proximité, événements, groupes |\n| **YouTube** | Vidéos longues, Shorts | Recherche, tutoriels | Contenus éducatifs durables |\n| **Pinterest** | Épingles visuelles | Inspiration, projets (décoration, cuisine, mariage) | Trafic vers un site sur la durée |\n\nLes audiences évoluent : Clara consulte des études récentes et, surtout, ses propres statistiques.\n\n## Le choix de Clara\n\n- **Instagram** : sa plateforme principale, très visuelle, adaptée aux plantes et à sa cible.\n- **TikTok** : pour la découverte, avec des vidéos courtes de conseils et de coulisses.\n- **LinkedIn** : pour l'offre aux entreprises (végétalisation de bureaux), avec un post par semaine.\n- **Facebook** : maintenu de façon légère pour les événements et les groupes du quartier.\n\n## Optimiser son profil\n\nLe profil est la **vitrine** du compte. Un visiteur décide en quelques secondes de s'abonner ou non.\n\n```text\nChecklist du profil Instagram de Pousse & Co\n- Nom et identifiant cohérents et faciles à trouver : @pousseandco_nantes\n- Photo de profil : logo lisible en petit format\n- Biographie : proposition de valeur + localisation + appel à l'action\n  « Plantes faciles & conseils simples pour votre jungle urbaine 🌿 Nantes centre\n   Ateliers rempotage chaque mois ↓ »\n- Lien : vers une page qui regroupe boutique, ateliers et newsletter\n- Compte professionnel : accès aux statistiques, boutons de contact\n- Stories à la une : Ateliers, Conseils, Avis clients, Infos pratiques\n```\n\n## Le compte professionnel\n\nPasser en **compte professionnel** (selon les plateformes : compte professionnel, compte entreprise, page) donne accès aux statistiques, aux outils publicitaires et aux boutons de contact. Sur LinkedIn, Clara utilise à la fois une **page entreprise** et son **profil personnel** : les publications des personnes obtiennent souvent davantage de visibilité que celles des pages.\n\n## La cohérence de marque\n\nSur toutes les plateformes, Clara garde une **identité** cohérente : logo, couleurs, ton, proposition de valeur. Les formats s'adaptent, mais la marque reste reconnaissable.\n\n## À retenir\n\n- On choisit les plateformes où se trouve sa cible et où l'on peut produire des contenus adaptés.\n- Chaque plateforme a ses formats et ses codes : Instagram, TikTok, LinkedIn, Facebook, YouTube, Pinterest.\n- Le profil est une vitrine : nom clair, biographie avec proposition de valeur, lien utile, compte professionnel.\n- L'identité de marque reste cohérente d'une plateforme à l'autre.\n\n## Exercices\n\n### Exercice 1 — Choisir des plateformes\n\nUn cabinet d'expertise comptable qui s'adresse aux créateurs d'entreprise veut développer sa visibilité. Quelles plateformes recommander et pourquoi ?\n\n```solution-text\nLinkedIn en priorité : les créateurs et dirigeants y cherchent de l'expertise ; posts de conseils,\ncarrousels pédagogiques et publications des associés à titre personnel.\nEn complément : YouTube (tutoriels durables sur la création d'entreprise, la TVA, les statuts) ou des\nvidéos courtes sur Instagram ou TikTok si le cabinet cible de jeunes créateurs et peut produire des\ncontenus vidéo réguliers. Mieux vaut une ou deux plateformes bien tenues.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "543ba3d6-43ed-529c-b03f-9f17a7e140e0",
+    "title": "Quiz — Stratégie et cible",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "74f17c8c-e5ab-5c66-9a1c-2f203aaa8157",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que faut-il définir avant de publier ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0aed4081-a461-50ea-ae84-aa86f0613006",
+        "position": 1,
+        "label": "La couleur du logo"
+       },
+       {
+        "id": "4dfbed72-a171-5ca9-a212-66d2d106bdfa",
+        "position": 2,
+        "label": "Ses objectifs"
+       },
+       {
+        "id": "7bab7ce5-8399-5586-8057-a16be35ac42f",
+        "position": 3,
+        "label": "Le nombre d'emojis"
+       },
+       {
+        "id": "0cdcda6f-0d8f-5e42-be1a-4dcddb1e6f3d",
+        "position": 4,
+        "label": "Un concours"
+       }
+      ],
+      "correct": [
+       "4dfbed72-a171-5ca9-a212-66d2d106bdfa"
+      ],
+      "explanation": "Les objectifs orientent les plateformes, les contenus et les indicateurs."
+     },
+     {
+      "id": "40f93288-3a0a-589a-a0e2-7fe9e0c917a1",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel objectif est formulé de façon SMART ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bdd3054c-cbf1-5095-93d9-a1be7fa65e11",
+        "position": 1,
+        "label": "« Avoir plus d'abonnés »"
+       },
+       {
+        "id": "d50cd551-702e-5b0b-bfaf-12fae60e65a7",
+        "position": 2,
+        "label": "« Remplir 80 % des ateliers d'ici juin, dont un tiers via Instagram »"
+       },
+       {
+        "id": "ed5c5bfd-eaa6-5010-b777-295a4d9f4fdf",
+        "position": 3,
+        "label": "« Être connu »"
+       },
+       {
+        "id": "6d0d9f78-b655-55f2-ab11-a95fd2b1b6cd",
+        "position": 4,
+        "label": "« Publier souvent »"
+       }
+      ],
+      "correct": [
+       "d50cd551-702e-5b0b-bfaf-12fae60e65a7"
+      ],
+      "explanation": "Un objectif SMART est précis, mesurable, atteignable, réaliste et daté."
+     },
+     {
+      "id": "fd6d4487-2b8d-51ac-bcb6-5ff673e2b741",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Pourquoi ne pas dépendre uniquement des réseaux sociaux ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "93135c9f-37ec-5d45-b507-e3c0824837e5",
+        "position": 1,
+        "label": "Ils sont gratuits"
+       },
+       {
+        "id": "663da084-b695-5ec2-9950-7893488a1f4a",
+        "position": 2,
+        "label": "Les plateformes peuvent changer leurs règles ou suspendre un compte"
+       },
+       {
+        "id": "608250f3-19c6-5c66-917c-b12390de378d",
+        "position": 3,
+        "label": "Ils sont interdits"
+       },
+       {
+        "id": "4f21a1a9-2b5e-515c-910b-5e0b71f781cb",
+        "position": 4,
+        "label": "Ils n'ont pas de public"
+       }
+      ],
+      "correct": [
+       "663da084-b695-5ec2-9950-7893488a1f4a"
+      ],
+      "explanation": "Site, fiche d'établissement et newsletter sont des canaux que l'entreprise maîtrise."
+     },
+     {
+      "id": "1b1c236f-d0e0-50d1-94e3-5de9b5cb2815",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un persona ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f32c6cbb-600d-558b-92b4-70488585bb72",
+        "position": 1,
+        "label": "Un faux compte"
+       },
+       {
+        "id": "b74f8360-17bd-52f5-92ff-13c03cef0bb0",
+        "position": 2,
+        "label": "Le portrait réaliste d'un client type construit à partir de données"
+       },
+       {
+        "id": "2a48ca02-73d5-51a1-92de-f6133283f8f3",
+        "position": 3,
+        "label": "Un influenceur"
+       },
+       {
+        "id": "0ae32c64-8c82-5a91-abd2-e1a96661052e",
+        "position": 4,
+        "label": "Un logo"
+       }
+      ],
+      "correct": [
+       "b74f8360-17bd-52f5-92ff-13c03cef0bb0"
+      ],
+      "explanation": "Il décrit besoins, freins, plateformes et contenus attendus."
+     },
+     {
+      "id": "177fa774-032a-51f0-b5c0-83bfc92c963d",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quelle est une excellente source d'idées de contenus ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b076a87c-bd3c-5e69-a6a6-bb684b8c76f1",
+        "position": 1,
+        "label": "Les questions récurrentes des clients"
+       },
+       {
+        "id": "273a7393-6f0e-5058-81e7-cdbd8e089b43",
+        "position": 2,
+        "label": "Les contenus des concurrents copiés"
+       },
+       {
+        "id": "5e3477e3-39a6-5cb3-ac00-feba44a65632",
+        "position": 3,
+        "label": "Le hasard"
+       },
+       {
+        "id": "de7c008b-f228-528f-8141-94a47a702506",
+        "position": 4,
+        "label": "Les publicités télévisées"
+       }
+      ],
+      "correct": [
+       "b076a87c-bd3c-5e69-a6a6-bb684b8c76f1"
+      ],
+      "explanation": "Répondre aux questions réelles crée des contenus utiles."
+     },
+     {
+      "id": "d11472b8-34f2-5fc1-90cf-51dd33f6dae2",
+      "position": 6,
+      "kind": "single",
+      "prompt": "À l'étape de décision du parcours client, quels contenus proposer ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "160dded4-e1bb-5a01-ae46-ef6a5989bee6",
+        "position": 1,
+        "label": "Uniquement du divertissement"
+       },
+       {
+        "id": "6a48ddaa-c0c8-5c07-9a1b-d820641d48e8",
+        "position": 2,
+        "label": "Avis clients, offre, informations pratiques"
+       },
+       {
+        "id": "6eb1cff2-35ab-5172-a1ad-542fa88d652d",
+        "position": 3,
+        "label": "Aucun contenu"
+       },
+       {
+        "id": "5693d2c0-5d9a-5112-a51b-202ef37ad177",
+        "position": 4,
+        "label": "Des contenus sans rapport"
+       }
+      ],
+      "correct": [
+       "6a48ddaa-c0c8-5c07-9a1b-d820641d48e8"
+      ],
+      "explanation": "La personne hésite : on répond à ses objections et on facilite l'action."
+     },
+     {
+      "id": "f95aacef-ae4d-5ff0-88db-d7fc63d1a8ee",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quelle plateforme privilégier pour une offre B2B ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2ae35698-16fd-51e5-86c5-bb6a6e7934cc",
+        "position": 1,
+        "label": "TikTok uniquement"
+       },
+       {
+        "id": "9d7240cb-ba40-502d-830f-a6ebd39eef70",
+        "position": 2,
+        "label": "LinkedIn"
+       },
+       {
+        "id": "6893a568-844b-54f4-987f-9db0263450b6",
+        "position": 3,
+        "label": "Pinterest uniquement"
+       },
+       {
+        "id": "eb3894c1-24cb-568b-a8e3-530c830bd366",
+        "position": 4,
+        "label": "Aucune"
+       }
+      ],
+      "correct": [
+       "9d7240cb-ba40-502d-830f-a6ebd39eef70"
+      ],
+      "explanation": "LinkedIn est le réseau professionnel par excellence."
+     },
+     {
+      "id": "939628cf-f420-51e6-879c-52338c028c84",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Pourquoi passer en compte professionnel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "59b4ef84-ea9d-5e62-a56f-13326076637d",
+        "position": 1,
+        "label": "Pour payer moins d'impôts"
+       },
+       {
+        "id": "ee9c8a82-2089-50cc-8733-d8fe179063c4",
+        "position": 2,
+        "label": "Pour accéder aux statistiques, à la publicité et aux boutons de contact"
+       },
+       {
+        "id": "74bde42f-2ea3-5454-ac39-bbd5bc38565c",
+        "position": 3,
+        "label": "Pour avoir plus d'abonnés automatiquement"
+       },
+       {
+        "id": "0c2ce185-085f-551d-8a1c-aa7c017d5767",
+        "position": 4,
+        "label": "Par obligation légale"
+       }
+      ],
+      "correct": [
+       "ee9c8a82-2089-50cc-8733-d8fe179063c4"
+      ],
+      "explanation": "Les statistiques sont indispensables pour piloter sa stratégie."
+     },
+     {
+      "id": "958df6b2-d7e3-579c-a91b-314d4ddc1b0a",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Que doit contenir une bonne biographie de profil ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ee0f2132-88fa-534c-a128-54a90828454d",
+        "position": 1,
+        "label": "La proposition de valeur"
+       },
+       {
+        "id": "e9b994c3-db58-5c9e-bdec-cfd9ecdd1b43",
+        "position": 2,
+        "label": "La localisation si utile"
+       },
+       {
+        "id": "2ab44695-4ca9-5816-bea7-a8dcfe54bfaf",
+        "position": 3,
+        "label": "Un appel à l'action"
+       },
+       {
+        "id": "e9899224-a11d-56fa-8971-1a905c8b31d5",
+        "position": 4,
+        "label": "Le numéro de carte bancaire"
+       }
+      ],
+      "correct": [
+       "ee0f2132-88fa-534c-a128-54a90828454d",
+       "e9b994c3-db58-5c9e-bdec-cfd9ecdd1b43",
+       "2ab44695-4ca9-5816-bea7-a8dcfe54bfaf"
+      ],
+      "explanation": "Le visiteur doit comprendre en quelques secondes ce que propose le compte."
+     },
+     {
+      "id": "f0777042-5328-5fd4-8dc8-9c78f7ee2d77",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Filmer ou photographier une personne pour une publication commerciale nécessite son accord.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bc524471-fb80-5187-81e1-dc2ce8566ff6",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "ffe56dfd-095a-55bc-9f06-381484d6cdd8",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "bc524471-fb80-5187-81e1-dc2ce8566ff6"
+      ],
+      "explanation": "Vrai : le droit à l'image s'applique, avec l'autorisation des parents pour les mineurs."
+     }
+    ]
+   }
+  },
+  {
+   "id": "f4c0817b-7c3f-5820-a098-8c9a98ddee89",
+   "position": 2,
+   "title": "Ligne éditoriale",
+   "description": "Piliers, calendrier et rédaction.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "2e6bc336-22f6-5edd-a34f-531791b92ca3",
+     "slug": "ligne-editoriale",
+     "title": "Bâtir sa ligne éditoriale",
+     "summary": "Piliers, ton, identité, charte.",
+     "content_md": "## La ligne éditoriale\n\nLa **ligne éditoriale** définit **ce dont on parle**, **comment** on en parle et **pourquoi**. Elle garantit la cohérence des contenus et facilite la création : on ne part plus de zéro à chaque publication.\n\n## Les piliers de contenu\n\nLes **piliers** sont les grandes thématiques récurrentes du compte. Clara en définit quatre :\n\n| Pilier | Objectif | Exemples | Part |\n|---|---|---|---|\n| **Conseils** | Être utile, montrer l'expertise | « 3 plantes qui supportent l'oubli », « Pourquoi les feuilles jaunissent » | 40 % |\n| **Coulisses** | Créer de la proximité | Arrivage des plantes, préparation d'un atelier, journée type | 25 % |\n| **Communauté** | Engager, valoriser les clients | Photos de clients, questions, avant/après | 20 % |\n| **Offre** | Vendre | Ateliers, nouveautés, promotions | 15 % |\n\nLa majorité des contenus apporte de la **valeur** (utilité, divertissement, inspiration) ; une minorité est directement **promotionnelle**. Un compte qui ne fait que de la publicité lasse vite.\n\n## Le ton et la personnalité\n\nClara définit le ton de la marque :\n\n```text\nPousse & Co, c'est :\n- Bienveillant : on ne culpabilise jamais quelqu'un qui a « tué » une plante\n- Simple : pas de jargon botanique sans explication\n- Joyeux : touches d'humour, emojis végétaux avec modération\n- Expert : conseils fiables, vérifiés\nTutoiement sur Instagram et TikTok, vouvoiement sur LinkedIn\n```\n\n## L'identité visuelle\n\nPour être reconnaissable dans un fil d'actualité :\n\n- une **palette de couleurs** (vert sauge, terracotta, blanc cassé) ;\n- deux **polices** pour les textes sur les visuels ;\n- un **style photo** (lumière naturelle, fonds clairs) ;\n- des **modèles** réutilisables pour les carrousels et les couvertures de vidéos.\n\n## Les formats récurrents\n\nDes **séries** récurrentes fidélisent et simplifient la création :\n\n- « La plante facile du lundi » ;\n- « SOS plante » : réponse à une question d'abonné ;\n- « Avant / après rempotage » ;\n- « Une journée à la boutique ».\n\n## La charte éditoriale\n\nClara rassemble tout dans une **charte** de deux pages : objectifs, personas, piliers, ton, identité visuelle, formats, règles (ce qu'on ne publie pas : sujets polémiques, photos de clients sans accord). Si elle recrute un jour quelqu'un pour l'aider, la charte permettra de garder la même cohérence.\n\n## À retenir\n\n- La ligne éditoriale définit les sujets, le ton et les objectifs des contenus.\n- Les piliers de contenu structurent les publications ; la majorité apporte de la valeur, une minorité vend.\n- Ton, personnalité et identité visuelle rendent la marque reconnaissable.\n- Des formats récurrents fidélisent ; la charte éditoriale rassemble les règles.\n\n## Exercices\n\n### Exercice 1 — Définir des piliers\n\nProposez quatre piliers de contenu pour un food truck de cuisine mexicaine, avec un exemple de contenu pour chacun.\n\n```solution-text\n1. Recettes et savoir-faire : « Comment on prépare nos tortillas maison chaque matin. »\n2. Coulisses et équipe : « Notre installation à 10 h avant le service du midi. »\n3. Communauté : « Le burrito préféré de nos habitués » ou repartage de photos de clients (avec accord).\n4. Offre et infos pratiques : « Où nous trouver cette semaine » et « Le plat du mois ».\nRépartition indicative : 35 %, 25 %, 20 %, 20 %.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "7772b421-d3cb-50ca-ac93-3e2db51979c5",
+     "slug": "calendrier",
+     "title": "Le calendrier éditorial",
+     "summary": "Rythme, temps forts, production par lots.",
+     "content_md": "## Le calendrier éditorial\n\nLe **calendrier éditorial** planifie les publications à l'avance. Il évite le stress du « Qu'est-ce que je publie aujourd'hui ? », assure la régularité et équilibre les piliers.\n\n## La fréquence\n\nLa **régularité** compte plus que la quantité. Il vaut mieux publier trois fois par semaine pendant un an que tous les jours pendant un mois puis abandonner. Clara fixe un rythme tenable :\n\n| Plateforme | Rythme |\n|---|---|\n| Instagram | 3 publications par semaine (2 Reels, 1 carrousel) + stories régulières |\n| TikTok | 2 à 3 vidéos par semaine (souvent les mêmes vidéos que les Reels, adaptées) |\n| LinkedIn | 1 post par semaine |\n| Facebook | Événements et partage des contenus principaux |\n\n## Le temps fort et la saisonnalité\n\nClara anticipe les **temps forts** de son activité :\n\n```text\nJanvier : bonnes résolutions vertes, plantes faciles\nMars-avril : printemps, rempotage (pic des ateliers)\nMai : fête des mères\nÉté : arrosage pendant les vacances\nOctobre-novembre : plantes d'intérieur pour l'hiver\nDécembre : idées cadeaux, sapins et compositions\n+ événements locaux (marchés, journées du patrimoine)\n```\n\n## Un exemple de semaine\n\n```text\nLundi    – Reel « La plante facile du lundi » (pilier Conseils)\nMercredi – Carrousel « 5 erreurs d'arrosage » (Conseils)\nVendredi – Reel coulisses « Arrivage du jour » (Coulisses)\nSamedi   – Stories : boutique en direct, sondage « Quelle plante pour la semaine prochaine ? »\nJeudi    – Post LinkedIn « Végétaliser un open space : notre réalisation chez… » (Offre B2B)\n```\n\n## L'outil de planification\n\nUn simple **tableur** suffit : date, plateforme, format, pilier, sujet, texte, visuel, statut (idée, en cours, prêt, publié). Des outils de planification (dont les outils intégrés des plateformes) permettent de **programmer** les publications à l'avance.\n\n## La banque d'idées\n\nClara alimente en continu une **banque d'idées** : questions des clients, tendances repérées, idées en se promenant. Le jour de la planification, elle pioche dedans.\n\n## La production par lots\n\nPour gagner du temps, Clara produit **par lots** : une demi-journée par semaine, elle tourne plusieurs vidéos, prend des photos et rédige les textes de la semaine suivante. Le reste du temps est consacré à l'animation (réponses, stories spontanées).\n\n## La souplesse\n\nLe calendrier n'est pas figé : Clara garde de la place pour l'**actualité** (une plante rare qui arrive, une tendance qui émerge, un événement local). Les stories servent aux contenus spontanés.\n\n## À retenir\n\n- Le calendrier éditorial planifie les publications et équilibre les piliers.\n- La régularité compte plus que la quantité ; on fixe un rythme tenable.\n- On anticipe les temps forts et la saisonnalité de l'activité.\n- Banque d'idées, production par lots et outils de programmation font gagner du temps ; on garde de la souplesse.\n\n## Exercices\n\n### Exercice 1 — Planifier un mois\n\nPlanifiez les temps forts de décembre pour Pousse & Co sur Instagram (au moins quatre contenus clés).\n\n```solution-text\nSemaine 1 : carrousel « 10 idées de cadeaux végétaux à moins de 30 € » (Offre).\nSemaine 2 : Reel tutoriel « Composer un centre de table de Noël avec des végétaux » (Conseils) et\nannonce de l'atelier couronnes (Offre).\nSemaine 3 : Reel coulisses « La boutique se prépare pour les fêtes » (Coulisses) et stories avec sondage\nsur les plantes à offrir.\nSemaine 4 : publication « Prendre soin de son sapin et de ses plantes pendant les fêtes » (Conseils) et\nremerciements à la communauté pour l'année (Communauté).\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "fa4df7fe-d591-5ece-bc15-084ffe0c12bf",
+     "slug": "rediger",
+     "title": "Rédiger pour les réseaux",
+     "summary": "Accroches, légendes, appels à l'action.",
+     "content_md": "## Rédiger pour les réseaux sociaux\n\nMême sur des plateformes très visuelles, le **texte** compte : l'accroche, la légende, les sous-titres, l'appel à l'action. Bien rédigé, il retient l'attention et provoque l'action.\n\n## L'accroche\n\nLes premiers mots (ou les premières secondes d'une vidéo) décident si la personne continue. Une bonne accroche :\n\n- pose une **question** qui concerne la cible (« Votre monstera a des feuilles jaunes ? ») ;\n- promet un **bénéfice** concret (« 3 plantes qui survivent même si vous oubliez de les arroser ») ;\n- crée la **curiosité** (« L'erreur que font 9 personnes sur 10 en rempotant ») ;\n- utilise un **chiffre** ou une **liste** ;\n- montre un **résultat** (avant/après).\n\nOn évite les promesses exagérées ou trompeuses (« Cette plante va changer votre vie »), qui déçoivent et nuisent à la crédibilité.\n\n## La légende\n\nLa légende complète le visuel :\n\n```text\nVotre pothos perd ses feuilles ? 🌿\nPas de panique, voici les 3 causes les plus fréquentes :\n1️⃣ Trop d'eau : la terre reste humide plusieurs jours\n2️⃣ Pas assez de lumière : placez-le près d'une fenêtre, sans soleil direct brûlant\n3️⃣ Le choc d'un déménagement : laissez-lui deux semaines pour s'adapter\n👉 Enregistrez ce post pour vous en souvenir\nEt vous, quelle plante vous donne du fil à retordre ? Dites-le en commentaire 👇\n#plantesdinterieur #nantes #jungleurbaine\n```\n\nStructure : accroche → contenu utile → appel à l'action → question pour engager → mots-clés.\n\n## L'appel à l'action\n\nChaque contenu peut inviter à une **action** précise, adaptée à l'objectif :\n\n- engagement : « Dites-moi en commentaire… », « Enregistrez ce post » ;\n- partage : « Envoyez-le à un ami qui a la main verte » ;\n- trafic : « Lien dans la bio pour réserver votre atelier » ;\n- conversion : « Plus que 3 places pour samedi ».\n\n## Les hashtags et mots-clés\n\nLes plateformes utilisent de plus en plus les **mots-clés** dans les textes, les sous-titres et la voix pour comprendre et recommander les contenus, et pour la recherche. Clara :\n\n- emploie les mots que sa cible **recherche** (« plantes d'intérieur faciles », « rempotage ») dans le texte et les sous-titres ;\n- ajoute quelques **hashtags** pertinents (locaux, thématiques, de marque) plutôt qu'une longue liste générique.\n\n## Adapter à chaque plateforme\n\n- **Instagram** : légende aérée, emojis avec modération, appel à l'action.\n- **TikTok** : texte court, accroche dans la vidéo elle-même, ton direct.\n- **LinkedIn** : première phrase forte (seules les premières lignes s'affichent), paragraphes courts, angle professionnel (bénéfices pour les entreprises), pas ou peu d'emojis.\n\n```text\nLinkedIn : « Des plantes dans un open space, est-ce vraiment utile ?\nChez [client], nous avons installé 40 plantes l'an dernier. Six mois après, voici ce que nous a dit\nl'équipe… »\n```\n\n## L'accessibilité\n\nClara rend ses contenus accessibles : **sous-titres** sur toutes les vidéos (beaucoup sont regardées sans le son), **texte alternatif** pour les images quand la plateforme le permet, contrastes suffisants sur les visuels, emojis non utilisés à la place des mots.\n\n## À retenir\n\n- L'accroche décide de l'attention : question, bénéfice, curiosité, chiffre, résultat, sans promesse trompeuse.\n- Une légende efficace suit : accroche, contenu utile, appel à l'action, question, mots-clés.\n- Les mots-clés dans les textes et sous-titres aident la recommandation et la recherche.\n- On adapte le texte à chaque plateforme et on soigne l'accessibilité.\n\n## Exercices\n\n### Exercice 1 — Écrire des accroches\n\nProposez trois accroches différentes pour une vidéo montrant comment bouturer un pothos.\n\n```solution-text\n1. Bénéfice : « Multipliez vos plantes gratuitement en 30 secondes. »\n2. Question : « Vous saviez qu'un seul pothos peut vous donner dix plantes ? »\n3. Curiosité / erreur : « L'erreur qui fait pourrir vos boutures (et comment l'éviter). »\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "cd009769-e771-545b-a321-1496d1d9e052",
+    "title": "Quiz — Ligne éditoriale",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "2b226369-e6fd-574b-94a8-c5ef50e701dd",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que définit la ligne éditoriale ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ca91ce3c-5cc3-5911-9d5d-35b591cf1e08",
+        "position": 1,
+        "label": "Le budget publicitaire"
+       },
+       {
+        "id": "e367e17d-c1c8-57f7-9cb7-4be3fd64e3c8",
+        "position": 2,
+        "label": "Les sujets, le ton et les objectifs des contenus"
+       },
+       {
+        "id": "4cb79b06-e035-580c-9380-85c891304ca7",
+        "position": 3,
+        "label": "Le mot de passe"
+       },
+       {
+        "id": "5bf9bc66-d9b2-5691-a264-a9370491273e",
+        "position": 4,
+        "label": "Les horaires d'ouverture"
+       }
+      ],
+      "correct": [
+       "e367e17d-c1c8-57f7-9cb7-4be3fd64e3c8"
+      ],
+      "explanation": "Elle garantit la cohérence et facilite la création."
+     },
+     {
+      "id": "ffb2457e-76ea-5299-a700-57387c029da9",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle part des contenus devrait être directement promotionnelle ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4996fef2-c7da-5163-b21e-0e4f44b3f7b6",
+        "position": 1,
+        "label": "La totalité"
+       },
+       {
+        "id": "b7957c96-879e-5229-8864-0279667d1c40",
+        "position": 2,
+        "label": "Une minorité"
+       },
+       {
+        "id": "2f3dfdef-b445-51a0-b874-88ce334c42a5",
+        "position": 3,
+        "label": "Aucune"
+       },
+       {
+        "id": "aa82db8f-2ab4-54b7-beb4-ac80fbf62690",
+        "position": 4,
+        "label": "La moitié exactement"
+       }
+      ],
+      "correct": [
+       "b7957c96-879e-5229-8864-0279667d1c40"
+      ],
+      "explanation": "La majorité apporte de la valeur : utilité, divertissement, inspiration."
+     },
+     {
+      "id": "5eeae969-7239-5e6d-ae64-15f3ea72e839",
+      "position": 3,
+      "kind": "single",
+      "prompt": "À quoi servent les formats récurrents ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7925939a-b93f-5caa-87ce-f4d422ccbf56",
+        "position": 1,
+        "label": "À lasser l'audience"
+       },
+       {
+        "id": "2a86d8d5-0254-5fa1-a58e-e3ce009e70ed",
+        "position": 2,
+        "label": "À fidéliser et simplifier la création"
+       },
+       {
+        "id": "9de89932-d420-5de5-9a3f-a188cbcab14c",
+        "position": 3,
+        "label": "À contourner l'algorithme"
+       },
+       {
+        "id": "ca59c9d8-1016-5c2a-9805-b9a727d99262",
+        "position": 4,
+        "label": "À rien"
+       }
+      ],
+      "correct": [
+       "2a86d8d5-0254-5fa1-a58e-e3ce009e70ed"
+      ],
+      "explanation": "« La plante facile du lundi » crée un rendez-vous."
+     },
+     {
+      "id": "cfbff53e-42cd-5da7-bada-c41391eccabf",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Qu'est-ce qui compte le plus pour la fréquence de publication ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fd6fe3d7-cff6-5240-bc77-cb84e30aa774",
+        "position": 1,
+        "label": "Publier dix fois par jour"
+       },
+       {
+        "id": "0dcd7f18-c867-5e2c-9268-4c291a2079df",
+        "position": 2,
+        "label": "La régularité sur la durée"
+       },
+       {
+        "id": "db60e92d-a629-504a-8883-13ee45ebcbb5",
+        "position": 3,
+        "label": "Publier uniquement le dimanche"
+       },
+       {
+        "id": "f9f1b9ff-2b9b-566e-8303-975bf271eab9",
+        "position": 4,
+        "label": "Publier au hasard"
+       }
+      ],
+      "correct": [
+       "0dcd7f18-c867-5e2c-9268-4c291a2079df"
+      ],
+      "explanation": "Un rythme tenable vaut mieux qu'un effort intense abandonné."
+     },
+     {
+      "id": "b349aee3-0c27-5c0f-add8-4784bb4de3d3",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Qu'est-ce que la production par lots ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5d0d40a2-1340-5250-9f6e-8a9c5d20ecd2",
+        "position": 1,
+        "label": "Acheter des contenus"
+       },
+       {
+        "id": "bf217112-5dd8-5eab-9883-00b137826b2a",
+        "position": 2,
+        "label": "Produire plusieurs contenus en une session"
+       },
+       {
+        "id": "b9b270a6-3388-569f-bd91-cdce2ba17e22",
+        "position": 3,
+        "label": "Publier tout en même temps"
+       },
+       {
+        "id": "9cb524df-fa84-5a83-a360-0d534ee97065",
+        "position": 4,
+        "label": "Supprimer d'anciens contenus"
+       }
+      ],
+      "correct": [
+       "bf217112-5dd8-5eab-9883-00b137826b2a"
+      ],
+      "explanation": "Elle fait gagner du temps et libère du temps pour l'animation."
+     },
+     {
+      "id": "e256ca31-16a0-547f-9a80-316724522159",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Qu'est-ce qui fait une bonne accroche ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "18da3bf8-7d45-5f75-8074-9b13d35d4114",
+        "position": 1,
+        "label": "Une question qui concerne la cible"
+       },
+       {
+        "id": "964b58ab-8c4d-55ac-b316-da50dc79683f",
+        "position": 2,
+        "label": "Un bénéfice concret"
+       },
+       {
+        "id": "6318c9fd-263e-57d0-a3fb-ea84b3851bb9",
+        "position": 3,
+        "label": "La curiosité"
+       },
+       {
+        "id": "a79d7df0-b6e0-5316-8604-2085f85b1881",
+        "position": 4,
+        "label": "Une promesse exagérée"
+       }
+      ],
+      "correct": [
+       "18da3bf8-7d45-5f75-8074-9b13d35d4114",
+       "964b58ab-8c4d-55ac-b316-da50dc79683f",
+       "6318c9fd-263e-57d0-a3fb-ea84b3851bb9"
+      ],
+      "explanation": "Les promesses trompeuses déçoivent et nuisent à la crédibilité."
+     },
+     {
+      "id": "0bf66a74-1486-5980-b9fd-0abd9c0cf4e7",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quelle est la structure d'une légende efficace ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "dddd79ce-d0a5-5ad9-8fc7-c2d60365c2a1",
+        "position": 1,
+        "label": "Mots-clés seuls"
+       },
+       {
+        "id": "987a4aeb-5264-5805-8e56-74904334bc92",
+        "position": 2,
+        "label": "Accroche, contenu utile, appel à l'action, question, mots-clés"
+       },
+       {
+        "id": "7d0b5718-d63a-5c3b-a9d7-f860960d6874",
+        "position": 3,
+        "label": "Un long paragraphe sans saut de ligne"
+       },
+       {
+        "id": "09992d83-c5a8-5620-901b-968455c4f178",
+        "position": 4,
+        "label": "Uniquement des emojis"
+       }
+      ],
+      "correct": [
+       "987a4aeb-5264-5805-8e56-74904334bc92"
+      ],
+      "explanation": "Elle guide le lecteur jusqu'à l'action."
+     },
+     {
+      "id": "93e63353-106f-531b-a29f-3e2f75772b34",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Pourquoi utiliser des mots-clés dans les textes et sous-titres ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c391fee6-916f-55c8-b5c3-353089c5c7bf",
+        "position": 1,
+        "label": "Par décoration"
+       },
+       {
+        "id": "43baa120-0cd0-5785-8679-a19495ee7914",
+        "position": 2,
+        "label": "Ils aident les plateformes à comprendre, recommander et rendre trouvables les contenus"
+       },
+       {
+        "id": "cb398512-efc1-5dd5-9d19-fc19024ef7bb",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "8f442962-a993-5ca7-beed-c4b523a6195d",
+        "position": 4,
+        "label": "Pour allonger le texte"
+       }
+      ],
+      "correct": [
+       "43baa120-0cd0-5785-8679-a19495ee7914"
+      ],
+      "explanation": "Quelques hashtags pertinents valent mieux qu'une longue liste générique."
+     },
+     {
+      "id": "4b91ebc5-50a8-5f55-aca7-263d71b3f1b7",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Sur LinkedIn, pourquoi soigner la première phrase ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6a78428f-895d-5db8-b6c7-ac8f3286b896",
+        "position": 1,
+        "label": "Elle est en gras"
+       },
+       {
+        "id": "a5e78a2c-9685-5445-9995-63031834328c",
+        "position": 2,
+        "label": "Seules les premières lignes s'affichent avant « voir plus »"
+       },
+       {
+        "id": "5973f7fb-b254-538d-9435-ca80188f1478",
+        "position": 3,
+        "label": "Elle est traduite"
+       },
+       {
+        "id": "15b12ac9-668a-5a89-8b6e-8bc789125d4c",
+        "position": 4,
+        "label": "Elle est obligatoire"
+       }
+      ],
+      "correct": [
+       "a5e78a2c-9685-5445-9995-63031834328c"
+      ],
+      "explanation": "Une première phrase forte donne envie de lire la suite."
+     },
+     {
+      "id": "04c30e88-0bc5-5a5a-b42d-40eb46c8043c",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Ajouter des sous-titres aux vidéos les rend accessibles et adaptées au visionnage sans le son.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "17fac093-ddea-5ac6-b999-14f390113d4e",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "1c5a8746-abff-5523-a0ca-c76eba22e858",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "17fac093-ddea-5ac6-b999-14f390113d4e"
+      ],
+      "explanation": "Vrai : beaucoup de vidéos sont regardées sans le son."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bd4d6a78-4b81-5274-89fe-1e5f0917f1c4",
+   "position": 3,
+   "title": "Créer des contenus",
+   "description": "Vidéo courte, carrousels, stories et algorithmes.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "ea7f657c-955b-54f4-a376-d1428b83b785",
+     "slug": "video-courte",
+     "title": "La vidéo courte",
+     "summary": "Formats, tournage, montage, musique.",
+     "content_md": "## La vidéo courte\n\nLa **vidéo courte verticale** (Reels sur Instagram et Facebook, TikTok, Shorts sur YouTube) est devenue le format le plus mis en avant par les plateformes. Elle permet de toucher des personnes qui ne suivent pas encore le compte.\n\n## Les ingrédients d'une vidéo courte efficace\n\n1. **Une accroche immédiate** : les premières secondes montrent le sujet ou le résultat (« Voilà ma plante avant… et après le rempotage »).\n2. **Un rythme soutenu** : plans courts, pas de temps mort.\n3. **Une seule idée** par vidéo.\n4. **De la valeur** : apprendre, rire, être inspiré ou ému.\n5. **Des sous-titres** et du texte à l'écran.\n6. **Une fin** qui donne envie de revoir ou d'agir (appel à l'action, boucle).\n\n## Les formats qui fonctionnent pour une petite entreprise\n\n| Format | Exemple chez Pousse & Co |\n|---|---|\n| **Tutoriel rapide** | « Rempoter une plante en 4 étapes » |\n| **Avant / après** | Une plante fatiguée transformée |\n| **Liste** | « 3 plantes pour une salle de bain sans fenêtre » |\n| **Coulisses** | Le déballage d'un arrivage de plantes |\n| **Réponse à une question** | Répondre en vidéo au commentaire d'une abonnée |\n| **Mythe ou réalité** | « Faut-il parler à ses plantes ? » |\n| **Une journée type** | Une journée à la boutique en 30 secondes |\n| **Tendance adaptée** | Reprendre un format ou une musique en vogue, avec un angle plantes |\n\n## Tourner avec un smartphone\n\nPas besoin de matériel coûteux :\n\n- filmer en **vertical** (format 9:16), en bonne résolution ;\n- privilégier la **lumière naturelle** (face à une fenêtre) ;\n- **stabiliser** (poser le téléphone, petit trépied) ;\n- soigner le **son** si on parle (endroit calme, micro-cravate simple si besoin) ;\n- nettoyer l'objectif ;\n- prévoir plusieurs **plans** (vue d'ensemble, gros plan sur les mains et les racines).\n\n## Monter simplement\n\nLes applications de montage des plateformes ou des applications dédiées permettent de couper, d'ajouter du texte, des sous-titres automatiques (à relire !), de la musique et des transitions. Clara utilise des **modèles** pour garder un style cohérent.\n\n## La musique et les droits\n\nLes plateformes proposent des bibliothèques de **musiques autorisées**. Pour un compte professionnel, certaines musiques populaires peuvent ne pas être disponibles pour un usage commercial : Clara utilise les bibliothèques prévues pour les entreprises ou des musiques libres de droits. Elle ne reprend pas de vidéos d'autres créateurs sans autorisation.\n\n## Les tendances\n\nSuivre les **tendances** (formats, sons, défis) peut augmenter la visibilité, à condition de les **adapter** à sa marque et à sa cible. Une tendance sans rapport avec l'activité attire des vues mais pas des clients.\n\n## À retenir\n\n- La vidéo courte verticale est le format le plus mis en avant pour toucher de nouvelles personnes.\n- Accroche immédiate, rythme, une idée, de la valeur, sous-titres et une fin efficace.\n- Tutoriels, avant/après, listes, coulisses et réponses aux questions conviennent bien aux petites entreprises.\n- Un smartphone suffit avec de la lumière, de la stabilité et un bon son ; on respecte les droits musicaux.\n\n## Exercices\n\n### Exercice 1 — Scénariser une vidéo courte\n\nÉcrivez le déroulé (plans et textes) d'une vidéo de 20 secondes : « 3 plantes qui supportent l'oubli ».\n\n```solution-text\n0-2 s : gros plan sur Clara qui tient un arrosoir vide ; texte : « Vous oubliez d'arroser ? Ces 3 plantes\nvous pardonnent. »\n2-7 s : plan sur la plante 1 (zamioculcas) ; texte : « Zamioculcas – un arrosage toutes les 3 semaines ».\n7-12 s : plante 2 (sansevieria) ; texte : « Sansevieria – supporte la sécheresse ».\n12-17 s : plante 3 (pothos) ; texte : « Pothos – ses feuilles tombent quand il a soif, puis repartent ».\n17-20 s : les trois plantes ensemble ; texte : « Disponibles à la boutique – enregistrez pour plus tard ».\nSous-titres sur toute la vidéo, musique de la bibliothèque commerciale.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "022a29ee-cb5b-591d-96a0-5090084f403a",
+     "slug": "visuels",
+     "title": "Images, carrousels et stories",
+     "summary": "Carrousels, photos, stories, lives.",
+     "content_md": "## Images, carrousels et stories\n\nEn plus de la vidéo, les **images**, les **carrousels** et les **stories** restent des formats essentiels, chacun avec son rôle.\n\n## Les carrousels\n\nUn **carrousel** est une publication composée de plusieurs images (ou d'un document sur LinkedIn) que l'on fait défiler. Il est idéal pour les contenus **pédagogiques** et souvent **enregistré** par les utilisateurs, ce qui favorise sa diffusion.\n\n```text\nCarrousel « 5 erreurs d'arrosage »\nDiapo 1 : titre accrocheur + visuel (« Vous arrosez peut-être mal votre plante 😬 »)\nDiapo 2 : erreur 1 – arroser à heure fixe sans vérifier la terre\nDiapo 3 : erreur 2 – laisser l'eau stagner dans le cache-pot\nDiapo 4 : erreur 3 – utiliser de l'eau très froide\nDiapo 5 : erreur 4 – arroser par petites quantités tous les jours\nDiapo 6 : erreur 5 – arroser autant en hiver qu'en été\nDiapo 7 : récapitulatif + appel à l'action (« Enregistrez et partagez à un ami »)\n```\n\nBonnes pratiques : un message par diapositive, texte lisible sur mobile, première diapositive très accrocheuse, identité visuelle cohérente.\n\n## Les photos\n\nPour des photos professionnelles avec un smartphone :\n\n- **lumière naturelle** douce ;\n- **fond simple** qui met le sujet en valeur ;\n- **composition** : règle des tiers, sujet net, cadrage aéré ;\n- **cohérence** : même style de retouche sur toutes les photos ;\n- de vraies **personnes** et de vrais lieux plutôt que des images génériques.\n\n## Les stories\n\nLes **stories** sont des contenus éphémères (24 heures) affichés en haut de l'application. Elles sont parfaites pour :\n\n- le **quotidien** et la spontanéité (arrivage du matin, ambiance de la boutique) ;\n- l'**interaction** : sondages, quiz, questions, curseurs ;\n- les **annonces** courtes (« Plus que 2 places pour l'atelier de samedi ») ;\n- les **liens** vers le site ou la réservation.\n\nLes meilleures stories sont rassemblées dans les **stories à la une** du profil (Ateliers, Conseils, Avis).\n\n## Les outils de création\n\nDes outils de création graphique en ligne proposent des modèles adaptés à chaque format. Clara crée ses propres **modèles** aux couleurs de Pousse & Co pour gagner du temps et rester cohérente.\n\n## Les contenus générés avec l'IA\n\nLes outils d'IA peuvent aider à trouver des idées, rédiger des légendes ou créer des visuels. Clara les utilise comme **assistants**, en relisant et en personnalisant : les contenus doivent rester **authentiques**, exacts (conseils botaniques vérifiés) et fidèles à sa voix. Certaines plateformes demandent d'**indiquer** les contenus réalistes générés ou fortement modifiés par l'IA : elle respecte ces règles.\n\n## Les directs\n\nLes **lives** (vidéos en direct) créent une relation forte : questions-réponses, démonstration d'un rempotage, présentation des nouveautés. Clara annonce ses lives à l'avance et prévoit un fil conducteur.\n\n## À retenir\n\n- Les carrousels sont idéaux pour les contenus pédagogiques et souvent enregistrés.\n- Les photos réussies reposent sur la lumière, un fond simple, la composition et la cohérence.\n- Les stories servent le quotidien, l'interaction, les annonces et les liens ; les meilleures vont à la une.\n- L'IA assiste la création sans remplacer l'authenticité ; les lives renforcent la relation.\n\n## Exercices\n\n### Exercice 1 — Concevoir des stories interactives\n\nProposez une séquence de quatre stories pour promouvoir l'atelier de rempotage du samedi.\n\n```solution-text\nStory 1 : vidéo de l'atelier précédent avec des participants souriants (avec leur accord) ; texte\n« Samedi, on rempote ensemble ! ».\nStory 2 : sondage « Vous avez déjà rempoté une plante ? Oui / Jamais osé ».\nStory 3 : informations pratiques (date, heure, durée, prix, ce qui est fourni) et question « Une question\nsur l'atelier ? ».\nStory 4 : compte à rebours ou « Plus que 4 places » avec lien de réservation.\nPuis ajout de la séquence aux stories à la une « Ateliers ».\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "77e36ab2-d4f9-5d9f-b1bd-c1e4b5663bf1",
+     "slug": "algorithmes",
+     "title": "Comprendre les algorithmes",
+     "summary": "Principes, bonnes et mauvaises pratiques.",
+     "content_md": "## Comprendre les algorithmes\n\nLes plateformes ne montrent pas tous les contenus à tout le monde : des **algorithmes de recommandation** choisissent ce que chaque utilisateur voit, en fonction de ce qui est susceptible de l'intéresser.\n\n## Les grands principes\n\nLes algorithmes évoluent en permanence et leurs détails ne sont pas publics, mais les plateformes communiquent sur des principes généraux. Ils s'appuient notamment sur :\n\n- l'**intérêt de l'utilisateur** : ses interactions passées, les sujets qu'il consulte ;\n- l'**engagement** suscité par le contenu : temps de visionnage, vidéos regardées jusqu'au bout ou revues, commentaires, partages, enregistrements ;\n- la **relation** entre l'utilisateur et le compte : messages, interactions régulières ;\n- la **pertinence** du contenu : sujet, mots-clés, texte, sous-titres ;\n- la **fraîcheur** : les contenus récents sont souvent favorisés.\n\nSur les formats de découverte (vidéos courtes), un contenu peut être montré à des personnes qui ne suivent pas le compte : sa diffusion dépend de leurs réactions.\n\n## Ce qui aide vraiment\n\nPlutôt que de chercher des « astuces », Clara se concentre sur ce qui est durable :\n\n- créer des contenus qui **retiennent l'attention** jusqu'au bout ;\n- provoquer des **interactions sincères** (questions ouvertes, contenus utiles à enregistrer ou à partager) ;\n- publier **régulièrement** ;\n- utiliser les **formats** mis en avant par chaque plateforme ;\n- **répondre** aux commentaires ;\n- rester **cohérente** dans ses sujets pour que la plateforme comprenne à qui montrer ses contenus.\n\n## Les pratiques à éviter\n\n- **Acheter des abonnés** ou des interactions : contraire aux règles des plateformes, ces faux comptes faussent les statistiques et dégradent la diffusion.\n- Les **pods d'engagement** artificiels et les commentaires automatiques.\n- Les accroches trompeuses (« appâts à clics ») qui déçoivent.\n- Demander explicitement des interactions sans contrepartie de valeur (« Likez si… »).\n- Reprendre des contenus d'autres créateurs sans autorisation.\n\nCes pratiques peuvent conduire à une **réduction de visibilité**, voire à la suspension du compte.\n\n## Les règles communautaires\n\nChaque plateforme publie des **règles communautaires** (contenus interdits, droits d'auteur, contenus commerciaux, santé). Un contenu qui les enfreint peut être supprimé ou moins diffusé. Clara évite par exemple les affirmations de santé non prouvées (« cette plante purifie l'air de votre appartement » doit être nuancé selon les connaissances disponibles).\n\n## Tester et apprendre\n\nPuisque les algorithmes évoluent, la meilleure méthode est l'**expérimentation** : Clara teste différents formats, accroches, longueurs et horaires, et observe ses statistiques. Elle change **un élément à la fois** pour savoir ce qui fait la différence.\n\n## À retenir\n\n- Les algorithmes recommandent les contenus selon l'intérêt de l'utilisateur, l'engagement, la relation, la pertinence et la fraîcheur.\n- Ce qui aide durablement : contenus captivants, interactions sincères, régularité, formats adaptés, cohérence.\n- Achat d'abonnés, faux engagement et appâts à clics sont à proscrire.\n- On respecte les règles communautaires et on teste en changeant un élément à la fois.\n\n## Exercices\n\n### Exercice 1 — Analyser une vidéo peu diffusée\n\nUne vidéo de Clara a été vue 300 fois alors que ses vidéos atteignent habituellement 3 000 vues. Les statistiques montrent que 70 % des spectateurs ont quitté la vidéo dans les 2 premières secondes. Que conclure et que changer ?\n\n```solution-text\nLe problème vient de l'accroche : les spectateurs ne sont pas retenus au début, donc la plateforme diffuse\npeu la vidéo. Clara doit montrer immédiatement le sujet ou le résultat (avant/après dès la première\nseconde), ajouter un texte accrocheur à l'écran, supprimer une introduction trop lente (« Bonjour à tous,\naujourd'hui… ») et retester une nouvelle version, en ne changeant que l'accroche pour mesurer l'effet.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "e061753c-7646-5dcd-a979-6c63d9aaed76",
+    "title": "Quiz — Créer des contenus",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "70e09859-7de7-5685-875e-6976a11ca3f1",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel format est le plus mis en avant pour toucher de nouvelles personnes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7d9492ed-577d-5839-a1f8-0a397e0feed9",
+        "position": 1,
+        "label": "Le texte long"
+       },
+       {
+        "id": "a0fd4c9c-a294-5d80-9980-871a1ce53308",
+        "position": 2,
+        "label": "La vidéo courte verticale"
+       },
+       {
+        "id": "0fb47864-1875-5c32-91c0-a9b24c3d4878",
+        "position": 3,
+        "label": "Le PDF"
+       },
+       {
+        "id": "8c1e868a-ac62-5a21-b8a2-b33c3e50c75b",
+        "position": 4,
+        "label": "L'email"
+       }
+      ],
+      "correct": [
+       "a0fd4c9c-a294-5d80-9980-871a1ce53308"
+      ],
+      "explanation": "Reels, TikTok et Shorts peuvent être montrés à des non-abonnés."
+     },
+     {
+      "id": "0b72beb1-e0e5-572d-a255-abfb6490739a",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que doivent montrer les premières secondes d'une vidéo courte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "81361591-96ea-52e8-9ac8-adfef63a60b9",
+        "position": 1,
+        "label": "Le logo pendant 5 secondes"
+       },
+       {
+        "id": "81d5d883-3dc3-5115-b102-beaec5c5e7c5",
+        "position": 2,
+        "label": "Le sujet ou le résultat"
+       },
+       {
+        "id": "194c2daf-d0d9-5792-92bb-04f172154954",
+        "position": 3,
+        "label": "Une longue introduction"
+       },
+       {
+        "id": "1e775137-b187-5784-b30d-b45ceb1eb148",
+        "position": 4,
+        "label": "Un écran noir"
+       }
+      ],
+      "correct": [
+       "81d5d883-3dc3-5115-b102-beaec5c5e7c5"
+      ],
+      "explanation": "L'accroche immédiate retient l'attention."
+     },
+     {
+      "id": "376599b2-e742-57d5-be9a-32b22ec96ed1",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Que faut-il pour tourner avec un smartphone ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "28952d08-a89e-5433-825d-519750d4310f",
+        "position": 1,
+        "label": "Filmer en vertical"
+       },
+       {
+        "id": "972e0bfc-d01d-5bef-8165-9787664bce6b",
+        "position": 2,
+        "label": "De la lumière naturelle"
+       },
+       {
+        "id": "63f40ae6-47b4-5aa5-987a-b0de5b1c382e",
+        "position": 3,
+        "label": "Stabiliser le téléphone"
+       },
+       {
+        "id": "a5f692f2-0f10-55f0-9e0e-dea00e561f37",
+        "position": 4,
+        "label": "Une caméra de cinéma"
+       }
+      ],
+      "correct": [
+       "28952d08-a89e-5433-825d-519750d4310f",
+       "972e0bfc-d01d-5bef-8165-9787664bce6b",
+       "63f40ae6-47b4-5aa5-987a-b0de5b1c382e"
+      ],
+      "explanation": "Un smartphone suffit avec de bonnes conditions de tournage."
+     },
+     {
+      "id": "9949bd4c-713c-5109-aadf-0ed30ab862f0",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle musique utiliser pour un compte professionnel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7201f120-9f95-50f9-ad5f-06786090d1bc",
+        "position": 1,
+        "label": "N'importe quel morceau célèbre"
+       },
+       {
+        "id": "ac5b1445-2ffe-5ad9-8ef1-10c0b6ce27aa",
+        "position": 2,
+        "label": "Les bibliothèques prévues pour un usage commercial ou des musiques libres de droits"
+       },
+       {
+        "id": "ca737051-c2fe-5f1b-9537-b502ae432f68",
+        "position": 3,
+        "label": "La radio"
+       },
+       {
+        "id": "082587f7-d589-52d6-94a9-4913cc5c9b66",
+        "position": 4,
+        "label": "Aucune règle"
+       }
+      ],
+      "correct": [
+       "ac5b1445-2ffe-5ad9-8ef1-10c0b6ce27aa"
+      ],
+      "explanation": "Certaines musiques populaires ne sont pas autorisées pour un usage commercial."
+     },
+     {
+      "id": "60aba9e1-1be6-5741-8566-bcc909586a42",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Pourquoi les carrousels pédagogiques fonctionnent-ils bien ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1707175f-9207-5814-a0d9-cb085183a662",
+        "position": 1,
+        "label": "Ils sont courts"
+       },
+       {
+        "id": "e78f9a43-26fe-5eca-ba20-c321eb21a5a8",
+        "position": 2,
+        "label": "Ils sont souvent enregistrés, ce qui favorise leur diffusion"
+       },
+       {
+        "id": "029a11ea-93e4-549b-919b-b8a3c5374863",
+        "position": 3,
+        "label": "Ils sont gratuits"
+       },
+       {
+        "id": "602bfc56-72ea-5ee0-8027-c77b0bedab2e",
+        "position": 4,
+        "label": "Ils sont obligatoires"
+       }
+      ],
+      "correct": [
+       "e78f9a43-26fe-5eca-ba20-c321eb21a5a8"
+      ],
+      "explanation": "Un message par diapositive et une première diapositive accrocheuse."
+     },
+     {
+      "id": "441e8360-5207-546e-8f87-c050e7d2530d",
+      "position": 6,
+      "kind": "single",
+      "prompt": "À quoi servent particulièrement les stories ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c8b2cc0f-3947-5e71-826f-724220709102",
+        "position": 1,
+        "label": "Aux contenus permanents uniquement"
+       },
+       {
+        "id": "03663711-cd79-5e78-8490-5e82087456d4",
+        "position": 2,
+        "label": "Au quotidien, à l'interaction et aux annonces"
+       },
+       {
+        "id": "3dc5d23a-6e7b-5722-bfbc-1540532e3096",
+        "position": 3,
+        "label": "Aux contrats"
+       },
+       {
+        "id": "09482549-4275-58dd-8d8e-8e7b1cdd3d1c",
+        "position": 4,
+        "label": "À la facturation"
+       }
+      ],
+      "correct": [
+       "03663711-cd79-5e78-8490-5e82087456d4"
+      ],
+      "explanation": "Sondages, quiz et questions favorisent l'interaction."
+     },
+     {
+      "id": "618498e8-4e98-58b6-ab8f-29f416238b01",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment utiliser l'IA pour créer des contenus ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "14622187-1d39-57ae-8886-e2355e0b196a",
+        "position": 1,
+        "label": "En publiant sans relire"
+       },
+       {
+        "id": "6a859e33-3c61-573c-82bb-61f25b734191",
+        "position": 2,
+        "label": "Comme assistant, en relisant et en personnalisant"
+       },
+       {
+        "id": "ae7bd776-88ce-5bbb-b9f1-ebbbbfba5409",
+        "position": 3,
+        "label": "Jamais"
+       },
+       {
+        "id": "f920762b-8635-5e8a-89fb-7efffd06b651",
+        "position": 4,
+        "label": "Pour copier d'autres comptes"
+       }
+      ],
+      "correct": [
+       "6a859e33-3c61-573c-82bb-61f25b734191"
+      ],
+      "explanation": "Les contenus doivent rester authentiques et exacts."
+     },
+     {
+      "id": "83a26bd5-cf78-513c-88a5-1ddc1148dff3",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Sur quoi s'appuient notamment les algorithmes de recommandation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f345f194-4a75-5aba-8553-3330b177b442",
+        "position": 1,
+        "label": "Le prix des produits"
+       },
+       {
+        "id": "f257144e-19cc-50b4-a182-71535a99fdbf",
+        "position": 2,
+        "label": "L'intérêt de l'utilisateur et l'engagement suscité"
+       },
+       {
+        "id": "14c8f56b-3817-5d4f-9669-13014726f0a4",
+        "position": 3,
+        "label": "La taille de l'entreprise"
+       },
+       {
+        "id": "20a93dba-bda5-5323-8afd-71327277465a",
+        "position": 4,
+        "label": "Le hasard total"
+       }
+      ],
+      "correct": [
+       "f257144e-19cc-50b4-a182-71535a99fdbf"
+      ],
+      "explanation": "La relation, la pertinence et la fraîcheur comptent aussi."
+     },
+     {
+      "id": "898827b9-4dbe-5056-b704-73808eefee05",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Pourquoi ne pas acheter d'abonnés ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "12e5322c-c78b-5289-a4cd-f03d9f51c000",
+        "position": 1,
+        "label": "C'est trop cher"
+       },
+       {
+        "id": "5680fd3f-c0d0-5c5c-b450-e1b8970c7a7f",
+        "position": 2,
+        "label": "C'est contraire aux règles et fausse les statistiques et la diffusion"
+       },
+       {
+        "id": "b24733ad-6466-59d9-8b72-be7b7dcc1b73",
+        "position": 3,
+        "label": "C'est obligatoire"
+       },
+       {
+        "id": "5bfa1d92-86f6-5f26-b9b1-a48a0e95e343",
+        "position": 4,
+        "label": "Les abonnés achetés achètent beaucoup"
+       }
+      ],
+      "correct": [
+       "5680fd3f-c0d0-5c5c-b450-e1b8970c7a7f"
+      ],
+      "explanation": "Les faux comptes n'interagissent pas et dégradent la visibilité."
+     },
+     {
+      "id": "b1183e17-a3aa-507f-9b7f-98766d71883d",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Pour savoir ce qui améliore les résultats, il vaut mieux changer un seul élément à la fois.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d537e27e-b918-5d54-8830-65f937a2670f",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "1daad6cc-33e7-585c-afe4-2fe7ee19e820",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "d537e27e-b918-5d54-8830-65f937a2670f"
+      ],
+      "explanation": "Vrai : sinon, on ne sait pas quel changement a fait la différence."
+     }
+    ]
+   }
+  },
+  {
+   "id": "02fea49e-8086-56e2-a8de-3e71206f389f",
+   "position": 4,
+   "title": "Communauté et visibilité",
+   "description": "Animation, créateurs et publicité.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "19f4d051-ce12-53b7-8f25-3ec081ac5b87",
+     "slug": "communaute",
+     "title": "Animer sa communauté",
+     "summary": "Réponses, interactions, concours, critiques.",
+     "content_md": "## Animer sa communauté\n\nPublier ne suffit pas : les réseaux sociaux sont des espaces d'**échange**. Une communauté active et fidèle naît des interactions.\n\n## Répondre aux commentaires et messages\n\n- Répondre **rapidement** (dans la journée si possible), en particulier dans les premières heures après une publication.\n- **Personnaliser** : utiliser le prénom, reprendre la question.\n- **Poser une question** en retour pour prolonger l'échange.\n- Remercier les compliments, répondre aux questions avec précision.\n- Orienter les demandes complexes vers les **messages privés** ou le téléphone.\n\n```text\nCommentaire : « Ma calathea a les feuilles qui s'enroulent, une idée ? »\nRéponse : « Bonjour Sophie ! Les feuilles qui s'enroulent sont souvent un signe de soif ou d'air trop sec\n🌿 Elle est près d'un radiateur ? Si oui, éloignez-la et brumisez un peu ses feuilles. Vous pouvez aussi\nm'envoyer une photo en message, je regarderai ! »\n```\n\n## Créer de l'interaction\n\n- Poser des **questions** ouvertes dans les publications.\n- Utiliser les outils interactifs des **stories** (sondages, quiz, questions).\n- Organiser des **sessions de questions-réponses** ou des lives.\n- **Valoriser** les clients : repartager leurs photos (avec leur accord), créer un hashtag de marque (#mapousseandco).\n- Proposer des **défis** simples (« Montrez-nous votre coin plantes »).\n\n## Les concours\n\nUn **concours** peut générer de la visibilité, mais il faut respecter :\n\n- les **règles de la plateforme** (beaucoup interdisent d'obliger à partager le contenu sur son propre profil ou à identifier des amis de façon trompeuse ; vérifier les règles en vigueur) ;\n- la **réglementation** : en France, les jeux et concours doivent respecter le principe de gratuité et des règles de loyauté, avec un **règlement** accessible précisant notamment l'organisateur, les conditions de participation, les dotations, les modalités de désignation des gagnants et le traitement des données ;\n- le **RGPD** pour les données des participants.\n\nClara privilégie les concours qui attirent sa **cible** (gagner un atelier ou une plante), plutôt que des chasseurs de cadeaux.\n\n## Les commentaires négatifs\n\nUne critique publique est une occasion de montrer son sérieux :\n\n1. Ne pas répondre à chaud ; ne jamais supprimer une critique légitime.\n2. Remercier et reconnaître le problème.\n3. Proposer une solution, puis poursuivre en message privé.\n4. Rester courtois en toutes circonstances.\n\n```text\n« Bonjour Thomas, merci pour votre retour et désolée que votre ficus ait perdu ses feuilles après l'achat.\nC'est parfois un stress lié au changement d'environnement, mais nous voulons vérifier avec vous :\nje vous écris en message pour trouver une solution. »\n```\n\n## Les trolls et contenus inacceptables\n\nLes insultes, propos haineux, spams et contenus illégaux peuvent être **masqués, supprimés et signalés**, et leurs auteurs bloqués. Clara définit une **charte de modération** simple, affichée si besoin.\n\n## À retenir\n\n- On répond rapidement, de façon personnalisée, et on prolonge l'échange.\n- Questions, outils interactifs, lives, valorisation des clients et défis créent de l'interaction.\n- Les concours respectent les règles des plateformes, la réglementation et le RGPD.\n- Les critiques légitimes reçoivent une réponse courtoise et une solution ; les contenus inacceptables sont modérés.\n\n## Exercices\n\n### Exercice 1 — Répondre à une critique\n\nUne cliente commente : « Atelier trop cher pour ce que c'est, on était beaucoup trop nombreux. » Rédigez la réponse de Clara.\n\n```solution-text\n« Bonjour Camille, merci d'avoir pris le temps de nous faire ce retour, et je suis désolée que l'atelier\nn'ait pas été à la hauteur de vos attentes. Vous avez raison sur le nombre de participants : nous allons\nlimiter les prochains ateliers à 10 personnes pour que chacun soit bien accompagné. Je vous envoie un\nmessage pour en parler et vous proposer de revenir à un prochain atelier. »\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "98b4a551-9c95-53c0-967e-dbc941848664",
+     "slug": "createurs",
+     "title": "Collaborer avec des créateurs",
+     "summary": "Choix, cadre légal, brief.",
+     "content_md": "## Collaborer avec des créateurs\n\nLes **créateurs de contenu** (influenceurs) disposent d'une audience qui leur fait confiance. Collaborer avec eux permet de toucher de nouvelles personnes de façon authentique.\n\n## Micro et nano-influenceurs\n\nPour une petite entreprise, les créateurs avec une audience **modeste mais engagée et ciblée** sont souvent plus pertinents que les célébrités :\n\n| Type | Taille d'audience (ordre de grandeur) | Intérêt |\n|---|---|---|\n| Nano | Quelques milliers d'abonnés | Grande proximité, coûts faibles, souvent locaux |\n| Micro | Quelques dizaines de milliers | Expertise reconnue dans une niche, bon engagement |\n| Macro et célébrités | Centaines de milliers et plus | Grande portée, coûts élevés, audience moins ciblée |\n\nClara cherche des créateurs **nantais** qui parlent de décoration, de plantes ou de vie locale.\n\n## Choisir les bons créateurs\n\nLes critères :\n\n- **adéquation** de l'audience avec sa cible (lieu, centres d'intérêt) ;\n- **valeurs** et ton compatibles avec sa marque ;\n- **engagement** réel (commentaires authentiques, pas seulement un nombre d'abonnés) ;\n- **qualité** des contenus ;\n- **transparence** sur les partenariats passés ;\n- absence d'**audience artificielle** (croissance brutale suspecte, commentaires génériques).\n\n## Les formes de collaboration\n\n- **Envoi de produit** (sans obligation de publication, le créateur reste libre de son avis).\n- **Partenariat rémunéré** : contenu créé contre rémunération.\n- **Échange** : atelier offert contre un contenu.\n- **Codes promotionnels** ou liens d'affiliation pour mesurer les ventes.\n- **Co-création** : atelier animé ensemble, live commun.\n\n## Le cadre légal en France\n\nLa loi de 2023 encadrant l'**influence commerciale** impose notamment :\n\n- que la nature commerciale d'un contenu soit **clairement indiquée** (« publicité » ou « collaboration commerciale »), de façon explicite et lisible pendant toute la durée du contenu ;\n- un **contrat écrit** au-delà de certains seuils de rémunération ou d'avantages, avec des mentions obligatoires ;\n- l'**interdiction** de promouvoir certains produits ou pratiques (par exemple certains actes de chirurgie esthétique, les abstentions thérapeutiques) et l'encadrement d'autres secteurs ;\n- l'indication des images **retouchées** ou générées par IA dans certains cas.\n\nL'annonceur et le créateur peuvent être tenus **responsables** ensemble. Clara vérifie les règles à jour sur les sites officiels (economie.gouv.fr) avant chaque partenariat.\n\n## Le brief\n\n```text\nBrief – collaboration avec @nantes_deco\nObjectif : faire connaître les ateliers de rempotage auprès des Nantais de 25-40 ans\nLivrables : 1 Reel et 3 stories pendant l'atelier du 15 mars\nMessages clés : atelier convivial, accessible aux débutants, on repart avec sa plante\nLiberté créative : ton et format libres, avis sincère\nMentions obligatoires : « Collaboration commerciale avec @pousseandco_nantes »\nContrepartie : atelier offert + 150 € de rémunération (contrat écrit)\nMesure : code ATELIER10 et lien suivi\n```\n\n## Mesurer les résultats\n\nClara compare le coût de chaque collaboration à ses résultats : portée, nouveaux abonnés, utilisations du code, réservations. Elle construit des **relations durables** avec les créateurs qui fonctionnent.\n\n## À retenir\n\n- Les nano et micro-créateurs ciblés et engagés conviennent souvent mieux aux petites entreprises.\n- On les choisit selon l'adéquation de l'audience, les valeurs, l'engagement réel et la qualité.\n- La loi sur l'influence commerciale impose la mention claire des partenariats, des contrats écrits et des interdictions.\n- Un brief clair, la liberté créative et la mesure des résultats font une collaboration réussie.\n\n## Exercices\n\n### Exercice 1 — Évaluer un créateur\n\nUn créateur propose une collaboration : 80 000 abonnés, mais une dizaine de commentaires par publication, souvent des emojis génériques, et une audience majoritairement à l'étranger. Faut-il accepter pour Pousse & Co ?\n\n```solution-text\nNon, probablement pas : l'engagement est très faible par rapport à la taille de l'audience, les\ncommentaires génériques peuvent signaler une audience artificielle, et l'audience étrangère ne\ncorrespond pas à la cible nantaise de Clara. Un créateur local de quelques milliers d'abonnés très\nengagés serait plus pertinent et moins coûteux.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "cb61158e-d66e-5022-9ecd-f62541f8ea08",
+     "slug": "publicite",
+     "title": "La publicité sociale",
+     "summary": "Objectifs, ciblage, budget, mesure.",
+     "content_md": "## La publicité sur les réseaux sociaux\n\nLa portée **organique** (gratuite) est souvent limitée. La **publicité** permet de toucher précisément sa cible, même avec un petit budget, et d'accélérer les résultats.\n\n## Les avantages de la publicité sociale\n\n- **Ciblage précis** : zone géographique (rayon autour de la boutique), âge, centres d'intérêt, comportements, audiences personnalisées (visiteurs du site, clients).\n- **Budget maîtrisé** : quelques euros par jour suffisent pour tester.\n- **Objectifs variés** : notoriété, trafic, interactions, prospects, ventes.\n- **Mesure** précise des résultats.\n\n## Les objectifs de campagne\n\nLes plateformes publicitaires (par exemple le gestionnaire de publicités de Meta pour Instagram et Facebook, TikTok Ads, LinkedIn Ads) proposent de choisir un **objectif**, qui oriente la diffusion :\n\n| Objectif | Usage pour Pousse & Co |\n|---|---|\n| Notoriété / couverture | Faire connaître la boutique dans un rayon de 10 km |\n| Trafic | Amener des visiteurs sur la page des ateliers |\n| Interactions | Augmenter l'engagement sur un contenu |\n| Prospects | Recueillir des inscriptions (formulaire) |\n| Ventes | Générer des achats sur la boutique en ligne |\n\n## La structure d'une campagne\n\n```text\nCampagne : objectif (ex. trafic vers la page ateliers)\n  └─ Ensemble de publicités : audience, emplacements, budget, calendrier\n       └─ Publicités : visuels ou vidéos, textes, appel à l'action, lien\n```\n\n## Le ciblage\n\nClara teste deux audiences :\n\n- **Audience A** : personnes de 25 à 45 ans dans un rayon de 10 km autour de Nantes, intéressées par la décoration intérieure et les plantes.\n- **Audience B** : audience **similaire** à ses clients et à ses abonnés les plus engagés (selon les outils disponibles et dans le respect des règles de confidentialité).\n\n## Booster une publication\n\nL'option la plus simple consiste à **booster** une publication qui fonctionne déjà bien en organique : un Reel qui a beaucoup plu est mis en avant auprès d'une audience choisie. Pour des objectifs précis (ventes), le gestionnaire de publicités offre plus de contrôle.\n\n## Le budget et le test\n\nClara commence avec un budget modeste (par exemple 5 € par jour pendant deux semaines), teste plusieurs **visuels** et **messages**, puis concentre le budget sur ce qui fonctionne. Elle laisse aux campagnes le temps de se stabiliser avant de juger.\n\n## Mesurer les résultats\n\nLes indicateurs clés : **coût par mille impressions** (CPM), **taux de clic** (CTR), **coût par clic** (CPC), **coût par résultat** (par réservation), et surtout le **retour sur investissement** :\n\n```text\nBudget : 140 € sur deux semaines\nRéservations d'ateliers attribuées à la campagne : 9 à 35 € = 315 €\nCoût par réservation : 140 / 9 ≈ 15,60 €\n```\n\nPour mesurer les conversions sur son site, Clara utilise les outils de suivi des plateformes (pixel, API de conversion) dans le respect du **consentement** aux cookies.\n\n## Les règles publicitaires\n\nLes publicités doivent respecter les **politiques publicitaires** des plateformes (contenus interdits, catégories restreintes) et le droit de la consommation (pas de pratiques commerciales trompeuses).\n\n## À retenir\n\n- La publicité sociale offre un ciblage précis, un budget maîtrisé et une mesure fine.\n- On choisit un objectif de campagne aligné sur l'objectif business.\n- Une campagne se structure en campagne, ensembles de publicités et publicités ; booster est la solution la plus simple.\n- On teste avec un petit budget, on mesure le coût par résultat et le retour sur investissement, dans le respect des règles.\n\n## Exercices\n\n### Exercice 1 — Calculer des indicateurs\n\nUne campagne a coûté 200 €, généré 40 000 impressions, 800 clics et 12 ventes de 45 € en moyenne. Calculez le CPM, le CTR, le CPC, le coût par vente et le chiffre d'affaires généré.\n\n```solution-text\nCPM = 200 / 40 000 x 1 000 = 5 €.\nCTR = 800 / 40 000 = 2 %.\nCPC = 200 / 800 = 0,25 €.\nCoût par vente = 200 / 12 ≈ 16,67 €.\nChiffre d'affaires = 12 x 45 = 540 €. La rentabilité dépend ensuite de la marge sur ces ventes.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "415833ff-8085-522b-b340-ce1d1e89c5be",
+    "title": "Quiz — Communauté et visibilité",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "956dd7b1-123e-54bb-a1ed-bc505496fd5d",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Comment répondre aux commentaires ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b3ca4165-4d9b-5ef6-816c-aa3de047b6ee",
+        "position": 1,
+        "label": "Jamais"
+       },
+       {
+        "id": "a54d8acc-fabe-5f1f-9e5a-8e3ad72b87ea",
+        "position": 2,
+        "label": "Rapidement, de façon personnalisée, en prolongeant l'échange"
+       },
+       {
+        "id": "9da19d97-5c49-56eb-99f2-fdcea5b7a280",
+        "position": 3,
+        "label": "Avec un message identique pour tous"
+       },
+       {
+        "id": "86fcf9ff-7da7-5d15-972e-ff738caf6245",
+        "position": 4,
+        "label": "Uniquement aux compliments"
+       }
+      ],
+      "correct": [
+       "a54d8acc-fabe-5f1f-9e5a-8e3ad72b87ea"
+      ],
+      "explanation": "Les réponses créent la relation et la communauté."
+     },
+     {
+      "id": "6714ccef-d108-5887-8573-f214ef7c43dd",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que faire face à une critique légitime ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "240627e3-e645-5266-a8fe-9cc2ca24480e",
+        "position": 1,
+        "label": "La supprimer"
+       },
+       {
+        "id": "3853da3c-e1c0-5409-8a40-6dd2df97f177",
+        "position": 2,
+        "label": "Remercier, reconnaître, proposer une solution, poursuivre en privé"
+       },
+       {
+        "id": "cf810148-f90b-574e-b1d8-e00d2d3201fb",
+        "position": 3,
+        "label": "Attaquer le client"
+       },
+       {
+        "id": "7afa8d5d-4536-52ee-962f-af20243cc407",
+        "position": 4,
+        "label": "L'ignorer"
+       }
+      ],
+      "correct": [
+       "3853da3c-e1c0-5409-8a40-6dd2df97f177"
+      ],
+      "explanation": "Une critique bien traitée montre le sérieux de l'entreprise."
+     },
+     {
+      "id": "72b0800b-bec5-5989-b12a-7122444e0f85",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que faut-il pour un concours conforme ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "05f000ed-6cf3-5eac-b10e-bebbcd757293",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "c3c10788-02a5-50de-882f-dc4a8619b28b",
+        "position": 2,
+        "label": "Respecter les règles de la plateforme, un règlement et le RGPD"
+       },
+       {
+        "id": "a517f98d-11a3-5bc1-88a7-bcf1ed302892",
+        "position": 3,
+        "label": "Obliger à partager sur son profil"
+       },
+       {
+        "id": "1e0f26eb-343a-5d8e-a479-87ca6e24299f",
+        "position": 4,
+        "label": "Demander des coordonnées bancaires"
+       }
+      ],
+      "correct": [
+       "c3c10788-02a5-50de-882f-dc4a8619b28b"
+      ],
+      "explanation": "Les règles des plateformes et la réglementation encadrent les concours."
+     },
+     {
+      "id": "1bb4fb33-0b50-503c-b24d-1f6c972e00fc",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Pourquoi les micro-créateurs conviennent-ils souvent aux petites entreprises ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a031d831-f17c-5cd9-b763-15a7b7c4d34e",
+        "position": 1,
+        "label": "Ils sont toujours gratuits"
+       },
+       {
+        "id": "7e1176c2-3ed3-5d1b-ba0d-f944fe88e687",
+        "position": 2,
+        "label": "Leur audience est ciblée et engagée, et les coûts sont plus faibles"
+       },
+       {
+        "id": "bd6ca70b-7725-5c56-991c-488294fff8cc",
+        "position": 3,
+        "label": "Ils ont des millions d'abonnés"
+       },
+       {
+        "id": "9fd499f7-abb5-5596-88cd-889aec563107",
+        "position": 4,
+        "label": "Ils n'ont pas besoin de contrat"
+       }
+      ],
+      "correct": [
+       "7e1176c2-3ed3-5d1b-ba0d-f944fe88e687"
+      ],
+      "explanation": "L'adéquation avec la cible compte plus que la taille."
+     },
+     {
+      "id": "3b3a1a11-8386-5026-b92e-ef518d2f272f",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quel signal peut indiquer une audience artificielle ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "af150018-d9e9-51fc-8102-05b7820fa991",
+        "position": 1,
+        "label": "Des commentaires précis et variés"
+       },
+       {
+        "id": "c1c20773-0b5a-5826-8702-92f9fd1ddd77",
+        "position": 2,
+        "label": "Beaucoup d'abonnés mais très peu de commentaires génériques"
+       },
+       {
+        "id": "d0b1b46b-d5f8-55b1-92c4-461f086413a2",
+        "position": 3,
+        "label": "Une audience locale"
+       },
+       {
+        "id": "4a43afbe-abd5-5811-99d4-1dbbe714fe62",
+        "position": 4,
+        "label": "Des contenus soignés"
+       }
+      ],
+      "correct": [
+       "c1c20773-0b5a-5826-8702-92f9fd1ddd77"
+      ],
+      "explanation": "On vérifie l'engagement réel avant toute collaboration."
+     },
+     {
+      "id": "11522e97-62f2-50d4-8a44-bdbb469b4858",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que prévoit la loi française sur l'influence commerciale ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "32faf2e2-3f0d-5a07-8663-ec79863564bc",
+        "position": 1,
+        "label": "Aucune règle"
+       },
+       {
+        "id": "a19624e3-5c12-5fc1-861c-83bee36a247a",
+        "position": 2,
+        "label": "Une mention claire de la nature commerciale du contenu, entre autres obligations"
+       },
+       {
+        "id": "25882877-ed9a-5a2e-981f-8fb64e3f2368",
+        "position": 3,
+        "label": "L'interdiction de toute collaboration"
+       },
+       {
+        "id": "4c2c7173-3472-5d2a-8568-dc6346f13999",
+        "position": 4,
+        "label": "Le paiement en espèces"
+       }
+      ],
+      "correct": [
+       "a19624e3-5c12-5fc1-861c-83bee36a247a"
+      ],
+      "explanation": "Des contrats écrits et des interdictions sectorielles s'appliquent aussi."
+     },
+     {
+      "id": "6b1bb7ca-e556-5a89-97fa-03c4057193e0",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Qu'est-ce que booster une publication ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e7ac48c4-5c15-52df-b68b-684ef35275cf",
+        "position": 1,
+        "label": "La supprimer"
+       },
+       {
+        "id": "bd915278-ca46-5082-a460-39d0876c3c29",
+        "position": 2,
+        "label": "La mettre en avant contre paiement auprès d'une audience choisie"
+       },
+       {
+        "id": "28493824-1010-5f5c-9257-ed3e5ebb6e65",
+        "position": 3,
+        "label": "La republier"
+       },
+       {
+        "id": "8c80d39e-c479-52e9-9cf4-788dcae159f4",
+        "position": 4,
+        "label": "La traduire"
+       }
+      ],
+      "correct": [
+       "bd915278-ca46-5082-a460-39d0876c3c29"
+      ],
+      "explanation": "C'est l'option publicitaire la plus simple."
+     },
+     {
+      "id": "53c492f2-be7e-5dcc-be9a-af4c1aed8c9b",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Budget 200 €, 800 clics : quel coût par clic ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "52d1a7a6-ea65-57db-b95e-016b4b9e62c1",
+        "position": 1,
+        "label": "0,25 €"
+       },
+       {
+        "id": "fdef5b98-6ada-5123-b20f-db904cb5e86e",
+        "position": 2,
+        "label": "4 €"
+       },
+       {
+        "id": "668c1bd4-3107-5659-a2cc-63410a99b274",
+        "position": 3,
+        "label": "2,50 €"
+       },
+       {
+        "id": "2f12e584-bbb3-5db3-a6fa-da31d19a219d",
+        "position": 4,
+        "label": "0,40 €"
+       }
+      ],
+      "correct": [
+       "52d1a7a6-ea65-57db-b95e-016b4b9e62c1"
+      ],
+      "explanation": "Le coût par clic se calcule ainsi : CPC = 200 / 800 = 0,25 €."
+     },
+     {
+      "id": "a06a9d09-0c05-58f4-b41e-6aeb51078d2a",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment démarrer la publicité avec un petit budget ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e45feb45-cad6-5d48-abec-11a414986030",
+        "position": 1,
+        "label": "Tout dépenser le premier jour"
+       },
+       {
+        "id": "466614a1-88be-56bf-90ca-ee1398d5790e",
+        "position": 2,
+        "label": "Tester plusieurs visuels et messages, puis concentrer le budget sur ce qui fonctionne"
+       },
+       {
+        "id": "83c469e1-31e8-5611-a8d5-9d40be3c231b",
+        "position": 3,
+        "label": "Ne jamais mesurer"
+       },
+       {
+        "id": "3cd2eedc-fd49-5d0f-bdf2-dbee4b2c2897",
+        "position": 4,
+        "label": "Cibler le monde entier"
+       }
+      ],
+      "correct": [
+       "466614a1-88be-56bf-90ca-ee1398d5790e"
+      ],
+      "explanation": "On laisse aussi aux campagnes le temps de se stabiliser."
+     },
+     {
+      "id": "6a8d320b-60d2-557f-8523-697e90c1e448",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Quels éléments structurent une campagne publicitaire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b6097d15-cacb-5e82-8918-1fab5577a1d7",
+        "position": 1,
+        "label": "La campagne et son objectif"
+       },
+       {
+        "id": "12039d64-cdf1-5819-bbf7-35dc1d6547ec",
+        "position": 2,
+        "label": "Les ensembles de publicités (audience, budget)"
+       },
+       {
+        "id": "9a042df4-c9e1-5656-9c13-177060f156be",
+        "position": 3,
+        "label": "Les publicités (visuels, textes)"
+       },
+       {
+        "id": "549d1a99-52b0-5514-b12b-47a0514f90be",
+        "position": 4,
+        "label": "Le mot de passe du compte"
+       }
+      ],
+      "correct": [
+       "b6097d15-cacb-5e82-8918-1fab5577a1d7",
+       "12039d64-cdf1-5819-bbf7-35dc1d6547ec",
+       "9a042df4-c9e1-5656-9c13-177060f156be"
+      ],
+      "explanation": "Cette structure permet de tester audiences et créations."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a669bc51-3bfd-50a4-8a4b-f75410765ccc",
+   "position": 5,
+   "title": "Mesurer et progresser",
+   "description": "Statistiques, crises, sécurité et mini-projet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "e1cf019b-41fc-5023-9130-0228347d2524",
+     "slug": "statistiques",
+     "title": "Analyser ses statistiques",
+     "summary": "Indicateurs, impact business, décisions.",
+     "content_md": "## Analyser ses statistiques\n\nLes **statistiques** (insights, analytics) des plateformes montrent ce qui fonctionne et ce qui ne fonctionne pas. Les analyser régulièrement permet d'améliorer sa stratégie au lieu de publier au hasard.\n\n## Les principaux indicateurs\n\n| Indicateur | Définition | Ce qu'il indique |\n|---|---|---|\n| **Portée / couverture** | Nombre de comptes différents ayant vu le contenu | Visibilité |\n| **Impressions / vues** | Nombre total d'affichages | Visibilité, répétition |\n| **Taux d'engagement** | Interactions / portée (ou / abonnés selon les méthodes) | Intérêt suscité |\n| **Commentaires, partages, enregistrements** | Interactions de qualité | Valeur perçue du contenu |\n| **Durée de visionnage, taux de rétention** | Part de la vidéo regardée | Capacité à retenir l'attention |\n| **Abonnés gagnés** | Nouveaux abonnés | Croissance de l'audience |\n| **Clics sur le lien, visites du profil** | Actions vers le site ou le profil | Trafic |\n| **Conversions** | Ventes, réservations attribuées | Impact business |\n\n## Le taux d'engagement\n\n```text\nTaux d'engagement (sur la portée) = (j'aime + commentaires + partages + enregistrements) / portée x 100\nReel « 3 plantes qui supportent l'oubli » : 4 200 de portée, 380 interactions → 9 %\n```\n\nLes méthodes de calcul varient : Clara utilise toujours la **même** pour comparer ses contenus entre eux.\n\n## Les indicateurs de vanité\n\nLe nombre d'abonnés ou de « j'aime » est flatteur mais ne dit pas tout. Clara relie ses statistiques à ses **objectifs** : pour remplir ses ateliers, les indicateurs importants sont les clics vers la page de réservation et les réservations attribuées à Instagram.\n\n## Mesurer l'impact sur l'activité\n\nPour relier les réseaux sociaux aux ventes, Clara utilise :\n\n- des **liens suivis** (avec paramètres UTM) vers son site, analysés dans son outil d'analyse web ;\n- des **codes promotionnels** spécifiques ;\n- la question « **Comment nous avez-vous connus ?** » en boutique et lors des réservations ;\n- les outils de **boutique** intégrés aux plateformes, le cas échéant.\n\n```text\nLien suivi :\nhttps://pousseandco.fr/ateliers?utm_source=instagram&utm_medium=social&utm_campaign=atelier_mars\n```\n\n## Le tableau de bord mensuel\n\nChaque mois, Clara remplit un tableau simple :\n\n```text\nMars – Instagram\nAbonnés : 2 450 (+180)\nPortée moyenne des Reels : 3 100 ; des carrousels : 1 400\nTaux d'engagement moyen : 6,5 %\nClics sur le lien : 310\nRéservations d'ateliers attribuées : 14 (sur 32)\nTop 3 des contenus : « 3 plantes qui supportent l'oubli », « Avant/après rempotage », « 5 erreurs d'arrosage »\nMoins bon contenu : publication promotionnelle sans conseil\n```\n\n## Tirer des enseignements\n\nL'analyse débouche sur des **décisions** :\n\n- quels **sujets** et **formats** fonctionnent le mieux ? En faire davantage ;\n- quels **horaires** donnent les meilleurs résultats ?\n- quels contenus génèrent des **actions** (clics, réservations) et pas seulement des vues ?\n- que tester le mois prochain ?\n\n## À retenir\n\n- Les statistiques montrent ce qui fonctionne : portée, engagement, rétention, abonnés, clics, conversions.\n- On calcule le taux d'engagement toujours avec la même méthode pour comparer.\n- On relie les statistiques aux objectifs et on se méfie des indicateurs de vanité.\n- Liens suivis, codes et question « comment nous avez-vous connus ? » mesurent l'impact business ; l'analyse débouche sur des décisions.\n\n## Exercices\n\n### Exercice 1 — Interpréter des statistiques\n\nCe mois-ci, les Reels de Clara ont une forte portée (5 000 en moyenne) mais génèrent peu de clics vers la page des ateliers, alors que ses carrousels touchent moins de monde (1 500) mais génèrent davantage de réservations. Que conclure et que faire ?\n\n```solution-text\nLes Reels sont efficaces pour la notoriété (découverte par de nouvelles personnes) ; les carrousels\nconvainquent davantage une audience déjà intéressée. Clara garde les deux : Reels pour attirer, carrousels\net stories pour convertir. Elle peut aussi ajouter aux Reels un appel à l'action plus clair vers les\nateliers, renvoyer vers un carrousel détaillé, et booster le carrousel qui convertit le mieux.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "13c624ca-645c-581d-aa0a-ed2eb6b58833",
+     "slug": "crise",
+     "title": "Crises et sécurité du compte",
+     "summary": "Réagir, protéger, prévenir.",
+     "content_md": "## Gérer une crise et protéger son compte\n\nUne publication mal comprise, un client mécontent très suivi, un piratage : une **crise** peut survenir sur les réseaux sociaux. Une bonne préparation limite les dégâts.\n\n## Les types de crise\n\n- **Critique virale** : un avis négatif ou une vidéo critique largement partagée.\n- **Erreur de communication** : une publication maladroite, une information fausse.\n- **Problème produit ou service** : une plante malade vendue à de nombreux clients, un atelier annulé.\n- **Piratage** du compte.\n- **Usurpation** : un faux compte qui imite la marque (arnaque à un faux concours, par exemple).\n\n## Réagir à une crise\n\n1. **Évaluer** rapidement : que se passe-t-il ? Quelle ampleur ? La critique est-elle fondée ?\n2. **Ne pas réagir à chaud**, mais ne pas tarder non plus : le silence peut être interprété comme du mépris.\n3. **Reconnaître** les faits si l'erreur est réelle, s'excuser sincèrement.\n4. **Expliquer** les mesures prises pour corriger.\n5. Répondre de façon **cohérente** sur toutes les plateformes.\n6. Poursuivre en **privé** avec les personnes concernées.\n7. **Tirer les leçons** : qu'est-ce qui doit changer ?\n\n```text\n« Plusieurs d'entre vous nous ont signalé des moucherons dans les terreaux vendus la semaine dernière.\nMerci de nous avoir prévenus et toutes nos excuses. Nous avons retiré ce lot de la vente et changé\nde fournisseur. Si vous avez acheté du terreau entre le 3 et le 9 mars, passez en boutique ou écrivez-nous :\nnous vous l'échangeons ou vous remboursons. »\n```\n\n## Ce qu'il ne faut pas faire\n\n- Supprimer les critiques légitimes.\n- Se justifier agressivement ou accuser les clients.\n- Publier une réponse sans l'avoir relue à tête reposée.\n- Continuer à publier des contenus promotionnels comme si de rien n'était pendant la crise.\n\n## Sécuriser son compte\n\n- **Mot de passe** robuste et unique, stocké dans un gestionnaire de mots de passe.\n- **Double authentification** activée (de préférence avec une application d'authentification).\n- Adresse email du compte **sécurisée** elle aussi.\n- **Accès partagés** via les outils de gestion des plateformes (rôles, accès délégués) plutôt qu'en partageant le mot de passe.\n- Méfiance face aux **messages frauduleux** (faux avertissement de violation des droits d'auteur, fausse offre de certification) qui cherchent à voler les identifiants.\n- **Retirer** les accès des prestataires ou collaborateurs qui ne travaillent plus avec l'entreprise.\n\n## En cas de piratage\n\nUtiliser immédiatement les procédures de **récupération** de la plateforme, changer les mots de passe (compte et email), prévenir sa communauté par les autres canaux, et signaler les publications frauduleuses.\n\n## Les faux comptes\n\nClara surveille les comptes qui imitent Pousse & Co, les **signale** à la plateforme et prévient sa communauté (« Nous n'organisons aucun concours demandant vos coordonnées bancaires »).\n\n## À retenir\n\n- Crises possibles : critique virale, erreur de communication, problème produit, piratage, usurpation.\n- On évalue, on reconnaît, on explique les mesures, on répond de façon cohérente et on tire les leçons.\n- On ne supprime pas les critiques légitimes et on n'attaque jamais les clients.\n- Mot de passe robuste, double authentification, accès délégués et vigilance face aux arnaques sécurisent le compte.\n\n## Exercices\n\n### Exercice 1 — Préparer une réponse\n\nUne vidéo d'un client affirmant que les plantes de Pousse & Co « meurent en une semaine » circule largement. Après vérification, il s'agit d'un cas isolé lié à un arrosage excessif. Comment Clara réagit-elle ?\n\n```solution-text\nElle répond rapidement, calmement et sans accuser le client : elle le remercie, se dit désolée pour sa\nplante, propose de l'aider en message (diagnostic, remplacement si un défaut est avéré) et partage, sans\npolémique, une ressource utile sur l'arrosage. Elle peut publier un contenu pédagogique sur les causes\nfréquentes de dépérissement après un achat, et rappeler sa politique de conseil et de garantie. Elle\nreste courtoise même si les commentaires sont vifs et modère uniquement les propos injurieux.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "3b6ca363-8859-5105-bbf3-5d536ced1d65",
+     "slug": "mini-projet",
+     "title": "Mini-projet : votre stratégie",
+     "summary": "Trois mois de stratégie social media.",
+     "content_md": "## Le mini-projet\n\nVous allez construire la **stratégie social media sur trois mois** d'une entreprise : Pousse & Co, votre propre activité ou une entreprise que vous connaissez. Comptez deux à trois heures.\n\n## Étape 1 : objectifs et cible\n\n- Définissez deux objectifs **SMART** et leurs indicateurs.\n- Construisez deux **personas**.\n- Formulez la **proposition de valeur** en une phrase.\n\n## Étape 2 : plateformes et profil\n\n- Choisissez une à trois plateformes et justifiez.\n- Rédigez la **biographie** du profil principal et la liste des stories à la une.\n\n## Étape 3 : ligne éditoriale\n\n- Définissez trois ou quatre **piliers** avec leur répartition.\n- Décrivez le **ton** et l'identité visuelle.\n- Proposez deux **formats récurrents**.\n\n## Étape 4 : calendrier et contenus\n\n- Construisez le **calendrier** d'un mois (rythme réaliste, temps forts).\n- Rédigez **trois contenus complets** : le scénario d'une vidéo courte, un carrousel (texte de chaque diapositive) et une légende avec appel à l'action.\n\n## Étape 5 : communauté et partenariats\n\n- Rédigez des règles d'**animation** et de **modération**.\n- Proposez une **collaboration** avec un créateur (brief, mentions légales).\n\n## Étape 6 : publicité et mesure\n\n- Proposez une petite **campagne** (objectif, audience, budget, indicateurs).\n- Construisez le **tableau de bord mensuel**.\n\n## À retenir\n\n- Une stratégie relie objectifs, cible, plateformes, ligne éditoriale, contenus, communauté et mesure.\n- Elle doit être réaliste par rapport au temps et au budget disponibles.\n- La mesure régulière permet de l'ajuster.\n\n## Corrigé indicatif\n\n```solution-text\nUne stratégie réussie contient : des objectifs SMART reliés à l'activité (réservations, ventes, demandes\nde devis) et non seulement aux abonnés ; des personas fondés sur des données réelles ; un choix de\nplateformes justifié par la cible ; un profil optimisé ; des piliers où la valeur domine la promotion ;\nun ton défini ; un calendrier tenable avec les temps forts ; des contenus avec accroche forte, sous-titres\net appel à l'action ; des règles de réponse et de modération ; une collaboration conforme à la loi sur\nl'influence commerciale (mention claire, contrat) ; une campagne test à petit budget avec coût par\nrésultat ; un tableau de bord relié aux objectifs.\nErreurs fréquentes : trop de plateformes, rythme intenable, contenus uniquement promotionnels, absence de\nmesure de l'impact business.\n```\n\nBravo : vous savez utiliser les réseaux sociaux de façon stratégique pour développer votre activité.",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "b8af12eb-0258-5594-9e55-6d41b1fccb4d",
+    "title": "Quiz — Mesurer et progresser",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "f5e0c2b5-073f-51e1-82b7-44f7a36b2fec",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que mesure la portée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fe94718a-aab5-515b-aa89-fac8dce679ff",
+        "position": 1,
+        "label": "Le nombre de ventes"
+       },
+       {
+        "id": "c2b43371-e1fc-5073-8523-c1fe4050cbd1",
+        "position": 2,
+        "label": "Le nombre de comptes différents ayant vu le contenu"
+       },
+       {
+        "id": "7d020ac9-28ce-5dc6-b046-252d19c0a428",
+        "position": 3,
+        "label": "Le nombre de commentaires"
+       },
+       {
+        "id": "e09871f8-3a4c-5a1a-b89e-0187f5ff125d",
+        "position": 4,
+        "label": "Le chiffre d'affaires"
+       }
+      ],
+      "correct": [
+       "c2b43371-e1fc-5073-8523-c1fe4050cbd1"
+      ],
+      "explanation": "Les impressions comptent, elles, tous les affichages."
+     },
+     {
+      "id": "22042872-6d26-58cc-9d16-b7fb2c21269d",
+      "position": 2,
+      "kind": "single",
+      "prompt": "380 interactions pour 4 200 de portée : quel taux d'engagement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e4a622dd-e326-5591-8bfe-952aa086c54e",
+        "position": 1,
+        "label": "Environ 9 %"
+       },
+       {
+        "id": "eb07f010-c059-5eea-b090-f8b50f071340",
+        "position": 2,
+        "label": "38 %"
+       },
+       {
+        "id": "48898acd-ec55-5096-97dd-157f4d87d0ed",
+        "position": 3,
+        "label": "4,2 %"
+       },
+       {
+        "id": "92977d6f-aa10-5964-857b-5a9ba9c25895",
+        "position": 4,
+        "label": "0,9 %"
+       }
+      ],
+      "correct": [
+       "e4a622dd-e326-5591-8bfe-952aa086c54e"
+      ],
+      "explanation": "Interactions divisées par la portée : 380 / 4 200 x 100 ≈ 9 %."
+     },
+     {
+      "id": "7ad64a24-d900-52c3-abe4-e39de1a9ed7d",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un indicateur de vanité ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c895e521-a1c9-5431-9241-f5ed590b5ebf",
+        "position": 1,
+        "label": "Un indicateur flatteur mais peu relié aux objectifs"
+       },
+       {
+        "id": "a9de7b9e-4b2e-547e-a0c8-349f7d163afb",
+        "position": 2,
+        "label": "Le chiffre d'affaires"
+       },
+       {
+        "id": "46f5afd8-66c0-5ca9-b720-5517ae3130db",
+        "position": 3,
+        "label": "Le taux de conversion"
+       },
+       {
+        "id": "17054e01-6fb4-5428-8b9a-7a4bad7569b3",
+        "position": 4,
+        "label": "Le coût par réservation"
+       }
+      ],
+      "correct": [
+       "c895e521-a1c9-5431-9241-f5ed590b5ebf"
+      ],
+      "explanation": "Le nombre d'abonnés seul ne dit pas si l'activité progresse."
+     },
+     {
+      "id": "53caef03-c3c6-5c20-b9dc-4e42893d5a37",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Comment relier les réseaux sociaux aux ventes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "975203a3-fa3a-5386-9deb-0f014c206fe0",
+        "position": 1,
+        "label": "Des liens suivis (UTM)"
+       },
+       {
+        "id": "03ef6552-0c53-51e9-adbc-7f4922992e09",
+        "position": 2,
+        "label": "Des codes promotionnels dédiés"
+       },
+       {
+        "id": "49203f7f-8e17-505b-bd6a-672201887958",
+        "position": 3,
+        "label": "La question « Comment nous avez-vous connus ? »"
+       },
+       {
+        "id": "e51b20c8-4233-5142-912c-1982f6786369",
+        "position": 4,
+        "label": "Le nombre d'emojis"
+       }
+      ],
+      "correct": [
+       "975203a3-fa3a-5386-9deb-0f014c206fe0",
+       "03ef6552-0c53-51e9-adbc-7f4922992e09",
+       "49203f7f-8e17-505b-bd6a-672201887958"
+      ],
+      "explanation": "Ces outils mesurent l'impact business réel."
+     },
+     {
+      "id": "dbe52341-bfc6-57b0-87a7-f6b0d8a21ccc",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que faire après l'analyse mensuelle ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6eb38a6c-1303-5a94-97d9-53d7bc8c1be5",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "6fa6e5e1-952a-5e0a-9390-803afb0508b3",
+        "position": 2,
+        "label": "Prendre des décisions : formats, sujets, horaires à développer et tests à mener"
+       },
+       {
+        "id": "5b74e100-55c5-5d7c-9726-f668520b468f",
+        "position": 3,
+        "label": "Supprimer le compte"
+       },
+       {
+        "id": "d02769a2-69f6-53bc-8a7d-d969a9008db6",
+        "position": 4,
+        "label": "Acheter des abonnés"
+       }
+      ],
+      "correct": [
+       "6fa6e5e1-952a-5e0a-9390-803afb0508b3"
+      ],
+      "explanation": "L'analyse n'a de valeur que si elle débouche sur des actions."
+     },
+     {
+      "id": "1a958874-b5b9-5223-852d-17f043b72912",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Lors d'une crise, quelle attitude adopter ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ffb4e0b0-de08-54a4-a262-3a166d70456d",
+        "position": 1,
+        "label": "Le silence total"
+       },
+       {
+        "id": "1be1cc9d-1bfd-506b-a32e-8fba8978868a",
+        "position": 2,
+        "label": "Évaluer, reconnaître si l'erreur est réelle, expliquer les mesures"
+       },
+       {
+        "id": "c8f7748d-433b-5330-a23a-e31af48ffa35",
+        "position": 3,
+        "label": "Accuser les clients"
+       },
+       {
+        "id": "4d84e50e-5286-51ce-a8ec-3ebda1e2450b",
+        "position": 4,
+        "label": "Supprimer toutes les critiques"
+       }
+      ],
+      "correct": [
+       "1be1cc9d-1bfd-506b-a32e-8fba8978868a"
+      ],
+      "explanation": "Une réponse rapide, sincère et cohérente limite les dégâts."
+     },
+     {
+      "id": "a7824f0c-cc9b-53e5-ac07-ee3e392cf236",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que faut-il éviter pendant une crise ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "85d13a8e-ee3f-5a78-9ba5-8439ad2f5d9e",
+        "position": 1,
+        "label": "Répondre en privé aux personnes concernées"
+       },
+       {
+        "id": "cb9f5da2-f179-5a6a-9e84-95e7670341a5",
+        "position": 2,
+        "label": "Continuer les publications promotionnelles comme si de rien n'était"
+       },
+       {
+        "id": "849d23ec-51f5-513b-8340-ff40acb1b5fd",
+        "position": 3,
+        "label": "Tirer les leçons"
+       },
+       {
+        "id": "726e55ad-35ac-5dc5-bb6d-1d45a58def76",
+        "position": 4,
+        "label": "Être cohérent"
+       }
+      ],
+      "correct": [
+       "cb9f5da2-f179-5a6a-9e84-95e7670341a5"
+      ],
+      "explanation": "Cela donne une impression d'indifférence."
+     },
+     {
+      "id": "81f8478c-d4a4-53a7-b8e6-d0bfd087308a",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Comment partager l'accès à un compte avec un prestataire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "db95495c-e693-58b2-bbed-863b132327a6",
+        "position": 1,
+        "label": "Envoyer le mot de passe par email"
+       },
+       {
+        "id": "e041afbd-b679-563f-941b-168a2219630b",
+        "position": 2,
+        "label": "Utiliser les rôles et accès délégués des plateformes"
+       },
+       {
+        "id": "79778fab-993d-50ee-9f82-587afc3127ba",
+        "position": 3,
+        "label": "Publier le mot de passe"
+       },
+       {
+        "id": "182461c5-1b3d-53bf-9117-878e6a52b398",
+        "position": 4,
+        "label": "Créer un compte au nom du prestataire"
+       }
+      ],
+      "correct": [
+       "e041afbd-b679-563f-941b-168a2219630b"
+      ],
+      "explanation": "On retire ces accès quand la collaboration prend fin."
+     },
+     {
+      "id": "59c70a81-fa2d-5cd8-897b-75a0a178fefa",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Qu'est-ce qui renforce le plus la sécurité d'un compte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0b704e45-d7a8-57d8-931a-bcfd4000552e",
+        "position": 1,
+        "label": "Un mot de passe court"
+       },
+       {
+        "id": "90fe4db1-71fb-568a-a476-09e456ab5985",
+        "position": 2,
+        "label": "La double authentification et un mot de passe unique"
+       },
+       {
+        "id": "142e1ade-4971-5a8a-a692-38d126e5c4e3",
+        "position": 3,
+        "label": "Partager le mot de passe"
+       },
+       {
+        "id": "ee364530-f4ec-5cde-b570-2f99539ab551",
+        "position": 4,
+        "label": "Désactiver les notifications"
+       }
+      ],
+      "correct": [
+       "90fe4db1-71fb-568a-a476-09e456ab5985"
+      ],
+      "explanation": "L'email associé au compte doit aussi être sécurisé."
+     },
+     {
+      "id": "d074bda4-4be1-591d-a5fa-820026493b70",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Un message annonçant une violation de droits d'auteur et demandant de se reconnecter via un lien peut être une tentative de vol d'identifiants.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ea0fd4e8-2e79-521e-8e92-76bd6c7f37c1",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "29e83def-fd96-5f89-802b-8b0fa6024134",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "ea0fd4e8-2e79-521e-8e92-76bd6c7f37c1"
+      ],
+      "explanation": "Vrai : on vérifie toujours directement dans l'application officielle."
+     }
+    ]
+   }
+  }
+ ]
+}

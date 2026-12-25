@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-70 formations publiées. 6 gratuites en entier, 64 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+71 formations publiées. 6 gratuites en entier, 65 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -639,3 +639,11 @@ Débouchés visés : .
 - Prérequis : Aucun prérequis; Savoir utiliser un navigateur et un réseau social
 - Programme : 1. Les bases du marketing digital → 2. Site web, SEO et contenus → 3. Réseaux sociaux et emailing → 4. La publicité en ligne → 5. Mesurer et piloter
 - Compétences acquises : Définir une cible, des personas et un positionnement; Construire un parcours client et un tunnel de conversion; Choisir ses canaux : site, SEO, réseaux sociaux, emailing, publicité; Lancer et piloter une petite campagne publicitaire; Mesurer les résultats avec les bons indicateurs
+
+### Réseaux sociaux pour les pros
+
+- Statut : **Premium** — module de découverte offert : « Stratégie et cible »
+- Niveau : Débutant · durée estimée : 6 h · 15 leçons, 5 quiz
+- Prérequis : Savoir utiliser un smartphone et une application de réseau social
+- Programme : 1. Stratégie et cible → 2. Ligne éditoriale → 3. Créer des contenus → 4. Communauté et visibilité → 5. Mesurer et progresser
+- Compétences acquises : Définir une stratégie social media alignée sur ses objectifs; Bâtir une ligne éditoriale et un calendrier de publication; Créer des contenus courts adaptés à chaque plateforme; Animer une communauté et collaborer avec des créateurs; Analyser ses statistiques et améliorer ses résultats
