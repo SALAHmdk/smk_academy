@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-67 formations publiées. 6 gratuites en entier, 61 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+68 formations publiées. 6 gratuites en entier, 62 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -555,6 +555,14 @@ Débouchés visés : .
 - Prérequis : Savoir faire des calculs simples (pourcentages)
 - Programme : 1. Les bases de la comptabilité → 2. Lire les comptes annuels → 3. TVA et trésorerie → 4. Coûts et marges → 5. Piloter avec les chiffres
 - Compétences acquises : Comprendre les principes et le vocabulaire de la comptabilité; Lire un bilan et un compte de résultat; Comprendre la TVA et suivre sa trésorerie; Calculer ses marges, ses coûts et son seuil de rentabilité; Construire un budget et un tableau de bord
+
+### Import-export : les bases
+
+- Statut : **Premium** — module de découverte offert : « Se lancer à l'international »
+- Niveau : Débutant · durée estimée : 6 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Se lancer à l'international → 2. Négocier et contractualiser → 3. Transport et douane → 4. Paiements et change → 5. Risques, fiscalité et mise en pratique
+- Compétences acquises : Choisir un marché et un mode d'accès à l'international; Négocier et rédiger les éléments clés d'un contrat international; Choisir un Incoterm et organiser le transport; Préparer une opération douanière; Sécuriser un paiement international et gérer le risque de change
 
 ## gestion-de-projet
 

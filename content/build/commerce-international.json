@@ -1,0 +1,1944 @@
+{
+ "course": {
+  "slug": "commerce-international",
+  "title": "Import-export : les bases",
+  "subtitle": "Vendre et acheter à l'international.",
+  "description": "Découvrez les fondamentaux du commerce international : choisir ses marchés, trouver des partenaires, négocier un contrat, choisir un Incoterm, organiser le transport, accomplir les formalités douanières, sécuriser les paiements et gérer le risque de change. Vous suivez Amina, dirigeante d'une PME qui importe et exporte des produits alimentaires. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 360,
+  "objectives": [
+   "Choisir un marché et un mode d'accès à l'international",
+   "Négocier et rédiger les éléments clés d'un contrat international",
+   "Choisir un Incoterm et organiser le transport",
+   "Préparer une opération douanière",
+   "Sécuriser un paiement international et gérer le risque de change"
+  ],
+  "prerequisites": [
+   "Aucun prérequis"
+  ],
+  "is_premium": true,
+  "position": 82,
+  "status": "published",
+  "id": "d63dae4c-75a7-5891-a1b7-f70c8542991c",
+  "category_slug": "business-entrepreneuriat",
+  "topic": "Import-export",
+  "cover_label": "Export"
+ },
+ "modules": [
+  {
+   "id": "f8e463d7-7414-537d-bcf3-261a163a82d6",
+   "position": 1,
+   "title": "Se lancer à l'international",
+   "description": "Enjeux, choix des marchés et modes d'accès.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "a317592e-a02d-53d7-84a5-c4ed291d025a",
+     "slug": "enjeux",
+     "title": "Pourquoi aller à l'international ?",
+     "summary": "Motivations, difficultés, vocabulaire, acteurs.",
+     "content_md": "## Pourquoi aller à l'international ?\n\nLe commerce international permet à une entreprise de **vendre** sur de nouveaux marchés (export) ou d'**acheter** des produits introuvables ou moins chers ailleurs (import). Atlas Saveurs fait les deux : elle importe des épices et de l'huile d'argan du Maroc, et exporte ses tapenades au Canada et aux États-Unis.\n\n## Les motivations\n\n- **Croissance** : élargir sa clientèle au-delà d'un marché national saturé.\n- **Diversification des risques** : ne pas dépendre d'un seul pays ou d'une seule saison.\n- **Accès à des produits** ou à des matières premières (l'huile d'argan ne se produit qu'au Maroc).\n- **Compétitivité** : coûts d'achat, économies d'échelle.\n- **Image** : une marque présente à l'international gagne en crédibilité.\n\n## Les difficultés\n\n| Difficulté | Exemple |\n|---|---|\n| Distance et délais | Plusieurs semaines de transport maritime |\n| Réglementations | Normes sanitaires, étiquetage, douane |\n| Langue et culture | Habitudes de négociation, goûts différents |\n| Paiement | Risque d'impayé avec un client lointain |\n| Change | Facturation en dollars, variation du cours |\n| Juridique | Quelle loi s'applique en cas de litige ? |\n\nCes risques se gèrent avec méthode : c'est l'objet de cette formation.\n\n## Le vocabulaire de base\n\n- **Exportation** : vente de biens ou de services à l'étranger.\n- **Importation** : achat de biens ou de services à l'étranger.\n- **Échanges intracommunautaires** : entre pays de l'Union européenne, avec libre circulation des marchandises et sans dédouanement. On parle de **livraisons** et d'**acquisitions intracommunautaires** plutôt que d'export et d'import.\n- **Pays tiers** : pays hors de l'Union européenne (Maroc, Canada, États-Unis, Royaume-Uni depuis le Brexit). Les échanges y sont soumis à des **formalités douanières**.\n\n## Les acteurs qui accompagnent\n\n- **Team France Export** (réunissant Business France, les CCI et les régions) : informations sur les marchés, conseillers, salons, prospection.\n- **Bpifrance** : financements et assurances export.\n- La **douane** : conseil aux entreprises, statuts et procédures simplifiées.\n- Les **chambres de commerce** françaises à l'étranger.\n- Les **transitaires** et **représentants en douane**.\n- Les **banques** : paiements internationaux, couverture de change.\n\n## À retenir\n\n- L'international apporte croissance, diversification, accès à des produits et compétitivité.\n- Il comporte des difficultés : délais, réglementations, culture, paiement, change, droit.\n- Les échanges intra-UE circulent librement ; ceux avec les pays tiers passent par la douane.\n- Team France Export, Bpifrance, la douane, les banques et les transitaires accompagnent les entreprises.\n\n## Exercices\n\n### Exercice 1 — Intra-UE ou pays tiers ?\n\nPour chaque opération d'Atlas Saveurs, indiquez s'il s'agit d'un échange intracommunautaire ou avec un pays tiers : (a) vente de tapenade à un épicier belge ; (b) achat d'épices au Maroc ; (c) vente à un distributeur canadien ; (d) vente à un client de Londres.\n\n```solution-text\n(a) Échange intracommunautaire (livraison intracommunautaire) : pas de dédouanement.\n(b) Importation depuis un pays tiers : formalités douanières à l'import.\n(c) Exportation vers un pays tiers : formalités à l'export et à l'import au Canada.\n(d) Exportation vers un pays tiers : depuis le Brexit, le Royaume-Uni est hors de l'Union européenne.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "173490c9-fc5b-50b7-b8bc-e2268df1f9f4",
+     "slug": "marches",
+     "title": "Choisir ses marchés",
+     "summary": "Critères, sources, test, adaptation.",
+     "content_md": "## Choisir ses marchés\n\nOn ne peut pas attaquer tous les pays à la fois. Choisir ses **marchés cibles** demande une démarche structurée.\n\n## Les étapes de la sélection\n\n1. **Présélection** : une liste de pays à partir de critères généraux (taille du marché, proximité, langue, accords commerciaux, présence de la diaspora, stabilité).\n2. **Analyse approfondie** de quelques pays : demande, concurrence, prix, réglementations, circuits de distribution.\n3. **Choix** d'un ou deux marchés prioritaires, avec un plan d'action.\n\n## Les critères d'analyse\n\n| Critère | Questions pour la tapenade d'Atlas Saveurs |\n|---|---|\n| Demande | Les consommateurs connaissent-ils la cuisine méditerranéenne ? Le marché croît-il ? |\n| Concurrence | Qui vend déjà des tapenades ? À quel prix ? |\n| Accès | Droits de douane, normes sanitaires, étiquetage obligatoire |\n| Distribution | Épiceries fines, grande distribution, vente en ligne ? |\n| Risque | Stabilité politique et économique, risque de change, risque d'impayé |\n| Coûts | Transport, adaptation du produit, marketing |\n| Proximité | Langue, culture, fuseau horaire |\n\nLe Canada attire Amina : forte demande pour les produits fins, une province francophone (le Québec), un accord commercial entre l'Union européenne et le Canada (CETA) qui supprime la plupart des droits de douane sur ses produits, sous réserve des règles d'origine.\n\n## Les sources d'information\n\n- Les **fiches pays** et études de marché de Team France Export.\n- Les bases de données douanières (droits de douane par produit et par pays, comme la base Access2Markets de la Commission européenne).\n- Les **statistiques** du commerce extérieur.\n- Les **salons** professionnels internationaux (alimentation, gastronomie).\n- Les **rencontres** avec des importateurs, les ambassades et les chambres de commerce.\n\n## Tester le marché\n\nAvant d'investir fortement, Amina teste : participation à un salon à Montréal, envoi d'échantillons à des importateurs, vente en ligne sur une place de marché locale. Les retours guident ses décisions (adaptation de la recette, du conditionnement, du prix).\n\n## Adapter l'offre\n\nExporter demande souvent d'adapter le produit :\n\n- **étiquetage** dans la langue du pays (au Canada, en anglais et en français) et selon ses règles (ingrédients, allergènes, tableau nutritionnel) ;\n- **normes** sanitaires et réglementaires ;\n- **goûts** et habitudes de consommation ;\n- **conditionnement** (formats) ;\n- **prix**, en intégrant transport, droits, marges des intermédiaires.\n\n## À retenir\n\n- On présélectionne des pays, on en analyse quelques-uns en profondeur, puis on choisit un ou deux marchés prioritaires.\n- Critères : demande, concurrence, accès, distribution, risque, coûts et proximité.\n- Team France Export, bases douanières, statistiques et salons informent sur les marchés.\n- On teste avant d'investir et on adapte l'offre : étiquetage, normes, goûts, prix.\n\n## Exercices\n\n### Exercice 1 — Comparer deux marchés\n\nAmina hésite entre le Japon et le Canada pour sa tapenade. Citez deux arguments en faveur de chaque pays et un point de vigilance commun.\n\n```solution-text\nCanada : un accord commercial avec l'UE (CETA) réduit les droits de douane ; une partie du pays est\nfrancophone, ce qui facilite les échanges et l'étiquetage.\nJapon : un fort intérêt pour la gastronomie française haut de gamme ; un accord de partenariat économique\nentre l'UE et le Japon facilite aussi l'accès.\nPoint de vigilance commun : respecter les normes sanitaires et les règles d'étiquetage du pays, et\nintégrer dans le prix les coûts de transport et les marges des intermédiaires.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "ad4c6086-2fae-5f44-9b11-0abedc309d62",
+     "slug": "acces",
+     "title": "Les modes d'accès",
+     "summary": "Export direct, intermédiaires, implantation.",
+     "content_md": "## Les modes d'accès aux marchés étrangers\n\nUne fois le marché choisi, il faut décider **comment** y vendre. Le choix dépend des moyens de l'entreprise, du niveau de contrôle souhaité et du risque accepté.\n\n## L'exportation directe\n\nL'entreprise vend **elle-même** aux clients étrangers, sans intermédiaire dans le pays :\n\n- vente à des **distributeurs** ou **importateurs** qui achètent et revendent ;\n- vente directe à des **clients professionnels** (restaurants, épiceries) ;\n- vente en ligne aux **consommateurs** (e-commerce transfrontalier).\n\nElle garde le contrôle et la marge, mais doit tout gérer : prospection, logistique, paiement, service.\n\n## Les intermédiaires\n\n| Intermédiaire | Rôle | Rémunération |\n|---|---|---|\n| **Agent commercial** | Prospecte et négocie au nom de l'entreprise, sans acheter les produits | Commission sur les ventes |\n| **Importateur-distributeur** | Achète les produits, les stocke et les revend sur son marché | Sa marge de revente |\n| **Société de commerce international** | Achète en France pour revendre à l'étranger | Sa marge |\n| **Portage** | Une grande entreprise implantée accueille une PME dans son réseau | Forfait ou commission |\n\nAtlas Saveurs choisit un **importateur-distributeur** au Québec : il connaît les circuits de distribution, gère le dédouanement à l'import et le stock local. En contrepartie, Amina perd une partie de la marge et du contrôle sur le prix final.\n\n## L'implantation\n\nÀ un stade plus avancé, l'entreprise peut s'implanter :\n\n- **bureau de représentation** ;\n- **filiale commerciale** (société de droit local détenue par l'entreprise) ;\n- **coentreprise** (joint-venture) avec un partenaire local ;\n- **filiale de production**.\n\nL'implantation offre plus de contrôle mais exige des investissements importants et expose à davantage de risques.\n\n## Les formes contractuelles\n\n- La **licence** : un partenaire étranger fabrique et vend sous la marque, en payant des redevances.\n- La **franchise** : transfert d'un concept complet (marque, savoir-faire, assistance).\n\n## Trouver et choisir un partenaire\n\nPour trouver un distributeur, Amina utilise les salons, les mises en relation de Team France Export, les annuaires professionnels et les recommandations. Avant de s'engager, elle vérifie :\n\n- la **réputation** et la **solidité financière** du partenaire (rapports de solvabilité) ;\n- son **réseau** et ses autres marques (pas de concurrent direct) ;\n- sa **motivation** et ses moyens (équipe commerciale, entrepôt) ;\n- ses **références** auprès d'autres fournisseurs.\n\nLe contrat de distribution précise notamment le territoire, l'exclusivité éventuelle, les objectifs, les prix, la durée et les conditions de résiliation.\n\n## À retenir\n\n- Exportation directe, intermédiaires ou implantation : le choix dépend des moyens, du contrôle et du risque.\n- L'agent commercial vend au nom de l'entreprise contre commission ; l'importateur achète et revend.\n- L'implantation (filiale, coentreprise) offre du contrôle au prix d'investissements importants.\n- Le partenaire se choisit après vérification de sa solidité, de son réseau et de ses références.\n\n## Exercices\n\n### Exercice 1 — Agent ou distributeur ?\n\nAmina veut vendre aux États-Unis, mais ne veut pas gérer de stock sur place ni le dédouanement à l'import. Faut-il un agent commercial ou un importateur-distributeur ? Justifiez.\n\n```solution-text\nUn importateur-distributeur : il achète les produits, gère le dédouanement à l'import, le stockage et la\ndistribution locale. L'agent commercial, lui, se contente de trouver des clients et de négocier en son\nnom : Atlas Saveurs resterait vendeuse et devrait organiser elle-même la livraison et les formalités\npour chaque client. En contrepartie, Amina accepte une marge plus faible et moins de contrôle sur le\nprix final.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "77900f5f-ce15-5501-a818-6407819e299d",
+    "title": "Quiz — Se lancer à l'international",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "d0505ee3-1371-5362-9de0-ab02412e629d",
+      "position": 1,
+      "kind": "multiple",
+      "prompt": "Quelles sont des motivations pour aller à l'international ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5317de68-f62f-577a-a14c-45fad76d7973",
+        "position": 1,
+        "label": "La croissance"
+       },
+       {
+        "id": "ecb294f5-f849-5aeb-875e-f1a205365df1",
+        "position": 2,
+        "label": "La diversification des risques"
+       },
+       {
+        "id": "83ca229f-c43d-52bf-a266-103e29c33b4c",
+        "position": 3,
+        "label": "L'accès à des produits"
+       },
+       {
+        "id": "f399a847-b6eb-59f3-992c-cbf144a5f188",
+        "position": 4,
+        "label": "L'absence totale de risque"
+       }
+      ],
+      "correct": [
+       "5317de68-f62f-577a-a14c-45fad76d7973",
+       "ecb294f5-f849-5aeb-875e-f1a205365df1",
+       "83ca229f-c43d-52bf-a266-103e29c33b4c"
+      ],
+      "explanation": "L'international comporte aussi des risques qu'il faut gérer avec méthode."
+     },
+     {
+      "id": "ddf3626d-57b8-52a6-aca4-ee740086f961",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Les échanges entre deux pays de l'Union européenne :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3bc54fbf-c8e9-5527-b377-9469ef74798b",
+        "position": 1,
+        "label": "Passent par la douane"
+       },
+       {
+        "id": "15234e69-414c-5c86-b57d-1f2cbc15d56b",
+        "position": 2,
+        "label": "Circulent librement, sans dédouanement"
+       },
+       {
+        "id": "094ac3ef-da48-5bd5-9076-9567dc0ca0f5",
+        "position": 3,
+        "label": "Sont interdits"
+       },
+       {
+        "id": "6532716a-ca77-54e2-a385-ab251c67c42b",
+        "position": 4,
+        "label": "Sont soumis à des droits"
+       }
+      ],
+      "correct": [
+       "15234e69-414c-5c86-b57d-1f2cbc15d56b"
+      ],
+      "explanation": "On parle de livraisons et d'acquisitions intracommunautaires."
+     },
+     {
+      "id": "04ac5e8c-b4e5-59da-b212-86c5d700aa80",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Depuis le Brexit, le Royaume-Uni est pour l'Union européenne :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "105d668c-aade-565d-b81d-103fcbb34388",
+        "position": 1,
+        "label": "Un État membre"
+       },
+       {
+        "id": "9f10d5a0-9790-5103-b8b3-8397d6ef4603",
+        "position": 2,
+        "label": "Un pays tiers"
+       },
+       {
+        "id": "cfdad698-92f4-55da-b4d1-0d5050c60c2b",
+        "position": 3,
+        "label": "Une région française"
+       },
+       {
+        "id": "c0d5e805-e13f-5da7-850d-a32d4a466f52",
+        "position": 4,
+        "label": "Une zone franche"
+       }
+      ],
+      "correct": [
+       "9f10d5a0-9790-5103-b8b3-8397d6ef4603"
+      ],
+      "explanation": "Les échanges avec lui sont soumis à des formalités douanières."
+     },
+     {
+      "id": "5097975e-fb1b-5a8b-be91-86123f3ef868",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quel organisme réunit Business France, les CCI et les régions pour accompagner l'export ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "59577ae8-cd59-567d-b7ae-c9835b2f09e2",
+        "position": 1,
+        "label": "Pôle emploi"
+       },
+       {
+        "id": "b655c1b5-745f-5bbd-bfdb-600a0f2d46cb",
+        "position": 2,
+        "label": "Team France Export"
+       },
+       {
+        "id": "b9092715-130b-5e16-acf7-0100578ca28e",
+        "position": 3,
+        "label": "L'URSSAF"
+       },
+       {
+        "id": "730d5232-12c1-5ccd-89f4-9c358f8acdd6",
+        "position": 4,
+        "label": "La Banque de France"
+       }
+      ],
+      "correct": [
+       "b655c1b5-745f-5bbd-bfdb-600a0f2d46cb"
+      ],
+      "explanation": "Il informe sur les marchés et accompagne la prospection."
+     },
+     {
+      "id": "2fae273b-a522-577a-abb5-8e0d84848925",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Par quoi commence la sélection des marchés ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bb35cee3-a2c3-5bd9-bda8-bd20c2d4df01",
+        "position": 1,
+        "label": "Par l'implantation d'une filiale"
+       },
+       {
+        "id": "a6d6a94d-c458-5b97-93fa-d7c916e20d2a",
+        "position": 2,
+        "label": "Par une présélection de pays selon des critères généraux"
+       },
+       {
+        "id": "bddd287d-cab0-5ad2-80f3-14989680d107",
+        "position": 3,
+        "label": "Par un salon"
+       },
+       {
+        "id": "f6103702-f010-55a4-ae8d-c0027953a6fd",
+        "position": 4,
+        "label": "Par le recrutement"
+       }
+      ],
+      "correct": [
+       "a6d6a94d-c458-5b97-93fa-d7c916e20d2a"
+      ],
+      "explanation": "On analyse ensuite quelques pays en profondeur avant de choisir."
+     },
+     {
+      "id": "e3d269a3-6cd5-561f-9166-9f5e802227d6",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Pourquoi tester un marché avant d'investir ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d67bd856-6c6a-56dd-9802-e540db9c2573",
+        "position": 1,
+        "label": "Par obligation"
+       },
+       {
+        "id": "2e3b34c1-0ba3-519b-9e53-d9dff0a5e750",
+        "position": 2,
+        "label": "Pour obtenir des retours qui guident les décisions à faible coût"
+       },
+       {
+        "id": "86501f8d-04a4-5f75-b8be-388e0414db71",
+        "position": 3,
+        "label": "Pour retarder"
+       },
+       {
+        "id": "38e9e460-2346-52b4-9ec8-40a3d9373cad",
+        "position": 4,
+        "label": "Pour payer moins d'impôts"
+       }
+      ],
+      "correct": [
+       "2e3b34c1-0ba3-519b-9e53-d9dff0a5e750"
+      ],
+      "explanation": "Salons, échantillons et vente en ligne permettent de tester."
+     },
+     {
+      "id": "d184740c-442e-557c-a521-74b7bbdbbad5",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Au Canada, l'étiquetage alimentaire doit être :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "073bf734-9cd3-5de4-852b-362d1eadc371",
+        "position": 1,
+        "label": "Uniquement en anglais"
+       },
+       {
+        "id": "ade7a953-3692-5bd3-8790-ee8a1d76fac2",
+        "position": 2,
+        "label": "En anglais et en français"
+       },
+       {
+        "id": "36f28a82-3b2d-5186-8ec7-99a9a3ec873f",
+        "position": 3,
+        "label": "En espagnol"
+       },
+       {
+        "id": "0c4efdd9-9a6a-5c40-90d1-ddd2bcc4bb78",
+        "position": 4,
+        "label": "Libre"
+       }
+      ],
+      "correct": [
+       "ade7a953-3692-5bd3-8790-ee8a1d76fac2"
+      ],
+      "explanation": "Exporter demande d'adapter l'étiquetage aux règles du pays."
+     },
+     {
+      "id": "4f55f803-ce3e-5060-b1e6-0bf04a569352",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un agent commercial ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6735e808-62c5-5d8a-bfa1-33a504c67d1b",
+        "position": 1,
+        "label": "Un acheteur qui revend"
+       },
+       {
+        "id": "e896b52b-01c3-53c0-a7e1-637fe1e53419",
+        "position": 2,
+        "label": "Un intermédiaire qui prospecte et négocie au nom de l'entreprise contre commission"
+       },
+       {
+        "id": "d58d6ca0-c426-52f8-857d-78ea7753250d",
+        "position": 3,
+        "label": "Un transporteur"
+       },
+       {
+        "id": "c60cab26-59f8-5120-a0f5-9606fba3350a",
+        "position": 4,
+        "label": "Un douanier"
+       }
+      ],
+      "correct": [
+       "e896b52b-01c3-53c0-a7e1-637fe1e53419"
+      ],
+      "explanation": "Il n'achète pas les produits, contrairement à l'importateur-distributeur."
+     },
+     {
+      "id": "6a48575e-4e72-5368-8123-e14a0ca73dc4",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quel est l'avantage d'une filiale à l'étranger ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "da02ebe4-7041-504a-99c6-c84ee694541e",
+        "position": 1,
+        "label": "Aucun investissement"
+       },
+       {
+        "id": "9e716596-2941-5245-ae32-00a30f575502",
+        "position": 2,
+        "label": "Plus de contrôle sur le marché"
+       },
+       {
+        "id": "7da9a30b-48cd-53e4-91e2-1e815627a38c",
+        "position": 3,
+        "label": "Aucun risque"
+       },
+       {
+        "id": "e1a80b37-25a1-5875-ad13-4f9ececdc9f0",
+        "position": 4,
+        "label": "Pas de formalités"
+       }
+      ],
+      "correct": [
+       "9e716596-2941-5245-ae32-00a30f575502"
+      ],
+      "explanation": "Elle exige en contrepartie des investissements importants."
+     },
+     {
+      "id": "a5d8884d-1215-5970-b7e7-638c8070b2fa",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Il est utile de vérifier la solidité financière d'un distributeur avant de signer avec lui.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d0b6f23a-eb83-5e2f-ba15-137c46a16b48",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "6e09721d-c02c-5b47-b12e-beb3df100833",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "d0b6f23a-eb83-5e2f-ba15-137c46a16b48"
+      ],
+      "explanation": "Vrai : réputation, solidité, réseau et références se vérifient avant de s'engager."
+     }
+    ]
+   }
+  },
+  {
+   "id": "c9cf6cae-f5b6-5dc9-8cad-6dec79badd83",
+   "position": 2,
+   "title": "Négocier et contractualiser",
+   "description": "Négociation, contrat de vente et Incoterms.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "0c21b83c-a4c4-5060-8b0c-a7a11a157717",
+     "slug": "negocier",
+     "title": "Négocier à l'international",
+     "summary": "Culture, préparation, prix export, CGV.",
+     "content_md": "## Négocier à l'international\n\nLa négociation internationale ajoute aux enjeux habituels (prix, quantités, délais) des différences de **culture**, de **langue** et de **pratiques commerciales**.\n\n## Les différences culturelles\n\nLes cultures n'abordent pas la négociation de la même façon :\n\n- **le rapport au temps** : certaines cultures privilégient la ponctualité et l'efficacité, d'autres la construction d'une relation avant d'aborder les affaires ;\n- **la communication** : directe (on dit les choses explicitement) ou indirecte (le contexte, les non-dits comptent beaucoup) ;\n- **la décision** : individuelle et rapide, ou collective et plus lente ;\n- **la relation** : un contrat détaillé fait foi, ou la confiance personnelle prime.\n\nCes tendances sont des **repères**, pas des stéréotypes : chaque interlocuteur est unique. Amina se renseigne sur les usages de ses partenaires et observe plutôt que de supposer.\n\n## Préparer la négociation\n\n```text\n1. Objectifs : prix cible et prix plancher, volumes, délais, exclusivité\n2. Informations sur le partenaire : son marché, ses contraintes, ses autres fournisseurs\n3. Marges de manœuvre : ce que l'on peut concéder (délai de paiement, emballage) et en échange de quoi\n4. Alternative : quelle solution si l'accord échoue (un autre distributeur) ?\n5. Aspects pratiques : langue, interprète, fuseau horaire, documents à envoyer à l'avance\n```\n\n## Le prix export\n\nLe prix proposé doit intégrer tous les coûts jusqu'au point de livraison convenu (l'Incoterm, module 3) :\n\n```text\nPrix de revient départ usine d'un pot de tapenade      2,40 €\n+ emballage export et étiquetage bilingue              0,20 €\n+ transport jusqu'au port et formalités export         0,15 €\n= Coût FCA Marseille                                    2,75 €\n+ marge d'Atlas Saveurs                                 0,85 €\n= Prix de vente FCA Marseille                           3,60 €\n```\n\nIl faut aussi anticiper les coûts supportés par l'importateur (fret, droits, sa marge, celle du détaillant) pour vérifier que le **prix final en rayon** reste compétitif.\n\n## La langue des échanges\n\nL'anglais est souvent la langue commune des affaires. Les documents contractuels gagnent à être rédigés dans une langue maîtrisée par les deux parties, en précisant quelle version fait foi en cas de divergence. Un interprète professionnel est utile pour les négociations importantes.\n\n## Les conditions générales de vente\n\nLes **conditions générales de vente** (CGV) export précisent les règles applicables à toutes les commandes : prix et Incoterm, délais, modalités de paiement, réserve de propriété, garanties, droit applicable, juridiction compétente. Amina les envoie à ses clients avant toute commande et les fait accepter.\n\n## À retenir\n\n- La négociation internationale ajoute des différences de culture, de langue et de pratiques.\n- Les repères culturels aident, sans remplacer l'observation de chaque interlocuteur.\n- On prépare objectifs, informations, marges de manœuvre, alternative et aspects pratiques.\n- Le prix export intègre tous les coûts jusqu'au point de livraison ; les CGV fixent les règles.\n\n## Exercices\n\n### Exercice 1 — Calculer un prix export\n\nLe prix de revient départ usine d'un bocal d'huile d'olive aromatisée est de 4,10 €. L'emballage export coûte 0,30 €, l'acheminement au port et les formalités 0,25 €. Amina veut une marge de 25 % du prix de vente. Calculez le prix de vente.\n\n```solution-text\nCoût au port = 4,10 + 0,30 + 0,25 = 4,65 €.\nPrix de vente = 4,65 / (1 - 0,25) = 4,65 / 0,75 = 6,20 €.\nAmina vérifie ensuite que le prix final en rayon dans le pays reste compétitif après fret, droits et\nmarges des intermédiaires.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "9a16ed7f-dd8e-5624-a950-1936537f2059",
+     "slug": "contrat",
+     "title": "Le contrat de vente international",
+     "summary": "Clauses, CVIM, litiges, marque.",
+     "content_md": "## Le contrat de vente international\n\nLe **contrat de vente international** formalise l'accord entre le vendeur et l'acheteur. Il peut être un document unique ou résulter de l'offre (facture pro forma), de la commande et des CGV acceptées.\n\n## La facture pro forma\n\nLa **facture pro forma** est une offre détaillée envoyée avant la commande : produits, quantités, prix, Incoterm, délais, conditions de paiement, validité de l'offre. Elle permet à l'acheteur d'obtenir des autorisations d'importation ou d'ouvrir un crédit documentaire. Elle n'a pas de valeur comptable.\n\n## Les clauses essentielles\n\n| Clause | Contenu |\n|---|---|\n| Parties | Identité complète du vendeur et de l'acheteur |\n| Produits | Description précise, qualité, normes, quantités, tolérances |\n| Prix | Montant, devise, révision éventuelle |\n| Incoterm | Règle de livraison et lieu précis (par exemple « FCA Marseille, Incoterms 2020 ») |\n| Livraison | Délai, modalités |\n| Paiement | Moyen, échéance, garanties |\n| Transfert de propriété | Réserve de propriété jusqu'au paiement complet |\n| Garanties et responsabilité | Conformité, défauts, limitation de responsabilité |\n| Force majeure | Événements exonérant les parties (catastrophe, guerre, épidémie) |\n| Droit applicable | Quelle loi régit le contrat |\n| Règlement des litiges | Tribunal compétent ou arbitrage, médiation préalable |\n\n## Le droit applicable\n\nEn l'absence de choix, déterminer la loi applicable est complexe. La **Convention de Vienne** de 1980 sur la vente internationale de marchandises (CVIM) s'applique automatiquement aux ventes entre entreprises de pays signataires (dont la France, le Canada et les États-Unis), sauf si les parties l'excluent. Elle fixe des règles sur la formation du contrat, les obligations des parties et les remèdes en cas d'inexécution. Amina choisit d'appliquer la CVIM, complétée par le droit français.\n\n## Le règlement des litiges\n\n- La **juridiction compétente** : les tribunaux d'un pays désigné (Marseille, par exemple). Encore faut-il qu'un jugement puisse être exécuté dans le pays du débiteur.\n- L'**arbitrage** : un tribunal arbitral privé (par exemple celui de la Chambre de commerce internationale) rend une sentence, plus facilement reconnue à l'étranger grâce à la Convention de New York de 1958. Plus coûteux, il convient aux contrats importants.\n- La **médiation** préalable, plus rapide et moins chère, peut éviter le contentieux.\n\n## La protection de la propriété intellectuelle\n\nAvant d'exporter, Amina vérifie que sa **marque** est protégée dans les pays visés : une marque déposée en France ne protège qu'en France. Elle peut étendre sa protection via une **marque de l'Union européenne** ou une demande internationale (système de Madrid, géré par l'OMPI), en désignant les pays souhaités.\n\n## À retenir\n\n- Le contrat de vente formalise l'accord ; la facture pro forma est une offre préalable détaillée.\n- Clauses essentielles : produits, prix, Incoterm, livraison, paiement, réserve de propriété, force majeure, droit et litiges.\n- La Convention de Vienne s'applique entre pays signataires sauf exclusion.\n- Tribunaux, arbitrage ou médiation ; la marque doit être protégée dans chaque marché visé.\n\n## Exercices\n\n### Exercice 1 — Rédiger des clauses\n\nRédigez en une phrase chacune les clauses Incoterm, paiement et règlement des litiges d'un contrat entre Atlas Saveurs et son distributeur québécois.\n\n```solution-text\nIncoterm : « Les marchandises sont livrées FCA Marseille, entrepôt du transitaire désigné par l'acheteur,\nIncoterms 2020. »\nPaiement : « Le prix est payable en euros, 30 % à la commande par virement et le solde à 60 jours date de\nfacture ; les marchandises restent la propriété du vendeur jusqu'au paiement complet. »\nLitiges : « Les parties recherchent d'abord une solution amiable par médiation ; à défaut, le litige est\nsoumis à l'arbitrage selon le règlement de la Chambre de commerce internationale, à Paris, en français. »\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "d6a25c72-23e1-515e-8c68-331656ac541d",
+     "slug": "incoterms",
+     "title": "Les Incoterms 2020",
+     "summary": "Risques, frais, formalités, bon choix.",
+     "content_md": "## Les Incoterms\n\nLes **Incoterms** (International Commercial Terms) sont des règles publiées par la **Chambre de commerce internationale** (CCI). La version en vigueur est **Incoterms 2020**. Ils définissent, entre vendeur et acheteur :\n\n- **le point de livraison** et donc le **transfert des risques** ;\n- **la répartition des frais** (transport, assurance, chargement, déchargement) ;\n- **la répartition des formalités** (dédouanement export et import).\n\nIls ne règlent **pas** le transfert de propriété, le paiement ou le prix, qui relèvent du contrat. Un Incoterm s'écrit toujours avec un **lieu précis** et la version : « FCA Marseille, entrepôt X, Incoterms 2020 ».\n\n## Les onze Incoterms 2020\n\n**Pour tous modes de transport :**\n\n| Incoterm | Le vendeur… |\n|---|---|\n| **EXW** Ex Works (à l'usine) | met la marchandise à disposition dans ses locaux, non chargée ; l'acheteur fait tout, y compris l'export |\n| **FCA** Free Carrier (franco transporteur) | remet la marchandise dédouanée à l'export au transporteur de l'acheteur, au lieu convenu |\n| **CPT** Carriage Paid To (port payé jusqu'à) | paie le transport principal, mais le risque passe à l'acheteur dès la remise au premier transporteur |\n| **CIP** Carriage and Insurance Paid To | comme CPT, et souscrit une assurance couvrant largement la marchandise |\n| **DAP** Delivered At Place (rendu au lieu de destination) | livre au lieu convenu, prêt à être déchargé, non dédouané à l'import |\n| **DPU** Delivered at Place Unloaded (rendu au lieu de destination déchargé) | livre et décharge au lieu convenu |\n| **DDP** Delivered Duty Paid (rendu droits acquittés) | livre au lieu convenu en payant les droits et taxes à l'import |\n\n**Pour le transport maritime et fluvial uniquement :**\n\n| Incoterm | Le vendeur… |\n|---|---|\n| **FAS** Free Alongside Ship | livre le long du navire au port de départ |\n| **FOB** Free On Board | livre à bord du navire au port de départ |\n| **CFR** Cost and Freight | paie le fret jusqu'au port d'arrivée ; le risque passe à l'acheteur au chargement |\n| **CIF** Cost, Insurance and Freight | comme CFR, avec une assurance minimale |\n\n## Le piège des Incoterms « C »\n\nAvec CPT, CIP, CFR et CIF, le vendeur **paie** le transport principal, mais le **risque** est transféré à l'acheteur **au départ**. Si la marchandise est perdue en mer, c'est l'acheteur qui supporte la perte (d'où l'assurance). Il y a deux points critiques : le lieu de transfert des risques et le lieu jusqu'où le transport est payé.\n\n## Bien choisir\n\n- **EXW** semble simple pour le vendeur, mais l'acheteur étranger doit réaliser le dédouanement export en France, ce qui pose souvent problème : **FCA** est généralement préférable.\n- **FOB** et **CIF** sont adaptés au **vrac** et aux marchandises chargées directement sur le navire ; pour les **conteneurs**, remis au terminal avant le chargement, **FCA**, **CPT** ou **CIP** sont plus cohérents.\n- **DDP** oblige le vendeur à dédouaner à l'import dans le pays de l'acheteur, ce qui suppose de maîtriser sa réglementation et sa fiscalité : à manier avec prudence.\n\nPour ses exportations, Amina vend en **FCA Marseille** à son distributeur québécois, qui organise le transport. Pour ses importations du Maroc, elle achète en **FCA Agadir** et choisit elle-même son transitaire.\n\n## À retenir\n\n- Les Incoterms 2020 répartissent risques, frais et formalités ; ils ne règlent ni la propriété ni le paiement.\n- Toujours indiquer un lieu précis et la version (Incoterms 2020).\n- Sept règles pour tous modes ; FAS, FOB, CFR et CIF pour le maritime uniquement.\n- Avec les Incoterms « C », le vendeur paie le transport mais le risque passe au départ ; FCA est souvent préférable à EXW.\n\n## Exercices\n\n### Exercice 1 — Identifier frais et risques\n\nAtlas Saveurs vend en CIP Montréal. Qui paie le transport principal ? Qui paie l'assurance ? Qui supporte le risque pendant le transport ? Qui dédouane à l'import ?\n\n```solution-text\nLe vendeur (Atlas Saveurs) paie le transport principal jusqu'à Montréal et souscrit l'assurance.\nLe risque passe à l'acheteur dès la remise de la marchandise au premier transporteur en France :\nl'acheteur supporte le risque pendant le transport, mais il est couvert par l'assurance prise par le\nvendeur à son profit.\nL'acheteur réalise et paie le dédouanement à l'import au Canada.\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "6d5d0dc1-eac3-5490-9961-0b46c0822fac",
+    "title": "Quiz — Négocier et contractualiser",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "facf2108-8fe2-5434-b0b5-562d80fa9665",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Comment aborder les différences culturelles en négociation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b40aa284-35b8-50a1-a8d9-aced8268fc59",
+        "position": 1,
+        "label": "En appliquant des stéréotypes"
+       },
+       {
+        "id": "240585c3-46ce-581f-9347-ea15557e655c",
+        "position": 2,
+        "label": "En utilisant des repères tout en observant chaque interlocuteur"
+       },
+       {
+        "id": "a25a532f-9e46-5e41-a134-a454bd83687a",
+        "position": 3,
+        "label": "En les ignorant"
+       },
+       {
+        "id": "a59cd72f-d122-52a9-ba00-d46364a2b5c6",
+        "position": 4,
+        "label": "En imposant ses usages"
+       }
+      ],
+      "correct": [
+       "240585c3-46ce-581f-9347-ea15557e655c"
+      ],
+      "explanation": "Les tendances culturelles sont des repères, pas des certitudes."
+     },
+     {
+      "id": "1265d698-214f-5447-8553-99c985a04bc1",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que doit intégrer un prix export ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "708ed3e4-d41e-5165-b489-f3f7d1e931b8",
+        "position": 1,
+        "label": "Le seul prix de revient"
+       },
+       {
+        "id": "812b2403-cf51-5569-b805-469e4e715e19",
+        "position": 2,
+        "label": "Tous les coûts jusqu'au point de livraison convenu"
+       },
+       {
+        "id": "c5cd3c89-eb76-57a6-bc7c-1a5c705c2297",
+        "position": 3,
+        "label": "La TVA française"
+       },
+       {
+        "id": "f7ba67a8-cb75-5247-b1b2-54c4c4b728a5",
+        "position": 4,
+        "label": "Uniquement la marge"
+       }
+      ],
+      "correct": [
+       "812b2403-cf51-5569-b805-469e4e715e19"
+      ],
+      "explanation": "Il faut aussi anticiper le prix final en rayon dans le pays."
+     },
+     {
+      "id": "3d50a4c8-5c36-5f94-8980-08d85e9e02d9",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'une facture pro forma ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c4cc8561-a3dc-5e07-a729-e015a4b2dffe",
+        "position": 1,
+        "label": "Une facture comptable"
+       },
+       {
+        "id": "878ca0e9-a5e5-5dcb-9ddf-b055e54aee67",
+        "position": 2,
+        "label": "Une offre détaillée envoyée avant la commande"
+       },
+       {
+        "id": "ef06b6f2-5c8e-5dea-9153-42dbb4e15281",
+        "position": 3,
+        "label": "Un document douanier obligatoire"
+       },
+       {
+        "id": "e82a5878-be5f-5f01-bbcb-0c992abfebe1",
+        "position": 4,
+        "label": "Un reçu de paiement"
+       }
+      ],
+      "correct": [
+       "878ca0e9-a5e5-5dcb-9ddf-b055e54aee67"
+      ],
+      "explanation": "Elle sert aussi à obtenir des autorisations ou ouvrir un crédit documentaire."
+     },
+     {
+      "id": "b2081bfd-7ac2-5773-8494-5ee0e1cd363e",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que prévoit la clause de réserve de propriété ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c6e2f1a1-3b04-5c8b-9d24-68838453a484",
+        "position": 1,
+        "label": "Le transfert immédiat de propriété"
+       },
+       {
+        "id": "962d8635-405a-58a3-bb8f-5a47d82fc591",
+        "position": 2,
+        "label": "Le vendeur reste propriétaire jusqu'au paiement complet"
+       },
+       {
+        "id": "ceb75a7a-22fd-5ce4-a2c0-6a6b332f22c5",
+        "position": 3,
+        "label": "Une remise"
+       },
+       {
+        "id": "7ba41098-1d31-53c5-9c23-428d96a00776",
+        "position": 4,
+        "label": "Une garantie de qualité"
+       }
+      ],
+      "correct": [
+       "962d8635-405a-58a3-bb8f-5a47d82fc591"
+      ],
+      "explanation": "Son efficacité dépend du droit du pays où se trouve la marchandise."
+     },
+     {
+      "id": "fa85a0de-faac-5087-a903-bff47df9c937",
+      "position": 5,
+      "kind": "single",
+      "prompt": "La Convention de Vienne (CVIM) s'applique :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ec94efea-a750-5a7a-aa1f-79a4be41320c",
+        "position": 1,
+        "label": "Jamais"
+       },
+       {
+        "id": "9b2cc951-9745-5971-bcb0-5ffabe1c08f8",
+        "position": 2,
+        "label": "Automatiquement aux ventes entre entreprises de pays signataires, sauf exclusion"
+       },
+       {
+        "id": "99396a39-ecd9-5235-8b5f-bb92d1625eef",
+        "position": 3,
+        "label": "Uniquement en France"
+       },
+       {
+        "id": "f169887b-4a6d-5777-8a6a-96cad94332fe",
+        "position": 4,
+        "label": "Aux ventes aux particuliers"
+       }
+      ],
+      "correct": [
+       "9b2cc951-9745-5971-bcb0-5ffabe1c08f8"
+      ],
+      "explanation": "Elle fixe les règles de formation du contrat et des obligations des parties."
+     },
+     {
+      "id": "de23f32c-a4e8-59f3-a71b-5ec9ae02e245",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Pourquoi choisir l'arbitrage international ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "17bfada4-adec-53ef-8db1-a7badcc1eecb",
+        "position": 1,
+        "label": "Il est gratuit"
+       },
+       {
+        "id": "891b8a04-8f37-5637-b251-273a597d42b1",
+        "position": 2,
+        "label": "Ses sentences sont plus facilement reconnues à l'étranger"
+       },
+       {
+        "id": "5456b90e-f39e-5e78-992d-e479030176c7",
+        "position": 3,
+        "label": "Il est obligatoire"
+       },
+       {
+        "id": "13cd2f3d-d053-5249-b1a8-fdb4a236e9f3",
+        "position": 4,
+        "label": "Il remplace le contrat"
+       }
+      ],
+      "correct": [
+       "891b8a04-8f37-5637-b251-273a597d42b1"
+      ],
+      "explanation": "La Convention de New York de 1958 facilite leur reconnaissance."
+     },
+     {
+      "id": "40945e4f-67c1-51bf-9960-a161086b3c00",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Une marque déposée en France protège :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a9d9ebff-0410-56d0-a104-5704615538e1",
+        "position": 1,
+        "label": "Le monde entier"
+       },
+       {
+        "id": "98741539-92c0-5ed0-b10f-e67ee9cc82da",
+        "position": 2,
+        "label": "La France uniquement"
+       },
+       {
+        "id": "42decf6a-4c8d-5dc0-9ee4-a179625ad22c",
+        "position": 3,
+        "label": "L'Europe automatiquement"
+       },
+       {
+        "id": "9105f0ae-8948-5b71-accc-72a5364623d6",
+        "position": 4,
+        "label": "Rien"
+       }
+      ],
+      "correct": [
+       "98741539-92c0-5ed0-b10f-e67ee9cc82da"
+      ],
+      "explanation": "Il faut étendre la protection via une marque de l'UE ou une demande internationale."
+     },
+     {
+      "id": "6dce30c7-87b0-5106-8fdc-635e84ce3e6d",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Qui publie les Incoterms ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4f18ffd0-dd82-5b6d-b7bd-97b475b52a0e",
+        "position": 1,
+        "label": "L'ONU"
+       },
+       {
+        "id": "d2460c77-7ffd-590a-8c0c-982ef0b4b10d",
+        "position": 2,
+        "label": "La Chambre de commerce internationale"
+       },
+       {
+        "id": "99a7ceee-42cd-5aeb-97b0-26b5f918a277",
+        "position": 3,
+        "label": "L'Union européenne"
+       },
+       {
+        "id": "37ea47b7-d1e9-534f-a5ed-8156814d25c5",
+        "position": 4,
+        "label": "Chaque pays"
+       }
+      ],
+      "correct": [
+       "d2460c77-7ffd-590a-8c0c-982ef0b4b10d"
+      ],
+      "explanation": "La version en vigueur est Incoterms 2020."
+     },
+     {
+      "id": "faa0c4b5-517d-5634-9a1d-f109884d7d5d",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que ne règlent pas les Incoterms ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0290f420-c6f1-531e-97ad-c030e4709dda",
+        "position": 1,
+        "label": "Les risques"
+       },
+       {
+        "id": "0b7826a2-4cc8-5f5a-ae68-1c3e20220ea4",
+        "position": 2,
+        "label": "Les frais de transport"
+       },
+       {
+        "id": "65b5d8c0-4abe-5bb8-8ae3-150f1e9afe24",
+        "position": 3,
+        "label": "Le transfert de propriété et le paiement"
+       },
+       {
+        "id": "1d14831f-d775-5778-b72d-e61ccae72989",
+        "position": 4,
+        "label": "Les formalités douanières"
+       }
+      ],
+      "correct": [
+       "65b5d8c0-4abe-5bb8-8ae3-150f1e9afe24"
+      ],
+      "explanation": "Propriété, prix et paiement relèvent du contrat de vente."
+     },
+     {
+      "id": "0e482fe1-fe7d-5064-af73-70c936fcc801",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Quels Incoterms sont réservés au transport maritime et fluvial ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0b90bb32-07d1-5b57-9631-0ea4b1bd1138",
+        "position": 1,
+        "label": "FOB"
+       },
+       {
+        "id": "8e8ac13e-b620-5bd7-bb21-5ca898ea6f31",
+        "position": 2,
+        "label": "CIF"
+       },
+       {
+        "id": "78b2fd50-93c8-5b4e-a3fd-11d0270c09cd",
+        "position": 3,
+        "label": "FAS"
+       },
+       {
+        "id": "1d5419fd-6f22-5e15-82b9-191d05808bda",
+        "position": 4,
+        "label": "FCA"
+       }
+      ],
+      "correct": [
+       "0b90bb32-07d1-5b57-9631-0ea4b1bd1138",
+       "8e8ac13e-b620-5bd7-bb21-5ca898ea6f31",
+       "78b2fd50-93c8-5b4e-a3fd-11d0270c09cd"
+      ],
+      "explanation": "FCA s'utilise pour tous les modes de transport, y compris les conteneurs."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bba4dca3-ccae-5b1f-ae8d-ca06c77e94e8",
+   "position": 3,
+   "title": "Transport et douane",
+   "description": "Transport international, formalités douanières et origine.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "49b29683-11d4-56af-bd2e-55ab973723f8",
+     "slug": "transport",
+     "title": "Organiser le transport",
+     "summary": "Modes, conteneurs, transitaire, assurance.",
+     "content_md": "## Organiser le transport international\n\nLe transport international se choisit selon la **nature** des produits, leur **valeur**, le **volume**, le **délai** souhaité, le **coût** et les contraintes particulières (produits alimentaires, température).\n\n## Les modes et leurs usages\n\n| Mode | Délai Marseille → Montréal (ordre de grandeur) | Usage pour Atlas Saveurs |\n|---|---|---|\n| Maritime en conteneur | 2 à 3 semaines | Envois réguliers de palettes de tapenade |\n| Aérien | 1 à 3 jours | Échantillons, commandes urgentes de petite taille |\n| Routier | — | Envois vers l'Europe, pré et post-acheminement |\n| Messagerie express | Quelques jours | Colis de vente en ligne |\n\nPour le Maroc, Amina utilise le **transport routier** (camions sur ferry) ou le **maritime** en conteneur depuis Agadir ou Casablanca.\n\n## Le conteneur\n\nLe **conteneur** standardisé (20 ou 40 pieds) est la base du transport maritime :\n\n- **FCL** (Full Container Load) : un conteneur complet pour un seul chargeur, économique au-delà d'un certain volume ;\n- **LCL** (Less than Container Load) : groupage, les marchandises de plusieurs chargeurs partagent un conteneur ; adapté aux petits volumes, mais plus de manipulations et de délais.\n- Le **conteneur frigorifique** (reefer) pour les produits sensibles à la température.\n\n## Le transitaire\n\nLe **transitaire** (ou commissionnaire de transport) organise le transport de bout en bout : réservation chez les compagnies, pré et post-acheminement, groupage, documents, souvent dédouanement. Il est l'interlocuteur clé d'une PME. Amina compare les offres de plusieurs transitaires (prix, délais, services, réactivité) et en sélectionne un de confiance.\n\n## Le coût du transport maritime\n\nLe prix comprend le **fret** de base et de nombreux frais additionnels : surcharge carburant (BAF), frais de manutention au terminal (THC), frais de documents, éventuellement des surcharges de congestion ou de pointe. Les taux de fret maritime peuvent varier fortement selon la conjoncture. On demande toujours une cotation détaillée, « tout compris » jusqu'au point convenu.\n\n## Les documents de transport\n\n- Le **connaissement maritime** (bill of lading, B/L) : il prouve la prise en charge par le transporteur, constitue le contrat de transport et, sous sa forme négociable, représente la marchandise (celui qui le détient peut en prendre livraison).\n- La **lettre de transport aérien** (LTA, air waybill).\n- La **lettre de voiture CMR** pour le transport routier international.\n\n## L'assurance transport\n\nLa responsabilité des transporteurs est **limitée** par les conventions internationales, souvent bien en deçà de la valeur des marchandises, et exclue dans certains cas. Une **assurance ad valorem** (sur la valeur) couvre la marchandise contre la perte et les dommages. Selon l'Incoterm, c'est le vendeur ou l'acheteur qui a intérêt à s'assurer.\n\n## Le conditionnement export\n\nL'emballage doit résister à de longs trajets, aux manutentions et aux variations de température et d'humidité. Les palettes en bois doivent respecter la norme internationale NIMP 15 (traitement contre les parasites) pour de nombreux pays.\n\n## À retenir\n\n- Le mode de transport dépend de la nature, de la valeur, du volume, du délai et du coût.\n- Conteneur complet (FCL) ou groupage (LCL) ; conteneur frigorifique pour les produits sensibles.\n- Le transitaire organise le transport ; on demande des cotations détaillées tout compris.\n- Connaissement, LTA, CMR ; une assurance ad valorem complète la responsabilité limitée des transporteurs.\n\n## Exercices\n\n### Exercice 1 — Choisir une solution de transport\n\nAmina doit envoyer (a) 10 palettes de tapenade à Montréal sans urgence ; (b) 2 cartons d'échantillons pour un salon à Toronto dans une semaine ; (c) une palette d'épices depuis Agadir. Proposez une solution pour chacun.\n\n```solution-text\n(a) Maritime : en groupage (LCL) ou en conteneur complet selon le volume et le coût comparé ; 10 palettes\n    peuvent justifier un conteneur 20 pieds complet.\n(b) Messagerie express aérienne, compatible avec le délai d'une semaine.\n(c) Groupage routier (camion sur ferry) ou maritime en groupage, organisé par le transitaire.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "c35ed0b0-f9a2-52f9-ab4f-518fb3076813",
+     "slug": "douane",
+     "title": "Les formalités douanières",
+     "summary": "Espèce, origine, valeur, droits, TVA.",
+     "content_md": "## Les formalités douanières\n\nLes marchandises échangées avec des **pays tiers** doivent être **déclarées** à la douane, à l'export comme à l'import. La douane contrôle, perçoit les droits et taxes, et applique les réglementations (sanitaires, sécurité, sanctions internationales).\n\n## Les trois éléments de la déclaration\n\nToute déclaration en douane repose sur trois éléments fondamentaux qui déterminent les droits et les règles applicables :\n\n1. **L'espèce tarifaire** : le classement de la marchandise dans la **nomenclature** douanière (code SH à 6 chiffres, harmonisé mondialement, complété jusqu'à 8 chiffres dans la nomenclature combinée de l'UE et 10 dans le tarif intégré TARIC). Exemple : l'huile d'argan et la tapenade ont chacune leur code.\n2. **L'origine** : le pays où la marchandise a été obtenue ou a subi sa dernière transformation substantielle. Elle détermine l'éventuel droit préférentiel.\n3. **La valeur en douane** : en général la valeur transactionnelle (prix payé), ajustée selon l'Incoterm (on ajoute notamment le transport et l'assurance jusqu'à la frontière de l'Union pour les importations).\n\nUne erreur sur l'un de ces éléments peut entraîner des droits erronés et des sanctions. En cas de doute sur le classement, l'entreprise peut demander à la douane un **renseignement tarifaire contraignant** (RTC).\n\n## Les droits et taxes à l'importation\n\n```text\nImportation d'épices du Maroc (exemple chiffré fictif)\nValeur de la marchandise : 10 000 €\n+ fret et assurance jusqu'à Marseille : 600 €\n= Valeur en douane : 10 600 €\nDroits de douane : 0 % (accord préférentiel UE-Maroc, origine marocaine prouvée)\nTVA à l'importation : 5,5 % (taux réduit applicable aux produits alimentaires) x (valeur en douane\n+ droits) = 583 €\n```\n\nEn France, la **TVA à l'importation** est autoliquidée sur la déclaration de TVA de l'entreprise (elle la déclare et la déduit en même temps, sans décaissement), un mécanisme généralisé depuis 2022.\n\n## Les formalités à l'export\n\nÀ l'export, l'entreprise dépose une **déclaration d'exportation** (souvent via son représentant en douane). Elle obtient la preuve de sortie de l'Union, qui justifie l'**exonération de TVA** sur la vente. Elle fournit à son client les documents nécessaires à l'importation dans son pays (facture, certificat d'origine, certificats sanitaires).\n\n## Le numéro EORI\n\nToute entreprise qui réalise des opérations douanières dans l'Union européenne doit disposer d'un **numéro EORI**, demandé gratuitement auprès de la douane.\n\n## Le représentant en douane\n\nLa plupart des PME confient leurs déclarations à un **représentant en douane enregistré** (souvent leur transitaire). L'entreprise reste toutefois responsable de l'exactitude des informations fournies (classement, origine, valeur). Amina garde une copie de chaque déclaration et des justificatifs, car la douane peut contrôler a posteriori pendant plusieurs années.\n\n## Les procédures simplifiées\n\nLa douane propose des statuts et procédures qui facilitent les opérations : le statut d'**opérateur économique agréé** (OEA), qui reconnaît la fiabilité de l'entreprise, ou des régimes particuliers (entrepôt sous douane, perfectionnement actif) qui suspendent les droits. Les conseillers aux entreprises de la douane accompagnent gratuitement les PME.\n\n## À retenir\n\n- Les échanges avec les pays tiers sont déclarés à la douane, à l'export comme à l'import.\n- Espèce tarifaire, origine et valeur en douane déterminent les droits et les règles.\n- À l'import : droits de douane et TVA à l'importation (autoliquidée en France) ; à l'export : preuve de sortie et exonération de TVA.\n- Numéro EORI obligatoire ; le représentant en douane agit pour l'entreprise, qui reste responsable.\n\n## Exercices\n\n### Exercice 1 — Calculer une valeur en douane\n\nAmina importe pour 8 000 € d'huile d'argan achetée FCA Agadir. Le transport jusqu'à Marseille coûte 450 € et l'assurance 50 €. Le droit de douane applicable est de 0 % grâce à l'origine marocaine, la TVA de 5,5 %. Calculez la valeur en douane et la TVA à l'importation.\n\n```solution-text\nValeur en douane = 8 000 + 450 + 50 = 8 500 €.\nDroits de douane = 0 €.\nTVA à l'importation = 8 500 x 5,5 % = 467,50 €, autoliquidée sur la déclaration de TVA d'Atlas Saveurs.\n(Les taux réels se vérifient dans le tarif douanier et les règles de TVA en vigueur.)\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "2c8a8192-5dde-50bb-b14b-da6163b95b4a",
+     "slug": "origine",
+     "title": "L'origine des marchandises",
+     "summary": "Préférences, règles, preuves, certificats.",
+     "content_md": "## L'origine des marchandises\n\nL'**origine** d'une marchandise n'est pas le pays d'où elle est expédiée, mais celui où elle a été **entièrement obtenue** ou a subi sa **dernière transformation substantielle**. Elle joue un rôle essentiel dans le commerce international.\n\n## Origine préférentielle et non préférentielle\n\n- L'**origine préférentielle** permet de bénéficier de **droits de douane réduits ou nuls** dans le cadre d'un **accord commercial** entre l'Union européenne et un pays partenaire (Maroc, Canada avec le CETA, Japon, Corée…). Chaque accord fixe ses propres **règles d'origine**, souvent par produit.\n- L'**origine non préférentielle** sert à appliquer les mesures de politique commerciale (droits antidumping, quotas, embargos) et le marquage d'origine (« Made in »).\n\n## Les règles d'origine\n\nPour qu'un produit soit considéré comme originaire, il doit respecter les règles de l'accord, par exemple :\n\n- **produit entièrement obtenu** dans le pays (épices récoltées au Maroc) ;\n- **transformation suffisante** : changement de position tarifaire, valeur ajoutée locale minimale, ou opération précise définie par la règle.\n\nLa tapenade d'Atlas Saveurs est fabriquée en Provence avec des olives françaises et espagnoles : elle est originaire de l'Union européenne au sens du CETA si la règle d'origine applicable à son code est respectée. Amina vérifie la règle sur la base de données de la Commission européenne.\n\n## Prouver l'origine\n\nLa preuve d'origine dépend de l'accord :\n\n- une **déclaration d'origine** (ou attestation) établie par l'exportateur sur la facture, souvent après enregistrement dans le système des **exportateurs enregistrés** (REX) de l'Union ;\n- un **certificat de circulation** (comme l'EUR.1) visé par la douane, selon certains accords.\n\nSans preuve d'origine valable, l'importateur paie les **droits normaux**. Une fausse déclaration d'origine expose à des redressements et à des sanctions.\n\n```text\nExemple de mention sur facture (formulation à adapter au texte exact de l'accord) :\n« L'exportateur des produits couverts par le présent document (numéro REX : FRREX...) déclare que,\nsauf indication contraire, ces produits sont d'origine préférentielle UE. »\n```\n\n## Les certificats non préférentiels\n\nCertains clients ou pays demandent un **certificat d'origine non préférentiel**, délivré par les **chambres de commerce et d'industrie**, notamment pour des appels d'offres ou des lettres de crédit.\n\n## Les autres documents réglementaires\n\nPour les produits alimentaires, d'autres documents sont souvent exigés :\n\n- **certificats sanitaires** ou phytosanitaires ;\n- respect des normes d'**étiquetage** du pays de destination ;\n- enregistrement des établissements ou des produits auprès des autorités du pays (par exemple, l'enregistrement des installations alimentaires auprès de l'autorité sanitaire américaine pour exporter aux États-Unis).\n\nAmina vérifie ces exigences avec son importateur et les conseillers de Team France Export avant chaque nouveau marché.\n\n## À retenir\n\n- L'origine est le pays d'obtention ou de dernière transformation substantielle, pas le pays d'expédition.\n- L'origine préférentielle donne accès à des droits réduits ou nuls dans le cadre d'accords commerciaux.\n- Chaque accord a ses règles d'origine ; la preuve passe par une déclaration (REX) ou un certificat.\n- Certificats d'origine non préférentiels, sanitaires et règles d'étiquetage complètent les exigences.\n\n## Exercices\n\n### Exercice 1 — Préférence ou non ?\n\nAmina exporte au Canada un coffret composé de tapenade provençale et de thé importé de Chine, simplement emballés ensemble à Marseille. Le coffret peut-il automatiquement bénéficier de l'origine préférentielle UE ? Expliquez.\n\n```solution-text\nPas automatiquement. L'origine dépend des règles du CETA applicables au produit : un simple\nconditionnement ou assemblage n'est en général pas une transformation suffisante pour conférer\nl'origine à des composants non originaires comme le thé chinois. Amina doit vérifier la règle\napplicable aux assortiments et, si nécessaire, la part de produits non originaires admise. Sans\nrespect de la règle, le coffret paiera les droits normaux au Canada.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "69d8377c-dc95-5e50-8849-c28ecc6cd48f",
+    "title": "Quiz — Transport et douane",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "7a0751a2-4dea-5eb9-a553-66f3a7b9077d",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un envoi LCL ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "af7bbea6-522c-5fff-8ab9-c78c288bc599",
+        "position": 1,
+        "label": "Un conteneur complet"
+       },
+       {
+        "id": "5132910a-c0df-58f4-8dc1-b0a828c05b51",
+        "position": 2,
+        "label": "Un groupage où plusieurs chargeurs partagent un conteneur"
+       },
+       {
+        "id": "e4ec36c8-439c-50e0-820d-8c67bdf82e0c",
+        "position": 3,
+        "label": "Un transport aérien"
+       },
+       {
+        "id": "7a92c100-606d-5d9f-acc1-705139c6f092",
+        "position": 4,
+        "label": "Un camion complet"
+       }
+      ],
+      "correct": [
+       "5132910a-c0df-58f4-8dc1-b0a828c05b51"
+      ],
+      "explanation": "Il convient aux petits volumes, avec plus de manipulations."
+     },
+     {
+      "id": "660ce487-2841-524d-8e85-db015fde0c18",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel est le rôle du transitaire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2f396232-d324-5174-a54d-7d40c6f14005",
+        "position": 1,
+        "label": "Fabriquer les produits"
+       },
+       {
+        "id": "ba5b5ac0-c055-57d8-8bed-d797fad7cc63",
+        "position": 2,
+        "label": "Organiser le transport international de bout en bout"
+       },
+       {
+        "id": "4be6d668-0f7f-50e2-a0c1-3561d8442cbe",
+        "position": 3,
+        "label": "Payer les droits à la place de l'acheteur"
+       },
+       {
+        "id": "5f1978b3-b952-5887-9575-b16054637d55",
+        "position": 4,
+        "label": "Négocier le prix de vente"
+       }
+      ],
+      "correct": [
+       "ba5b5ac0-c055-57d8-8bed-d797fad7cc63"
+      ],
+      "explanation": "C'est un interlocuteur clé pour une PME."
+     },
+     {
+      "id": "a8cb799a-12cd-5d97-9246-c92dbd3c2184",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que représente un connaissement maritime négociable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e22e8b7a-96e5-5b9b-b4e1-ea486c8f1b41",
+        "position": 1,
+        "label": "Une facture"
+       },
+       {
+        "id": "06a67fd6-1dd3-5b12-a558-7d79fc128ecf",
+        "position": 2,
+        "label": "La marchandise : son détenteur peut en prendre livraison"
+       },
+       {
+        "id": "15165b37-5ecb-58db-b7f1-051223793d00",
+        "position": 3,
+        "label": "Un certificat d'origine"
+       },
+       {
+        "id": "3de8c866-a204-5d42-af68-147bccce845a",
+        "position": 4,
+        "label": "Une assurance"
+       }
+      ],
+      "correct": [
+       "06a67fd6-1dd3-5b12-a558-7d79fc128ecf"
+      ],
+      "explanation": "Il constitue aussi le contrat de transport et la preuve de prise en charge."
+     },
+     {
+      "id": "07f56751-b102-57be-93da-8a8bcd8f591b",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Pourquoi souscrire une assurance ad valorem ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f54bdb51-b6c9-5ce4-bd36-7bf91f23a78c",
+        "position": 1,
+        "label": "Elle est obligatoire partout"
+       },
+       {
+        "id": "75391cd5-925d-5a07-bcbb-84162534faed",
+        "position": 2,
+        "label": "La responsabilité des transporteurs est limitée"
+       },
+       {
+        "id": "d42ff80d-445d-5c5f-92b6-4e596dfba0b7",
+        "position": 3,
+        "label": "Pour réduire les droits"
+       },
+       {
+        "id": "b7b3588d-2e50-5e4f-9d8f-ba6cc6fd4c45",
+        "position": 4,
+        "label": "Pour accélérer le transport"
+       }
+      ],
+      "correct": [
+       "75391cd5-925d-5a07-bcbb-84162534faed"
+      ],
+      "explanation": "Elle couvre la valeur réelle des marchandises."
+     },
+     {
+      "id": "6bb0bd6a-9f21-5f24-b919-63cfc0260cf2",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Quels éléments déterminent les droits de douane ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "666cb6df-2a04-5963-ad1d-158a21f9c877",
+        "position": 1,
+        "label": "L'espèce tarifaire"
+       },
+       {
+        "id": "69a2b4d1-fd04-5772-84ae-8953b0212acb",
+        "position": 2,
+        "label": "L'origine"
+       },
+       {
+        "id": "f2cada47-e23b-5ae2-b20d-1a94bfc7b4b6",
+        "position": 3,
+        "label": "La valeur en douane"
+       },
+       {
+        "id": "f5966b71-8ca4-5697-99bc-06d5b503c063",
+        "position": 4,
+        "label": "La couleur de l'emballage"
+       }
+      ],
+      "correct": [
+       "666cb6df-2a04-5963-ad1d-158a21f9c877",
+       "69a2b4d1-fd04-5772-84ae-8953b0212acb",
+       "f2cada47-e23b-5ae2-b20d-1a94bfc7b4b6"
+      ],
+      "explanation": "Une erreur sur l'un d'eux peut entraîner des droits erronés et des sanctions."
+     },
+     {
+      "id": "2c7e6fe7-1797-5e24-ac65-35a3a00c5a40",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment la TVA à l'importation est-elle généralement réglée en France ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d427d2f0-10ca-5a82-82c5-54380815a5ec",
+        "position": 1,
+        "label": "En espèces à la frontière"
+       },
+       {
+        "id": "f12e9ee1-3d85-58bb-8d13-bba759cc8dd5",
+        "position": 2,
+        "label": "Autoliquidée sur la déclaration de TVA de l'entreprise"
+       },
+       {
+        "id": "f54f0def-b433-5f21-9e84-e62f407d89a0",
+        "position": 3,
+        "label": "Par le transporteur"
+       },
+       {
+        "id": "305778a9-3536-59b5-b4bd-095502543348",
+        "position": 4,
+        "label": "Elle n'existe pas"
+       }
+      ],
+      "correct": [
+       "f12e9ee1-3d85-58bb-8d13-bba759cc8dd5"
+      ],
+      "explanation": "L'entreprise la déclare et la déduit en même temps."
+     },
+     {
+      "id": "f8751278-4ea6-5395-b44c-11f7f972884a",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Qu'est-ce que le numéro EORI ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3a7cd7e0-64d2-5687-a46f-d552399aa1cd",
+        "position": 1,
+        "label": "Un numéro de TVA"
+       },
+       {
+        "id": "f14af43a-4c6f-5233-952d-ca65614c54cb",
+        "position": 2,
+        "label": "L'identifiant obligatoire pour les opérations douanières dans l'UE"
+       },
+       {
+        "id": "efe3cdae-c226-569a-bc42-dd3feca251aa",
+        "position": 3,
+        "label": "Un code produit"
+       },
+       {
+        "id": "07820597-0154-5532-a668-697a60b9b4bb",
+        "position": 4,
+        "label": "Un numéro de conteneur"
+       }
+      ],
+      "correct": [
+       "f14af43a-4c6f-5233-952d-ca65614c54cb"
+      ],
+      "explanation": "Il se demande gratuitement auprès de la douane."
+     },
+     {
+      "id": "d8336bd4-c120-5af2-ac87-390013da606d",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Qui est responsable de l'exactitude des informations douanières ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c876b5c7-8473-5080-b516-60497edc31f6",
+        "position": 1,
+        "label": "Uniquement le transitaire"
+       },
+       {
+        "id": "8d57785c-9c0e-5036-b905-6b73c34b5ea8",
+        "position": 2,
+        "label": "L'entreprise, même si elle passe par un représentant"
+       },
+       {
+        "id": "6679de04-0925-5229-a7f9-63458ecb211b",
+        "position": 3,
+        "label": "La douane"
+       },
+       {
+        "id": "e5faf6b2-306e-5ac7-83de-87f643f04f33",
+        "position": 4,
+        "label": "Le client"
+       }
+      ],
+      "correct": [
+       "8d57785c-9c0e-5036-b905-6b73c34b5ea8"
+      ],
+      "explanation": "La douane peut contrôler a posteriori pendant plusieurs années."
+     },
+     {
+      "id": "3a9c5979-6c84-55e3-b0a2-57342e28c6bd",
+      "position": 9,
+      "kind": "single",
+      "prompt": "L'origine préférentielle permet :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "713e409a-d273-5c9a-a9ac-dba1c25e9ba7",
+        "position": 1,
+        "label": "D'éviter toute déclaration"
+       },
+       {
+        "id": "e379eaf0-b578-5713-a6b9-02738f05337f",
+        "position": 2,
+        "label": "De bénéficier de droits réduits ou nuls dans le cadre d'un accord"
+       },
+       {
+        "id": "51cb00f8-ba3a-58b4-ae90-e614cf027ffd",
+        "position": 3,
+        "label": "De ne pas payer la TVA"
+       },
+       {
+        "id": "0ae18acc-6985-5a23-acf8-883ec372e0c7",
+        "position": 4,
+        "label": "De choisir son transporteur"
+       }
+      ],
+      "correct": [
+       "e379eaf0-b578-5713-a6b9-02738f05337f"
+      ],
+      "explanation": "Chaque accord fixe ses propres règles d'origine."
+     },
+     {
+      "id": "977e308d-ad23-5c99-9a78-60f57fd71d9c",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Que se passe-t-il sans preuve d'origine valable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "31dc33ce-95ef-58f2-95c8-785d6a1e2c86",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "606a7976-13d9-59f7-bcca-9955685936ca",
+        "position": 2,
+        "label": "L'importateur paie les droits normaux"
+       },
+       {
+        "id": "26a877f7-5ec1-5339-96af-fb5bd11e2b3c",
+        "position": 3,
+        "label": "La marchandise est détruite"
+       },
+       {
+        "id": "05c499e5-f33f-57cf-baaf-3b4b78c00835",
+        "position": 4,
+        "label": "La TVA est supprimée"
+       }
+      ],
+      "correct": [
+       "606a7976-13d9-59f7-bcca-9955685936ca"
+      ],
+      "explanation": "Une fausse déclaration d'origine expose en outre à des sanctions."
+     }
+    ]
+   }
+  },
+  {
+   "id": "aee93e40-9f03-5143-bbad-3929cd2753d6",
+   "position": 4,
+   "title": "Paiements et change",
+   "description": "Moyens et techniques de paiement, crédit documentaire, change.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "3cc3b328-132e-5112-a60e-510eb3e884e9",
+     "slug": "paiements",
+     "title": "Les paiements internationaux",
+     "summary": "Moyens et techniques de paiement.",
+     "content_md": "## Les moyens de paiement internationaux\n\nÊtre payé est la préoccupation majeure de l'exportateur ; recevoir la marchandise conforme est celle de l'importateur. Le choix du **moyen** et de la **technique** de paiement dépend de la confiance entre les parties, du risque du pays, du montant et des usages.\n\n## Les moyens de paiement\n\n| Moyen | Fonctionnement | Sécurité pour le vendeur |\n|---|---|---|\n| **Virement bancaire** (SWIFT, SEPA en zone euro) | L'acheteur ordonne à sa banque de transférer les fonds | Bonne si le virement intervient avant l'expédition ; risque si à échéance |\n| **Carte bancaire / solutions en ligne** | Pour les ventes aux consommateurs et petites commandes | Bonne, avec des frais |\n| **Chèque** | Peu utilisé à l'international, lent, risque d'impayé | Faible |\n| **Lettre de change** | L'acheteur s'engage à payer à une date ; peut être escomptée | Moyenne, plus forte si avalisée par une banque |\n\n## Les techniques de paiement\n\nLes techniques organisent **quand** et **contre quoi** le paiement intervient :\n\n1. **Paiement d'avance** : l'acheteur paie à la commande. Risque nul pour le vendeur, maximal pour l'acheteur. Souvent utilisé pour une première commande ou un client inconnu, éventuellement sous forme d'acompte.\n2. **Paiement à échéance (open account)** : le vendeur expédie et l'acheteur paie à 30, 60 ou 90 jours. Risque maximal pour le vendeur ; usuel entre partenaires de confiance ou dans l'Union européenne.\n3. **Remise documentaire** : la banque de l'acheteur ne lui remet les documents nécessaires pour prendre possession de la marchandise que contre paiement (ou acceptation d'une lettre de change). Sécurité intermédiaire : l'acheteur peut refuser les documents.\n4. **Crédit documentaire** : la banque de l'acheteur s'engage à payer le vendeur sur présentation de documents conformes (module suivant). Haute sécurité.\n\n## Choisir selon le risque\n\n```text\nConfiance élevée, pays sûr        → virement à échéance, éventuellement assuré\nPremière commande, client inconnu → paiement d'avance ou acompte important\nMontant élevé, pays à risque      → crédit documentaire confirmé\nSituation intermédiaire           → remise documentaire, ou acompte + solde à échéance\n```\n\nAtlas Saveurs demande à son nouveau distributeur canadien 30 % d'acompte à la commande et le solde à 60 jours. Pour son fournisseur marocain, partenaire de longue date, elle paie par virement à 30 jours après réception.\n\n## La réserve de propriété\n\nLa **clause de réserve de propriété** prévoit que le vendeur reste propriétaire de la marchandise jusqu'au paiement complet. Sa validité et son efficacité dépendent du droit du pays où se trouve la marchandise : on vérifie la législation locale.\n\n## Les frais bancaires\n\nLes virements internationaux hors zone SEPA entraînent des frais (banque émettrice, banques intermédiaires, banque réceptrice). Le contrat précise qui les supporte (le plus souvent, chaque partie paie les frais de sa propre banque).\n\n## À retenir\n\n- Le choix du paiement dépend de la confiance, du risque pays, du montant et des usages.\n- Virement, carte, chèque, lettre de change ; le virement est le moyen le plus courant.\n- Paiement d'avance, à échéance, remise documentaire ou crédit documentaire : sécurité croissante pour le vendeur selon la technique.\n- La réserve de propriété et la répartition des frais bancaires se prévoient au contrat.\n\n## Exercices\n\n### Exercice 1 — Choisir une technique\n\nRecommandez une technique de paiement pour : (a) une première commande de 5 000 € d'un épicier new-yorkais inconnu ; (b) la vingtième commande d'un distributeur belge fidèle ; (c) un contrat de 150 000 € avec un importateur d'un pays au risque politique élevé.\n\n```solution-text\n(a) Paiement d'avance ou acompte important (50 % ou plus), le solde avant l'expédition.\n(b) Virement à échéance (open account), habituel entre partenaires de confiance en zone euro, éventuellement\n    couvert par une assurance-crédit.\n(c) Crédit documentaire irrévocable et confirmé par une banque française, qui protège contre le risque de\n    l'acheteur et le risque pays.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "10e66852-a1ab-5fc1-80e3-f186bff82fd8",
+     "slug": "credoc",
+     "title": "Le crédit documentaire",
+     "summary": "Acteurs, déroulement, confirmation, réserves.",
+     "content_md": "## Le crédit documentaire\n\nLe **crédit documentaire** (ou lettre de crédit) est l'engagement d'une banque de payer le vendeur, pour le compte de l'acheteur, à condition que le vendeur présente des **documents conformes** aux exigences du crédit, dans les délais. Il est régi par les **Règles et usances uniformes** de la Chambre de commerce internationale (RUU 600).\n\n## Les acteurs\n\n- Le **donneur d'ordre** : l'acheteur, qui demande l'ouverture du crédit à sa banque.\n- La **banque émettrice** : la banque de l'acheteur, qui s'engage.\n- Le **bénéficiaire** : le vendeur.\n- La **banque notificatrice** : la banque du vendeur, qui lui transmet le crédit et vérifie son authenticité.\n- La **banque confirmante** (éventuellement) : une banque, souvent celle du vendeur, qui ajoute son propre engagement de payer.\n\n## Le déroulement\n\n```text\n1. Vendeur et acheteur prévoient un crédit documentaire dans le contrat.\n2. L'acheteur demande à sa banque d'ouvrir le crédit en faveur du vendeur.\n3. La banque émettrice ouvre le crédit et le transmet à la banque notificatrice.\n4. La banque notificatrice informe le vendeur.\n5. Le vendeur vérifie les conditions, expédie la marchandise et rassemble les documents exigés.\n6. Il présente les documents à la banque dans les délais.\n7. La banque vérifie la conformité des documents et paie (ou s'engage à payer à échéance).\n8. Les documents sont transmis à l'acheteur, qui peut retirer la marchandise.\n```\n\n## Irrévocable et confirmé\n\n- **Irrévocable** : le crédit ne peut être modifié ou annulé sans l'accord de toutes les parties. Selon les RUU 600, tout crédit est irrévocable.\n- **Confirmé** : une seconde banque, en général dans le pays du vendeur, s'engage aussi à payer. Le vendeur est alors protégé contre la défaillance de la banque émettrice et contre le **risque pays** (blocage des transferts). C'est la formule la plus sûre.\n\n## Les documents exigés\n\nLe crédit liste précisément les documents à présenter : facture commerciale, document de transport (connaissement), liste de colisage, certificat d'origine, certificat d'assurance, certificats sanitaires… Les banques examinent **uniquement les documents**, pas la marchandise.\n\n## Le risque de réserves\n\nLa moindre **divergence** entre les documents et les termes du crédit (une date d'expédition dépassée, une description différente, une faute de frappe dans un nom) permet à la banque de refuser le paiement : on parle de **réserves**. Le vendeur perd alors la protection et dépend de la bonne volonté de l'acheteur. Une part importante des présentations de documents comporte des irrégularités.\n\nLes précautions d'Amina :\n\n- vérifier dès réception que toutes les conditions du crédit sont réalisables (délais, documents, Incoterm) et demander une modification sinon ;\n- préparer les documents avec la plus grande rigueur, avec l'aide du transitaire et de la banque ;\n- respecter les dates (date limite d'expédition, délai de présentation, date de validité).\n\n## Coût et usage\n\nLe crédit documentaire est **coûteux** (commissions d'ouverture, de notification, de confirmation, de levée des documents) et **lourd**. Il est réservé aux montants significatifs, aux nouveaux clients ou aux pays à risque.\n\n## La lettre de crédit stand-by\n\nLa **lettre de crédit stand-by** est une garantie bancaire : la banque ne paie que si l'acheteur ne paie pas lui-même à l'échéance. Plus souple, elle convient aux relations régulières.\n\n## À retenir\n\n- Le crédit documentaire est l'engagement d'une banque de payer contre des documents conformes (RUU 600).\n- Acteurs : donneur d'ordre, banque émettrice, bénéficiaire, banque notificatrice, banque confirmante.\n- Le crédit confirmé protège aussi contre le risque de la banque émettrice et le risque pays.\n- La moindre divergence documentaire peut entraîner des réserves : rigueur absolue ; coût élevé.\n\n## Exercices\n\n### Exercice 1 — Vérifier un crédit\n\nLe crédit documentaire reçu par Amina exige une expédition au plus tard le 10 mars, la présentation des documents dans les 21 jours suivant l'expédition, et un connaissement maritime. Or, sa vente est conclue en FCA Marseille et la marchandise ne sera prête que le 15 mars. Que doit-elle faire ?\n\n```solution-text\nElle doit demander immédiatement une modification du crédit, avant d'expédier : report de la date limite\nd'expédition (la marchandise ne sera prête que le 15 mars), et mise en cohérence avec l'Incoterm et le\nmode de transport réels (un document de transport adapté plutôt qu'un connaissement si la marchandise\nest remise à un transporteur à Marseille par voie routière). Sans modification, les documents seraient\nnon conformes et la banque pourrait refuser de payer.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "b2e8a946-6501-5f53-8035-34e845cf9a90",
+     "slug": "change",
+     "title": "Le risque de change",
+     "summary": "Facturation, couvertures, politique.",
+     "content_md": "## Le risque de change\n\nQuand une entreprise facture ou paie dans une **devise étrangère**, la variation du taux de change entre la signature du contrat et le paiement peut réduire (ou augmenter) sa marge. Atlas Saveurs vend aux États-Unis en **dollars américains** (USD).\n\n## Un exemple\n\n```text\nLe 1er mars, Amina facture 50 000 USD payables à 90 jours.\nCours le 1er mars : 1 EUR = 1,08 USD → valeur attendue : 50 000 / 1,08 ≈ 46 296 €\nCours le 30 mai : 1 EUR = 1,15 USD → montant reçu : 50 000 / 1,15 ≈ 43 478 €\nPerte de change : environ 2 818 €\n```\n\nSi l'euro s'était déprécié, Amina aurait au contraire gagné. Mais une PME ne peut pas fonder sa rentabilité sur la spéculation : elle cherche à **neutraliser** le risque.\n\n## Facturer en euros ?\n\nLa solution la plus simple est de **facturer en euros** : le risque de change est transféré au client. Mais cela peut rendre l'offre moins attractive, car le client doit gérer le risque lui-même. Le choix de la devise fait partie de la négociation.\n\n## Les techniques de couverture\n\n| Technique | Principe | Avantages / limites |\n|---|---|---|\n| **Change à terme** | L'entreprise fixe aujourd'hui avec sa banque le cours auquel elle vendra ses dollars à une date future | Supprime l'incertitude, mais pas de gain si le cours évolue favorablement ; engagement ferme |\n| **Option de change** | Elle achète le droit (non l'obligation) de vendre ses dollars à un cours garanti | Protège contre la baisse et laisse profiter d'une hausse ; coût d'une prime |\n| **Compensation** | Utiliser les recettes en dollars pour payer des dépenses en dollars | Simple et gratuit si des flux en sens inverse existent |\n| **Compte en devises** | Conserver les dollars sur un compte en devises en attendant un cours favorable ou une dépense | Souplesse, mais le risque demeure |\n| **Assurance change** | Proposée par certains assureurs publics ou privés pour les PME exportatrices, sous conditions | Couverture adaptée aux offres en cours de négociation |\n\n## Le change à terme pour Amina\n\n```text\nLe 1er mars, Amina conclut avec sa banque une vente à terme de 50 000 USD à 90 jours\nau cours à terme de 1,09.\nLe 30 mai, quel que soit le cours du marché, elle reçoit 50 000 / 1,09 ≈ 45 872 €.\n```\n\nLe **cours à terme** diffère légèrement du cours du jour en raison de l'écart de taux d'intérêt entre les deux devises. Amina connaît à l'avance son chiffre d'affaires en euros et peut calculer sa marge avec certitude.\n\n## Le risque de change dès l'offre\n\nLe risque commence dès l'**envoi d'une offre** en devise : si le cours varie avant que le client accepte, le prix proposé peut devenir non rentable. Amina limite la **durée de validité** de ses offres en dollars et intègre une marge de sécurité dans le cours utilisé pour ses calculs.\n\n## Définir une politique de change\n\nUne PME définit une politique simple : quelles devises accepter, à partir de quel montant couvrir, quels instruments utiliser (avec sa banque), qui décide. Elle suit ses positions en devises et ne spécule pas.\n\n## À retenir\n\n- Facturer ou payer en devise expose au risque de change entre la signature et le paiement.\n- Facturer en euros transfère le risque au client, au prix d'une offre parfois moins attractive.\n- Change à terme, option, compensation, compte en devises et assurance permettent de se couvrir.\n- Le risque commence dès l'offre ; une politique de change simple évite la spéculation.\n\n## Exercices\n\n### Exercice 1 — Calculer l'effet d'une couverture\n\nAmina facture 30 000 USD à 60 jours. Cours du jour : 1,10 ; cours à terme proposé par la banque : 1,105. Dans 60 jours, le cours du marché est de 1,18. Calculez le montant reçu en euros avec et sans couverture à terme.\n\n```solution-text\nSans couverture : 30 000 / 1,18 ≈ 25 424 €.\nAvec couverture à terme : 30 000 / 1,105 ≈ 27 149 €.\nLa couverture lui a évité une perte d'environ 1 725 € par rapport au cours à terme garanti. Si le dollar\ns'était apprécié, elle n'aurait pas profité du gain : c'est le prix de la certitude.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "bcfbf731-1ac5-5aef-94cf-f25e92a1bca5",
+    "title": "Quiz — Paiements et change",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "53da786e-6fc3-5f53-b18d-8ecdd89881ff",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle technique est la plus sûre pour le vendeur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "05bbc8c0-82a2-52ff-8ecf-d06bfcbe78a2",
+        "position": 1,
+        "label": "Le paiement à échéance"
+       },
+       {
+        "id": "609e735d-1862-5506-9a86-8ae282a4661a",
+        "position": 2,
+        "label": "Le paiement d'avance"
+       },
+       {
+        "id": "a423c219-72e8-52f6-b454-3438658bc34d",
+        "position": 3,
+        "label": "Le chèque"
+       },
+       {
+        "id": "003f7d05-b193-5952-b47f-4a2c20a60483",
+        "position": 4,
+        "label": "La remise documentaire"
+       }
+      ],
+      "correct": [
+       "609e735d-1862-5506-9a86-8ae282a4661a"
+      ],
+      "explanation": "Le risque est alors entièrement supporté par l'acheteur."
+     },
+     {
+      "id": "b645aff9-d74e-5347-b11b-743ccbfab0b9",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quand utiliser le paiement à échéance (open account) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "25e9da5e-9586-58f1-a69b-6af8a2b0da69",
+        "position": 1,
+        "label": "Avec un client inconnu d'un pays à risque"
+       },
+       {
+        "id": "2319d165-8e5a-5800-afcb-52f391acdd98",
+        "position": 2,
+        "label": "Entre partenaires de confiance"
+       },
+       {
+        "id": "47c708b3-838b-55e6-81d3-536a79dd9dc3",
+        "position": 3,
+        "label": "Pour tout premier contrat"
+       },
+       {
+        "id": "c0409faa-95bf-5d54-ab0b-868eff0db06a",
+        "position": 4,
+        "label": "Jamais"
+       }
+      ],
+      "correct": [
+       "2319d165-8e5a-5800-afcb-52f391acdd98"
+      ],
+      "explanation": "Le risque est maximal pour le vendeur."
+     },
+     {
+      "id": "6d8fdd69-43f4-5594-806a-d9706a8a6b1e",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Avec une remise documentaire, l'acheteur obtient les documents :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "995eafef-43fd-5b46-af85-50db8dd17ef7",
+        "position": 1,
+        "label": "Gratuitement"
+       },
+       {
+        "id": "d8847e97-0f79-5c4e-9368-f4be8e3d25c4",
+        "position": 2,
+        "label": "Contre paiement ou acceptation d'une lettre de change"
+       },
+       {
+        "id": "fa4ff22a-e639-5bf1-93bb-ccd95c506341",
+        "position": 3,
+        "label": "Avant l'expédition"
+       },
+       {
+        "id": "36f31ac4-61d3-5405-b855-169494d30e14",
+        "position": 4,
+        "label": "Par la douane"
+       }
+      ],
+      "correct": [
+       "d8847e97-0f79-5c4e-9368-f4be8e3d25c4"
+      ],
+      "explanation": "Il peut toutefois refuser les documents, d'où une sécurité intermédiaire."
+     },
+     {
+      "id": "83601b34-9147-51f5-af93-3ae3e02843da",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un crédit documentaire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8d652f1c-73e2-5ed8-932a-ac9449478ad2",
+        "position": 1,
+        "label": "Un prêt bancaire"
+       },
+       {
+        "id": "4cf07abe-9232-5909-b7c4-1ae37e64c8d2",
+        "position": 2,
+        "label": "L'engagement d'une banque de payer contre des documents conformes"
+       },
+       {
+        "id": "f1801448-6cc9-53c7-bc6c-7d0823818e6d",
+        "position": 3,
+        "label": "Une assurance transport"
+       },
+       {
+        "id": "13bcab8f-e7ac-5cca-9dd9-14ab1c259477",
+        "position": 4,
+        "label": "Un document douanier"
+       }
+      ],
+      "correct": [
+       "4cf07abe-9232-5909-b7c4-1ae37e64c8d2"
+      ],
+      "explanation": "Il est régi par les RUU 600 de la Chambre de commerce internationale."
+     },
+     {
+      "id": "73efcdaf-9e69-5936-9201-f7e53de1ee4b",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que protège la confirmation d'un crédit documentaire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "810961c0-cd17-5c08-bcd0-23de99356fae",
+        "position": 1,
+        "label": "Rien de plus"
+       },
+       {
+        "id": "0f6919c8-c857-5dff-bb8e-45be076b7924",
+        "position": 2,
+        "label": "Le risque de la banque émettrice et le risque pays"
+       },
+       {
+        "id": "652933bd-a588-5077-a099-37e0d8432646",
+        "position": 3,
+        "label": "Le risque de change"
+       },
+       {
+        "id": "4e55929a-6526-55ab-b8c8-20d60a548d1f",
+        "position": 4,
+        "label": "La qualité des produits"
+       }
+      ],
+      "correct": [
+       "0f6919c8-c857-5dff-bb8e-45be076b7924"
+      ],
+      "explanation": "Une seconde banque, souvent dans le pays du vendeur, s'engage aussi à payer."
+     },
+     {
+      "id": "cacfb1c0-5036-5055-847a-9d0aeafe88d5",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que vérifient les banques dans un crédit documentaire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b3ba8c90-1962-53c2-88b3-333fa9ecbb82",
+        "position": 1,
+        "label": "La marchandise"
+       },
+       {
+        "id": "a2f801f1-3c6b-54d7-a097-ae822eb473b6",
+        "position": 2,
+        "label": "Uniquement la conformité des documents"
+       },
+       {
+        "id": "99bc68bf-e4b6-5822-b8b0-5633d7cf51ce",
+        "position": 3,
+        "label": "Le goût des produits"
+       },
+       {
+        "id": "9881560c-15b1-5bd7-8a2c-64838e99350d",
+        "position": 4,
+        "label": "Les comptes de l'acheteur"
+       }
+      ],
+      "correct": [
+       "a2f801f1-3c6b-54d7-a097-ae822eb473b6"
+      ],
+      "explanation": "La moindre divergence peut entraîner des réserves."
+     },
+     {
+      "id": "a20396d5-9858-5b4b-9661-e4e7072fac34",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que faire si une condition du crédit reçu est irréalisable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a96c394d-d581-5977-bc93-a793eb0834fc",
+        "position": 1,
+        "label": "Expédier quand même"
+       },
+       {
+        "id": "0fb6f598-f140-5791-9224-829c913b4767",
+        "position": 2,
+        "label": "Demander une modification avant d'expédier"
+       },
+       {
+        "id": "c7666bbc-5f33-5aab-9789-e7ad7929ed11",
+        "position": 3,
+        "label": "Ignorer la condition"
+       },
+       {
+        "id": "9cedd320-e435-5251-9934-396afe394e74",
+        "position": 4,
+        "label": "Annuler la vente"
+       }
+      ],
+      "correct": [
+       "0fb6f598-f140-5791-9224-829c913b4767"
+      ],
+      "explanation": "Sans modification, les documents seraient non conformes."
+     },
+     {
+      "id": "f4978d65-2e7b-5f39-bd04-07d2e0e3f3b6",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Facturer en euros permet :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f5811d3b-ce0b-571a-8780-01fc474a9177",
+        "position": 1,
+        "label": "D'augmenter les ventes à coup sûr"
+       },
+       {
+        "id": "24424457-2a0b-5be4-89b4-2b6cdfc2cc53",
+        "position": 2,
+        "label": "De transférer le risque de change au client"
+       },
+       {
+        "id": "ba040ad4-ff3b-58c2-b0a5-3f8b741c1abb",
+        "position": 3,
+        "label": "D'éviter la douane"
+       },
+       {
+        "id": "ac742438-cff2-553b-adc2-1c169a3a267a",
+        "position": 4,
+        "label": "De supprimer la TVA"
+       }
+      ],
+      "correct": [
+       "24424457-2a0b-5be4-89b4-2b6cdfc2cc53"
+      ],
+      "explanation": "L'offre peut toutefois devenir moins attractive pour le client."
+     },
+     {
+      "id": "28d5c1b1-ddf8-503a-b2b2-a68ccc5778d9",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Qu'apporte une vente à terme de devises ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ecaca448-c2f0-5622-b1ed-667092028c19",
+        "position": 1,
+        "label": "Un gain garanti"
+       },
+       {
+        "id": "9998daec-3616-538c-ab24-9a845fa1a32a",
+        "position": 2,
+        "label": "Un cours fixé à l'avance, supprimant l'incertitude"
+       },
+       {
+        "id": "3f2c9fac-04d1-55d9-a9b7-04e0c5897bdf",
+        "position": 3,
+        "label": "Une option gratuite"
+       },
+       {
+        "id": "8a6ac7f9-53d5-5e4f-be8d-26305c029582",
+        "position": 4,
+        "label": "Une exonération de TVA"
+       }
+      ],
+      "correct": [
+       "9998daec-3616-538c-ab24-9a845fa1a32a"
+      ],
+      "explanation": "L'entreprise ne profite pas d'une évolution favorable du cours."
+     },
+     {
+      "id": "92fb9c49-6d31-5b30-a34b-1fc4f78d5188",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Quelles techniques permettent de gérer le risque de change ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "74c134a1-8191-54fd-9e8a-c188391edc3a",
+        "position": 1,
+        "label": "Change à terme"
+       },
+       {
+        "id": "c358270a-2fc5-5108-94cb-9904eb06dc21",
+        "position": 2,
+        "label": "Option de change"
+       },
+       {
+        "id": "9915aa1a-2cc9-5f5e-a6d3-d2f0bb925871",
+        "position": 3,
+        "label": "Compensation des flux en devises"
+       },
+       {
+        "id": "c5b1b891-28e4-58f5-91b0-2f2268e43463",
+        "position": 4,
+        "label": "Ignorer le cours"
+       }
+      ],
+      "correct": [
+       "74c134a1-8191-54fd-9e8a-c188391edc3a",
+       "c358270a-2fc5-5108-94cb-9904eb06dc21",
+       "9915aa1a-2cc9-5f5e-a6d3-d2f0bb925871"
+      ],
+      "explanation": "Une PME définit une politique simple et ne spécule pas."
+     }
+    ]
+   }
+  },
+  {
+   "id": "704be75d-aab2-5aa5-b722-46ad26a09047",
+   "position": 5,
+   "title": "Risques, fiscalité et mise en pratique",
+   "description": "Risque client, TVA internationale et mini-projet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "0cabd986-f4de-5a58-9ef4-29819e4d36a7",
+     "slug": "risque-client",
+     "title": "Gérer le risque client",
+     "summary": "Évaluation, risque pays, assurance-crédit.",
+     "content_md": "## Gérer le risque client à l'international\n\nUn impayé à l'étranger est plus difficile à recouvrer qu'en France : distance, droit différent, langue, coût des procédures. La prévention est donc essentielle.\n\n## Évaluer le client\n\nAvant d'accorder un délai de paiement à un client étranger, Amina rassemble des informations :\n\n- **rapports de solvabilité** de sociétés spécialisées (chiffres clés, incidents de paiement, note de risque) ;\n- **références** auprès d'autres fournisseurs ;\n- informations de sa banque et des conseillers à l'étranger ;\n- comportement de paiement sur les premières commandes.\n\nElle fixe une **limite de crédit** (encours maximal autorisé) pour chaque client et la révise régulièrement.\n\n## Le risque pays\n\nAu-delà du client, le **risque pays** concerne la situation du pays : instabilité politique, crise économique, contrôle des changes qui bloque les transferts, sanctions internationales, catastrophes. Les assureurs-crédit et organismes spécialisés publient des **évaluations du risque pays**. Pour un pays à risque élevé, Amina privilégie le paiement d'avance ou le crédit documentaire confirmé.\n\n## L'assurance-crédit\n\nL'**assurance-crédit** couvre l'entreprise contre le non-paiement de ses clients (insolvabilité, défaut prolongé, parfois risque politique). L'assureur :\n\n- évalue les clients et accorde un **agrément** (montant de crédit couvert) pour chacun ;\n- indemnise une partie importante de la créance en cas d'impayé ;\n- se charge souvent du **recouvrement**.\n\nDes offres adaptées aux PME existent, ainsi que des garanties publiques gérées pour le compte de l'État (par Bpifrance Assurance Export) pour certains risques à l'export.\n\n## Les garanties\n\n- La **lettre de crédit stand-by** ou la **garantie bancaire de paiement**.\n- La **caution** de la société mère du client.\n- L'**acompte**, qui réduit l'exposition.\n- La **réserve de propriété**.\n\n## Le recouvrement\n\nEn cas de retard, Amina agit vite :\n\n1. **Relance amiable** : email, téléphone, rappel des conditions et des pénalités.\n2. **Relance formelle** : mise en demeure.\n3. **Recouvrement par un tiers** : assureur-crédit, société de recouvrement internationale ou avocat local.\n4. **Procédure judiciaire ou arbitrale**, selon la clause du contrat. Au sein de l'Union européenne, des procédures simplifiées existent (injonction de payer européenne, règlement des petits litiges).\n\nLes relances précoces et régulières sont souvent les plus efficaces.\n\n## À retenir\n\n- Un impayé à l'étranger est difficile à recouvrer : la prévention prime.\n- On évalue chaque client (solvabilité, références) et on fixe une limite de crédit.\n- Le risque pays s'ajoute au risque client ; l'assurance-crédit couvre les impayés.\n- Garanties (stand-by, acompte, réserve de propriété) et recouvrement rapide et gradué.\n\n## Exercices\n\n### Exercice 1 — Fixer une politique de crédit\n\nProposez trois règles de gestion du risque client pour Atlas Saveurs.\n\n```solution-text\n1. Pour tout nouveau client étranger : rapport de solvabilité et paiement d'avance ou acompte d'au moins\n   30 % sur les deux premières commandes.\n2. Une limite de crédit pour chaque client, alignée sur l'agrément de l'assureur-crédit, revue chaque\n   année ou en cas d'incident.\n3. Relance dès le premier jour de retard, mise en demeure à 15 jours, transmission au recouvrement de\n   l'assureur à 45 jours, et blocage des nouvelles livraisons tant que l'encours échu n'est pas réglé.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "5457c50d-ec99-58f7-a4d5-c0af358db38c",
+     "slug": "tva",
+     "title": "La fiscalité des échanges",
+     "summary": "Export, intracommunautaire, OSS, import.",
+     "content_md": "## La fiscalité des échanges internationaux\n\nLa TVA s'applique différemment selon que l'échange a lieu avec un pays de l'Union européenne ou un pays tiers, entre entreprises ou avec des particuliers. Une erreur peut coûter cher.\n\n## Les exportations hors Union européenne\n\nLes ventes de biens expédiés hors de l'Union européenne sont **exonérées de TVA** en France, à condition de pouvoir **prouver** la sortie des marchandises (déclaration d'exportation et preuve de sortie). La facture porte une mention d'exonération. La TVA de l'importation dans le pays de destination est due par l'acheteur selon les règles locales.\n\n## Les livraisons intracommunautaires\n\nEntre entreprises de deux pays de l'Union (vente B2B d'Atlas Saveurs à un épicier belge) :\n\n- la vente est **exonérée de TVA** en France ;\n- l'acheteur **autoliquide** la TVA dans son pays (il la déclare et la déduit) ;\n- conditions : l'acheteur dispose d'un **numéro de TVA intracommunautaire valide** (vérifiable sur le système VIES de la Commission européenne), la marchandise est transportée dans l'autre pays et l'entreprise en conserve la preuve ;\n- la facture mentionne les numéros de TVA des deux parties et l'exonération ;\n- l'entreprise dépose un **état récapitulatif** des clients intracommunautaires.\n\n## Les ventes à distance aux particuliers dans l'Union\n\nPour les ventes en ligne à des **consommateurs** d'autres pays de l'Union, la TVA est due en principe dans le **pays du consommateur** au-delà d'un seuil annuel de ventes à distance intra-UE fixé au niveau européen. Le **guichet unique** (OSS) permet de déclarer et payer cette TVA en France pour tous les pays concernés, sans s'immatriculer dans chacun.\n\n## Les importations\n\nÀ l'importation de biens depuis un pays tiers, la **TVA à l'importation** est due ; en France, elle est autoliquidée sur la déclaration de TVA de l'entreprise. Les acquisitions intracommunautaires (achats à une entreprise d'un autre pays de l'UE) sont également autoliquidées.\n\n## Les services\n\nLes règles sont différentes pour les **prestations de services** : en B2B, la TVA est généralement due dans le pays du **preneur** (autoliquidation). Des règles particulières existent pour certains services.\n\n## Les droits d'accises et autres taxes\n\nCertains produits (alcools, tabacs, énergie) supportent des **droits d'accises** avec des règles de circulation spécifiques. Atlas Saveurs n'est pas concernée pour ses épices et tapenades, mais le serait si elle vendait des vins.\n\n## S'entourer\n\nLa fiscalité internationale évolue (réformes de la TVA européenne, facturation électronique). Amina s'appuie sur son expert-comptable, les fiches de **impots.gouv.fr** et **douane.gouv.fr**, et le service des impôts des entreprises.\n\n## À retenir\n\n- Les exportations hors UE sont exonérées de TVA si la sortie est prouvée.\n- Les livraisons intracommunautaires B2B sont exonérées ; l'acheteur autoliquide ; numéro de TVA valide vérifié sur VIES.\n- Les ventes à distance aux particuliers de l'UE relèvent du pays du consommateur au-delà du seuil, via le guichet unique OSS.\n- Importations et acquisitions intracommunautaires autoliquidées ; règles spécifiques pour les services et les accises.\n\n## Exercices\n\n### Exercice 1 — Appliquer la bonne règle de TVA\n\nIndiquez le traitement de TVA en France pour : (a) une vente de tapenade à un distributeur canadien, expédiée à Montréal ; (b) une vente à un épicier allemand disposant d'un numéro de TVA valide ; (c) une vente en ligne à un particulier français.\n\n```solution-text\n(a) Exportation hors UE : exonération de TVA en France, sous réserve de la preuve de sortie ; la TVA ou\n    les taxes canadiennes à l'importation sont dues selon les règles locales.\n(b) Livraison intracommunautaire B2B : exonération en France, l'épicier allemand autoliquide la TVA en\n    Allemagne ; mentions obligatoires sur la facture et état récapitulatif.\n(c) Vente en France : TVA française au taux applicable aux produits alimentaires.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "79bbab76-e060-5f9c-9b94-e920f1dc1793",
+     "slug": "mini-projet",
+     "title": "Mini-projet : une opération d'export",
+     "summary": "Du devis aux documents.",
+     "content_md": "## Le mini-projet\n\nVous allez préparer le **dossier d'une première opération d'export** pour Atlas Saveurs (ou pour une entreprise de votre choix). Comptez environ deux heures.\n\n## La situation\n\n```text\nAtlas Saveurs reçoit une demande d'un importateur de Chicago (États-Unis) : 2 000 pots de tapenade,\npremière commande, paiement souhaité à 60 jours, prix en dollars. L'importateur demande une offre\n« livrée à son entrepôt ».\nPrix de revient départ usine : 2,40 € par pot ; emballage export : 0,20 € ; marge visée : 25 % du prix.\n```\n\n## Étape 1 : l'analyse préalable\n\n- Listez les vérifications réglementaires (normes alimentaires, étiquetage, enregistrement éventuel des installations, droits de douane, origine).\n- Listez les informations à obtenir sur l'importateur.\n\n## Étape 2 : l'Incoterm\n\nL'importateur demande une livraison à son entrepôt. Comparez DAP et DDP Chicago, puis proposez l'Incoterm le plus adapté, ou une contre-proposition (par exemple FCA Marseille ou CPT Chicago), en justifiant.\n\n## Étape 3 : le prix\n\nCalculez le prix de vente par pot pour l'Incoterm retenu, en estimant les coûts de transport et d'assurance (hypothèses à préciser).\n\n## Étape 4 : le paiement et le change\n\nProposez une technique de paiement pour cette première commande, la devise de facturation et, si le prix est en dollars, une couverture de change.\n\n## Étape 5 : les documents\n\nListez les documents à préparer : commerciaux, de transport, douaniers, sanitaires, d'origine.\n\n## Étape 6 : le contrat\n\nRédigez les clauses clés : Incoterm, prix et devise, paiement, réserve de propriété, droit applicable, règlement des litiges.\n\n## À retenir\n\n- Une opération d'export se prépare : réglementation, client, Incoterm, prix, paiement, change, documents, contrat.\n- Les choix se justifient par l'analyse des risques et des capacités de l'entreprise.\n\n## Corrigé indicatif\n\n```solution-text\nAnalyse : vérifier les règles alimentaires et d'étiquetage américaines, l'enregistrement des installations\nauprès de l'autorité sanitaire américaine, le code douanier et les droits américains (il n'y a pas\nd'accord de libre-échange UE–États-Unis comparable au CETA) ; obtenir un rapport de solvabilité et des\nréférences sur l'importateur.\nIncoterm : DDP est risqué (dédouanement et taxes à l'import aux États-Unis à la charge d'Atlas Saveurs) ;\nDAP Chicago est possible si Amina maîtrise le transport, mais une contre-proposition FCA Marseille ou\nCPT Chicago limite ses risques.\nPrix : (2,40 + 0,20) / 0,75 ≈ 3,47 € par pot départ usine, auxquels s'ajoutent, en CPT ou DAP, le\ntransport (et l'assurance) répartis par pot.\nPaiement : première commande, donc acompte de 30 à 50 % et solde à 60 jours couvert par une assurance-\ncrédit, ou crédit documentaire si le montant le justifie. Si facturation en dollars, vente à terme de\ndollars à l'échéance.\nDocuments : facture pro forma puis commerciale, liste de colisage, document de transport, déclaration\nd'export, documents sanitaires exigés, mention d'origine.\nContrat : Incoterms 2020 avec lieu précis, prix et devise, échéancier, réserve de propriété, CVIM et droit\nfrançais, médiation puis arbitrage CCI.\n```\n\nBravo : vous connaissez les bases pour acheter et vendre à l'international en maîtrisant les risques.",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "b4807d01-be37-57f9-8a72-32752763dbb6",
+    "title": "Quiz — Risques, fiscalité et mise en pratique",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "b37ca38d-227c-55d9-8f27-02e6a570ca19",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Pourquoi la prévention prime-t-elle pour le risque client à l'étranger ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "934dd847-cca1-5a00-af3c-2fe67631753f",
+        "position": 1,
+        "label": "Les impayés y sont impossibles"
+       },
+       {
+        "id": "f559c471-8860-557f-b0ea-da46f26c6166",
+        "position": 2,
+        "label": "Le recouvrement à l'étranger est difficile et coûteux"
+       },
+       {
+        "id": "8dd24c05-8ce5-5a42-b68b-4c22441efa14",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "89b7143e-1112-55b8-a855-53ae9312862e",
+        "position": 4,
+        "label": "Les clients paient toujours"
+       }
+      ],
+      "correct": [
+       "f559c471-8860-557f-b0ea-da46f26c6166"
+      ],
+      "explanation": "Distance, droit différent, langue et coût des procédures compliquent le recouvrement."
+     },
+     {
+      "id": "868d9cc3-8528-54aa-8e9e-8471a116367a",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'une limite de crédit ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f7ee4d69-d069-5c09-9b47-f263de7d693d",
+        "position": 1,
+        "label": "Le prix maximal"
+       },
+       {
+        "id": "bb85ca55-46ce-5142-ac46-26d62a889c30",
+        "position": 2,
+        "label": "L'encours maximal autorisé pour un client"
+       },
+       {
+        "id": "0d3d5e85-12e1-5dca-9679-dd10818ab041",
+        "position": 3,
+        "label": "Le plafond de la TVA"
+       },
+       {
+        "id": "4d07cbde-f059-5981-95a4-08c48a6b4181",
+        "position": 4,
+        "label": "Un taux de change"
+       }
+      ],
+      "correct": [
+       "bb85ca55-46ce-5142-ac46-26d62a889c30"
+      ],
+      "explanation": "Elle se révise régulièrement selon le comportement du client."
+     },
+     {
+      "id": "0cbb725f-adeb-5ac7-aafc-9ba12f232d3f",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que recouvre le risque pays ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0e83f36f-a785-5a03-9803-338899849f5b",
+        "position": 1,
+        "label": "La qualité des produits"
+       },
+       {
+        "id": "df403f39-4ca3-5295-8098-a2460b2f2e96",
+        "position": 2,
+        "label": "Instabilité politique, crise, blocage des transferts, sanctions"
+       },
+       {
+        "id": "b89e27da-d973-5d5e-a753-c39aea540c81",
+        "position": 3,
+        "label": "Les goûts des consommateurs"
+       },
+       {
+        "id": "74d1662c-d562-5e82-85b0-5afa8800b892",
+        "position": 4,
+        "label": "Le prix du transport"
+       }
+      ],
+      "correct": [
+       "df403f39-4ca3-5295-8098-a2460b2f2e96"
+      ],
+      "explanation": "Il s'ajoute au risque propre au client."
+     },
+     {
+      "id": "91d04537-4f56-524e-82c9-83170e92a7f9",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que fait un assureur-crédit ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d7382db2-312c-56fb-8313-c76bf7e12fb2",
+        "position": 1,
+        "label": "Il transporte la marchandise"
+       },
+       {
+        "id": "0e05302b-f93d-5561-8239-b40ba3bf7143",
+        "position": 2,
+        "label": "Il couvre les impayés et agrée des montants de crédit par client"
+       },
+       {
+        "id": "bde3c655-092e-5374-9d86-c9baf63f3735",
+        "position": 3,
+        "label": "Il dédouane"
+       },
+       {
+        "id": "07b61ca9-d27b-51e7-a7e9-99b404d80559",
+        "position": 4,
+        "label": "Il fixe les prix"
+       }
+      ],
+      "correct": [
+       "0e05302b-f93d-5561-8239-b40ba3bf7143"
+      ],
+      "explanation": "Il se charge souvent aussi du recouvrement."
+     },
+     {
+      "id": "94c10a0f-4b96-544b-9b22-c6db1f12787f",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quelle est la première étape du recouvrement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "78601476-63df-5cda-8c39-094b0fd48f7c",
+        "position": 1,
+        "label": "La procédure judiciaire"
+       },
+       {
+        "id": "d48cf609-1408-5764-927e-ebd6017be628",
+        "position": 2,
+        "label": "La relance amiable"
+       },
+       {
+        "id": "1c3b433e-3c6c-5480-bf67-b9a7ca538add",
+        "position": 3,
+        "label": "L'arbitrage"
+       },
+       {
+        "id": "7eee910e-16e5-5788-acc5-c6e05c3ac590",
+        "position": 4,
+        "label": "La vente de l'entreprise"
+       }
+      ],
+      "correct": [
+       "d48cf609-1408-5764-927e-ebd6017be628"
+      ],
+      "explanation": "Les relances précoces et régulières sont souvent les plus efficaces."
+     },
+     {
+      "id": "a165e8dc-e72a-5fcf-a31b-49729e7f0a2b",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Une exportation hors UE est exonérée de TVA si :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f5698a31-ca8f-59b7-9120-a81c8205a49e",
+        "position": 1,
+        "label": "Le client le demande"
+       },
+       {
+        "id": "ccd2da35-ff7a-5064-b017-179b9edb0a19",
+        "position": 2,
+        "label": "La sortie des marchandises est prouvée"
+       },
+       {
+        "id": "f68b20c2-029f-5d3e-8f73-f4ff46fc84c2",
+        "position": 3,
+        "label": "Le montant est faible"
+       },
+       {
+        "id": "ab451a33-3d9b-572e-b86f-80d1e8915944",
+        "position": 4,
+        "label": "Le transport est maritime"
+       }
+      ],
+      "correct": [
+       "ccd2da35-ff7a-5064-b017-179b9edb0a19"
+      ],
+      "explanation": "La déclaration d'exportation et la preuve de sortie justifient l'exonération."
+     },
+     {
+      "id": "a1b56f14-83ae-5fd5-a93b-fe4c36120a1e",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que vérifier avant une livraison intracommunautaire exonérée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e8534bad-e1b3-5dd9-b17a-75e2750d7d58",
+        "position": 1,
+        "label": "Le numéro de téléphone"
+       },
+       {
+        "id": "4d7c35d3-cef2-5a7b-878e-4886bb88fdcd",
+        "position": 2,
+        "label": "Le numéro de TVA intracommunautaire valide du client (VIES)"
+       },
+       {
+        "id": "44c50a42-e7ec-554f-9e06-ed45dcf66897",
+        "position": 3,
+        "label": "Son âge"
+       },
+       {
+        "id": "a9bda265-5b94-5ec2-b9a1-9e106b0fa86f",
+        "position": 4,
+        "label": "Sa nationalité"
+       }
+      ],
+      "correct": [
+       "4d7c35d3-cef2-5a7b-878e-4886bb88fdcd"
+      ],
+      "explanation": "L'acheteur autoliquide ensuite la TVA dans son pays."
+     },
+     {
+      "id": "b6bbbd1e-86ee-5fc4-8caa-33c3caf8949b",
+      "position": 8,
+      "kind": "single",
+      "prompt": "À quoi sert le guichet unique OSS ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "79d31fa8-2b45-5f3c-9025-1a75ba71cdd7",
+        "position": 1,
+        "label": "À dédouaner les importations"
+       },
+       {
+        "id": "7c2ac573-b843-5e5e-8cc5-d79eea242140",
+        "position": 2,
+        "label": "À déclarer en France la TVA due sur les ventes à distance aux particuliers de l'UE"
+       },
+       {
+        "id": "66526f73-4a1c-5d69-8ecd-c8c7fa0c33e5",
+        "position": 3,
+        "label": "À payer les salaires"
+       },
+       {
+        "id": "05493d7b-ce42-58f4-8c3e-b3198e1b0e25",
+        "position": 4,
+        "label": "À obtenir un EORI"
+       }
+      ],
+      "correct": [
+       "7c2ac573-b843-5e5e-8cc5-d79eea242140"
+      ],
+      "explanation": "Il évite de s'immatriculer à la TVA dans chaque pays."
+     },
+     {
+      "id": "91d024bb-8407-5582-b63c-7f19e05105a4",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quelles garanties réduisent le risque d'impayé ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9823c504-a098-50a7-a273-62c3e86be48a",
+        "position": 1,
+        "label": "Une lettre de crédit stand-by"
+       },
+       {
+        "id": "908fe55b-80b7-557c-8a72-897d244184fa",
+        "position": 2,
+        "label": "Un acompte"
+       },
+       {
+        "id": "e5275c71-ba12-5d18-a486-0e8e083178cd",
+        "position": 3,
+        "label": "Une réserve de propriété"
+       },
+       {
+        "id": "04d96579-f3ee-56ce-837e-e6f44854f68a",
+        "position": 4,
+        "label": "Un délai de paiement allongé"
+       }
+      ],
+      "correct": [
+       "9823c504-a098-50a7-a273-62c3e86be48a",
+       "908fe55b-80b7-557c-8a72-897d244184fa",
+       "e5275c71-ba12-5d18-a486-0e8e083178cd"
+      ],
+      "explanation": "Allonger les délais de paiement augmente au contraire l'exposition."
+     },
+     {
+      "id": "60b65e5a-47b3-59fa-9867-4f3f912f8151",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Pour une première commande d'un client américain inconnu, que privilégier ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "395340f0-5042-51a7-ac9a-664a0ed62e04",
+        "position": 1,
+        "label": "Le paiement à 120 jours sans garantie"
+       },
+       {
+        "id": "516eeadd-80db-5e4b-a3e7-3a6f37cca17e",
+        "position": 2,
+        "label": "Un acompte et une couverture du solde"
+       },
+       {
+        "id": "b94c968d-28c4-57d3-ac31-f0f4fc8932b6",
+        "position": 3,
+        "label": "L'envoi gratuit"
+       },
+       {
+        "id": "45310ba7-fdc3-55f2-8d8b-56dd174bf24f",
+        "position": 4,
+        "label": "Aucune vérification"
+       }
+      ],
+      "correct": [
+       "516eeadd-80db-5e4b-a3e7-3a6f37cca17e"
+      ],
+      "explanation": "On combine information sur le client, acompte et assurance-crédit ou crédit documentaire."
+     }
+    ]
+   }
+  }
+ ]
+}
