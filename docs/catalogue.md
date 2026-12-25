@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-63 formations publiées. 6 gratuites en entier, 57 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+64 formations publiées. 6 gratuites en entier, 58 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -523,6 +523,14 @@ Débouchés visés : .
 ## business-entrepreneuriat
 
 Débouchés visés : .
+
+### Créer son entreprise pas à pas
+
+- Statut : **Premium** — module de découverte offert : « De l'idée au projet »
+- Niveau : Débutant · durée estimée : 8 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. De l'idée au projet → 2. Modèle économique et business plan → 3. Chiffres et financement → 4. Créer et lancer → 5. Piloter et durer
+- Compétences acquises : Valider une idée auprès de vrais clients; Réaliser une étude de marché et construire son modèle économique; Bâtir un prévisionnel financier et calculer son seuil de rentabilité; Identifier les financements et choisir un statut juridique; Accomplir les formalités et réussir le lancement
 
 ### Devenir freelance
 

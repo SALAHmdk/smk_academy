@@ -1,0 +1,1936 @@
+{
+ "course": {
+  "slug": "entrepreneuriat",
+  "title": "Créer son entreprise pas à pas",
+  "subtitle": "De l'idée au lancement.",
+  "description": "Transformez une idée en entreprise : valider le besoin, étudier le marché, construire son modèle économique, bâtir un prévisionnel financier, trouver des financements, choisir un statut, accomplir les formalités et lancer l'activité. Vous suivez Nora, qui crée un atelier de vélos reconditionnés. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 480,
+  "objectives": [
+   "Valider une idée auprès de vrais clients",
+   "Réaliser une étude de marché et construire son modèle économique",
+   "Bâtir un prévisionnel financier et calculer son seuil de rentabilité",
+   "Identifier les financements et choisir un statut juridique",
+   "Accomplir les formalités et réussir le lancement"
+  ],
+  "prerequisites": [
+   "Aucun prérequis"
+  ],
+  "is_premium": true,
+  "position": 78,
+  "status": "published",
+  "id": "82a81c93-0c86-54a3-a0cb-7baadc4e8786",
+  "category_slug": "business-entrepreneuriat",
+  "topic": "Entrepreneuriat",
+  "cover_label": "Start"
+ },
+ "modules": [
+  {
+   "id": "7c259909-bde6-59de-96c3-9f724b52f023",
+   "position": 1,
+   "title": "De l'idée au projet",
+   "description": "Idée, porteur de projet, validation et étude de marché.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "e9c3241d-ad21-5c15-998d-f087dafda31b",
+     "slug": "idee-porteur",
+     "title": "L'idée et le porteur de projet",
+     "summary": "Sources d'idées, cohérence, accompagnement.",
+     "content_md": "## De l'envie à l'idée\n\nCréer une entreprise commence souvent par une **envie** (être son propre patron, donner du sens à son travail) et une **idée**. Mais une idée n'a de valeur que si elle répond à un **besoin réel** de clients prêts à payer.\n\nNora a travaillé huit ans comme mécanicienne dans un grand magasin de sport. Elle constate deux choses : beaucoup de Bordelais veulent se mettre au vélo pour aller travailler, mais un vélo neuf coûte cher ; et des centaines de vélos dorment dans les caves, faute de réparation. Son idée : un atelier qui répare les vélos et revend des vélos reconditionnés à prix accessible.\n\n## Les sources d'idées\n\n- **Un problème vécu** ou observé autour de soi (c'est le cas de Nora).\n- **Une compétence** ou une passion que l'on maîtrise.\n- **Une évolution** de la société : transition écologique, vieillissement de la population, télétravail.\n- **Une idée existante** améliorée ou adaptée à un autre lieu ou à un autre public.\n- **Une reprise d'entreprise** : racheter une entreprise existante dont le dirigeant part à la retraite est une autre façon d'entreprendre.\n\n## Le projet et le porteur de projet\n\nUn bon projet est d'abord **cohérent avec la personne** qui le porte :\n\n| Question | Pour Nora |\n|---|---|\n| Compétences | Mécanique cycle, conseil client |\n| Ce qui manque | Gestion, comptabilité, marketing |\n| Motivations | Indépendance, écologie, utilité locale |\n| Contraintes personnelles | Économies limitées, deux enfants, besoin d'un revenu dans l'année |\n| Réseau | Fournisseurs de pièces, anciens clients, associations cyclistes |\n\nIdentifier ses **manques** permet de les combler : formation, associé, accompagnement, prestataires.\n\n## Les risques à connaître\n\nCréer une entreprise comporte des risques : revenus irréguliers au début, investissement personnel en temps et en argent, possibilité d'échec. Une part importante des entreprises ne passe pas le cap des premières années. Les projets bien préparés et **accompagnés** résistent mieux : c'est tout l'objet de cette formation.\n\n## Se faire accompagner\n\nDe nombreux réseaux accompagnent gratuitement ou à faible coût les créateurs : chambres de commerce et d'industrie (CCI), chambres de métiers et de l'artisanat (CMA), boutiques de gestion, couveuses et incubateurs, réseaux de prêt d'honneur. Les sites **bpifrance-creation.fr** et **entreprendre.service-public.fr** recensent les dispositifs. Nora prend rendez-vous avec la chambre de métiers, l'activité de réparation relevant de l'artisanat.\n\n## À retenir\n\n- Une idée n'a de valeur que si elle répond à un besoin réel de clients prêts à payer.\n- Les idées naissent de problèmes vécus, de compétences, d'évolutions sociales ou de reprises.\n- Le projet doit être cohérent avec les compétences, motivations et contraintes du porteur.\n- Les projets accompagnés résistent mieux : CCI, CMA, incubateurs, réseaux de prêt d'honneur.\n\n## Exercices\n\n### Exercice 1 — Bilan du porteur de projet\n\nUn ancien cuisinier veut ouvrir un food truck de cuisine libanaise. Listez deux compétences probables, deux manques à combler et une solution pour chacun.\n\n```solution-text\nCompétences : cuisine et gestion des stocks alimentaires ; règles d'hygiène.\nManques : la gestion financière (solution : formation courte en gestion auprès de la CCI ou de la CMA,\naccompagnement par un expert-comptable) ; le marketing et la recherche d'emplacements (solution :\naccompagnement d'un réseau de création, échanges avec d'autres food trucks, formation aux réseaux sociaux).\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "f3be0f43-4349-5227-8cfc-5433866621cb",
+     "slug": "valider",
+     "title": "Valider son idée",
+     "summary": "Entretiens clients, tests, MVP, pivot.",
+     "content_md": "## Valider avant d'investir\n\nAvant d'investir ses économies, il faut **vérifier** que des clients veulent vraiment de son offre. Trop de créateurs passent des mois à construire un produit parfait que personne n'achète.\n\n## Les entretiens clients\n\nLa première étape : **parler à des clients potentiels**. Nora interroge une trentaine de personnes : cyclistes dans la rue, collègues, membres d'associations, salariés d'entreprises qui encouragent le vélo.\n\nLes bonnes questions portent sur le **comportement réel**, pas sur des intentions :\n\n| À éviter | À préférer |\n|---|---|\n| « Achèteriez-vous un vélo reconditionné ? » | « Comment vous déplacez-vous aujourd'hui ? » |\n| « Trouvez-vous l'idée bonne ? » | « La dernière fois que votre vélo a eu un problème, qu'avez-vous fait ? » |\n| « Combien paieriez-vous ? » | « Combien avez-vous dépensé pour votre dernier vélo ou réparation ? » |\n\nLes gens sont souvent polis et disent qu'une idée est bonne. Ce qu'ils **font** et **dépensent** est plus fiable que ce qu'ils disent.\n\n## Les tests concrets\n\nPlusieurs moyens permettent de tester la demande à faible coût :\n\n- une **page web** présentant l'offre avec un bouton « Je suis intéressé » ou une précommande ;\n- une **précommande** ou un acompte : le meilleur signal, car le client paie ;\n- un **test terrain** : Nora tient un stand de réparation deux samedis sur un marché ;\n- une **offre minimale** : réparer quelques vélos depuis son garage avant d'ouvrir un atelier.\n\nAu marché, Nora répare 22 vélos en deux samedis et reçoit 15 demandes de vélos reconditionnés : le besoin est confirmé.\n\n## Le produit minimum viable\n\nLe **produit minimum viable** (MVP) est la version la plus simple de l'offre qui permet d'apprendre des vrais clients. Pour Nora : un stand mobile de réparation avant l'atelier, quelques vélos reconditionnés vendus sur une plateforme d'annonces avant une boutique.\n\n## Pivoter si nécessaire\n\nLes tests peuvent révéler que l'idée doit évoluer : on parle de **pivot**. Nora découvre que les entreprises du quartier d'affaires sont très intéressées par un service d'entretien des vélos de leurs salariés. Elle ajoute cette offre aux entreprises (B2B) à son projet initial tourné vers les particuliers.\n\n## À retenir\n\n- On valide la demande avant d'investir, en parlant à de vrais clients.\n- Les questions portent sur le comportement et les dépenses réels, pas sur les intentions.\n- Pages d'intérêt, précommandes, tests terrain et offre minimale mesurent la demande.\n- Le MVP permet d'apprendre ; les tests peuvent conduire à un pivot.\n\n## Exercices\n\n### Exercice 1 — Concevoir un test\n\nProposez un test concret à moins de 300 € pour vérifier qu'il existe une demande pour le service d'entretien de vélos de salariés en entreprise.\n\n```solution-text\nContacter cinq entreprises du quartier d'affaires et proposer une journée « atelier vélo » gratuite ou à\nprix réduit sur leur parking (coût : pièces courantes et déplacement). Mesurer le nombre de salariés venus,\nles réparations réalisées et, surtout, le nombre d'entreprises prêtes à signer un abonnement payant à\nl'issue de la journée. Une entreprise qui signe ou verse un acompte est le signal le plus fiable.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "0cb8c1b3-008c-5669-a7ca-5c393d0d6472",
+     "slug": "etude-marche",
+     "title": "L'étude de marché",
+     "summary": "Données, clients, concurrents, chiffre d'affaires.",
+     "content_md": "## L'étude de marché\n\nL'**étude de marché** rassemble les informations sur le marché visé : sa taille, ses tendances, les clients, les concurrents, l'environnement. Elle permet de vérifier que le projet est viable et sert à construire le prévisionnel financier.\n\n## Les données documentaires\n\nBeaucoup d'informations sont disponibles gratuitement :\n\n- **INSEE** : population, revenus, nombre d'entreprises par secteur et par territoire ;\n- **fédérations professionnelles** et observatoires du secteur (pour le vélo : études sur le marché du cycle) ;\n- **CCI et CMA** : études locales, fichiers d'entreprises ;\n- presse spécialisée, rapports publics ;\n- données de la mairie (aménagements cyclables, projets d'urbanisme).\n\n## Les clients\n\nQui sont les clients ? Nora identifie trois segments :\n\n| Segment | Besoin | Ce qui compte pour eux |\n|---|---|---|\n| Actifs qui vont au travail à vélo | Vélo fiable, réparation rapide | Délai, prix, proximité |\n| Étudiants | Vélo pas cher | Prix, garantie |\n| Entreprises | Entretien des vélos des salariés | Fiabilité, facturation, service sur place |\n\n## Les concurrents\n\nLes **concurrents directs** offrent le même service (autres ateliers de réparation, magasins de sport). Les **concurrents indirects** répondent au même besoin autrement (vélos en libre-service, trottinettes, transports en commun, réparation soi-même avec des tutoriels).\n\nNora visite les quatre ateliers du secteur : prix, délais, accueil, avis en ligne. Elle remarque que les délais de réparation y dépassent souvent une semaine au printemps : un **atout** possible pour elle (réparation express en 48 heures).\n\n## L'emplacement\n\nPour un commerce, l'**emplacement** est déterminant : passage, visibilité, accessibilité, stationnement, loyer. Nora compare trois locaux selon ces critères, en observant le passage à différentes heures de la journée.\n\n## Estimer le chiffre d'affaires\n\nL'étude de marché permet d'estimer un chiffre d'affaires réaliste. Deux méthodes se croisent :\n\n- **par le marché** : nombre de clients potentiels dans la zone x part captable x dépense moyenne ;\n- **par la capacité** : ce que l'entreprise peut produire (Nora peut réparer environ 8 vélos par jour) x prix moyen x jours d'ouverture.\n\nOn retient l'estimation la plus prudente, et on prévoit une **montée en puissance** progressive la première année.\n\n## À retenir\n\n- L'étude de marché analyse taille, tendances, clients, concurrents et environnement.\n- INSEE, fédérations, CCI, CMA et presse fournissent des données gratuites.\n- On segmente les clients et on distingue concurrents directs et indirects.\n- L'emplacement compte pour un commerce ; le chiffre d'affaires s'estime par le marché et par la capacité.\n\n## Exercices\n\n### Exercice 1 — Estimer un chiffre d'affaires par la capacité\n\nNora prévoit de réparer en moyenne 6 vélos par jour la première année, avec un panier moyen de 45 €, sur 250 jours d'ouverture, et de vendre 10 vélos reconditionnés par mois à 320 €. Estimez son chiffre d'affaires annuel.\n\n```solution-text\nRéparations : 6 x 45 € x 250 jours = 67 500 €.\nVélos reconditionnés : 10 x 320 € x 12 mois = 38 400 €.\nTotal : 105 900 €. Pour la première année, Nora retiendra une hypothèse plus prudente (par exemple 70 à\n80 % de ce montant) pour tenir compte de la montée en puissance progressive.\n```",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "1c222291-0326-5798-a3c9-d77cb0e8d0cc",
+    "title": "Quiz — De l'idée au projet",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "5e82db53-b769-5db0-aba7-96caecc2f7a6",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Qu'est-ce qui donne de la valeur à une idée d'entreprise ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a81eb769-2d1c-5ac1-b543-afdeb52de9e9",
+        "position": 1,
+        "label": "Son originalité seule"
+       },
+       {
+        "id": "352230d1-3714-5193-97f3-700f34d2406c",
+        "position": 2,
+        "label": "Un besoin réel de clients prêts à payer"
+       },
+       {
+        "id": "d8342dd6-74a5-5d56-b680-e1ecb6bb4a31",
+        "position": 3,
+        "label": "Un beau logo"
+       },
+       {
+        "id": "cb73ca1c-00af-54ee-a3fe-a8d463a2def8",
+        "position": 4,
+        "label": "Un nom court"
+       }
+      ],
+      "correct": [
+       "352230d1-3714-5193-97f3-700f34d2406c"
+      ],
+      "explanation": "Sans clients prêts à payer, même une idée brillante ne fait pas une entreprise."
+     },
+     {
+      "id": "21b549ae-a5b2-5de0-b5ec-187d3a4a2770",
+      "position": 2,
+      "kind": "multiple",
+      "prompt": "Quelles sont des sources d'idées d'entreprise ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1d80b6c7-3a97-542c-a16b-df6fdd03615b",
+        "position": 1,
+        "label": "Un problème vécu"
+       },
+       {
+        "id": "31bd3d1f-3ccb-5730-ab85-44aa323ae1aa",
+        "position": 2,
+        "label": "Une compétence maîtrisée"
+       },
+       {
+        "id": "9a62a818-e394-5bc0-b22a-8dc3ec3b31eb",
+        "position": 3,
+        "label": "La reprise d'une entreprise existante"
+       },
+       {
+        "id": "dd08eab3-9c3a-5bb1-928e-23806897e2fa",
+        "position": 4,
+        "label": "Copier une marque protégée"
+       }
+      ],
+      "correct": [
+       "1d80b6c7-3a97-542c-a16b-df6fdd03615b",
+       "31bd3d1f-3ccb-5730-ab85-44aa323ae1aa",
+       "9a62a818-e394-5bc0-b22a-8dc3ec3b31eb"
+      ],
+      "explanation": "Problèmes, compétences, évolutions sociales et reprises sont des sources légitimes."
+     },
+     {
+      "id": "43d43781-9974-5402-af5d-b744219c711f",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Pourquoi identifier ses manques en tant que porteur de projet ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "794b2fae-2005-5d53-89ef-2b23b47b6b49",
+        "position": 1,
+        "label": "Pour renoncer"
+       },
+       {
+        "id": "712309b9-e465-5699-9049-85a65fb3b236",
+        "position": 2,
+        "label": "Pour les combler par la formation, un associé ou un accompagnement"
+       },
+       {
+        "id": "5b2627d8-cbeb-5f8e-83a4-67f0c8c11f99",
+        "position": 3,
+        "label": "Pour les cacher aux banques"
+       },
+       {
+        "id": "d8bcb6ed-ded3-5054-8165-0e936c529c65",
+        "position": 4,
+        "label": "Par obligation légale"
+       }
+      ],
+      "correct": [
+       "712309b9-e465-5699-9049-85a65fb3b236"
+      ],
+      "explanation": "Connaître ses manques permet d'y répondre avant qu'ils ne deviennent un problème."
+     },
+     {
+      "id": "61b9aa68-b5b1-57a9-8d36-f03c6664fd3b",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quelle question d'entretien client est la plus fiable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9a6b8910-aedc-51d4-b167-f9f740e12a4c",
+        "position": 1,
+        "label": "« Achèteriez-vous mon produit ? »"
+       },
+       {
+        "id": "f6f227c9-242b-5041-9cfa-73acf94771fd",
+        "position": 2,
+        "label": "« La dernière fois que vous avez eu ce problème, qu'avez-vous fait ? »"
+       },
+       {
+        "id": "631b8765-7c8a-5ebc-8bea-9fe256607f90",
+        "position": 3,
+        "label": "« Trouvez-vous l'idée bonne ? »"
+       },
+       {
+        "id": "14404cc9-43f4-57ef-b673-9c2fe99dd510",
+        "position": 4,
+        "label": "« Me soutiendriez-vous ? »"
+       }
+      ],
+      "correct": [
+       "f6f227c9-242b-5041-9cfa-73acf94771fd"
+      ],
+      "explanation": "Le comportement réel passé est plus fiable que les intentions déclarées."
+     },
+     {
+      "id": "0d879ce7-295a-59e8-b7d6-6ae1f49afd33",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quel est le signal le plus fiable de la demande ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "872cb1cc-76bb-5f11-a55c-76c70c031921",
+        "position": 1,
+        "label": "Un « j'aime » sur les réseaux"
+       },
+       {
+        "id": "40477472-18b1-5214-a455-9215f8bc96c8",
+        "position": 2,
+        "label": "Une précommande ou un acompte"
+       },
+       {
+        "id": "92dc65d3-5439-5901-abd0-39570fce65b6",
+        "position": 3,
+        "label": "Un avis favorable d'un proche"
+       },
+       {
+        "id": "13d717a9-8ac8-58af-913f-0a0f298b4c1d",
+        "position": 4,
+        "label": "Une intention déclarée"
+       }
+      ],
+      "correct": [
+       "40477472-18b1-5214-a455-9215f8bc96c8"
+      ],
+      "explanation": "Quand le client paie, l'intérêt est réel."
+     },
+     {
+      "id": "1284d3e9-1672-5063-9854-ca3c212a556d",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un pivot ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "632d5bd7-14dd-55ef-8273-6b5637ac3e78",
+        "position": 1,
+        "label": "Un outil de mécanique"
+       },
+       {
+        "id": "c39d0017-c3ca-55a6-b1f0-b2c6a2363c84",
+        "position": 2,
+        "label": "Une évolution de l'idée suite aux tests"
+       },
+       {
+        "id": "0d03c8b1-e3b1-525e-a8df-6b3197fbf067",
+        "position": 3,
+        "label": "Un statut juridique"
+       },
+       {
+        "id": "c27cbbf9-f13f-5a6b-9603-f45094169fbe",
+        "position": 4,
+        "label": "Une aide publique"
+       }
+      ],
+      "correct": [
+       "c39d0017-c3ca-55a6-b1f0-b2c6a2363c84"
+      ],
+      "explanation": "Les tests peuvent révéler un besoin différent qui fait évoluer le projet."
+     },
+     {
+      "id": "3bc79cbc-6d02-5681-95f4-99cb82c6c1b6",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Où trouver des données gratuites sur la population et les entreprises d'un territoire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a2d447c5-c7de-5ef4-b986-397e197a7ab5",
+        "position": 1,
+        "label": "À l'INSEE"
+       },
+       {
+        "id": "c8abfa48-b984-5b1e-be51-0202fc499592",
+        "position": 2,
+        "label": "Chez un concurrent"
+       },
+       {
+        "id": "43193640-5283-50cb-b8b5-b5f2b0585119",
+        "position": 3,
+        "label": "Sur un forum"
+       },
+       {
+        "id": "052897de-37b8-58d2-987c-e9b6f7132aa0",
+        "position": 4,
+        "label": "Nulle part"
+       }
+      ],
+      "correct": [
+       "a2d447c5-c7de-5ef4-b986-397e197a7ab5"
+      ],
+      "explanation": "L'INSEE publie de nombreuses données ; CCI, CMA et fédérations complètent."
+     },
+     {
+      "id": "19b72c06-66bc-5744-bb61-16f3ee95f708",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Les trottinettes en libre-service sont pour un atelier vélo des concurrents :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "059bf1b4-2e32-5041-978f-bdd29fabe0c2",
+        "position": 1,
+        "label": "Directs"
+       },
+       {
+        "id": "f9d8b14c-cc45-5090-aa5c-7d22dbc984b3",
+        "position": 2,
+        "label": "Indirects"
+       },
+       {
+        "id": "c8ec256d-a8e8-5b2e-931b-287d8d1bf732",
+        "position": 3,
+        "label": "Inexistants"
+       },
+       {
+        "id": "bd6844f4-63a1-51f3-93a9-46ac72840168",
+        "position": 4,
+        "label": "Partenaires obligatoires"
+       }
+      ],
+      "correct": [
+       "f9d8b14c-cc45-5090-aa5c-7d22dbc984b3"
+      ],
+      "explanation": "Ils répondent au même besoin de mobilité d'une autre façon."
+     },
+     {
+      "id": "fb49a45d-9519-5608-9277-17288bda7ae1",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Comment estimer un chiffre d'affaires ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cdf341a0-b597-5c3a-86c2-9ccb554ce0a5",
+        "position": 1,
+        "label": "Par le marché (clients potentiels x part captable x dépense)"
+       },
+       {
+        "id": "dfed97e2-cd2f-5fb7-82a2-92262578a730",
+        "position": 2,
+        "label": "Par la capacité de production"
+       },
+       {
+        "id": "c99dc150-9923-54f4-a7b0-e3d2e5711ff6",
+        "position": 3,
+        "label": "En retenant l'estimation la plus prudente"
+       },
+       {
+        "id": "08b2865e-37fe-5c42-bbb0-772cee9e556e",
+        "position": 4,
+        "label": "En prenant le chiffre le plus élevé possible"
+       }
+      ],
+      "correct": [
+       "cdf341a0-b597-5c3a-86c2-9ccb554ce0a5",
+       "dfed97e2-cd2f-5fb7-82a2-92262578a730",
+       "c99dc150-9923-54f4-a7b0-e3d2e5711ff6"
+      ],
+      "explanation": "On croise les méthodes et on retient une hypothèse prudente avec une montée en puissance."
+     },
+     {
+      "id": "2cd0fbe5-229c-56a0-a47a-0ebf76856836",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Les projets accompagnés par un réseau de création résistent généralement mieux.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "55d5cdd8-6b0e-5fca-89bb-19bb19c0dbf7",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "8a1b7261-7e24-5ea8-8463-0a9f1f0dc50e",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "55d5cdd8-6b0e-5fca-89bb-19bb19c0dbf7"
+      ],
+      "explanation": "Vrai : l'accompagnement aide à éviter les erreurs fréquentes et à mieux préparer le projet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "4f97cf49-f049-5625-a5d0-50a4bc12abe6",
+   "position": 2,
+   "title": "Modèle économique et business plan",
+   "description": "Business Model Canvas, prix et business plan.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "49fb27aa-9d0f-522a-9b87-503f4f4bf241",
+     "slug": "modele-economique",
+     "title": "Le modèle économique",
+     "summary": "Business Model Canvas, proposition de valeur.",
+     "content_md": "## Le modèle économique\n\nLe **modèle économique** décrit comment l'entreprise crée de la valeur pour ses clients et comment elle gagne de l'argent. Un outil visuel très utilisé, le **Business Model Canvas**, le présente en neuf blocs sur une seule page.\n\n## Les neuf blocs appliqués à Roue Libre\n\n| Bloc | Roue Libre |\n|---|---|\n| Segments de clients | Actifs cyclistes, étudiants, entreprises |\n| Proposition de valeur | Réparation en 48 h, vélos reconditionnés garantis à prix accessible |\n| Canaux | Atelier, site web, réseaux sociaux, interventions en entreprise |\n| Relation client | Conseil personnalisé, carte de fidélité, rappel d'entretien |\n| Sources de revenus | Réparations, vente de vélos, abonnements entreprises, accessoires |\n| Ressources clés | Compétences de Nora, atelier, outillage, stock de vélos |\n| Activités clés | Réparer, reconditionner, vendre, conseiller |\n| Partenaires clés | Fournisseurs de pièces, associations, déchetteries (vélos récupérés), entreprises |\n| Structure de coûts | Loyer, pièces, salaires, assurance, marketing |\n\n## La proposition de valeur\n\nC'est le cœur du modèle : **pourquoi un client choisirait-il Roue Libre** plutôt qu'un concurrent ? Une bonne proposition de valeur répond à un problème précis :\n\n```text\nPour les Bordelais qui veulent se déplacer à vélo sans se ruiner, Roue Libre répare leur vélo\nen 48 heures et propose des vélos reconditionnés garantis un an, deux fois moins chers qu'un vélo neuf.\n```\n\n## Les sources de revenus\n\nDiversifier les revenus réduit le risque. Roue Libre combine :\n\n- des **ventes ponctuelles** (réparations, vélos) ;\n- des **revenus récurrents** (abonnements d'entretien pour les entreprises), très précieux pour la trésorerie ;\n- des **ventes additionnelles** (accessoires, antivols, éclairages).\n\n## Le modèle et l'impact\n\nLe projet de Nora a aussi une dimension **sociale et environnementale** : réemploi de vélos, mobilité douce, éventuellement emploi de personnes en insertion. Ces éléments peuvent ouvrir des financements spécifiques (économie sociale et solidaire) et constituer un argument commercial.\n\n## À retenir\n\n- Le modèle économique explique comment l'entreprise crée de la valeur et gagne de l'argent.\n- Le Business Model Canvas le résume en neuf blocs sur une page.\n- La proposition de valeur dit pourquoi un client vous choisit.\n- Diversifier les revenus, notamment avec des revenus récurrents, réduit le risque.\n\n## Exercices\n\n### Exercice 1 — Remplir des blocs\n\nPour un food truck de cuisine libanaise, complétez quatre blocs du canvas : segments de clients, proposition de valeur, sources de revenus et partenaires clés.\n\n```solution-text\nSegments : salariés des zones de bureaux le midi ; participants aux marchés et événements le week-end.\nProposition de valeur : une cuisine libanaise faite maison, rapide (moins de 5 minutes d'attente) et à\nmoins de 12 € le menu.\nSources de revenus : ventes de repas le midi, prestations pour événements privés et d'entreprise, vente\nde boissons et desserts.\nPartenaires clés : fournisseurs de produits frais, mairies et organisateurs d'événements (emplacements),\nplateformes de livraison éventuelles.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "2efb81c9-51b4-5b8e-b1f2-1d34a5459d80",
+     "slug": "prix",
+     "title": "Fixer ses prix",
+     "summary": "Coûts, concurrence, valeur, TVA, marges.",
+     "content_md": "## Fixer ses prix\n\nLe prix est une décision stratégique : trop bas, il ne couvre pas les coûts ; trop haut, il fait fuir les clients. On le fixe en croisant trois approches.\n\n## L'approche par les coûts\n\nOn calcule ce que coûte un produit ou un service, puis on ajoute une marge :\n\n```text\nRévision complète d'un vélo :\n- pièces moyennes : 12 €\n- temps de travail : 1 heure ; coût horaire complet de l'atelier (salaire, charges, loyer\n  réparti) : 30 €\n- coût de revient : 42 €\nPrix hors taxes minimum pour une marge de 20 % du prix : 42 / 0,8 = 52,50 €\n```\n\nCette approche donne un **prix plancher**.\n\n## L'approche par la concurrence\n\nNora relève les prix des ateliers voisins : une révision complète coûte entre 49 et 69 €. Elle se situe dans la fourchette, en justifiant sa position par son atout (réparation en 48 heures).\n\n## L'approche par la valeur perçue\n\nCombien le client est-il prêt à payer pour la valeur qu'il reçoit ? Pour un salarié dont le vélo est le seul moyen de transport, être réparé en 48 heures a beaucoup de valeur. Les entreprises valorisent la réparation **sur place**, qui évite à leurs salariés de se déplacer.\n\n## Hors taxes et toutes taxes comprises\n\nLes prix affichés aux **particuliers** doivent être **toutes taxes comprises** (TTC). Si l'entreprise est assujettie à la TVA (taux normal de 20 % en France pour la plupart des services), le prix hors taxes (HT) est multiplié par 1,2. Pour les **professionnels**, on raisonne en hors taxes, car ils récupèrent en général la TVA. Si l'entreprise bénéficie de la franchise de TVA, elle facture sans TVA.\n\n## La marge\n\nDeux notions à ne pas confondre :\n\n- la **marge brute** : prix de vente HT moins coût d'achat des marchandises (pour un vélo reconditionné acheté 80 €, remis en état avec 60 € de pièces et revendu 320 € HT, la marge brute est de 180 €, avant le temps de travail) ;\n- le **taux de marge** : marge / coût d'achat ; le **taux de marque** : marge / prix de vente.\n\nCes indicateurs permettent de comparer la rentabilité des différents produits.\n\n## Faire évoluer ses prix\n\nUn prix n'est pas figé : promotions de lancement, offres groupées (révision + antivol), tarifs dégressifs pour les entreprises selon le nombre de vélos. On évite cependant de brader au lancement : il est plus difficile d'augmenter ses prix ensuite.\n\n## À retenir\n\n- Le prix croise trois approches : coûts (plancher), concurrence, valeur perçue.\n- Prix TTC pour les particuliers, raisonnement HT pour les professionnels.\n- Marge brute, taux de marge et taux de marque mesurent la rentabilité des produits.\n- Les prix évoluent (offres groupées, dégressivité) sans brader au lancement.\n\n## Exercices\n\n### Exercice 1 — Calculer un prix\n\nLe remplacement d'une chaîne demande 15 € de pièce et 20 minutes de travail, avec un coût horaire complet de 30 €. Calculez le coût de revient, le prix HT pour une marge de 25 % du prix, puis le prix TTC avec une TVA à 20 %.\n\n```solution-text\nTemps : 20 minutes = 1/3 d'heure, soit 10 € ; coût de revient = 15 + 10 = 25 €.\nPrix HT = 25 / 0,75 ≈ 33,33 € ; prix TTC = 33,33 x 1,2 = 40 €.\nNora vérifie ensuite que ce prix est cohérent avec ceux des ateliers voisins.\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "c9942b0c-af1e-5218-b7f0-55a60c462be4",
+     "slug": "business-plan",
+     "title": "Le business plan",
+     "summary": "Structure, financeurs, pitch.",
+     "content_md": "## Le business plan\n\nLe **business plan** (ou plan d'affaires) est le document qui présente le projet de manière complète. Il sert à **structurer sa réflexion** et à **convaincre** les partenaires : banquiers, investisseurs, réseaux de prêt d'honneur, associés.\n\n## La structure type\n\n1. **Résumé** (une page) : le projet, le marché, l'équipe, les besoins financiers. Souvent le seul passage lu en entier : il se rédige en dernier et se soigne particulièrement.\n2. **Le porteur de projet** : parcours, compétences, motivations.\n3. **Le projet** : offre, proposition de valeur, état d'avancement.\n4. **L'étude de marché** : marché, clients, concurrents, tendances.\n5. **La stratégie commerciale** : positionnement, prix, canaux, communication.\n6. **Les moyens** : local, équipement, ressources humaines, fournisseurs.\n7. **Le statut juridique** retenu.\n8. **Le prévisionnel financier** (module 3).\n9. **Les annexes** : CV, devis, résultats des tests, lettres d'intention de clients.\n\n## Convaincre un financeur\n\nUn banquier cherche à savoir si l'entreprise pourra **rembourser**. Il regarde :\n\n- la **cohérence** entre le porteur et le projet ;\n- le **réalisme** des hypothèses de chiffre d'affaires (justifiées par l'étude de marché et les tests) ;\n- l'**apport personnel** du créateur, signe d'engagement ;\n- la capacité de remboursement (la trésorerie dégagée) ;\n- les **garanties** possibles.\n\nLes **preuves** pèsent lourd : les 22 réparations au marché, les 15 demandes de vélos, une lettre d'intention d'une entreprise prête à s'abonner.\n\n## Le pitch\n\nNora prépare aussi une présentation orale de cinq minutes de son projet, pour les comités de prêt d'honneur :\n\n```text\n1. Le problème : des milliers de vélos inutilisés et des Bordelais qui veulent pédaler pas cher.\n2. La solution : réparation en 48 h et vélos reconditionnés garantis un an.\n3. La preuve : 22 réparations et 15 demandes en deux samedis de test.\n4. Le marché et la concurrence : délais de plus d'une semaine chez les concurrents au printemps.\n5. Le modèle : particuliers, entreprises en abonnement, accessoires.\n6. L'équipe : huit ans d'expérience en mécanique cycle.\n7. Les besoins : 45 000 € pour l'outillage, le stock et le fonds de roulement.\n```\n\n## Les erreurs fréquentes\n\n- Des hypothèses trop **optimistes**, non justifiées.\n- Oublier des **coûts** (assurances, expert-comptable, cotisations, frais bancaires).\n- Un document trop long, plein de jargon.\n- Négliger la **concurrence** (« nous n'avons pas de concurrents » inquiète les financeurs).\n\n## À retenir\n\n- Le business plan structure la réflexion et convainc les partenaires.\n- Il présente porteur, projet, marché, stratégie, moyens, statut et prévisionnel, avec un résumé soigné.\n- Le financeur regarde la cohérence, le réalisme, l'apport, la capacité de remboursement et les preuves.\n- Un pitch court reprend problème, solution, preuve, marché, modèle, équipe et besoins.\n\n## Exercices\n\n### Exercice 1 — Rédiger un résumé\n\nRédigez en cinq phrases le résumé du business plan de Roue Libre.\n\n```solution-text\n« Roue Libre est un atelier de réparation et de vente de vélos reconditionnés à Bordeaux, porté par Nora,\nmécanicienne cycle depuis huit ans. Il répond à une demande croissante de mobilité à vélo, freinée par le\nprix des vélos neufs et par des délais de réparation de plus d'une semaine chez les concurrents au\nprintemps. Roue Libre propose une réparation en 48 heures, des vélos garantis un an deux fois moins chers\nque le neuf, et des abonnements d'entretien pour les entreprises. Deux samedis de test ont permis\n22 réparations et 15 demandes de vélos. Le projet nécessite 45 000 €, financés par un apport de 10 000 €,\nun prêt d'honneur et un prêt bancaire. »\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "c97da38b-e262-540d-8875-220592cd2bbf",
+    "title": "Quiz — Modèle économique et business plan",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "528c49fc-80ed-59a7-86b3-55bb28ddeba8",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que décrit le modèle économique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ae547c47-b426-5df5-a9d3-55cd633f9126",
+        "position": 1,
+        "label": "Le logo"
+       },
+       {
+        "id": "9fdfa70c-65be-587e-b48d-493e6474d6d5",
+        "position": 2,
+        "label": "Comment l'entreprise crée de la valeur et gagne de l'argent"
+       },
+       {
+        "id": "8c330a74-1dc6-5a34-b48f-2dc7a403f741",
+        "position": 3,
+        "label": "Le statut juridique"
+       },
+       {
+        "id": "f3b40a81-0edd-5627-b1ac-be9b820f80bd",
+        "position": 4,
+        "label": "Le règlement intérieur"
+       }
+      ],
+      "correct": [
+       "9fdfa70c-65be-587e-b48d-493e6474d6d5"
+      ],
+      "explanation": "Le Business Model Canvas le résume en neuf blocs."
+     },
+     {
+      "id": "64b46f90-6fb1-553f-b542-bab136b44f46",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Combien de blocs compte le Business Model Canvas ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6a2cf14f-1856-5855-b24a-fcdd128105f0",
+        "position": 1,
+        "label": "Trois"
+       },
+       {
+        "id": "99b883fd-5b68-5a6c-b759-19d25a30c783",
+        "position": 2,
+        "label": "Neuf"
+       },
+       {
+        "id": "9ab1b50e-401c-5702-b3c5-a7a0945dc1c6",
+        "position": 3,
+        "label": "Douze"
+       },
+       {
+        "id": "af5c476b-4e4e-541b-88ea-d185935bc5da",
+        "position": 4,
+        "label": "Vingt"
+       }
+      ],
+      "correct": [
+       "99b883fd-5b68-5a6c-b759-19d25a30c783"
+      ],
+      "explanation": "Segments, proposition de valeur, canaux, relation, revenus, ressources, activités, partenaires, coûts."
+     },
+     {
+      "id": "52f6b1d8-f828-58f5-9094-9eaf8dee82f0",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Pourquoi des revenus récurrents sont-ils précieux ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8238b990-2b63-52c6-95d0-e9b08d5e81dd",
+        "position": 1,
+        "label": "Ils sont plus élevés"
+       },
+       {
+        "id": "383054f3-543d-503b-a6a9-dea75cebc65d",
+        "position": 2,
+        "label": "Ils stabilisent la trésorerie"
+       },
+       {
+        "id": "c4689c53-e639-5f37-9add-319cd69998a8",
+        "position": 3,
+        "label": "Ils évitent les impôts"
+       },
+       {
+        "id": "ed6aae58-d460-5cb3-bdc4-09db46b57148",
+        "position": 4,
+        "label": "Ils remplacent les clients"
+       }
+      ],
+      "correct": [
+       "383054f3-543d-503b-a6a9-dea75cebc65d"
+      ],
+      "explanation": "Les abonnements apportent des encaissements réguliers et prévisibles."
+     },
+     {
+      "id": "a371ac61-bad6-5fa8-bc0e-a9da71152639",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que donne l'approche du prix par les coûts ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e1a9e9a7-362b-55b5-9cd1-065b09a61f52",
+        "position": 1,
+        "label": "Un prix plafond"
+       },
+       {
+        "id": "66a0d8ab-601b-50ae-bd8e-b42fc81cef6c",
+        "position": 2,
+        "label": "Un prix plancher"
+       },
+       {
+        "id": "d49d298e-4e31-56e8-9201-3afafadfbdd5",
+        "position": 3,
+        "label": "Le prix du concurrent"
+       },
+       {
+        "id": "4c61d0eb-8438-592c-92b6-6bafa97980d4",
+        "position": 4,
+        "label": "La valeur perçue"
+       }
+      ],
+      "correct": [
+       "66a0d8ab-601b-50ae-bd8e-b42fc81cef6c"
+      ],
+      "explanation": "En dessous du coût de revient majoré de la marge, on perd de l'argent."
+     },
+     {
+      "id": "0b9f38c4-71b4-5847-b885-9cd140aba86b",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Coût de revient 42 €, marge de 20 % du prix : quel prix HT ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3b52ead4-168d-546c-985f-c44625bd8e5d",
+        "position": 1,
+        "label": "50,40 €"
+       },
+       {
+        "id": "51559ec5-88cf-541b-b32b-91c2c3484891",
+        "position": 2,
+        "label": "52,50 €"
+       },
+       {
+        "id": "1fffb190-d5a2-5ea6-b232-a7bcae77d639",
+        "position": 3,
+        "label": "62 €"
+       },
+       {
+        "id": "5d922070-ebf1-54fe-bc90-7b1ef0b5b7ea",
+        "position": 4,
+        "label": "42,20 €"
+       }
+      ],
+      "correct": [
+       "51559ec5-88cf-541b-b32b-91c2c3484891"
+      ],
+      "explanation": "Prix = coût / (1 - taux de marge) = 42 / 0,8 = 52,50 €."
+     },
+     {
+      "id": "4579cae3-4424-51c2-836b-8426276d54c1",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment affiche-t-on les prix aux particuliers ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e977ef5d-ebfd-5775-998d-cd3cd6b7c68a",
+        "position": 1,
+        "label": "Hors taxes"
+       },
+       {
+        "id": "073d4a41-eabf-544a-a250-5cbf655eee1e",
+        "position": 2,
+        "label": "Toutes taxes comprises"
+       },
+       {
+        "id": "c73fa737-21fa-55ea-994d-84cd084cea6c",
+        "position": 3,
+        "label": "Sans prix"
+       },
+       {
+        "id": "a0100168-0601-5b62-9dc2-b28ea9476b95",
+        "position": 4,
+        "label": "En dollars"
+       }
+      ],
+      "correct": [
+       "073d4a41-eabf-544a-a250-5cbf655eee1e"
+      ],
+      "explanation": "Les prix affichés aux consommateurs sont TTC ; on raisonne en HT avec les professionnels."
+     },
+     {
+      "id": "0e8a5e19-6ca1-5d87-80b8-68a2aa629ad2",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quelle est la différence entre taux de marge et taux de marque ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bdb3871a-0782-52df-a0fc-18ff355cfcbb",
+        "position": 1,
+        "label": "Aucune"
+       },
+       {
+        "id": "bc641b23-2ee6-52ce-af29-d58fd99c6fd6",
+        "position": 2,
+        "label": "Marge rapportée au coût d'achat ou au prix de vente"
+       },
+       {
+        "id": "a9a4e4fe-bda8-5783-bdd3-3c5364331792",
+        "position": 3,
+        "label": "L'un concerne la TVA"
+       },
+       {
+        "id": "49b9e89c-e5c0-57b7-8906-b72a4f013664",
+        "position": 4,
+        "label": "L'un concerne les salaires"
+       }
+      ],
+      "correct": [
+       "bc641b23-2ee6-52ce-af29-d58fd99c6fd6"
+      ],
+      "explanation": "Taux de marge : marge / coût d'achat ; taux de marque : marge / prix de vente."
+     },
+     {
+      "id": "1834fa9e-0125-5e8b-9dfd-abc93d873eb3",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle partie du business plan est souvent la seule lue en entier ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5c89378b-85f8-5fef-b608-b8d892e7cbb3",
+        "position": 1,
+        "label": "Les annexes"
+       },
+       {
+        "id": "af5ce64d-3771-5d10-8dae-16a66283cc30",
+        "position": 2,
+        "label": "Le résumé"
+       },
+       {
+        "id": "aaff3b94-57df-56b6-8e11-79b2ddacf8bd",
+        "position": 3,
+        "label": "Le compte de résultat"
+       },
+       {
+        "id": "d25007e9-9199-5492-a65e-a95e9b4ff49a",
+        "position": 4,
+        "label": "Le CV"
+       }
+      ],
+      "correct": [
+       "af5ce64d-3771-5d10-8dae-16a66283cc30"
+      ],
+      "explanation": "Le résumé se rédige en dernier et se soigne particulièrement."
+     },
+     {
+      "id": "e2861ca9-1b54-5fd8-9f78-fdf6b4a1596d",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Que regarde un banquier dans un business plan ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2ee9ac80-70ee-5676-b4ae-a20e9b084548",
+        "position": 1,
+        "label": "Le réalisme des hypothèses"
+       },
+       {
+        "id": "c0cd8e61-0b36-5099-b8b4-2f53f55b6111",
+        "position": 2,
+        "label": "L'apport personnel"
+       },
+       {
+        "id": "12f2146c-9d34-5329-b169-88e4730a8483",
+        "position": 3,
+        "label": "La capacité de remboursement"
+       },
+       {
+        "id": "94fa5203-4a30-55fd-bf9a-fe5b81bd0550",
+        "position": 4,
+        "label": "La couleur du document"
+       }
+      ],
+      "correct": [
+       "2ee9ac80-70ee-5676-b4ae-a20e9b084548",
+       "c0cd8e61-0b36-5099-b8b4-2f53f55b6111",
+       "12f2146c-9d34-5329-b169-88e4730a8483"
+      ],
+      "explanation": "Il cherche à savoir si l'entreprise pourra rembourser."
+     },
+     {
+      "id": "905cd7a7-a228-5bb5-aa18-f9c79163afd7",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Que pensent les financeurs de « nous n'avons pas de concurrents » ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "02692cd2-d123-524f-a592-57d2c77df0c2",
+        "position": 1,
+        "label": "C'est rassurant"
+       },
+       {
+        "id": "f549ce74-8c44-5fb3-9406-305152cfbfdf",
+        "position": 2,
+        "label": "C'est inquiétant : soit le marché n'existe pas, soit l'analyse est insuffisante"
+       },
+       {
+        "id": "46490de6-db37-5d76-8e1f-19d0f697b23c",
+        "position": 3,
+        "label": "C'est obligatoire"
+       },
+       {
+        "id": "60adf0e6-478f-5ae2-8fc4-9aa842135936",
+        "position": 4,
+        "label": "C'est sans importance"
+       }
+      ],
+      "correct": [
+       "f549ce74-8c44-5fb3-9406-305152cfbfdf"
+      ],
+      "explanation": "Une analyse honnête de la concurrence crédibilise le projet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "6360545e-362d-566b-9640-23ef6719b1e6",
+   "position": 3,
+   "title": "Chiffres et financement",
+   "description": "Prévisionnel, seuil de rentabilité et financements.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "6583b5c2-571a-5286-98fd-549ea472f3ac",
+     "slug": "previsionnel",
+     "title": "Le prévisionnel financier",
+     "summary": "Plan de financement, résultat, trésorerie.",
+     "content_md": "## Le prévisionnel financier\n\nLe **prévisionnel financier** traduit le projet en chiffres sur les trois premières années. Il répond à trois questions : combien faut-il pour démarrer ? L'entreprise sera-t-elle rentable ? Aura-t-elle assez de trésorerie chaque mois ?\n\n## Le plan de financement initial\n\nIl recense les **besoins** de départ et les **ressources** pour les couvrir :\n\n| Besoins | Montant | Ressources | Montant |\n|---|---|---|---|\n| Travaux d'aménagement | 8 000 € | Apport personnel de Nora | 10 000 € |\n| Outillage et matériel | 12 000 € | Prêt d'honneur | 8 000 € |\n| Stock initial (vélos, pièces) | 10 000 € | Prêt bancaire | 25 000 € |\n| Dépôt de garantie du local | 3 000 € | Subvention locale | 2 000 € |\n| Frais de création, site web | 2 000 € | | |\n| Fonds de roulement | 10 000 € | | |\n| **Total** | **45 000 €** | **Total** | **45 000 €** |\n\nLe **fonds de roulement** est une réserve pour financer le décalage entre les dépenses et les encaissements des premiers mois : on paie le loyer et les pièces avant d'avoir des clients réguliers. L'oublier est une cause fréquente de difficultés.\n\n## Le compte de résultat prévisionnel\n\nIl compare les **produits** (chiffre d'affaires) et les **charges** sur une année pour obtenir le **résultat** :\n\n```text\nAnnée 1 (en euros, hors taxes)\nChiffre d'affaires                       85 000\n- Achats de marchandises et pièces      -30 000\n= Marge brute                            55 000\n- Loyer et charges locatives            -12 000\n- Assurances, comptable, banque          -4 000\n- Marketing, site, téléphone             -3 000\n- Salaire et cotisations de Nora        -26 000\n- Amortissements (matériel, travaux)     -4 000\n- Intérêts d'emprunt                     -1 000\n= Résultat avant impôt                    5 000\n```\n\nLes **amortissements** répartissent le coût du matériel sur sa durée d'utilisation (12 000 € d'outillage amortis sur 5 ans, soit 2 400 € par an).\n\n## Le plan de trésorerie\n\nLe compte de résultat peut être positif alors que la caisse est vide certains mois. Le **plan de trésorerie** suit mois par mois les **encaissements** et **décaissements** réels. Pour Roue Libre, l'activité est **saisonnière** : forte au printemps et en été, plus faible en hiver. Le plan de trésorerie montre si la trésorerie reste positive en janvier et février.\n\n## À retenir\n\n- Le prévisionnel couvre trois ans : plan de financement, compte de résultat, plan de trésorerie.\n- Le plan de financement équilibre besoins et ressources, sans oublier le fonds de roulement.\n- Le compte de résultat donne le résultat ; les amortissements répartissent le coût du matériel.\n- Le plan de trésorerie vérifie mois par mois que la caisse reste positive, notamment en saison basse.\n\n## Exercices\n\n### Exercice 1 — Calculer un amortissement et un résultat\n\nUn food truck coûte 40 000 €, amorti sur 5 ans. Le chiffre d'affaires de l'année 1 est de 90 000 €, les achats de 30 000 €, les autres charges (hors amortissement) de 48 000 €. Calculez l'amortissement annuel et le résultat avant impôt.\n\n```solution-text\nAmortissement annuel : 40 000 / 5 = 8 000 €.\nRésultat = 90 000 - 30 000 - 48 000 - 8 000 = 4 000 € avant impôt.\nLe créateur vérifie ensuite dans le plan de trésorerie que les mois creux restent finançables.\n```",
+     "duration_minutes": 35,
+     "position": 1
+    },
+    {
+     "id": "94280c6e-3806-5fed-9657-e7cbeb439100",
+     "slug": "seuil",
+     "title": "Le seuil de rentabilité",
+     "summary": "Charges fixes et variables, scénarios.",
+     "content_md": "## Le seuil de rentabilité\n\nLe **seuil de rentabilité** (ou point mort) est le chiffre d'affaires à partir duquel l'entreprise couvre toutes ses charges : en dessous, elle perd de l'argent ; au-dessus, elle en gagne.\n\n## Charges fixes et charges variables\n\n- Les **charges fixes** ne dépendent pas du niveau d'activité : loyer, assurances, abonnements, salaire de Nora, amortissements.\n- Les **charges variables** augmentent avec l'activité : pièces détachées, achat des vélos à reconditionner, commissions de paiement.\n\n## Le calcul\n\n```text\nCharges fixes annuelles de Roue Libre : 50 000 €\nCharges variables : 35 % du chiffre d'affaires\nTaux de marge sur coûts variables : 1 - 0,35 = 0,65\n\nSeuil de rentabilité = charges fixes / taux de marge sur coûts variables\n                     = 50 000 / 0,65 ≈ 76 900 € de chiffre d'affaires par an\n```\n\nSur 250 jours d'ouverture, cela représente environ **308 € de chiffre d'affaires par jour**. Nora peut traduire ce chiffre en objectif concret : environ 7 réparations à 45 € par jour, ou un mélange de réparations et de ventes de vélos.\n\n## Le point mort en date\n\nOn peut aussi calculer la **date** à laquelle le seuil est atteint dans l'année. Avec un chiffre d'affaires prévu de 85 000 € (réparti régulièrement), le seuil de 76 900 € est atteint au bout de 76 900 / 85 000 x 12 ≈ 10,9 mois, soit fin novembre. Avec une activité saisonnière, le calcul se fait à partir du chiffre d'affaires cumulé mois par mois.\n\n## Utiliser le seuil pour décider\n\nLe seuil de rentabilité aide à :\n\n- vérifier le **réalisme** du projet : le chiffre d'affaires nécessaire est-il atteignable compte tenu du marché et de la capacité ?\n- **tester des scénarios** : que se passe-t-il si le loyer augmente de 300 € par mois ? Si les ventes de vélos sont inférieures de 30 % ?\n- fixer des **objectifs** quotidiens ou mensuels compréhensibles.\n\n## Les scénarios\n\nUn prévisionnel sérieux présente plusieurs **scénarios** :\n\n| Scénario | Chiffre d'affaires année 1 | Résultat |\n|---|---|---|\n| Pessimiste | 70 000 € | -4 500 € |\n| Réaliste | 85 000 € | 5 000 € |\n| Optimiste | 100 000 € | 15 000 € |\n\nLe scénario pessimiste montre si l'entreprise peut **survivre** à un démarrage lent, et quelles mesures prendre (réduire les charges, différer une embauche).\n\n## À retenir\n\n- Le seuil de rentabilité est le chiffre d'affaires qui couvre toutes les charges.\n- On distingue charges fixes et charges variables.\n- Seuil = charges fixes / taux de marge sur coûts variables ; on le traduit en objectif quotidien.\n- Des scénarios pessimiste, réaliste et optimiste testent la solidité du projet.\n\n## Exercices\n\n### Exercice 1 — Calculer un seuil de rentabilité\n\nLe food truck a 36 000 € de charges fixes annuelles et des charges variables de 40 % du chiffre d'affaires. Il ouvre 220 jours par an, avec un panier moyen de 11 €. Calculez le seuil de rentabilité annuel, puis le nombre de repas à vendre par jour.\n\n```solution-text\nTaux de marge sur coûts variables : 1 - 0,40 = 0,60.\nSeuil = 36 000 / 0,60 = 60 000 € par an.\nPar jour : 60 000 / 220 ≈ 273 €, soit 273 / 11 ≈ 25 repas par jour.\nLe créateur vérifie que ce volume est réaliste pour ses emplacements.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "d2fd1a0c-e16b-56a1-b8b4-bca32ffb5470",
+     "slug": "financer",
+     "title": "Financer son projet",
+     "summary": "Apport, prêt d'honneur, banque, aides.",
+     "content_md": "## Financer son projet\n\nLa plupart des projets combinent plusieurs sources de financement. Chacune a ses conditions ; les dispositifs évoluent, et les sites **bpifrance-creation.fr** et **entreprendre.service-public.fr** en donnent la liste à jour.\n\n## L'apport personnel\n\nL'**apport** du créateur (épargne, aide de proches, apport en nature comme un véhicule) montre son engagement. Les banques attendent souvent un apport représentant une part significative du besoin total ; il facilite l'obtention des autres financements.\n\n## Le prêt d'honneur\n\nLe **prêt d'honneur** est un prêt **personnel**, à taux zéro et sans garantie, accordé au créateur par des réseaux comme Initiative France ou Réseau Entreprendre, après passage devant un comité. Le créateur l'apporte ensuite à son entreprise, ce qui renforce ses fonds propres et rassure la banque. Il s'accompagne souvent d'un parrainage par un chef d'entreprise expérimenté.\n\n## Le prêt bancaire\n\nLe **prêt bancaire professionnel** finance surtout les investissements (matériel, travaux). La banque étudie le business plan et peut demander des garanties. Des organismes de garantie (comme Bpifrance ou France Active) peuvent garantir une partie du prêt et faciliter son obtention.\n\n## Les aides publiques\n\nSelon le profil du créateur et le projet, plusieurs dispositifs peuvent exister :\n\n- des aides pour les **demandeurs d'emploi** qui créent leur entreprise (maintien partiel des allocations ou versement d'une partie en capital, sous conditions, via France Travail) ;\n- une **exonération partielle de cotisations sociales** au démarrage pour certains créateurs (ACRE, sous conditions) ;\n- des **subventions** des régions, départements ou communes ;\n- des aides spécifiques pour les projets innovants (Bpifrance) ou de l'économie sociale et solidaire (France Active).\n\nLes conditions et montants changent régulièrement : on vérifie toujours auprès des organismes concernés.\n\n## Les autres sources\n\n- Le **financement participatif** (crowdfunding) : don avec contrepartie (précommandes), prêt ou investissement en capital. Pour Roue Libre, une campagne de dons avec contreparties (bons de réparation) permet aussi de **tester** la demande et de fédérer une communauté.\n- Les **investisseurs** (business angels, fonds) : ils entrent au capital en échange d'une part de l'entreprise, surtout pour des projets à forte croissance.\n- Le **crédit-bail** (leasing) pour le matériel.\n\n## Le parcours de financement de Nora\n\n```text\nApport personnel : 10 000 €\nPrêt d'honneur : 8 000 € (réseau local, avec parrainage)\nPrêt bancaire : 25 000 € sur 5 ans, garanti en partie par un organisme de garantie\nSubvention de la métropole pour les projets de mobilité douce : 2 000 €\nCampagne de financement participatif : bons de réparation prévendus (test et trésorerie)\n```\n\n## À retenir\n\n- L'apport personnel montre l'engagement et facilite les autres financements.\n- Le prêt d'honneur est personnel, à taux zéro, sans garantie, et souvent accompagné d'un parrainage.\n- Le prêt bancaire finance les investissements ; des organismes de garantie le facilitent.\n- Aides publiques, financement participatif, investisseurs et crédit-bail complètent le financement ; on vérifie les conditions à jour.\n\n## Exercices\n\n### Exercice 1 — Construire un plan de financement\n\nUn projet de café-librairie nécessite 60 000 €. La créatrice dispose de 12 000 € d'épargne. Proposez une combinaison réaliste de financements et justifiez-la.\n\n```solution-text\nApport personnel : 12 000 € (20 % du besoin, signe d'engagement).\nPrêt d'honneur : 10 000 € via un réseau local, qui renforce les fonds propres et rassure la banque.\nPrêt bancaire : 33 000 € pour l'aménagement et le mobilier, avec une garantie partielle d'un organisme.\nFinancement participatif : 5 000 € en dons avec contreparties (cartes de fidélité, événements), qui\nteste l'intérêt du quartier et crée une communauté avant l'ouverture.\nElle vérifie aussi les aides de sa région et de sa commune pour les commerces de proximité.\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "e7ae05a2-e95f-50d5-94a3-55d8e4b2256a",
+    "title": "Quiz — Chiffres et financement",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "65b67c3a-79ff-54b1-a898-9da2f340528b",
+      "position": 1,
+      "kind": "single",
+      "prompt": "À quoi sert le fonds de roulement dans le plan de financement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "86872113-8a4c-5160-a0f8-ebd12d4a6ff6",
+        "position": 1,
+        "label": "À payer les vacances"
+       },
+       {
+        "id": "a2f71328-0ba3-5370-8e76-9921a73e4e1e",
+        "position": 2,
+        "label": "À financer le décalage entre dépenses et encaissements des premiers mois"
+       },
+       {
+        "id": "9714d965-d68a-500c-bedb-c17b5b9909c7",
+        "position": 3,
+        "label": "À rembourser l'apport"
+       },
+       {
+        "id": "0bef0f71-2646-5d19-a063-9644b8a14ce4",
+        "position": 4,
+        "label": "À acheter des actions"
+       }
+      ],
+      "correct": [
+       "a2f71328-0ba3-5370-8e76-9921a73e4e1e"
+      ],
+      "explanation": "L'oublier est une cause fréquente de difficultés au démarrage."
+     },
+     {
+      "id": "11e22879-21b3-5732-8d31-26d7e9c6197e",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Matériel de 12 000 € amorti sur 5 ans : quel amortissement annuel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "302c480c-a1c7-58dd-88ab-7098df072963",
+        "position": 1,
+        "label": "1 200 €"
+       },
+       {
+        "id": "4fab1233-25b7-515f-a8dc-28f43464dcff",
+        "position": 2,
+        "label": "2 400 €"
+       },
+       {
+        "id": "c19a017b-b1d8-5b8a-9782-40724983df19",
+        "position": 3,
+        "label": "6 000 €"
+       },
+       {
+        "id": "d874ee24-d4fc-5ac9-a55e-19f200a57845",
+        "position": 4,
+        "label": "12 000 €"
+       }
+      ],
+      "correct": [
+       "4fab1233-25b7-515f-a8dc-28f43464dcff"
+      ],
+      "explanation": "Le coût est réparti sur la durée d'utilisation : 12 000 / 5 = 2 400 € par an."
+     },
+     {
+      "id": "0f7284ac-d771-5b9d-bfbd-a62b972c5eae",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Pourquoi un plan de trésorerie en plus du compte de résultat ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d825d925-a185-52ab-9798-3a2db2b844b2",
+        "position": 1,
+        "label": "Pour doubler le travail"
+       },
+       {
+        "id": "f9770f64-e92c-5cf0-bd0c-a09bc16ac243",
+        "position": 2,
+        "label": "Parce qu'un résultat positif n'empêche pas une caisse vide certains mois"
+       },
+       {
+        "id": "ee0d86eb-8056-52b4-89be-0b5c47fb83a3",
+        "position": 3,
+        "label": "Par obligation fiscale"
+       },
+       {
+        "id": "961d9fdf-2351-5c09-9bbd-40bef67fbef8",
+        "position": 4,
+        "label": "Pour calculer la TVA"
+       }
+      ],
+      "correct": [
+       "f9770f64-e92c-5cf0-bd0c-a09bc16ac243"
+      ],
+      "explanation": "Saisonnalité et décalages de paiement peuvent vider la trésorerie."
+     },
+     {
+      "id": "9f6e4c50-6493-5e07-840f-f71e30b1f09d",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Lequel est une charge fixe ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "53466c98-f37c-5191-aeff-9293a0413cfc",
+        "position": 1,
+        "label": "Les pièces détachées"
+       },
+       {
+        "id": "3079e5ff-2646-5946-baed-387a51edb183",
+        "position": 2,
+        "label": "Le loyer"
+       },
+       {
+        "id": "a3fce0e8-cb66-57a0-9675-82593d3e3b16",
+        "position": 3,
+        "label": "Les commissions de paiement"
+       },
+       {
+        "id": "95035ccf-4e93-5f4b-baff-7ea35ff37e93",
+        "position": 4,
+        "label": "L'achat de vélos à revendre"
+       }
+      ],
+      "correct": [
+       "3079e5ff-2646-5946-baed-387a51edb183"
+      ],
+      "explanation": "Le loyer ne dépend pas du niveau d'activité."
+     },
+     {
+      "id": "efffc202-5166-51a4-9c36-e0547e67da1f",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Charges fixes 50 000 €, charges variables 35 % : quel seuil de rentabilité ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "04f3a9f1-2a70-5241-b9ad-8e69f3d27e5c",
+        "position": 1,
+        "label": "50 000 €"
+       },
+       {
+        "id": "4db3605d-b173-5d0d-8b79-6f781b081dc9",
+        "position": 2,
+        "label": "Environ 76 900 €"
+       },
+       {
+        "id": "720feb4b-0c6c-57cd-a45b-1ad1e6091afb",
+        "position": 3,
+        "label": "135 000 €"
+       },
+       {
+        "id": "7ef0b7a2-c772-5e7b-8e14-15a20c4344c5",
+        "position": 4,
+        "label": "17 500 €"
+       }
+      ],
+      "correct": [
+       "4db3605d-b173-5d0d-8b79-6f781b081dc9"
+      ],
+      "explanation": "50 000 / (1 - 0,35) = 50 000 / 0,65 ≈ 76 900 €."
+     },
+     {
+      "id": "392b433f-2491-5c9f-9d50-3bd10776145b",
+      "position": 6,
+      "kind": "single",
+      "prompt": "À quoi sert le scénario pessimiste ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cb50b127-5ad1-5c91-a9d8-cb38305e00b5",
+        "position": 1,
+        "label": "À décourager les financeurs"
+       },
+       {
+        "id": "a85fb99c-9f65-5f75-af1e-543c93971d45",
+        "position": 2,
+        "label": "À vérifier que l'entreprise peut survivre à un démarrage lent"
+       },
+       {
+        "id": "d9af95a5-4512-5f7a-bd15-3c37dd9ad5cf",
+        "position": 3,
+        "label": "À rien"
+       },
+       {
+        "id": "2a7281e6-3880-55d4-a3af-d80ac2cc5319",
+        "position": 4,
+        "label": "À calculer la TVA"
+       }
+      ],
+      "correct": [
+       "a85fb99c-9f65-5f75-af1e-543c93971d45"
+      ],
+      "explanation": "Il prépare les mesures à prendre si les ventes sont inférieures aux prévisions."
+     },
+     {
+      "id": "0d98d125-81f2-5fa1-b0ff-efbaa14d8895",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un prêt d'honneur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6d2b718c-6a17-5749-af7a-022e3089bbdc",
+        "position": 1,
+        "label": "Un prêt bancaire à taux élevé"
+       },
+       {
+        "id": "31b2b35b-1edd-5353-91e2-66bfafba0b0f",
+        "position": 2,
+        "label": "Un prêt personnel à taux zéro, sans garantie, accordé au créateur"
+       },
+       {
+        "id": "d96cce29-45c7-5c7f-82ee-a52cbbd68552",
+        "position": 3,
+        "label": "Une subvention à rembourser"
+       },
+       {
+        "id": "50012da8-e485-536f-bab2-9c54f7e26996",
+        "position": 4,
+        "label": "Un don d'un proche"
+       }
+      ],
+      "correct": [
+       "31b2b35b-1edd-5353-91e2-66bfafba0b0f"
+      ],
+      "explanation": "Il renforce les fonds propres et rassure la banque, souvent avec un parrainage."
+     },
+     {
+      "id": "ba92ba80-2c3c-5964-a143-db68547d13de",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Pourquoi l'apport personnel est-il important ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bd1ce229-3994-58b0-a710-d4bbf46167c6",
+        "position": 1,
+        "label": "Il remplace tous les autres financements"
+       },
+       {
+        "id": "65e4d739-d07b-58ad-951f-4c0565eb8541",
+        "position": 2,
+        "label": "Il montre l'engagement et facilite les autres financements"
+       },
+       {
+        "id": "3938e129-bafd-5101-b328-d1e524a457fc",
+        "position": 3,
+        "label": "Il est obligatoire pour tous les statuts"
+       },
+       {
+        "id": "2c209c9d-42d4-5d91-9ddc-9d729cf06c85",
+        "position": 4,
+        "label": "Il est déductible"
+       }
+      ],
+      "correct": [
+       "65e4d739-d07b-58ad-951f-4c0565eb8541"
+      ],
+      "explanation": "Les banques attendent souvent un apport significatif."
+     },
+     {
+      "id": "a1194fd7-e127-5672-8157-42481e05a72a",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quelles sont des sources de financement possibles ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d7aced04-8ba5-5a99-92b5-78adabe22e0c",
+        "position": 1,
+        "label": "Prêt bancaire"
+       },
+       {
+        "id": "eebaf482-cdde-549d-a97b-4f769c4c6215",
+        "position": 2,
+        "label": "Financement participatif"
+       },
+       {
+        "id": "815a71f0-8b4f-588f-9569-0915b544d8f1",
+        "position": 3,
+        "label": "Aides publiques"
+       },
+       {
+        "id": "9bc53fa1-dc59-5bf6-ab48-64aec0cd239b",
+        "position": 4,
+        "label": "Les acomptes non versés de clients hypothétiques"
+       }
+      ],
+      "correct": [
+       "d7aced04-8ba5-5a99-92b5-78adabe22e0c",
+       "eebaf482-cdde-549d-a97b-4f769c4c6215",
+       "815a71f0-8b4f-588f-9569-0915b544d8f1"
+      ],
+      "explanation": "On combine souvent apport, prêt d'honneur, prêt bancaire, aides et financement participatif."
+     },
+     {
+      "id": "b31a2c87-fcb3-5639-bcc7-2600870e1479",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Les conditions des aides à la création restent identiques d'une année sur l'autre.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5880eacd-719c-5f2f-bec9-946fa644299f",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "53428035-1bde-532f-b52e-cd308fe507ee",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "53428035-1bde-532f-b52e-cd308fe507ee"
+      ],
+      "explanation": "Faux : elles évoluent ; on vérifie auprès des organismes et des sites officiels."
+     }
+    ]
+   }
+  },
+  {
+   "id": "7e39093c-9580-5420-86c9-bb9d6d8b1e25",
+   "position": 4,
+   "title": "Créer et lancer",
+   "description": "Statut juridique, formalités et lancement commercial.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "4bacdb70-ebea-5338-b1f3-7ca23e501b9c",
+     "slug": "statut",
+     "title": "Choisir son statut",
+     "summary": "EI, micro, EURL, SASU, SARL, SAS.",
+     "content_md": "## Choisir un statut juridique\n\nLe **statut juridique** détermine notamment la responsabilité du créateur, son régime social, l'imposition des bénéfices et les formalités de gestion. Il n'existe pas de statut idéal : le choix dépend du projet, du nombre d'associés, du chiffre d'affaires attendu et de la situation personnelle.\n\n## Les principales formes\n\n| Forme | Associés | Responsabilité | Régime social du dirigeant |\n|---|---|---|---|\n| **Entreprise individuelle (EI)** | Seul | Patrimoine personnel protégé par défaut (séparation des patrimoines), sauf exceptions | Travailleur indépendant |\n| **Micro-entreprise** | Seul | Régime simplifié de l'entreprise individuelle | Travailleur indépendant, cotisations sur le chiffre d'affaires |\n| **EURL** | Un associé | Limitée aux apports | Gérant associé unique : travailleur indépendant |\n| **SASU** | Un associé | Limitée aux apports | Président : assimilé salarié |\n| **SARL** | 2 à 100 associés | Limitée aux apports | Gérant majoritaire : indépendant ; minoritaire : assimilé salarié |\n| **SAS** | 2 associés ou plus | Limitée aux apports | Président : assimilé salarié |\n\nDepuis 2022, le patrimoine personnel de l'entrepreneur individuel est en principe protégé des créanciers professionnels. Les sociétés limitent la responsabilité des associés à leurs apports, sauf faute de gestion ou caution personnelle donnée à la banque.\n\n## Indépendant ou assimilé salarié\n\n- Le régime des **travailleurs indépendants** coûte généralement moins cher en cotisations, mais offre une protection sociale moins étendue sur certains points.\n- Le régime des **assimilés salariés** (président de SAS ou SASU) offre une protection proche des salariés (hors assurance chômage), avec des cotisations plus élevées.\n- En SAS ou SASU, un dirigeant peut aussi choisir de se rémunérer par des **dividendes**, qui obéissent à des règles fiscales et sociales spécifiques.\n\n## La micro-entreprise : avantages et limites\n\nLa micro-entreprise est simple et adaptée pour tester une activité ou démarrer avec peu de charges : formalités légères, cotisations proportionnelles au chiffre d'affaires, comptabilité simplifiée. Ses limites : des **plafonds** de chiffre d'affaires, des **charges non déductibles** (les cotisations portent sur le chiffre d'affaires, même si les achats sont élevés), une crédibilité parfois moindre auprès de certains partenaires.\n\nPour Roue Libre, qui achète beaucoup de pièces et de vélos et emploiera un salarié, la micro-entreprise est peu adaptée : les achats ne seraient pas déductibles.\n\n## Le choix de Nora\n\nAprès un rendez-vous avec la chambre de métiers et un expert-comptable, Nora choisit une **SASU** : responsabilité limitée, protection sociale proche des salariés, possibilité d'accueillir un associé plus tard en transformant en SAS. Elle aurait aussi pu choisir une EURL, moins coûteuse en cotisations.\n\n## À retenir\n\n- Le statut détermine responsabilité, régime social, fiscalité et formalités.\n- EI et micro-entreprise pour un créateur seul ; EURL, SASU, SARL, SAS sont des sociétés.\n- Indépendant (cotisations moindres) ou assimilé salarié (protection plus large, cotisations plus élevées).\n- La micro-entreprise convient pour tester ou démarrer avec peu de charges ; on se fait conseiller pour choisir.\n\n## Exercices\n\n### Exercice 1 — Recommander un statut\n\nPour chaque profil, proposez un statut et justifiez : (a) une graphiste qui démarre seule, avec très peu de frais ; (b) deux associés qui ouvrent un restaurant avec un investissement de 150 000 € et trois salariés.\n\n```solution-text\n(a) Micro-entreprise : formalités légères, cotisations proportionnelles au chiffre d'affaires, peu de frais\n    à déduire ; elle pourra évoluer vers une société si l'activité grandit.\n(b) Une société à plusieurs associés, SARL ou SAS : responsabilité limitée aux apports, possibilité\n    d'organiser le partage du capital et des pouvoirs, crédibilité auprès des banques pour un investissement\n    important. Le choix entre SARL et SAS dépendra du régime social souhaité et de la souplesse des statuts,\n    avec l'aide d'un expert-comptable ou d'un avocat.\n```",
+     "duration_minutes": 35,
+     "position": 1
+    },
+    {
+     "id": "68f37ba2-364c-549b-9889-c1a55f3185fe",
+     "slug": "formalites",
+     "title": "Les formalités",
+     "summary": "Guichet unique, nom, bail, obligations.",
+     "content_md": "## Les formalités de création\n\nDepuis 2023, les formalités de création d'entreprise se font en ligne sur le **guichet unique** géré par l'INPI (formalites.entreprises.gouv.fr), quelle que soit l'activité.\n\n## Les étapes pour une société\n\n1. **Rédiger les statuts** : le document qui fixe les règles de la société (objet, siège, capital, pouvoirs du dirigeant). Des modèles existent, mais un accompagnement (expert-comptable, avocat) est conseillé.\n2. **Déposer le capital** sur un compte bloqué (banque, notaire ou Caisse des dépôts) et obtenir une attestation de dépôt.\n3. **Publier une annonce légale** dans un journal habilité, annonçant la création.\n4. **Déposer le dossier** sur le guichet unique : statuts, attestation de dépôt, justificatif de domicile du siège, déclaration des bénéficiaires effectifs, pièce d'identité du dirigeant.\n5. Recevoir l'**extrait Kbis** (immatriculation au registre du commerce et des sociétés) et les numéros SIREN et SIRET.\n\nPour une entreprise individuelle ou une micro-entreprise, la démarche est plus simple : pas de statuts, pas de capital, pas d'annonce légale.\n\n## Le choix du nom\n\nAvant de choisir le nom de l'entreprise et de la marque, Nora vérifie qu'il n'est pas déjà utilisé : recherche sur la base des marques de l'**INPI**, sur l'annuaire des entreprises et sur internet (nom de domaine disponible). Elle peut **déposer sa marque** à l'INPI pour la protéger.\n\n## Le local commercial\n\nNora signe un **bail commercial** pour son atelier. Ce bail, encadré par le Code de commerce, a généralement une durée de neuf ans, avec une possibilité pour le locataire de résilier à la fin de chaque période de trois ans (bail dit « 3-6-9 »). Avant de signer, elle vérifie : le loyer et son indexation, la répartition des charges et des travaux, la destination autorisée (réparation et vente de vélos), l'accessibilité et les normes.\n\n## Les obligations après la création\n\n- Ouvrir un **compte bancaire professionnel**.\n- Souscrire les **assurances** : responsabilité civile professionnelle, assurance du local et du stock.\n- Mettre en place la **comptabilité** (avec un expert-comptable pour une société).\n- Respecter les **obligations sociales** si elle embauche : déclaration préalable à l'embauche, contrat de travail, visite médicale, registre du personnel.\n- Respecter les obligations d'**affichage** et de sécurité pour un local recevant du public.\n- Déclarer et payer les **impôts et cotisations** aux échéances.\n\n## À retenir\n\n- Les formalités se font en ligne sur le guichet unique de l'INPI.\n- Pour une société : statuts, dépôt du capital, annonce légale, dossier, Kbis.\n- Vérifier le nom et éventuellement déposer sa marque ; examiner attentivement le bail commercial.\n- Après la création : compte pro, assurances, comptabilité, obligations sociales et fiscales.\n\n## Exercices\n\n### Exercice 1 — Vérifier un bail\n\nListez cinq points que Nora doit vérifier avant de signer le bail commercial de son atelier.\n\n```solution-text\n1. Le montant du loyer, son indexation et le dépôt de garantie.\n2. La destination du bail : l'activité de réparation et de vente de vélos doit être autorisée.\n3. La répartition des charges, taxes et travaux entre propriétaire et locataire.\n4. La durée et les conditions de résiliation (bail 3-6-9).\n5. La conformité du local : accessibilité, sécurité pour l'accueil du public, possibilité de stocker\n   des vélos et de faire du bruit (outillage).\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "7a278ce7-586c-5f6d-b5fe-d0213ca8787a",
+     "slug": "lancement",
+     "title": "Le lancement commercial",
+     "summary": "Avant l'ouverture, premiers clients.",
+     "content_md": "## Le lancement commercial\n\nUne entreprise peut avoir un excellent produit et échouer faute de **clients**. Le lancement commercial se prépare avant l'ouverture.\n\n## Créer de l'attente avant l'ouverture\n\nNora commence à communiquer **deux mois avant** l'ouverture :\n\n- un **compte Instagram** qui montre la transformation des vélos (avant / après), les coulisses des travaux de l'atelier ;\n- une **page web** simple avec l'offre, l'adresse, la date d'ouverture et une inscription à la liste d'attente ;\n- sa **fiche d'établissement Google** créée dès que possible ;\n- des **affiches** chez les commerçants du quartier et dans les associations.\n\n## L'inauguration\n\nUne **inauguration** crée un événement : invitation des voisins, des associations cyclistes, des élus, de la presse locale, des entreprises du quartier. Nora propose un diagnostic gratuit des vélos ce jour-là, et une réduction pour les premiers clients.\n\n## Les premiers clients\n\nLes premiers clients sont précieux : ils donnent des **avis**, recommandent et permettent d'ajuster l'offre. Nora :\n\n- soigne particulièrement chaque prestation ;\n- demande systématiquement un **avis Google** aux clients satisfaits ;\n- propose une **carte de fidélité** ;\n- relance les 15 personnes intéressées lors du test au marché.\n\n## La prospection des entreprises\n\nPour l'offre aux entreprises, Nora contacte directement les responsables RH et les services généraux des entreprises du quartier, avec une proposition claire : une journée d'atelier sur site par mois, à un tarif forfaitaire, qui encourage les salariés à venir à vélo. Les entreprises qui ont mis en place une démarche de mobilité durable sont des cibles privilégiées.\n\n## Les partenariats\n\nDes **partenariats** amplifient la visibilité : associations de cyclistes, écoles, résidences étudiantes, offices de tourisme, autres commerces complémentaires (un café qui accueille un dépôt de vélos à réparer).\n\n## Mesurer et ajuster\n\nDès les premières semaines, Nora suit quelques indicateurs : nombre de clients par jour, panier moyen, provenance des clients (comment nous avez-vous connus ?), avis, délais de réparation. Elle compare avec son prévisionnel et **ajuste** : horaires d'ouverture, prix, actions de communication.\n\n## À retenir\n\n- La communication commence avant l'ouverture : réseaux sociaux, page web, fiche Google, affiches.\n- Une inauguration crée un événement et attire les premiers clients.\n- Les premiers clients sont soignés, sollicités pour des avis et fidélisés.\n- Prospection directe des entreprises, partenariats et suivi des indicateurs complètent le lancement.\n\n## Exercices\n\n### Exercice 1 — Plan de lancement\n\nProposez cinq actions de lancement, avec leur calendrier, pour le café-librairie qui ouvre dans trois mois.\n\n```solution-text\nM-3 : créer la fiche Google, un compte Instagram montrant les travaux et le choix des livres.\nM-2 : lancer une campagne de financement participatif avec cartes de fidélité en contrepartie.\nM-1 : partenariats avec les écoles et associations du quartier ; affiches chez les commerçants.\nOuverture : inauguration avec une rencontre d'auteur local et la presse locale.\nM+1 : demander des avis aux premiers clients, lancer un club de lecture mensuel, suivre la fréquentation\net le panier moyen par rapport au prévisionnel.\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "416aa525-79fc-5225-b5c4-7381bdb54934",
+    "title": "Quiz — Créer et lancer",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "ebd2b5f8-c562-5a21-bde9-185810c97925",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que détermine le statut juridique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4940834d-10d1-5d94-8cea-3fa27a0f00bd",
+        "position": 1,
+        "label": "La couleur de l'enseigne"
+       },
+       {
+        "id": "099b2293-d40a-5354-b00a-c046378c36c0",
+        "position": 2,
+        "label": "La responsabilité, le régime social, la fiscalité et les formalités"
+       },
+       {
+        "id": "67fd9ce0-1f97-5a3a-a56f-4a139c1d3eab",
+        "position": 3,
+        "label": "Le prix des produits"
+       },
+       {
+        "id": "054398ab-07a2-57d0-bf06-b657b5114e3c",
+        "position": 4,
+        "label": "Le nombre de clients"
+       }
+      ],
+      "correct": [
+       "099b2293-d40a-5354-b00a-c046378c36c0"
+      ],
+      "explanation": "Le choix dépend du projet, des associés et de la situation personnelle."
+     },
+     {
+      "id": "a253faed-1c9b-578e-8e5c-3428b685688d",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Le président d'une SASU relève du régime :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d7f0cc32-18e6-5d19-9b4e-4db4104af238",
+        "position": 1,
+        "label": "Des travailleurs indépendants"
+       },
+       {
+        "id": "aa011d99-0549-58de-bd2d-e7732b09d3e3",
+        "position": 2,
+        "label": "Des assimilés salariés"
+       },
+       {
+        "id": "b1043fed-1baf-5b62-83e6-52aaf0c46cb0",
+        "position": 3,
+        "label": "Des fonctionnaires"
+       },
+       {
+        "id": "3bf5bea7-a09d-584e-9977-fa05b2def51a",
+        "position": 4,
+        "label": "Des étudiants"
+       }
+      ],
+      "correct": [
+       "aa011d99-0549-58de-bd2d-e7732b09d3e3"
+      ],
+      "explanation": "Il bénéficie d'une protection proche des salariés, hors assurance chômage."
+     },
+     {
+      "id": "f33b8b61-657d-5dcb-8f73-6cc7a88d0ff2",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quelle est une limite de la micro-entreprise ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a8db6a65-b52c-5ea1-af7c-6d9f68dd5407",
+        "position": 1,
+        "label": "Des formalités complexes"
+       },
+       {
+        "id": "5b6e1add-f2de-5037-8fb6-232f543e3250",
+        "position": 2,
+        "label": "Les charges ne sont pas déductibles"
+       },
+       {
+        "id": "5f29e49f-9cdf-5f67-8874-896d94a305b9",
+        "position": 3,
+        "label": "Elle est réservée aux sociétés"
+       },
+       {
+        "id": "a2dfa7a2-2d51-59bb-9825-12672e7507c4",
+        "position": 4,
+        "label": "Elle impose un capital élevé"
+       }
+      ],
+      "correct": [
+       "5b6e1add-f2de-5037-8fb6-232f543e3250"
+      ],
+      "explanation": "Les cotisations portent sur le chiffre d'affaires, même si les achats sont importants."
+     },
+     {
+      "id": "2d182ac9-54ce-5eec-9b3e-d7b378d5ffea",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Dans une société comme la SAS, la responsabilité des associés est en principe :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1784e544-5299-5d01-8122-7abea871cb32",
+        "position": 1,
+        "label": "Illimitée"
+       },
+       {
+        "id": "f562ba0b-f204-519c-bd6e-a476e9117365",
+        "position": 2,
+        "label": "Limitée à leurs apports"
+       },
+       {
+        "id": "8e5043f1-9cdd-5308-9023-467385bfee48",
+        "position": 3,
+        "label": "Inexistante"
+       },
+       {
+        "id": "5a473fec-7abe-5329-86d5-815939b5d204",
+        "position": 4,
+        "label": "Partagée avec l'État"
+       }
+      ],
+      "correct": [
+       "f562ba0b-f204-519c-bd6e-a476e9117365"
+      ],
+      "explanation": "Sauf faute de gestion ou caution personnelle donnée à la banque."
+     },
+     {
+      "id": "4b3c01a1-6ba0-5c99-83b2-146d15bf34ac",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Où effectue-t-on les formalités de création ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "66c97031-0a85-56c8-9f78-e9af58851d2b",
+        "position": 1,
+        "label": "À la mairie"
+       },
+       {
+        "id": "f3ed87fa-6476-557c-8898-ef5487507d15",
+        "position": 2,
+        "label": "Sur le guichet unique géré par l'INPI"
+       },
+       {
+        "id": "3755f85b-9f6e-52d5-9607-62b3c473c7a7",
+        "position": 3,
+        "label": "Au commissariat"
+       },
+       {
+        "id": "15831f36-82e8-534c-a47f-222a1fe4818a",
+        "position": 4,
+        "label": "À la poste"
+       }
+      ],
+      "correct": [
+       "f3ed87fa-6476-557c-8898-ef5487507d15"
+      ],
+      "explanation": "Depuis 2023, toutes les formalités passent par le guichet unique en ligne."
+     },
+     {
+      "id": "581a26ba-4028-5018-9bb6-29d828e14a02",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Quelles étapes concernent la création d'une société ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "09e4e756-1010-5f4b-9c0d-64e89e2c841f",
+        "position": 1,
+        "label": "Rédiger les statuts"
+       },
+       {
+        "id": "894ee88c-836a-56ca-94bb-37f994a3ca10",
+        "position": 2,
+        "label": "Déposer le capital"
+       },
+       {
+        "id": "8202ee98-d86a-5701-8a60-1f96bef73d33",
+        "position": 3,
+        "label": "Publier une annonce légale"
+       },
+       {
+        "id": "1319678e-653f-55c4-ab62-c23e42aaefb5",
+        "position": 4,
+        "label": "Obtenir un permis de conduire"
+       }
+      ],
+      "correct": [
+       "09e4e756-1010-5f4b-9c0d-64e89e2c841f",
+       "894ee88c-836a-56ca-94bb-37f994a3ca10",
+       "8202ee98-d86a-5701-8a60-1f96bef73d33"
+      ],
+      "explanation": "Puis dépôt du dossier et obtention du Kbis."
+     },
+     {
+      "id": "63fe994e-aa42-50a3-b68d-a93e89577563",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Pourquoi vérifier le nom avant de le choisir ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "46005565-bf9f-5355-a83a-e26b396bcde7",
+        "position": 1,
+        "label": "Par superstition"
+       },
+       {
+        "id": "04cd6abb-2915-5e8b-a457-6f0fef4c163f",
+        "position": 2,
+        "label": "Pour éviter d'utiliser une marque déjà protégée"
+       },
+       {
+        "id": "2111a7b2-5ff6-54f8-8ecf-fde51efa1afc",
+        "position": 3,
+        "label": "Par obligation fiscale"
+       },
+       {
+        "id": "99781066-22ff-5d5b-926f-54db480d9bc4",
+        "position": 4,
+        "label": "Pour payer moins d'impôts"
+       }
+      ],
+      "correct": [
+       "04cd6abb-2915-5e8b-a457-6f0fef4c163f"
+      ],
+      "explanation": "Une recherche INPI et un dépôt de marque protègent l'entreprise."
+     },
+     {
+      "id": "d12c3792-7822-5b74-943a-4b94ddd885d5",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle est la durée habituelle d'un bail commercial ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1b465298-9ea3-5c96-93ce-e844430a64f7",
+        "position": 1,
+        "label": "Un an"
+       },
+       {
+        "id": "97ceeb95-be4f-5047-b49a-a2707f912c8c",
+        "position": 2,
+        "label": "Neuf ans, résiliable par le locataire tous les trois ans"
+       },
+       {
+        "id": "b471acc7-4ce1-5926-a56b-707d57ac6d8c",
+        "position": 3,
+        "label": "Trois mois"
+       },
+       {
+        "id": "bba85742-8c31-5d9a-9f7d-d8610c68bda1",
+        "position": 4,
+        "label": "À vie"
+       }
+      ],
+      "correct": [
+       "97ceeb95-be4f-5047-b49a-a2707f912c8c"
+      ],
+      "explanation": "C'est le bail dit « 3-6-9 », encadré par le Code de commerce."
+     },
+     {
+      "id": "5b6f39b1-8ba3-5c40-9bf7-20688cfd3f3d",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quand commencer à communiquer sur une ouverture ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "52aaf5ec-16b8-5978-918b-692056aa8fb2",
+        "position": 1,
+        "label": "Le jour de l'ouverture"
+       },
+       {
+        "id": "b74030c1-09a0-51df-b293-a4bed064a103",
+        "position": 2,
+        "label": "Plusieurs semaines avant"
+       },
+       {
+        "id": "8099c9ea-8462-5a0a-aefe-e34f4a7e6950",
+        "position": 3,
+        "label": "Un an après"
+       },
+       {
+        "id": "836a96b7-37ac-5fb0-8eeb-d3def29891d9",
+        "position": 4,
+        "label": "Jamais"
+       }
+      ],
+      "correct": [
+       "b74030c1-09a0-51df-b293-a4bed064a103"
+      ],
+      "explanation": "Créer de l'attente avant l'ouverture attire les premiers clients."
+     },
+     {
+      "id": "04129ff5-25bb-51d3-a278-1aef7c8f13a0",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Pourquoi demander des avis aux premiers clients ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1da421f3-28a6-56f1-89c9-cb613b5aadd8",
+        "position": 1,
+        "label": "Par politesse uniquement"
+       },
+       {
+        "id": "53bcb3d9-7b17-55c4-8883-0317985e71f5",
+        "position": 2,
+        "label": "Pour renforcer la visibilité et la confiance"
+       },
+       {
+        "id": "73d326ef-ab01-50bb-882e-807d7646708c",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "24aeaef0-d826-591f-8621-8b96cef854d6",
+        "position": 4,
+        "label": "Pour les facturer"
+       }
+      ],
+      "correct": [
+       "53bcb3d9-7b17-55c4-8883-0317985e71f5"
+      ],
+      "explanation": "Les avis en ligne influencent fortement les futurs clients."
+     }
+    ]
+   }
+  },
+  {
+   "id": "16f03da9-3d66-570a-b63d-4c26c43fcf29",
+   "position": 5,
+   "title": "Piloter et durer",
+   "description": "Tableau de bord, difficultés, croissance et mini-projet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "3b532738-8ee2-526e-ac6e-4515a6b7480b",
+     "slug": "piloter",
+     "title": "Piloter son entreprise",
+     "summary": "Tableau de bord, trésorerie, obligations.",
+     "content_md": "## Piloter son entreprise\n\nUne fois l'entreprise lancée, le créateur devient **dirigeant** : il doit piloter l'activité, et pas seulement produire. Beaucoup de créateurs, absorbés par le quotidien, découvrent trop tard une difficulté financière.\n\n## Le tableau de bord\n\nUn **tableau de bord** rassemble chaque mois quelques indicateurs clés, comparés au prévisionnel :\n\n| Indicateur | Prévu (avril) | Réalisé | Écart |\n|---|---|---|---|\n| Chiffre d'affaires | 8 500 € | 7 900 € | -7 % |\n| Nombre de réparations | 150 | 165 | +10 % |\n| Panier moyen réparation | 45 € | 38 € | -16 % |\n| Vélos vendus | 10 | 8 | -20 % |\n| Trésorerie fin de mois | 9 000 € | 7 200 € | -20 % |\n\nL'analyse des écarts guide les décisions : beaucoup de réparations mais un panier moyen plus faible que prévu indique des réparations simples ; Nora décide de proposer systématiquement une révision complète et des accessoires.\n\n## Suivre sa trésorerie\n\nLa **trésorerie** est le premier indicateur de survie. Nora la suit **chaque semaine** :\n\n- solde du compte bancaire ;\n- encaissements attendus (factures des entreprises clientes) ;\n- décaissements prévus (loyer, fournisseurs, salaires, cotisations, remboursement d'emprunt, TVA).\n\nElle anticipe la saison basse (janvier-février) en constituant une réserve pendant l'été.\n\n## Les délais de paiement\n\nLes entreprises clientes paient souvent à 30 jours. Ce décalage pèse sur la trésorerie. Nora facture dès la prestation, indique clairement l'échéance et relance rapidement en cas de retard. Elle négocie aussi des délais avec ses propres fournisseurs.\n\n## Les obligations comptables et fiscales\n\n- Tenir une **comptabilité** et établir les comptes annuels (avec l'expert-comptable pour une société).\n- Déclarer et payer la **TVA** selon le régime de l'entreprise.\n- Payer l'**impôt sur les sociétés** (ou l'impôt sur le revenu selon le statut), la **cotisation foncière des entreprises** et les **cotisations sociales**.\n- Approuver les comptes et les déposer, selon la forme de la société.\n\nUn **calendrier fiscal et social** évite les oublis et les pénalités.\n\n## Se faire accompagner dans la durée\n\nLes premières années, le dirigeant gagne à rester entouré : expert-comptable, parrain du réseau de prêt d'honneur, club d'entrepreneurs, conseiller bancaire. Les difficultés repérées tôt se traitent beaucoup plus facilement.\n\n## À retenir\n\n- Le créateur devient dirigeant : il pilote l'activité avec un tableau de bord mensuel.\n- L'analyse des écarts avec le prévisionnel guide les décisions.\n- La trésorerie se suit chaque semaine, en anticipant saisons basses et délais de paiement.\n- Calendrier fiscal et social, et accompagnement durable par des experts et des pairs.\n\n## Exercices\n\n### Exercice 1 — Analyser un écart\n\nEn juin, le chiffre d'affaires de Roue Libre est conforme au prévisionnel, mais la trésorerie est inférieure de 4 000 € à la prévision. Proposez trois explications possibles et une action pour chacune.\n\n```solution-text\n1. Des entreprises clientes n'ont pas encore payé leurs factures : relancer et vérifier les échéances.\n2. Un achat de stock plus important que prévu (vélos pour l'été) : vérifier que le stock se vendra et\n   ajuster les prochains achats.\n3. Une échéance non prévue (TVA, cotisations, assurance annuelle) : mettre à jour le calendrier et le plan\n   de trésorerie pour anticiper les prochaines.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "45d34dba-4841-59ba-bb39-056f91e0b1ec",
+     "slug": "difficultes",
+     "title": "Faire face aux difficultés",
+     "summary": "Alertes, mesures, aides, croissance.",
+     "content_md": "## Faire face aux difficultés\n\nToute entreprise traverse des difficultés : baisse des ventes, client qui ne paie pas, fournisseur défaillant, problème de santé du dirigeant. Les repérer tôt et réagir vite fait souvent la différence.\n\n## Les signaux d'alerte\n\n- Une trésorerie qui baisse **plusieurs mois de suite**.\n- Des retards de paiement des **fournisseurs**, des **cotisations** ou des **impôts**.\n- Un chiffre d'affaires durablement inférieur au **seuil de rentabilité**.\n- Un découvert bancaire permanent.\n- Une dépendance à un **client unique** qui représente une grande part du chiffre d'affaires.\n\n## Les premières mesures\n\n- **Réduire les charges** non indispensables.\n- **Relancer les clients** et accélérer les encaissements.\n- **Négocier** des délais avec les fournisseurs, un report d'échéances avec la banque, un échéancier avec l'URSSAF ou les impôts (des dispositifs existent pour les entreprises en difficulté passagère).\n- **Développer** le chiffre d'affaires : nouvelles offres, nouveaux clients, actions commerciales.\n\n## Demander de l'aide tôt\n\nDes dispositifs accompagnent les dirigeants en difficulté, de manière confidentielle :\n\n- l'**expert-comptable** et le **conseiller bancaire** ;\n- les **CCI** et **CMA**, qui proposent souvent un accompagnement des entreprises en difficulté ;\n- le **tribunal de commerce** (ou tribunal judiciaire selon l'activité), qui dispose de procédures préventives confidentielles (mandat ad hoc, conciliation) et de dispositifs d'écoute des chefs d'entreprise ;\n- des associations d'aide aux dirigeants en difficulté.\n\nPlus la demande d'aide est précoce, plus les solutions sont nombreuses.\n\n## Prendre soin du dirigeant\n\nLe dirigeant est la principale **ressource** de la jeune entreprise. Le surmenage, l'isolement et le stress financier sont fréquents chez les créateurs. Garder du temps de repos, s'entourer, partager ses difficultés avec des pairs et ne pas hésiter à consulter un professionnel de santé si nécessaire fait partie de la bonne gestion de l'entreprise.\n\n## Se développer\n\nQuand l'activité se stabilise, Nora envisage des **étapes de croissance** : embaucher un mécanicien, ouvrir un second atelier, proposer de la location de vélos, développer l'offre aux entreprises. Chaque étape se prépare comme un mini-projet : étude de la demande, prévisionnel, financement. Croître trop vite, sans trésorerie suffisante, est un risque classique.\n\n## À retenir\n\n- Trésorerie en baisse, retards de paiement, chiffre d'affaires sous le seuil sont des signaux d'alerte.\n- Réduire les charges, accélérer les encaissements, négocier les échéances, relancer l'activité.\n- Demander de l'aide tôt : expert-comptable, banque, CCI, CMA, procédures préventives confidentielles.\n- Le dirigeant prend soin de lui ; la croissance se prépare comme un projet.\n\n## Exercices\n\n### Exercice 1 — Réagir à une alerte\n\nDepuis trois mois, la trésorerie du food truck baisse et le dirigeant a payé ses cotisations avec retard. Proposez un plan d'action en quatre points.\n\n```solution-text\n1. Faire immédiatement le point avec l'expert-comptable sur la trésorerie et les échéances à venir.\n2. Contacter l'URSSAF pour demander un échéancier avant que les retards ne s'aggravent.\n3. Réduire les charges non indispensables et analyser les emplacements : abandonner les moins rentables,\n   en tester de nouveaux (zones de bureaux, événements privés).\n4. Solliciter l'accompagnement de la CCI ou de la CMA et, si la situation persiste, se renseigner sur les\n   procédures préventives confidentielles du tribunal.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "be1bf5b6-9b9d-505f-8eb8-5957085e8b1f",
+     "slug": "mini-projet",
+     "title": "Mini-projet : votre dossier de création",
+     "summary": "Un business plan simplifié.",
+     "content_md": "## Le mini-projet\n\nVous allez construire le **dossier de création** d'une entreprise de votre choix : un projet personnel, une idée que vous aimeriez tester, ou Roue Libre. Ce dossier est une version simplifiée d'un business plan. Comptez trois heures environ.\n\n## Étape 1 : le projet et sa validation\n\n- Présentez l'idée, le porteur (compétences, manques, motivations) et le besoin auquel le projet répond.\n- Décrivez un **test** réalisé ou prévu (entretiens clients, page d'intérêt, test terrain), avec ses résultats ou les critères de succès.\n\n## Étape 2 : le marché et le modèle\n\n- Segmentez les clients et analysez trois concurrents.\n- Remplissez le **Business Model Canvas** (neuf blocs).\n- Fixez vos prix en croisant coûts, concurrence et valeur perçue.\n\n## Étape 3 : les chiffres\n\n- Le **plan de financement** initial (besoins et ressources, avec un fonds de roulement).\n- Un **compte de résultat** simplifié de la première année.\n- Le **seuil de rentabilité** et sa traduction en objectif quotidien ou mensuel.\n- Un scénario pessimiste et ses conséquences.\n\n## Étape 4 : le cadre\n\n- Le **statut juridique** retenu et sa justification.\n- Les principales **formalités** et obligations.\n- Les **financements** visés.\n\n## Étape 5 : le lancement\n\n- Un plan de lancement sur trois mois.\n- Le tableau de bord de cinq indicateurs que vous suivrez chaque mois.\n\n## Étape 6 : le pitch\n\nPréparez un pitch de trois minutes : problème, solution, preuve, marché, modèle, équipe, besoins.\n\n## À retenir\n\n- Un dossier de création relie validation, marché, modèle, chiffres, cadre juridique et lancement.\n- Les chiffres reposent sur des hypothèses justifiées et un scénario pessimiste.\n- Le pitch synthétise le projet pour convaincre.\n\n## Corrigé indicatif\n\n```solution-text\nUn dossier réussi contient : un besoin démontré par au moins un test concret ; des clients segmentés et une\nanalyse honnête des concurrents ; un canvas cohérent avec une proposition de valeur claire ; des prix\njustifiés ; un plan de financement équilibré incluant un fonds de roulement ; un compte de résultat sans\ncoût oublié (assurances, comptable, cotisations) ; un seuil de rentabilité traduit en objectif concret ;\nun scénario pessimiste avec des mesures ; un statut justifié par la situation ; un plan de lancement et\nun tableau de bord. Erreurs fréquentes : chiffre d'affaires non justifié, oubli du fonds de roulement,\n« pas de concurrents ».\n```\n\nBravo : vous disposez maintenant d'une méthode complète pour transformer une idée en entreprise.",
+     "duration_minutes": 50,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "dfefc150-b921-5979-9dcf-f0fdf182097b",
+    "title": "Quiz — Piloter et durer",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "ce72c54e-b055-535e-803b-2d99f050aa04",
+      "position": 1,
+      "kind": "single",
+      "prompt": "À quoi sert un tableau de bord mensuel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d3bd273c-1672-514e-b9ce-df13edf033d6",
+        "position": 1,
+        "label": "À décorer le bureau"
+       },
+       {
+        "id": "2765c4b5-e6f7-5611-bc56-908f434713fc",
+        "position": 2,
+        "label": "À comparer le réalisé au prévisionnel et décider"
+       },
+       {
+        "id": "bcd6d9f6-ef75-5e56-af7a-383926ab30a4",
+        "position": 3,
+        "label": "À remplacer la comptabilité"
+       },
+       {
+        "id": "b654a862-0cef-55e7-b6e5-ab792b59a308",
+        "position": 4,
+        "label": "À calculer les salaires"
+       }
+      ],
+      "correct": [
+       "2765c4b5-e6f7-5611-bc56-908f434713fc"
+      ],
+      "explanation": "L'analyse des écarts guide les décisions."
+     },
+     {
+      "id": "06359141-e09a-567e-966c-75a6790f9892",
+      "position": 2,
+      "kind": "single",
+      "prompt": "À quelle fréquence suivre sa trésorerie ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "556b1014-5c21-5c43-b41c-358bb629a6c1",
+        "position": 1,
+        "label": "Une fois par an"
+       },
+       {
+        "id": "b2ea494d-1a68-5db6-80e7-f6986dd4bb85",
+        "position": 2,
+        "label": "Chaque semaine"
+       },
+       {
+        "id": "788b41f0-ce8a-5599-a743-bd37094b23e1",
+        "position": 3,
+        "label": "Jamais"
+       },
+       {
+        "id": "193e44e1-2f88-50ef-be9f-78da7f7d0dfd",
+        "position": 4,
+        "label": "Tous les cinq ans"
+       }
+      ],
+      "correct": [
+       "b2ea494d-1a68-5db6-80e7-f6986dd4bb85"
+      ],
+      "explanation": "La trésorerie est le premier indicateur de survie d'une jeune entreprise."
+     },
+     {
+      "id": "10ef0d93-356a-5061-976d-e593d9fcf3eb",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Beaucoup de réparations mais un panier moyen faible : quelle action ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "93a38df6-1848-5dd2-b5cd-fd4d4190b067",
+        "position": 1,
+        "label": "Fermer"
+       },
+       {
+        "id": "d5cadbc0-46e5-5cb1-a9ef-a99ebb62c695",
+        "position": 2,
+        "label": "Proposer davantage de révisions complètes et d'accessoires"
+       },
+       {
+        "id": "f262881d-06b8-5799-99b0-18ff67e2fb7e",
+        "position": 3,
+        "label": "Baisser les prix"
+       },
+       {
+        "id": "75071037-1519-59f1-accc-ad9d6c6e3753",
+        "position": 4,
+        "label": "Arrêter les réparations"
+       }
+      ],
+      "correct": [
+       "d5cadbc0-46e5-5cb1-a9ef-a99ebb62c695"
+      ],
+      "explanation": "On agit sur le panier moyen avec des ventes additionnelles."
+     },
+     {
+      "id": "c5147b4b-f8b6-519c-a74d-48807a99c83c",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Quels sont des signaux d'alerte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f5d14beb-25dd-5581-a09e-a08aa70e9996",
+        "position": 1,
+        "label": "Trésorerie en baisse plusieurs mois"
+       },
+       {
+        "id": "cd01edda-e65c-523e-9d1d-4b998b8fe57b",
+        "position": 2,
+        "label": "Retards de paiement des cotisations"
+       },
+       {
+        "id": "591a895c-b26c-5d55-969a-b31caf977eb7",
+        "position": 3,
+        "label": "Dépendance à un client unique"
+       },
+       {
+        "id": "06762707-33da-50bf-87af-0f5e4b18fc6d",
+        "position": 4,
+        "label": "Un avis positif"
+       }
+      ],
+      "correct": [
+       "f5d14beb-25dd-5581-a09e-a08aa70e9996",
+       "cd01edda-e65c-523e-9d1d-4b998b8fe57b",
+       "591a895c-b26c-5d55-969a-b31caf977eb7"
+      ],
+      "explanation": "Ces signaux appellent une réaction rapide."
+     },
+     {
+      "id": "c509615d-9aed-56b4-bca6-374e821c598c",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que faire en cas de difficulté à payer ses cotisations ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "04b0bd73-d0d0-51d2-87c0-4ed45d20b9db",
+        "position": 1,
+        "label": "Ne rien dire"
+       },
+       {
+        "id": "4da513b4-a2d6-5279-9226-ab75f02719f0",
+        "position": 2,
+        "label": "Contacter l'URSSAF pour demander un échéancier"
+       },
+       {
+        "id": "c2bb69d0-0601-5e10-be77-7e7af994b70d",
+        "position": 3,
+        "label": "Fermer l'entreprise"
+       },
+       {
+        "id": "88cd1089-78bf-59d7-bef5-3b230111936e",
+        "position": 4,
+        "label": "Changer de banque"
+       }
+      ],
+      "correct": [
+       "4da513b4-a2d6-5279-9226-ab75f02719f0"
+      ],
+      "explanation": "Des solutions existent pour les difficultés passagères, à condition d'agir tôt."
+     },
+     {
+      "id": "89f866ae-e8d0-5135-b37e-390c52c3a255",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Les procédures préventives du tribunal de commerce sont :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b4159ddc-b8d1-5fa7-a2c8-b9058554e0a3",
+        "position": 1,
+        "label": "Publiques et humiliantes"
+       },
+       {
+        "id": "8185a680-8da2-5fa9-a22d-aa120540aa32",
+        "position": 2,
+        "label": "Confidentielles, comme le mandat ad hoc ou la conciliation"
+       },
+       {
+        "id": "90d21e8f-7004-508f-a86e-4788b2916ca8",
+        "position": 3,
+        "label": "Réservées aux grandes entreprises"
+       },
+       {
+        "id": "01fab06e-fc64-57a0-bf41-20394bdbac94",
+        "position": 4,
+        "label": "Des sanctions"
+       }
+      ],
+      "correct": [
+       "8185a680-8da2-5fa9-a22d-aa120540aa32"
+      ],
+      "explanation": "Elles aident le dirigeant à négocier avec ses créanciers avant une situation critique."
+     },
+     {
+      "id": "9215b6f4-4507-535c-a575-e6ef5b461223",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quand demander de l'aide ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "21a1716e-2552-5a7c-a2a9-941d9582b06c",
+        "position": 1,
+        "label": "Le plus tard possible"
+       },
+       {
+        "id": "c1d98508-3452-553b-a2a8-4aa037ac3e5a",
+        "position": 2,
+        "label": "Le plus tôt possible"
+       },
+       {
+        "id": "ef130745-dc47-50f3-a7bd-d8f956f72f96",
+        "position": 3,
+        "label": "Jamais"
+       },
+       {
+        "id": "74117cb2-641f-5836-a172-6e26eaf5d128",
+        "position": 4,
+        "label": "Après la faillite"
+       }
+      ],
+      "correct": [
+       "c1d98508-3452-553b-a2a8-4aa037ac3e5a"
+      ],
+      "explanation": "Plus la demande est précoce, plus les solutions sont nombreuses."
+     },
+     {
+      "id": "9f86e3b0-7ba3-599e-a6b7-0d22300a64c4",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Pourquoi le dirigeant doit-il prendre soin de lui ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1265ac16-f77f-5e48-bdd7-a5b4fbe57f3b",
+        "position": 1,
+        "label": "Ce n'est pas utile"
+       },
+       {
+        "id": "2d3b96ae-ad96-54e2-b7c8-a801dcea91a3",
+        "position": 2,
+        "label": "Il est la principale ressource de la jeune entreprise"
+       },
+       {
+        "id": "25747738-6ffd-5b4b-af59-32eec5fd5e75",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "216812b2-0411-51c4-8986-c6a9d2837369",
+        "position": 4,
+        "label": "Pour éviter les impôts"
+       }
+      ],
+      "correct": [
+       "2d3b96ae-ad96-54e2-b7c8-a801dcea91a3"
+      ],
+      "explanation": "Surmenage et isolement fragilisent l'entreprise ; s'entourer fait partie de la bonne gestion."
+     },
+     {
+      "id": "ba13b4eb-7d2b-5edb-80fd-cbf90b9420a4",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quel est un risque classique de la croissance ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6de957fb-eda2-5fc9-8d85-b5ee7f7da694",
+        "position": 1,
+        "label": "Croître trop vite sans trésorerie suffisante"
+       },
+       {
+        "id": "f8adc604-a7d3-5605-b53d-9691e3cbd187",
+        "position": 2,
+        "label": "Avoir trop de clients satisfaits"
+       },
+       {
+        "id": "13675caa-f4e2-5f96-a5aa-e14c21c7d20f",
+        "position": 3,
+        "label": "Payer ses fournisseurs à l'heure"
+       },
+       {
+        "id": "61c1bb47-59a4-5077-a92d-be7e73b1d439",
+        "position": 4,
+        "label": "Embaucher un expert-comptable"
+       }
+      ],
+      "correct": [
+       "6de957fb-eda2-5fc9-8d85-b5ee7f7da694"
+      ],
+      "explanation": "Chaque étape de croissance se prépare comme un projet, avec son financement."
+     },
+     {
+      "id": "db6d8570-c8a6-579b-84e5-844830c0cdd8",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Que doit contenir le scénario pessimiste du dossier de création ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fdef7369-b0e9-53f5-a37f-aa1719ccaf5b",
+        "position": 1,
+        "label": "Rien de particulier"
+       },
+       {
+        "id": "07a0ecf6-926e-5b4d-8fbe-4c94e780892a",
+        "position": 2,
+        "label": "Ses conséquences et les mesures à prendre"
+       },
+       {
+        "id": "e20940af-1d95-5007-95c5-f720fbc501ac",
+        "position": 3,
+        "label": "Uniquement des chiffres optimistes"
+       },
+       {
+        "id": "f4cdf902-dd6d-5bf8-b917-c0f0d3f6595b",
+        "position": 4,
+        "label": "Le logo"
+       }
+      ],
+      "correct": [
+       "07a0ecf6-926e-5b4d-8fbe-4c94e780892a"
+      ],
+      "explanation": "Il montre la capacité du projet à résister à un démarrage difficile."
+     }
+    ]
+   }
+  }
+ ]
+}
