@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-60 formations publiées. 5 gratuites en entier, 55 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+61 formations publiées. 6 gratuites en entier, 55 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -511,6 +511,14 @@ Débouchés visés : .
 - Prérequis : Savoir utiliser un navigateur web; Aucune connaissance technique
 - Programme : 1. Comprendre l'IA générative → 2. Rédiger des consignes efficaces → 3. Écrire et communiquer avec l'IA → 4. Analyser et organiser → 5. Une IA fiable et responsable
 - Compétences acquises : Comprendre ce qu'une IA générative sait faire et ses limites; Rédiger des consignes claires qui donnent des résultats utilisables; Rédiger, résumer et traduire plus vite des documents professionnels; Analyser des données simples et préparer réunions et projets; Vérifier les réponses et protéger les données de l'entreprise
+
+### Word, PowerPoint et Google Workspace
+
+- Statut : **Gratuit**
+- Niveau : Débutant · durée estimée : 5 h · 15 leçons, 5 quiz
+- Prérequis : Savoir utiliser un ordinateur et un navigateur
+- Programme : 1. Word : les fondamentaux → 2. Word : documents longs et collaboration → 3. PowerPoint → 4. Google Workspace → 5. Organisation et productivité
+- Compétences acquises : Mettre en forme un document avec les styles; Produire un document long : table des matières, sections, publipostage; Concevoir et présenter un diaporama clair; Collaborer en ligne avec Google Docs, Sheets et Drive; Organiser ses fichiers, ses emails et gagner du temps avec les raccourcis
 
 ## business-entrepreneuriat
 

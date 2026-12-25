@@ -1,0 +1,1924 @@
+{
+ "course": {
+  "slug": "bureautique",
+  "title": "Word, PowerPoint et Google Workspace",
+  "subtitle": "Les outils du quotidien, maîtrisés.",
+  "description": "Produisez des documents propres, des présentations claires et travaillez à plusieurs en ligne. Styles et documents longs dans Word, conception et présentation avec PowerPoint, collaboration avec Google Docs, Sheets et Drive, et organisation de vos fichiers et emails. Vous suivez Nadia, assistante dans un cabinet d'architectes. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 300,
+  "objectives": [
+   "Mettre en forme un document avec les styles",
+   "Produire un document long : table des matières, sections, publipostage",
+   "Concevoir et présenter un diaporama clair",
+   "Collaborer en ligne avec Google Docs, Sheets et Drive",
+   "Organiser ses fichiers, ses emails et gagner du temps avec les raccourcis"
+  ],
+  "prerequisites": [
+   "Savoir utiliser un ordinateur et un navigateur"
+  ],
+  "is_premium": false,
+  "position": 71,
+  "status": "published",
+  "id": "76332482-f0aa-5713-bc67-cd063fda1266",
+  "category_slug": "bureautique-ia",
+  "topic": "Bureautique",
+  "cover_label": "Office"
+ },
+ "modules": [
+  {
+   "id": "09566828-4a10-5c72-b3e6-c98cc5a475ac",
+   "position": 1,
+   "title": "Word : les fondamentaux",
+   "description": "Saisie, styles et mise en page d'un document professionnel.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "96f7291a-c989-54ac-a49b-592f52b49782",
+     "slug": "bases-word",
+     "title": "Les bonnes bases",
+     "summary": "Saisie, mise en forme, copier-coller, nommage.",
+     "content_md": "## Le texte d'abord, la forme ensuite\n\nLe réflexe des débutants : mettre en forme en même temps qu'ils écrivent, en changeant la police et la taille à la main pour chaque titre. Résultat : des titres incohérents et des heures perdues à chaque modification. La méthode professionnelle consiste à **écrire d'abord** puis à **appliquer des styles**.\n\nNadia doit produire le compte rendu de chantier d'une maison individuelle. Elle commence par taper le texte brut, sans se soucier de l'apparence.\n\n## Les bases de la saisie\n\n- La touche **Entrée** crée un nouveau **paragraphe** ; on ne l'utilise pas pour faire des espaces entre les paragraphes (c'est le rôle de l'espacement, réglé dans le style).\n- **Maj + Entrée** crée un saut de ligne sans nouveau paragraphe.\n- **Ctrl + Entrée** insère un **saut de page** : on n'enchaîne jamais des dizaines d'Entrée pour passer à la page suivante.\n- La touche **Tab** ou les **retraits** décalent le texte ; on n'aligne pas avec des espaces.\n\nAfficher les **marques de mise en forme** (bouton ¶ dans l'onglet Accueil) montre les espaces, tabulations et sauts : c'est l'outil idéal pour comprendre pourquoi un document « se décale ».\n\n## La mise en forme des caractères et des paragraphes\n\n| Niveau | Exemples |\n|---|---|\n| Caractères | Police, taille, gras, italique, couleur |\n| Paragraphes | Alignement, retraits, interligne, espacement avant et après |\n\nPour un document professionnel lisible : une police sobre (Calibri, Arial, Aptos…), une taille de 11 ou 12 points pour le corps du texte, un interligne de 1,15 environ, un texte **aligné à gauche** ou justifié avec la césure activée, et de l'**espace après les paragraphes** plutôt que des lignes vides.\n\n## Copier, coller et reproduire\n\n- **Ctrl + C**, **Ctrl + X**, **Ctrl + V** : copier, couper, coller.\n- Pour coller un texte venant d'un site web sans sa mise en forme, utilisez l'option de collage **Conserver uniquement le texte** (dans Google Docs : **Ctrl + Maj + V**).\n- Le **pinceau** (Reproduire la mise en forme) copie l'apparence d'un texte vers un autre.\n- **Ctrl + Z** annule, **Ctrl + Y** rétablit.\n\n## Enregistrer et nommer\n\nUn fichier bien nommé se retrouve facilement : `2026-03-12_CR-chantier_Maison-Duval_v2.docx`. La date au format année-mois-jour permet un tri chronologique automatique. **Ctrl + S** enregistre ; activez l'enregistrement automatique si votre fichier est stocké en ligne.\n\n## À retenir\n\n- Écrire d'abord, mettre en forme ensuite avec des styles.\n- Entrée pour un paragraphe, Ctrl + Entrée pour un saut de page, jamais d'espaces pour aligner.\n- Les marques de mise en forme expliquent les décalages.\n- Coller sans mise en forme, reproduire avec le pinceau, nommer les fichiers avec une date inversée.\n\n## Exercices\n\n### Exercice 1 — Corriger les mauvaises habitudes\n\nLe document d'un collègue contient : des titres mis en gras et en taille 16 à la main, des lignes vides entre chaque paragraphe, quinze appuis sur Entrée pour passer à la page suivante, et des espaces pour centrer le titre. Proposez la bonne pratique pour chaque point.\n\n```solution-text\nTitres : appliquer les styles Titre 1 et Titre 2. Lignes vides : supprimer et régler l'espacement après\nles paragraphes dans le style Normal. Passage de page : un saut de page (Ctrl + Entrée). Centrage : utiliser\nl'alignement centré du paragraphe. Les marques de mise en forme (¶) permettent de repérer ces problèmes.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "cef89a22-994c-5384-8757-3d832e96e6ca",
+     "slug": "styles",
+     "title": "Les styles",
+     "summary": "Titres, listes, thèmes et modèles.",
+     "content_md": "## Pourquoi les styles changent tout\n\nUn **style** est un ensemble de réglages (police, taille, couleur, espacements) enregistré sous un nom : Normal, Titre 1, Titre 2, Citation… En appliquant le style **Titre 1** à tous les titres principaux, Nadia obtient :\n\n- une **cohérence** parfaite, sans effort ;\n- une **modification globale** : changer la couleur du style Titre 1 modifie tous les titres d'un coup ;\n- une **table des matières automatique** (module 2) ;\n- un **volet de navigation** qui permet de sauter d'une partie à l'autre ;\n- un document **accessible** : les lecteurs d'écran utilisés par les personnes aveugles s'appuient sur les titres.\n\n## Appliquer et modifier un style\n\nDans Word, la galerie des styles se trouve dans l'onglet **Accueil**. On place le curseur dans le paragraphe et on clique sur le style voulu. Pour le modifier : clic droit sur le style, puis **Modifier**, ou mettre un titre en forme à la main puis clic droit sur le style et **Mettre à jour pour correspondre à la sélection**.\n\n```text\nStyle Normal  : Aptos 11 pt, interligne 1,15, espace après 8 pt\nStyle Titre 1 : Aptos 16 pt, gras, bleu foncé, espace avant 18 pt, après 6 pt\nStyle Titre 2 : Aptos 13 pt, gras, bleu foncé, espace avant 12 pt, après 4 pt\n```\n\n## La hiérarchie des titres\n\nLes titres forment un **plan** : Titre 1 pour les grandes parties, Titre 2 pour les sous-parties, Titre 3 pour un niveau plus fin. On ne saute pas de niveau (pas de Titre 3 directement sous un Titre 1). Le **volet de navigation** (onglet Affichage) montre ce plan et permet même de déplacer une partie entière par glisser-déposer.\n\n## Les listes\n\nLes listes à **puces** (éléments sans ordre) et **numérotées** (étapes, classement) s'appliquent en un clic. Pour un sous-niveau, appuyez sur **Tab** en début d'élément ; **Maj + Tab** pour remonter. On évite de taper « 1. » à la main : la numérotation automatique se met à jour si l'on insère un élément.\n\n## Les thèmes\n\nUn **thème** (onglet Création) définit en une fois les couleurs et polices de tout le document. Un cabinet peut créer un thème à ses couleurs pour que tous les documents aient la même identité.\n\n## Les modèles\n\nUn **modèle** (fichier .dotx) contient les styles, le logo, l'en-tête et la mise en page de l'entreprise. Nadia crée un modèle « Compte rendu de chantier » : chaque nouveau compte rendu part de ce modèle, déjà conforme, et elle n'a plus qu'à écrire.\n\n## À retenir\n\n- Un style regroupe des réglages sous un nom ; le modifier change tous les textes qui l'utilisent.\n- Les styles de titres créent le plan, la navigation, la table des matières et l'accessibilité.\n- On respecte la hiérarchie des titres et on utilise les listes automatiques.\n- Thèmes et modèles donnent une identité commune à tous les documents.\n\n## Exercices\n\n### Exercice 1 — Plan avec styles\n\nLe compte rendu de chantier contient : « Avancement des travaux », « Gros œuvre », « Charpente », « Points à traiter », « Réserves de l'entreprise X », « Prochaine réunion ». Attribuez un style de titre à chaque élément.\n\n```solution-text\nTitre 1 : Avancement des travaux ; Points à traiter ; Prochaine réunion.\nTitre 2 : Gros œuvre et Charpente (sous Avancement des travaux) ; Réserves de l'entreprise X (sous Points\nà traiter). Le volet de navigation affichera ce plan et la table des matières pourra être générée.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "c0634073-83b9-53c5-800e-dfb7d6a7a4c3",
+     "slug": "mise-en-page",
+     "title": "Mise en page, tableaux et images",
+     "summary": "En-têtes, tableaux, images, vérifications.",
+     "content_md": "## La mise en page\n\nLa **mise en page** (onglet Mise en page) règle le cadre du document :\n\n- **Marges** : 2 à 2,5 cm conviennent à la plupart des documents ;\n- **Orientation** : portrait (vertical) ou paysage (horizontal) ;\n- **Taille** du papier : A4 en France ;\n- **Colonnes** : pour une lettre d'information.\n\n## Les en-têtes et pieds de page\n\nL'**en-tête** et le **pied de page** se répètent sur chaque page. Nadia y place le logo du cabinet, le nom du projet et les **numéros de page** (Insertion, Numéro de page). On les modifie en double-cliquant dans la zone haute ou basse de la page. L'option **Première page différente** permet une page de garde sans numéro.\n\n## Les tableaux\n\nUn tableau organise des informations en lignes et colonnes (Insertion, Tableau). Bonnes pratiques :\n\n- une **ligne d'en-tête** distincte, répétée sur chaque page si le tableau est long (Propriétés du tableau, Répéter en tant que ligne d'en-tête) ;\n- un style de tableau sobre ;\n- pas de cellules fusionnées inutiles, qui compliquent la lecture et l'accessibilité ;\n- on n'utilise pas un tableau pour aligner du texte de mise en page : on utilise les retraits ou les tabulations.\n\n```text\n| Lot           | Entreprise      | Avancement | Remarque                |\n| Gros œuvre    | Bâti Nord       | 100 %      | Réception le 10/03      |\n| Charpente     | Bois & Toit     | 60 %       | Retard livraison bois   |\n```\n\n## Les images\n\nOn insère une image par Insertion, Images. Pour la positionner, l'option d'**habillage** définit comment le texte s'enroule autour (aligné sur le texte, carré, haut et bas). Pour un document professionnel :\n\n- compresser les images lourdes (Format de l'image, Compresser) pour garder un fichier léger ;\n- ajouter un **texte de remplacement** (clic droit, Afficher le texte de remplacement) qui décrit l'image pour les personnes malvoyantes ;\n- ajouter une **légende** (Références, Insérer une légende) pour les figures numérotées.\n\n## Vérifier avant d'envoyer\n\n1. La **vérification orthographique** (F7 ou onglet Révision) : elle ne remplace pas une relecture.\n2. L'**aperçu avant impression** (Ctrl + P) pour voir le rendu réel des pages.\n3. Le **vérificateur d'accessibilité** (Révision, Vérifier l'accessibilité).\n4. L'**export en PDF** (Fichier, Enregistrer sous, PDF) pour un document qui ne doit plus être modifié et s'affichera partout à l'identique.\n\n## À retenir\n\n- Marges, orientation et taille se règlent dans la mise en page.\n- En-têtes et pieds de page portent logo, titre et numéros de page.\n- Tableaux sobres avec ligne d'en-tête répétée ; images compressées avec texte de remplacement.\n- Orthographe, aperçu, accessibilité et export PDF avant l'envoi.\n\n## Exercices\n\n### Exercice 1 — Préparer un document à l'envoi\n\nNadia doit envoyer à un client un compte rendu de 8 pages, avec 6 photos de chantier très lourdes. Listez les étapes avant l'envoi.\n\n```solution-text\n1. Compresser les photos pour alléger le fichier et leur ajouter un texte de remplacement.\n2. Vérifier l'en-tête (logo, projet) et les numéros de page, page de garde sans numéro.\n3. Lancer la vérification orthographique puis relire.\n4. Contrôler l'aperçu avant impression et le vérificateur d'accessibilité.\n5. Exporter en PDF avec un nom clair (date inversée, projet, version) et envoyer le PDF.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "a44358c5-e68b-5fd7-aeb4-bb507be8fac2",
+    "title": "Quiz — Word : les fondamentaux",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "50cac988-c258-55fb-803c-7855dc6c29de",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle est la méthode professionnelle pour mettre en forme un document ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "325be32b-be4e-5cd4-92f4-65492afab048",
+        "position": 1,
+        "label": "Mettre en forme chaque titre à la main"
+       },
+       {
+        "id": "a2674a8a-efbd-54e4-8cfd-c9a30ca8a5b6",
+        "position": 2,
+        "label": "Écrire d'abord puis appliquer des styles"
+       },
+       {
+        "id": "abddab81-512c-5fec-9ed5-7fdf642c1a54",
+        "position": 3,
+        "label": "Utiliser des espaces pour aligner"
+       },
+       {
+        "id": "5ab2a3db-ea90-5a51-b2a2-f74c5507aecf",
+        "position": 4,
+        "label": "Changer de police à chaque paragraphe"
+       }
+      ],
+      "correct": [
+       "a2674a8a-efbd-54e4-8cfd-c9a30ca8a5b6"
+      ],
+      "explanation": "Les styles garantissent la cohérence et permettent des modifications globales."
+     },
+     {
+      "id": "f9413b20-5049-572b-8faa-62fd937c3fb5",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel raccourci insère un saut de page dans Word ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "95e2dbd0-b82e-5790-9141-809fd1f1d30a",
+        "position": 1,
+        "label": "Entrée"
+       },
+       {
+        "id": "efc2b74a-69cd-5a01-8fc6-ebd3a9b8a9f9",
+        "position": 2,
+        "label": "Ctrl + Entrée"
+       },
+       {
+        "id": "27547114-bac3-50f2-9c54-bb94fb3a9280",
+        "position": 3,
+        "label": "Maj + Tab"
+       },
+       {
+        "id": "323809f4-5879-5067-98b4-8ffaf2d382e8",
+        "position": 4,
+        "label": "Ctrl + P"
+       }
+      ],
+      "correct": [
+       "efc2b74a-69cd-5a01-8fc6-ebd3a9b8a9f9"
+      ],
+      "explanation": "Ctrl + Entrée insère un saut de page ; on n'enchaîne jamais des Entrée pour changer de page."
+     },
+     {
+      "id": "b133113d-5d00-5a33-8772-adca08baea3c",
+      "position": 3,
+      "kind": "single",
+      "prompt": "À quoi sert l'affichage des marques de mise en forme (¶) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5942d3d2-e678-5823-b188-7c7c3d47593f",
+        "position": 1,
+        "label": "Imprimer plus vite"
+       },
+       {
+        "id": "41522f9d-da83-54b7-9991-5d1d373b9ad4",
+        "position": 2,
+        "label": "Voir espaces, tabulations et sauts pour comprendre les décalages"
+       },
+       {
+        "id": "d5750629-c534-5354-9448-81f670214b4b",
+        "position": 3,
+        "label": "Changer de police"
+       },
+       {
+        "id": "62bb5e59-1bcc-51c4-9fa6-0bb4af644980",
+        "position": 4,
+        "label": "Compter les mots"
+       }
+      ],
+      "correct": [
+       "41522f9d-da83-54b7-9991-5d1d373b9ad4"
+      ],
+      "explanation": "Les marques révèlent les caractères invisibles responsables des problèmes de mise en page."
+     },
+     {
+      "id": "54c0d458-8b75-5718-8473-2f3cad66529c",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que se passe-t-il quand on modifie le style Titre 1 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ac8ecb03-d2a5-52ee-a8f3-da6d277f28a8",
+        "position": 1,
+        "label": "Seul le titre sélectionné change"
+       },
+       {
+        "id": "ae78a996-18c3-53b3-b815-7ba22c72ad44",
+        "position": 2,
+        "label": "Tous les titres utilisant ce style changent"
+       },
+       {
+        "id": "cc3ba1eb-deff-5b93-ad45-90b977b53183",
+        "position": 3,
+        "label": "Le document est supprimé"
+       },
+       {
+        "id": "085432eb-4df8-57da-a762-e868485e4700",
+        "position": 4,
+        "label": "Rien"
+       }
+      ],
+      "correct": [
+       "ae78a996-18c3-53b3-b815-7ba22c72ad44"
+      ],
+      "explanation": "C'est l'intérêt principal des styles : une modification globale en une fois."
+     },
+     {
+      "id": "477b1298-aaad-55c2-bf8a-99d8880ec0be",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Que permettent les styles de titres ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "43a16830-d36d-5abd-88e1-f87e5e8037b1",
+        "position": 1,
+        "label": "Une table des matières automatique"
+       },
+       {
+        "id": "e381f360-9be7-52f1-ab72-a72335afa930",
+        "position": 2,
+        "label": "Le volet de navigation"
+       },
+       {
+        "id": "ca042ba2-803e-540e-9c5b-6f87f1c207d0",
+        "position": 3,
+        "label": "Une meilleure accessibilité"
+       },
+       {
+        "id": "d41d1f7d-6e49-500a-8f7a-f5cb9df677c7",
+        "position": 4,
+        "label": "Une impression en couleur"
+       }
+      ],
+      "correct": [
+       "43a16830-d36d-5abd-88e1-f87e5e8037b1",
+       "e381f360-9be7-52f1-ab72-a72335afa930",
+       "ca042ba2-803e-540e-9c5b-6f87f1c207d0"
+      ],
+      "explanation": "Les styles de titres créent le plan du document, utilisé par la navigation, la table et les lecteurs d'écran."
+     },
+     {
+      "id": "e2a4b232-a69a-5068-ab77-3d12f20e3bcb",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment ajouter un sous-niveau dans une liste à puces ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9c691a3a-d411-5d00-a82b-ce8e30b631ab",
+        "position": 1,
+        "label": "Appuyer sur Tab en début d'élément"
+       },
+       {
+        "id": "38293f12-f21c-5c3a-8036-4875c36dca01",
+        "position": 2,
+        "label": "Taper des espaces"
+       },
+       {
+        "id": "2c39330f-c0c4-5b12-859a-6bfcb52cfa84",
+        "position": 3,
+        "label": "Changer de police"
+       },
+       {
+        "id": "52284de4-5383-5ffd-9f11-37fd01f7b6fb",
+        "position": 4,
+        "label": "Appuyer sur Échap"
+       }
+      ],
+      "correct": [
+       "9c691a3a-d411-5d00-a82b-ce8e30b631ab"
+      ],
+      "explanation": "Tab crée un sous-niveau, Maj + Tab remonte d'un niveau."
+     },
+     {
+      "id": "5dbf7308-636b-5307-93c3-972d437bb6a8",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un modèle Word (.dotx) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7ed2bd88-396b-5241-868f-8d5c2d56ed0b",
+        "position": 1,
+        "label": "Une police"
+       },
+       {
+        "id": "5c17b96d-b2c1-5d46-b480-ca039f7f10da",
+        "position": 2,
+        "label": "Un fichier de départ avec les styles, le logo et la mise en page de l'entreprise"
+       },
+       {
+        "id": "5bca71e0-39be-59bd-8fac-bb9979abba04",
+        "position": 3,
+        "label": "Une image"
+       },
+       {
+        "id": "90344275-1585-5fca-bf8f-a60f3649d07a",
+        "position": 4,
+        "label": "Un raccourci clavier"
+       }
+      ],
+      "correct": [
+       "5c17b96d-b2c1-5d46-b480-ca039f7f10da"
+      ],
+      "explanation": "Partir d'un modèle garantit des documents conformes à l'identité de l'entreprise."
+     },
+     {
+      "id": "a6bcd5d5-3be8-5a8f-bd93-c4b9461dee19",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Pourquoi ajouter un texte de remplacement à une image ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f493de6d-0371-5ecc-8a7a-93827008bf45",
+        "position": 1,
+        "label": "Pour l'agrandir"
+       },
+       {
+        "id": "a3b40bf9-f50c-5155-8e38-bed9cae8dac7",
+        "position": 2,
+        "label": "Pour la décrire aux personnes utilisant un lecteur d'écran"
+       },
+       {
+        "id": "ac305b62-df14-52e9-bd93-db4f9251c880",
+        "position": 3,
+        "label": "Pour la compresser"
+       },
+       {
+        "id": "0bf550fa-5cb9-517f-8f87-1590c330313d",
+        "position": 4,
+        "label": "Pour la recadrer"
+       }
+      ],
+      "correct": [
+       "a3b40bf9-f50c-5155-8e38-bed9cae8dac7"
+      ],
+      "explanation": "Le texte de remplacement rend l'image accessible aux personnes malvoyantes."
+     },
+     {
+      "id": "7f855c63-11a6-5efd-a677-6e0d16b01576",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Pourquoi exporter un document en PDF avant de l'envoyer ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e5baad62-f10c-5d0a-987f-621fa6f326e3",
+        "position": 1,
+        "label": "Pour qu'il soit modifiable par tous"
+       },
+       {
+        "id": "3d53945e-d844-51f4-b406-7be9ba060195",
+        "position": 2,
+        "label": "Pour un rendu identique partout et un document figé"
+       },
+       {
+        "id": "bb50e4ae-e829-5888-a157-fe7e3fae598a",
+        "position": 3,
+        "label": "Pour le rendre plus lourd"
+       },
+       {
+        "id": "18c22a17-a48f-55e5-9569-be4d631ecd3d",
+        "position": 4,
+        "label": "Par obligation légale"
+       }
+      ],
+      "correct": [
+       "3d53945e-d844-51f4-b406-7be9ba060195"
+      ],
+      "explanation": "Le PDF s'affiche à l'identique sur tous les appareils et décourage les modifications."
+     },
+     {
+      "id": "3c22af55-b74c-5ab2-bdb7-1796728d8cc3",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Il faut répéter la ligne d'en-tête d'un long tableau sur chaque page.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "649428a8-c759-54d7-9b04-96b6023beca5",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "6feda576-3cb6-57f1-a688-2f88d189e669",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "649428a8-c759-54d7-9b04-96b6023beca5"
+      ],
+      "explanation": "Vrai : la ligne d'en-tête répétée permet de comprendre les colonnes sur chaque page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "93570050-a9d8-56fd-8889-37b40aef3451",
+   "position": 2,
+   "title": "Word : documents longs et collaboration",
+   "description": "Table des matières, sections, publipostage, révision.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "640df396-d1c5-5557-bdf3-962d88accf60",
+     "slug": "documents-longs",
+     "title": "Les documents longs",
+     "summary": "Table des matières, sections, notes, navigation.",
+     "content_md": "## La table des matières automatique\n\nGrâce aux styles de titres, Word construit une **table des matières** en deux clics : onglet **Références**, **Table des matières**. Elle reprend les titres et leurs numéros de page, avec des liens cliquables.\n\nQuand le document change, on ne retape rien : clic droit sur la table, **Mettre à jour les champs**, puis **Mettre à jour toute la table**. Si un titre n'apparaît pas, c'est presque toujours qu'il a été mis en forme à la main au lieu de recevoir un style de titre.\n\n## Les sections\n\nUne **section** est une partie du document qui peut avoir sa propre mise en page. On l'insère par Mise en page, **Sauts**, Saut de section (page suivante). Elle permet :\n\n- une page en **paysage** au milieu d'un document en portrait (pour un grand tableau ou un plan) ;\n- des **en-têtes différents** selon les parties (option « Lier au précédent » à désactiver) ;\n- une **numérotation** qui recommence ou change de format (i, ii, iii pour l'introduction, puis 1, 2, 3).\n\n## Les notes et références\n\n- **Notes de bas de page** (Références, Insérer une note de bas de page) : pour une précision ou une source, numérotées automatiquement.\n- **Renvois** (Insertion, Renvoi) : « voir la figure 3 page 12 », mis à jour automatiquement si la figure change de place.\n- **Bibliographie** : Word peut gérer des sources et générer une bibliographie selon une norme.\n\n## La page de garde\n\nUne page de garde présente le titre, le sous-titre, la date, l'auteur et le logo. Word propose des modèles (Insertion, Page de garde), ou l'on crée la sienne dans le modèle de l'entreprise.\n\n## Naviguer dans un long document\n\n- **Ctrl + F** ouvre la recherche et le volet de navigation.\n- **Ctrl + H** ouvre Rechercher et remplacer : remplacer « M. Durand » par « Mme Durand » dans tout le document en une fois.\n- **Ctrl + Début** et **Ctrl + Fin** vont au début et à la fin du document.\n- Le **mode Plan** (onglet Affichage) permet de réorganiser les parties.\n\n## À retenir\n\n- La table des matières s'appuie sur les styles de titres et se met à jour en un clic.\n- Les sections permettent une page en paysage, des en-têtes et une numérotation différents.\n- Notes de bas de page et renvois se mettent à jour automatiquement.\n- Ctrl + F, Ctrl + H et le mode Plan facilitent la navigation dans un long document.\n\n## Exercices\n\n### Exercice 1 — Diagnostiquer une table des matières\n\nDans le rapport de Nadia, la partie « Budget prévisionnel » n'apparaît pas dans la table des matières, et la page 14 (un grand tableau) doit être en paysage alors que le reste est en portrait. Que fait-elle ?\n\n```solution-text\n1. Le titre « Budget prévisionnel » a probablement été mis en forme à la main : elle lui applique le style\n   Titre 1, puis met à jour toute la table des matières.\n2. Pour la page 14, elle insère un saut de section (page suivante) avant et après le tableau, puis passe\n   uniquement cette section en orientation paysage.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "c113bdec-953c-58c3-85e6-1c1332bac009",
+     "slug": "publipostage",
+     "title": "Le publipostage",
+     "summary": "Lettres personnalisées à partir d'une liste.",
+     "content_md": "## Le publipostage\n\nLe **publipostage** produit automatiquement des documents personnalisés à partir d'un modèle et d'une liste de données : lettres, invitations, étiquettes, attestations. Nadia doit inviter 80 clients à l'inauguration des nouveaux locaux du cabinet.\n\n## Les deux éléments\n\n1. **La source de données** : un tableau (Excel ou Google Sheets) avec une ligne par destinataire et une colonne par information.\n\n```text\n| Civilité | Prénom | Nom     | Adresse            | Code postal | Ville  |\n| Mme      | Claire | Duval   | 12 rue des Arts    | 59000       | Lille  |\n| M.       | Paul   | Martin  | 3 place du Marché  | 59800       | Lille  |\n```\n\n2. **Le document principal** : la lettre type, avec des **champs de fusion** à la place des informations variables.\n\n```text\n« Civilité » « Prénom » « Nom »\n« Adresse »\n« Code postal » « Ville »\n\nChère cliente, cher client,\nNous avons le plaisir de vous inviter à l'inauguration de nos nouveaux locaux…\n```\n\n## Les étapes dans Word\n\nOnglet **Publipostage** :\n\n1. **Démarrer la fusion et le publipostage** : choisir le type (lettres, étiquettes, enveloppes, messages électroniques).\n2. **Sélection des destinataires** : choisir le fichier de données ; on peut filtrer (par exemple, uniquement les clients de Lille).\n3. **Insérer un champ de fusion** à chaque endroit voulu.\n4. **Aperçu des résultats** pour vérifier plusieurs destinataires.\n5. **Terminer et fusionner** : imprimer, créer un document avec toutes les lettres, ou envoyer par email.\n\n## Les pièges fréquents\n\n- Une source de données **mal structurée** (cellules fusionnées, lignes vides, titres sur plusieurs lignes) : la première ligne doit contenir les noms de colonnes, une ligne par personne.\n- Des **formats** de nombres ou de dates qui changent à la fusion (un code postal qui perd son zéro initial : le stocker au format texte).\n- Des formules d'appel non adaptées : on peut utiliser une règle **Si… Alors… Sinon** (« Chère » si Mme, « Cher » sinon).\n\n## Respecter les données personnelles\n\nUne liste de clients contient des données personnelles soumises au **RGPD**. On ne l'utilise que pour les finalités prévues, on la stocke dans un espace sécurisé, et on ne la transmet pas à des tiers sans base légale. Pour un envoi d'emails commerciaux, les règles de consentement s'appliquent.\n\n## À retenir\n\n- Le publipostage combine une source de données et un document principal avec des champs de fusion.\n- Étapes : démarrer, sélectionner les destinataires, insérer les champs, aperçu, terminer.\n- La source doit être bien structurée ; attention aux formats et aux formules d'appel.\n- Les listes de contacts sont des données personnelles soumises au RGPD.\n\n## Exercices\n\n### Exercice 1 — Préparer une source de données\n\nLe fichier de clients de Nadia contient une ligne de titre « Liste clients 2026 » au-dessus des noms de colonnes, des lignes vides entre les villes et des codes postaux comme 06000 affichés 6000. Que corrige-t-elle avant le publipostage ?\n\n```solution-text\nElle supprime la ligne de titre pour que la première ligne contienne les noms de colonnes, supprime les\nlignes vides, et met la colonne des codes postaux au format texte (en ressaisissant les zéros initiaux).\nElle vérifie qu'il y a une seule ligne par destinataire et une colonne par information.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "517b03bb-0f93-56b8-8fc3-5166b933d13b",
+     "slug": "revision",
+     "title": "Relire et finaliser",
+     "summary": "Commentaires, suivi des modifications, version finale.",
+     "content_md": "## Relire et commenter à plusieurs\n\nUn document professionnel passe souvent par plusieurs relecteurs. Word offre deux outils complémentaires dans l'onglet **Révision**.\n\n## Les commentaires\n\nUn **commentaire** (Nouveau commentaire, ou **Ctrl + Alt + M**) pose une question ou fait une suggestion sans modifier le texte : « Peux-tu vérifier la date de livraison du bois ? ». On peut y **répondre**, mentionner une personne avec @ pour la prévenir, puis le **résoudre** une fois traité.\n\n## Le suivi des modifications\n\nLe **suivi des modifications** enregistre chaque ajout, suppression ou changement de mise en forme, avec le nom de l'auteur. Les ajouts apparaissent soulignés en couleur, les suppressions barrées ou en marge.\n\n1. Activer **Suivi des modifications** avant de relire.\n2. Le relecteur modifie normalement : tout est tracé.\n3. L'auteur parcourt les modifications et clique sur **Accepter** ou **Refuser** pour chacune.\n4. Avant l'envoi final, vérifier qu'**aucune modification ni commentaire** ne reste dans le document.\n\nLe mode d'affichage **Toutes les marques** montre tout ; **Aucune marque** montre le résultat final si tout était accepté.\n\n## Le piège de la version finale\n\nEnvoyer à un client un document contenant encore des modifications suivies ou des commentaires internes (« ce client paie toujours en retard… ») est une erreur fréquente et parfois grave. Avant l'envoi :\n\n- accepter ou refuser toutes les modifications ;\n- supprimer tous les commentaires ;\n- utiliser l'**inspecteur de document** (Fichier, Informations, Vérifier l'absence de problèmes) qui détecte commentaires, modifications et métadonnées cachées ;\n- exporter en **PDF**.\n\n## Comparer deux versions\n\nSi un relecteur a modifié le document sans activer le suivi, la fonction **Comparer** (Révision, Comparer) affiche toutes les différences entre deux versions comme des modifications suivies.\n\n## Travailler en ligne\n\nAvec un document stocké sur OneDrive ou SharePoint, plusieurs personnes peuvent écrire **en même temps**, et l'**historique des versions** permet de revenir à un état antérieur. C'est la même logique que Google Docs (module 4), qui évite l'enfer des fichiers « rapport_final_v3_corrigé_DEF.docx » envoyés par email.\n\n## À retenir\n\n- Les commentaires posent des questions sans modifier le texte ; on les résout une fois traités.\n- Le suivi des modifications trace les changements, que l'auteur accepte ou refuse.\n- Avant l'envoi : plus aucune modification ni commentaire, inspecteur de document, PDF.\n- Comparer retrouve les différences ; l'édition en ligne évite les versions multiples.\n\n## Exercices\n\n### Exercice 1 — Finaliser un document relu\n\nLe rapport de Nadia revient de chez deux relecteurs avec 25 modifications suivies et 8 commentaires, dont un commentaire interne sur les retards de paiement du client. Quelles sont les étapes avant de l'envoyer au client ?\n\n```solution-text\n1. Parcourir les 25 modifications et accepter ou refuser chacune.\n2. Traiter les 8 commentaires, puis tous les supprimer (en particulier le commentaire interne).\n3. Afficher « Aucune marque » pour relire la version finale.\n4. Lancer l'inspecteur de document pour détecter tout élément caché.\n5. Exporter en PDF et envoyer le PDF.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "7ac36f35-dccd-5bee-b077-2ab1d8df6bc1",
+    "title": "Quiz — Word : documents longs et collaboration",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "0abb32c8-49d4-5624-843e-458d93e85290",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Sur quoi s'appuie la table des matières automatique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "eddc099f-37b4-5691-8ab2-833b00c580b6",
+        "position": 1,
+        "label": "Les styles de titres"
+       },
+       {
+        "id": "37adc4b9-b928-5efc-bb15-3ea8f74c9ffe",
+        "position": 2,
+        "label": "Les images"
+       },
+       {
+        "id": "0043f2b7-bb58-5929-a3c6-92bb3599763a",
+        "position": 3,
+        "label": "Les commentaires"
+       },
+       {
+        "id": "022b64fc-da5e-5b93-bb6b-c3a68f48d9fd",
+        "position": 4,
+        "label": "La police"
+       }
+      ],
+      "correct": [
+       "eddc099f-37b4-5691-8ab2-833b00c580b6"
+      ],
+      "explanation": "Un titre mis en forme à la main sans style de titre n'apparaît pas dans la table."
+     },
+     {
+      "id": "fd0dde0d-a9b0-5027-92f6-c113d4dbb1b3",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment mettre à jour une table des matières ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "dcea8591-15b9-5770-88c4-32a2cc4bd8d8",
+        "position": 1,
+        "label": "La retaper"
+       },
+       {
+        "id": "fe1aec5b-4321-5eef-9fe4-68c2e393d1bb",
+        "position": 2,
+        "label": "Clic droit, Mettre à jour les champs, toute la table"
+       },
+       {
+        "id": "401ce23b-f7ea-5cbf-9a79-bf6d6667a238",
+        "position": 3,
+        "label": "Fermer le document"
+       },
+       {
+        "id": "5e83bcad-7495-56e2-80b7-75d197e86f0f",
+        "position": 4,
+        "label": "Changer de police"
+       }
+      ],
+      "correct": [
+       "fe1aec5b-4321-5eef-9fe4-68c2e393d1bb"
+      ],
+      "explanation": "La mise à jour reprend les titres et les numéros de page actuels."
+     },
+     {
+      "id": "0a02619c-ab30-51c3-8777-6f4a84489519",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Comment mettre une seule page en paysage dans un document en portrait ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "adb8b487-404c-5a4d-b877-04e110335e65",
+        "position": 1,
+        "label": "Impossible"
+       },
+       {
+        "id": "d8cb8cfb-7de0-515f-8e93-78580a86f14b",
+        "position": 2,
+        "label": "Avec des sauts de section avant et après"
+       },
+       {
+        "id": "883bb61c-3d4c-5b91-998d-8cde916075c0",
+        "position": 3,
+        "label": "Avec un saut de ligne"
+       },
+       {
+        "id": "5c96a976-4a00-5719-b6d2-a6a60d3c506d",
+        "position": 4,
+        "label": "Avec des espaces"
+       }
+      ],
+      "correct": [
+       "d8cb8cfb-7de0-515f-8e93-78580a86f14b"
+      ],
+      "explanation": "Chaque section peut avoir sa propre orientation."
+     },
+     {
+      "id": "18c19b2a-e706-5f2a-8a1a-cfd338b77280",
+      "position": 4,
+      "kind": "single",
+      "prompt": "À quoi sert Ctrl + H ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1d2fa29e-2958-55ad-8b64-deccaf5d28a6",
+        "position": 1,
+        "label": "Imprimer"
+       },
+       {
+        "id": "05dd44d4-7c06-5107-829b-84ddfd328b95",
+        "position": 2,
+        "label": "Rechercher et remplacer"
+       },
+       {
+        "id": "183f1fcf-8ba7-5845-9738-276e5ecab348",
+        "position": 3,
+        "label": "Mettre en gras"
+       },
+       {
+        "id": "e9a713d0-ec1f-585c-b09e-46d7fc55a7f6",
+        "position": 4,
+        "label": "Insérer une image"
+       }
+      ],
+      "correct": [
+       "05dd44d4-7c06-5107-829b-84ddfd328b95"
+      ],
+      "explanation": "Rechercher et remplacer modifie un mot ou une expression dans tout le document en une fois."
+     },
+     {
+      "id": "6918eefa-9be5-5e89-85e5-b90a7e586e18",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Que faut-il pour un publipostage ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8e1d6412-f58b-5995-a90c-9e0b23210cef",
+        "position": 1,
+        "label": "Une source de données"
+       },
+       {
+        "id": "995a587d-d833-5291-b4ae-8a05f468fd0a",
+        "position": 2,
+        "label": "Un document principal avec champs de fusion"
+       },
+       {
+        "id": "30a010e1-ad98-58d6-b3be-e8713f32c806",
+        "position": 3,
+        "label": "Un aperçu des résultats"
+       },
+       {
+        "id": "0e2fbf05-8016-5ca0-85e9-ca73ea4fe880",
+        "position": 4,
+        "label": "Une imprimante couleur obligatoire"
+       }
+      ],
+      "correct": [
+       "8e1d6412-f58b-5995-a90c-9e0b23210cef",
+       "995a587d-d833-5291-b4ae-8a05f468fd0a",
+       "30a010e1-ad98-58d6-b3be-e8713f32c806"
+      ],
+      "explanation": "On combine données et document principal, on vérifie l'aperçu, puis on fusionne."
+     },
+     {
+      "id": "cececca7-268d-5b9d-9435-75ac843826d3",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que doit contenir la première ligne d'une source de données ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "64933bf6-f5e0-5bd1-83be-371418d20adf",
+        "position": 1,
+        "label": "Un titre décoratif"
+       },
+       {
+        "id": "652b346e-94e0-55d6-97f1-4945347f574f",
+        "position": 2,
+        "label": "Les noms des colonnes"
+       },
+       {
+        "id": "48bc586e-716f-56fa-94eb-e21dc347d61b",
+        "position": 3,
+        "label": "Une ligne vide"
+       },
+       {
+        "id": "91e15f19-5d48-5ee9-8abe-616fdc6be3c8",
+        "position": 4,
+        "label": "La date"
+       }
+      ],
+      "correct": [
+       "652b346e-94e0-55d6-97f1-4945347f574f"
+      ],
+      "explanation": "Les noms de colonnes deviennent les champs de fusion ; une ligne de titre au-dessus perturbe la fusion."
+     },
+     {
+      "id": "4e8d6d53-ba82-5cb4-b6ce-550616e69847",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment éviter qu'un code postal 06000 devienne 6000 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "280d093c-c7c2-5b5b-9ca8-cbf97b2d7dd2",
+        "position": 1,
+        "label": "Le taper en gras"
+       },
+       {
+        "id": "d2e7c4c2-e74c-5bb6-8e01-60452a528510",
+        "position": 2,
+        "label": "Le stocker au format texte"
+       },
+       {
+        "id": "c982b04a-e610-5801-b2c8-114481bdc3e2",
+        "position": 3,
+        "label": "L'écrire en lettres"
+       },
+       {
+        "id": "1a46d155-cd6b-58e8-b8c3-3f561c1c1b3d",
+        "position": 4,
+        "label": "Supprimer la colonne"
+       }
+      ],
+      "correct": [
+       "d2e7c4c2-e74c-5bb6-8e01-60452a528510"
+      ],
+      "explanation": "Au format texte, le zéro initial est conservé."
+     },
+     {
+      "id": "4f23e09f-5a5f-53fd-aa42-5177b6acdd17",
+      "position": 8,
+      "kind": "single",
+      "prompt": "À quoi sert le suivi des modifications ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "556ba3b9-5b35-5dc6-bfda-f7fbfbed357b",
+        "position": 1,
+        "label": "À protéger par mot de passe"
+       },
+       {
+        "id": "d22ef790-89f0-594a-817b-e279eb5ec1d9",
+        "position": 2,
+        "label": "À tracer chaque modification que l'auteur accepte ou refuse"
+       },
+       {
+        "id": "4a803230-a7ed-5424-8355-eef6c0bfa3e4",
+        "position": 3,
+        "label": "À compter les mots"
+       },
+       {
+        "id": "4762bc9e-aeae-516d-9c25-c19fe5c1eb8c",
+        "position": 4,
+        "label": "À traduire"
+       }
+      ],
+      "correct": [
+       "d22ef790-89f0-594a-817b-e279eb5ec1d9"
+      ],
+      "explanation": "Chaque ajout ou suppression est enregistré avec son auteur."
+     },
+     {
+      "id": "a87bae6f-8d86-571c-a4f9-7cd7d4a3a6ca",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Avant d'envoyer un document relu à un client, il faut :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b9596dca-fdfa-5ca6-a2d7-bda24d0ea006",
+        "position": 1,
+        "label": "Laisser les commentaires"
+       },
+       {
+        "id": "506b1e42-aa4b-58c4-9690-31fd858ee8d5",
+        "position": 2,
+        "label": "Accepter ou refuser toutes les modifications et supprimer les commentaires"
+       },
+       {
+        "id": "3a20ef3e-57b5-54b7-9b7d-aa945343437e",
+        "position": 3,
+        "label": "Masquer les marques sans les traiter"
+       },
+       {
+        "id": "74270857-faed-5e88-95ab-374d9ba67a1a",
+        "position": 4,
+        "label": "Changer le nom du fichier seulement"
+       }
+      ],
+      "correct": [
+       "506b1e42-aa4b-58c4-9690-31fd858ee8d5"
+      ],
+      "explanation": "Masquer n'est pas supprimer : modifications et commentaires restent dans le fichier."
+     },
+     {
+      "id": "ac0e35fc-655f-534e-829c-7613f0e30f46",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Un relecteur a modifié le document sans suivi. Quelle fonction retrouve les différences ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e768cfe6-9244-5d04-905f-211493f2d660",
+        "position": 1,
+        "label": "Comparer"
+       },
+       {
+        "id": "beaf5140-dc89-5673-a5bc-4efd848d8c65",
+        "position": 2,
+        "label": "Imprimer"
+       },
+       {
+        "id": "a0f9cd58-89e2-56ba-8583-a9013328e6da",
+        "position": 3,
+        "label": "Publipostage"
+       },
+       {
+        "id": "1537abba-6e8f-5f24-bea4-080f71c8b1aa",
+        "position": 4,
+        "label": "Table des matières"
+       }
+      ],
+      "correct": [
+       "e768cfe6-9244-5d04-905f-211493f2d660"
+      ],
+      "explanation": "Comparer affiche les différences entre deux versions comme des modifications suivies."
+     }
+    ]
+   }
+  },
+  {
+   "id": "3536150e-3905-513e-b17f-9f4cc8a32765",
+   "position": 3,
+   "title": "PowerPoint",
+   "description": "Construire le message, concevoir les diapositives et présenter.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "4846b1d2-01b7-515d-b7f6-d9e3d5c64108",
+     "slug": "construire-presentation",
+     "title": "Construire sa présentation",
+     "summary": "Message, plan, titres-messages.",
+     "content_md": "## Une présentation n'est pas un document\n\nUne **présentation** accompagne une prise de parole : elle aide le public à comprendre et à retenir. Le piège le plus courant consiste à copier un document dans des diapositives, avec des paragraphes entiers que l'orateur lit. Le public lit plus vite que l'orateur ne parle, et décroche.\n\nNadia prépare la présentation du projet de rénovation d'une école pour la mairie : 15 minutes, devant des élus.\n\n## Construire le message avant les diapositives\n\nAvant d'ouvrir PowerPoint, Nadia répond à trois questions :\n\n1. **Qui** est le public et que sait-il déjà ? (des élus, non spécialistes du bâtiment)\n2. **Quel est le message principal** en une phrase ? (« La rénovation réduit de 40 % la facture d'énergie de l'école pour un coût maîtrisé »)\n3. **Qu'attend-on** du public à la fin ? (valider le budget en conseil municipal)\n\nPuis elle écrit le **plan** sur papier ou en mode Plan : une idée par diapositive.\n\n```text\n1. Titre\n2. L'école aujourd'hui : un bâtiment énergivore\n3. Notre proposition en trois axes\n4. Isolation et fenêtres\n5. Chauffage et ventilation\n6. Résultats attendus : -40 % d'énergie\n7. Budget et calendrier\n8. Ce que nous vous demandons aujourd'hui\n```\n\n## Une idée par diapositive\n\nChaque diapositive porte **un message**, idéalement formulé dans le titre lui-même :\n\n| Titre faible | Titre-message |\n|---|---|\n| « Consommation » | « L'école consomme deux fois plus que la moyenne » |\n| « Budget » | « Un budget de 850 000 € financé à 60 % par des aides » |\n\nLe public comprend l'idée même s'il ne lit que les titres.\n\n## Peu de texte, plus de visuels\n\n- Quelques mots-clés plutôt que des phrases (une règle souvent citée : pas plus de six lignes).\n- Une **image**, un **schéma** ou un **graphique** remplace souvent un paragraphe.\n- Les détails vont dans les **notes du présentateur** ou dans un document remis après la présentation.\n\n## Le mode Plan et les dispositions\n\nDans PowerPoint, les **dispositions** (Accueil, Disposition) proposent des structures prêtes : titre, titre et contenu, deux contenus, comparaison. Utiliser les zones prévues plutôt que des zones de texte ajoutées à la main garantit la cohérence et permet au mode Plan et aux outils d'accessibilité de fonctionner.\n\n## À retenir\n\n- Une présentation accompagne une prise de parole ; ce n'est pas un document à lire.\n- Définir le public, le message principal et l'action attendue avant d'ouvrir le logiciel.\n- Une idée par diapositive, exprimée dans un titre-message.\n- Peu de texte, des visuels, les détails dans les notes ; utiliser les dispositions.\n\n## Exercices\n\n### Exercice 1 — Réécrire des titres\n\nTransformez ces titres en titres-messages pour la présentation de la rénovation : (a) « Calendrier » ; (b) « Aides financières » ; (c) « Confort des élèves ».\n\n```solution-text\n(a) « Des travaux en deux étés, sans fermeture de l'école »\n(b) « 60 % du coût couvert par l'État et la région »\n(c) « Des classes à 20 °C l'hiver et moins de chaleur en juin »\nChaque titre exprime l'idée que le public doit retenir.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "d322fa01-2d84-5a50-b6d1-3a014bd578ee",
+     "slug": "concevoir-diapositives",
+     "title": "Concevoir les diapositives",
+     "summary": "Masque, mise en page, images, graphiques.",
+     "content_md": "## La cohérence visuelle\n\nUne présentation professionnelle est **cohérente** : mêmes couleurs, mêmes polices, mêmes positions d'une diapositive à l'autre. L'outil pour cela : le **masque des diapositives** (Affichage, Masque des diapositives). Ce qu'on y règle (logo, polices, couleurs, positions des titres) s'applique à toutes les diapositives.\n\nLe cabinet de Nadia dispose d'un **modèle** PowerPoint à ses couleurs : chaque présentation part de ce modèle.\n\n## Les règles de mise en page\n\n- **Contraste** suffisant entre texte et fond (texte sombre sur fond clair, ou l'inverse).\n- **Taille** de texte lisible au fond de la salle : 24 points minimum pour le texte, plus pour les titres.\n- **Alignement** : les éléments sont alignés entre eux (les guides intelligents de PowerPoint aident).\n- **Espace** : ne pas remplir chaque centimètre ; l'espace vide met en valeur l'essentiel.\n- **Deux polices** au maximum, **trois ou quatre couleurs** au maximum.\n\n## Les images\n\n- Des images **nettes**, en bonne résolution, et **libres de droits** ou dont on détient les droits (photos du cabinet, banques d'images avec licence, images sous licence libre en respectant ses conditions).\n- Pas d'image étirée ou déformée : on redimensionne depuis un coin en gardant les proportions.\n- Une grande image plein écran avec un titre court est souvent plus marquante que plusieurs petites images.\n\n## Les graphiques\n\nUn graphique doit être **lisible en quelques secondes** :\n\n| Pour montrer… | Utiliser |\n|---|---|\n| Une évolution dans le temps | Courbe |\n| Une comparaison entre catégories | Barres |\n| Une répartition (peu de parts) | Barres empilées ou secteurs (5 parts maximum) |\n\nOn supprime le superflu (quadrillage dense, effets 3D, légendes inutiles), on met en valeur la donnée clé (une couleur vive pour l'école, du gris pour la moyenne) et on écrit le message dans le titre.\n\n## SmartArt et icônes\n\nLes **SmartArt** (Insertion, SmartArt) transforment une liste en schéma (processus, cycle, hiérarchie). Les **icônes** (Insertion, Icônes) illustrent simplement une idée. À utiliser avec modération et de manière cohérente.\n\n## Animations et transitions\n\nLes animations doivent **servir le propos** : faire apparaître les éléments au fur et à mesure du discours, par exemple. Les effets spectaculaires (rotations, rebonds, sons) distraient. Une transition sobre et identique pour toutes les diapositives suffit.\n\n## À retenir\n\n- Le masque des diapositives et le modèle de l'entreprise garantissent la cohérence.\n- Contraste, taille lisible, alignement, espace, peu de polices et de couleurs.\n- Images nettes et utilisables légalement ; graphiques simples avec la donnée clé mise en valeur.\n- SmartArt, icônes et animations avec sobriété, au service du message.\n\n## Exercices\n\n### Exercice 1 — Améliorer une diapositive\n\nUne diapositive contient un titre « Consommation », un graphique en secteurs 3D à 9 parts, un fond photo chargé et un texte de 12 lignes en taille 14. Proposez quatre améliorations.\n\n```solution-text\n1. Titre-message : « L'école consomme deux fois plus que la moyenne ».\n2. Remplacer le secteur 3D à 9 parts par un graphique en barres simple comparant l'école à la moyenne,\n   avec l'école en couleur vive et la moyenne en gris.\n3. Fond uni ou très clair pour le contraste.\n4. Réduire le texte à deux ou trois mots-clés en 24 points minimum ; le détail passe dans les notes.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "9423884d-554a-5cf6-abc8-e08012fa8863",
+     "slug": "presenter",
+     "title": "Présenter",
+     "summary": "Notes, mode Présentateur, oral, accessibilité.",
+     "content_md": "## Préparer la présentation orale\n\nUne bonne présentation se **répète**. Nadia répète à voix haute au moins deux fois, chronomètre en main : 15 minutes pour 8 diapositives, soit environ deux minutes par diapositive.\n\n## Les notes du présentateur\n\nSous chaque diapositive, la zone de **notes** contient ce que l'orateur veut dire : chiffres précis, exemples, transitions. Pendant la présentation, le **mode Présentateur** affiche à l'orateur ses notes, la diapositive suivante et un chronomètre, tandis que le public ne voit que la diapositive.\n\n## Les commandes utiles\n\n| Action | Raccourci |\n|---|---|\n| Lancer le diaporama depuis le début | F5 |\n| Lancer depuis la diapositive en cours | Maj + F5 |\n| Diapositive suivante / précédente | Flèches, Espace, Page suivante |\n| Aller à une diapositive précise | Taper son numéro puis Entrée |\n| Écran noir (capter l'attention) | B |\n| Quitter le diaporama | Échap |\n\nL'écran noir (touche B) est très utile pour répondre à une question sans que la diapositive distraie le public.\n\n## Pendant la présentation\n\n- **Commencer fort** : une question, un chiffre marquant (« Cette école dépense chaque année l'équivalent du salaire de deux enseignants en chauffage »).\n- **Regarder le public**, pas l'écran.\n- **Parler** au lieu de lire : les diapositives soutiennent le discours.\n- **Annoncer le plan** au début et faire des transitions entre les parties.\n- **Conclure** par le message principal et l'action attendue.\n\n## La présentation à distance\n\nEn visioconférence : partager uniquement la fenêtre du diaporama, tester le partage avant, avoir ses notes sur un second écran si possible, et regarder la caméra. Prévoir une version **PDF** de secours si le partage échoue.\n\n## Après la présentation\n\nLes diapositives, conçues pour accompagner l'oral, sont souvent trop pauvres pour être lues seules. Nadia envoie aux élus un **document de synthèse** de deux pages (ou une version des diapositives avec les notes) plutôt que les diapositives brutes.\n\n## L'accessibilité\n\nLe **vérificateur d'accessibilité** (Révision) signale les images sans texte de remplacement, les contrastes insuffisants et l'ordre de lecture incorrect. Des **sous-titres** en direct peuvent être activés pendant le diaporama dans les versions récentes de PowerPoint.\n\n## À retenir\n\n- Répéter à voix haute, chronomètre en main.\n- Les notes et le mode Présentateur aident l'orateur ; F5, Maj + F5, B et Échap sont essentiels.\n- Commencer fort, regarder le public, parler sans lire, conclure par l'action attendue.\n- Prévoir un PDF de secours, envoyer une synthèse après, vérifier l'accessibilité.\n\n## Exercices\n\n### Exercice 1 — Préparer l'oral\n\nNadia dispose de 10 minutes pour présenter 6 diapositives à un client en visioconférence. Listez cinq préparations.\n\n```solution-text\n1. Répéter deux fois à voix haute avec un chronomètre (environ 1 minute 30 par diapositive).\n2. Rédiger les notes du présentateur avec les chiffres clés et les transitions.\n3. Tester le partage de la fenêtre du diaporama et le mode Présentateur avant la réunion.\n4. Préparer une phrase d'ouverture marquante et une conclusion avec l'action attendue.\n5. Avoir un PDF de secours et préparer la synthèse à envoyer après la réunion.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "311bd602-67ba-5835-b3e6-3243262540cd",
+    "title": "Quiz — PowerPoint",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "b23a8282-8b40-5b3e-bb04-f141368dec3a",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quelle est l'erreur la plus courante dans une présentation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "43c025ab-696d-5d07-a6c1-d25c576c60ff",
+        "position": 1,
+        "label": "Utiliser des images"
+       },
+       {
+        "id": "53a298ed-1181-50c6-a9e0-211e323e0e75",
+        "position": 2,
+        "label": "Copier un document avec des paragraphes que l'orateur lit"
+       },
+       {
+        "id": "6e0cb34f-f047-55af-af3c-72f6d7ebf445",
+        "position": 3,
+        "label": "Mettre un titre"
+       },
+       {
+        "id": "147728cd-366b-59d2-8b48-56e4b3e9f77b",
+        "position": 4,
+        "label": "Répéter"
+       }
+      ],
+      "correct": [
+       "53a298ed-1181-50c6-a9e0-211e323e0e75"
+      ],
+      "explanation": "Le public lit plus vite que l'orateur ne parle et décroche."
+     },
+     {
+      "id": "56f33aac-a1e7-5246-b234-370f46bc6248",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que faut-il définir avant d'ouvrir PowerPoint ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5dc1a7e1-7e7f-5151-a483-fbace0124de1",
+        "position": 1,
+        "label": "La police"
+       },
+       {
+        "id": "a1840d56-ef5f-5f9a-9c83-5007a2baaf91",
+        "position": 2,
+        "label": "Le public, le message principal et l'action attendue"
+       },
+       {
+        "id": "ae7ae7ec-2693-5e20-a85a-58048afffa9c",
+        "position": 3,
+        "label": "Les animations"
+       },
+       {
+        "id": "8d48f9d9-ead3-511d-89a1-6b2ea3130d24",
+        "position": 4,
+        "label": "La couleur du fond"
+       }
+      ],
+      "correct": [
+       "a1840d56-ef5f-5f9a-9c83-5007a2baaf91"
+      ],
+      "explanation": "Le message se construit avant les diapositives."
+     },
+     {
+      "id": "507a9ab6-fcf4-5e74-90f5-e1cc7840f251",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un titre-message ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1c86c6e9-c72b-5837-aeed-1df3e831ac7a",
+        "position": 1,
+        "label": "Un titre en majuscules"
+       },
+       {
+        "id": "feca2f7f-7e5d-52b3-a1d5-e7f49b0bea32",
+        "position": 2,
+        "label": "Un titre qui exprime l'idée à retenir"
+       },
+       {
+        "id": "bc328e47-9823-5edd-88bb-02531f8c486c",
+        "position": 3,
+        "label": "Un titre animé"
+       },
+       {
+        "id": "c48e9122-e0e1-5438-8ec3-4d6df100b4de",
+        "position": 4,
+        "label": "Un titre en bas de page"
+       }
+      ],
+      "correct": [
+       "feca2f7f-7e5d-52b3-a1d5-e7f49b0bea32"
+      ],
+      "explanation": "Le public comprend l'idée même s'il ne lit que les titres."
+     },
+     {
+      "id": "ffee2818-1f05-55be-ae84-c705f3e99ebf",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Où placer les détails que l'orateur veut dire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a8c088bd-5bb9-5d23-9260-f00e70e60f52",
+        "position": 1,
+        "label": "Sur la diapositive en petit"
+       },
+       {
+        "id": "47caef37-d0d0-5751-b2c3-ab8c5cbad7ef",
+        "position": 2,
+        "label": "Dans les notes du présentateur"
+       },
+       {
+        "id": "7d1d2d2d-1988-5bdd-8209-f59df03c54a7",
+        "position": 3,
+        "label": "Dans le titre"
+       },
+       {
+        "id": "01cc08fc-e1a8-55c3-aec9-524d3cf18ac7",
+        "position": 4,
+        "label": "Nulle part"
+       }
+      ],
+      "correct": [
+       "47caef37-d0d0-5751-b2c3-ab8c5cbad7ef"
+      ],
+      "explanation": "Les notes sont visibles par l'orateur en mode Présentateur, pas par le public."
+     },
+     {
+      "id": "11e9fac9-d81b-520b-b8d6-17540d422bde",
+      "position": 5,
+      "kind": "single",
+      "prompt": "À quoi sert le masque des diapositives ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5bd6f5f6-09ff-5301-8d7e-3e62109bb656",
+        "position": 1,
+        "label": "À cacher des diapositives"
+       },
+       {
+        "id": "64d878b6-682f-5df7-b505-754a03266469",
+        "position": 2,
+        "label": "À appliquer logo, polices et couleurs à toutes les diapositives"
+       },
+       {
+        "id": "881ef24a-da9e-5a19-816a-6c73c43eeaf1",
+        "position": 3,
+        "label": "À imprimer"
+       },
+       {
+        "id": "8fbeb9aa-efe7-5d83-8174-b50343454f4b",
+        "position": 4,
+        "label": "À ajouter du son"
+       }
+      ],
+      "correct": [
+       "64d878b6-682f-5df7-b505-754a03266469"
+      ],
+      "explanation": "Le masque garantit la cohérence visuelle de la présentation."
+     },
+     {
+      "id": "dbb83363-6350-55e9-8ed6-11242eca4552",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quel graphique montre une évolution dans le temps ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d1c5442d-c9a2-5f32-aa88-d72ba36cf5cc",
+        "position": 1,
+        "label": "Secteurs"
+       },
+       {
+        "id": "dc4ba8c3-4122-5ecb-8514-fe054344750a",
+        "position": 2,
+        "label": "Courbe"
+       },
+       {
+        "id": "19acdd40-0a77-57b2-b097-ff59dc903cba",
+        "position": 3,
+        "label": "Nuage de mots"
+       },
+       {
+        "id": "8e2d7617-83e7-530d-8b02-41e5b1e25155",
+        "position": 4,
+        "label": "Tableau"
+       }
+      ],
+      "correct": [
+       "dc4ba8c3-4122-5ecb-8514-fe054344750a"
+      ],
+      "explanation": "La courbe est la forme naturelle d'une évolution ; les barres comparent des catégories."
+     },
+     {
+      "id": "1d2277bb-16a3-576f-ada3-443ff2e51555",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Quelles règles de mise en page appliquer ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f87db299-715d-5633-92d2-cb87190e1e1f",
+        "position": 1,
+        "label": "Contraste suffisant"
+       },
+       {
+        "id": "ceeb1749-12f0-556c-b65c-2ae711e6f395",
+        "position": 2,
+        "label": "Texte d'au moins 24 points"
+       },
+       {
+        "id": "632a4169-aef3-511f-ab69-6811aaa72039",
+        "position": 3,
+        "label": "Deux polices au maximum"
+       },
+       {
+        "id": "a364d371-7852-56e8-99ac-52bfbc70c1c5",
+        "position": 4,
+        "label": "Remplir chaque centimètre"
+       }
+      ],
+      "correct": [
+       "f87db299-715d-5633-92d2-cb87190e1e1f",
+       "ceeb1749-12f0-556c-b65c-2ae711e6f395",
+       "632a4169-aef3-511f-ab69-6811aaa72039"
+      ],
+      "explanation": "L'espace vide met en valeur l'essentiel ; contraste et taille assurent la lisibilité."
+     },
+     {
+      "id": "846dd92a-fefd-5f0c-a650-9fea956aa675",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle touche lance le diaporama depuis la diapositive en cours ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a36de5d9-7add-5dff-b5d5-8bb10bccf253",
+        "position": 1,
+        "label": "F5"
+       },
+       {
+        "id": "d823b972-eab3-537e-88e0-fb599ba210f6",
+        "position": 2,
+        "label": "Maj + F5"
+       },
+       {
+        "id": "283b9b67-bb04-58c8-9b7c-2d71d4b1687d",
+        "position": 3,
+        "label": "Échap"
+       },
+       {
+        "id": "b3625ef5-0d22-547e-bcdc-29bb739eac70",
+        "position": 4,
+        "label": "B"
+       }
+      ],
+      "correct": [
+       "d823b972-eab3-537e-88e0-fb599ba210f6"
+      ],
+      "explanation": "F5 lance depuis le début, Maj + F5 depuis la diapositive en cours."
+     },
+     {
+      "id": "87a51aad-d2cf-521d-89bd-4e35994d9641",
+      "position": 9,
+      "kind": "single",
+      "prompt": "À quoi sert la touche B pendant un diaporama ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0b1f1395-ab1b-5961-ac18-76c6aa0a9e32",
+        "position": 1,
+        "label": "Quitter"
+       },
+       {
+        "id": "f5bf9fa7-ef9a-50b8-97ee-8e7ad2a23c18",
+        "position": 2,
+        "label": "Afficher un écran noir"
+       },
+       {
+        "id": "f5d201f4-a19c-5190-9eb3-6ac0ad19dbbf",
+        "position": 3,
+        "label": "Revenir au début"
+       },
+       {
+        "id": "adb2dd32-a2ad-59a6-8222-3b8134d2feb6",
+        "position": 4,
+        "label": "Mettre en gras"
+       }
+      ],
+      "correct": [
+       "f5bf9fa7-ef9a-50b8-97ee-8e7ad2a23c18"
+      ],
+      "explanation": "L'écran noir recentre l'attention sur l'orateur, par exemple pendant une question."
+     },
+     {
+      "id": "39554e82-2368-5f0a-9534-568cafa099f6",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Il est préférable d'envoyer après la présentation un document de synthèse plutôt que les diapositives brutes.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4f1b2ef5-c168-5293-900d-3cbf16188ee3",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "fc49b683-aeda-5bae-b884-fed928e2b848",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "4f1b2ef5-c168-5293-900d-3cbf16188ee3"
+      ],
+      "explanation": "Vrai : les diapositives conçues pour l'oral sont souvent incompréhensibles seules."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fc6fa9b8-0030-50aa-adec-4039515ac4ec",
+   "position": 4,
+   "title": "Google Workspace",
+   "description": "Docs, Sheets, Forms et Drive pour travailler à plusieurs.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "d3949367-0d72-561e-8d3c-2829c1045b60",
+     "slug": "google-docs",
+     "title": "Google Docs",
+     "summary": "Collaboration, suggestions, historique.",
+     "content_md": "## Google Workspace en bref\n\n**Google Workspace** regroupe des outils en ligne : Gmail, Agenda, **Drive** (stockage), **Docs** (traitement de texte), **Sheets** (tableur), **Slides** (présentations), Meet (visioconférence), Forms (questionnaires). Tout fonctionne dans le navigateur, sans installation, et les documents s'enregistrent automatiquement.\n\nLe cabinet de Nadia utilise Google Workspace pour travailler avec ses partenaires (bureaux d'études, entreprises) : chacun accède aux mêmes documents, à jour.\n\n## Google Docs, l'essentiel\n\nDocs reprend les principes de Word :\n\n- les **styles** (menu déroulant « Texte normal », « Titre 1 »…) ;\n- le **plan du document** (Affichage, Afficher le plan) généré à partir des titres ;\n- la **table des matières** (Insertion, Table des matières) ;\n- les en-têtes, pieds de page et numéros de page (Insertion).\n\nLa différence majeure : la **collaboration en temps réel**. Plusieurs personnes écrivent simultanément ; on voit leur curseur et leur nom.\n\n## Les trois modes d'édition\n\nEn haut à droite, Docs propose :\n\n| Mode | Usage |\n|---|---|\n| **Modification** | Écrire directement |\n| **Suggestion** | Proposer des modifications, que l'auteur accepte ou refuse (équivalent du suivi des modifications) |\n| **Lecture** | Consulter sans risque de modifier |\n\nNadia demande à ses relecteurs de travailler en mode **Suggestion**.\n\n## Commentaires et attributions\n\nUn **commentaire** (Ctrl + Alt + M) peut mentionner une personne avec **+** ou **@** suivi de son adresse : elle reçoit un email. En cochant **Attribuer à**, le commentaire devient une **tâche** pour cette personne. Une fois traité, on le **résout**.\n\n## L'historique des versions\n\nFichier, **Historique des versions** affiche toutes les versions successives, qui a modifié quoi et quand. On peut **nommer une version** (« Version envoyée au client le 12/03 ») et **restaurer** une version antérieure. Fini les fichiers « v3_final_DEF ».\n\n## Compatibilité avec Word\n\nDocs ouvre et modifie des fichiers Word, et exporte en .docx ou en PDF (Fichier, Télécharger). Les mises en forme complexes peuvent légèrement changer à la conversion : vérifiez le rendu avant d'envoyer.\n\n## À retenir\n\n- Google Workspace regroupe Drive, Docs, Sheets, Slides, Gmail, Agenda et Meet, en ligne.\n- Docs reprend styles, plan et table des matières, avec la collaboration en temps réel.\n- Modes Modification, Suggestion et Lecture ; commentaires avec mentions et attributions.\n- L'historique des versions permet de nommer et restaurer des versions.\n\n## Exercices\n\n### Exercice 1 — Organiser une relecture\n\nNadia veut faire relire un dossier de candidature par deux architectes et un partenaire extérieur, sans perdre le texte d'origine. Comment organise-t-elle la relecture dans Google Docs ?\n\n```solution-text\nElle nomme d'abord la version actuelle dans l'historique (« Avant relecture »). Elle partage le document\navec les trois personnes en droit « Commentateur » (ou « Éditeur » en leur demandant le mode Suggestion).\nLes relecteurs proposent leurs modifications en mode Suggestion et posent leurs questions en commentaires,\nen attribuant les tâches si besoin. Nadia accepte ou refuse chaque suggestion et résout les commentaires.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "51b27e93-f924-51a4-bef8-f770933ded1d",
+     "slug": "google-sheets",
+     "title": "Google Sheets et Forms",
+     "summary": "Formules, filtres, validation, questionnaires.",
+     "content_md": "## Google Sheets, le tableur en ligne\n\n**Google Sheets** fonctionne comme Excel : des cellules organisées en lignes (1, 2, 3…) et colonnes (A, B, C…), des formules et des graphiques. Son atout : plusieurs personnes remplissent le même tableau en même temps.\n\nNadia crée un tableau de suivi des chantiers partagé avec les architectes.\n\n## Les bases\n\n```text\n| A          | B           | C         | D        | E          |\n| Chantier   | Responsable | Budget    | Dépensé  | Reste      |\n| Maison Duval | Karim     | 180 000   | 120 000  | =C2-D2     |\n| École Jaurès | Sophie    | 850 000   | 310 000  | =C3-D3     |\n```\n\n- Une formule commence par **=** : `=C2-D2` calcule le reste.\n- On recopie une formule en tirant la **poignée** en bas à droite de la cellule : les références s'adaptent (C3-D3, C4-D4…).\n- Les fonctions usuelles : `=SOMME(C2:C10)`, `=MOYENNE(D2:D10)`, `=MAX()`, `=MIN()`, `=NB()`.\n\n## Rendre un tableau lisible et fiable\n\n- **Figer la première ligne** (Affichage, Figer, 1 ligne) pour garder les titres visibles en faisant défiler.\n- **Mettre en forme les nombres** (Format, Nombre, Devise) pour afficher 180 000 €.\n- **Filtrer** (Données, Créer un filtre) pour n'afficher que les chantiers de Karim.\n- La **mise en forme conditionnelle** (Format, Mise en forme conditionnelle) colore automatiquement en rouge les chantiers dont le reste est négatif.\n- La **validation des données** (Données, Validation des données) impose une liste déroulante (« En cours », « Terminé », « Suspendu ») pour éviter les saisies incohérentes.\n\n## Protéger les formules\n\nDans un tableau partagé, un collègue peut effacer une formule par erreur. **Données, Plages protégées** empêche la modification de certaines cellules (les formules), tout en laissant les autres modifiables.\n\n## Les questionnaires Google Forms\n\n**Google Forms** crée un questionnaire en ligne (inscription, satisfaction, sondage) dont les réponses arrivent automatiquement dans une feuille Sheets. Nadia l'utilise pour recueillir les inscriptions à l'inauguration. Si le questionnaire collecte des données personnelles, on informe les répondants de leur usage (RGPD).\n\n## Pour aller plus loin\n\nLa formation **Excel** de SMK Academy (gratuite) approfondit les formules, les tableaux croisés dynamiques et les graphiques ; ses principes s'appliquent aussi à Google Sheets.\n\n## À retenir\n\n- Sheets est un tableur collaboratif : cellules, formules commençant par =, recopie par la poignée.\n- Figer la ligne de titre, formater les nombres, filtrer, colorer avec la mise en forme conditionnelle.\n- Validation des données et plages protégées fiabilisent un tableau partagé.\n- Forms alimente automatiquement une feuille Sheets.\n\n## Exercices\n\n### Exercice 1 — Fiabiliser un tableau partagé\n\nDans le tableau de suivi des chantiers, des collègues écrivent le statut de façons différentes (« en cours », « En Cours », « EC ») et une formule de la colonne Reste a été effacée. Que met en place Nadia ?\n\n```solution-text\n1. Une validation des données sur la colonne Statut avec une liste déroulante fixe (En cours, Terminé,\n   Suspendu), puis correction des anciennes saisies.\n2. Restaurer la formule (ou utiliser l'historique des versions) et la recopier sur toute la colonne.\n3. Protéger la colonne Reste avec une plage protégée pour que seules certaines personnes puissent la modifier.\n4. Figer la ligne de titres et ajouter une mise en forme conditionnelle pour les restes négatifs.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "ac428713-bb8e-54ff-a9bf-a83d95c8d76a",
+     "slug": "google-drive",
+     "title": "Google Drive et le partage",
+     "summary": "Arborescence, rôles, sécurité.",
+     "content_md": "## Organiser Google Drive\n\n**Drive** stocke les fichiers en ligne. Sans organisation, il devient vite un fourre-tout. Nadia applique une arborescence simple, identique pour chaque projet :\n\n```text\nCabinet - Projets/\n  2026-Maison-Duval/\n    01-Contrat-et-devis/\n    02-Plans/\n    03-Comptes-rendus/\n    04-Photos-chantier/\n  2026-Ecole-Jaures/\n    ...\nCabinet - Administratif/\nCabinet - Modèles/\n```\n\nNuméroter les dossiers impose un ordre logique. Les **Drive partagés** (selon l'abonnement) appartiennent à l'équipe et non à une personne : les fichiers restent quand un salarié part.\n\n## Partager avec les bons droits\n\nBouton **Partager** : on ajoute des personnes ou des groupes, avec un rôle :\n\n| Rôle | Droits |\n|---|---|\n| **Lecteur** | Consulter |\n| **Commentateur** | Consulter et commenter |\n| **Éditeur** | Modifier, et selon les réglages partager |\n\nLe **partage par lien** (« Tous les utilisateurs disposant du lien ») est pratique mais risqué : quiconque obtient le lien accède au document. Pour des documents confidentiels (contrats, données personnelles), on partage **nommément**, avec le rôle minimal nécessaire.\n\n## Bonnes pratiques de partage\n\n- **Partager le lien** du document plutôt que d'envoyer une pièce jointe : tout le monde travaille sur la même version.\n- Définir une **date d'expiration** de l'accès pour un partenaire temporaire (selon l'abonnement).\n- **Vérifier régulièrement** qui a accès aux dossiers sensibles et retirer les accès inutiles (anciens prestataires).\n- Empêcher le téléchargement ou l'impression pour les lecteurs si nécessaire (paramètres de partage).\n\n## Rechercher\n\nLa barre de recherche de Drive trouve un fichier par son nom, mais aussi par son **contenu** (y compris le texte dans les PDF et parfois les images), son type ou son propriétaire. Des noms de fichiers clairs restent la meilleure aide.\n\n## Travailler hors connexion\n\nDocs, Sheets et Slides peuvent être utilisés **hors connexion** (option à activer dans les paramètres de Drive, avec le navigateur Chrome) : les modifications se synchronisent au retour de la connexion. **Drive pour ordinateur** synchronise des dossiers avec l'ordinateur.\n\n## À retenir\n\n- Une arborescence numérotée et identique par projet ; les Drive partagés appartiennent à l'équipe.\n- Lecteur, commentateur, éditeur : partager avec le rôle minimal nécessaire.\n- Le partage par lien est risqué pour les documents confidentiels ; préférez le partage nommé.\n- Partager des liens plutôt que des pièces jointes, revoir régulièrement les accès.\n\n## Exercices\n\n### Exercice 1 — Choisir les bons droits\n\nPour le projet Maison Duval, Nadia doit partager : (a) les plans avec le client, qui doit pouvoir poser des questions ; (b) les comptes rendus avec le bureau d'études qui les complète ; (c) le contrat signé avec le comptable du cabinet. Quels rôles attribue-t-elle et comment partage-t-elle ?\n\n```solution-text\n(a) Client : rôle Commentateur sur le dossier Plans, partage nommé avec son adresse email.\n(b) Bureau d'études : rôle Éditeur sur le dossier Comptes rendus, partage nommé, avec une date\n    d'expiration à la fin du chantier si l'abonnement le permet.\n(c) Comptable : rôle Lecteur sur le contrat, partage nommé (jamais par lien public, document confidentiel).\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "24df5b2d-6e35-5b24-a2fc-d7ea09b612c4",
+    "title": "Quiz — Google Workspace",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "dbc94e05-cc07-563a-9963-bd50a6037fa4",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel est l'atout principal de Google Docs ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f80b2b62-6ba4-5074-a87b-8901f99ff5df",
+        "position": 1,
+        "label": "Il fonctionne sans Internet uniquement"
+       },
+       {
+        "id": "8176d442-9721-5bdd-b9f0-18e0df78ba0f",
+        "position": 2,
+        "label": "La collaboration en temps réel"
+       },
+       {
+        "id": "032d1d4c-3cb2-5760-9127-c902888cc27b",
+        "position": 3,
+        "label": "Il n'a pas de styles"
+       },
+       {
+        "id": "c8c851de-40df-58f9-bea4-d85ed9bd620d",
+        "position": 4,
+        "label": "Il est réservé aux Mac"
+       }
+      ],
+      "correct": [
+       "8176d442-9721-5bdd-b9f0-18e0df78ba0f"
+      ],
+      "explanation": "Plusieurs personnes écrivent simultanément dans le même document, toujours à jour."
+     },
+     {
+      "id": "6d628db2-2cbc-5b85-b152-2fd7dc679d9d",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel mode de Docs équivaut au suivi des modifications ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f8f1f040-d015-550f-8949-495061a5e97c",
+        "position": 1,
+        "label": "Modification"
+       },
+       {
+        "id": "740d6702-9b04-58c2-9bc1-a3603977943b",
+        "position": 2,
+        "label": "Suggestion"
+       },
+       {
+        "id": "28a7a338-f0b7-50b9-bcf1-79ce279c441d",
+        "position": 3,
+        "label": "Lecture"
+       },
+       {
+        "id": "87cff556-1d93-5781-9175-2962676e7c42",
+        "position": 4,
+        "label": "Plan"
+       }
+      ],
+      "correct": [
+       "740d6702-9b04-58c2-9bc1-a3603977943b"
+      ],
+      "explanation": "En mode Suggestion, les modifications sont proposées et l'auteur les accepte ou les refuse."
+     },
+     {
+      "id": "73496b5a-34f4-5675-b640-af7f0f1bde70",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que permet l'historique des versions ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7a42027e-c9e2-5ce2-9d34-67ac05d11a20",
+        "position": 1,
+        "label": "Supprimer le document"
+       },
+       {
+        "id": "9ad12741-ac05-5b98-b2aa-480bfba8c931",
+        "position": 2,
+        "label": "Voir, nommer et restaurer les versions antérieures"
+       },
+       {
+        "id": "a66c32c9-0734-50fb-9196-cc1a29945d14",
+        "position": 3,
+        "label": "Changer de langue"
+       },
+       {
+        "id": "28d0f82d-2313-5152-8457-dee72d0dbd35",
+        "position": 4,
+        "label": "Imprimer"
+       }
+      ],
+      "correct": [
+       "9ad12741-ac05-5b98-b2aa-480bfba8c931"
+      ],
+      "explanation": "Il remplace les fichiers « v3_final_DEF » et permet de revenir en arrière."
+     },
+     {
+      "id": "645e1bc2-9750-5fba-a8e1-083f8708dc3b",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Par quel caractère commence une formule dans Sheets ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d16b8cec-2cf5-551c-8db0-1289f471b998",
+        "position": 1,
+        "label": "#"
+       },
+       {
+        "id": "937367ae-72f8-57c1-be04-e7666cc8c2ee",
+        "position": 2,
+        "label": "="
+       },
+       {
+        "id": "37ef61cf-c129-54e0-bcb2-77c901a0eb55",
+        "position": 3,
+        "label": "@"
+       },
+       {
+        "id": "c7add512-774d-5a61-99ce-41f095cffef4",
+        "position": 4,
+        "label": "$"
+       }
+      ],
+      "correct": [
+       "937367ae-72f8-57c1-be04-e7666cc8c2ee"
+      ],
+      "explanation": "Une formule commence toujours par le signe égal."
+     },
+     {
+      "id": "f422ad35-1a29-5edf-92a9-223f165b6981",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Que calcule =SOMME(C2:C10) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cde5b29f-6d30-5d26-a626-03452b8bf84f",
+        "position": 1,
+        "label": "La moyenne"
+       },
+       {
+        "id": "04a7f8ed-067a-533f-9a95-d4586d93b6d1",
+        "position": 2,
+        "label": "La somme des cellules C2 à C10"
+       },
+       {
+        "id": "3d239d9a-1b8c-575e-bb40-2165a4bfe846",
+        "position": 3,
+        "label": "Le maximum"
+       },
+       {
+        "id": "028b46a8-27b4-537f-9706-cfa03ae3745e",
+        "position": 4,
+        "label": "Le nombre de cellules"
+       }
+      ],
+      "correct": [
+       "04a7f8ed-067a-533f-9a95-d4586d93b6d1"
+      ],
+      "explanation": "SOMME additionne les valeurs de la plage indiquée."
+     },
+     {
+      "id": "a4fd5bc1-9e85-596f-ac33-3b4c841db680",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Comment fiabiliser un tableau partagé ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e963c127-6aca-5da9-a871-b80bbd4f94b8",
+        "position": 1,
+        "label": "Validation des données (listes déroulantes)"
+       },
+       {
+        "id": "87b51474-b023-5940-8c51-1170935aff18",
+        "position": 2,
+        "label": "Plages protégées pour les formules"
+       },
+       {
+        "id": "cd0d38ae-5df5-58f3-8ca1-9b88ed3b1682",
+        "position": 3,
+        "label": "Figer la ligne de titres"
+       },
+       {
+        "id": "b5295a4e-c20b-51e6-a3ac-96dedf9b644b",
+        "position": 4,
+        "label": "Laisser chacun écrire comme il veut"
+       }
+      ],
+      "correct": [
+       "e963c127-6aca-5da9-a871-b80bbd4f94b8",
+       "87b51474-b023-5940-8c51-1170935aff18",
+       "cd0d38ae-5df5-58f3-8ca1-9b88ed3b1682"
+      ],
+      "explanation": "Listes déroulantes, protection des formules et ligne figée évitent erreurs et incohérences."
+     },
+     {
+      "id": "4f458fc3-b24b-5720-8730-749aa945a19f",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Où arrivent les réponses d'un Google Forms ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d8570442-453b-5df2-b803-c2a4fa7125d7",
+        "position": 1,
+        "label": "Dans un email uniquement"
+       },
+       {
+        "id": "cf59f72b-5cab-5541-a598-be74dfbfa5b6",
+        "position": 2,
+        "label": "Dans une feuille Google Sheets"
+       },
+       {
+        "id": "32e90d8b-fe71-513a-8830-3e8cf9ccdadd",
+        "position": 3,
+        "label": "Sur papier"
+       },
+       {
+        "id": "d5de869f-31f8-5293-b748-4797f7534fc7",
+        "position": 4,
+        "label": "Nulle part"
+       }
+      ],
+      "correct": [
+       "cf59f72b-5cab-5541-a598-be74dfbfa5b6"
+      ],
+      "explanation": "Forms alimente automatiquement une feuille Sheets."
+     },
+     {
+      "id": "528934ca-d0df-58ef-aa3f-c61b44772984",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Pour un document confidentiel, comment partager ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ab0feddb-e92a-528e-bf15-51e8ee6f3511",
+        "position": 1,
+        "label": "Par lien public"
+       },
+       {
+        "id": "9be6b880-851b-53c3-bb5b-ed0884b70394",
+        "position": 2,
+        "label": "Nommément, avec le rôle minimal nécessaire"
+       },
+       {
+        "id": "d1b7adef-46a7-522d-a2e4-9ce8b305ee14",
+        "position": 3,
+        "label": "Sur un réseau social"
+       },
+       {
+        "id": "015d87c0-eb7c-5b7c-b43a-c48f3ab5df26",
+        "position": 4,
+        "label": "Par clé USB non chiffrée"
+       }
+      ],
+      "correct": [
+       "9be6b880-851b-53c3-bb5b-ed0884b70394"
+      ],
+      "explanation": "Le partage par lien donne accès à quiconque obtient le lien."
+     },
+     {
+      "id": "5432c46f-0697-583a-95d4-61235a35b88b",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quel rôle permet de consulter et commenter sans modifier ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8837ffd9-e2e0-5bd5-a96c-68204729f3a9",
+        "position": 1,
+        "label": "Lecteur"
+       },
+       {
+        "id": "40c1bcda-3127-5972-b2ac-8f2aeb8c5b4e",
+        "position": 2,
+        "label": "Commentateur"
+       },
+       {
+        "id": "20ee0cd6-7f72-5ef6-9749-336518912d01",
+        "position": 3,
+        "label": "Éditeur"
+       },
+       {
+        "id": "bfe339e3-b3da-5fdb-b2a9-1d22826c9053",
+        "position": 4,
+        "label": "Propriétaire"
+       }
+      ],
+      "correct": [
+       "40c1bcda-3127-5972-b2ac-8f2aeb8c5b4e"
+      ],
+      "explanation": "Le commentateur peut ajouter des commentaires sans modifier le contenu."
+     },
+     {
+      "id": "c4537c09-4d27-5b89-993f-545385907c06",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Pourquoi utiliser un Drive partagé d'équipe ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bae8cf9c-ef9a-515f-adaa-ae8b7b0b1706",
+        "position": 1,
+        "label": "Pour payer moins"
+       },
+       {
+        "id": "a781ce32-3215-5968-bc36-96e2925b788e",
+        "position": 2,
+        "label": "Les fichiers appartiennent à l'équipe et restent quand un salarié part"
+       },
+       {
+        "id": "f59ae24e-1f1b-5e76-b80d-f77297b3553b",
+        "position": 3,
+        "label": "Pour supprimer l'historique"
+       },
+       {
+        "id": "9e0ac89e-5b93-5b57-b37d-8f952f2613f5",
+        "position": 4,
+        "label": "Pour travailler sans Internet"
+       }
+      ],
+      "correct": [
+       "a781ce32-3215-5968-bc36-96e2925b788e"
+      ],
+      "explanation": "Dans un Drive personnel, les fichiers dépendent de leur propriétaire."
+     }
+    ]
+   }
+  },
+  {
+   "id": "d16a965b-34c1-56ab-ab57-b5ea3b7e9ae2",
+   "position": 5,
+   "title": "Organisation et productivité",
+   "description": "Emails, agenda, raccourcis, sécurité et mini-projet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "d88301df-71c8-58a2-bdd5-42922dc40066",
+     "slug": "emails",
+     "title": "Maîtriser ses emails",
+     "summary": "Rédaction, tri, règles, sécurité.",
+     "content_md": "## Gérer ses emails\n\nLa boîte de réception déborde vite. Quelques règles permettent de garder le contrôle, avec Outlook comme avec Gmail.\n\n## Écrire un email efficace\n\n- Un **objet précis** : « Maison Duval - validation des menuiseries avant vendredi » plutôt que « Question ».\n- **Une demande par email**, formulée dès les premières lignes.\n- Des paragraphes courts, une formule de politesse adaptée.\n- **À** pour les personnes qui doivent agir, **Cc** pour celles qui sont simplement informées, **Cci** pour masquer les adresses lors d'un envoi à plusieurs personnes externes qui ne se connaissent pas (obligatoire pour ne pas divulguer les adresses de clients entre eux).\n- Vérifier les **pièces jointes** et les **destinataires** avant d'envoyer.\n\n## Traiter sa boîte de réception\n\nUne méthode simple : à la lecture, chaque email reçoit une décision immédiate.\n\n| Situation | Action |\n|---|---|\n| Moins de deux minutes | Traiter tout de suite |\n| Demande plus longue | Transformer en tâche avec une date |\n| À déléguer | Transférer avec une consigne claire |\n| Pour information | Archiver |\n| Inutile | Supprimer ou se désabonner |\n\nL'objectif : une boîte de réception qui ne contient que ce qui reste à traiter.\n\n## Dossiers, libellés et règles\n\n- **Outlook** utilise des dossiers et des catégories de couleur ; **Gmail** des libellés (un email peut en avoir plusieurs).\n- Les **règles** (Outlook) ou **filtres** (Gmail) classent automatiquement : tous les emails du bureau d'études Structura vont dans le dossier du projet, les newsletters dans un dossier « À lire ».\n- La **recherche** est souvent plus rapide que le classement fin : `from:structura` ou `has:attachment` dans Gmail.\n\n## Les emails et la sécurité\n\nL'email est le premier vecteur d'attaques. Méfiez-vous de :\n\n- un expéditeur inhabituel ou une adresse légèrement différente (`smk-academv.fr`) ;\n- une urgence inhabituelle (« virement à faire aujourd'hui, confidentiel ») ;\n- un lien ou une pièce jointe inattendus.\n\nEn cas de doute, vérifiez par **un autre canal** (téléphone au numéro habituel) et signalez l'email au service informatique. Une demande de changement de coordonnées bancaires par email doit toujours être vérifiée par téléphone : c'est une fraude très répandue.\n\n## À retenir\n\n- Objet précis, une demande par email, À pour agir, Cc pour informer, Cci pour masquer les adresses.\n- Chaque email reçoit une décision : traiter, planifier, déléguer, archiver, supprimer.\n- Dossiers, libellés et règles classent automatiquement ; la recherche fait gagner du temps.\n- Méfiance face aux expéditeurs suspects, à l'urgence et aux demandes de virement : vérifier par un autre canal.\n\n## Exercices\n\n### Exercice 1 — Rédiger un email\n\nNadia doit demander à trois entreprises du chantier de l'école leurs attestations d'assurance avant le 20 mars, sans que chaque entreprise voie les adresses des autres. Rédigez l'objet et indiquez comment elle remplit les destinataires.\n\n```solution-text\nObjet : « École Jaurès - attestation d'assurance à transmettre avant le 20 mars ».\nElle met sa propre adresse (ou celle du cabinet) dans le champ À et les trois entreprises en Cci, pour\nqu'aucune ne voie les adresses des autres. Le message commence par la demande et la date limite, puis\nprécise le format attendu (PDF) et le contact en cas de question.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "a1b1f6f7-d7ad-5c0b-8065-bca8436efee9",
+     "slug": "agenda-raccourcis",
+     "title": "Agenda, raccourcis et sécurité",
+     "summary": "Réunions, raccourcis, sauvegarde, IA intégrée.",
+     "content_md": "## L'agenda, outil d'organisation\n\nOutlook et Google Agenda permettent de planifier des réunions, mais aussi de **bloquer du temps** pour les tâches importantes. Nadia réserve chaque matin une plage de 9 h à 10 h 30 sans réunion pour rédiger les comptes rendus.\n\n## Planifier une réunion efficace\n\n- Vérifier les **disponibilités** des participants (l'assistant de planification d'Outlook, « Trouver un horaire » dans Google Agenda).\n- Indiquer un **objet clair** et un **ordre du jour** dans l'invitation.\n- Ajouter le **lien de visioconférence** (Teams, Meet) et le lieu.\n- Joindre ou lier les **documents** à lire avant.\n- Prévoir des réunions plus courtes (25 ou 50 minutes) pour laisser une pause entre deux rendez-vous.\n\n## Partager son agenda\n\nOn peut partager son agenda avec ses collègues : en **disponibilité seulement** (occupé ou libre) ou avec le **détail** des rendez-vous. Pour une assistante qui gère l'agenda d'un associé, une **délégation** permet de créer et modifier des rendez-vous en son nom.\n\n## Les raccourcis qui font gagner du temps\n\n| Action | Windows | Mac |\n|---|---|---|\n| Copier / coller | Ctrl + C / Ctrl + V | Cmd + C / Cmd + V |\n| Annuler | Ctrl + Z | Cmd + Z |\n| Enregistrer | Ctrl + S | Cmd + S |\n| Rechercher | Ctrl + F | Cmd + F |\n| Changer de fenêtre | Alt + Tab | Cmd + Tab |\n| Verrouiller l'ordinateur | Windows + L | Ctrl + Cmd + Q |\n| Capture d'une zone d'écran | Windows + Maj + S | Cmd + Maj + 4 |\n| Rouvrir un onglet fermé du navigateur | Ctrl + Maj + T | Cmd + Maj + T |\n\nVerrouiller son poste dès qu'on s'absente (Windows + L) est un réflexe de sécurité simple et important.\n\n## Sauvegarder et protéger ses fichiers\n\n- Les fichiers stockés **en ligne** (OneDrive, Drive, SharePoint) sont sauvegardés et accessibles partout ; un fichier uniquement sur le bureau de l'ordinateur peut être perdu en cas de panne ou de vol.\n- Utiliser des **mots de passe** forts et différents, idéalement avec un gestionnaire de mots de passe, et activer la **double authentification**.\n- Ne jamais stocker de données sensibles sur une clé USB non chiffrée.\n- Respecter la politique de l'entreprise sur les outils autorisés.\n\n## L'IA dans les outils bureautiques\n\nMicrosoft 365 et Google Workspace intègrent désormais des assistants d'IA (Copilot, Gemini) qui peuvent résumer un document, proposer un brouillon ou analyser un tableau. Ils s'utilisent avec les mêmes précautions que tout assistant d'IA : relecture, vérification des faits et respect des données. La formation gratuite **L'IA au travail** de SMK Academy détaille ces bonnes pratiques.\n\n## À retenir\n\n- L'agenda sert aussi à bloquer du temps pour les tâches importantes.\n- Une invitation contient objet, ordre du jour, lien, lieu et documents ; des réunions plus courtes.\n- Les raccourcis font gagner du temps ; verrouiller son poste en s'absentant.\n- Stocker en ligne, mots de passe forts, double authentification ; IA intégrée utilisée avec précaution.\n\n## Exercices\n\n### Exercice 1 — Préparer une invitation\n\nNadia organise une réunion de 45 minutes avec le client Duval, un architecte et le bureau d'études pour valider les menuiseries. Rédigez le contenu de l'invitation.\n\n```solution-text\nObjet : « Maison Duval - validation des menuiseries ».\nDurée : 45 minutes (avec visioconférence Teams ou Meet si besoin, et adresse du cabinet).\nOrdre du jour : 1) présentation des trois options de menuiseries (15 min) ; 2) questions du client (15 min) ;\n3) décision et calendrier de commande (15 min).\nÀ lire avant : lien vers le comparatif des menuiseries dans le dossier Drive du projet.\nParticipants vérifiés avec l'outil de recherche de disponibilités.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "949b67ca-0a05-582b-a108-261267708518",
+     "slug": "mini-projet",
+     "title": "Mini-projet : le dossier d'un projet",
+     "summary": "Document, publipostage, présentation, partage.",
+     "content_md": "## Le mini-projet\n\nVous allez produire le **dossier complet d'un petit projet** avec les outils vus dans la formation. Choisissez un projet réel (événement, projet professionnel, association) ou celui de Nadia : l'inauguration des nouveaux locaux du cabinet. Comptez environ deux heures.\n\n## Étape 1 : le document Word ou Docs\n\nRédigez un dossier de présentation de trois à cinq pages :\n\n- page de garde ;\n- styles de titres (Titre 1, Titre 2) appliqués partout ;\n- table des matières automatique ;\n- un tableau (programme ou budget) avec ligne d'en-tête ;\n- en-tête avec le nom du projet et pied de page avec numéros de page ;\n- export final en PDF.\n\n## Étape 2 : le publipostage\n\nPréparez une source de données de cinq invités (civilité, prénom, nom, adresse) et une lettre d'invitation avec champs de fusion. Vérifiez l'aperçu des résultats.\n\n## Étape 3 : la présentation\n\nCréez une présentation de cinq diapositives :\n\n- titres-messages ;\n- un graphique ou un schéma ;\n- notes du présentateur ;\n- cohérence grâce au masque ou au modèle.\n\n## Étape 4 : la collaboration\n\nDans Google Drive :\n\n- créez l'arborescence du projet avec des dossiers numérotés ;\n- partagez le document avec un relecteur en mode Suggestion ;\n- créez un tableau Sheets de suivi des tâches avec une liste déroulante de statuts et une ligne figée ;\n- nommez une version dans l'historique.\n\n## Étape 5 : l'organisation\n\nRédigez l'email d'invitation à une réunion de préparation (objet précis, ordre du jour, lien vers les documents) et listez trois règles de sécurité que vous appliquerez.\n\n## À retenir\n\n- Un dossier professionnel combine document structuré, publipostage, présentation et collaboration.\n- Les styles, modèles et outils de partage font gagner du temps et évitent les erreurs.\n- L'organisation des fichiers et des emails complète la maîtrise des outils.\n\n## Corrigé indicatif\n\n```solution-text\nUn dossier réussi contient : un document avec styles de titres cohérents, table des matières à jour,\ntableau avec ligne d'en-tête, en-tête et numéros de page, exporté en PDF ; une fusion qui produit cinq\nlettres correctes (formule d'appel adaptée, codes postaux intacts) ; cinq diapositives avec titres-messages,\npeu de texte, un visuel et des notes ; une arborescence Drive numérotée, un partage nommé avec le bon rôle,\nun tableau Sheets fiabilisé (liste déroulante, ligne figée) et une version nommée ; un email d'invitation\ncomplet. Erreurs fréquentes : titres mis en forme à la main, partage par lien public, diapositives trop chargées.\n```\n\nBravo : vous maîtrisez maintenant les outils bureautiques essentiels du travail quotidien.",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "7f3e341a-db18-5bea-acf1-87b35d77f24f",
+    "title": "Quiz — Organisation et productivité",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "4857c30e-494c-52d9-b976-c73e722adc7d",
+      "position": 1,
+      "kind": "single",
+      "prompt": "À quoi sert le champ Cci ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "73c5e96c-4b64-54fa-a026-f2a0c938f58a",
+        "position": 1,
+        "label": "À mettre en copie visible"
+       },
+       {
+        "id": "ed68c2ed-6aab-52ab-b3f2-b67e7ed979f8",
+        "position": 2,
+        "label": "À masquer les adresses des destinataires entre eux"
+       },
+       {
+        "id": "a0e96d71-bcc0-5888-ba83-bb3a4fca2670",
+        "position": 3,
+        "label": "À signer l'email"
+       },
+       {
+        "id": "8c4ad10a-4b69-5e0d-a2a3-a9b36a9d629e",
+        "position": 4,
+        "label": "À programmer l'envoi"
+       }
+      ],
+      "correct": [
+       "ed68c2ed-6aab-52ab-b3f2-b67e7ed979f8"
+      ],
+      "explanation": "Cci évite de divulguer les adresses de destinataires externes qui ne se connaissent pas."
+     },
+     {
+      "id": "5982d05e-eb8e-53a0-b713-bd852ca5c9a1",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Un email demande moins de deux minutes de travail. Que faire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bc234109-dd56-53c7-8600-4727cf357807",
+        "position": 1,
+        "label": "Le traiter tout de suite"
+       },
+       {
+        "id": "d9b7e7ba-989f-5f60-a105-a37a7bdae044",
+        "position": 2,
+        "label": "Le garder dans la boîte de réception"
+       },
+       {
+        "id": "e76eac99-d88e-5791-9ed5-2b320eedad38",
+        "position": 3,
+        "label": "Le transférer à tous"
+       },
+       {
+        "id": "ffa5e3aa-6f6d-57cc-a1be-ea4a912739fa",
+        "position": 4,
+        "label": "L'imprimer"
+       }
+      ],
+      "correct": [
+       "bc234109-dd56-53c7-8600-4727cf357807"
+      ],
+      "explanation": "Traiter immédiatement ce qui est court évite l'accumulation."
+     },
+     {
+      "id": "9e6cf12a-cae7-599c-91bd-e1e76678bdec",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quels signaux doivent alerter dans un email ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "776ee95e-1381-577e-8428-3ca331353a0d",
+        "position": 1,
+        "label": "Une adresse d'expéditeur légèrement différente"
+       },
+       {
+        "id": "ad4f3009-8176-5219-b630-a33705e96ae9",
+        "position": 2,
+        "label": "Une urgence inhabituelle"
+       },
+       {
+        "id": "37c960bb-7a4b-5621-b920-1b8818c72e13",
+        "position": 3,
+        "label": "Un lien ou une pièce jointe inattendus"
+       },
+       {
+        "id": "a6757fbf-c416-5bfc-ab0c-ad347d9570f7",
+        "position": 4,
+        "label": "Un objet précis d'un collègue connu"
+       }
+      ],
+      "correct": [
+       "776ee95e-1381-577e-8428-3ca331353a0d",
+       "ad4f3009-8176-5219-b630-a33705e96ae9",
+       "37c960bb-7a4b-5621-b920-1b8818c72e13"
+      ],
+      "explanation": "Ces signaux sont typiques des tentatives d'hameçonnage."
+     },
+     {
+      "id": "4e226798-1aa9-5d48-876e-975bca470ca6",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Une demande de changement de coordonnées bancaires arrive par email. Que faire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bfb96081-d4fd-5d81-b0ec-345661cd6f56",
+        "position": 1,
+        "label": "L'appliquer immédiatement"
+       },
+       {
+        "id": "c6146fdf-a48d-5251-960a-29fdf02d0cba",
+        "position": 2,
+        "label": "Vérifier par téléphone au numéro habituel"
+       },
+       {
+        "id": "95882922-c7a9-5e78-8aaa-d3339d8796d1",
+        "position": 3,
+        "label": "Répondre à l'email pour confirmer"
+       },
+       {
+        "id": "ff836731-c5a5-5198-9ca4-b6ecb8523991",
+        "position": 4,
+        "label": "L'ignorer sans prévenir"
+       }
+      ],
+      "correct": [
+       "c6146fdf-a48d-5251-960a-29fdf02d0cba"
+      ],
+      "explanation": "C'est une fraude répandue : on vérifie toujours par un autre canal connu."
+     },
+     {
+      "id": "4e742039-cdf3-554b-9c76-3a8e23516cf0",
+      "position": 5,
+      "kind": "single",
+      "prompt": "À quoi sert une règle (Outlook) ou un filtre (Gmail) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0e6049f1-7ad3-5c44-a82f-004d1ad8410c",
+        "position": 1,
+        "label": "À supprimer la boîte"
+       },
+       {
+        "id": "46200682-936f-51fc-ab8b-0ec48c599e5e",
+        "position": 2,
+        "label": "À classer automatiquement les emails"
+       },
+       {
+        "id": "cf0f0d14-2f51-5eb0-be8f-5412e572707c",
+        "position": 3,
+        "label": "À écrire plus vite"
+       },
+       {
+        "id": "aa9fd49a-f377-5967-aa67-b5a3ee238838",
+        "position": 4,
+        "label": "À changer de mot de passe"
+       }
+      ],
+      "correct": [
+       "46200682-936f-51fc-ab8b-0ec48c599e5e"
+      ],
+      "explanation": "Les règles trient les emails entrants selon leur expéditeur ou leur contenu."
+     },
+     {
+      "id": "25552c43-c39c-5902-bd88-264475093a39",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quel raccourci verrouille un ordinateur Windows ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1c06369c-3282-580e-b339-bf5ced51abff",
+        "position": 1,
+        "label": "Windows + L"
+       },
+       {
+        "id": "87897482-652f-5005-b6ed-7c6f944c7b56",
+        "position": 2,
+        "label": "Ctrl + S"
+       },
+       {
+        "id": "63b27803-b78e-502d-8c6b-a8f0a24290f4",
+        "position": 3,
+        "label": "Alt + F4"
+       },
+       {
+        "id": "f70703de-e3a5-582d-ae0c-861d5e7a4af7",
+        "position": 4,
+        "label": "Ctrl + Z"
+       }
+      ],
+      "correct": [
+       "1c06369c-3282-580e-b339-bf5ced51abff"
+      ],
+      "explanation": "Verrouiller son poste dès qu'on s'absente est un réflexe de sécurité essentiel."
+     },
+     {
+      "id": "37022bd4-1e29-54dd-a759-a9e5fc6382af",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que doit contenir une invitation à une réunion ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cfe8c63e-1215-5341-a467-a5c310b2c9d0",
+        "position": 1,
+        "label": "Uniquement l'heure"
+       },
+       {
+        "id": "d0a2fb99-0464-57c4-8398-d0629112ae92",
+        "position": 2,
+        "label": "Objet, ordre du jour, lien ou lieu et documents"
+       },
+       {
+        "id": "89cb6778-0a80-528b-b191-56c0ce975cd5",
+        "position": 3,
+        "label": "Un long historique"
+       },
+       {
+        "id": "29eb7c1d-0209-5381-9311-63a0d7d81065",
+        "position": 4,
+        "label": "Rien de particulier"
+       }
+      ],
+      "correct": [
+       "d0a2fb99-0464-57c4-8398-d0629112ae92"
+      ],
+      "explanation": "Une invitation complète permet aux participants de préparer la réunion."
+     },
+     {
+      "id": "a4e54d40-01c0-5bd6-976b-4946d9087d83",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Pourquoi stocker ses fichiers en ligne plutôt que sur le bureau de l'ordinateur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "da480b3c-f94e-5d03-8a17-19497fafd5f8",
+        "position": 1,
+        "label": "Ils sont sauvegardés et accessibles partout"
+       },
+       {
+        "id": "54767abe-b2cd-5b8a-82f3-fee8768b5be8",
+        "position": 2,
+        "label": "C'est plus lent"
+       },
+       {
+        "id": "6a15da73-8cc4-53bf-855e-f363b5c17847",
+        "position": 3,
+        "label": "C'est interdit"
+       },
+       {
+        "id": "4cebaab4-323f-535b-90c0-38fb9c222d62",
+        "position": 4,
+        "label": "Pour économiser l'écran"
+       }
+      ],
+      "correct": [
+       "da480b3c-f94e-5d03-8a17-19497fafd5f8"
+      ],
+      "explanation": "Un fichier uniquement local peut être perdu en cas de panne ou de vol."
+     },
+     {
+      "id": "bf95bd76-a163-5de0-8ab7-55da495d3500",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quel raccourci rouvre un onglet fermé dans le navigateur (Windows) ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4beddef5-4eae-5274-b824-a63fd39f2f6b",
+        "position": 1,
+        "label": "Ctrl + Maj + T"
+       },
+       {
+        "id": "399f7c68-de8d-56ea-8004-930346e591c3",
+        "position": 2,
+        "label": "Ctrl + W"
+       },
+       {
+        "id": "abe9e09a-c460-5288-bcd0-e500128905f9",
+        "position": 3,
+        "label": "Alt + Tab"
+       },
+       {
+        "id": "7ef1c57f-d941-55d4-8d08-0dc72422c4a2",
+        "position": 4,
+        "label": "Ctrl + N"
+       }
+      ],
+      "correct": [
+       "4beddef5-4eae-5274-b824-a63fd39f2f6b"
+      ],
+      "explanation": "Ctrl + Maj + T rouvre le dernier onglet fermé."
+     },
+     {
+      "id": "7e88a00a-e4e4-59fd-9c51-3c8871e8ead8",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Les assistants d'IA intégrés aux outils bureautiques dispensent de relire les documents produits.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "83ee9db7-2203-5e1f-b8d8-2f93a38fb3b6",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "1e513105-3cec-5bfe-b759-14398d7fa181",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "1e513105-3cec-5bfe-b759-14398d7fa181"
+      ],
+      "explanation": "Faux : relecture, vérification des faits et respect des données restent indispensables."
+     }
+    ]
+   }
+  }
+ ]
+}
