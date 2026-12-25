@@ -189,8 +189,8 @@ commerce-international, management, ressources-humaines, prise-de-parole, gestio
 design-graphique, video-courte, accueil-tourisme, fle-debutant) : `scripts/validate_course.py` OK (5 modules ×
 3 leçons de 2 500 à 16 000 caractères, sections « À retenir » et « Exercices », 10 questions par module dont au
 moins une à choix multiples, explications ≥ 30 caractères, aucun marqueur de brouillon), 55 tests Vitest OK ;
-import automatique confirmé en base pour 21 formations (status published, 5 modules, 15 leçons chacune) ;
-fle-debutant poussée en dernier, import à confirmer après le déploiement Render.
+import automatique confirmé en base pour les 22 formations (status published, 5 modules, 15 leçons
+chacune) ; plus aucune formation « Bientôt disponible » (77 formations publiées).
 **Non exécutés** : relecture humaine des contenus (droit, fiscalité, santé : les leçons renvoient vers les sites
 officiels car les taux et seuils évoluent) ; parcours complet sur le site Render pour ces formations (le bac à
 sable ne joint pas onrender.com).
