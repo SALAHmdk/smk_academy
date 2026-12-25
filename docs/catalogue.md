@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-72 formations publiées. 6 gratuites en entier, 66 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+73 formations publiées. 6 gratuites en entier, 67 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -655,3 +655,11 @@ Débouchés visés : .
 - Prérequis : Savoir modifier le contenu d'un site (CMS comme WordPress, Shopify ou équivalent)
 - Programme : 1. Comprendre la recherche → 2. Contenus et pages → 3. SEO technique → 4. Popularité et local → 5. Mesurer et piloter
 - Compétences acquises : Comprendre le fonctionnement des moteurs de recherche; Choisir ses mots-clés selon l'intention de recherche; Optimiser une page et créer des contenus utiles; Corriger les problèmes techniques et développer sa popularité; Réussir son référencement local et suivre son positionnement
+
+### Lancer une boutique en ligne
+
+- Statut : **Premium** — module de découverte offert : « Préparer son projet »
+- Niveau : Débutant · durée estimée : 8 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Préparer son projet → 2. Construire sa vitrine → 3. Paiement, livraison et retours → 4. Le cadre légal → 5. Vendre et grandir
+- Compétences acquises : Valider son offre et choisir sa plateforme e-commerce; Construire un catalogue et des fiches produits efficaces; Gérer paiements, livraisons et retours; Respecter les obligations légales de la vente en ligne; Générer ses premières ventes et piloter sa boutique

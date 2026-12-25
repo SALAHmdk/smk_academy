@@ -1,0 +1,1906 @@
+{
+ "course": {
+  "slug": "e-commerce",
+  "title": "Lancer une boutique en ligne",
+  "subtitle": "Du produit à la première vente.",
+  "description": "Lancez votre boutique en ligne étape par étape : valider son offre, choisir sa plateforme, construire un catalogue attractif, rédiger des fiches produits qui convertissent, encaisser les paiements, organiser la livraison et les retours, respecter les obligations légales, attirer ses premiers clients et piloter ses ventes. Vous suivez Inès, céramiste qui crée sa boutique. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 480,
+  "objectives": [
+   "Valider son offre et choisir sa plateforme e-commerce",
+   "Construire un catalogue et des fiches produits efficaces",
+   "Gérer paiements, livraisons et retours",
+   "Respecter les obligations légales de la vente en ligne",
+   "Générer ses premières ventes et piloter sa boutique"
+  ],
+  "prerequisites": [
+   "Aucun prérequis"
+  ],
+  "is_premium": true,
+  "position": 77,
+  "status": "published",
+  "id": "4b76591e-4963-53ad-8d44-d8c67f225771",
+  "category_slug": "marketing-digital",
+  "topic": "E-commerce",
+  "cover_label": "Shop"
+ },
+ "modules": [
+  {
+   "id": "ee4c40b3-9479-5a56-bed0-5fe56c79d371",
+   "position": 1,
+   "title": "Préparer son projet",
+   "description": "Modèles de vente, validation de l'offre et choix de la plateforme.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "dd3ff2e3-25c5-5c81-8020-d56f111a483c",
+     "slug": "ecommerce",
+     "title": "Le e-commerce aujourd'hui",
+     "summary": "Modèles, défis, étapes.",
+     "content_md": "## Le e-commerce aujourd'hui\n\nLe **commerce en ligne** (e-commerce) permet de vendre des produits ou des services sur Internet, à des clients de toute la France ou du monde, 24 heures sur 24. Pour une artisane comme Inès, c'est l'occasion de toucher bien plus de clients que ceux qui passent dans son atelier.\n\n## Les modèles de vente en ligne\n\n| Modèle | Principe | Exemple |\n|---|---|---|\n| **Boutique en propre** | Son propre site de vente | Terre d'Inès sur une plateforme e-commerce |\n| **Place de marché** | Vendre sur une plateforme qui rassemble de nombreux vendeurs | Plateformes généralistes ou spécialisées dans l'artisanat |\n| **Réseaux sociaux** | Vendre via les fonctionnalités boutique des réseaux | Boutique Instagram |\n| **Dropshipping** | Vendre des produits expédiés directement par un fournisseur, sans stock | Peu adapté à l'artisanat, marges faibles, contrôle qualité difficile |\n| **Abonnement** | Livraisons régulières | Box mensuelle |\n\nInès combine une **boutique en propre** (son image, ses marges, ses clients) et une **place de marché spécialisée** dans l'artisanat pour gagner en visibilité au démarrage.\n\n## Les avantages et les défis\n\n**Avantages** : accès à un large marché, ouverture permanente, coûts de démarrage limités par rapport à une boutique physique, données sur les clients.\n\n**Défis** :\n\n- **attirer** des visiteurs : un site sans trafic ne vend pas ;\n- **convaincre** sans que le client puisse toucher le produit ;\n- **gérer la logistique** : emballage, expédition, retours (la vaisselle est fragile) ;\n- **respecter** de nombreuses obligations légales ;\n- **la concurrence** : de grandes plateformes et des milliers de boutiques.\n\n## Les métiers du e-commerce\n\nLancer une boutique, c'est cumuler plusieurs rôles : créer le produit, photographier, rédiger, gérer le site, faire du marketing, préparer les commandes, répondre aux clients, tenir la comptabilité. Inès identifie ce qu'elle fera elle-même et ce qu'elle pourra déléguer plus tard (photos professionnelles, comptabilité).\n\n## Le statut et les démarches\n\nVendre en ligne de façon régulière est une **activité professionnelle** : il faut un statut (micro-entreprise, entreprise individuelle ou société), s'immatriculer et déclarer ses revenus. Les sites **entreprendre.service-public.fr** et **bpifrance-creation.fr** détaillent les démarches. Inès crée une micro-entreprise artisanale.\n\n## Les étapes du lancement\n\n```text\n1. Valider l'offre et le positionnement\n2. Choisir sa plateforme\n3. Construire le catalogue et les fiches produits\n4. Configurer paiement, livraison et retours\n5. Mettre en conformité (mentions, CGV, données personnelles)\n6. Lancer et attirer les premiers clients\n7. Mesurer, améliorer, fidéliser\n```\n\n## À retenir\n\n- Le e-commerce permet de vendre à un large public, en permanence.\n- Boutique en propre, place de marché, réseaux sociaux, dropshipping, abonnement : plusieurs modèles se combinent.\n- Les principaux défis : attirer, convaincre, la logistique, la conformité et la concurrence.\n- Vendre régulièrement en ligne est une activité professionnelle qui nécessite un statut.\n\n## Exercices\n\n### Exercice 1 — Choisir ses canaux\n\nUn torréfacteur artisanal veut vendre ses cafés en ligne. Proposez une combinaison de canaux et justifiez.\n\n```solution-text\nUne boutique en propre pour maîtriser l'image, les marges et la relation client, avec une offre\nd'abonnement (livraison mensuelle) adaptée à un produit de consommation régulière. En complément, une\nprésence sur une place de marché spécialisée dans l'épicerie fine pour la visibilité au démarrage, et\nles réseaux sociaux pour raconter l'origine des cafés et la torréfaction. Le dropshipping est peu adapté :\nla valeur repose sur la fraîcheur et le savoir-faire du torréfacteur.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "82aacdee-0363-5768-bb36-0c706fcf74d0",
+     "slug": "offre",
+     "title": "Valider son offre",
+     "summary": "Cible, positionnement, prix.",
+     "content_md": "## Valider son offre\n\nAvant d'investir du temps et de l'argent dans une boutique, il faut vérifier qu'il existe une **demande** pour ses produits, à un prix qui permet de gagner sa vie.\n\n## La cible et le positionnement\n\nInès définit :\n\n- sa **cible** : des personnes de 28 à 55 ans, sensibles à l'artisanat, à la décoration et aux objets durables, qui achètent pour elles ou pour offrir ;\n- son **positionnement** : vaisselle artisanale colorée, fabriquée à la main à Marseille, utilisable au quotidien (lave-vaisselle), prix accessibles pour de l'artisanat ;\n- sa **proposition de valeur** :\n\n```text\n« Une vaisselle artisanale colorée, tournée à la main à Marseille, pensée pour le quotidien. »\n```\n\n## L'étude de la concurrence\n\nInès étudie une dizaine de boutiques de céramique en ligne : prix, gammes, photos, frais de livraison, délais, avis clients, réseaux sociaux. Elle identifie ce qui la distingue (couleurs méditerranéennes, compatibilité lave-vaisselle, pièces assorties) et les attentes des clients (photos du produit en situation, emballage soigné).\n\n## Tester la demande\n\nPlusieurs méthodes peu coûteuses :\n\n- **vendre** sur des marchés de créateurs et observer les produits qui partent ;\n- publier ses créations sur les **réseaux sociaux** et mesurer l'intérêt (questions, messages, demandes de prix) ;\n- ouvrir une **précommande** pour une collection ;\n- démarrer sur une **place de marché** avant de créer son site.\n\nLes tasses colorées et les bols à ramen sont les plus demandés : ils deviennent le cœur de la première collection.\n\n## Fixer ses prix\n\nLe prix doit couvrir tous les coûts et dégager une marge :\n\n```text\nBol à ramen\nMatières (argile, émail) et cuisson (électricité du four) : 6,50 €\nTemps de fabrication : 1 h 15 à 20 € de l'heure : 25 €\nEmballage : 2 €\nFrais de la plateforme et de paiement (environ 5 % du prix) : 2,25 €\nCoût total : 35,75 €\nPrix de vente : 45 € TTC (Inès est en franchise de TVA)\nMarge : environ 9 €\n```\n\nInès compare avec les prix du marché : son prix est cohérent pour de la céramique artisanale. Elle n'oublie pas sa **rémunération** : sous-évaluer son temps est l'erreur la plus fréquente des créateurs.\n\n## La rentabilité globale\n\nInès estime ses ventes mensuelles et ses charges fixes (abonnement à la plateforme, photos, publicité, cotisations sociales) pour vérifier que l'activité peut être viable. Elle se fixe un objectif réaliste pour la première année.\n\n## À retenir\n\n- On valide la demande avant d'investir : cible, positionnement, proposition de valeur.\n- L'étude de la concurrence révèle les prix, les attentes des clients et les opportunités de différenciation.\n- Marchés, réseaux sociaux, précommandes et places de marché permettent de tester à faible coût.\n- Le prix couvre matières, temps, emballage et frais, avec une marge ; on ne sous-évalue pas son temps.\n\n## Exercices\n\n### Exercice 1 — Calculer un prix\n\nUne créatrice de bijoux fabrique un collier : matières 8 €, temps 40 minutes à 18 € de l'heure, emballage 1,50 €, frais de plateforme et de paiement estimés à 3 €. Elle veut une marge d'environ 10 €. Quel prix proposer ?\n\n```solution-text\nTemps : 40 minutes = 2/3 d'heure x 18 € = 12 €.\nCoût total = 8 + 12 + 1,50 + 3 = 24,50 €.\nPrix avec marge de 10 € ≈ 34,50 €, arrondi par exemple à 35 € (si elle est en franchise de TVA ; sinon,\nil faut ajouter la TVA). Elle vérifie ensuite que ce prix est cohérent avec ceux du marché.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "09fb5968-2b54-500d-8c6e-2086bbac63ab",
+     "slug": "plateforme",
+     "title": "Choisir sa plateforme",
+     "summary": "Solutions, critères, identité.",
+     "content_md": "## Choisir sa plateforme\n\nPour créer sa boutique en propre, Inès doit choisir une **solution e-commerce**. Le choix dépend de son budget, de ses compétences techniques, de la taille de son catalogue et de ses ambitions.\n\n## Les grandes familles de solutions\n\n| Type | Exemples | Avantages | Inconvénients |\n|---|---|---|---|\n| **Solution hébergée (SaaS)** | Shopify, Wix, Squarespace et d'autres | Simple, rapide, hébergement et sécurité inclus, thèmes et applications | Abonnement mensuel, commissions éventuelles, dépendance à la plateforme |\n| **Solution open source** | WooCommerce (WordPress), PrestaShop | Grande liberté, nombreuses extensions | Hébergement, mises à jour et sécurité à gérer, compétences techniques |\n| **Place de marché** | Plateformes généralistes ou d'artisanat | Trafic existant, démarrage immédiat | Commissions, concurrence directe, peu de contrôle sur l'image et la relation client |\n| **Solution sur mesure** | Développement spécifique | Totalement adaptée | Coûteuse, réservée aux projets importants |\n\n## Les critères de choix\n\n- **Coût total** : abonnement, commissions sur les ventes, frais de paiement, thème, applications payantes, hébergement.\n- **Facilité** d'utilisation sans compétences techniques.\n- **Fonctionnalités** : variantes de produits, gestion des stocks, codes promotionnels, modes de livraison, multilingue.\n- **Paiement** : solutions proposées et frais.\n- **Design** : thèmes adaptés mobile, personnalisation.\n- **SEO** : contrôle des titres, des URL, des descriptions.\n- **Évolutivité** : la solution suivra-t-elle la croissance ?\n- **Assistance** en français.\n- **Données** : possibilité d'exporter ses produits et ses clients en cas de changement de solution.\n\n## Le choix d'Inès\n\nInès n'a pas de compétences techniques et veut se concentrer sur la céramique : elle choisit une **solution hébergée**. Elle teste deux plateformes pendant leur période d'essai, compare les coûts pour 30 ventes par mois et choisit celle dont les thèmes mettent le mieux en valeur les photos.\n\n```text\nComparaison pour 30 ventes de 45 € par mois (chiffres d'exemple, à vérifier sur les grilles tarifaires)\nPlateforme A : abonnement 29 € + frais de paiement environ 2 % → environ 56 € par mois\nPlateforme B : abonnement 20 € + commission 2 % + frais de paiement environ 2 % → environ 74 € par mois\n```\n\n## Le nom de domaine\n\nInès achète un **nom de domaine** à son nom de marque (terredines.fr), plus professionnel qu'une adresse fournie par la plateforme. Elle vérifie qu'il n'enfreint pas une marque existante et envisage de **déposer sa marque** auprès de l'INPI pour la protéger.\n\n## L'identité de la boutique\n\n- Un **logo** simple et lisible.\n- Une **palette** de couleurs et des polices cohérentes avec ses créations.\n- Un **thème** adapté au mobile (la majorité des visites e-commerce se font sur smartphone), qui met les photos en valeur.\n- Une page **« À propos »** qui raconte son histoire et son atelier : un atout majeur pour l'artisanat.\n\n## À retenir\n\n- Solutions hébergées, open source, places de marché ou sur mesure : chacune a ses avantages et ses contraintes.\n- On choisit selon le coût total, la facilité, les fonctionnalités, le paiement, le design, le SEO, l'évolutivité et la portabilité des données.\n- Un nom de domaine à son nom de marque renforce le professionnalisme ; on vérifie les droits de marque.\n- L'identité visuelle et l'histoire de la marque différencient la boutique.\n\n## Exercices\n\n### Exercice 1 — Recommander une solution\n\nUn passionné d'informatique veut vendre 2 000 pièces détachées de vélos anciens, avec de nombreuses caractéristiques techniques et un budget serré. Quelle famille de solution lui conseiller ?\n\n```solution-text\nUne solution open source (par exemple WooCommerce ou PrestaShop) peut convenir : il a les compétences\ntechniques pour gérer l'hébergement, les mises à jour et la sécurité, la solution gère bien de grands\ncatalogues avec de nombreuses caractéristiques, et le coût d'abonnement est faible. Il doit toutefois\nprévoir le coût de l'hébergement, des extensions éventuelles et le temps de maintenance. Une place de\nmarché spécialisée peut compléter pour la visibilité.\n```",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "bf9a1c94-a253-5595-83cb-3d9da898e647",
+    "title": "Quiz — Préparer son projet",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "08597cfc-81cc-5452-b860-23463b37f442",
+      "position": 1,
+      "kind": "multiple",
+      "prompt": "Quels sont des modèles de vente en ligne ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e43e1487-eb48-5973-bcca-f71776fa2134",
+        "position": 1,
+        "label": "La boutique en propre"
+       },
+       {
+        "id": "db3337d2-cb93-5b82-ba40-09ce17271774",
+        "position": 2,
+        "label": "La place de marché"
+       },
+       {
+        "id": "895fc8a4-532c-51a6-9466-1313cf0b1db2",
+        "position": 3,
+        "label": "La vente via les réseaux sociaux"
+       },
+       {
+        "id": "f88e6742-5f10-5a5b-821d-4d2ba679cc08",
+        "position": 4,
+        "label": "La vente uniquement par courrier postal"
+       }
+      ],
+      "correct": [
+       "e43e1487-eb48-5973-bcca-f71776fa2134",
+       "db3337d2-cb93-5b82-ba40-09ce17271774",
+       "895fc8a4-532c-51a6-9466-1313cf0b1db2"
+      ],
+      "explanation": "Plusieurs modèles peuvent se combiner pour une même activité."
+     },
+     {
+      "id": "0a1dbf65-68e7-5d3e-b32f-9ff7433ca166",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel est l'un des principaux défis d'une nouvelle boutique en ligne ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "44ca5c4a-28ae-5c7a-9d12-444405c142c8",
+        "position": 1,
+        "label": "Il n'y en a aucun"
+       },
+       {
+        "id": "f605212f-bb1b-5ed2-b3b4-dc0b1a86d828",
+        "position": 2,
+        "label": "Attirer des visiteurs"
+       },
+       {
+        "id": "7b5aab34-ab46-559c-b0c4-c05e612e1ac2",
+        "position": 3,
+        "label": "Trouver un nom de domaine"
+       },
+       {
+        "id": "89109bed-c986-56b0-9e1b-01c866065173",
+        "position": 4,
+        "label": "Choisir une couleur"
+       }
+      ],
+      "correct": [
+       "f605212f-bb1b-5ed2-b3b4-dc0b1a86d828"
+      ],
+      "explanation": "Un site sans trafic ne vend pas."
+     },
+     {
+      "id": "cea273c0-f862-5eea-98b6-73792c0ab601",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Vendre régulièrement en ligne nécessite-t-il un statut professionnel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "702a504f-0d08-5f66-b0eb-abba4ca284b4",
+        "position": 1,
+        "label": "Non, jamais"
+       },
+       {
+        "id": "d7a6b392-c3f6-57c1-9896-0794e18929e8",
+        "position": 2,
+        "label": "Oui, c'est une activité professionnelle à déclarer"
+       },
+       {
+        "id": "91992ccb-84c4-508d-82ce-b6fac375c33d",
+        "position": 3,
+        "label": "Seulement au-delà de 1 million d'euros"
+       },
+       {
+        "id": "68e77505-6355-5e02-8f5e-9f1ffde0ef0c",
+        "position": 4,
+        "label": "Seulement à l'étranger"
+       }
+      ],
+      "correct": [
+       "d7a6b392-c3f6-57c1-9896-0794e18929e8"
+      ],
+      "explanation": "Il faut choisir un statut, s'immatriculer et déclarer ses revenus."
+     },
+     {
+      "id": "08692618-7999-5e7f-a71c-87f35f410340",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que faire avant d'investir dans une boutique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "91c5f835-18e7-5ee4-8ad6-a613f46b5bfc",
+        "position": 1,
+        "label": "Acheter un grand stock"
+       },
+       {
+        "id": "90d6c58a-9c2f-5275-9567-078289484688",
+        "position": 2,
+        "label": "Valider la demande à faible coût"
+       },
+       {
+        "id": "03799647-5d87-5912-b4a6-4ecfdf9db7b7",
+        "position": 3,
+        "label": "Payer une publicité nationale"
+       },
+       {
+        "id": "f3fc6c8a-4d32-5ce9-8162-b9ecd3525ac0",
+        "position": 4,
+        "label": "Rien"
+       }
+      ],
+      "correct": [
+       "90d6c58a-9c2f-5275-9567-078289484688"
+      ],
+      "explanation": "Marchés, réseaux sociaux et précommandes permettent de tester."
+     },
+     {
+      "id": "77bd99c1-22e3-5978-9333-c9bfadd53b6e",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quelle est l'erreur de prix la plus fréquente chez les créateurs ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5edd3df1-48b4-5a19-809e-abf50f4a6687",
+        "position": 1,
+        "label": "Surévaluer les matières"
+       },
+       {
+        "id": "50a07d5a-3672-501a-a22f-29c290843db1",
+        "position": 2,
+        "label": "Sous-évaluer leur temps de travail"
+       },
+       {
+        "id": "d6a0acf1-9a1e-5056-ada7-2a4f730b70c2",
+        "position": 3,
+        "label": "Oublier la couleur"
+       },
+       {
+        "id": "12cdcd49-b543-583d-9762-b9973ac6c0c6",
+        "position": 4,
+        "label": "Arrondir les prix"
+       }
+      ],
+      "correct": [
+       "50a07d5a-3672-501a-a22f-29c290843db1"
+      ],
+      "explanation": "Le temps de fabrication doit être rémunéré dans le prix."
+     },
+     {
+      "id": "68352e1e-f59d-5843-ab55-f18762c5cf25",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quel est l'avantage principal d'une solution e-commerce hébergée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7e485139-e1d6-5256-b22a-b12190a2a661",
+        "position": 1,
+        "label": "Aucun coût"
+       },
+       {
+        "id": "410baeb4-027c-5526-a105-84e48c182a18",
+        "position": 2,
+        "label": "Simplicité, hébergement et sécurité inclus"
+       },
+       {
+        "id": "e3d2f856-94cc-51c1-9079-ea26fa763f4e",
+        "position": 3,
+        "label": "Contrôle total du code"
+       },
+       {
+        "id": "019e7f68-fc85-5fe9-b464-a16f2e612997",
+        "position": 4,
+        "label": "Pas besoin d'Internet"
+       }
+      ],
+      "correct": [
+       "410baeb4-027c-5526-a105-84e48c182a18"
+      ],
+      "explanation": "Elle convient bien aux personnes sans compétences techniques."
+     },
+     {
+      "id": "ff97907f-f0f1-56c9-b150-aec38ea60088",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quel est l'inconvénient d'une place de marché ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1724545b-e1fc-5c41-a348-bec51374074f",
+        "position": 1,
+        "label": "Pas de trafic"
+       },
+       {
+        "id": "d05138be-a800-5046-9f56-da0f07e11bfb",
+        "position": 2,
+        "label": "Commissions et peu de contrôle sur l'image et la relation client"
+       },
+       {
+        "id": "ebbd1a18-9cda-553e-a0c0-a682225a017a",
+        "position": 3,
+        "label": "Elle est illégale"
+       },
+       {
+        "id": "ae14448b-878f-5a67-8d1c-3cc457b82923",
+        "position": 4,
+        "label": "Elle ne gère pas les paiements"
+       }
+      ],
+      "correct": [
+       "d05138be-a800-5046-9f56-da0f07e11bfb"
+      ],
+      "explanation": "Elle apporte en revanche une visibilité immédiate."
+     },
+     {
+      "id": "19ccd164-db0c-57d3-9561-087006f6f82e",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quels critères pour choisir sa plateforme ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "94b0c922-330d-5681-946b-2255b8f4088a",
+        "position": 1,
+        "label": "Le coût total"
+       },
+       {
+        "id": "421e895e-2504-5d1f-b6a4-752e1de4d30c",
+        "position": 2,
+        "label": "Les fonctionnalités"
+       },
+       {
+        "id": "a114884c-bb51-57ac-89f1-2c72e2ad2ae3",
+        "position": 3,
+        "label": "La possibilité d'exporter ses données"
+       },
+       {
+        "id": "3e64af64-ea70-5365-9f43-1e3ab9c90b05",
+        "position": 4,
+        "label": "La couleur du logo de la plateforme"
+       }
+      ],
+      "correct": [
+       "94b0c922-330d-5681-946b-2255b8f4088a",
+       "421e895e-2504-5d1f-b6a4-752e1de4d30c",
+       "a114884c-bb51-57ac-89f1-2c72e2ad2ae3"
+      ],
+      "explanation": "Facilité, paiement, design, SEO et évolutivité comptent aussi."
+     },
+     {
+      "id": "2385ae7a-1950-53e5-981b-46ce58fcdd27",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Pourquoi acheter un nom de domaine à son nom de marque ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "183f046b-1541-5ca6-9b0f-ee9dd0357966",
+        "position": 1,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "0608d7ee-9b47-5b15-81bb-d1f0c2616c45",
+        "position": 2,
+        "label": "Pour un site plus professionnel et une marque mieux identifiée"
+       },
+       {
+        "id": "14dfb457-b5b7-503f-9213-59507286160e",
+        "position": 3,
+        "label": "Pour payer moins de TVA"
+       },
+       {
+        "id": "5318c005-5f06-56ff-8bad-4b663429556c",
+        "position": 4,
+        "label": "Pour bloquer les concurrents"
+       }
+      ],
+      "correct": [
+       "0608d7ee-9b47-5b15-81bb-d1f0c2616c45"
+      ],
+      "explanation": "On vérifie qu'il n'enfreint pas une marque existante."
+     },
+     {
+      "id": "4fd1736b-5879-59d9-8d20-e7d62f54af3c",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Le dropshipping est particulièrement adapté à la vente de créations artisanales.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b1321dd3-4a86-5f51-b8db-e0c013d2d19d",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "52c61230-7c85-556b-8b6b-ee05afd9d86f",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "52c61230-7c85-556b-8b6b-ee05afd9d86f"
+      ],
+      "explanation": "Faux : la valeur de l'artisanat repose sur le savoir-faire et le contrôle de la qualité par l'artisan."
+     }
+    ]
+   }
+  },
+  {
+   "id": "c0930a54-5e1e-5426-978c-450f28301569",
+   "position": 2,
+   "title": "Construire sa vitrine",
+   "description": "Catalogue, fiches produits et photos.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "417548c7-d502-5d13-8c12-191fa6fb14b9",
+     "slug": "catalogue",
+     "title": "Construire son catalogue",
+     "summary": "Catégories, variantes, stocks.",
+     "content_md": "## Construire son catalogue\n\nLe **catalogue** est l'ensemble des produits proposés. Il doit être **clair**, **organisé** et facile à parcourir pour que le client trouve rapidement ce qu'il cherche.\n\n## Organiser les catégories\n\nInès organise sa boutique selon la façon dont ses clients **cherchent** :\n\n```text\nBoutique\n├── Bols (bols à ramen, bols à céréales, petits bols)\n├── Tasses et mugs\n├── Assiettes (plates, creuses, à dessert)\n├── Services complets\n├── Idées cadeaux (moins de 30 €, coffrets)\n└── Collections (Calanques, Soleil, Nuit marine)\n```\n\nUn même produit peut apparaître dans plusieurs catégories (un bol de la collection Calanques apparaît dans « Bols » et « Collections »).\n\n## Les variantes\n\nUn produit peut exister en plusieurs **variantes** (couleur, taille). Plutôt que de créer un produit par couleur, Inès crée un produit « Tasse Soleil » avec des variantes de couleur, chacune avec sa photo et son stock.\n\n## La gestion des stocks\n\nPour des pièces artisanales produites en petites séries :\n\n- Inès renseigne le **stock exact** de chaque variante ;\n- elle active l'affichage « **plus que 2 en stock** » quand c'est vrai (jamais de fausse rareté, qui serait une pratique commerciale trompeuse) ;\n- pour les pièces sur commande, elle indique clairement le **délai de fabrication** avant expédition ;\n- elle synchronise ses stocks si elle vend aussi sur une place de marché ou sur les marchés de créateurs, pour éviter de vendre une pièce déjà partie.\n\n## Les pièces uniques\n\nChaque pièce artisanale présente de légères **variations** (émail, forme). Inès l'indique clairement dans ses fiches (« Chaque pièce est unique : de légères variations font son charme ») et précise si la photo montre exactement la pièce vendue ou un modèle représentatif.\n\n## La largeur de l'offre au démarrage\n\nMieux vaut **peu de produits bien présentés** qu'un catalogue immense mal photographié. Inès démarre avec 25 produits, avec des photos et des descriptions soignées, puis enrichit le catalogue au fil des collections.\n\n## Les collections et les nouveautés\n\nDes **collections** saisonnières ou thématiques donnent envie de revenir et créent des occasions de communication (lancement, précommande). Inès planifie deux collections par an et des éditions limitées.\n\n## La navigation\n\n- Un **menu** clair avec peu d'entrées principales.\n- Une **recherche** interne efficace.\n- Des **filtres** utiles (couleur, prix, type).\n- Des produits **associés** (« Complétez votre service avec… »).\n\n## À retenir\n\n- Le catalogue s'organise selon la façon dont les clients cherchent ; un produit peut figurer dans plusieurs catégories.\n- Les variantes regroupent couleurs et tailles ; le stock est exact et la rareté jamais inventée.\n- Les variations des pièces artisanales et les délais de fabrication sont clairement indiqués.\n- Peu de produits bien présentés au départ, des collections régulières et une navigation simple.\n\n## Exercices\n\n### Exercice 1 — Organiser un catalogue\n\nProposez les catégories principales d'une boutique en ligne de cosmétiques naturels faits main (savons, shampoings solides, baumes, coffrets).\n\n```solution-text\nCatégories : Visage, Corps (savons, baumes), Cheveux (shampoings et après-shampoings solides), Coffrets et\nidées cadeaux, Accessoires (porte-savons, pochettes). Filtres utiles : type de peau, parfum, sans huile\nessentielle, prix. Collections saisonnières possibles (coffrets de Noël, été). Chaque catégorie avec un\ntexte d'introduction utile, et des produits associés (shampoing + porte-savon).\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "02a11c6f-5f07-5724-afd3-b875ecfcb851",
+     "slug": "fiches",
+     "title": "Des fiches produits qui convertissent",
+     "summary": "Description, caractéristiques, avis.",
+     "content_md": "## Rédiger des fiches produits qui convertissent\n\nLa **fiche produit** remplace le vendeur et la possibilité de toucher l'objet. Elle doit donner envie d'acheter et répondre à toutes les questions du client.\n\n## Les éléments d'une fiche produit\n\n```text\n1. Titre clair : « Bol à ramen artisanal – collection Calanques – bleu »\n2. Prix TTC et frais de livraison indiqués ou accessibles facilement\n3. Photos de qualité (plusieurs angles, en situation, détail, échelle)\n4. Description : bénéfices et histoire\n5. Caractéristiques : dimensions, contenance, poids, matière, entretien\n6. Disponibilité et délai d'expédition\n7. Bouton « Ajouter au panier » visible\n8. Avis clients\n9. Informations rassurantes : livraison, retours, paiement sécurisé\n10. Produits associés\n```\n\n## La description : bénéfices et émotions\n\nUne bonne description ne se limite pas aux caractéristiques : elle parle des **bénéfices** et fait **imaginer** l'usage.\n\n```text\nCaractéristique seule : « Bol en grès émaillé, 16 cm, 900 ml. »\n\nDescription complète :\n« Grand et généreux, ce bol à ramen accueille vos soupes, poke bowls et salades composées.\nTourné à la main dans mon atelier marseillais, il porte un émail bleu profond inspiré des Calanques,\nqui change subtilement de nuance selon la lumière.\nPensé pour le quotidien : il passe au lave-vaisselle et au micro-ondes.\nChaque pièce est unique : de légères variations d'émail font son charme. »\n```\n\n## Les caractéristiques précises\n\nLe client a besoin d'informations concrètes : **dimensions** (diamètre, hauteur), **contenance**, **poids**, **matière**, **compatibilité** (lave-vaisselle, micro-ondes, four), **entretien**, **origine**. Un client qui reçoit un bol plus petit qu'il ne l'imaginait le retournera.\n\n## Les informations obligatoires\n\nLe Code de la consommation impose notamment d'informer clairement le consommateur, avant l'achat, des **caractéristiques essentielles** du produit, de son **prix TTC**, des **frais de livraison**, des **délais de livraison** et des conditions de garantie et de rétractation. Certains produits ont des obligations spécifiques (cosmétiques, jouets, alimentaire, textile). Pour la vaisselle, les matériaux destinés au contact alimentaire doivent respecter la réglementation applicable : Inès vérifie que ses émaux conviennent à cet usage.\n\n## Le ton\n\nInès écrit comme elle parle à ses clients sur les marchés : chaleureuse, sincère, à la première personne. Ce ton cohérent sur toute la boutique renforce son image d'artisane.\n\n## Le SEO de la fiche\n\n- Un **titre** qui contient les mots recherchés (« bol à ramen artisanal »).\n- Une description **originale** (jamais copiée).\n- Des textes **alternatifs** pour les images.\n- Une **URL** lisible.\n\n## Les avis clients\n\nLes **avis** rassurent fortement. Inès invite ses clients à laisser un avis après réception. Elle publie tous les avis authentiques, y compris les moins bons, et y répond. En France, les règles sur les avis en ligne imposent notamment d'indiquer s'ils sont vérifiés et comment ils sont contrôlés ; les faux avis sont interdits.\n\n## À retenir\n\n- La fiche produit remplace le vendeur : titre, prix, photos, description, caractéristiques, disponibilité, avis.\n- La description associe bénéfices, usage et histoire, en plus des caractéristiques.\n- Les caractéristiques précises et les informations obligatoires évitent déceptions et retours.\n- Un ton cohérent, un SEO soigné et des avis authentiques renforcent la confiance.\n\n## Exercices\n\n### Exercice 1 — Améliorer une fiche\n\nRéécrivez cette description : « Tasse en céramique. Jolie couleur. 250 ml. »\n\n```solution-text\n« Pour votre café du matin ou votre thé de l'après-midi, cette tasse tient chaleureusement dans la main.\nTournée à la main dans mon atelier de Marseille, elle est recouverte d'un émail jaune soleil qui apporte\nde la lumière à votre table.\nContenance : 250 ml – Hauteur : 9 cm – Diamètre : 8 cm – Grès émaillé.\nCompatible lave-vaisselle et micro-ondes.\nPièce unique : l'émail varie légèrement d'une tasse à l'autre. »\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "a8cd292c-ded9-52d1-ab3e-61c2b73d89db",
+     "slug": "photos",
+     "title": "Des photos qui font vendre",
+     "summary": "Types, prise de vue, fidélité.",
+     "content_md": "## Des photos qui font vendre\n\nEn ligne, la photo est **le premier argument de vente** : le client ne peut ni toucher ni voir l'objet en vrai. Des photos de qualité augmentent la confiance et réduisent les retours.\n\n## Les types de photos\n\n| Type | Rôle | Exemple pour Inès |\n|---|---|---|\n| **Fond neutre** | Montrer clairement le produit | Le bol sur fond blanc ou beige uni |\n| **En situation** | Faire imaginer l'usage | Le bol rempli de ramen sur une table dressée |\n| **Détail** | Montrer la qualité et la texture | Gros plan sur l'émail et la trace du tour |\n| **Échelle** | Donner une idée de la taille | Le bol tenu dans les mains ou à côté d'une cuillère |\n| **Variantes** | Montrer chaque couleur | Une photo par couleur |\n| **Coulisses** | Raconter la fabrication | Inès au tour, dans l'atelier |\n\n## Photographier avec un smartphone\n\nInès réalise ses photos elle-même avec un smartphone récent :\n\n- **lumière naturelle** douce, près d'une fenêtre, sans soleil direct (un voilage diffuse la lumière) ;\n- un **réflecteur** (carton blanc) pour déboucher les ombres ;\n- un **fond** simple et cohérent ;\n- le téléphone **stable** (trépied) ;\n- une **composition** soignée, des accessoires sobres qui ne volent pas la vedette ;\n- plusieurs **angles** : face, dessus, trois-quarts, intérieur.\n\n## La fidélité des couleurs\n\nPour de la céramique, la **couleur** est essentielle. Inès évite les filtres qui modifient les teintes, vérifie que la photo correspond à la réalité et le précise : « Les couleurs peuvent légèrement varier selon votre écran. » Une couleur trompeuse entraîne des retours et des avis négatifs.\n\n## La cohérence visuelle\n\nToutes les photos de la boutique suivent le même **style** : même fond, même lumière, même format (carré par exemple), même retouche. Le catalogue paraît ainsi professionnel et harmonieux.\n\n## L'optimisation technique\n\n- Des images **compressées** et redimensionnées (la plupart des plateformes le font en partie automatiquement) pour un chargement rapide sur mobile.\n- Des **noms de fichiers** descriptifs et des **textes alternatifs** (« Bol à ramen bleu en grès tourné à la main »).\n- Un format permettant le **zoom**.\n\n## La vidéo\n\nUne courte **vidéo** (le produit qu'on tourne entre les mains, la fabrication) apporte une information précieuse sur le volume, la texture et le savoir-faire. Elle peut aussi servir sur les réseaux sociaux.\n\n## Les images générées par IA\n\nLes outils d'IA peuvent aider à créer des **mises en scène** ou des fonds, mais le produit montré doit rester **fidèle** à la réalité : présenter un produit sous un aspect qu'il n'a pas serait trompeur. Inès utilise uniquement des photos réelles de ses pièces.\n\n## À retenir\n\n- La photo est le premier argument de vente en ligne.\n- Fond neutre, situation, détail, échelle, variantes et coulisses répondent à des besoins différents.\n- Lumière naturelle, fond simple, stabilité et composition suffisent avec un smartphone.\n- Couleurs fidèles, cohérence visuelle, optimisation technique ; pas d'image trompeuse sur le produit.\n\n## Exercices\n\n### Exercice 1 — Planifier une séance photo\n\nListez les photos à réaliser pour la fiche d'une théière artisanale.\n\n```solution-text\n1. La théière sur fond neutre, de face.\n2. Vue de trois-quarts et vue de dessus (couvercle).\n3. En situation : thé servi dans des tasses assorties, sur une table.\n4. Détail : bec verseur, texture de l'émail, anse.\n5. Échelle : la théière tenue en main ou à côté d'une tasse.\n6. Intérieur : filtre éventuel.\n7. Courte vidéo du service du thé (écoulement du bec).\nToutes avec la même lumière naturelle, sans filtre qui modifie la couleur.\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "9041f3f0-4c18-5619-97e7-62b7a841ce6a",
+    "title": "Quiz — Construire sa vitrine",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "690ff6cf-e767-512a-875f-4416cc5b41bb",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Comment organiser les catégories d'une boutique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bb4b0f71-82e2-58c5-bc32-3279ea688b0a",
+        "position": 1,
+        "label": "Selon l'ordre de fabrication"
+       },
+       {
+        "id": "dc68162f-dd6d-59bf-aa89-72e3a33c14f4",
+        "position": 2,
+        "label": "Selon la façon dont les clients cherchent"
+       },
+       {
+        "id": "1f05c054-bdf5-598b-bcee-677b133613f1",
+        "position": 3,
+        "label": "Par ordre alphabétique uniquement"
+       },
+       {
+        "id": "19646299-b85b-55a6-8a54-d11ebee24f3b",
+        "position": 4,
+        "label": "Au hasard"
+       }
+      ],
+      "correct": [
+       "dc68162f-dd6d-59bf-aa89-72e3a33c14f4"
+      ],
+      "explanation": "Un produit peut figurer dans plusieurs catégories."
+     },
+     {
+      "id": "3e0f8475-e3e3-55f3-a94a-20327b8878a6",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Afficher « plus que 2 en stock » alors que c'est faux est :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cea4c32b-c4e8-5e3e-b3dc-303bc3eac3eb",
+        "position": 1,
+        "label": "Une bonne technique"
+       },
+       {
+        "id": "d692f72b-e88d-5871-a8c2-37be2786ff77",
+        "position": 2,
+        "label": "Une pratique commerciale trompeuse"
+       },
+       {
+        "id": "fa2ceff5-99b5-53d3-88e2-13ae8b98b9c6",
+        "position": 3,
+        "label": "Obligatoire"
+       },
+       {
+        "id": "8ef7b892-c0dc-5feb-9829-d0b6105a79d2",
+        "position": 4,
+        "label": "Sans conséquence"
+       }
+      ],
+      "correct": [
+       "d692f72b-e88d-5871-a8c2-37be2786ff77"
+      ],
+      "explanation": "La rareté affichée doit correspondre à la réalité."
+     },
+     {
+      "id": "330bfa13-5647-57e4-a62d-6d1a8ffd0be8",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Au démarrage, que vaut-il mieux proposer ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e5651721-7283-5927-b4d2-0ed52ce47d5b",
+        "position": 1,
+        "label": "Un catalogue immense mal présenté"
+       },
+       {
+        "id": "7390c313-6ec8-5382-9e59-e9d360a92cab",
+        "position": 2,
+        "label": "Peu de produits bien présentés"
+       },
+       {
+        "id": "be905c7f-c865-5638-ad24-89f638a9ccdf",
+        "position": 3,
+        "label": "Un seul produit sans photo"
+       },
+       {
+        "id": "e4f63ad6-6940-5817-94ca-44ceb3ee5ff6",
+        "position": 4,
+        "label": "Tous les produits possibles"
+       }
+      ],
+      "correct": [
+       "7390c313-6ec8-5382-9e59-e9d360a92cab"
+      ],
+      "explanation": "On enrichit le catalogue au fil des collections."
+     },
+     {
+      "id": "6e12b2b1-1178-5eb1-8907-88a10d053d2e",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Que doit contenir une fiche produit ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "80b857ff-7b9f-5f4d-8fb8-6a360dcf68cb",
+        "position": 1,
+        "label": "Un titre clair"
+       },
+       {
+        "id": "51efd169-2755-5990-8b24-06ee4c28cc60",
+        "position": 2,
+        "label": "Des photos de qualité"
+       },
+       {
+        "id": "742cfcf8-4318-5fa0-b251-4cb441370fa4",
+        "position": 3,
+        "label": "Des caractéristiques précises"
+       },
+       {
+        "id": "33d314d4-6d91-50d6-b6d5-d83b7a200495",
+        "position": 4,
+        "label": "Les coordonnées bancaires du vendeur"
+       }
+      ],
+      "correct": [
+       "80b857ff-7b9f-5f4d-8fb8-6a360dcf68cb",
+       "51efd169-2755-5990-8b24-06ee4c28cc60",
+       "742cfcf8-4318-5fa0-b251-4cb441370fa4"
+      ],
+      "explanation": "Prix, disponibilité, avis et réassurance complètent la fiche."
+     },
+     {
+      "id": "6d91bb40-87dd-5bd8-8af1-b890d90cf982",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Qu'apporte une description orientée bénéfices ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a7447162-1d8d-50d8-975d-619e7d30939e",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "c4bf9586-3d5e-5d30-8904-e9ef114376b8",
+        "position": 2,
+        "label": "Elle fait imaginer l'usage et donne envie d'acheter"
+       },
+       {
+        "id": "70155109-c64e-5c8e-8cd2-7f28ed642f88",
+        "position": 3,
+        "label": "Elle remplace le prix"
+       },
+       {
+        "id": "b3a6bdc6-2490-515a-9120-8f1f54553130",
+        "position": 4,
+        "label": "Elle supprime les photos"
+       }
+      ],
+      "correct": [
+       "c4bf9586-3d5e-5d30-8904-e9ef114376b8"
+      ],
+      "explanation": "Elle complète les caractéristiques techniques indispensables."
+     },
+     {
+      "id": "3533ed71-1511-5bdd-8c1f-3af5ac48859a",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Pourquoi indiquer les dimensions et la contenance précises ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1a8a003f-f0eb-52a1-a57e-694b57200b97",
+        "position": 1,
+        "label": "Par décoration"
+       },
+       {
+        "id": "f2b22066-c93e-528e-bf05-2462b86a6517",
+        "position": 2,
+        "label": "Pour éviter les déceptions et les retours"
+       },
+       {
+        "id": "7cf8722c-cda8-5048-9e40-2255554c18f9",
+        "position": 3,
+        "label": "Par habitude"
+       },
+       {
+        "id": "5c69d2b3-56e4-536d-ad4f-fef4b53628fa",
+        "position": 4,
+        "label": "Pour allonger la page"
+       }
+      ],
+      "correct": [
+       "f2b22066-c93e-528e-bf05-2462b86a6517"
+      ],
+      "explanation": "Un client qui imaginait un objet plus grand le retournera."
+     },
+     {
+      "id": "66ac7736-5ade-5c34-9286-1cdaebb66741",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que faire des avis négatifs authentiques ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "80e6e54d-eaeb-53bf-99da-b05e4524be43",
+        "position": 1,
+        "label": "Les supprimer"
+       },
+       {
+        "id": "eb5429e5-e21a-50e3-9b86-a0f1ee61623a",
+        "position": 2,
+        "label": "Les publier et y répondre"
+       },
+       {
+        "id": "ceb9580e-f2e5-50f5-94e3-1fc1002cb986",
+        "position": 3,
+        "label": "Les cacher"
+       },
+       {
+        "id": "c66e211a-87c2-5032-b5d0-0e690be2b555",
+        "position": 4,
+        "label": "Les remplacer par des avis positifs"
+       }
+      ],
+      "correct": [
+       "eb5429e5-e21a-50e3-9b86-a0f1ee61623a"
+      ],
+      "explanation": "Les faux avis sont interdits et la transparence rassure."
+     },
+     {
+      "id": "d9716eeb-da3a-562c-8e24-81a9c8b8ced6",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle lumière privilégier pour photographier des produits ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c99ec6de-d912-5dc4-a462-3a124ac449ed",
+        "position": 1,
+        "label": "Le flash direct"
+       },
+       {
+        "id": "d9602357-51b6-54e3-8939-6a1251b7b273",
+        "position": 2,
+        "label": "La lumière naturelle douce"
+       },
+       {
+        "id": "c48e7360-4b76-5365-a336-a152ad65d0d7",
+        "position": 3,
+        "label": "Le néon coloré"
+       },
+       {
+        "id": "1077eba4-1997-56be-92a3-ddc86dd420c0",
+        "position": 4,
+        "label": "L'obscurité"
+       }
+      ],
+      "correct": [
+       "d9602357-51b6-54e3-8939-6a1251b7b273"
+      ],
+      "explanation": "Un réflecteur blanc permet de déboucher les ombres."
+     },
+     {
+      "id": "6232578a-a317-510f-af09-073fd51e5f98",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Pourquoi éviter les filtres qui modifient les couleurs ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f97db87c-5059-5243-8eda-0c1ee8b44e0e",
+        "position": 1,
+        "label": "Ils sont payants"
+       },
+       {
+        "id": "cc9800c2-6adc-5c02-a798-aafd0ac731bc",
+        "position": 2,
+        "label": "Une couleur trompeuse entraîne des retours et des avis négatifs"
+       },
+       {
+        "id": "827ed10e-c962-56af-9439-3aba315ae4af",
+        "position": 3,
+        "label": "Ils ralentissent le site"
+       },
+       {
+        "id": "2868e95a-d623-5946-bceb-37fd14b90bf7",
+        "position": 4,
+        "label": "Ils sont interdits par la loi dans tous les cas"
+       }
+      ],
+      "correct": [
+       "cc9800c2-6adc-5c02-a798-aafd0ac731bc"
+      ],
+      "explanation": "La photo doit correspondre fidèlement au produit."
+     },
+     {
+      "id": "372e4dc7-4615-5c58-84c6-e111825fa222",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Une photo montrant le produit tenu en main aide le client à percevoir sa taille.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "41f79e5b-ad5d-5abe-860f-63e1c573d79e",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "c4010195-6f46-5fe5-a3f5-042ed3df0ae2",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "41f79e5b-ad5d-5abe-860f-63e1c573d79e"
+      ],
+      "explanation": "Vrai : les photos d'échelle réduisent les mauvaises surprises."
+     }
+    ]
+   }
+  },
+  {
+   "id": "d0d08ba5-e329-5d30-90a1-d8618b94c7f7",
+   "position": 3,
+   "title": "Paiement, livraison et retours",
+   "description": "Encaisser, expédier et gérer l'après-vente.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "60afce38-3ae4-5502-a06e-4e119b240bf2",
+     "slug": "paiement",
+     "title": "Encaisser les paiements",
+     "summary": "Solutions, sécurité, tunnel de commande.",
+     "content_md": "## Encaisser les paiements\n\nPour vendre en ligne, il faut proposer des moyens de paiement **simples**, **sécurisés** et adaptés aux habitudes des clients.\n\n## Les solutions de paiement\n\n| Solution | Principe |\n|---|---|\n| **Solution intégrée à la plateforme** | La plateforme e-commerce propose son propre module de paiement |\n| **Prestataire de paiement** | Des services spécialisés (comme Stripe, PayPal, Mollie ou les solutions des banques) traitent les paiements par carte et autres moyens |\n| **Paiement par carte** | Visa, Mastercard, CB : le moyen le plus utilisé en France |\n| **Portefeuilles électroniques** | Apple Pay, Google Pay, PayPal : rapides sur mobile |\n| **Paiement en plusieurs fois** | Proposé par certains prestataires pour les paniers importants |\n| **Virement** | Pour certaines commandes importantes ou professionnelles |\n\nInès propose la carte bancaire, les portefeuilles électroniques et PayPal, via le module de sa plateforme.\n\n## Les frais\n\nChaque transaction entraîne des **frais** : un pourcentage du montant et parfois un montant fixe par transaction, variables selon les prestataires, les cartes et l'origine des clients. Inès les intègre dans le calcul de ses prix.\n\n## La sécurité des paiements\n\n- Inès ne stocke **jamais** elle-même les numéros de carte : le prestataire de paiement s'en charge, dans le respect des normes de sécurité de l'industrie des cartes (PCI DSS).\n- Le site est en **HTTPS**.\n- L'**authentification forte** du client (par exemple la validation dans l'application bancaire, 3D Secure), imposée par la réglementation européenne sur les services de paiement (DSP2) pour de nombreux paiements, réduit la fraude.\n\n## La fraude\n\nLes commandes frauduleuses (carte volée) entraînent des **contestations** (rétrofacturations) : le commerçant perd la marchandise et le montant. Signaux d'alerte : adresse de livraison très différente de celle de facturation, commandes multiples inhabituelles, articles chers en grande quantité. Les prestataires proposent des outils de détection ; Inès vérifie les commandes suspectes avant de les expédier.\n\n## Le tunnel de commande\n\nLe **tunnel de commande** (panier → informations → livraison → paiement → confirmation) doit être le plus **simple** possible. Chaque étape inutile fait perdre des clients :\n\n- permettre la commande **sans créer de compte** (avec possibilité de le créer ensuite) ;\n- limiter les champs à remplir ;\n- afficher clairement le **coût total** (produits, livraison) avant le paiement ;\n- indiquer les moyens de paiement acceptés et les logos de sécurité ;\n- envoyer un **email de confirmation** immédiat récapitulant la commande.\n\nLes frais de livraison découverts au dernier moment sont l'une des principales causes d'**abandon de panier**.\n\n## Le bouton de commande\n\nLa réglementation impose que le bouton qui valide la commande indique clairement l'**obligation de paiement**, par exemple « Commander avec obligation de paiement » ou une formule sans ambiguïté équivalente.\n\n## À retenir\n\n- On propose des moyens de paiement simples et sécurisés : carte, portefeuilles électroniques, PayPal.\n- Les frais de transaction s'intègrent dans les prix.\n- Le prestataire gère les données de carte ; HTTPS et authentification forte limitent la fraude.\n- Un tunnel de commande simple, transparent sur le coût total, réduit les abandons de panier.\n\n## Exercices\n\n### Exercice 1 — Réduire les abandons de panier\n\n70 % des visiteurs qui ajoutent un produit au panier n'achètent pas sur la boutique d'Inès. Elle constate que la création d'un compte est obligatoire et que les frais de livraison n'apparaissent qu'à l'étape de paiement. Proposez trois actions.\n\n```solution-text\n1. Permettre la commande en tant qu'invité, avec proposition de créer un compte après l'achat.\n2. Afficher les frais de livraison dès la fiche produit et le panier (ou un simulateur), et le seuil de\n   livraison offerte.\n3. Simplifier le formulaire (champs indispensables seulement) et afficher les moyens de paiement et les\n   garanties (retours, paiement sécurisé). Elle peut aussi activer un email de relance de panier\n   abandonné, dans le respect des règles de consentement.\n```",
+     "duration_minutes": 30,
+     "position": 1
+    },
+    {
+     "id": "961cd56b-7528-5993-84fd-76724ee06b95",
+     "slug": "livraison",
+     "title": "La livraison",
+     "summary": "Modes, frais, emballage, responsabilité.",
+     "content_md": "## La livraison\n\nLa **livraison** est un moment clé de l'expérience client : délai, coût, état du colis. Pour de la vaisselle fragile, elle demande une attention particulière.\n\n## Les modes de livraison\n\n| Mode | Avantages | Points d'attention |\n|---|---|---|\n| **Point relais** | Moins cher, pratique pour le client | Le client se déplace |\n| **Domicile** | Confort | Plus cher, absences |\n| **Domicile contre signature** | Sécurisé pour les colis de valeur | Coût, disponibilité du client |\n| **Retrait à l'atelier** | Gratuit, contact direct | Clients locaux uniquement |\n| **International** | Nouveaux marchés | Coûts, délais, formalités douanières hors UE |\n\nInès propose le point relais, la livraison à domicile et le retrait à l'atelier de Marseille.\n\n## Les frais de livraison\n\nPlusieurs stratégies :\n\n- faire **payer le coût réel** au client ;\n- proposer un **forfait** unique ;\n- offrir la livraison **au-delà d'un montant** (seuil) : Inès offre la livraison dès 70 €, ce qui incite à ajouter une tasse au panier ;\n- intégrer la livraison dans le prix des produits.\n\nLa livraison offerte a un coût réel, qui doit être intégré dans les marges.\n\n## L'emballage des produits fragiles\n\n```text\nProtocole d'emballage de Terre d'Inès\n1. Envelopper chaque pièce dans du papier de soie puis du papier bulle (ou un calage en papier froissé\n   ou carton alvéolé, plus écologique)\n2. Remplir l'intérieur des bols et des tasses\n3. Placer les pièces dans une première boîte bien calée\n4. Placer cette boîte dans un carton plus grand, avec au moins 5 cm de calage tout autour\n   (méthode « double boîte »)\n5. Secouer le colis : rien ne doit bouger\n6. Ajouter un mot manuscrit et la carte d'entretien\n7. Étiquette « Fragile »\n```\n\nInès privilégie des emballages **recyclables** et réutilise les cartons quand c'est possible. L'emballage soigné participe aussi à l'**expérience de déballage**, souvent partagée sur les réseaux sociaux.\n\n## Les transporteurs\n\nInès compare les transporteurs (postaux, express, réseaux de points relais) selon le prix, les délais, la fiabilité, le suivi, l'assurance et les conditions en cas de casse. Elle utilise un **outil d'expédition** ou l'intégration de sa plateforme pour générer les étiquettes et transmettre automatiquement le **numéro de suivi** au client.\n\n## Le délai de livraison\n\nInès indique clairement le délai de **préparation** (1 à 3 jours ouvrés, ou plus pour les pièces sur commande) et le délai de **transport**. En l'absence de délai indiqué, la réglementation prévoit que le professionnel livre au plus tard 30 jours après la conclusion du contrat. En cas de retard, le consommateur peut, sous conditions, annuler la commande.\n\n## La casse et la perte\n\nLe professionnel est **responsable** de la bonne livraison du produit au consommateur : le risque de perte ou d'endommagement pendant le transport est à sa charge jusqu'à la remise au client (lorsque c'est le vendeur qui choisit le transporteur). En cas de casse, Inès rembourse ou remplace la pièce, puis se retourne vers le transporteur ou son assurance. Elle demande au client des **photos** du colis et de la pièce cassée.\n\n## À retenir\n\n- Point relais, domicile, signature, retrait sur place, international : chaque mode a son coût et ses contraintes.\n- Les frais de livraison se fixent selon une stratégie ; la livraison offerte doit être intégrée aux marges.\n- Les produits fragiles exigent un emballage rigoureux (double boîte), de préférence recyclable.\n- Les délais sont annoncés clairement ; le vendeur est responsable de la livraison jusqu'à la remise au client.\n\n## Exercices\n\n### Exercice 1 — Fixer une politique de livraison\n\nLe panier moyen d'Inès est de 55 €. La livraison lui coûte en moyenne 7 €. Faut-il offrir la livraison à partir de 50 €, 70 € ou 100 € ? Justifiez.\n\n```solution-text\n70 € semble pertinent : légèrement au-dessus du panier moyen (55 €), le seuil incite à ajouter un petit\narticle (une tasse) pour bénéficier de la livraison offerte, ce qui augmente le panier moyen. À 50 €, la\nmajorité des commandes seraient livrées gratuitement sans effet incitatif, avec un coût important pour\nInès. À 100 €, le seuil serait trop éloigné pour motiver la plupart des clients. Inès vérifie que la marge\nsupplémentaire couvre le coût de la livraison offerte.\n```",
+     "duration_minutes": 35,
+     "position": 2
+    },
+    {
+     "id": "78ad5af0-c041-56e1-9c2c-123848341b98",
+     "slug": "retours",
+     "title": "Retours et service client",
+     "summary": "Rétractation, garanties, médiation.",
+     "content_md": "## Les retours et le service client\n\nLes **retours** et le **service client** font partie de l'expérience d'achat. Bien gérés, ils rassurent les clients et les fidélisent.\n\n## Le droit de rétractation\n\nPour un achat à distance, le consommateur dispose en règle générale d'un **délai de 14 jours** à compter de la réception du produit pour se **rétracter**, sans avoir à se justifier. Le professionnel doit :\n\n- l'**informer** de ce droit avant la commande (avec un formulaire type de rétractation) ;\n- le **rembourser** dans les 14 jours suivant la rétractation, y compris les frais de livraison initiaux (à hauteur du mode de livraison standard le moins cher proposé) ;\n- il peut **différer** le remboursement jusqu'à la récupération du produit ou la preuve de son expédition.\n\nLes **frais de retour** sont à la charge du client si le professionnel l'en a informé avant l'achat ; sinon, ils sont à la charge du professionnel. Des **exceptions** existent, notamment pour les biens confectionnés selon les spécifications du consommateur ou nettement personnalisés (une vaisselle gravée au prénom du client, par exemple).\n\nSi le professionnel n'informe pas le client de son droit de rétractation, le délai est prolongé de 12 mois.\n\n## Les garanties légales\n\nEn plus de la rétractation, le consommateur bénéficie de garanties légales :\n\n- la **garantie légale de conformité** : pendant deux ans à compter de la livraison pour un bien neuf, le vendeur doit réparer ou remplacer un bien non conforme (défaut, produit différent de la description) ;\n- la **garantie des vices cachés**, prévue par le Code civil.\n\nCes garanties doivent être mentionnées dans les conditions générales de vente.\n\n## La politique de retour d'Inès\n\n```text\n- Rétractation : 14 jours à compter de la réception, sans justification\n- Frais de retour : à la charge du client (sauf produit défectueux ou erreur de notre part)\n- Produit cassé à la réception : signalement sous 48 heures avec photos, remplacement ou remboursement\n  sans frais\n- Remboursement sous 14 jours maximum\n- Pièces personnalisées (gravure) : non soumises au droit de rétractation (information claire avant achat)\n```\n\nUne politique **claire** et **généreuse** (dans la limite du raisonnable) est un argument de vente.\n\n## Le service client\n\n- Répondre **rapidement** aux messages (dans les 24 heures ouvrées).\n- Être **joignable** : email, formulaire de contact, messagerie, téléphone selon les moyens.\n- Une **FAQ** qui répond aux questions fréquentes (délais, entretien, livraison, retours).\n- Un ton **chaleureux** et des solutions concrètes.\n- Transformer un problème en **occasion de fidéliser** : une casse bien gérée peut créer un client fidèle.\n\n```text\n« Bonjour Julie, je suis vraiment désolée que votre tasse soit arrivée cassée. Merci pour les photos.\nJe vous en renvoie une nouvelle dès demain, sans frais, avec un emballage renforcé. Vous n'avez pas\nbesoin de me retourner la tasse cassée. Belle journée, Inès »\n```\n\n## La médiation\n\nLe professionnel doit permettre au consommateur de recourir gratuitement à un **médiateur de la consommation** en cas de litige, et indiquer ses coordonnées (sur le site, dans les CGV). Inès adhère à un dispositif de médiation adapté à son activité.\n\n## À retenir\n\n- Le consommateur dispose en général de 14 jours pour se rétracter d'un achat à distance ; le remboursement intervient sous 14 jours.\n- Les frais de retour sont à la charge du client seulement s'il en a été informé ; des exceptions existent pour les biens personnalisés.\n- Les garanties légales de conformité (deux ans) et des vices cachés s'appliquent.\n- Un service client rapide et chaleureux fidélise ; la médiation de la consommation est obligatoire.\n\n## Exercices\n\n### Exercice 1 — Appliquer le droit de rétractation\n\nUn client a reçu un service d'assiettes le 3 mars. Il demande à se rétracter le 15 mars. Inès n'avait pas indiqué que les frais de retour seraient à sa charge. Que doit-elle faire ?\n\n```solution-text\nLa demande est dans le délai de 14 jours à compter de la réception : la rétractation est valable. Comme\nInès n'a pas informé le client que les frais de retour seraient à sa charge, c'est elle qui doit les\nsupporter. Elle rembourse le prix des assiettes et les frais de livraison initiaux (mode standard) dans\nles 14 jours, en pouvant attendre la réception des assiettes ou la preuve de leur expédition. Elle met\nensuite à jour ses conditions générales de vente pour préciser la prise en charge des frais de retour.\n```",
+     "duration_minutes": 35,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "9f404540-3f18-5b0f-b8fb-3ba199d16dc3",
+    "title": "Quiz — Paiement, livraison et retours",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "fb7ea9ce-e4cd-585a-b4a9-f56749c74ac9",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Qui doit stocker les numéros de carte bancaire des clients ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "610230a7-56fc-5757-8778-ba9de0510bda",
+        "position": 1,
+        "label": "Le commerçant dans un tableur"
+       },
+       {
+        "id": "cd796dc6-cbf9-5511-82db-9b8f9151ab31",
+        "position": 2,
+        "label": "Le prestataire de paiement, selon les normes de sécurité"
+       },
+       {
+        "id": "67a59605-a12d-5f76-977c-993c9b92b52e",
+        "position": 3,
+        "label": "Personne ne les utilise"
+       },
+       {
+        "id": "5293efeb-99b6-54f8-b50e-b9ab29e6f67c",
+        "position": 4,
+        "label": "Le transporteur"
+       }
+      ],
+      "correct": [
+       "cd796dc6-cbf9-5511-82db-9b8f9151ab31"
+      ],
+      "explanation": "Le commerçant ne stocke jamais lui-même les numéros de carte."
+     },
+     {
+      "id": "286fb194-496a-57ea-8d9a-e4b7027b3ac6",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Qu'est-ce que l'authentification forte du client ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "eda8c10e-8840-575a-a6ec-0dff5dffa70e",
+        "position": 1,
+        "label": "Un mot de passe court"
+       },
+       {
+        "id": "32c59962-df50-5ec6-98c9-683baa31efa9",
+        "position": 2,
+        "label": "Une validation supplémentaire, par exemple dans l'application bancaire"
+       },
+       {
+        "id": "285eae7f-91f4-5c8a-9b63-225e36cd9b18",
+        "position": 3,
+        "label": "Une signature manuscrite"
+       },
+       {
+        "id": "e198b890-098b-5bef-8675-01f754739924",
+        "position": 4,
+        "label": "Un appel téléphonique obligatoire"
+       }
+      ],
+      "correct": [
+       "32c59962-df50-5ec6-98c9-683baa31efa9"
+      ],
+      "explanation": "Elle est imposée par la réglementation européenne pour de nombreux paiements."
+     },
+     {
+      "id": "e7794977-e58a-584f-9920-58ee8bf5fa19",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quelle est l'une des principales causes d'abandon de panier ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fd59811f-2721-5afe-af4e-208d26a672ae",
+        "position": 1,
+        "label": "Des photos trop belles"
+       },
+       {
+        "id": "f3aa1694-5a18-5c84-a9c0-6579529ff54c",
+        "position": 2,
+        "label": "Des frais de livraison découverts au dernier moment"
+       },
+       {
+        "id": "a9e15422-bf03-5923-b550-826dead7ddcc",
+        "position": 3,
+        "label": "Un site rapide"
+       },
+       {
+        "id": "230c4f85-ac6a-54b0-91cb-28db426cdb23",
+        "position": 4,
+        "label": "Un paiement sécurisé"
+       }
+      ],
+      "correct": [
+       "f3aa1694-5a18-5c84-a9c0-6579529ff54c"
+      ],
+      "explanation": "Le coût total doit être visible avant le paiement."
+     },
+     {
+      "id": "578b0943-b255-5e4a-afe1-c1d398a3f41c",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que doit indiquer le bouton qui valide la commande ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b227712e-d77f-5f0f-a98b-6b26b3d292cc",
+        "position": 1,
+        "label": "« OK »"
+       },
+       {
+        "id": "d6a9cb26-534e-554d-ace9-9aeb3b4df41c",
+        "position": 2,
+        "label": "L'obligation de paiement, sans ambiguïté"
+       },
+       {
+        "id": "1f848e08-50cd-57a4-b503-80b9cfae65bf",
+        "position": 3,
+        "label": "« Suivant »"
+       },
+       {
+        "id": "36a55421-9114-5883-b1d8-e8ce1506a44c",
+        "position": 4,
+        "label": "Rien de particulier"
+       }
+      ],
+      "correct": [
+       "d6a9cb26-534e-554d-ace9-9aeb3b4df41c"
+      ],
+      "explanation": "Par exemple « Commander avec obligation de paiement »."
+     },
+     {
+      "id": "ebc4bb97-c8e2-5125-8ef0-0063b4c5f4ad",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Pourquoi fixer un seuil de livraison offerte au-dessus du panier moyen ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b908865d-8654-5415-90bc-dc37abf10ffc",
+        "position": 1,
+        "label": "Pour décourager les clients"
+       },
+       {
+        "id": "8118b788-b4eb-5026-886d-ec76abe99a9a",
+        "position": 2,
+        "label": "Pour inciter à ajouter un article et augmenter le panier moyen"
+       },
+       {
+        "id": "deb20323-7bf8-5ac7-9850-6e74e1b8cfd6",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "5dd709f1-dff1-5e2d-ab36-ccb6f07d3da0",
+        "position": 4,
+        "label": "Pour réduire les ventes"
+       }
+      ],
+      "correct": [
+       "8118b788-b4eb-5026-886d-ec76abe99a9a"
+      ],
+      "explanation": "La livraison offerte doit rester couverte par la marge."
+     },
+     {
+      "id": "a49e856f-88db-5af3-a5fa-c34691f2dea1",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Quelles pratiques protègent un envoi de vaisselle fragile ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7d3dfa0b-0b5a-5035-b5bd-82cb6d622f7e",
+        "position": 1,
+        "label": "La méthode de la double boîte"
+       },
+       {
+        "id": "2bf4c14b-132c-5650-bb49-e40ded3c8bd7",
+        "position": 2,
+        "label": "Remplir l'intérieur des bols et des tasses"
+       },
+       {
+        "id": "a9c9878b-5132-500f-9f5b-c0bed8a3c166",
+        "position": 3,
+        "label": "Vérifier que rien ne bouge en secouant le colis"
+       },
+       {
+        "id": "8db9c7f6-4792-58f2-8189-1140a549af8b",
+        "position": 4,
+        "label": "Envoyer les pièces sans calage pour alléger le colis"
+       }
+      ],
+      "correct": [
+       "7d3dfa0b-0b5a-5035-b5bd-82cb6d622f7e",
+       "2bf4c14b-132c-5650-bb49-e40ded3c8bd7",
+       "a9c9878b-5132-500f-9f5b-c0bed8a3c166"
+      ],
+      "explanation": "Un calage rigoureux et la double boîte limitent fortement la casse."
+     },
+     {
+      "id": "735cfd7d-2d63-51be-a5af-505f3f51b1e3",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Sans délai de livraison indiqué, dans quel délai le professionnel doit-il livrer ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "64a259e6-a4dd-5c77-9420-a3672c487dfc",
+        "position": 1,
+        "label": "7 jours"
+       },
+       {
+        "id": "b9bc851a-4444-5331-b0cc-ac3b97a45658",
+        "position": 2,
+        "label": "Au plus tard 30 jours après la conclusion du contrat"
+       },
+       {
+        "id": "8fe8aab6-2b8b-5547-baa3-27eddf1f6e12",
+        "position": 3,
+        "label": "6 mois"
+       },
+       {
+        "id": "b8cedbb6-c042-5c86-84f6-55ad8c924d10",
+        "position": 4,
+        "label": "Aucun délai"
+       }
+      ],
+      "correct": [
+       "b9bc851a-4444-5331-b0cc-ac3b97a45658"
+      ],
+      "explanation": "En cas de retard, le consommateur peut, sous conditions, annuler la commande."
+     },
+     {
+      "id": "f955e624-8d54-534b-94d2-d8074502a12e",
+      "position": 8,
+      "kind": "single",
+      "prompt": "De quel délai dispose en général le consommateur pour se rétracter ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "40fbdbf6-1b27-5213-8225-9f00e85f5cd4",
+        "position": 1,
+        "label": "48 heures"
+       },
+       {
+        "id": "6bd1b175-c6a0-585e-b4dd-c166cedf7f7d",
+        "position": 2,
+        "label": "14 jours à compter de la réception"
+       },
+       {
+        "id": "bfa066e7-9a91-5075-8808-21b2f5b851d2",
+        "position": 3,
+        "label": "1 mois"
+       },
+       {
+        "id": "de0389ed-1a86-51f2-99a9-f2b1288eff89",
+        "position": 4,
+        "label": "1 an"
+       }
+      ],
+      "correct": [
+       "6bd1b175-c6a0-585e-b4dd-c166cedf7f7d"
+      ],
+      "explanation": "Le délai est prolongé de 12 mois si le professionnel n'a pas informé de ce droit."
+     },
+     {
+      "id": "2a692891-cf47-5c6a-b50f-4e637f2e26a9",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Qui paie les frais de retour si le client n'en a pas été informé avant l'achat ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d0efb612-ecb6-5f7f-937e-c8e4580bb737",
+        "position": 1,
+        "label": "Le client"
+       },
+       {
+        "id": "2b4414c9-2995-572a-8214-6cb87ee66051",
+        "position": 2,
+        "label": "Le professionnel"
+       },
+       {
+        "id": "7ae409e0-e83f-5986-88de-8b4edf1c41ef",
+        "position": 3,
+        "label": "Le transporteur"
+       },
+       {
+        "id": "ed7f34e8-5509-51a1-8f93-6af6b888e491",
+        "position": 4,
+        "label": "Personne"
+       }
+      ],
+      "correct": [
+       "2b4414c9-2995-572a-8214-6cb87ee66051"
+      ],
+      "explanation": "Les CGV doivent préciser qui supporte ces frais."
+     },
+     {
+      "id": "2fed859c-59f7-57df-bf96-7e20d3550c0f",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Le professionnel doit permettre au consommateur de recourir gratuitement à un médiateur de la consommation.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3c6ca2f2-6d52-5782-bd65-68ce73a3c749",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "5f54b2b0-b762-575a-bc69-303274284db8",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "3c6ca2f2-6d52-5782-bd65-68ce73a3c749"
+      ],
+      "explanation": "Vrai : ses coordonnées doivent figurer sur le site et dans les CGV."
+     }
+    ]
+   }
+  },
+  {
+   "id": "feba1154-bdab-521a-83cf-5130316a3461",
+   "position": 4,
+   "title": "Le cadre légal",
+   "description": "Obligations légales, fiscalité et sécurité.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "66fae325-edc0-52c6-9809-eb0a7b00837f",
+     "slug": "obligations",
+     "title": "Les obligations légales",
+     "summary": "Mentions, CGV, prix, RGPD, cookies.",
+     "content_md": "## Les obligations légales de la boutique\n\nUne boutique en ligne doit respecter de nombreuses obligations. Les ignorer expose à des sanctions (notamment de la DGCCRF et de la CNIL) et nuit à la confiance des clients.\n\n## Les mentions légales\n\nTout site professionnel doit afficher des **mentions légales** accessibles, comprenant notamment :\n\n- l'identité du professionnel (nom ou dénomination, forme juridique, adresse) ;\n- le numéro d'immatriculation (SIREN, registre) ;\n- les coordonnées (email, téléphone) ;\n- le numéro de TVA intracommunautaire si applicable ;\n- le nom de l'hébergeur du site et ses coordonnées ;\n- le directeur de la publication.\n\n## Les conditions générales de vente\n\nLes **CGV** encadrent la relation avec les clients. Elles doivent être accessibles et acceptées avant la commande. Elles précisent notamment :\n\n- les prix et modalités de paiement ;\n- les modalités et délais de livraison ;\n- le droit de rétractation, ses conditions et le formulaire type ;\n- les garanties légales (conformité, vices cachés) ;\n- les modalités de traitement des réclamations ;\n- les coordonnées du médiateur de la consommation.\n\nInès s'appuie sur des modèles fiables et les adapte à son activité ; en cas de doute, un professionnel du droit peut les relire.\n\n## L'information précontractuelle\n\nAvant la commande, le consommateur doit recevoir de façon claire et compréhensible les informations essentielles : caractéristiques du produit, prix TTC, frais, délais, identité du vendeur, droit de rétractation, garanties. Après la commande, il reçoit une **confirmation** sur un support durable (email).\n\n## Les prix et les promotions\n\n- Les prix sont affichés **TTC** pour les consommateurs.\n- Pour une **réduction de prix**, la réglementation impose d'indiquer le **prix de référence**, qui correspond en principe au prix le plus bas pratiqué au cours des 30 derniers jours précédant la réduction.\n- Les fausses promotions, la fausse rareté (« plus que 2 ! » si c'est faux) ou les comptes à rebours trompeurs sont des **pratiques commerciales trompeuses**.\n\n## Les données personnelles et le RGPD\n\nLa boutique collecte des données (noms, adresses, emails, commandes). Le **RGPD** impose notamment :\n\n- une **politique de confidentialité** claire (données collectées, finalités, durées de conservation, droits des personnes, destinataires) ;\n- de ne collecter que les données **nécessaires** ;\n- de **sécuriser** les données ;\n- de respecter les **droits** des personnes (accès, rectification, effacement, opposition) ;\n- de recueillir le **consentement** pour la prospection commerciale par email auprès des particuliers (avec des exceptions pour les clients existants concernant des produits analogues, avec possibilité de s'opposer simplement).\n\n## Les cookies\n\nLes cookies non essentiels (mesure d'audience non exemptée, publicité, réseaux sociaux) nécessitent le **consentement** préalable de l'utilisateur, avec la possibilité de **refuser aussi facilement que d'accepter**, conformément aux recommandations de la CNIL.\n\n## L'accessibilité et les autres obligations\n\nSelon leur taille et leur activité, les sites de commerce en ligne peuvent être soumis à des obligations d'**accessibilité numérique** renforcées depuis 2025 (les très petites entreprises bénéficient d'exemptions). D'autres obligations peuvent s'appliquer selon les produits (réglementations sectorielles, responsabilité élargie du producteur pour les emballages, information sur la recyclabilité).\n\n## À retenir\n\n- Mentions légales, CGV et politique de confidentialité sont obligatoires et accessibles.\n- Les informations précontractuelles sont fournies clairement, puis confirmées par email.\n- Prix TTC, prix de référence pour les réductions, aucune fausse promotion ni fausse rareté.\n- RGPD et cookies : données minimales, sécurisées, consentement pour la prospection et les cookies non essentiels.\n\n## Exercices\n\n### Exercice 1 — Contrôler une promotion\n\nInès a vendu un bol 45 € pendant tout l'été. Le 1er septembre, elle veut annoncer « Prix barré 60 €, maintenant 45 € ». Est-ce conforme ?\n\n```solution-text\nNon. Le prix de référence d'une réduction doit être, en principe, le prix le plus bas pratiqué au cours\ndes 30 jours précédant la réduction : ici 45 €. Afficher un prix barré de 60 € serait une pratique\ncommerciale trompeuse. Si Inès veut faire une promotion, elle doit partir du prix de référence de 45 €\n(par exemple 45 € barré, 38 € pendant la promotion).\n```",
+     "duration_minutes": 35,
+     "position": 1
+    },
+    {
+     "id": "4c29c45e-2ba1-550b-880b-ebd08325e232",
+     "slug": "fiscalite",
+     "title": "TVA, comptabilité et fiscalité",
+     "summary": "Micro-entreprise, TVA, factures.",
+     "content_md": "## La TVA, la comptabilité et la fiscalité\n\nVendre en ligne entraîne des obligations **fiscales** et **comptables**. Les connaître évite les mauvaises surprises.\n\n## Le statut et le régime fiscal\n\nInès a créé une **micro-entreprise**. Ce régime offre :\n\n- des formalités simplifiées ;\n- des **cotisations sociales** calculées en pourcentage du chiffre d'affaires encaissé ;\n- un régime d'imposition simplifié (avec, sous conditions, l'option pour le versement libératoire de l'impôt sur le revenu) ;\n- des **plafonds** de chiffre d'affaires au-delà desquels le régime ne s'applique plus.\n\nLes taux et les plafonds évoluent : Inès les vérifie sur **urssaf.fr** et **entreprendre.service-public.fr**.\n\n## La TVA\n\n- En dessous de certains **seuils** de chiffre d'affaires, l'entreprise peut bénéficier de la **franchise en base de TVA** : elle ne facture pas de TVA (mention « TVA non applicable, article 293 B du CGI » sur les factures) et ne la récupère pas sur ses achats.\n- Au-delà, elle facture la TVA (20 % pour la vaisselle) et la reverse à l'État.\n- Pour les ventes à distance à des **particuliers d'autres pays de l'Union européenne**, la TVA du pays du client s'applique au-delà d'un seuil annuel européen de ventes ; le **guichet unique** (OSS) permet de déclarer cette TVA en France.\n\nLes seuils de franchise ont fait l'objet de réformes récentes : Inès vérifie les règles en vigueur avec son expert-comptable ou sur impots.gouv.fr.\n\n## Les factures\n\nPour chaque vente, une **facture** (ou un justificatif de vente) est établie avec les mentions obligatoires : identité du vendeur et du client, date, numéro unique, désignation des produits, prix, TVA ou mention d'exonération, conditions de paiement. Les plateformes e-commerce génèrent généralement ces documents automatiquement ; Inès vérifie qu'ils contiennent toutes les mentions. La généralisation progressive de la **facturation électronique** entre entreprises concerne aussi les petites entreprises selon un calendrier fixé par la loi.\n\n## La tenue des comptes\n\nEn micro-entreprise, Inès tient au minimum :\n\n- un **livre des recettes** (date, client, montant, mode de paiement, justificatif) ;\n- un **registre des achats** si elle vend des marchandises ;\n- un compte bancaire **dédié** à l'activité (obligatoire au-delà d'un certain chiffre d'affaires pendant deux années consécutives, et toujours recommandé).\n\nElle utilise un outil de comptabilité simple connecté à sa banque et exporte chaque mois les ventes de sa plateforme.\n\n## Les places de marché et les déclarations\n\nLes plateformes de vente en ligne transmettent à l'administration fiscale certaines informations sur les revenus de leurs vendeurs (obligations de déclaration des plateformes). Inès déclare l'intégralité de son chiffre d'affaires, qu'il provienne de son site, d'une place de marché ou des marchés de créateurs.\n\n## Les cotisations et les déclarations\n\nInès déclare son chiffre d'affaires (mensuellement ou trimestriellement) sur le site de l'URSSAF et paie ses cotisations. Elle met de côté chaque mois le montant des cotisations pour éviter les difficultés de trésorerie.\n\n## À retenir\n\n- La micro-entreprise offre des formalités et des cotisations simplifiées, dans la limite de plafonds.\n- Franchise de TVA sous certains seuils ; au-delà, facturation de la TVA ; règles spécifiques pour les ventes dans l'UE (OSS).\n- Factures avec mentions obligatoires, livre des recettes, compte bancaire dédié.\n- Tout le chiffre d'affaires est déclaré, quels que soient les canaux ; on met de côté les cotisations.\n\n## Exercices\n\n### Exercice 1 — Préparer sa déclaration\n\nCe trimestre, Inès a encaissé 4 200 € sur son site, 1 300 € sur une place de marché (dont 160 € de commissions prélevées par la plateforme) et 900 € sur les marchés de créateurs. Quel chiffre d'affaires déclare-t-elle ?\n\n```solution-text\nElle déclare l'intégralité des ventes encaissées : 4 200 + 1 300 + 900 = 6 400 €. En micro-entreprise,\nles cotisations sont calculées sur le chiffre d'affaires et non sur le bénéfice : les commissions de la\nplace de marché (160 €) ne se déduisent pas du chiffre d'affaires déclaré, ce sont des charges que la\nmicro-entreprise ne peut pas déduire.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "f7d5bfa1-c582-5c79-aa85-c192ea7a34e3",
+     "slug": "confiance",
+     "title": "Sécurité et confiance",
+     "summary": "Réassurance, sécurité, arnaques.",
+     "content_md": "## La sécurité et la confiance\n\nUn client achète en ligne s'il a **confiance** : dans le site, dans le vendeur, dans le paiement et dans la livraison. La sécurité de la boutique protège à la fois les clients et l'entreprise.\n\n## Les éléments de réassurance\n\nInès affiche clairement, sur sa boutique :\n\n- les **moyens de paiement** sécurisés ;\n- les conditions de **livraison** et le seuil de livraison offerte ;\n- la politique de **retour** ;\n- les **avis clients** authentiques ;\n- ses **coordonnées** et la possibilité de la contacter ;\n- son **histoire** et des photos de l'atelier : une vraie personne derrière la boutique ;\n- les éventuels labels ou garanties reconnus.\n\n```text\nBandeau de réassurance\n🎁 Livraison offerte dès 70 € | 📦 Emballage renforcé | ↩️ Retours sous 14 jours | 🔒 Paiement sécurisé\n```\n\n## La sécurité technique\n\n- **HTTPS** sur tout le site.\n- Mots de passe **robustes** et **double authentification** sur les comptes d'administration (plateforme, email, paiement, nom de domaine).\n- **Mises à jour** régulières (thème, extensions) pour les solutions open source.\n- Limiter les **accès** aux personnes nécessaires, avec des droits adaptés.\n- **Sauvegardes** régulières (incluses dans la plupart des solutions hébergées, à vérifier).\n- Méfiance face au **phishing** : faux emails de la plateforme, du transporteur ou de la banque qui demandent de se connecter ou de payer.\n\n## Protéger les clients\n\n- Ne demander que les données **nécessaires**.\n- Ne jamais envoyer de données sensibles par email.\n- Informer clairement et respecter le **RGPD**.\n- En cas de **violation de données** (piratage), le RGPD impose, selon le risque, de notifier la CNIL dans les 72 heures et, si le risque est élevé, d'informer les personnes concernées.\n\n## Les arnaques visant les vendeurs\n\nInès reste vigilante face aux arnaques courantes :\n\n- faux acheteurs qui proposent de payer plus que le prix et demandent le remboursement de la différence ;\n- demandes d'expédition vers une autre adresse avant paiement confirmé ;\n- faux services de « référencement garanti » ou de certification ;\n- usurpation de son identité sur les réseaux sociaux.\n\nElle n'expédie une commande qu'après confirmation du paiement par sa plateforme.\n\n## La réputation en ligne\n\nInès surveille ce qui se dit de sa boutique (avis, réseaux sociaux) et répond avec professionnalisme. Une réputation construite sur l'honnêteté (photos fidèles, délais tenus, problèmes réglés) est le meilleur actif d'une petite boutique.\n\n## À retenir\n\n- La confiance repose sur des éléments de réassurance clairs : paiement, livraison, retours, avis, contact, histoire.\n- HTTPS, double authentification, mises à jour, accès limités et sauvegardes sécurisent la boutique.\n- On protège les données des clients et on réagit selon le RGPD en cas de violation.\n- On reste vigilant face aux arnaques et on construit une réputation fondée sur l'honnêteté.\n\n## Exercices\n\n### Exercice 1 — Repérer une arnaque\n\nInès reçoit un message : « Je veux acheter 20 services de vaisselle pour mon restaurant à l'étranger. Mon transporteur passera les chercher. Je vous envoie un chèque de banque de 6 000 € au lieu de 4 500 €, vous me rembourserez la différence par virement. » Que faire ?\n\n```solution-text\nC'est une arnaque classique au trop-perçu : le chèque est généralement faux ou volé et sera rejeté\naprès que la différence aura été remboursée par virement. Inès refuse ce mode de paiement, propose un\npaiement sécurisé par la boutique ou un virement confirmé sur son compte avant toute préparation, et ne\nrembourse jamais de « trop-perçu ». Elle peut signaler le message sur la plateforme officielle de\nsignalement des arnaques.\n```",
+     "duration_minutes": 30,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "5d6403d8-7c0b-5113-862c-5e1eab9b1b20",
+    "title": "Quiz — Le cadre légal",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "dc13aa83-9f58-5385-a561-074aa0d3162e",
+      "position": 1,
+      "kind": "multiple",
+      "prompt": "Quels documents sont obligatoires sur une boutique en ligne ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d43b05b2-dc24-5784-bf66-1508ce80cba4",
+        "position": 1,
+        "label": "Les mentions légales"
+       },
+       {
+        "id": "b52d6980-758b-5038-a29b-6f63ee861494",
+        "position": 2,
+        "label": "Les conditions générales de vente"
+       },
+       {
+        "id": "716fe72a-cc3a-5197-8a09-c773a3ad255f",
+        "position": 3,
+        "label": "La politique de confidentialité"
+       },
+       {
+        "id": "9a6cb551-910a-5c39-b841-0f1d9b853924",
+        "position": 4,
+        "label": "Le bilan comptable de l'année"
+       }
+      ],
+      "correct": [
+       "d43b05b2-dc24-5784-bf66-1508ce80cba4",
+       "b52d6980-758b-5038-a29b-6f63ee861494",
+       "716fe72a-cc3a-5197-8a09-c773a3ad255f"
+      ],
+      "explanation": "Ils doivent être accessibles depuis toutes les pages."
+     },
+     {
+      "id": "9b87b2ec-35e8-5cf4-9469-cd829047f36e",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment les prix doivent-ils être affichés pour les consommateurs ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "728a0d61-2af3-53db-8f30-6d07362517e5",
+        "position": 1,
+        "label": "Hors taxes"
+       },
+       {
+        "id": "d134a6e1-2f93-5abd-ab82-b57514eda015",
+        "position": 2,
+        "label": "Toutes taxes comprises"
+       },
+       {
+        "id": "bfd491b7-ae42-52dd-835b-7fa30ed5fc7a",
+        "position": 3,
+        "label": "Sans prix"
+       },
+       {
+        "id": "2b6afe3f-2d00-5b54-9726-160378664d77",
+        "position": 4,
+        "label": "En dollars"
+       }
+      ],
+      "correct": [
+       "d134a6e1-2f93-5abd-ab82-b57514eda015"
+      ],
+      "explanation": "Les frais de livraison doivent aussi être indiqués clairement."
+     },
+     {
+      "id": "3b86d364-60fb-5b1e-b4cd-1214867cee6e",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quel est en principe le prix de référence d'une réduction ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ccdb7446-eac7-5e55-98b3-e93f746bb1f7",
+        "position": 1,
+        "label": "Le prix le plus élevé jamais pratiqué"
+       },
+       {
+        "id": "8a8901be-86c3-5df0-90c3-7eaca21461db",
+        "position": 2,
+        "label": "Le prix le plus bas pratiqué au cours des 30 derniers jours"
+       },
+       {
+        "id": "764a4166-968c-5f68-b9a6-a554b5b31b11",
+        "position": 3,
+        "label": "Un prix inventé"
+       },
+       {
+        "id": "ac7e4a22-60d8-5622-8328-f249d1760adb",
+        "position": 4,
+        "label": "Le prix du concurrent"
+       }
+      ],
+      "correct": [
+       "8a8901be-86c3-5df0-90c3-7eaca21461db"
+      ],
+      "explanation": "Un faux prix barré est une pratique commerciale trompeuse."
+     },
+     {
+      "id": "7dd54b34-b7c3-5ece-810f-ca47b0cc9f68",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que faut-il pour envoyer une newsletter commerciale à des particuliers prospects ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b0bb7646-f401-5381-8130-6c584064e616",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "fffa4a77-34c1-5c32-b43b-6a3dd8e84f7d",
+        "position": 2,
+        "label": "Leur consentement, avec un lien de désinscription"
+       },
+       {
+        "id": "b74350ef-4d4a-5fe2-b74a-0cd2adc99e1c",
+        "position": 3,
+        "label": "Leur numéro de téléphone"
+       },
+       {
+        "id": "ef2467ca-7785-5631-a41f-c75664f0bafa",
+        "position": 4,
+        "label": "Un accord de la mairie"
+       }
+      ],
+      "correct": [
+       "fffa4a77-34c1-5c32-b43b-6a3dd8e84f7d"
+      ],
+      "explanation": "Des exceptions existent pour les clients existants concernant des produits analogues."
+     },
+     {
+      "id": "07016ec9-6fab-549c-8fc7-b831cf8aacad",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Comment gérer les cookies non essentiels ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "688423bc-6484-5f62-9fae-71c3db62dc6c",
+        "position": 1,
+        "label": "Les déposer sans rien dire"
+       },
+       {
+        "id": "eeb2026d-410f-58d4-8040-31307a1cb896",
+        "position": 2,
+        "label": "Recueillir le consentement, avec un refus aussi simple que l'acceptation"
+       },
+       {
+        "id": "81d6c407-73ff-58c7-abae-4bb1fe93323c",
+        "position": 3,
+        "label": "Les interdire tous"
+       },
+       {
+        "id": "4c8ba07b-423a-5f95-b6f5-ced2c75437f6",
+        "position": 4,
+        "label": "Les cacher"
+       }
+      ],
+      "correct": [
+       "eeb2026d-410f-58d4-8040-31307a1cb896"
+      ],
+      "explanation": "La CNIL publie des recommandations sur ce point."
+     },
+     {
+      "id": "94eb6a8b-77a6-50f7-8fa8-1a907a1f8879",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que signifie la franchise en base de TVA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "dd982ece-a0e6-5c1a-b7f6-283732b1a11d",
+        "position": 1,
+        "label": "L'entreprise ne paie aucun impôt"
+       },
+       {
+        "id": "810a357e-3cc2-56a6-93ef-b59ab2975d8f",
+        "position": 2,
+        "label": "L'entreprise ne facture pas de TVA et ne la récupère pas, sous certains seuils"
+       },
+       {
+        "id": "aee4995b-f91e-5532-8ad3-c8a277c68f68",
+        "position": 3,
+        "label": "La TVA est doublée"
+       },
+       {
+        "id": "cbdd34b1-9fc4-59e8-a643-1ceee023af76",
+        "position": 4,
+        "label": "Les clients ne paient rien"
+       }
+      ],
+      "correct": [
+       "810a357e-3cc2-56a6-93ef-b59ab2975d8f"
+      ],
+      "explanation": "La mention « TVA non applicable, article 293 B du CGI » figure alors sur les factures."
+     },
+     {
+      "id": "79c9cf18-cdf2-53a4-8789-d9969725c5ea",
+      "position": 7,
+      "kind": "single",
+      "prompt": "En micro-entreprise, sur quoi sont calculées les cotisations sociales ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e95d11fd-9793-50d2-a375-bca52702d8a9",
+        "position": 1,
+        "label": "Sur le bénéfice"
+       },
+       {
+        "id": "3a5645d1-dace-5912-8c4b-9d694dde6719",
+        "position": 2,
+        "label": "Sur le chiffre d'affaires encaissé"
+       },
+       {
+        "id": "ccbb16cc-82eb-5d54-a9f3-1cf257c7d67e",
+        "position": 3,
+        "label": "Sur le stock"
+       },
+       {
+        "id": "346df926-db36-5a47-afee-a8fb71898a34",
+        "position": 4,
+        "label": "Sur le nombre de clients"
+       }
+      ],
+      "correct": [
+       "3a5645d1-dace-5912-8c4b-9d694dde6719"
+      ],
+      "explanation": "Les charges ne sont pas déductibles du chiffre d'affaires déclaré."
+     },
+     {
+      "id": "e5b4e880-0570-5b44-8090-9c5ba2b7df71",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Faut-il déclarer les ventes réalisées sur une place de marché ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "218c58fe-aca1-547e-a656-28a038cb2114",
+        "position": 1,
+        "label": "Non"
+       },
+       {
+        "id": "df2bf9a1-4502-5bed-87be-45fdfeeb9e97",
+        "position": 2,
+        "label": "Oui, tout le chiffre d'affaires est déclaré, quel que soit le canal"
+       },
+       {
+        "id": "7ba72dce-28f1-58dd-b9bd-43d7d4009029",
+        "position": 3,
+        "label": "Seulement au-delà de 10 000 €"
+       },
+       {
+        "id": "cace206c-d329-5aa8-811e-3f1fb377cea8",
+        "position": 4,
+        "label": "Seulement à l'étranger"
+       }
+      ],
+      "correct": [
+       "df2bf9a1-4502-5bed-87be-45fdfeeb9e97"
+      ],
+      "explanation": "Les plateformes transmettent aussi des informations à l'administration fiscale."
+     },
+     {
+      "id": "60538f2d-5397-5ebc-ad9d-c3f71a76a289",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que faire en cas de violation de données présentant un risque ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "474045d0-4254-5d5f-a9d2-0c7359b23210",
+        "position": 1,
+        "label": "L'ignorer"
+       },
+       {
+        "id": "e9466642-5310-57e5-b811-e9c65f8de156",
+        "position": 2,
+        "label": "Notifier la CNIL dans les 72 heures et, si le risque est élevé, informer les personnes"
+       },
+       {
+        "id": "49e0b722-b19d-5d41-a0ad-9278f516e02a",
+        "position": 3,
+        "label": "Supprimer le site"
+       },
+       {
+        "id": "540f8f62-6956-5071-b34a-279c5943a63c",
+        "position": 4,
+        "label": "Attendre un an"
+       }
+      ],
+      "correct": [
+       "e9466642-5310-57e5-b811-e9c65f8de156"
+      ],
+      "explanation": "Le RGPD encadre la gestion des violations de données."
+     },
+     {
+      "id": "c22f404c-7b7f-5b71-ba52-3d8fa43bce00",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Il est prudent d'expédier une commande seulement après confirmation du paiement par la plateforme.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c3885e69-f916-574b-b967-54dc1fb3b362",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "aaa570c4-898a-53cd-acf9-07ad9ea0bf83",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "c3885e69-f916-574b-b967-54dc1fb3b362"
+      ],
+      "explanation": "Vrai : cela protège contre de nombreuses arnaques visant les vendeurs."
+     }
+    ]
+   }
+  },
+  {
+   "id": "3a530d3f-8843-5745-8f68-0017aa3350dd",
+   "position": 5,
+   "title": "Vendre et grandir",
+   "description": "Acquisition, conversion, fidélisation et pilotage.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "8a1dc21d-a0e8-5e06-a4ac-a8b583bcef7f",
+     "slug": "acquisition",
+     "title": "Attirer ses premiers clients",
+     "summary": "Réseau, réseaux sociaux, SEO, email, publicité.",
+     "content_md": "## Attirer ses premiers clients\n\nUne boutique en ligne sans visiteurs ne vend pas. Au lancement, Inès combine plusieurs **canaux d'acquisition** pour attirer ses premiers clients.\n\n## Le réseau proche et les clients existants\n\nLes premiers clients viennent souvent du **réseau** : amis, famille, clients des marchés de créateurs, abonnés des réseaux sociaux. Inès :\n\n- prépare une **liste d'inscrits** avant le lancement (formulaire sur les marchés et les réseaux, avec consentement) ;\n- envoie un email de **lancement** avec une petite offre de bienvenue ;\n- distribue des **cartes** avec l'adresse de la boutique sur ses stands.\n\n## Les réseaux sociaux\n\nInès montre son travail sur Instagram et TikTok : vidéos du tour, émaillage, ouverture du four, mises en scène de la vaisselle. Les contenus qui montrent le **savoir-faire** et les **coulisses** attirent beaucoup d'intérêt. Elle relie ses produits à sa boutique grâce aux fonctionnalités d'achat des plateformes.\n\n## Le référencement naturel\n\nÀ moyen terme, le **SEO** apporte un trafic durable : fiches produits optimisées (« bol à ramen artisanal »), pages de catégories utiles, quelques articles (« Comment entretenir sa vaisselle en grès »), fiche d'établissement pour l'atelier.\n\n## L'emailing\n\nLa **newsletter** est un canal précieux, car Inès en est propriétaire :\n\n- email de **bienvenue** aux nouveaux inscrits ;\n- annonce des **nouvelles collections** et des éditions limitées ;\n- coulisses de l'atelier ;\n- offres pour les **fêtes**.\n\nElle respecte les règles du consentement et propose un lien de **désinscription** dans chaque email.\n\n## La publicité payante\n\nAvec un petit budget, Inès teste :\n\n- des publicités sur les **réseaux sociaux** ciblant les personnes intéressées par la décoration et l'artisanat ;\n- des annonces **Shopping** sur les moteurs de recherche, qui affichent ses produits avec photo et prix.\n\nElle commence petit, mesure le **coût par vente** et le compare à sa marge.\n\n## Les partenariats et les relations presse\n\n- **Boutiques** de créateurs et concept stores (dépôt-vente ou revente).\n- **Créateurs de contenu** de décoration ou de cuisine (avec mention claire des partenariats, conformément à la loi sur l'influence commerciale).\n- **Presse** locale et blogs (portrait d'artisane, sélection de cadeaux).\n- **Restaurants** qui utilisent sa vaisselle et la mentionnent.\n\n## Les places de marché\n\nLa place de marché spécialisée dans l'artisanat apporte des ventes dès le lancement, grâce à son trafic. Inès glisse dans ses colis une carte qui invite à découvrir sa propre boutique (dans le respect des règles de la plateforme).\n\n## À retenir\n\n- Les premiers clients viennent souvent du réseau proche et d'une liste d'inscrits constituée avant le lancement.\n- Réseaux sociaux (savoir-faire, coulisses), SEO et newsletter construisent un trafic durable.\n- La publicité payante se teste avec un petit budget en mesurant le coût par vente.\n- Partenariats, presse et places de marché complètent l'acquisition.\n\n## Exercices\n\n### Exercice 1 — Plan de lancement\n\nProposez un plan de lancement sur quatre semaines pour la boutique d'Inès.\n\n```solution-text\nSemaine -2 : vidéos des coulisses de la collection sur les réseaux ; formulaire d'inscription pour être\nprévenu du lancement (avec consentement) ; contact de deux créateurs de contenu locaux.\nSemaine -1 : teaser des pièces phares ; email aux inscrits annonçant la date ; préparation des cartes pour\nles marchés.\nSemaine 1 (lancement) : email de lancement avec offre de bienvenue limitée ; live d'ouverture du four ;\npublication des collaborations (mention « collaboration commerciale »).\nSemaine 2 : petite campagne publicitaire ciblée (Marseille et amateurs d'artisanat) ; demande d'avis aux\npremiers clients ; mesure des ventes par canal.\n```",
+     "duration_minutes": 35,
+     "position": 1
+    },
+    {
+     "id": "19673cb3-78e8-5475-827c-fcc653554201",
+     "slug": "conversion",
+     "title": "Convertir et fidéliser",
+     "summary": "Conversion, panier moyen, fidélité.",
+     "content_md": "## Convertir et fidéliser\n\nAttirer des visiteurs ne suffit pas : il faut les **convertir** en clients, puis les **fidéliser**. Il coûte en général bien moins cher de faire revenir un client que d'en conquérir un nouveau.\n\n## Le taux de conversion\n\n```text\nTaux de conversion = commandes / visites x 100\nMars : 2 400 visites, 48 commandes → 2 %\n```\n\nLe taux de conversion moyen d'une boutique en ligne se situe souvent entre 1 et 3 %, avec de fortes variations selon les secteurs et les sources de trafic.\n\n## Améliorer la conversion\n\n- **Photos** et descriptions de qualité.\n- **Réassurance** visible (livraison, retours, paiement, avis).\n- **Vitesse** du site, notamment sur mobile.\n- **Tunnel de commande** simple.\n- **Appels à l'action** clairs.\n- **Produits associés** et ventes complémentaires (« Complétez avec les assiettes assorties »).\n- **Relance** des paniers abandonnés par email (dans le respect des règles de consentement).\n\nInès teste une amélioration à la fois et mesure son effet.\n\n## Le panier moyen\n\n```text\nPanier moyen = chiffre d'affaires / nombre de commandes\nMars : 2 640 € / 48 commandes = 55 €\n```\n\nPour l'augmenter : seuil de livraison offerte, lots (« le duo de tasses »), coffrets cadeaux, produits complémentaires.\n\n## La fidélisation\n\nInès cultive la relation après l'achat :\n\n- un **emballage** soigné et un mot manuscrit ;\n- un email de **suivi** après la livraison (conseils d'entretien, demande d'avis) ;\n- une **newsletter** avec les nouvelles collections en avant-première ;\n- un petit **avantage fidélité** (accès anticipé aux éditions limitées, réduction sur la deuxième commande) ;\n- une attention lors des **fêtes** ;\n- un service client attentif.\n\n## Les avis et le bouche-à-oreille\n\nLes clients satisfaits sont les meilleurs ambassadeurs. Inès les invite à laisser un **avis**, à partager une photo de leur table avec un hashtag, et à **parrainer** des amis (avec un avantage pour les deux).\n\n## La valeur client\n\nLa **valeur vie client** (customer lifetime value) estime ce qu'un client rapporte sur toute la durée de sa relation avec la boutique :\n\n```text\nPanier moyen 55 € x 2,5 commandes en moyenne sur trois ans = 137,50 € de chiffre d'affaires par client\n```\n\nConnaître cette valeur aide à décider combien investir pour acquérir un nouveau client.\n\n## À retenir\n\n- Le taux de conversion mesure la part des visites qui aboutissent à une commande.\n- Photos, réassurance, vitesse, tunnel simple et relances améliorent la conversion.\n- Seuil de livraison, lots et coffrets augmentent le panier moyen.\n- La fidélisation (suivi, newsletter, avantages, parrainage) augmente la valeur vie client.\n\n## Exercices\n\n### Exercice 1 — Calculer des indicateurs\n\nEn avril, la boutique d'Inès a reçu 3 000 visites et enregistré 54 commandes pour un chiffre d'affaires de 3 240 €. Calculez le taux de conversion et le panier moyen. Si le taux de conversion passait à 2,5 % avec le même panier moyen, quel serait le chiffre d'affaires ?\n\n```solution-text\nTaux de conversion = 54 / 3 000 x 100 = 1,8 %.\nPanier moyen = 3 240 / 54 = 60 €.\nAvec 2,5 % : 3 000 x 0,025 = 75 commandes x 60 € = 4 500 €, soit 1 260 € de plus pour le même trafic.\n```",
+     "duration_minutes": 30,
+     "position": 2
+    },
+    {
+     "id": "13404ab3-4af9-5f90-8812-425a4db1e4b5",
+     "slug": "piloter",
+     "title": "Piloter sa boutique et mini-projet",
+     "summary": "Tableau de bord, rentabilité, croissance.",
+     "content_md": "## Piloter sa boutique\n\nPour faire grandir sa boutique, Inès suit ses **indicateurs** chaque mois, analyse ce qui fonctionne et ajuste ses actions.\n\n## Le tableau de bord\n\n```text\nAvril – Terre d'Inès\nVisites : 3 000 (réseaux sociaux 45 %, recherche naturelle 20 %, email 15 %, direct 12 %, publicité 8 %)\nTaux de conversion : 1,8 %\nCommandes : 54 ; panier moyen : 60 € ; chiffre d'affaires : 3 240 €\nClients récurrents : 22 % des commandes\nTaux de retour : 3 % (dont 1 % de casse)\nCoût d'acquisition via la publicité : 18 € par commande\nAvis : 4,8/5 (12 nouveaux avis)\nProduits les plus vendus : bol à ramen Calanques, tasse Soleil, duo de tasses\n```\n\n## Analyser par canal\n\nChaque canal d'acquisition a une **efficacité** différente. Inès compare le taux de conversion et le chiffre d'affaires par source (grâce aux liens suivis et à l'outil d'analyse) : l'email convertit très bien (clients déjà conquis), les réseaux sociaux apportent beaucoup de visites mais convertissent moins, la publicité doit rester rentable par rapport à la marge.\n\n## La rentabilité\n\nInès calcule régulièrement sa **marge** réelle par produit et sur l'ensemble de l'activité, en intégrant tous les coûts : matières, temps, emballage, livraison offerte, frais de plateforme et de paiement, publicité, cotisations. Elle repère les produits peu rentables (une petite coupelle dont l'emballage coûte presque autant que la marge) et ajuste prix ou offre.\n\n## Les décisions\n\nLes données guident ses choix :\n\n- **développer** les produits phares (nouvelles couleurs du bol à ramen) ;\n- **ajuster** les prix ou les lots des produits peu rentables ;\n- **investir** davantage dans les canaux rentables ;\n- **améliorer** les points faibles (casse : nouvel emballage) ;\n- **planifier** le stock et la production avant les périodes fortes (fête des mères, Noël).\n\n## La saisonnalité\n\nLes ventes de vaisselle artisanale augmentent fortement avant **Noël**. Inès anticipe dès septembre : production, photos des coffrets, calendrier de communication, dates limites de commande pour une livraison avant le 24 décembre.\n\n## Faire grandir l'activité\n\nUne fois la boutique stabilisée, Inès envisage plusieurs voies : vente à des **professionnels** (restaurants, concept stores), ventes à l'**international** (en vérifiant les coûts de livraison et les règles fiscales), **ateliers** de céramique réservables en ligne, collaborations. Chaque développement se prépare comme un projet, avec ses coûts et ses risques. Elle anticipe aussi le dépassement éventuel des **plafonds** de la micro-entreprise et des seuils de TVA.\n\n## À retenir\n\n- Un tableau de bord mensuel suit visites, conversion, panier moyen, fidélité, retours, coûts d'acquisition et avis.\n- L'analyse par canal et par produit révèle ce qui est rentable.\n- Les données guident les décisions : développer, ajuster, investir, améliorer, planifier.\n- La saisonnalité s'anticipe ; la croissance se prépare comme un projet.\n\n## Exercices\n\n### Exercice 1 — Mini-projet de synthèse\n\nPréparez le plan de lancement complet d'une boutique en ligne pour un produit de votre choix (ou pour Terre d'Inès) : proposition de valeur, choix de la plateforme, organisation du catalogue, une fiche produit complète, politique de livraison et de retour, liste des documents légaux, plan d'acquisition sur un mois et tableau de bord de six indicateurs.\n\n```solution-text\nUn plan réussi contient : une proposition de valeur claire et une cible précise ; un choix de plateforme\njustifié par le coût total et les besoins ; un catalogue restreint et bien organisé ; une fiche produit\navec titre explicite, photos variées et fidèles, description orientée bénéfices et caractéristiques\nprécises ; une politique de livraison (modes, seuil de livraison offerte justifié par le panier moyen,\nemballage adapté) et de retour conforme (14 jours, frais de retour annoncés, exceptions) ; les mentions\nlégales, CGV, politique de confidentialité et gestion des cookies ; un plan d'acquisition combinant\nréseau, réseaux sociaux, email et un petit test publicitaire ; un tableau de bord avec visites par\ncanal, taux de conversion, panier moyen, part de clients récurrents, taux de retour et coût d'acquisition.\n```\n\nBravo : vous avez toutes les clés pour lancer votre boutique en ligne et réaliser vos premières ventes.",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "cffeddbd-ed9c-501d-a559-7bdb5b685b9e",
+    "title": "Quiz — Vendre et grandir",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "43bd0e15-9e5f-55bb-9408-d50741215f59",
+      "position": 1,
+      "kind": "single",
+      "prompt": "D'où viennent souvent les premiers clients d'une nouvelle boutique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f5227fbe-9991-55e3-b467-368dcd47f73b",
+        "position": 1,
+        "label": "De la télévision"
+       },
+       {
+        "id": "fb9d1946-c651-5082-9b1b-90d3038939d4",
+        "position": 2,
+        "label": "Du réseau proche et d'une liste d'inscrits constituée avant le lancement"
+       },
+       {
+        "id": "6370a5f0-3012-539a-bc16-90798fc6f876",
+        "position": 3,
+        "label": "Du hasard"
+       },
+       {
+        "id": "25a66333-44eb-5053-94c4-f2589e5fbf65",
+        "position": 4,
+        "label": "Des concurrents"
+       }
+      ],
+      "correct": [
+       "fb9d1946-c651-5082-9b1b-90d3038939d4"
+      ],
+      "explanation": "Un email de lancement avec une offre de bienvenue est efficace."
+     },
+     {
+      "id": "6b999c13-3832-556b-bedc-c42303bf740b",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Pourquoi la newsletter est-elle un canal précieux ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cf46e8e3-3ddb-5308-aca2-5ec80f947a33",
+        "position": 1,
+        "label": "Elle est obligatoire"
+       },
+       {
+        "id": "9320b5d5-65bf-536e-a0a2-90e2ed30a8c3",
+        "position": 2,
+        "label": "L'entreprise en est propriétaire et elle convertit bien"
+       },
+       {
+        "id": "06b03aa9-f1c3-574a-990b-ffae13901cd9",
+        "position": 3,
+        "label": "Elle est gratuite à l'infini"
+       },
+       {
+        "id": "674d5c1e-7e50-5167-aa43-b818fb850bcb",
+        "position": 4,
+        "label": "Elle remplace le site"
+       }
+      ],
+      "correct": [
+       "9320b5d5-65bf-536e-a0a2-90e2ed30a8c3"
+      ],
+      "explanation": "Contrairement aux réseaux sociaux, la liste d'abonnés appartient à l'entreprise."
+     },
+     {
+      "id": "44efca4b-ff70-5c6f-b97f-470718545bd5",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Comment tester la publicité payante ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "187583d5-d96c-5b8f-bd17-ec12a6fce93d",
+        "position": 1,
+        "label": "Avec tout son budget dès le premier jour"
+       },
+       {
+        "id": "a65ab728-1697-5036-affd-0f915392f5db",
+        "position": 2,
+        "label": "Avec un petit budget, en mesurant le coût par vente"
+       },
+       {
+        "id": "fda99429-19ea-50c7-bad1-4fd4da9cca5b",
+        "position": 3,
+        "label": "Sans mesurer"
+       },
+       {
+        "id": "a3cc2929-243a-524f-8683-84dae257185b",
+        "position": 4,
+        "label": "En ciblant le monde entier"
+       }
+      ],
+      "correct": [
+       "a65ab728-1697-5036-affd-0f915392f5db"
+      ],
+      "explanation": "Le coût par vente doit rester inférieur à la marge."
+     },
+     {
+      "id": "a84e7bf6-e159-5ca4-bbcd-0457ad1e55d9",
+      "position": 4,
+      "kind": "single",
+      "prompt": "2 400 visites et 48 commandes : quel taux de conversion ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1fc1464a-4a66-5fc3-acf0-a91902321345",
+        "position": 1,
+        "label": "0,5 %"
+       },
+       {
+        "id": "5da84fc8-e9e0-52a2-a84a-7714343faa2f",
+        "position": 2,
+        "label": "2 %"
+       },
+       {
+        "id": "3778287d-e199-51d5-88ce-23ba991290df",
+        "position": 3,
+        "label": "5 %"
+       },
+       {
+        "id": "ddd82b4b-eef1-5778-8ded-6e72d1f989c4",
+        "position": 4,
+        "label": "20 %"
+       }
+      ],
+      "correct": [
+       "5da84fc8-e9e0-52a2-a84a-7714343faa2f"
+      ],
+      "explanation": "Commandes divisées par visites : 48 / 2 400 x 100 = 2 %."
+     },
+     {
+      "id": "b25083ce-1706-5f1d-97b1-188f02b6b298",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Comment améliorer le taux de conversion ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "56c3e97a-2d71-5ab0-9aa2-6710cc3ed78d",
+        "position": 1,
+        "label": "Améliorer les photos"
+       },
+       {
+        "id": "67cfac5c-2e21-5d93-84ec-a95c47ccadb3",
+        "position": 2,
+        "label": "Afficher la réassurance"
+       },
+       {
+        "id": "b06d55b1-3aca-5551-9a3a-5c3916edc6a6",
+        "position": 3,
+        "label": "Simplifier le tunnel de commande"
+       },
+       {
+        "id": "a1b37fdf-4ade-5f6f-bb50-563194a308da",
+        "position": 4,
+        "label": "Cacher les frais de livraison"
+       }
+      ],
+      "correct": [
+       "56c3e97a-2d71-5ab0-9aa2-6710cc3ed78d",
+       "67cfac5c-2e21-5d93-84ec-a95c47ccadb3",
+       "b06d55b1-3aca-5551-9a3a-5c3916edc6a6"
+      ],
+      "explanation": "Des frais cachés augmentent au contraire les abandons de panier."
+     },
+     {
+      "id": "ad65827b-536e-57fd-a7c6-7e74158cb442",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment augmenter le panier moyen ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c6beb01d-bc70-5dd7-8d43-2d0ee6c08a37",
+        "position": 1,
+        "label": "Supprimer les lots"
+       },
+       {
+        "id": "f324c12f-4f2a-560b-a4d0-22c3f626b0ca",
+        "position": 2,
+        "label": "Proposer lots, coffrets et produits complémentaires"
+       },
+       {
+        "id": "df5d0a5d-5e62-570f-91ee-05db48875cb5",
+        "position": 3,
+        "label": "Augmenter les frais de livraison"
+       },
+       {
+        "id": "85116a2c-8974-5e78-afca-e93f2a44765d",
+        "position": 4,
+        "label": "Réduire le catalogue à un produit"
+       }
+      ],
+      "correct": [
+       "f324c12f-4f2a-560b-a4d0-22c3f626b0ca"
+      ],
+      "explanation": "Le seuil de livraison offerte agit aussi sur le panier moyen."
+     },
+     {
+      "id": "6a89eb8f-bcc6-59c0-ba77-737eb8d87e13",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Pourquoi fidéliser ses clients ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "dd8d410a-7492-521f-b825-129551776ba2",
+        "position": 1,
+        "label": "C'est inutile"
+       },
+       {
+        "id": "d191ef9a-0d6a-5bdf-ac72-5ca43194f939",
+        "position": 2,
+        "label": "Il coûte en général moins cher de faire revenir un client que d'en conquérir un nouveau"
+       },
+       {
+        "id": "3d1fcc39-be5f-5cbf-9942-ebbfc4070ef7",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "25f0328c-f918-58d1-8820-3ab2076af154",
+        "position": 4,
+        "label": "Pour réduire les ventes"
+       }
+      ],
+      "correct": [
+       "d191ef9a-0d6a-5bdf-ac72-5ca43194f939"
+      ],
+      "explanation": "La fidélisation augmente la valeur vie client."
+     },
+     {
+      "id": "eeeada13-563f-56e5-b308-136a3d2a2e98",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que mesure la valeur vie client ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2b740efa-ba2d-52fc-bb35-c9d1a89112c5",
+        "position": 1,
+        "label": "Le prix d'un produit"
+       },
+       {
+        "id": "1c013d12-c7da-563f-baab-b64f49a29aa5",
+        "position": 2,
+        "label": "Ce qu'un client rapporte sur toute la durée de sa relation avec la boutique"
+       },
+       {
+        "id": "fe4cb09b-c4d9-55fb-9f77-5fb52fb92df2",
+        "position": 3,
+        "label": "Le nombre de visites"
+       },
+       {
+        "id": "67e195c9-a861-5947-afa1-3e927d1d9a58",
+        "position": 4,
+        "label": "Le coût de la livraison"
+       }
+      ],
+      "correct": [
+       "1c013d12-c7da-563f-baab-b64f49a29aa5"
+      ],
+      "explanation": "Elle aide à décider combien investir pour acquérir un client."
+     },
+     {
+      "id": "81eb4764-f9a4-52c7-bd84-260a0ed745ff",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Pourquoi analyser les ventes par canal ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7828536e-0ab1-57a8-9f4d-eb958d063c63",
+        "position": 1,
+        "label": "Par curiosité"
+       },
+       {
+        "id": "c872e938-e9d6-5a95-a7d7-529cb6cb990e",
+        "position": 2,
+        "label": "Pour investir dans les canaux rentables et ajuster les autres"
+       },
+       {
+        "id": "1baa5ad8-862d-5aae-9964-6680a1cfb96b",
+        "position": 3,
+        "label": "Par obligation fiscale"
+       },
+       {
+        "id": "26a62431-8be3-549d-b1e9-2977cd7faa11",
+        "position": 4,
+        "label": "Pour changer de logo"
+       }
+      ],
+      "correct": [
+       "c872e938-e9d6-5a95-a7d7-529cb6cb990e"
+      ],
+      "explanation": "Chaque canal a une efficacité différente."
+     },
+     {
+      "id": "aaea6127-afdb-5161-96a0-7cb2f4fbbd43",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Les ventes de Noël se préparent dès le début de l'automne.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5d5e3041-a791-556e-ba00-3a607d006c67",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "43c928a2-72c8-5ba5-a8e9-6e23d3d2f9cf",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "5d5e3041-a791-556e-ba00-3a607d006c67"
+      ],
+      "explanation": "Vrai : production, photos, communication et dates limites de commande s'anticipent."
+     }
+    ]
+   }
+  }
+ ]
+}
