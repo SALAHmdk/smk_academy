@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-66 formations publiées. 6 gratuites en entier, 60 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+67 formations publiées. 6 gratuites en entier, 61 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -567,6 +567,14 @@ Débouchés visés : .
 - Prérequis : Aucun prérequis
 - Programme : 1. Comprendre la gestion de projet → 2. Scrum et le backlog → 3. Vivre un sprint → 4. Kanban et outils → 5. Piloter le projet
 - Compétences acquises : Cadrer un projet : objectifs, périmètre, parties prenantes; Comprendre les valeurs agiles, Scrum et Kanban; Rédiger des user stories et prioriser un backlog; Animer les événements d'un sprint; Suivre l'avancement et gérer les risques
+
+### Logistique et supply chain
+
+- Statut : **Premium** — module de découverte offert : « Supply chain et approvisionnement »
+- Niveau : Débutant · durée estimée : 6 h · 15 leçons, 5 quiz
+- Prérequis : Savoir faire des calculs simples (moyennes, pourcentages)
+- Programme : 1. Supply chain et approvisionnement → 2. Gérer les stocks → 3. L'entrepôt → 4. Transport et livraison → 5. Retours et performance
+- Compétences acquises : Comprendre les flux et les acteurs d'une supply chain; Prévoir la demande et organiser l'approvisionnement; Gérer un stock : classification, stock de sécurité, point de commande; Organiser un entrepôt et la préparation des commandes; Choisir un mode de transport et piloter la performance logistique
 
 ## management-rh
 
