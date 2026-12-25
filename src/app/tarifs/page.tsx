@@ -8,7 +8,7 @@ import { createClient, getCurrentUser } from "@/lib/supabase/server";
 
 export const metadata: Metadata = {
   title: "Tarifs",
-  description: "SMK Free gratuit, SMK Premium à 10 € par an ou 2,99 € par mois. Sans engagement, votre progression est toujours conservée.",
+  description: "SMK Free gratuit, SMK Premium à 14,99 € par an ou 2,99 € par mois. Sans engagement, votre progression est toujours conservée.",
 };
 
 type Props = { searchParams: Promise<{ paiement?: string }> };

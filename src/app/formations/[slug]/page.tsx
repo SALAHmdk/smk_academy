@@ -162,7 +162,7 @@ export default async function CoursePage({ params }: Props) {
               <p className="mt-3 text-sm text-ink-2">
                 {course.free_modules > 0 ? "Les modules de découverte sont offerts. " : ""}La suite est incluse dans{" "}
                 <Link href="/tarifs" className="text-blue">
-                  SMK Premium, 10 € par an
+                  SMK Premium, 14,99 € par an
                 </Link>
                 . Vous avez un code promo ? Saisissez-le dans{" "}
                 <Link href="/compte/abonnement" className="text-blue">
