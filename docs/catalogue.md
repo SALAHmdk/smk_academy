@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-73 formations publiées. 6 gratuites en entier, 67 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+74 formations publiées. 6 gratuites en entier, 68 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -579,6 +579,18 @@ Débouchés visés : .
 - Prérequis : Aucun prérequis
 - Programme : 1. Se lancer à l'international → 2. Négocier et contractualiser → 3. Transport et douane → 4. Paiements et change → 5. Risques, fiscalité et mise en pratique
 - Compétences acquises : Choisir un marché et un mode d'accès à l'international; Négocier et rédiger les éléments clés d'un contrat international; Choisir un Incoterm et organiser le transport; Préparer une opération douanière; Sécuriser un paiement international et gérer le risque de change
+
+## design-creation
+
+Débouchés visés : .
+
+### Design graphique avec Canva et Figma
+
+- Statut : **Premium** — module de découverte offert : « Les bases du design »
+- Niveau : Débutant · durée estimée : 6 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Les bases du design → 2. Couleurs, typographie et images → 3. Créer avec Canva → 4. Maquetter avec Figma → 5. Finaliser ses projets
+- Compétences acquises : Appliquer les règles de composition et de hiérarchie visuelle; Choisir des couleurs, des typographies et des images adaptées; Créer des visuels avec Canva dans le respect d'une charte; Maquetter une interface avec Figma; Préparer et exporter ses fichiers selon les usages
 
 ## gestion-de-projet
 

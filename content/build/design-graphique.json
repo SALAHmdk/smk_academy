@@ -1,0 +1,1904 @@
+{
+ "course": {
+  "slug": "design-graphique",
+  "title": "Design graphique avec Canva et Figma",
+  "subtitle": "Créer des visuels professionnels.",
+  "description": "Apprenez les règles du design graphique et créez des visuels professionnels : composition, hiérarchie, couleurs, typographie et images, puis réalisation de supports avec Canva (affiches, réseaux sociaux, présentations) et maquettes d'interface avec Figma. Vous suivez Malik, chargé de communication d'une association. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 360,
+  "objectives": [
+   "Appliquer les règles de composition et de hiérarchie visuelle",
+   "Choisir des couleurs, des typographies et des images adaptées",
+   "Créer des visuels avec Canva dans le respect d'une charte",
+   "Maquetter une interface avec Figma",
+   "Préparer et exporter ses fichiers selon les usages"
+  ],
+  "prerequisites": [
+   "Aucun prérequis"
+  ],
+  "is_premium": true,
+  "position": 88,
+  "status": "published",
+  "id": "08ff6ba2-279a-550f-a3ff-b35bc9aba532",
+  "category_slug": "design-creation",
+  "topic": "Design",
+  "cover_label": "Design"
+ },
+ "modules": [
+  {
+   "id": "4fe6ddbe-02fd-5d53-9612-8325564bed42",
+   "position": 1,
+   "title": "Les bases du design",
+   "description": "Brief, composition, hiérarchie, contraste et équilibre.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "6415b7f3-be14-5681-a647-6a083dd792c9",
+     "slug": "design",
+     "title": "Qu'est-ce que le design graphique ?",
+     "summary": "Brief, principes, outils, droits.",
+     "content_md": "## Qu'est-ce que le design graphique ?\n\nLe **design graphique** consiste à organiser des éléments visuels (textes, images, formes, couleurs) pour **communiquer un message** de façon claire, efficace et esthétique. Ce n'est pas seulement « faire joli » : un bon visuel est d'abord un visuel qui **fonctionne**.\n\nMalik doit réaliser l'affiche de la fête annuelle des Jardins de Loire. Son objectif : que les passants comprennent en trois secondes **quoi**, **quand**, **où**, et aient envie de venir.\n\n## Les questions à se poser avant de commencer\n\n| Question | Pour l'affiche de la fête |\n|---|---|\n| **Objectif** | Faire venir les habitants à la fête |\n| **Public** | Familles du quartier, curieux, adhérents |\n| **Message principal** | Fête des jardins, samedi 14 juin, entrée libre |\n| **Support** | Affiche A3 imprimée, version pour les réseaux sociaux |\n| **Contexte de lecture** | Vue de loin, en passant, sur un panneau chargé |\n| **Contraintes** | Logo de la ville (partenaire), budget d'impression, délai |\n| **Ton** | Chaleureux, familial, nature |\n\nCes réponses constituent le **brief**. Sans brief, on risque de produire un visuel joli mais inefficace.\n\n## Les principes fondamentaux\n\nLe design graphique repose sur quelques principes que l'on retrouve dans tous les supports :\n\n- **la hiérarchie** : guider l'œil du plus important au moins important ;\n- **l'alignement** : organiser les éléments selon des lignes invisibles ;\n- **la proximité** : regrouper ce qui va ensemble ;\n- **le contraste** : différencier pour attirer l'attention et assurer la lisibilité ;\n- **la répétition** : créer une cohérence (mêmes couleurs, mêmes polices) ;\n- **l'espace** : laisser respirer les éléments.\n\nCes principes sont détaillés dans les leçons suivantes.\n\n## Les outils\n\n| Outil | Usage principal | Points forts |\n|---|---|---|\n| **Canva** | Affiches, réseaux sociaux, présentations, documents | Très accessible, nombreux modèles, travail en équipe, kit de marque |\n| **Figma** | Interfaces (applications, sites), prototypes, design systems | Collaboration en temps réel, composants, prototypage |\n| **Adobe Illustrator / InDesign / Photoshop** | Création professionnelle (logos, mise en page, retouche) | Très complets, standards de l'industrie |\n| Alternatives libres (Inkscape, GIMP, Penpot…) | Vectoriel, retouche, interfaces | Gratuits, open source |\n\nMalik utilise **Canva** pour la communication de l'association et **Figma** pour maquetter la future application d'inscription aux parcelles.\n\n## Le droit d'auteur\n\nLes images, polices, icônes et illustrations sont protégées par le **droit d'auteur**. On utilise uniquement des éléments dont on a le droit de se servir : ses propres créations, des ressources sous licence adaptée (en vérifiant les conditions d'usage commercial), les bibliothèques incluses dans les outils selon leurs conditions. On ne reproduit pas le logo, les personnages ou la charte d'une autre marque.\n\n## À retenir\n\n- Le design graphique organise des éléments visuels pour communiquer un message efficacement.\n- Le brief (objectif, public, message, support, contexte, contraintes, ton) précède toute création.\n- Hiérarchie, alignement, proximité, contraste, répétition et espace sont les principes fondamentaux.\n- Canva pour les supports de communication, Figma pour les interfaces ; on respecte le droit d'auteur.\n\n## Exercices\n\n### Exercice 1 — Rédiger un brief\n\nRédigez le brief d'un visuel Instagram annonçant un atelier de compostage gratuit organisé par l'association.\n\n```solution-text\nObjectif : obtenir des inscriptions à l'atelier de compostage.\nPublic : habitants du quartier intéressés par l'écologie, débutants.\nMessage principal : atelier gratuit « Bien composter chez soi », samedi 5 avril, 10 h, Jardin des Tilleuls,\ninscription via le lien en bio.\nSupport : publication carrée 1080 x 1080 px et story verticale.\nContexte : vu rapidement sur un téléphone, dans un fil chargé.\nContraintes : charte de l'association (couleurs, logo), photo réelle d'un composteur du jardin.\nTon : accessible, positif, concret.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "ba594be4-71c8-515c-b62a-d1ab6fcf23c0",
+     "slug": "composition",
+     "title": "Composition et hiérarchie",
+     "summary": "Hiérarchie, grille, proximité, espace.",
+     "content_md": "## La composition et la hiérarchie\n\nLa **composition** est l'organisation des éléments dans l'espace. Une bonne composition guide le regard et rend le message **compréhensible immédiatement**.\n\n## La hiérarchie visuelle\n\nTous les éléments n'ont pas la même importance. On crée une **hiérarchie** pour que l'œil lise d'abord l'essentiel :\n\n```text\nNiveau 1 : « Fête des Jardins » – très grand, contrasté\nNiveau 2 : « Samedi 14 juin – 14 h à 19 h » – grand\nNiveau 3 : « Jardin des Tilleuls, Tours – entrée libre » – moyen\nNiveau 4 : programme (ateliers, musique, goûter) – plus petit\nNiveau 5 : logos des partenaires, mentions – petit, en bas\n```\n\nLes leviers de la hiérarchie : **taille**, **graisse** (gras, normal), **couleur**, **contraste**, **position** (le haut et le centre attirent l'œil), **espace** autour d'un élément.\n\nUne erreur fréquente : vouloir tout mettre en valeur. Si tout est grand et en couleur, plus rien ne ressort.\n\n## Le sens de lecture\n\nEn Occident, l'œil parcourt souvent une page en **Z** (de gauche à droite, puis en diagonale) pour les visuels simples, ou en **F** pour les pages chargées de texte. On place l'information principale là où le regard arrive en premier.\n\n## La règle des tiers\n\nDiviser le visuel en trois parties égales horizontalement et verticalement crée une grille de neuf cases. Placer les éléments importants sur les **lignes** ou à leurs **intersections** donne une composition plus dynamique qu'un centrage systématique.\n\n## L'alignement et la grille\n\nAligner les éléments sur des **lignes communes** donne une impression d'ordre et de professionnalisme. Une **grille** (colonnes et marges) structure la mise en page :\n\n- des **marges** régulières autour du visuel (aucun élément important collé au bord) ;\n- des éléments alignés à gauche, au centre ou à droite, mais pas un mélange aléatoire ;\n- des espacements **constants** entre les blocs.\n\nCanva et Figma affichent des **repères** d'alignement et permettent de créer des grilles.\n\n## La proximité\n\nLes éléments qui vont ensemble sont **rapprochés**, ceux qui sont différents sont **séparés**. La date, l'heure et le lieu forment un bloc d'informations pratiques ; le programme forme un autre bloc. Le lecteur comprend ainsi l'organisation de l'information sans effort.\n\n## L'espace blanc\n\nL'**espace blanc** (ou espace négatif) est l'espace vide autour et entre les éléments. Il n'est pas perdu : il **met en valeur**, aère et facilite la lecture. Un visuel surchargé fatigue et se lit mal, surtout de loin ou sur un téléphone.\n\n## À retenir\n\n- La hiérarchie guide l'œil de l'essentiel au détail, grâce à la taille, la graisse, la couleur, le contraste et la position.\n- Si tout est mis en valeur, plus rien ne ressort.\n- Règle des tiers, alignement sur une grille et marges régulières structurent la composition.\n- La proximité regroupe ce qui va ensemble ; l'espace blanc aère et met en valeur.\n\n## Exercices\n\n### Exercice 1 — Hiérarchiser une information\n\nClassez par niveau d'importance les éléments d'un flyer pour une bourse aux plants : titre « Bourse aux plants », date et heure, lieu, « gratuit et ouvert à tous », liste des variétés échangées, logo de l'association, logo de la mairie, site web.\n\n```solution-text\nNiveau 1 : « Bourse aux plants ».\nNiveau 2 : date et heure.\nNiveau 3 : lieu et « gratuit et ouvert à tous ».\nNiveau 4 : liste des variétés échangées.\nNiveau 5 : site web, logos de l'association et de la mairie (en bas, plus petits).\nLa hiérarchie se traduit par des tailles et des graisses décroissantes et des blocs bien séparés.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "a289c13c-ca0b-537c-94ed-499110ac6dfe",
+     "slug": "contraste",
+     "title": "Contraste, équilibre et cohérence",
+     "summary": "Contraste, accessibilité, point focal.",
+     "content_md": "## Contraste, équilibre et cohérence\n\nAu-delà de la hiérarchie et de l'alignement, trois notions rendent un visuel efficace et agréable : le **contraste**, l'**équilibre** et la **cohérence**.\n\n## Le contraste\n\nLe **contraste** crée une différence visible entre les éléments. Il attire l'attention et garantit la **lisibilité**.\n\n| Type de contraste | Exemple |\n|---|---|\n| **Taille** | Un grand titre et un petit texte |\n| **Couleur / luminosité** | Texte foncé sur fond clair |\n| **Graisse** | Gras pour le titre, normal pour le texte |\n| **Forme** | Un cercle parmi des rectangles |\n| **Style** | Une police manuscrite pour un mot, une police simple pour le reste |\n\nUn contraste **faible** (texte gris clair sur fond blanc, texte jaune sur fond blanc) rend la lecture difficile, en particulier pour les personnes malvoyantes et sur les écrans en plein soleil.\n\n## L'accessibilité des contrastes\n\nLes recommandations d'accessibilité du web (WCAG) préconisent un **rapport de contraste** d'au moins **4,5:1** entre le texte et le fond pour un texte de taille normale, et **3:1** pour les grands textes. Des outils gratuits de vérification de contraste (et des extensions intégrées à Figma ou Canva selon les versions) permettent de le mesurer. Malik vérifie systématiquement les couleurs de ses textes.\n\n## L'équilibre\n\nL'**équilibre** est la répartition du « poids visuel » dans la composition. Les éléments grands, foncés ou colorés pèsent plus lourd.\n\n- **Équilibre symétrique** : les éléments se répartissent de façon identique de part et d'autre d'un axe ; il donne une impression de stabilité, de formalité.\n- **Équilibre asymétrique** : des éléments différents s'équilibrent (une grande photo à gauche, un bloc de texte et un petit élément coloré à droite) ; il est plus dynamique.\n\nUn visuel déséquilibré (tout concentré dans un coin) semble maladroit, sauf si c'est un choix délibéré.\n\n## La répétition et la cohérence\n\nLa **répétition** de mêmes couleurs, polices, formes et styles crée une **cohérence** :\n\n- à l'intérieur d'un visuel (tous les sous-titres dans la même police et la même couleur) ;\n- entre les supports (affiche, flyer, publications, site) : on reconnaît immédiatement l'association.\n\nCette cohérence est formalisée dans une **charte graphique** (module 3).\n\n## Le point focal\n\nChaque visuel a besoin d'un **point focal** : l'élément qui attire l'œil en premier (une photo forte, un titre, une illustration). Sans point focal, le regard se perd. Avec plusieurs points focaux en concurrence, le message se brouille.\n\n## La simplicité\n\n« Moins, c'est mieux » : un visuel efficace contient **peu d'éléments**, bien organisés. Malik retire tout ce qui n'aide pas à transmettre le message : décorations superflues, troisième police, effets inutiles (ombres portées, contours, dégradés excessifs).\n\n## À retenir\n\n- Le contraste (taille, couleur, graisse, forme, style) attire l'attention et assure la lisibilité.\n- On vise un rapport de contraste d'au moins 4,5:1 pour le texte courant (recommandations WCAG).\n- L'équilibre, symétrique ou asymétrique, répartit le poids visuel.\n- La répétition crée la cohérence ; un point focal unique et la simplicité rendent le message clair.\n\n## Exercices\n\n### Exercice 1 — Diagnostiquer un visuel\n\nUn visuel présente un texte vert clair sur une photo de feuillage, trois polices différentes, des ombres portées sur tous les textes et deux photos de même taille qui se font concurrence. Proposez quatre corrections.\n\n```solution-text\n1. Améliorer le contraste du texte : texte blanc ou foncé selon la photo, sur un bandeau ou un voile\n   coloré semi-opaque, et vérifier le rapport de contraste.\n2. Limiter les polices à deux (une pour les titres, une pour le texte).\n3. Supprimer les ombres portées, inutiles avec un bon contraste.\n4. Choisir une photo principale comme point focal (plus grande) et réduire ou supprimer la seconde.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "34f4ad17-5595-5053-84ef-4227e2664831",
+    "title": "Quiz — Les bases du design",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "c65ed601-ab40-5b15-80bc-de8c442e1995",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel est l'objectif principal du design graphique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f171cfa9-308b-591b-a4c2-2656cb562112",
+        "position": 1,
+        "label": "Faire joli avant tout"
+       },
+       {
+        "id": "c21777ea-86e6-56b8-84b8-8ef2455e5bf1",
+        "position": 2,
+        "label": "Communiquer un message de façon claire et efficace"
+       },
+       {
+        "id": "232455ac-d36b-5d4c-93e3-cbc1211723fc",
+        "position": 3,
+        "label": "Utiliser beaucoup de couleurs"
+       },
+       {
+        "id": "d1179d03-3f3e-512f-9b29-8f07ea9d7b5b",
+        "position": 4,
+        "label": "Remplir l'espace"
+       }
+      ],
+      "correct": [
+       "c21777ea-86e6-56b8-84b8-8ef2455e5bf1"
+      ],
+      "explanation": "Un bon visuel est d'abord un visuel qui fonctionne."
+     },
+     {
+      "id": "5d0bc985-2fc6-537a-bad4-835848220cfd",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que faut-il rédiger avant de créer un visuel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "826de814-9319-5b62-b0c2-a0d8321f9513",
+        "position": 1,
+        "label": "Le bilan comptable"
+       },
+       {
+        "id": "7c62efc5-4dbf-51d2-88e1-2c16f11ea984",
+        "position": 2,
+        "label": "Un brief : objectif, public, message, support, contraintes"
+       },
+       {
+        "id": "8dca42a4-93c5-5046-9d47-301a1ae326ba",
+        "position": 3,
+        "label": "Un contrat"
+       },
+       {
+        "id": "c4b198ec-7e08-59f5-9083-0f425e49bef0",
+        "position": 4,
+        "label": "Rien"
+       }
+      ],
+      "correct": [
+       "7c62efc5-4dbf-51d2-88e1-2c16f11ea984"
+      ],
+      "explanation": "Sans brief, on risque un visuel joli mais inefficace."
+     },
+     {
+      "id": "f413ff7f-4ca1-5171-b528-025ba101c800",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quels sont des principes fondamentaux du design ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "58a948a3-5430-5693-8899-a17bc4baf3e5",
+        "position": 1,
+        "label": "La hiérarchie"
+       },
+       {
+        "id": "d1421be8-a3b5-5ba1-8265-dfed9a6a70cf",
+        "position": 2,
+        "label": "L'alignement"
+       },
+       {
+        "id": "e2fe191e-d1c2-5a80-bb83-087076c57784",
+        "position": 3,
+        "label": "Le contraste"
+       },
+       {
+        "id": "45f2c705-9d01-527a-964d-f2de88b958c4",
+        "position": 4,
+        "label": "Le remplissage maximal de l'espace"
+       }
+      ],
+      "correct": [
+       "58a948a3-5430-5693-8899-a17bc4baf3e5",
+       "d1421be8-a3b5-5ba1-8265-dfed9a6a70cf",
+       "e2fe191e-d1c2-5a80-bb83-087076c57784"
+      ],
+      "explanation": "La proximité, la répétition et l'espace blanc complètent ces principes."
+     },
+     {
+      "id": "102ebdd4-24b6-52c9-aefe-18b9c726230b",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quel outil est principalement conçu pour les interfaces d'applications ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "52c0bf3f-2563-568f-b5f6-9a9b4b8ab95d",
+        "position": 1,
+        "label": "Canva"
+       },
+       {
+        "id": "79164da0-34a8-5556-8adf-0642ac837898",
+        "position": 2,
+        "label": "Figma"
+       },
+       {
+        "id": "d5a382d5-d6a6-54a2-85fc-a04222cd2c24",
+        "position": 3,
+        "label": "Un tableur"
+       },
+       {
+        "id": "03ef71cc-16f8-5743-afad-231e926cb9f0",
+        "position": 4,
+        "label": "Une messagerie"
+       }
+      ],
+      "correct": [
+       "79164da0-34a8-5556-8adf-0642ac837898"
+      ],
+      "explanation": "Canva sert surtout aux supports de communication."
+     },
+     {
+      "id": "121e5119-ed5c-58c1-9209-68d73cd4d7d0",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Une image trouvée sur un moteur de recherche est :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "670565fe-c899-5074-8535-4289a610408b",
+        "position": 1,
+        "label": "Libre de droits"
+       },
+       {
+        "id": "5879a8bc-a55a-50a6-ba1d-7ebe3697c457",
+        "position": 2,
+        "label": "Protégée par défaut, sauf licence contraire"
+       },
+       {
+        "id": "bf5caacd-0406-5bba-979a-ec4044779bc4",
+        "position": 3,
+        "label": "Toujours gratuite"
+       },
+       {
+        "id": "388f1861-edec-54ca-9eed-ce83b8a8fecf",
+        "position": 4,
+        "label": "Utilisable pour tout usage"
+       }
+      ],
+      "correct": [
+       "5879a8bc-a55a-50a6-ba1d-7ebe3697c457"
+      ],
+      "explanation": "On vérifie toujours la licence avant d'utiliser une image."
+     },
+     {
+      "id": "c44407db-e4b9-5f70-9f0e-4e10a386417b",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que se passe-t-il si tout est mis en valeur sur un visuel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ecbb8abf-3fa1-5db1-8b56-e98e8a1e3d08",
+        "position": 1,
+        "label": "Le message est plus clair"
+       },
+       {
+        "id": "76a10bb9-dd91-5ad8-85de-076ffa97174e",
+        "position": 2,
+        "label": "Plus rien ne ressort"
+       },
+       {
+        "id": "6085b5f0-679d-5f49-8057-2c5e316fecbc",
+        "position": 3,
+        "label": "Le visuel est plus lisible"
+       },
+       {
+        "id": "82367479-b682-5469-8bc1-1b9764cca95f",
+        "position": 4,
+        "label": "La hiérarchie est parfaite"
+       }
+      ],
+      "correct": [
+       "76a10bb9-dd91-5ad8-85de-076ffa97174e"
+      ],
+      "explanation": "La hiérarchie suppose de choisir ce qui est le plus important."
+     },
+     {
+      "id": "81f2c7f3-f81f-5dea-914c-639870dc3d30",
+      "position": 7,
+      "kind": "single",
+      "prompt": "À quoi sert la règle des tiers ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "54d6b02f-9275-51ea-bca6-e1b44e277254",
+        "position": 1,
+        "label": "À calculer les prix"
+       },
+       {
+        "id": "1322679f-e48f-5492-a85c-aac14a897362",
+        "position": 2,
+        "label": "À placer les éléments importants sur des lignes ou intersections pour une composition dynamique"
+       },
+       {
+        "id": "49d06f84-c1e0-5e96-a08f-eb3f568be1cb",
+        "position": 3,
+        "label": "À choisir les couleurs"
+       },
+       {
+        "id": "073ad79e-2d4a-5e09-a17b-0632997c6df3",
+        "position": 4,
+        "label": "À compter les mots"
+       }
+      ],
+      "correct": [
+       "1322679f-e48f-5492-a85c-aac14a897362"
+      ],
+      "explanation": "Elle offre une alternative au centrage systématique."
+     },
+     {
+      "id": "3b9bfeb3-1888-524f-9281-29630af5f64d",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Que signifie le principe de proximité ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2b7b2247-8298-5eae-ab26-87208a0eecf5",
+        "position": 1,
+        "label": "Coller tous les éléments"
+       },
+       {
+        "id": "53d6e86a-8415-5c84-86f8-b8c20af08d73",
+        "position": 2,
+        "label": "Regrouper ce qui va ensemble et séparer ce qui est différent"
+       },
+       {
+        "id": "2b043e93-3fae-5677-adeb-060553723dc9",
+        "position": 3,
+        "label": "Placer le logo près du bord"
+       },
+       {
+        "id": "af99423c-37bd-50aa-b159-92069c719e46",
+        "position": 4,
+        "label": "Rapprocher le visuel du lecteur"
+       }
+      ],
+      "correct": [
+       "53d6e86a-8415-5c84-86f8-b8c20af08d73"
+      ],
+      "explanation": "Le lecteur comprend l'organisation de l'information sans effort."
+     },
+     {
+      "id": "8143ab09-8e8b-5ace-9749-3a311f449b2c",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quel rapport de contraste minimal recommande les WCAG pour un texte courant ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8b17ef7d-bb65-582b-9272-ba67af73ccdd",
+        "position": 1,
+        "label": "1,5:1"
+       },
+       {
+        "id": "744e0f7a-0854-59d8-91aa-59a9ea2ab800",
+        "position": 2,
+        "label": "4,5:1"
+       },
+       {
+        "id": "14a7a9dd-8cd7-52f2-8488-1fb6dd0438c1",
+        "position": 3,
+        "label": "10:1"
+       },
+       {
+        "id": "c48577f2-f0dc-5499-931d-3110ec7a40d0",
+        "position": 4,
+        "label": "Aucun"
+       }
+      ],
+      "correct": [
+       "744e0f7a-0854-59d8-91aa-59a9ea2ab800"
+      ],
+      "explanation": "Pour les grands textes, le seuil recommandé est de 3:1."
+     },
+     {
+      "id": "f244c8e2-44b3-5828-ab3f-762fec1fc42f",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "L'espace blanc est un espace perdu qu'il faut remplir.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e72f3c3b-f683-567f-9d02-92d04eb3f8e0",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "579ec20c-fb09-5afc-b28c-eb5be8deab72",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "579ec20c-fb09-5afc-b28c-eb5be8deab72"
+      ],
+      "explanation": "Faux : il met en valeur les éléments, aère et facilite la lecture."
+     }
+    ]
+   }
+  },
+  {
+   "id": "35e49a42-5f99-5353-9de3-74fb7b3c6f07",
+   "position": 2,
+   "title": "Couleurs, typographie et images",
+   "description": "Palettes, polices et visuels.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "61e8c128-2583-5fe1-a1b8-ee8bc6e78f52",
+     "slug": "couleurs",
+     "title": "Les couleurs",
+     "summary": "Harmonies, palette, accessibilité.",
+     "content_md": "## Les couleurs\n\nLa **couleur** attire l'attention, transmet des émotions et renforce l'identité d'une marque. Elle doit être choisie avec intention, pas au hasard.\n\n## Les notions de base\n\n- La **teinte** : la couleur elle-même (rouge, bleu, vert).\n- La **saturation** : l'intensité (vive ou terne).\n- La **luminosité** : du clair au foncé.\n\nSur un **écran**, les couleurs sont produites en **RVB** (rouge, vert, bleu) et souvent notées en **hexadécimal** (#2E7D32). Pour l'**impression**, on utilise le **CMJN** (cyan, magenta, jaune, noir). Une couleur vive à l'écran peut paraître plus terne une fois imprimée.\n\n## Le cercle chromatique et les harmonies\n\nLe **cercle chromatique** aide à composer des palettes harmonieuses :\n\n| Harmonie | Principe | Effet |\n|---|---|---|\n| **Monochrome** | Une teinte en plusieurs luminosités | Sobre, élégant |\n| **Analogue** | Teintes voisines sur le cercle (vert, vert-jaune, jaune) | Douce, naturelle |\n| **Complémentaire** | Teintes opposées (vert et rouge-orangé) | Dynamique, contrastée |\n| **Triadique** | Trois teintes réparties à égale distance | Vivante, équilibrée |\n\n## La psychologie des couleurs\n\nLes couleurs évoquent des associations, qui varient selon les **cultures** et les contextes :\n\n- le **vert** évoque souvent la nature, l'écologie, la santé ;\n- le **bleu**, la confiance, le calme, le sérieux ;\n- le **rouge**, l'énergie, l'urgence, la passion ;\n- le **jaune** et l'**orange**, la chaleur, la joie, l'optimisme ;\n- le **noir**, l'élégance, la sobriété.\n\nCes associations sont des tendances, pas des règles absolues.\n\n## La palette des Jardins de Loire\n\n```text\nCouleur principale : vert feuillage   #2E7D32 (identité, titres)\nCouleur secondaire : jaune soleil     #F9A825 (accents, boutons, éléments à mettre en avant)\nCouleur d'accent   : terracotta       #C75B39 (avec parcimonie)\nNeutres            : crème #FAF7F0 (fonds), gris anthracite #263238 (textes)\n```\n\n## La règle 60-30-10\n\nUne règle pratique pour équilibrer une palette : environ **60 %** de couleur dominante (souvent un neutre ou la couleur principale en fond), **30 %** de couleur secondaire, **10 %** de couleur d'accent pour les éléments à mettre en valeur.\n\n## Les couleurs et l'accessibilité\n\n- Ne jamais transmettre une information **uniquement par la couleur** (une légende « en rouge = complet » est illisible pour les personnes daltoniennes) : ajouter un texte, une icône ou un motif.\n- Vérifier le **contraste** des textes.\n- Tester son visuel en niveaux de gris : la hiérarchie doit rester lisible.\n\n## Trouver l'inspiration\n\nMalik s'inspire de photos des jardins (il extrait les couleurs d'une photo avec les outils de Canva ou un générateur de palettes), de sites d'inspiration et des créations qu'il aime, sans copier.\n\n## À retenir\n\n- Une couleur se définit par sa teinte, sa saturation et sa luminosité ; RVB et hexadécimal pour l'écran, CMJN pour l'impression.\n- Le cercle chromatique permet des harmonies monochromes, analogues, complémentaires ou triadiques.\n- Les couleurs évoquent des associations culturelles ; la règle 60-30-10 équilibre la palette.\n- On ne transmet jamais une information uniquement par la couleur et on vérifie les contrastes.\n\n## Exercices\n\n### Exercice 1 — Construire une palette\n\nProposez une palette de cinq couleurs (avec leur rôle) pour une épicerie bio de quartier qui veut une image chaleureuse et naturelle.\n\n```solution-text\nPrincipale : vert olive (identité, titres) – par exemple #6B7F3A.\nSecondaire : beige lin pour les fonds – #F2EBDD.\nAccent : orange potiron pour les promotions et boutons, avec parcimonie – #E07B39.\nTexte : brun foncé ou anthracite pour une bonne lisibilité – #3B2F2A.\nComplémentaire : vert sauge clair pour les encadrés – #CFD8C2.\nRépartition indicative 60 % fonds clairs et vert, 30 % secondaire, 10 % accent ; vérification du\ncontraste des textes.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "327ca4e3-86c7-501f-a379-d00a7e4fe3f9",
+     "slug": "typographie",
+     "title": "La typographie",
+     "summary": "Familles, combinaisons, lisibilité.",
+     "content_md": "## La typographie\n\nLa **typographie** est l'art de choisir et d'agencer les caractères. Elle influence fortement la **lisibilité** et la **personnalité** d'un visuel.\n\n## Les familles de polices\n\n| Famille | Caractéristiques | Usage et impression |\n|---|---|---|\n| **Avec empattements (serif)** | Petits traits aux extrémités des lettres | Classique, élégante, sérieuse ; textes imprimés |\n| **Sans empattements (sans serif)** | Lettres sans traits aux extrémités | Moderne, claire ; très lisible à l'écran |\n| **Manuscrites (script)** | Imitent l'écriture | Chaleureuses, personnelles ; à réserver aux titres courts |\n| **Décoratives (display)** | Très stylisées | Fortes personnalités ; titres uniquement |\n| **Chasse fixe (monospace)** | Toutes les lettres ont la même largeur | Code, effet technique |\n\n## Combiner les polices\n\nUne règle simple : **deux polices maximum** par support, parfois trois.\n\n- Une police pour les **titres** (avec du caractère).\n- Une police pour le **texte** (très lisible).\n\nLes combinaisons efficaces associent souvent une police à empattements et une police sans empattements, ou plusieurs **graisses** d'une même famille (light, regular, bold). On évite deux polices trop proches (l'effet ressemble à une erreur) ou deux polices très décoratives.\n\n```text\nCharte typographique des Jardins de Loire\nTitres : une police sans empattements arrondie, en gras (chaleureuse, lisible de loin)\nTexte : une police sans empattements neutre, en regular\nAccent : une police manuscrite, uniquement pour un mot ou une courte signature\n```\n\n## La lisibilité\n\n- **Taille** suffisante : sur une affiche vue de loin, le titre doit être très grand ; sur mobile, un texte trop petit est illisible.\n- **Interlignage** (espace entre les lignes) confortable, souvent autour de 1,3 à 1,5 fois la taille du texte pour les paragraphes.\n- **Longueur de ligne** raisonnable (souvent 45 à 75 caractères pour un texte courant).\n- Éviter les longs textes **en majuscules**, plus difficiles à lire.\n- Éviter le texte **justifié** qui crée des espaces irréguliers (« rivières »), surtout sur des colonnes étroites.\n- Aligner le texte courant **à gauche** (en français), réserver le centrage aux titres et textes courts.\n\n## La hiérarchie typographique\n\nOn crée une hiérarchie claire grâce à la **taille**, la **graisse**, la **couleur** et l'**espacement** :\n\n```text\nTitre : 48 pt, gras\nSous-titre : 24 pt, semi-gras\nTexte : 12 pt, regular\nLégende : 9 pt, regular, gris\n```\n\n(Tailles à adapter au support.)\n\n## Les licences des polices\n\nLes polices sont des logiciels protégés : on utilise des polices dont la **licence** autorise l'usage prévu (impression, web, usage commercial). Les polices des bibliothèques comme Google Fonts sont généralement sous licences libres ; les polices intégrées à Canva et Figma s'utilisent selon les conditions de ces outils.\n\n## À retenir\n\n- Polices à empattements, sans empattements, manuscrites, décoratives et à chasse fixe ont des usages différents.\n- Deux polices maximum : une pour les titres, une pour le texte, bien contrastées.\n- La lisibilité dépend de la taille, de l'interlignage, de la longueur de ligne et de l'alignement.\n- La hiérarchie typographique joue sur la taille, la graisse, la couleur et l'espacement ; on respecte les licences.\n\n## Exercices\n\n### Exercice 1 — Corriger une typographie\n\nUn flyer utilise quatre polices, un paragraphe entier en majuscules manuscrites, un texte justifié sur une colonne étroite et un corps de texte de 7 pt. Proposez des corrections.\n\n```solution-text\n1. Réduire à deux polices : une police de titre et une police de texte lisible.\n2. Remplacer le paragraphe en majuscules manuscrites par la police de texte en minuscules ; réserver la\n   police manuscrite à un mot ou à une courte signature.\n3. Aligner le texte à gauche plutôt que justifié sur une colonne étroite.\n4. Augmenter le corps du texte (au moins 9 à 10 pt pour un flyer imprimé) et l'interlignage, quitte à\n   raccourcir le texte.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "75f99eb4-8568-54b2-884e-6c4f7d7234a9",
+     "slug": "images",
+     "title": "Images, icônes et illustrations",
+     "summary": "Sources, droits, résolution, formats.",
+     "content_md": "## Les images, icônes et illustrations\n\nLes **visuels** (photos, icônes, illustrations) attirent l'attention et transmettent des émotions plus vite que le texte. Ils doivent être **pertinents**, de **qualité** et **libres de droits** pour l'usage prévu.\n\n## Choisir les bonnes images\n\n- **Pertinentes** : elles illustrent le message (une photo de la fête de l'année précédente plutôt qu'une image générique de jardin).\n- **Authentiques** : les vraies personnes et les vrais lieux de l'association créent plus de lien que des photos de banque d'images trop lisses.\n- **De qualité** : nettes, bien exposées, en résolution suffisante.\n- **Cohérentes** entre elles : même style, même lumière, même traitement.\n\n## Les sources d'images\n\n| Source | Points d'attention |\n|---|---|\n| Photos réalisées soi-même | Droit à l'image des personnes photographiées (accord écrit, autorisation des parents pour les mineurs) |\n| Banques d'images gratuites | Vérifier la licence (usage commercial, attribution, modification) |\n| Banques d'images payantes | Licence selon l'usage et le support |\n| Bibliothèques intégrées (Canva, Figma) | Conditions d'utilisation de l'outil et de l'offre souscrite |\n| Images générées par IA | Conditions de l'outil, pas d'imitation de personnes réelles ou d'œuvres protégées, mention si nécessaire |\n\nUne image trouvée sur un moteur de recherche **n'est pas libre de droits** par défaut.\n\n## La résolution\n\n- Pour l'**écran**, une image à la taille d'affichage suffit (par exemple 1080 px de large pour une publication sur les réseaux).\n- Pour l'**impression**, on vise en général **300 ppp** (pixels par pouce) à la taille d'impression. Une image de 1080 px de large imprimée en A3 sera floue.\n\n```text\nAffiche A3 (29,7 x 42 cm) à 300 ppp : environ 3 508 x 4 961 pixels nécessaires\n```\n\n## Les formats d'image\n\n| Format | Usage |\n|---|---|\n| **JPEG / JPG** | Photos ; fichiers légers, pas de transparence |\n| **PNG** | Logos, images avec transparence, captures d'écran |\n| **SVG** | Images vectorielles (logos, icônes), agrandissables sans perte |\n| **WebP / AVIF** | Formats web modernes, légers |\n| **PDF** | Documents à imprimer ou à partager |\n\n## Les images vectorielles et matricielles\n\n- Une image **matricielle** (photo, JPEG, PNG) est composée de pixels : agrandie, elle devient floue.\n- Une image **vectorielle** (SVG, PDF vectoriel, fichiers Illustrator) est décrite par des formes mathématiques : elle s'agrandit sans perte. Les **logos** doivent toujours exister en version vectorielle.\n\n## Les icônes et illustrations\n\nLes **icônes** facilitent la lecture (horloge pour l'horaire, pictogramme de lieu pour l'adresse). On choisit un **style unique** (contour ou plein, même épaisseur de trait) pour toutes les icônes d'un support. Les **illustrations** donnent une personnalité forte et peuvent remplacer les photos.\n\n## Le traitement des images\n\nCanva et Figma permettent de recadrer, ajuster la luminosité et le contraste, appliquer un filtre, détourer (supprimer l'arrière-plan selon les fonctionnalités disponibles). Malik applique le **même traitement** à toutes les photos d'un support pour la cohérence. Il place les textes sur une zone calme de la photo ou sur un **voile** coloré pour garantir le contraste.\n\n## À retenir\n\n- Les images doivent être pertinentes, authentiques, de qualité et cohérentes.\n- On vérifie toujours les droits : licence, droit à l'image, conditions des outils ; une image trouvée en ligne n'est pas libre par défaut.\n- Résolution adaptée au support (300 ppp pour l'impression) et format adapté (JPEG, PNG, SVG, PDF).\n- Les logos existent en vectoriel ; les icônes suivent un style unique ; le texte sur photo reste lisible.\n\n## Exercices\n\n### Exercice 1 — Choisir un format\n\nIndiquez le format le plus adapté : (a) le logo de l'association pour une banderole de 3 mètres ; (b) une photo pour une publication Instagram ; (c) le flyer à envoyer à l'imprimeur ; (d) une icône à placer sur un fond coloré dans Canva.\n\n```solution-text\n(a) Un fichier vectoriel (SVG, PDF vectoriel ou format source vectoriel) : il s'agrandit sans perte.\n(b) JPEG (ou PNG), à la taille d'affichage (par exemple 1080 px de large).\n(c) PDF pour impression, en haute résolution (300 ppp), avec fonds perdus si demandés par l'imprimeur.\n(d) PNG avec fond transparent ou SVG.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "27daba5f-634e-5e4a-b57f-0b23af7b5942",
+    "title": "Quiz — Couleurs, typographie et images",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "e09d8278-634a-5715-9f8f-2db96a06f59b",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel mode colorimétrique utilise-t-on pour l'impression ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e7460b82-b148-5aff-b5b9-ec61e74805c3",
+        "position": 1,
+        "label": "RVB"
+       },
+       {
+        "id": "3cce064d-c1be-568f-ad0e-58844c1da376",
+        "position": 2,
+        "label": "CMJN"
+       },
+       {
+        "id": "4099eb85-643f-5c9f-887d-bd47f05b97cc",
+        "position": 3,
+        "label": "Hexadécimal"
+       },
+       {
+        "id": "92cec7b2-a952-54a3-be4a-ba580dfdc008",
+        "position": 4,
+        "label": "HTML"
+       }
+      ],
+      "correct": [
+       "3cce064d-c1be-568f-ad0e-58844c1da376"
+      ],
+      "explanation": "RVB et hexadécimal servent pour les écrans."
+     },
+     {
+      "id": "438042b4-9a65-58df-a890-5a6aa7780227",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'une harmonie complémentaire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6db315e8-9470-5319-9ab0-a4d8018866ca",
+        "position": 1,
+        "label": "Des teintes voisines"
+       },
+       {
+        "id": "d6e39dd0-b8b0-55d5-9be1-1eecc44bfd8a",
+        "position": 2,
+        "label": "Des teintes opposées sur le cercle chromatique"
+       },
+       {
+        "id": "5bc484b8-f8be-5292-94a8-fe5396c4fafc",
+        "position": 3,
+        "label": "Une seule teinte"
+       },
+       {
+        "id": "2e8fd1d8-1540-58fc-839b-240c030b4e9e",
+        "position": 4,
+        "label": "Des gris uniquement"
+       }
+      ],
+      "correct": [
+       "d6e39dd0-b8b0-55d5-9be1-1eecc44bfd8a"
+      ],
+      "explanation": "Elle produit un effet dynamique et contrasté."
+     },
+     {
+      "id": "a99b9462-f45a-5842-b844-00af4aae0b18",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que propose la règle 60-30-10 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "88b4b638-42b0-526a-b996-2c943dbdd745",
+        "position": 1,
+        "label": "60 couleurs différentes"
+       },
+       {
+        "id": "c4f7a871-5ac5-5434-9206-7216ce970396",
+        "position": 2,
+        "label": "Une répartition entre couleur dominante, secondaire et d'accent"
+       },
+       {
+        "id": "cde0b950-a688-5a9a-8f35-59d056e0e0b1",
+        "position": 3,
+        "label": "60 % de texte"
+       },
+       {
+        "id": "a7ec9772-306d-5b87-97a2-3367065c490d",
+        "position": 4,
+        "label": "Un format d'image"
+       }
+      ],
+      "correct": [
+       "c4f7a871-5ac5-5434-9206-7216ce970396"
+      ],
+      "explanation": "Elle aide à équilibrer une palette."
+     },
+     {
+      "id": "2a5af042-2c5e-5d6a-acca-1a0eaa34a967",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Pourquoi ne pas transmettre une information uniquement par la couleur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a520fded-5a5f-5a64-92ab-8a0dd2f8ce86",
+        "position": 1,
+        "label": "C'est trop coloré"
+       },
+       {
+        "id": "cc9f4a99-a88f-55c3-aac5-0b1e677368a8",
+        "position": 2,
+        "label": "Les personnes daltoniennes ne pourraient pas la percevoir"
+       },
+       {
+        "id": "2b8323f2-1557-5f79-a9e5-e91a9893c008",
+        "position": 3,
+        "label": "C'est interdit par la loi"
+       },
+       {
+        "id": "98e2154d-2478-567b-bfd0-b442df2ca33f",
+        "position": 4,
+        "label": "Les imprimantes ne le permettent pas"
+       }
+      ],
+      "correct": [
+       "cc9f4a99-a88f-55c3-aac5-0b1e677368a8"
+      ],
+      "explanation": "On ajoute un texte, une icône ou un motif."
+     },
+     {
+      "id": "ba1da55e-8a85-5bb4-a8ea-536b6cd128b3",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Combien de polices utiliser au maximum sur un support, en règle générale ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4798b9e0-d917-53f7-a4d7-2818098b9989",
+        "position": 1,
+        "label": "Une seule obligatoirement"
+       },
+       {
+        "id": "cd54cc0f-67ea-5bcb-bac0-fb2e57e4537b",
+        "position": 2,
+        "label": "Deux, parfois trois"
+       },
+       {
+        "id": "4e3ae18e-9d3a-5c01-b144-4b1211b70d0b",
+        "position": 3,
+        "label": "Cinq"
+       },
+       {
+        "id": "006db62d-a916-5af8-a063-3c68d7130942",
+        "position": 4,
+        "label": "Autant que possible"
+       }
+      ],
+      "correct": [
+       "cd54cc0f-67ea-5bcb-bac0-fb2e57e4537b"
+      ],
+      "explanation": "Une pour les titres, une pour le texte."
+     },
+     {
+      "id": "d42faa2b-fa30-5a5f-9975-43c7c7bc67c0",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Pour quel usage réserver une police manuscrite ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7a5b3aa8-ca92-5893-a64e-75e1fcdaa420",
+        "position": 1,
+        "label": "Les longs paragraphes"
+       },
+       {
+        "id": "ef4f2158-f97f-5929-93ab-49d42ae3ddf2",
+        "position": 2,
+        "label": "Les titres courts ou un mot mis en valeur"
+       },
+       {
+        "id": "74785fef-6737-5ff8-97b6-d5db5ec6815c",
+        "position": 3,
+        "label": "Les mentions légales"
+       },
+       {
+        "id": "e6b8fd86-b01a-562f-a6b8-5aa33f4bb5e5",
+        "position": 4,
+        "label": "Les tableaux"
+       }
+      ],
+      "correct": [
+       "ef4f2158-f97f-5929-93ab-49d42ae3ddf2"
+      ],
+      "explanation": "En texte long, elle devient difficile à lire."
+     },
+     {
+      "id": "a0d5563d-12d3-56f2-95a4-49216c6e3a67",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Qu'est-ce qui améliore la lisibilité d'un texte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "29cce631-33d8-5c28-9d6e-2b3b3e41ee7f",
+        "position": 1,
+        "label": "Une taille suffisante"
+       },
+       {
+        "id": "991e305f-6468-5d5a-955f-843fa5cdbf76",
+        "position": 2,
+        "label": "Un interlignage confortable"
+       },
+       {
+        "id": "c1332aa3-55db-5777-8466-8eb59aefd3b5",
+        "position": 3,
+        "label": "Un alignement à gauche pour le texte courant"
+       },
+       {
+        "id": "727b8be5-ddf4-5897-a0d7-5444313c54c7",
+        "position": 4,
+        "label": "Un long paragraphe en majuscules"
+       }
+      ],
+      "correct": [
+       "29cce631-33d8-5c28-9d6e-2b3b3e41ee7f",
+       "991e305f-6468-5d5a-955f-843fa5cdbf76",
+       "c1332aa3-55db-5777-8466-8eb59aefd3b5"
+      ],
+      "explanation": "Les longs textes en majuscules sont plus difficiles à lire."
+     },
+     {
+      "id": "5ddc0bf0-5aa2-5eb4-bbcd-43d975a5bd2c",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quelle résolution viser pour une image imprimée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8aec85a0-62ce-52d5-9ff9-80612adba93a",
+        "position": 1,
+        "label": "72 ppp"
+       },
+       {
+        "id": "9b6c2b1d-2a55-56d6-8409-b97f899fd540",
+        "position": 2,
+        "label": "300 ppp à la taille d'impression"
+       },
+       {
+        "id": "76db73f6-59ea-519a-a044-cade8bc0e555",
+        "position": 3,
+        "label": "10 ppp"
+       },
+       {
+        "id": "0251e1fd-f4fb-5b82-8d15-d0859d3d2bb2",
+        "position": 4,
+        "label": "La résolution n'a pas d'importance"
+       }
+      ],
+      "correct": [
+       "9b6c2b1d-2a55-56d6-8409-b97f899fd540"
+      ],
+      "explanation": "Une image prévue pour l'écran sera floue une fois imprimée en grand."
+     },
+     {
+      "id": "697efb25-1b7c-55e8-b4dc-6e9045f0af35",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quel format permet d'agrandir un logo sans perte de qualité ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "524cea95-4e0a-5fce-a36f-92d6909ba727",
+        "position": 1,
+        "label": "JPEG"
+       },
+       {
+        "id": "85fce232-88d7-5503-9d58-b39298aa1419",
+        "position": 2,
+        "label": "SVG (vectoriel)"
+       },
+       {
+        "id": "dc6bbd8d-e8af-5cc2-aa6a-02dcfd736191",
+        "position": 3,
+        "label": "GIF"
+       },
+       {
+        "id": "6abc6d85-de8c-5f40-aba7-1b9a196eeb2e",
+        "position": 4,
+        "label": "BMP"
+       }
+      ],
+      "correct": [
+       "85fce232-88d7-5503-9d58-b39298aa1419"
+      ],
+      "explanation": "Les logos doivent toujours exister en version vectorielle."
+     },
+     {
+      "id": "eda41200-9c3a-5d95-957f-42408b391bd1",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Photographier des personnes pour un support de communication nécessite leur accord.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e3cc7669-dbc9-50bd-8bb1-ea466965e88c",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "be63859b-fd24-534c-a3b0-bcbd2fda55b4",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "e3cc7669-dbc9-50bd-8bb1-ea466965e88c"
+      ],
+      "explanation": "Vrai : le droit à l'image s'applique, avec l'autorisation des parents pour les mineurs."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2edd1b03-cc0d-590e-bfa8-614d09b99452",
+   "position": 3,
+   "title": "Créer avec Canva",
+   "description": "Prise en main, formats et charte graphique.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "c996cefa-a1c0-5f1d-a3c9-359f5ada2f19",
+     "slug": "canva",
+     "title": "Prendre en main Canva",
+     "summary": "Interface, modèles, fonctions.",
+     "content_md": "## Prendre en main Canva\n\n**Canva** est un outil de création graphique en ligne, accessible depuis un navigateur ou une application. Il permet de créer rapidement des visuels professionnels grâce à des **modèles**, des éléments graphiques et des fonctions de travail en équipe. Une version gratuite existe, ainsi que des offres payantes et des offres pour les associations et l'enseignement, sous conditions.\n\n## L'interface\n\n- La **page d'accueil** : créer un design, accéder aux modèles et aux projets.\n- L'**éditeur** :\n  - la **zone de travail** au centre ;\n  - le **panneau latéral** : modèles, éléments (formes, icônes, illustrations), texte, photos, importations, applications ;\n  - la **barre d'outils** contextuelle en haut, qui change selon l'élément sélectionné (police, couleur, effets, transparence, position) ;\n  - les **pages** du document en bas (pour les présentations ou documents de plusieurs pages).\n\n## Créer un design\n\n1. Choisir le **format** : affiche, publication Instagram, story, présentation, flyer, ou des **dimensions personnalisées**.\n2. Partir d'un **modèle** ou d'une page vierge.\n3. Remplacer les textes et les images, adapter les couleurs et les polices à sa charte.\n4. **Organiser** les éléments : aligner, grouper, gérer les plans (premier plan, arrière-plan).\n5. **Télécharger** ou partager.\n\n## Bien utiliser les modèles\n\nLes modèles font gagner beaucoup de temps, mais attention :\n\n- un modèle utilisé tel quel ressemble à des milliers d'autres visuels ;\n- il peut contenir trop d'éléments ou des polices qui ne correspondent pas à la charte.\n\nMalik les utilise comme **point de départ** : il conserve la structure, remplace les couleurs et les polices par celles de la charte, simplifie et utilise ses propres photos.\n\n## Les fonctions utiles\n\n| Fonction | Usage |\n|---|---|\n| **Alignement et repères** | Aligner les éléments, répartir les espacements |\n| **Grouper** | Déplacer plusieurs éléments ensemble |\n| **Verrouiller** | Empêcher de déplacer un élément par erreur |\n| **Transparence** | Créer un voile sur une photo pour rendre le texte lisible |\n| **Cadres et grilles** | Insérer des photos dans des formes |\n| **Redimensionner** (selon l'offre) | Adapter un design à d'autres formats |\n| **Calques / position** | Gérer l'ordre des éléments |\n| **Raccourcis clavier** | Gagner du temps (copier, dupliquer, aligner) |\n\n## Le travail en équipe\n\nCanva permet de **partager** un design avec des collègues (modification ou simple lecture), de laisser des **commentaires**, et de travailler dans des **dossiers** partagés. Les bénévoles des Jardins de Loire peuvent ainsi créer des visuels à partir des modèles préparés par Malik.\n\n## Les fonctions d'IA\n\nCanva propose des fonctions d'intelligence artificielle (génération de textes, d'images, suppression d'arrière-plan, suggestions de design, selon les offres). Malik les utilise comme **assistance**, en vérifiant le résultat, la cohérence avec la charte et le respect des droits.\n\n## À retenir\n\n- Canva permet de créer des visuels professionnels grâce aux modèles, éléments et outils d'édition.\n- On choisit le format, on part d'un modèle ou d'une page vierge, on adapte à sa charte, on organise et on exporte.\n- Les modèles sont un point de départ à personnaliser, pas une solution clé en main.\n- Alignement, groupes, verrouillage, transparence et travail en équipe facilitent la production ; l'IA assiste sans remplacer le jugement.\n\n## Exercices\n\n### Exercice 1 — Personnaliser un modèle\n\nMalik a choisi un modèle d'affiche de fête avec quatre polices, des couleurs violettes et une photo de feux d'artifice. Listez les étapes pour l'adapter à la fête des Jardins de Loire.\n\n```solution-text\n1. Remplacer les couleurs violettes par la palette de la charte (vert, jaune, crème, terracotta en accent).\n2. Remplacer les quatre polices par les deux polices de la charte (titres et texte).\n3. Remplacer la photo de feux d'artifice par une photo réelle d'une précédente fête au jardin (avec\n   accord des personnes visibles).\n4. Remplacer les textes par les informations de la fête et reconstruire la hiérarchie (titre, date,\n   lieu, programme, logos).\n5. Simplifier : supprimer les éléments décoratifs inutiles, aligner, vérifier les marges et le contraste.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "bd360999-83d9-516c-b72a-142cf70313eb",
+     "slug": "formats",
+     "title": "Réseaux sociaux et impression",
+     "summary": "Formats, zones de sécurité, fonds perdus.",
+     "content_md": "## Créer pour les réseaux sociaux et l'impression\n\nChaque support a ses **formats**, ses **contraintes** et ses **usages**. Un même message se décline différemment selon qu'il est vu sur un téléphone ou affiché sur un panneau.\n\n## Les formats des réseaux sociaux\n\n| Format | Dimensions courantes (en pixels) |\n|---|---|\n| Publication carrée | 1080 x 1080 |\n| Publication portrait (Instagram) | 1080 x 1350 |\n| Story, Reel, TikTok | 1080 x 1920 (vertical 9:16) |\n| Publication LinkedIn / Facebook (paysage) | 1200 x 627 (variable selon la plateforme) |\n| Bannière de profil | Variable selon la plateforme |\n\nLes plateformes modifient régulièrement leurs recommandations : Malik vérifie les formats en vigueur, et les modèles Canva sont généralement à jour.\n\n## Les règles pour les réseaux sociaux\n\n- **Lisibilité sur petit écran** : peu de texte, grandes tailles, contraste fort.\n- **Message immédiat** : le visuel doit être compris en une seconde dans un fil qui défile.\n- **Zones de sécurité** : dans les stories et les vidéos, les éléments d'interface de l'application (nom du compte, boutons, légende) recouvrent le haut et le bas : on garde les textes importants au centre.\n- **Cohérence** entre les publications pour une identité reconnaissable.\n- **Carrousels** : une idée par diapositive, une première diapositive accrocheuse.\n\n## Les supports imprimés\n\nPour l'impression, d'autres règles s'appliquent :\n\n- **Dimensions** réelles du support (A4, A3, A5 pour un flyer, carte de visite 85 x 55 mm).\n- **Résolution** de 300 ppp pour les images.\n- **Couleurs** : les couleurs à l'écran (RVB) peuvent rendre différemment à l'impression (CMJN) ; un bon à tirer ou un test d'impression permet de vérifier.\n- **Fonds perdus** : si un fond ou une image va jusqu'au bord, on le prolonge de quelques millimètres au-delà du format final (souvent 3 mm), car le massicot de l'imprimeur n'est jamais parfaitement précis.\n- **Marges de sécurité** : on garde les textes et éléments importants à quelques millimètres à l'intérieur du format.\n- **Export** en PDF pour impression, selon les consignes de l'imprimeur.\n\n```text\nFlyer A5 (148 x 210 mm)\nFonds perdus : 3 mm de chaque côté → document de 154 x 216 mm\nZone de sécurité : textes à au moins 5 mm du bord final\nExport : PDF pour impression, avec traits de coupe et fonds perdus si demandés\n```\n\n## Décliner un visuel\n\nMalik crée d'abord l'**affiche** de la fête, puis la décline :\n\n- **publication carrée** : titre, date, photo, logo ;\n- **story** : visuel vertical avec texte centré et invitation à cliquer sur le lien ;\n- **flyer A5** : affiche simplifiée au recto, programme détaillé au verso ;\n- **bannière** pour l'événement Facebook.\n\nLa hiérarchie et les éléments graphiques restent identiques : on reconnaît la même campagne partout. Les outils de redimensionnement accélèrent ce travail, mais chaque déclinaison est **vérifiée et ajustée** (un texte bien placé sur une affiche peut être trop petit sur une story).\n\n## À retenir\n\n- Chaque réseau social a ses formats ; on vérifie les dimensions en vigueur.\n- Sur les réseaux : peu de texte, contraste fort, message immédiat, zones de sécurité.\n- Pour l'impression : dimensions réelles, 300 ppp, attention au rendu des couleurs, fonds perdus et marges de sécurité, export PDF.\n- On décline un visuel en gardant la même hiérarchie et on ajuste chaque format.\n\n## Exercices\n\n### Exercice 1 — Préparer une impression\n\nMalik prépare une carte de visite pour l'association (85 x 55 mm) avec un fond vert qui va jusqu'au bord. Quelles dimensions donner au document et quelles précautions prendre ?\n\n```solution-text\nDocument de 91 x 61 mm (85 + 2 x 3 mm et 55 + 2 x 3 mm) pour intégrer 3 mm de fonds perdus de chaque\ncôté (à confirmer avec l'imprimeur). Le fond vert déborde jusqu'au bord du document. Les textes et le\nlogo restent dans la zone de sécurité, à au moins 3 à 5 mm du bord final. Les images et le logo sont en\nhaute résolution (vectoriel pour le logo). Export en PDF pour impression avec fonds perdus et, si\ndemandé, traits de coupe. Malik vérifie le rendu du vert sur un bon à tirer.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "802c5654-8205-506a-a002-977a73ac5225",
+     "slug": "charte",
+     "title": "Charte graphique et kit de marque",
+     "summary": "Logo, règles, modèles.",
+     "content_md": "## La charte graphique et le kit de marque\n\nLa **charte graphique** rassemble les règles visuelles d'une organisation : logo, couleurs, typographies, styles d'images, éléments graphiques et exemples d'utilisation. Elle garantit la **cohérence** de tous les supports, même lorsqu'ils sont créés par plusieurs personnes.\n\n## Le contenu d'une charte\n\n```text\n1. Le logo\n   - Versions : principale, horizontale, monochrome (noir, blanc), icône seule\n   - Zone de protection (espace minimal autour du logo)\n   - Taille minimale\n   - Interdits : déformer, changer les couleurs, ajouter une ombre, placer sur un fond peu contrasté\n2. Les couleurs : codes hexadécimaux (écran), CMJN (impression), rôle de chaque couleur\n3. Les typographies : polices des titres et du texte, tailles et graisses recommandées\n4. Les images : style des photos (lumière naturelle, vraies personnes), traitement, illustrations\n5. Les éléments graphiques : formes, motifs, icônes (style unique)\n6. Le ton : quelques principes rédactionnels\n7. Les exemples : affiche, publication, flyer, présentation, signature d'email\n```\n\n## Le logo\n\nLe **logo** est l'élément central de l'identité visuelle. Un bon logo est **simple**, **reconnaissable**, **lisible en petit** comme en grand, et fonctionne en **une seule couleur**. On le conserve en **vectoriel** (SVG, PDF vectoriel, fichier source) et dans des formats d'usage courant (PNG avec fond transparent).\n\nCréer un logo est un travail spécifique, souvent confié à un graphiste. Malik utilise le logo existant de l'association et veille à son bon usage. Il ne reprend jamais d'éléments du logo d'une autre organisation.\n\n## Le kit de marque dans Canva\n\nCanva permet (selon les offres) de créer un **kit de marque** : logos, couleurs et polices de l'organisation, disponibles en un clic dans tous les designs. Malik y ajoute :\n\n- les **logos** dans toutes leurs versions ;\n- la **palette** de couleurs ;\n- les **polices** des titres et du texte ;\n- des **modèles** de marque verrouillés partiellement (les bénévoles peuvent changer le texte et la photo, mais pas la structure ni les couleurs).\n\nLes bénévoles créent ainsi des visuels cohérents sans connaissances en design.\n\n## Les modèles de marque\n\nMalik prépare une petite bibliothèque de modèles :\n\n- publication « annonce d'atelier » ;\n- story « rappel d'événement » ;\n- affiche A3 « événement » ;\n- présentation pour l'assemblée générale ;\n- fiche pratique A4 (conseils de jardinage).\n\nChaque modèle respecte la hiérarchie, la grille et la charte.\n\n## Faire vivre la charte\n\nLa charte est un document **vivant** : Malik la partage avec les bénévoles et les partenaires (en version PDF courte et dans le kit de marque), la met à jour quand de nouveaux usages apparaissent, et vérifie régulièrement que les supports la respectent.\n\n## À retenir\n\n- La charte graphique rassemble les règles visuelles : logo, couleurs, typographies, images, éléments, ton, exemples.\n- Le logo est simple, lisible en petit, utilisable en une couleur, conservé en vectoriel, avec des règles d'usage.\n- Le kit de marque et des modèles verrouillés permettent à toute une équipe de créer des visuels cohérents.\n- La charte est partagée, mise à jour et appliquée.\n\n## Exercices\n\n### Exercice 1 — Rédiger les règles d'usage du logo\n\nRédigez cinq règles d'usage du logo des Jardins de Loire.\n\n```solution-text\n1. Utiliser uniquement les fichiers officiels du kit de marque (vectoriel ou PNG transparent).\n2. Respecter une zone de protection autour du logo égale à la hauteur de la lettre « J » du logo.\n3. Ne pas descendre sous une largeur de 25 mm à l'impression ou 100 px à l'écran.\n4. Sur fond foncé ou sur photo, utiliser la version blanche ; sur fond clair, la version couleur.\n5. Ne jamais déformer, recolorer, incliner, ajouter d'ombre ni de contour au logo.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "31aca862-8c8e-5b85-83c5-6e4596d6b944",
+    "title": "Quiz — Créer avec Canva",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "d30f7f9c-89d1-567e-9d70-79e3cf5f20ed",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Comment bien utiliser un modèle Canva ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ebad31b2-0ea9-5f4a-abfa-ae15db88a7e2",
+        "position": 1,
+        "label": "Le publier tel quel"
+       },
+       {
+        "id": "6e4165b2-299e-5e14-9d89-7b5860583ebb",
+        "position": 2,
+        "label": "Comme point de départ à adapter à sa charte"
+       },
+       {
+        "id": "1fa9f464-bd8e-5c24-8b51-64b156d9d300",
+        "position": 3,
+        "label": "Ne jamais en utiliser"
+       },
+       {
+        "id": "d934eb51-5860-5e4e-b7fb-fce04e6e1ff0",
+        "position": 4,
+        "label": "En changer uniquement le titre"
+       }
+      ],
+      "correct": [
+       "6e4165b2-299e-5e14-9d89-7b5860583ebb"
+      ],
+      "explanation": "Un modèle utilisé tel quel ressemble à des milliers d'autres visuels."
+     },
+     {
+      "id": "62a62d17-46ff-5322-ae4b-c5febe8b78b0",
+      "position": 2,
+      "kind": "single",
+      "prompt": "À quoi sert la transparence sur un rectangle placé sur une photo ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e61a6531-5834-53c6-b23d-842a512d02a1",
+        "position": 1,
+        "label": "À cacher la photo"
+       },
+       {
+        "id": "240addba-33ae-5165-bd52-3d6e5d8ad93e",
+        "position": 2,
+        "label": "À créer un voile qui rend le texte lisible"
+       },
+       {
+        "id": "eb95e1cd-e9de-5ce4-b909-83edc17da682",
+        "position": 3,
+        "label": "À réduire la taille du fichier"
+       },
+       {
+        "id": "01d7c21c-89aa-51bb-bbbb-4dcfec0b1fba",
+        "position": 4,
+        "label": "À imprimer plus vite"
+       }
+      ],
+      "correct": [
+       "240addba-33ae-5165-bd52-3d6e5d8ad93e"
+      ],
+      "explanation": "Le voile améliore le contraste entre le texte et l'image."
+     },
+     {
+      "id": "2a24a18d-759c-508f-8562-3fca6d1f24dd",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quelles dimensions pour une story verticale ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "60ac5895-fc86-5b1e-bc0d-bb5cbe6d2f9f",
+        "position": 1,
+        "label": "1080 x 1080 px"
+       },
+       {
+        "id": "83e9a80a-0a43-53b0-83a6-c79ec07ffce7",
+        "position": 2,
+        "label": "1080 x 1920 px"
+       },
+       {
+        "id": "bd122628-3bc8-5a77-874e-3261c24ee583",
+        "position": 3,
+        "label": "800 x 600 px"
+       },
+       {
+        "id": "211cf236-3ba3-5461-ac69-5fe1f9af2cde",
+        "position": 4,
+        "label": "A4"
+       }
+      ],
+      "correct": [
+       "83e9a80a-0a43-53b0-83a6-c79ec07ffce7"
+      ],
+      "explanation": "Le format vertical 9:16 est utilisé pour les stories et vidéos courtes."
+     },
+     {
+      "id": "2a50f269-2fb0-57df-ba10-2bc3695d90d6",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que sont les zones de sécurité dans une story ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1628d45d-d302-5dfc-aecc-615266842744",
+        "position": 1,
+        "label": "Des zones protégées par mot de passe"
+       },
+       {
+        "id": "848e1f70-bf55-503c-81a4-1f85df7ea4ea",
+        "position": 2,
+        "label": "Les zones à éviter pour les textes importants car recouvertes par l'interface"
+       },
+       {
+        "id": "90a74978-befa-5c1c-b911-7b0cc1ae269a",
+        "position": 3,
+        "label": "Des zones payantes"
+       },
+       {
+        "id": "aae61e06-09d3-507d-bfdc-29a17cf5154a",
+        "position": 4,
+        "label": "Les bords colorés"
+       }
+      ],
+      "correct": [
+       "848e1f70-bf55-503c-81a4-1f85df7ea4ea"
+      ],
+      "explanation": "Le nom du compte et les boutons recouvrent le haut et le bas."
+     },
+     {
+      "id": "afe19287-1cb0-5891-a8cd-c07edf3f4ab3",
+      "position": 5,
+      "kind": "single",
+      "prompt": "À quoi servent les fonds perdus ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7a1ec3f4-f8ca-53ba-abe5-e1dd3e46a4ac",
+        "position": 1,
+        "label": "À économiser de l'encre"
+       },
+       {
+        "id": "e89501c2-7641-513d-a808-ded1fe7d2902",
+        "position": 2,
+        "label": "À éviter un liseré blanc lors de la découpe"
+       },
+       {
+        "id": "89a759d1-3cc8-51c3-ba44-e91b99d62376",
+        "position": 3,
+        "label": "À réduire les marges"
+       },
+       {
+        "id": "3189f859-09e9-56b5-87a5-2d867c0a02c3",
+        "position": 4,
+        "label": "À ajouter du texte"
+       }
+      ],
+      "correct": [
+       "e89501c2-7641-513d-a808-ded1fe7d2902"
+      ],
+      "explanation": "On prolonge le fond de quelques millimètres au-delà du format final."
+     },
+     {
+      "id": "421642d2-53c7-5cf3-b4c8-b510c24079e9",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quel format envoyer à un imprimeur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7449102c-62d7-578e-8a3d-285bf92e816d",
+        "position": 1,
+        "label": "Une capture d'écran"
+       },
+       {
+        "id": "ad45fd0f-7859-5fed-b65e-28523edbab3b",
+        "position": 2,
+        "label": "Un PDF pour impression en haute résolution"
+       },
+       {
+        "id": "4f7419b2-ae93-51db-bf04-eef7e89f6d1b",
+        "position": 3,
+        "label": "Un GIF"
+       },
+       {
+        "id": "2bc5f53d-40fc-5e8d-9a31-91c5c66acbdf",
+        "position": 4,
+        "label": "Un lien de réseau social"
+       }
+      ],
+      "correct": [
+       "ad45fd0f-7859-5fed-b65e-28523edbab3b"
+      ],
+      "explanation": "On suit aussi les consignes spécifiques de l'imprimeur."
+     },
+     {
+      "id": "5516e6e6-f493-52d3-b1ff-321b41701297",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Que contient une charte graphique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5b09fb1a-657a-55f5-ab9c-b78dfcf98038",
+        "position": 1,
+        "label": "Les règles d'usage du logo"
+       },
+       {
+        "id": "79a0462f-f14c-5f2b-8bda-cc76533334f5",
+        "position": 2,
+        "label": "La palette de couleurs"
+       },
+       {
+        "id": "ec8a9db5-13e8-57b1-a6d0-528aaa50e669",
+        "position": 3,
+        "label": "Les typographies"
+       },
+       {
+        "id": "ff4ffa0f-dcde-54bc-a792-147b13c0aac6",
+        "position": 4,
+        "label": "Les salaires de l'équipe"
+       }
+      ],
+      "correct": [
+       "5b09fb1a-657a-55f5-ab9c-b78dfcf98038",
+       "79a0462f-f14c-5f2b-8bda-cc76533334f5",
+       "ec8a9db5-13e8-57b1-a6d0-528aaa50e669"
+      ],
+      "explanation": "Styles d'images, éléments graphiques et exemples la complètent."
+     },
+     {
+      "id": "51540e64-2743-52d5-b8cb-641fffe1fc8f",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un bon logo ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0c6024c1-33ce-52f0-81d9-858e643f6467",
+        "position": 1,
+        "label": "Très détaillé et coloré"
+       },
+       {
+        "id": "bc771c48-d6a5-5c80-829d-72a893afe7a2",
+        "position": 2,
+        "label": "Simple, reconnaissable, lisible en petit et utilisable en une couleur"
+       },
+       {
+        "id": "a930f225-0e80-568c-8e44-cab5a3ea3a55",
+        "position": 3,
+        "label": "Différent sur chaque support"
+       },
+       {
+        "id": "b88cbbce-a8eb-5fc2-9cea-26a5570d733d",
+        "position": 4,
+        "label": "Uniquement en JPEG"
+       }
+      ],
+      "correct": [
+       "bc771c48-d6a5-5c80-829d-72a893afe7a2"
+      ],
+      "explanation": "Il doit être conservé en format vectoriel."
+     },
+     {
+      "id": "224fbb08-b7dd-50dc-bb27-34533fa375e1",
+      "position": 9,
+      "kind": "single",
+      "prompt": "À quoi sert le kit de marque dans Canva ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9eed2563-45fd-5376-a0cf-7471f70a4e40",
+        "position": 1,
+        "label": "À payer moins cher"
+       },
+       {
+        "id": "61e208ae-d919-579c-b1df-6fe21fb328b5",
+        "position": 2,
+        "label": "À rendre logos, couleurs et polices disponibles en un clic pour tous"
+       },
+       {
+        "id": "2edee5c1-cbd0-5eb1-917d-ae6d6bfa1358",
+        "position": 3,
+        "label": "À supprimer les modèles"
+       },
+       {
+        "id": "3132141e-1568-5eae-ad91-e4f56e47d722",
+        "position": 4,
+        "label": "À traduire les designs"
+       }
+      ],
+      "correct": [
+       "61e208ae-d919-579c-b1df-6fe21fb328b5"
+      ],
+      "explanation": "Il aide toute une équipe à produire des visuels cohérents."
+     },
+     {
+      "id": "d19d4889-c954-5b6d-abb1-248db755b186",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Il est acceptable de déformer ou de recolorer librement le logo d'une organisation.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "682eb694-297e-5b4e-ac02-02519116a0f6",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "7912ec4a-fcd3-5d36-9bb3-6d7285de1a88",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "7912ec4a-fcd3-5d36-9bb3-6d7285de1a88"
+      ],
+      "explanation": "Faux : la charte précise les versions et les usages autorisés du logo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "b0817672-6b1e-51cb-8e14-b7deede93cae",
+   "position": 4,
+   "title": "Maquetter avec Figma",
+   "description": "Wireframes, composants, prototypes et tests.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "ea60f9c7-4fc8-5986-8c11-4429e4c4b05e",
+     "slug": "figma",
+     "title": "Découvrir Figma",
+     "summary": "Étapes, interface, cadres, wireframes.",
+     "content_md": "## Découvrir Figma\n\n**Figma** est un outil de conception d'**interfaces** (applications, sites web) qui fonctionne dans le navigateur ou en application. Il est très utilisé par les équipes de design et de développement pour concevoir, prototyper et collaborer en temps réel. Une offre gratuite existe, avec des limites, ainsi que des offres payantes et des offres pour l'enseignement.\n\nLes Jardins de Loire veulent une petite application pour que les habitants s'inscrivent à une parcelle et réservent des ateliers. Avant de faire appel à un développeur, Malik réalise une **maquette** dans Figma.\n\n## Les étapes de conception d'une interface\n\n```text\n1. Comprendre les besoins des utilisateurs (qui, pour faire quoi)\n2. Définir les parcours (les étapes pour accomplir une tâche)\n3. Réaliser des wireframes (maquettes basse fidélité, en noir et blanc)\n4. Concevoir les maquettes haute fidélité (couleurs, typographies, images)\n5. Créer un prototype cliquable\n6. Tester auprès d'utilisateurs et améliorer\n7. Transmettre aux développeurs\n```\n\n## L'interface de Figma\n\n- Les **fichiers** et les **pages** (un fichier peut contenir plusieurs pages : wireframes, maquettes, composants).\n- La **zone de travail** (canvas), infinie.\n- Le **panneau des calques** à gauche : la hiérarchie des éléments.\n- Le **panneau des propriétés** à droite : position, dimensions, couleurs, typographie, effets, mise en page automatique.\n- La **barre d'outils** : cadres, formes, plume, texte, commentaires.\n- Le mode **prototype** pour relier les écrans.\n\n## Les cadres (frames)\n\nUn **cadre** (frame) représente un écran ou un conteneur. On choisit un format prédéfini (téléphone, tablette, ordinateur) : par exemple un cadre de **390 x 844** points pour un téléphone récent (les dimensions varient selon les appareils). Les cadres peuvent être imbriqués : un écran contient une barre de navigation, des cartes, des boutons.\n\n## Les wireframes\n\nLes **wireframes** sont des maquettes simplifiées, en niveaux de gris, qui organisent les contenus **sans s'occuper de l'esthétique**. Ils permettent de discuter de la structure et des parcours rapidement, avant d'investir du temps dans le design.\n\n```text\nWireframe – écran « Ateliers à venir »\n[En-tête : logo + titre « Ateliers »]\n[Filtres : Tous / Jardinage / Compost / Enfants]\n[Carte atelier : image | titre | date | places restantes | bouton « Réserver »]\n[Carte atelier …]\n[Barre de navigation : Accueil | Ateliers | Ma parcelle | Profil]\n```\n\n## La collaboration\n\nPlusieurs personnes peuvent travailler en même temps sur le même fichier, laisser des **commentaires** directement sur la maquette et consulter l'historique des versions. Le bureau de l'association commente les wireframes de Malik avant qu'il ne passe aux maquettes détaillées.\n\n## À retenir\n\n- Figma sert à concevoir des interfaces, à prototyper et à collaborer en temps réel.\n- La conception suit des étapes : besoins, parcours, wireframes, maquettes, prototype, tests, transmission.\n- Les cadres représentent les écrans ; le panneau des calques et celui des propriétés organisent le travail.\n- Les wireframes valident la structure avant le design détaillé ; les commentaires facilitent la collaboration.\n\n## Exercices\n\n### Exercice 1 — Définir un parcours\n\nDécrivez les étapes du parcours « Réserver un atelier » dans l'application et les écrans nécessaires.\n\n```solution-text\n1. Écran « Ateliers » : liste des ateliers à venir avec filtres.\n2. Écran « Détail de l'atelier » : description, date, lieu, places restantes, bouton « Réserver ».\n3. Écran « Connexion ou inscription » (si l'utilisateur n'est pas connecté).\n4. Écran « Confirmation de réservation » : récapitulatif et bouton « Confirmer ».\n5. Écran « Réservation confirmée » : message, ajout au calendrier, retour aux ateliers.\n6. Écran « Mes réservations » (dans le profil) pour consulter ou annuler.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "2f2f2843-bbf0-5ed7-8947-354a26879e15",
+     "slug": "maquettes",
+     "title": "Concevoir des maquettes",
+     "summary": "Auto layout, composants, design system.",
+     "content_md": "## Concevoir des maquettes avec Figma\n\nUne fois les wireframes validés, Malik conçoit les **maquettes haute fidélité** : l'apparence finale de l'application, avec les couleurs, les typographies, les images et les composants.\n\n## L'auto layout\n\nL'**auto layout** (mise en page automatique) est une fonction clé de Figma : les éléments d'un cadre s'organisent automatiquement en ligne ou en colonne, avec des **espacements** et des **marges intérieures** définis. Si le texte d'un bouton s'allonge, le bouton s'agrandit tout seul ; si on ajoute une carte dans une liste, les autres se décalent.\n\n```text\nBouton « Réserver » en auto layout\nDirection : horizontale\nMarges intérieures : 12 px en haut et en bas, 24 px à gauche et à droite\nEspacement entre l'icône et le texte : 8 px\nCoins arrondis : 8 px\n```\n\n## Les composants\n\nUn **composant** est un élément réutilisable (bouton, carte, champ de formulaire, barre de navigation). On le crée une fois et on en place des **instances** partout. Modifier le composant principal met à jour toutes les instances.\n\nLes **variantes** regroupent les différents états d'un composant : bouton principal, secondaire, désactivé, au survol.\n\n## Les styles et les variables\n\nFigma permet de définir des **styles** (couleurs, typographies, effets) et des **variables** (couleurs, espacements, valeurs) réutilisables. Ils traduisent la charte graphique dans l'outil : si la couleur principale change, il suffit de modifier le style ou la variable.\n\n## Le design system\n\nL'ensemble des composants, styles et règles forme un **design system**. Même pour une petite application, Malik crée une page « Composants » avec :\n\n- la palette de couleurs ;\n- les styles de texte (titre, sous-titre, texte, légende) ;\n- les boutons et leurs variantes ;\n- les champs de formulaire ;\n- les cartes d'atelier ;\n- la barre de navigation ;\n- les icônes.\n\n## Les règles d'une bonne interface\n\n- **Cohérence** : les mêmes éléments ont toujours le même aspect et le même comportement.\n- **Clarté** : une action principale par écran, mise en valeur (bouton coloré).\n- **Hiérarchie** : titres, sous-titres et textes bien différenciés.\n- **Espacement** régulier, souvent basé sur une échelle (multiples de 4 ou 8 pixels).\n- **Zones tactiles** suffisamment grandes sur mobile (les recommandations des plateformes préconisent souvent au moins 44 à 48 points ou pixels).\n- **Retours visuels** : indiquer clairement les erreurs, les chargements, les confirmations.\n- **Accessibilité** : contrastes suffisants, textes lisibles, informations pas seulement transmises par la couleur, libellés explicites.\n\n## Les états et les cas particuliers\n\nUne maquette complète prévoit les **états** : liste vide (« Aucun atelier prévu pour le moment »), chargement, erreur (« Connexion impossible, réessayez »), atelier complet (bouton désactivé et mention « Complet »), message de confirmation.\n\n## À retenir\n\n- L'auto layout organise automatiquement les éléments avec des espacements et marges définis.\n- Les composants réutilisables et leurs variantes garantissent la cohérence ; les styles et variables traduisent la charte.\n- Un design system rassemble composants, styles et règles.\n- Une bonne interface est cohérente, claire, accessible, avec des zones tactiles suffisantes et des états prévus.\n\n## Exercices\n\n### Exercice 1 — Concevoir un composant\n\nDécrivez le composant « Carte atelier » avec ses éléments et ses variantes.\n\n```solution-text\nÉléments (en auto layout vertical) : image de l'atelier, catégorie (étiquette colorée), titre, date et\nheure (avec icône), lieu (avec icône), nombre de places restantes, bouton « Réserver ».\nVariantes : « Disponible » (bouton principal actif), « Presque complet » (mention « Plus que 2 places »\nen couleur d'accent avec texte explicite), « Complet » (bouton désactivé et mention « Complet »),\n« Réservé » (badge « Vous êtes inscrit » et bouton « Voir ma réservation »).\nStyles : couleurs, typographies et coins arrondis issus du design system ; contraste vérifié.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "9a487939-9bb2-515e-b830-feed1bf1b2be",
+     "slug": "prototype",
+     "title": "Prototyper et tester",
+     "summary": "Prototype, tests, transmission.",
+     "content_md": "## Prototyper et tester\n\nUn **prototype** est une simulation interactive de l'application : on peut cliquer sur les boutons et passer d'un écran à l'autre, comme dans la vraie application. Il permet de **tester** les parcours avant tout développement, quand les modifications coûtent encore peu.\n\n## Créer un prototype dans Figma\n\nEn mode **Prototype**, Malik relie les éléments aux écrans :\n\n```text\nBouton « Réserver » (écran Détail) → au clic → écran « Confirmation »\nTransition : glissement vers la gauche\nBouton « Retour » → au clic → écran précédent\nBarre de navigation « Ateliers » → au clic → écran « Ateliers »\n```\n\nFigma propose différentes **interactions** (clic, survol, glisser), des **transitions** (instantanée, fondu, glissement) et des **animations intelligentes** entre écrans. Le prototype se lance en mode **présentation** sur l'ordinateur ou sur un téléphone via l'application ou un lien partagé.\n\n## Préparer un test utilisateur\n\nMalik organise des tests avec **cinq habitants** représentatifs (un adhérent âgé, une jeune maman, un étudiant…). Quelques tests suffisent souvent pour révéler les principaux problèmes d'ergonomie.\n\n```text\nScénarios de test\n1. « Vous souhaitez participer à un atelier compost avec vos enfants. Réservez-le. »\n2. « Vous ne pouvez finalement plus venir. Annulez votre réservation. »\n3. « Trouvez les horaires d'ouverture du jardin des Tilleuls. »\n```\n\n## Conduire le test\n\n- Expliquer que c'est l'**application** qui est testée, pas la personne.\n- Demander à la personne de **penser à voix haute**.\n- **Observer** sans aider ni orienter (« Que feriez-vous ici ? » plutôt que « Cliquez sur le bouton vert »).\n- Noter les **hésitations**, les erreurs, les commentaires.\n- Mesurer si la tâche est **réussie** et en combien de temps.\n\n## Analyser et améliorer\n\nMalik regroupe les observations :\n\n| Problème observé | Fréquence | Amélioration |\n|---|---|---|\n| Le filtre « Enfants » n'est pas vu | 3/5 | Rendre les filtres plus visibles en haut de la liste |\n| L'annulation est introuvable | 4/5 | Ajouter « Mes réservations » dans la barre de navigation |\n| Le texte gris clair est difficile à lire | 2/5 | Augmenter le contraste |\n\nIl corrige les maquettes, puis reteste si nécessaire.\n\n## Transmettre aux développeurs\n\nFigma facilite la **transmission** : les développeurs consultent les dimensions, couleurs, typographies et espacements de chaque élément, et exportent les ressources (icônes, images). Malik organise le fichier proprement (pages nommées, calques nommés, composants documentés) et annote les comportements particuliers (que se passe-t-il quand un atelier est complet ?).\n\n## Concevoir pour tous\n\nLes tests doivent inclure des personnes aux profils variés, y compris des personnes peu à l'aise avec le numérique ou en situation de handicap. Une interface simple et accessible profite à tous.\n\n## À retenir\n\n- Un prototype interactif permet de tester les parcours avant le développement.\n- Quelques tests avec des utilisateurs représentatifs révèlent les principaux problèmes.\n- On observe sans aider, on fait penser à voix haute, on note hésitations et erreurs.\n- On analyse, on corrige, on reteste ; on transmet un fichier organisé et annoté aux développeurs.\n\n## Exercices\n\n### Exercice 1 — Rédiger un scénario de test\n\nRédigez deux scénarios de test pour l'écran « Ma parcelle » (qui permet de consulter sa parcelle et de signaler un problème d'arrosage).\n\n```solution-text\nScénario 1 : « Vous voulez vérifier le numéro et l'emplacement de votre parcelle avant d'aller au jardin\nce week-end. Trouvez ces informations. »\nScénario 2 : « Le robinet près de votre parcelle fuit. Signalez le problème à l'association. »\nIndicateurs : tâche réussie ou non, temps nécessaire, hésitations et commentaires. Les scénarios décrivent\nun objectif sans indiquer le chemin à suivre ni les mots exacts de l'interface.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "5838329e-4e59-5f57-ab4a-5f895ad93ce3",
+    "title": "Quiz — Maquetter avec Figma",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "2428755f-f7df-5412-aae4-22a6feabcc7b",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un wireframe ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b3229ff6-e41f-5a6f-8d89-dbd53ddc58e0",
+        "position": 1,
+        "label": "Une maquette finale en couleurs"
+       },
+       {
+        "id": "71c1c5f5-7d87-56b3-90e0-adef558cac08",
+        "position": 2,
+        "label": "Une maquette simplifiée en niveaux de gris qui organise les contenus"
+       },
+       {
+        "id": "b3463142-e394-5839-b358-a830853d6b79",
+        "position": 3,
+        "label": "Un câble"
+       },
+       {
+        "id": "84d0bdb8-8c76-5388-b490-731936ddec4d",
+        "position": 4,
+        "label": "Un logo"
+       }
+      ],
+      "correct": [
+       "71c1c5f5-7d87-56b3-90e0-adef558cac08"
+      ],
+      "explanation": "Il valide la structure avant le design détaillé."
+     },
+     {
+      "id": "1f6870ac-5944-5a8e-804a-6c3667f374e0",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que représente un cadre (frame) dans Figma ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0d6a2afd-082f-5c87-9b1a-2cec9474b0d6",
+        "position": 1,
+        "label": "Une photo"
+       },
+       {
+        "id": "6e9e0c2b-e445-522e-8b5e-a4ffc88ed17b",
+        "position": 2,
+        "label": "Un écran ou un conteneur"
+       },
+       {
+        "id": "b46bd02c-218b-5795-9596-195c1b6ab702",
+        "position": 3,
+        "label": "Une police"
+       },
+       {
+        "id": "aa01d1d2-e1a2-59ba-bd72-708bda6ed417",
+        "position": 4,
+        "label": "Un commentaire"
+       }
+      ],
+      "correct": [
+       "6e9e0c2b-e445-522e-8b5e-a4ffc88ed17b"
+      ],
+      "explanation": "Les cadres peuvent être imbriqués."
+     },
+     {
+      "id": "023adc66-b618-56b9-96a2-9cfeb594ab91",
+      "position": 3,
+      "kind": "single",
+      "prompt": "À quoi sert l'auto layout ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3843d22b-e1cb-5201-ab02-b7288a419f47",
+        "position": 1,
+        "label": "À dessiner à main levée"
+       },
+       {
+        "id": "6743c677-2869-5073-8b8a-e3fa7abe07cb",
+        "position": 2,
+        "label": "À organiser automatiquement les éléments avec des espacements définis"
+       },
+       {
+        "id": "3fbde695-1a93-5bc2-9d3b-0b7de4e67874",
+        "position": 3,
+        "label": "À exporter en PDF"
+       },
+       {
+        "id": "6c19e6bc-a9ad-59f4-92c3-790fd0ee19c9",
+        "position": 4,
+        "label": "À traduire l'interface"
+       }
+      ],
+      "correct": [
+       "6743c677-2869-5073-8b8a-e3fa7abe07cb"
+      ],
+      "explanation": "Un bouton s'agrandit automatiquement si son texte s'allonge."
+     },
+     {
+      "id": "2505357f-4f57-5ae8-99c1-bd94b6bf7de4",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un composant ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9ede19e5-3441-5790-a6f7-5966345be2c2",
+        "position": 1,
+        "label": "Un élément unique non réutilisable"
+       },
+       {
+        "id": "13474fb1-9f70-5ed6-997e-aba13a13203a",
+        "position": 2,
+        "label": "Un élément réutilisable dont les instances se mettent à jour ensemble"
+       },
+       {
+        "id": "7201c573-1878-572a-92ff-903499a365a9",
+        "position": 3,
+        "label": "Un fichier PDF"
+       },
+       {
+        "id": "fc08c278-9c43-5be8-8b7e-ae8d002cd07e",
+        "position": 4,
+        "label": "Une couleur"
+       }
+      ],
+      "correct": [
+       "13474fb1-9f70-5ed6-997e-aba13a13203a"
+      ],
+      "explanation": "Les variantes regroupent ses différents états."
+     },
+     {
+      "id": "b783eb88-4e5b-5e7a-8dd4-aac047e57f99",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Quelles sont des règles d'une bonne interface ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "37a000b3-23b7-5775-9fe1-d5d61414c110",
+        "position": 1,
+        "label": "La cohérence"
+       },
+       {
+        "id": "e2f8ba03-d18b-59b8-9f4b-86c1f46a89da",
+        "position": 2,
+        "label": "Une action principale claire par écran"
+       },
+       {
+        "id": "6a4333ac-935f-59ba-8f15-9d1eb75b2098",
+        "position": 3,
+        "label": "Des zones tactiles suffisantes"
+       },
+       {
+        "id": "fb9986ee-fefa-5b4d-ba5d-095539f4eafe",
+        "position": 4,
+        "label": "Des textes très petits pour tout faire tenir"
+       }
+      ],
+      "correct": [
+       "37a000b3-23b7-5775-9fe1-d5d61414c110",
+       "e2f8ba03-d18b-59b8-9f4b-86c1f46a89da",
+       "6a4333ac-935f-59ba-8f15-9d1eb75b2098"
+      ],
+      "explanation": "L'accessibilité et les retours visuels comptent aussi."
+     },
+     {
+      "id": "5ea279d0-93ba-5c99-a0aa-0226c4720808",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Pourquoi prévoir les états vide, chargement et erreur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fd8d724d-eeb4-59b1-bb45-564ba632f4a3",
+        "position": 1,
+        "label": "Par décoration"
+       },
+       {
+        "id": "d65a0454-a6de-5d49-a7fc-68e27b511c5a",
+        "position": 2,
+        "label": "Pour que l'interface reste compréhensible dans toutes les situations"
+       },
+       {
+        "id": "1df934e9-68fb-5c51-b7a9-f01ff46b9f18",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "b9dbedb7-c8d1-595a-b222-9446505e4bd0",
+        "position": 4,
+        "label": "Pour allonger le projet"
+       }
+      ],
+      "correct": [
+       "d65a0454-a6de-5d49-a7fc-68e27b511c5a"
+      ],
+      "explanation": "Une maquette complète couvre aussi les cas particuliers."
+     },
+     {
+      "id": "09b463e0-674c-5155-b433-da9723ea4f04",
+      "position": 7,
+      "kind": "single",
+      "prompt": "À quoi sert un prototype ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "99548e52-d856-5103-bfe3-acd78a67a0b5",
+        "position": 1,
+        "label": "À remplacer le développement"
+       },
+       {
+        "id": "7399e619-a507-50b9-913d-00e4d9595d18",
+        "position": 2,
+        "label": "À simuler l'application pour tester les parcours avant de développer"
+       },
+       {
+        "id": "e17fdf0b-c4b5-573a-9a4b-ddb5bdd4a36c",
+        "position": 3,
+        "label": "À imprimer des affiches"
+       },
+       {
+        "id": "ddc21716-683b-5b73-b6ec-ae86dfbc00c4",
+        "position": 4,
+        "label": "À créer des logos"
+       }
+      ],
+      "correct": [
+       "7399e619-a507-50b9-913d-00e4d9595d18"
+      ],
+      "explanation": "Les modifications coûtent encore peu à ce stade."
+     },
+     {
+      "id": "9eaf5c0a-09bb-50e4-92bf-befea2a01e45",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Lors d'un test utilisateur, que faut-il faire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b489723e-54f7-5c74-a808-9a2b21dff065",
+        "position": 1,
+        "label": "Aider la personne dès qu'elle hésite"
+       },
+       {
+        "id": "97dd4dbd-d737-5374-b7e5-2b93ef88f072",
+        "position": 2,
+        "label": "Observer sans orienter et la faire penser à voix haute"
+       },
+       {
+        "id": "0aea797b-74eb-5b0c-a4a8-c846791b36ba",
+        "position": 3,
+        "label": "Lui expliquer chaque bouton"
+       },
+       {
+        "id": "3b66a167-3a43-5d9e-9f17-5df03903bf12",
+        "position": 4,
+        "label": "Tester uniquement avec son équipe"
+       }
+      ],
+      "correct": [
+       "97dd4dbd-d737-5374-b7e5-2b93ef88f072"
+      ],
+      "explanation": "C'est l'application qui est testée, pas la personne."
+     },
+     {
+      "id": "4b85c89a-1ec5-5bb9-a90f-ea5e99167cc3",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Combien de testeurs suffisent souvent pour révéler les principaux problèmes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2b9d1866-345a-5551-ac61-8cd14182b415",
+        "position": 1,
+        "label": "Un seul"
+       },
+       {
+        "id": "01969f22-134f-5094-bf1f-0fd36a781774",
+        "position": 2,
+        "label": "Environ cinq personnes représentatives"
+       },
+       {
+        "id": "fce31606-91fb-55ec-b142-0739d6f3f1aa",
+        "position": 3,
+        "label": "Mille"
+       },
+       {
+        "id": "9385f0fd-2c6a-5636-9d61-9a71257dcb60",
+        "position": 4,
+        "label": "Aucun"
+       }
+      ],
+      "correct": [
+       "01969f22-134f-5094-bf1f-0fd36a781774"
+      ],
+      "explanation": "Quelques tests bien menés révèlent l'essentiel des difficultés."
+     },
+     {
+      "id": "58331046-4dd0-5f6c-af96-938d5d79124e",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Un fichier Figma bien organisé et annoté facilite le travail des développeurs.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "704e1c5a-033b-54a6-85fd-a210dad2aad0",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "38127014-46cd-51eb-9930-6bc5cf1ace31",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "704e1c5a-033b-54a6-85fd-a210dad2aad0"
+      ],
+      "explanation": "Vrai : pages et calques nommés, composants documentés et comportements annotés."
+     }
+    ]
+   }
+  },
+  {
+   "id": "641e4b45-6688-5dfb-a5c8-bcc3e3cc41b8",
+   "position": 5,
+   "title": "Finaliser ses projets",
+   "description": "Présentations, export, organisation et mini-projet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "1f0267f1-388d-5ca0-aa4c-355c203b65bb",
+     "slug": "presentations",
+     "title": "Concevoir une présentation",
+     "summary": "Structure, graphiques, modèles.",
+     "content_md": "## Concevoir une présentation\n\nLes **présentations** (assemblée générale, réunion avec la mairie, atelier pédagogique) sont des supports de communication à part entière. Une présentation efficace **soutient** l'orateur sans le remplacer.\n\n## Les principes d'une bonne présentation\n\n- **Une idée par diapositive**, exprimée par un titre informatif (« Les adhésions ont augmenté de 20 % » plutôt que « Adhésions »).\n- **Peu de texte** : quelques mots-clés, pas de paragraphes à lire.\n- **Des visuels forts** : photos, schémas, graphiques simples.\n- **Une hiérarchie claire** et une **grille** cohérente.\n- **Une charte** respectée (couleurs, polices, logo).\n- **Lisible au fond de la salle** : grandes tailles de police, contraste fort.\n\n## La structure\n\n```text\n1. Titre (événement, date)\n2. Ordre du jour\n3. Une partie par grand thème, avec une diapositive de transition\n4. Les chiffres clés (un graphique par message)\n5. Les projets et les besoins\n6. Conclusion et appel à l'action (« Rejoignez la commission jardin »)\n7. Remerciements et contacts\n```\n\n## Les graphiques\n\nPour présenter des chiffres :\n\n- choisir le bon **type** : barres pour comparer, courbe pour une évolution, camembert seulement pour quelques parts d'un tout ;\n- **simplifier** : supprimer les quadrillages inutiles, les effets 3D, les légendes superflues ;\n- **mettre en valeur** la donnée importante (une couleur d'accent pour la barre de cette année, les autres en gris) ;\n- donner un **titre** qui énonce la conclusion ;\n- indiquer la **source** et l'unité.\n\n## Les modèles de présentation\n\nMalik crée un **modèle** de présentation pour l'association dans Canva (ou dans un outil de présentation) : diapositive de titre, de section, de contenu avec image, de chiffres clés, de citation, de conclusion. Tous les bénévoles utilisent ce modèle pour leurs présentations.\n\n## Le partage et l'impression\n\n- Pour une projection, vérifier le **format** de l'écran (16:9 le plus souvent).\n- Pour un envoi après la réunion, exporter en **PDF**, éventuellement avec des notes plus détaillées.\n- Pour une présentation en ligne, tester le partage d'écran et la lisibilité.\n\n## L'accessibilité des présentations\n\nDes contrastes suffisants, des tailles de police généreuses, des textes alternatifs pour les images dans les versions numériques partagées, et une structure de titres claire rendent la présentation accessible à tous.\n\n## À retenir\n\n- Une présentation soutient l'orateur : une idée par diapositive, peu de texte, des visuels forts.\n- Les titres sont informatifs et la structure claire, avec une conclusion et un appel à l'action.\n- Les graphiques sont simples, adaptés aux données et mettent en valeur le message.\n- Un modèle de présentation garantit la cohérence ; on adapte le format au mode de diffusion.\n\n## Exercices\n\n### Exercice 1 — Améliorer une diapositive\n\nUne diapositive intitulée « Bilan » contient huit lignes de texte, un camembert 3D à neuf parts et le logo répété trois fois. Proposez une version améliorée.\n\n```solution-text\nTitre informatif : « 2026 : 48 nouveaux adhérents et 12 ateliers organisés ».\nContenu : deux ou trois chiffres clés en grand avec une icône chacun (adhérents, ateliers, kilos de\nlégumes récoltés), ou un graphique en barres simple montrant l'évolution des adhérents sur trois ans, avec\nl'année 2026 mise en valeur. Les détails passent à l'oral ou dans le document envoyé après la réunion.\nLogo une seule fois, à l'emplacement prévu par le modèle.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "5b8dec8b-091a-5fe7-987e-f18c1433ac83",
+     "slug": "export",
+     "title": "Exporter et organiser",
+     "summary": "Formats, check-list, fichiers.",
+     "content_md": "## Exporter, partager et organiser ses fichiers\n\nLa dernière étape d'un projet graphique est souvent négligée : **exporter** dans le bon format, **partager** correctement et **organiser** ses fichiers pour les retrouver.\n\n## Choisir le format d'export\n\n| Usage | Format recommandé |\n|---|---|\n| Publication sur les réseaux sociaux | PNG ou JPG, aux dimensions du format |\n| Vidéo ou animation courte | MP4 (ou GIF pour une animation très simple) |\n| Envoi à un imprimeur | PDF pour impression, haute résolution, fonds perdus et traits de coupe si demandés |\n| Document à partager par email | PDF standard (léger) |\n| Logo ou icône pour un site | SVG ou PNG transparent |\n| Image pour un site web | WebP, JPG ou PNG optimisés |\n| Maquette à transmettre à un développeur | Lien de partage Figma avec accès en lecture ou mode développeur |\n\n## Le contrôle avant export\n\nAvant chaque export, Malik vérifie une **check-list** :\n\n```text\n[ ] Orthographe et informations (date, heure, lieu, prix) relues par une seconde personne\n[ ] Logos et mentions obligatoires présents (partenaires, crédits photo)\n[ ] Contraste et lisibilité vérifiés (en petit pour les réseaux, de loin pour l'affiche)\n[ ] Alignements et marges réguliers\n[ ] Images en résolution suffisante\n[ ] Droits des images et des polices vérifiés\n[ ] Format et dimensions conformes au support\n[ ] Fonds perdus et zone de sécurité pour l'impression\n```\n\nUne faute dans la date d'un événement imprimé à 500 exemplaires coûte cher : la relecture est essentielle.\n\n## Partager et collaborer\n\n- **Partager** un lien avec les bons droits : lecture seule pour validation, modification pour les collaborateurs.\n- Utiliser les **commentaires** pour les retours plutôt que des échanges d'emails dispersés.\n- Organiser des **validations** claires : qui valide, avant quelle date.\n\n## Organiser ses fichiers\n\nMalik adopte une organisation simple :\n\n```text\nCommunication Jardins de Loire\n├── 00_Charte (logos, polices, palette, charte PDF)\n├── 01_Modèles\n├── 2027\n│   ├── 2027-06_Fete-des-jardins\n│   │   ├── Affiche_A3_v3_VALIDEE.pdf\n│   │   ├── Flyer_A5_recto-verso_v2.pdf\n│   │   ├── Post_Instagram_carre.png\n│   │   └── Story_rappel.png\n│   └── 2027-04_Atelier-compost\n└── Photos (classées par événement, avec autorisations de droit à l'image)\n```\n\nDes **noms de fichiers** explicites (date, événement, support, version) évitent les confusions du type « affiche_finale_FINAL2.pdf ».\n\n## Archiver et réutiliser\n\nLes visuels réussis deviennent des **références** et les structures efficaces des **modèles**. Malik conserve aussi les **autorisations de droit à l'image** associées aux photos.\n\n## À retenir\n\n- Le format d'export dépend de l'usage : PNG/JPG pour les réseaux, PDF pour l'impression, SVG pour les logos.\n- Une check-list avant export évite les erreurs coûteuses ; la relecture par une seconde personne est essentielle.\n- On partage avec les bons droits et on centralise les retours dans les commentaires.\n- Une arborescence et des noms de fichiers explicites facilitent l'organisation et la réutilisation.\n\n## Exercices\n\n### Exercice 1 — Nommer et ranger\n\nProposez un nom de fichier et un emplacement pour : la troisième version validée de l'affiche de la bourse aux plants de mars 2027 au format A3, destinée à l'imprimeur.\n\n```solution-text\nEmplacement : Communication Jardins de Loire / 2027 / 2027-03_Bourse-aux-plants /\nNom : 2027-03_Bourse-aux-plants_Affiche-A3_v3_VALIDEE_impression.pdf\nLe nom indique la date, l'événement, le support, la version, le statut et l'usage, ce qui évite d'envoyer\nune ancienne version à l'imprimeur.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "db4f584b-635a-5ba5-9f09-59d9e4c4d825",
+     "slug": "mini-projet",
+     "title": "Mini-projet : une campagne visuelle",
+     "summary": "Affiche, déclinaisons, maquette.",
+     "content_md": "## Le mini-projet\n\nVous allez réaliser la **campagne visuelle** d'un événement pour les Jardins de Loire (ou pour une organisation de votre choix) et maquetter un écran d'application. Comptez trois heures environ.\n\n## Étape 1 : le brief\n\nRédigez le brief de l'événement : objectif, public, message principal, supports, contexte de lecture, contraintes, ton.\n\n## Étape 2 : la charte\n\nDéfinissez ou reprenez une mini-charte : palette de quatre à cinq couleurs (codes hexadécimaux), deux polices, style d'images, règles d'usage du logo.\n\n## Étape 3 : l'affiche\n\nCréez dans Canva une **affiche A3** :\n\n- hiérarchie claire en cinq niveaux ;\n- grille, marges et alignements réguliers ;\n- un point focal ;\n- contraste vérifié ;\n- fonds perdus si l'affiche est imprimée.\n\n## Étape 4 : les déclinaisons\n\nDéclinez l'affiche en une **publication carrée** et une **story**, en adaptant la quantité de texte et en respectant les zones de sécurité.\n\n## Étape 5 : l'écran d'application\n\nDans Figma, réalisez le **wireframe** puis la **maquette** de l'écran d'inscription à l'événement, avec au moins deux composants (bouton et carte ou champ de formulaire) et leurs variantes, puis un mini-prototype de deux écrans.\n\n## Étape 6 : le contrôle et l'export\n\nAppliquez la check-list avant export et exportez chaque support dans le bon format, avec des noms de fichiers explicites.\n\n## À retenir\n\n- Une campagne visuelle part d'un brief et d'une charte.\n- Les principes de composition, de couleur et de typographie s'appliquent à tous les supports.\n- Les déclinaisons gardent la même identité ; les maquettes d'interface suivent les mêmes principes.\n\n## Corrigé indicatif\n\n```solution-text\nUn projet réussi présente : un brief précis ; une palette cohérente avec des rôles définis et deux\npolices bien contrastées ; une affiche où le titre, la date et le lieu se lisent en trois secondes, avec\nun point focal unique, des alignements réguliers, un contraste suffisant et des logos discrets en bas ;\ndes déclinaisons qui conservent l'identité tout en réduisant le texte et en respectant les zones de\nsécurité ; un wireframe puis une maquette Figma avec auto layout, composants et variantes (bouton actif,\ndésactivé ; carte disponible, complète), états prévus et contraste accessible ; un prototype reliant\ndeux écrans ; des exports dans les bons formats (PDF impression, PNG réseaux) avec des noms explicites.\nErreurs fréquentes : trop de polices, hiérarchie absente, texte illisible sur photo, oubli des fonds\nperdus, droits des images non vérifiés.\n```\n\nBravo : vous maîtrisez les bases du design graphique et savez créer des visuels et des maquettes professionnels.",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "647ff38f-d813-5661-8d46-6e1d69fe3600",
+    "title": "Quiz — Finaliser ses projets",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "33d0e5c8-07fc-54f1-b358-fb46c8ae721a",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel est le bon principe pour une diapositive ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fed0bac3-c09a-5b7f-9b90-393beaf1668e",
+        "position": 1,
+        "label": "Le maximum de texte"
+       },
+       {
+        "id": "4d0c0a4c-6719-5e9f-a0cb-67f1cb3afe84",
+        "position": 2,
+        "label": "Une idée par diapositive avec un titre informatif"
+       },
+       {
+        "id": "6fad9cdc-40ac-59d6-a081-ba9503a1131e",
+        "position": 3,
+        "label": "Plusieurs graphiques 3D"
+       },
+       {
+        "id": "ecaa1727-8316-54a6-915c-f8561ac88bbb",
+        "position": 4,
+        "label": "Aucun titre"
+       }
+      ],
+      "correct": [
+       "4d0c0a4c-6719-5e9f-a0cb-67f1cb3afe84"
+      ],
+      "explanation": "La présentation soutient l'orateur sans le remplacer."
+     },
+     {
+      "id": "232b52d7-66ce-53ab-b55b-424bed654849",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel type de graphique pour montrer une évolution dans le temps ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e3ab629b-f956-5655-856a-b536395f89cc",
+        "position": 1,
+        "label": "Le camembert"
+       },
+       {
+        "id": "2a99c577-30ab-5859-99a2-bd3c4fed13af",
+        "position": 2,
+        "label": "La courbe"
+       },
+       {
+        "id": "52421ac4-86b6-59db-8be7-2eb8ff0ec100",
+        "position": 3,
+        "label": "Le nuage de mots"
+       },
+       {
+        "id": "421420ff-5019-5180-a1ce-2a33f33a75c4",
+        "position": 4,
+        "label": "Aucun"
+       }
+      ],
+      "correct": [
+       "2a99c577-30ab-5859-99a2-bd3c4fed13af"
+      ],
+      "explanation": "Les barres servent plutôt à comparer des valeurs."
+     },
+     {
+      "id": "872c7c7b-d4f7-57cc-bcbf-48497a2d8fbd",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Comment mettre en valeur la donnée importante d'un graphique ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e7fb76fe-d1ea-5b06-83cd-ef17d5f6f5fc",
+        "position": 1,
+        "label": "Avec un effet 3D"
+       },
+       {
+        "id": "211d5876-8b58-5755-8eea-de04177e376b",
+        "position": 2,
+        "label": "Avec une couleur d'accent, les autres données en gris"
+       },
+       {
+        "id": "e4f43034-e8d0-5d0f-baa6-5b6adfa849f6",
+        "position": 3,
+        "label": "En la supprimant"
+       },
+       {
+        "id": "09d583c7-19ae-50ba-9d31-9aefa9e016c8",
+        "position": 4,
+        "label": "Avec beaucoup de quadrillage"
+       }
+      ],
+      "correct": [
+       "211d5876-8b58-5755-8eea-de04177e376b"
+      ],
+      "explanation": "Le titre énonce aussi la conclusion."
+     },
+     {
+      "id": "11c15bf1-376a-56fe-943a-0a6d3d6f1a18",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quel format pour publier un visuel sur les réseaux sociaux ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "edfdb0db-19eb-533c-bb73-3979fdf82fd0",
+        "position": 1,
+        "label": "PDF pour impression"
+       },
+       {
+        "id": "841d02dc-e4ae-58d1-ac0a-2d462ba812dc",
+        "position": 2,
+        "label": "PNG ou JPG aux dimensions du format"
+       },
+       {
+        "id": "02ec69ca-2deb-52d7-b365-d49bfb6af935",
+        "position": 3,
+        "label": "Fichier source Figma"
+       },
+       {
+        "id": "f9734b6b-7b66-5717-a6b0-67a1c7c8b16e",
+        "position": 4,
+        "label": "Document texte"
+       }
+      ],
+      "correct": [
+       "841d02dc-e4ae-58d1-ac0a-2d462ba812dc"
+      ],
+      "explanation": "Le format d'export dépend toujours de l'usage."
+     },
+     {
+      "id": "3e759f0d-cfed-5805-9f40-f64a2997fdb9",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Que vérifier avant d'exporter un visuel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0f53f0ed-4780-50c8-95f2-36a64cc18a70",
+        "position": 1,
+        "label": "L'orthographe et les informations"
+       },
+       {
+        "id": "639bf5b3-f11e-565d-930e-d5d67ef12b83",
+        "position": 2,
+        "label": "Les droits des images et polices"
+       },
+       {
+        "id": "a0800136-ca09-5ce9-9fe4-01b929625513",
+        "position": 3,
+        "label": "Le contraste et les marges"
+       },
+       {
+        "id": "52aa6083-96b1-5e8c-a3c0-9cdbe3b0194e",
+        "position": 4,
+        "label": "Le nombre d'abonnés"
+       }
+      ],
+      "correct": [
+       "0f53f0ed-4780-50c8-95f2-36a64cc18a70",
+       "639bf5b3-f11e-565d-930e-d5d67ef12b83",
+       "a0800136-ca09-5ce9-9fe4-01b929625513"
+      ],
+      "explanation": "Une relecture par une seconde personne évite les erreurs coûteuses."
+     },
+     {
+      "id": "f07cdee3-c92d-51a8-b30b-a9765e37ed27",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Pourquoi faire relire un visuel par une seconde personne ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "132e9652-4900-5c7a-9128-96502a43c10c",
+        "position": 1,
+        "label": "Par politesse"
+       },
+       {
+        "id": "9102ffa4-11f8-5fa9-b3e5-4b2dd64a95d7",
+        "position": 2,
+        "label": "Pour repérer les erreurs (date, lieu, orthographe) avant diffusion ou impression"
+       },
+       {
+        "id": "c855f8a0-3f76-5a79-bd16-9d63573bda1a",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "6d47ccb0-b1df-59f1-a04b-f57b86737030",
+        "position": 4,
+        "label": "Pour changer les couleurs"
+       }
+      ],
+      "correct": [
+       "9102ffa4-11f8-5fa9-b3e5-4b2dd64a95d7"
+      ],
+      "explanation": "Une erreur sur un document imprimé en grand nombre coûte cher."
+     },
+     {
+      "id": "b933bc24-5072-5755-b7a3-10eeb3930111",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment partager une maquette pour validation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4983066b-ac1b-5c6e-bc44-2b22e403ab1c",
+        "position": 1,
+        "label": "En envoyant le mot de passe"
+       },
+       {
+        "id": "a947290b-2b53-5c36-bee2-0703b86ca1bf",
+        "position": 2,
+        "label": "Avec un lien en lecture seule et des commentaires centralisés"
+       },
+       {
+        "id": "cf7bcc3c-98cf-5398-8100-eaa773cfb3f8",
+        "position": 3,
+        "label": "Par capture d'écran floue"
+       },
+       {
+        "id": "38f82a1e-24cb-514a-8c71-93d4ebd83094",
+        "position": 4,
+        "label": "En imprimant tout"
+       }
+      ],
+      "correct": [
+       "a947290b-2b53-5c36-bee2-0703b86ca1bf"
+      ],
+      "explanation": "On définit aussi qui valide et avant quelle date."
+     },
+     {
+      "id": "5664c40d-0e7d-57fe-8465-73dc61fe0e3d",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Lequel est un nom de fichier explicite ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "df7291bd-8bbb-5837-a356-07f68a2d0457",
+        "position": 1,
+        "label": "affiche_finale_FINAL2.pdf"
+       },
+       {
+        "id": "56c06ad5-acd9-51e3-8754-a739898fc283",
+        "position": 2,
+        "label": "2027-06_Fete-des-jardins_Affiche-A3_v3_VALIDEE.pdf"
+       },
+       {
+        "id": "c91726e2-16ac-5c7c-a45e-4f0a155be7c0",
+        "position": 3,
+        "label": "doc1.pdf"
+       },
+       {
+        "id": "29461310-2183-5bbe-8841-8dafd96d8682",
+        "position": 4,
+        "label": "nouveau.png"
+       }
+      ],
+      "correct": [
+       "56c06ad5-acd9-51e3-8754-a739898fc283"
+      ],
+      "explanation": "Date, événement, support, version et statut évitent les confusions."
+     },
+     {
+      "id": "c587446c-25e2-5c9e-a33b-6d94285c6578",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quel ratio d'écran utiliser le plus souvent pour une présentation projetée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "aae8c402-c98f-57ad-97c1-da788d07827e",
+        "position": 1,
+        "label": "4:3 obligatoirement"
+       },
+       {
+        "id": "04d8b57c-26e3-563f-9efc-abc3a0fffa74",
+        "position": 2,
+        "label": "16:9 le plus souvent"
+       },
+       {
+        "id": "6906db67-7530-5fae-b926-67f1ddec6e26",
+        "position": 3,
+        "label": "1:1"
+       },
+       {
+        "id": "fd893d49-b44a-5b66-89e7-1fa356dcbf67",
+        "position": 4,
+        "label": "9:16"
+       }
+      ],
+      "correct": [
+       "04d8b57c-26e3-563f-9efc-abc3a0fffa74"
+      ],
+      "explanation": "On vérifie toutefois le format de l'écran utilisé."
+     },
+     {
+      "id": "62d260d2-d0fd-56e3-b761-583cab59e71e",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Il est utile de conserver les autorisations de droit à l'image avec les photos d'un événement.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "71eb6583-c182-536c-b247-a282762cfa7d",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "f1ac58b6-6bdc-59d9-a5a2-a6e1183cf613",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "71eb6583-c182-536c-b247-a282762cfa7d"
+      ],
+      "explanation": "Vrai : elles prouvent l'accord des personnes photographiées pour les réutilisations."
+     }
+    ]
+   }
+  }
+ ]
+}
