@@ -1,0 +1,1948 @@
+{
+ "course": {
+  "slug": "management",
+  "title": "Manager une première équipe",
+  "subtitle": "Organiser, motiver, faire grandir.",
+  "description": "Réussissez votre prise de poste de manager : trouver sa posture, fixer des objectifs, organiser le travail, déléguer, donner du feedback, motiver, conduire les entretiens et gérer les situations difficiles. Vous suivez Aïcha, promue responsable de l'équipe dont elle faisait partie. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "intermediaire",
+  "duration_minutes": 360,
+  "objectives": [
+   "Trouver sa posture de manager et réussir sa prise de poste",
+   "Fixer des objectifs clairs et organiser le travail",
+   "Déléguer et adapter son style à chaque collaborateur",
+   "Donner du feedback et conduire les entretiens",
+   "Gérer les conflits et les situations difficiles"
+  ],
+  "prerequisites": [
+   "Une première expérience professionnelle"
+  ],
+  "is_premium": true,
+  "position": 83,
+  "status": "published",
+  "id": "7d8e9909-f359-5575-8935-e0190defa42d",
+  "category_slug": "management-rh",
+  "topic": "Management",
+  "cover_label": "Mgmt"
+ },
+ "modules": [
+  {
+   "id": "44d192a0-39cc-59cb-a02d-b97cc45b3107",
+   "position": 1,
+   "title": "Devenir manager",
+   "description": "Le rôle de manager, la prise de poste et le leadership.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "481616b0-7447-5fd7-aa24-4dee9b445382",
+     "slug": "role-manager",
+     "title": "Le rôle du manager",
+     "summary": "Missions, interface, anciens collègues.",
+     "content_md": "## Devenir manager, un changement de métier\n\nÊtre promu manager n'est pas une simple évolution : c'est un **nouveau métier**. Hier, Aïcha était jugée sur la qualité de ses propres réponses aux adhérents. Aujourd'hui, elle est jugée sur les **résultats de son équipe** : satisfaction des adhérents, délais de traitement, ambiance, développement de chacun.\n\nLa difficulté la plus fréquente des nouveaux managers : continuer à faire le travail eux-mêmes, parce qu'ils le maîtrisent, au lieu d'aider l'équipe à le faire.\n\n## Les missions d'un manager\n\n| Mission | Exemples pour Aïcha |\n|---|---|\n| Fixer le cap | Expliquer les objectifs du service et leur sens |\n| Organiser | Planning, répartition des dossiers, priorités |\n| Accompagner | Former, conseiller, débloquer |\n| Évaluer | Suivre les résultats, faire des retours, conduire les entretiens annuels |\n| Motiver | Reconnaître, donner du sens, faire progresser |\n| Communiquer | Relayer les informations de la direction, faire remonter celles de l'équipe |\n| Gérer les difficultés | Conflits, baisse de performance, absences |\n\n## Le manager, un rôle d'interface\n\nLe manager de proximité est à l'**interface** entre la direction et l'équipe. Il porte les décisions de la direction, même quand il ne les aurait pas prises lui-même, et il fait remonter fidèlement les difficultés du terrain. Cette position peut être inconfortable : la loyauté envers sa hiérarchie et la défense de son équipe doivent coexister.\n\n## Manager ses anciens collègues\n\nC'est le cas d'Aïcha, et c'est une situation délicate :\n\n- certains collègues étaient des amis ;\n- l'un d'eux, Thomas, était aussi candidat au poste ;\n- tous l'ont connue comme une égale.\n\nQuelques principes l'aident : **ne rien changer brutalement**, parler ouvertement du changement de rôle, rester elle-même tout en assumant ses nouvelles responsabilités, traiter chacun **équitablement** (pas de favoritisme envers les amis), et avoir un **échange individuel** avec Thomas pour reconnaître sa déception et lui proposer un rôle valorisant.\n\n## Le cadre légal minimal\n\nUn manager exerce une partie du pouvoir de l'employeur. Il doit connaître les règles de base : durée du travail et temps de repos, sécurité et santé des salariés (l'employeur a une obligation de prévention), non-discrimination, respect de la vie privée. En cas de doute, il s'appuie sur le service RH.\n\n## À retenir\n\n- Devenir manager est un nouveau métier : on est jugé sur les résultats de l'équipe.\n- Fixer le cap, organiser, accompagner, évaluer, motiver, communiquer, gérer les difficultés.\n- Le manager est à l'interface entre la direction et l'équipe.\n- Manager d'anciens collègues demande transparence, équité et un échange avec un éventuel rival.\n\n## Exercices\n\n### Exercice 1 — Préparer l'échange avec Thomas\n\nThomas, candidat malheureux au poste, est distant depuis la nomination d'Aïcha. Préparez trois points clés pour leur premier entretien individuel.\n\n```solution-text\n1. Reconnaître sa déception avec sincérité, sans se justifier de la décision : « Je sais que tu voulais\n   ce poste, et je comprends que ce soit difficile. »\n2. Valoriser ses compétences et lui proposer un rôle utile : référent pour les dossiers complexes ou\n   tuteur des nouveaux arrivants.\n3. Lui demander ce dont il a besoin pour se sentir bien dans l'équipe et convenir d'un nouveau point dans\n   un mois.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "1732fe51-f544-52a4-bc55-0e8160595890",
+     "slug": "prise-de-poste",
+     "title": "Réussir sa prise de poste",
+     "summary": "Écouter, partager, agir.",
+     "content_md": "## Les cent premiers jours\n\nLa **prise de poste** se prépare. Les premières semaines installent la relation avec l'équipe et la hiérarchie. Une erreur courante consiste à vouloir tout changer tout de suite pour montrer son autorité.\n\n## Phase 1 : écouter et comprendre (premières semaines)\n\nAïcha commence par :\n\n- un **entretien individuel** avec chaque membre de l'équipe : son parcours, son poste, ce qui fonctionne, ce qui ne fonctionne pas, ses attentes, ses envies d'évolution ;\n- un échange avec son propre **responsable** : ses attentes, les objectifs, les marges de manœuvre, les dossiers sensibles ;\n- l'observation du fonctionnement : outils, indicateurs, réunions, relations avec les autres services.\n\nElle note tout, sans promettre et sans juger.\n\n## Phase 2 : partager un diagnostic et une vision\n\nAprès quelques semaines, elle réunit l'équipe pour partager :\n\n- ce qu'elle a entendu (points forts et difficultés) ;\n- les priorités qu'elle retient ;\n- sa façon de travailler : disponibilité, réunions, ce qu'elle attend de chacun.\n\nCe moment montre à l'équipe qu'elle a été **écoutée**.\n\n## Phase 3 : agir sur quelques priorités\n\nPlutôt que de tout transformer, Aïcha choisit **deux ou trois actions visibles** qui répondent aux difficultés les plus citées : par exemple, simplifier le planning des permanences téléphoniques, qui était la principale source de frustration. Les premiers résultats concrets construisent la crédibilité.\n\n## Poser ses règles du jeu\n\nUn nouveau manager clarifie dès le début :\n\n- les **rituels** : un point d'équipe hebdomadaire de 30 minutes, un entretien individuel mensuel avec chacun ;\n- les **règles de fonctionnement** : comment poser des congés, comment signaler une difficulté, quand la solliciter ;\n- ses **valeurs** : respect, entraide, qualité du service aux adhérents.\n\n## Se faire accompagner\n\nLe nouveau manager ne doit pas rester seul : échanges avec son responsable, avec d'autres managers, formation, éventuellement un mentor. Aïcha programme un point mensuel avec sa responsable pour faire le bilan de sa prise de poste.\n\n## À retenir\n\n- On commence par écouter : entretiens individuels, échange avec sa hiérarchie, observation.\n- On partage ensuite un diagnostic et une vision avec l'équipe.\n- On agit sur deux ou trois priorités visibles plutôt que tout changer.\n- On pose ses rituels et règles du jeu, et on se fait accompagner.\n\n## Exercices\n\n### Exercice 1 — Guide d'entretien d'arrivée\n\nRédigez cinq questions qu'Aïcha pose lors de son premier entretien individuel avec chaque conseiller.\n\n```solution-text\n1. « Qu'est-ce qui te plaît le plus dans ton travail aujourd'hui ? »\n2. « Qu'est-ce qui te fait perdre du temps ou t'agace au quotidien ? »\n3. « Si tu étais à ma place, quelle serait ta première priorité ? »\n4. « Comment préfères-tu que l'on travaille ensemble : points réguliers, échanges à la demande ? »\n5. « Quelles sont tes envies d'évolution ou de formation dans les deux prochaines années ? »\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "127d5b71-8f5c-5322-bdff-90d14c02f135",
+     "slug": "leadership",
+     "title": "Leadership et confiance",
+     "summary": "Légitimité, exemplarité, risques psychosociaux.",
+     "content_md": "## Le leadership, une influence\n\nLe **leadership** n'est pas le titre de manager : c'est la capacité à **influencer** et à entraîner une équipe vers un objectif commun. On peut être manager sans leadership (l'équipe obéit sans adhérer) ou avoir du leadership sans être manager (un collègue respecté que tout le monde écoute).\n\n## Les sources de légitimité\n\nL'autorité d'un manager repose sur plusieurs sources :\n\n| Source | Description |\n|---|---|\n| **Statutaire** | Le poste, confié par l'organisation |\n| **Compétence** | La maîtrise du métier, reconnue par l'équipe |\n| **Relationnelle** | La confiance, l'écoute, l'exemplarité |\n\nLa légitimité statutaire est donnée le jour de la nomination ; les deux autres se **construisent** au quotidien. Aïcha dispose déjà d'une forte légitimité de compétence : elle connaît parfaitement le métier de conseiller.\n\n## L'exemplarité\n\nLe manager est observé en permanence. Il ne peut pas demander la ponctualité s'il arrive en retard, ni le respect des adhérents s'il parle mal d'eux. L'**exemplarité** est le premier outil de leadership.\n\n## La confiance\n\nLa confiance se construit par des comportements :\n\n- **tenir ses engagements**, même petits (rappeler quand on a dit qu'on rappellerait) ;\n- être **cohérent** : les mêmes règles pour tous, les mêmes réactions dans les mêmes situations ;\n- être **transparent** sur ce que l'on peut dire et sur ce que l'on ne peut pas dire ;\n- **reconnaître ses erreurs** : « Je me suis trompée sur ce planning, nous allons le corriger » ;\n- **défendre l'équipe** à l'extérieur, et traiter les désaccords en interne.\n\n## L'intelligence émotionnelle\n\nUn bon manager perçoit et gère ses propres émotions (rester calme sous la pression, ne pas réagir à chaud) et celles des autres (repérer un collaborateur en difficulté, accueillir une colère). Cette capacité, souvent appelée **intelligence émotionnelle**, pèse beaucoup dans la qualité du management.\n\n## Les risques psychosociaux\n\nLe manager joue un rôle clé dans la prévention des **risques psychosociaux** : stress chronique, épuisement professionnel, conflits, harcèlement. Charge de travail réaliste, reconnaissance, autonomie, soutien et relations respectueuses en sont les principaux leviers. En cas de signal inquiétant (épuisement, isolement, propos alarmants), le manager ne reste pas seul : il s'appuie sur les RH, la médecine du travail et les dispositifs internes.\n\n## À retenir\n\n- Le leadership est une capacité d'influence, distincte du titre de manager.\n- La légitimité est statutaire, de compétence et relationnelle ; les deux dernières se construisent.\n- Exemplarité et confiance (engagements tenus, cohérence, transparence) fondent le leadership.\n- Intelligence émotionnelle et prévention des risques psychosociaux font partie du rôle.\n\n## Exercices\n\n### Exercice 1 — Construire la confiance\n\nAïcha a promis à l'équipe de demander à la direction un second casque téléphonique pour chacun. La direction refuse pour des raisons de budget. Comment réagit-elle vis-à-vis de l'équipe ?\n\n```solution-text\nElle annonce rapidement la réponse, sans la cacher ni critiquer la direction devant l'équipe : « J'ai fait\nla demande, elle a été refusée pour des raisons budgétaires cette année. » Elle explique ce qu'elle a\nobtenu ou propose une alternative (remplacement prioritaire des casques défectueux, nouvelle demande au\nbudget suivant). Tenir l'équipe informée, même d'un refus, montre qu'elle a tenu son engagement de\nporter la demande.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "064aa0e4-c46e-50a4-9c2b-6ca878085630",
+    "title": "Quiz — Devenir manager",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "16f47891-2c75-573e-8ab2-b028c75584a9",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Sur quoi un manager est-il principalement jugé ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "90cdc42c-8b5e-507e-8d03-f91443f991bb",
+        "position": 1,
+        "label": "Sa propre production"
+       },
+       {
+        "id": "3b320e8f-c451-5aaa-9d0e-777c78562102",
+        "position": 2,
+        "label": "Les résultats et le développement de son équipe"
+       },
+       {
+        "id": "4561afdb-ec00-5acf-85a3-9beff0e96b37",
+        "position": 3,
+        "label": "Son nombre de réunions"
+       },
+       {
+        "id": "11c41fa5-9def-597d-b6df-74ece0a9ba57",
+        "position": 4,
+        "label": "Son ancienneté"
+       }
+      ],
+      "correct": [
+       "3b320e8f-c451-5aaa-9d0e-777c78562102"
+      ],
+      "explanation": "Devenir manager est un nouveau métier : on réussit à travers l'équipe."
+     },
+     {
+      "id": "32e80484-cd2c-5af1-839a-59096672fb23",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle est l'erreur la plus fréquente des nouveaux managers ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6ab5b9a4-9353-594d-b323-425b477fdf00",
+        "position": 1,
+        "label": "Trop déléguer"
+       },
+       {
+        "id": "ab8bcbfe-a31b-5b94-a26e-0044de8ce842",
+        "position": 2,
+        "label": "Continuer à faire le travail eux-mêmes"
+       },
+       {
+        "id": "33e669c1-b5fa-5c7b-95ac-f070336f6077",
+        "position": 3,
+        "label": "Trop écouter"
+       },
+       {
+        "id": "2382095a-0e8e-588a-96a4-bd1268a366ed",
+        "position": 4,
+        "label": "Fixer trop peu d'objectifs"
+       }
+      ],
+      "correct": [
+       "ab8bcbfe-a31b-5b94-a26e-0044de8ce842"
+      ],
+      "explanation": "Maîtriser le métier pousse à le faire soi-même au lieu d'aider l'équipe à le faire."
+     },
+     {
+      "id": "f91ef877-c126-540e-8187-4e8ad556604c",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quelles sont des missions du manager ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "925dc181-c905-5cc1-9c1c-d412c44d33cf",
+        "position": 1,
+        "label": "Fixer le cap"
+       },
+       {
+        "id": "4f4d8da3-6fef-530f-8159-dcbd7c32ba65",
+        "position": 2,
+        "label": "Organiser le travail"
+       },
+       {
+        "id": "de9ac6bd-a337-575f-8906-d5b5d22ec7d2",
+        "position": 3,
+        "label": "Accompagner et motiver"
+       },
+       {
+        "id": "6680528e-69c2-5baf-aba6-7208fc2ac307",
+        "position": 4,
+        "label": "Faire tout le travail de l'équipe"
+       }
+      ],
+      "correct": [
+       "925dc181-c905-5cc1-9c1c-d412c44d33cf",
+       "4f4d8da3-6fef-530f-8159-dcbd7c32ba65",
+       "de9ac6bd-a337-575f-8906-d5b5d22ec7d2"
+      ],
+      "explanation": "Le manager organise, accompagne, évalue et motive ; il ne remplace pas l'équipe."
+     },
+     {
+      "id": "4a297461-b1d9-5fc8-929b-e02e62205b3c",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Comment aborder un collègue candidat malheureux au poste ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "02d946c3-3cb1-5803-b2cb-ee5008a05e11",
+        "position": 1,
+        "label": "L'ignorer"
+       },
+       {
+        "id": "958e8358-623b-5d6d-8bb0-902ba3ac8fc6",
+        "position": 2,
+        "label": "Reconnaître sa déception et lui proposer un rôle valorisant"
+       },
+       {
+        "id": "7dc93f80-fb54-5a3b-8caa-c4cab1df7e4c",
+        "position": 3,
+        "label": "Le mettre à l'écart"
+       },
+       {
+        "id": "ca8a1a9f-9634-5edc-9f4a-6a08e3d1f5a7",
+        "position": 4,
+        "label": "Lui rappeler qu'il a perdu"
+       }
+      ],
+      "correct": [
+       "958e8358-623b-5d6d-8bb0-902ba3ac8fc6"
+      ],
+      "explanation": "Un échange franc et une place valorisée favorisent la coopération."
+     },
+     {
+      "id": "af15f65e-5755-5bc6-8f89-c7efcf0ac737",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Par quoi commence une prise de poste réussie ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d36324da-c610-52e8-85c2-e74c86637853",
+        "position": 1,
+        "label": "Tout changer immédiatement"
+       },
+       {
+        "id": "633fecb9-b8bd-5352-aabb-3e2675f27ce3",
+        "position": 2,
+        "label": "Écouter : entretiens individuels et observation"
+       },
+       {
+        "id": "da99b294-936e-5729-b6b7-ccef5fc05012",
+        "position": 3,
+        "label": "Une réorganisation complète"
+       },
+       {
+        "id": "c3fedf36-c93e-50a9-9564-499584cd9eed",
+        "position": 4,
+        "label": "Un recadrage général"
+       }
+      ],
+      "correct": [
+       "633fecb9-b8bd-5352-aabb-3e2675f27ce3"
+      ],
+      "explanation": "Écouter avant d'agir permet un diagnostic juste et crédibilise le manager."
+     },
+     {
+      "id": "7078a0bc-c6f0-5720-93bc-f7fd09c74141",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Combien de priorités traiter d'abord ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "adb0ab77-8db5-58d3-a032-7429f8eceba0",
+        "position": 1,
+        "label": "Une vingtaine"
+       },
+       {
+        "id": "2ad492b7-46de-51e7-b789-cfa8932408e5",
+        "position": 2,
+        "label": "Deux ou trois actions visibles"
+       },
+       {
+        "id": "10786074-e74e-5629-9db1-e6a09da2d52f",
+        "position": 3,
+        "label": "Aucune"
+       },
+       {
+        "id": "6a91dfed-ec7f-5b78-9d14-3879ca799849",
+        "position": 4,
+        "label": "Toutes en même temps"
+       }
+      ],
+      "correct": [
+       "2ad492b7-46de-51e7-b789-cfa8932408e5"
+      ],
+      "explanation": "Quelques résultats concrets construisent la crédibilité."
+     },
+     {
+      "id": "e7a9525b-5209-5301-bdb4-a9dbe263333b",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quelles sources de légitimité se construisent au quotidien ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "75ca8064-7529-5e77-ab1d-df821d882a07",
+        "position": 1,
+        "label": "Statutaire uniquement"
+       },
+       {
+        "id": "228dd58a-5c5b-503c-a938-8f2a16e868f5",
+        "position": 2,
+        "label": "Compétence et relationnelle"
+       },
+       {
+        "id": "443c31ed-686c-50fc-bb72-367acd48398c",
+        "position": 3,
+        "label": "Aucune"
+       },
+       {
+        "id": "f6b7eac1-330a-5a7b-b94c-cf4aae0749bd",
+        "position": 4,
+        "label": "Le salaire"
+       }
+      ],
+      "correct": [
+       "228dd58a-5c5b-503c-a938-8f2a16e868f5"
+      ],
+      "explanation": "La légitimité statutaire est donnée ; compétence et confiance se gagnent."
+     },
+     {
+      "id": "00a13e1f-4c11-5ce4-9d66-215bd2d3184a",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Quel est le premier outil de leadership ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c73f097f-c3f2-5513-8884-ef15b00122da",
+        "position": 1,
+        "label": "Les primes"
+       },
+       {
+        "id": "7bbbeaf2-e420-51b0-96e9-a3a064f4cd5f",
+        "position": 2,
+        "label": "L'exemplarité"
+       },
+       {
+        "id": "76eede8a-64e1-5e2a-af6f-7d7cd7e832b4",
+        "position": 3,
+        "label": "Les sanctions"
+       },
+       {
+        "id": "b91f99f6-6ec5-5c74-82a1-136cf05473f5",
+        "position": 4,
+        "label": "Les emails"
+       }
+      ],
+      "correct": [
+       "7bbbeaf2-e420-51b0-96e9-a3a064f4cd5f"
+      ],
+      "explanation": "Le manager est observé en permanence : il doit appliquer ce qu'il demande."
+     },
+     {
+      "id": "c8aefc06-dcd1-59d6-9a77-4b056556fa56",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Qu'est-ce qui construit la confiance ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ca7ce5d0-25a1-5610-bcc3-981bff42c73e",
+        "position": 1,
+        "label": "Tenir ses engagements"
+       },
+       {
+        "id": "7e97f64c-3b8e-58f6-a363-fa442c8fb15b",
+        "position": 2,
+        "label": "Être cohérent"
+       },
+       {
+        "id": "507dd569-9965-575c-8ce1-04c067865c95",
+        "position": 3,
+        "label": "Reconnaître ses erreurs"
+       },
+       {
+        "id": "f6601936-79a9-59a3-89d7-32084b6cf0f4",
+        "position": 4,
+        "label": "Promettre sans tenir"
+       }
+      ],
+      "correct": [
+       "ca7ce5d0-25a1-5610-bcc3-981bff42c73e",
+       "7e97f64c-3b8e-58f6-a363-fa442c8fb15b",
+       "507dd569-9965-575c-8ce1-04c067865c95"
+      ],
+      "explanation": "Engagements tenus, cohérence, transparence et reconnaissance des erreurs fondent la confiance."
+     },
+     {
+      "id": "94b71535-cd03-58c4-b2f2-ca73ef37b11c",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Face à un collaborateur qui montre des signes d'épuisement, le manager doit gérer seul la situation.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a3588f84-9720-5945-a86f-9b14f7c90a7c",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "f14daf60-e021-51cd-8d5c-5b38a5733109",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "f14daf60-e021-51cd-8d5c-5b38a5733109"
+      ],
+      "explanation": "Faux : il s'appuie sur les RH, la médecine du travail et les dispositifs internes."
+     }
+    ]
+   }
+  },
+  {
+   "id": "545dbda3-43f9-5829-b508-44050e288f79",
+   "position": 2,
+   "title": "Piloter l'activité",
+   "description": "Objectifs, organisation et délégation.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "6001990d-4c9b-5e6b-9b9f-a1e0b1a7a5a0",
+     "slug": "objectifs",
+     "title": "Donner du sens et fixer des objectifs",
+     "summary": "SMART, indicateurs, effets pervers.",
+     "content_md": "## Donner du sens\n\nUne équipe s'engage davantage quand elle comprend **pourquoi** elle fait son travail. Aïcha relie le quotidien des conseillers à sa finalité : « Derrière chaque appel, il y a un adhérent qui attend un remboursement de soins ou une réponse avant une opération. »\n\n## Fixer des objectifs SMART\n\nUn objectif clair est **SMART** :\n\n| Lettre | Critère | Exemple |\n|---|---|---|\n| S | Spécifique | Réduire le délai de réponse aux emails |\n| M | Mesurable | Délai moyen inférieur à 48 heures |\n| A | Atteignable | Possible avec les moyens de l'équipe |\n| R | Réaliste et pertinent | Cohérent avec la priorité du service |\n| T | Temporel | D'ici la fin du trimestre |\n\n```text\nObjectif d'équipe : traiter 90 % des emails des adhérents en moins de 48 heures d'ici le 30 juin\n(contre 70 % aujourd'hui), avec un taux de satisfaction supérieur à 85 %.\n```\n\nAssocier un objectif de **qualité** (satisfaction) à un objectif de **quantité** (délai) évite que l'équipe sacrifie la qualité pour aller plus vite.\n\n## Objectifs collectifs et individuels\n\nLes **objectifs collectifs** créent de l'entraide ; les **objectifs individuels** responsabilisent chacun. Ils doivent être cohérents : des objectifs individuels uniquement chiffrés peuvent pousser à la concurrence entre collègues et dégrader l'esprit d'équipe.\n\n## Coconstruire les objectifs\n\nUn objectif imposé est moins porteur qu'un objectif discuté. Aïcha présente l'objectif du service, puis demande à l'équipe : « Qu'est-ce qui nous empêche aujourd'hui d'atteindre ce délai ? Qu'est-ce qu'on peut changer ? » Les conseillers proposent des réponses types pour les questions fréquentes : leur adhésion est bien plus forte.\n\n## Suivre les indicateurs\n\nLes **indicateurs** permettent de suivre la progression : délai moyen, taux de résolution au premier contact, satisfaction, nombre de réclamations. Aïcha les affiche chaque semaine et commente les tendances en réunion d'équipe. Un indicateur sert à **piloter et à apprendre**, pas à sanctionner.\n\n## Attention aux effets pervers\n\nUn indicateur mal choisi peut produire des comportements absurdes : un objectif de durée d'appel très courte peut pousser à écourter les conversations sans résoudre le problème de l'adhérent, qui rappellera. On choisit des indicateurs équilibrés et on regarde toujours le **sens** derrière le chiffre.\n\n## À retenir\n\n- Donner du sens : relier le travail quotidien à sa finalité.\n- Des objectifs SMART, avec un équilibre entre quantité et qualité.\n- Objectifs collectifs et individuels cohérents ; objectifs coconstruits avec l'équipe.\n- Des indicateurs pour piloter et apprendre, en évitant les effets pervers.\n\n## Exercices\n\n### Exercice 1 — Rendre un objectif SMART\n\nTransformez l'objectif « améliorer l'accueil téléphonique » en objectif SMART, et proposez un indicateur de qualité associé.\n\n```solution-text\nObjectif SMART : « Décrocher 90 % des appels en moins de 2 minutes d'attente, du lundi au vendredi,\nd'ici fin septembre (contre 75 % aujourd'hui). »\nIndicateur de qualité associé : le taux de résolution au premier appel ou la note de satisfaction après\nl'appel, pour éviter que l'équipe raccourcisse les conversations au détriment des réponses.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "955e222f-d52e-59ee-9eb0-75df8635f748",
+     "slug": "organiser",
+     "title": "Organiser le travail",
+     "summary": "Répartition, compétences, priorités, rituels.",
+     "content_md": "## Organiser le travail de l'équipe\n\nUne bonne organisation permet à l'équipe de travailler sereinement et efficacement. Le manager organise **avec** l'équipe et non à sa place.\n\n## Répartir les activités\n\nAïcha dresse la liste des activités du service et de leur charge :\n\n| Activité | Volume hebdomadaire | Compétences |\n|---|---|---|\n| Appels entrants | 600 appels | Tous |\n| Emails | 400 emails | Tous |\n| Réclamations | 30 dossiers | Conseillers expérimentés |\n| Dossiers complexes (hospitalisation) | 20 dossiers | Thomas, Léa |\n\nElle répartit en tenant compte des compétences, de l'équité de charge et des souhaits de chacun. La **polyvalence** (chaque activité maîtrisée par au moins deux personnes) évite les blocages en cas d'absence.\n\n## La matrice des compétences\n\nUn tableau croisant les personnes et les compétences permet de visualiser qui sait faire quoi, et de planifier les formations :\n\n```text\n               Appels  Emails  Réclamations  Hospitalisation\nThomas           ✔       ✔         ✔              ✔\nLéa              ✔       ✔         ✔              ✔\nKarim            ✔       ✔         en formation\nInès             ✔       ✔\nHugo             ✔       en formation\nSarah            ✔       ✔         ✔\n```\n\n## Prioriser\n\nToutes les tâches ne se valent pas. La **matrice d'Eisenhower** croise urgence et importance :\n\n| | Urgent | Pas urgent |\n|---|---|---|\n| **Important** | Faire tout de suite (adhérent hospitalisé sans prise en charge) | Planifier (former Hugo aux emails) |\n| **Pas important** | Déléguer ou traiter vite (demande de duplicata) | Abandonner ou reporter |\n\nLe piège du manager débordé : passer ses journées dans l'urgent et ne jamais traiter l'important non urgent, comme la formation ou l'amélioration des processus.\n\n## Les rituels d'équipe\n\n- Un **point quotidien** de 10 minutes debout : volumes du jour, absences, alertes.\n- Une **réunion d'équipe** hebdomadaire de 30 minutes : indicateurs, informations, amélioration.\n- Un **entretien individuel** mensuel de 30 minutes avec chacun.\n\nCes rituels réguliers évitent les interruptions permanentes et donnent à chacun un espace d'expression.\n\n## Organiser son propre temps\n\nUn manager est constamment sollicité. Aïcha bloque dans son agenda des plages sans interruption pour les tâches importantes (préparer les entretiens, analyser les indicateurs) et des créneaux de disponibilité pour l'équipe. Elle accepte de ne pas tout traiter elle-même : c'est le rôle de la délégation.\n\n## À retenir\n\n- Répartir les activités selon les compétences, l'équité et les souhaits ; développer la polyvalence.\n- La matrice des compétences visualise qui sait faire quoi et guide les formations.\n- La matrice d'Eisenhower aide à prioriser ; ne pas négliger l'important non urgent.\n- Des rituels réguliers et un agenda organisé structurent la vie de l'équipe.\n\n## Exercices\n\n### Exercice 1 — Prioriser\n\nClassez dans la matrice d'Eisenhower : (a) un adhérent menace de quitter la mutuelle après trois réclamations sans réponse ; (b) préparer le plan de formation de l'équipe pour l'an prochain ; (c) répondre à une demande d'attestation simple ; (d) trier les anciens emails d'information de la direction.\n\n```solution-text\n(a) Important et urgent : à traiter tout de suite.\n(b) Important, pas urgent : à planifier dans l'agenda.\n(c) Urgent, peu important : à déléguer à un conseiller ou traiter rapidement.\n(d) Ni urgent ni important : à reporter ou supprimer.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "d27416a7-07cf-5354-a590-87a10ebc39ad",
+     "slug": "deleguer",
+     "title": "Déléguer",
+     "summary": "Étapes, niveaux d'autonomie, pièges.",
+     "content_md": "## Pourquoi déléguer\n\n**Déléguer**, c'est confier à un collaborateur une mission ou une responsabilité, avec l'autorité nécessaire pour la mener, tout en gardant la responsabilité finale. La délégation libère du temps pour le manager et fait **progresser** les collaborateurs.\n\nBeaucoup de nouveaux managers délèguent peu : « Je vais plus vite si je le fais moi-même », « Je ne suis pas sûre qu'il le fera bien ». À court terme, c'est vrai ; à long terme, le manager s'épuise et l'équipe ne progresse pas.\n\n## Que déléguer ?\n\n- Les tâches que le collaborateur peut faire **aussi bien** ou presque.\n- Les missions qui le feront **progresser**.\n- Les tâches **répétitives** qui occupent le manager.\n\nOn ne délègue pas : les entretiens d'évaluation, les décisions disciplinaires, les sujets confidentiels, ce qui relève strictement de la responsabilité du manager.\n\n## Les étapes d'une délégation réussie\n\n1. **Choisir** la bonne personne selon ses compétences, sa motivation et sa disponibilité.\n2. **Expliquer** la mission : objectif, résultat attendu, délai, moyens, limites de décision.\n3. **Vérifier la compréhension** : « Comment comptes-tu t'y prendre ? »\n4. **Convenir des points d'étape**.\n5. **Laisser faire** : ne pas reprendre la main à la première difficulté.\n6. **Faire le bilan** et **reconnaître** le travail accompli.\n\n```text\n« Thomas, je te propose d'animer l'analyse mensuelle des réclamations. Objectif : identifier les\ntrois motifs les plus fréquents et proposer une action pour chacun. Tu présentes tes conclusions\nà la réunion d'équipe du 15. Tu peux solliciter Léa et accéder à l'outil de suivi. On fait un\npoint mardi prochain. Comment vois-tu les choses ? »\n```\n\n## Les niveaux d'autonomie\n\nLa délégation peut avoir plusieurs niveaux :\n\n| Niveau | Formulation |\n|---|---|\n| 1 | « Analyse et rapporte-moi ce que tu trouves. » |\n| 2 | « Propose-moi des solutions, je déciderai. » |\n| 3 | « Décide, puis informe-moi. » |\n| 4 | « Décide et agis, tu as toute autonomie. » |\n\nOn augmente le niveau d'autonomie à mesure que la confiance et la compétence se développent.\n\n## Les pièges\n\n- **La délégation sauvage** : confier une tâche sans explication en passant dans le couloir.\n- **La fausse délégation** : déléguer puis tout contrôler ou refaire.\n- **La délégation de corvées** uniquement : déléguer aussi des missions valorisantes.\n- **L'abandon** : déléguer puis disparaître sans soutien.\n\n## À retenir\n\n- Déléguer libère du temps et fait progresser les collaborateurs ; le manager garde la responsabilité finale.\n- On délègue ce qui fait progresser, pas les sujets confidentiels ou disciplinaires.\n- Choisir, expliquer, vérifier, convenir des points d'étape, laisser faire, faire le bilan.\n- Ajuster le niveau d'autonomie et éviter délégation sauvage, fausse délégation et abandon.\n\n## Exercices\n\n### Exercice 1 — Formuler une délégation\n\nAïcha veut confier à Sarah la formation de Hugo au traitement des emails. Rédigez sa demande en précisant objectif, délai, moyens et points d'étape.\n\n```solution-text\n« Sarah, tu maîtrises très bien les emails et tu expliques clairement : je te propose de former Hugo.\nObjectif : qu'il traite seul les emails simples d'ici trois semaines. Tu disposes de deux heures par\nsemaine, je décale tes permanences téléphoniques en conséquence. Tu peux t'appuyer sur nos réponses\ntypes. Faisons un point vendredi prochain pour voir comment ça se passe. Qu'en penses-tu ? »\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "f19d28f7-2c5f-5f76-a7c0-192fbc916faf",
+    "title": "Quiz — Piloter l'activité",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "bb1a7cf6-244a-5486-8c29-5cb5cd383862",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que signifie le M de SMART ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2ed6b70a-a049-561a-a825-76699db9314b",
+        "position": 1,
+        "label": "Motivant"
+       },
+       {
+        "id": "f4a38a27-4664-50e8-b074-bb1c38cbacc1",
+        "position": 2,
+        "label": "Mesurable"
+       },
+       {
+        "id": "f8f42fe8-44bf-5b48-98e9-975d1522ab07",
+        "position": 3,
+        "label": "Moderne"
+       },
+       {
+        "id": "567b6f16-d1c9-5086-80de-125246e84ff1",
+        "position": 4,
+        "label": "Minimal"
+       }
+      ],
+      "correct": [
+       "f4a38a27-4664-50e8-b074-bb1c38cbacc1"
+      ],
+      "explanation": "Un objectif mesurable permet de savoir s'il est atteint."
+     },
+     {
+      "id": "bed88dc8-68bd-51d4-980d-712fdcf265df",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Pourquoi associer un objectif de qualité à un objectif de quantité ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3100dce6-e225-54b9-b309-2f00e0257ed5",
+        "position": 1,
+        "label": "Pour compliquer"
+       },
+       {
+        "id": "afde4133-4cc1-5fd4-9917-5c57f263cac8",
+        "position": 2,
+        "label": "Pour éviter de sacrifier la qualité au profit de la vitesse"
+       },
+       {
+        "id": "291e2578-27b2-5317-9bd5-6849be7221d6",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "9df6e17e-808f-5e1e-aac2-ca18645a5514",
+        "position": 4,
+        "label": "Pour réduire les salaires"
+       }
+      ],
+      "correct": [
+       "afde4133-4cc1-5fd4-9917-5c57f263cac8"
+      ],
+      "explanation": "Un objectif uniquement quantitatif peut dégrader le service rendu."
+     },
+     {
+      "id": "a85497a3-5635-56c8-9fe9-7e0ac3479e42",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Pourquoi coconstruire les objectifs avec l'équipe ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8bf246e5-898f-5874-a84d-b4222dd0e48f",
+        "position": 1,
+        "label": "Pour gagner du temps"
+       },
+       {
+        "id": "7a4e9829-eac2-5929-b5a3-11244fc09f03",
+        "position": 2,
+        "label": "Pour renforcer l'adhésion"
+       },
+       {
+        "id": "c6d8ddbd-af99-579e-bab0-603866a2dbd0",
+        "position": 3,
+        "label": "Pour éviter de décider"
+       },
+       {
+        "id": "8d96a6f1-7ae4-5211-ad77-aa413aea2f4f",
+        "position": 4,
+        "label": "Par habitude"
+       }
+      ],
+      "correct": [
+       "7a4e9829-eac2-5929-b5a3-11244fc09f03"
+      ],
+      "explanation": "Un objectif discuté et compris engage davantage qu'un objectif imposé."
+     },
+     {
+      "id": "65fac679-d963-538a-b13e-1d36d1097c8a",
+      "position": 4,
+      "kind": "single",
+      "prompt": "À quoi doivent servir les indicateurs ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f90cc75f-de9b-5618-bd8f-7b3b8cec6a92",
+        "position": 1,
+        "label": "À sanctionner"
+       },
+       {
+        "id": "906379ad-7d3b-5976-ba3f-8b2361e2c75c",
+        "position": 2,
+        "label": "À piloter et apprendre"
+       },
+       {
+        "id": "4427162f-9b0d-5296-86df-732b48d2db51",
+        "position": 3,
+        "label": "À comparer les salaires"
+       },
+       {
+        "id": "376681be-84ab-5b22-a17b-e0db6810c043",
+        "position": 4,
+        "label": "À rien"
+       }
+      ],
+      "correct": [
+       "906379ad-7d3b-5976-ba3f-8b2361e2c75c"
+      ],
+      "explanation": "Les indicateurs guident les actions ; mal utilisés, ils produisent des effets pervers."
+     },
+     {
+      "id": "3bd3e445-2f8f-58a4-9e7c-5709d10ac8ae",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Qu'est-ce que la polyvalence apporte à l'équipe ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1fd1d70a-4ca3-533e-ae55-893cb4df1971",
+        "position": 1,
+        "label": "Plus de réunions"
+       },
+       {
+        "id": "ce09f145-af14-58f2-a02b-e80fc54626dd",
+        "position": 2,
+        "label": "Moins de blocages en cas d'absence"
+       },
+       {
+        "id": "1a5f9b3c-a8bd-5914-8540-38a5e0b5d3c5",
+        "position": 3,
+        "label": "Des salaires plus élevés"
+       },
+       {
+        "id": "0068c8f5-ffbb-5bd9-96b8-c7b95c909505",
+        "position": 4,
+        "label": "Moins de formation"
+       }
+      ],
+      "correct": [
+       "ce09f145-af14-58f2-a02b-e80fc54626dd"
+      ],
+      "explanation": "Chaque activité maîtrisée par au moins deux personnes protège la continuité du service."
+     },
+     {
+      "id": "a524a2f2-c0b5-5854-bdd1-9f027c531cf5",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Dans la matrice d'Eisenhower, une tâche importante mais non urgente doit être :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5da5db61-3a2b-591e-a07a-a73756aea19b",
+        "position": 1,
+        "label": "Faite tout de suite"
+       },
+       {
+        "id": "25e2b679-eb39-58aa-a08c-42cc7ba21185",
+        "position": 2,
+        "label": "Planifiée"
+       },
+       {
+        "id": "77ee2628-eea8-5fe8-b105-534f8cf1439a",
+        "position": 3,
+        "label": "Abandonnée"
+       },
+       {
+        "id": "7f69d64e-2ac2-513d-9a0b-af85d3f79d32",
+        "position": 4,
+        "label": "Déléguée sans suivi"
+       }
+      ],
+      "correct": [
+       "25e2b679-eb39-58aa-a08c-42cc7ba21185"
+      ],
+      "explanation": "Le piège est de ne jamais traiter l'important non urgent, comme la formation."
+     },
+     {
+      "id": "345fb462-b817-5acf-830e-b6d22742b587",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Qu'est-ce que déléguer ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3bda4209-d2d5-5ae7-9eda-ed092ee0bd8c",
+        "position": 1,
+        "label": "Se débarrasser d'une tâche"
+       },
+       {
+        "id": "6d49ec59-876e-597e-b387-b5b654f63db8",
+        "position": 2,
+        "label": "Confier une mission avec l'autorité nécessaire en gardant la responsabilité finale"
+       },
+       {
+        "id": "5fa29a25-b18f-5efb-a5dc-378c6886cd51",
+        "position": 3,
+        "label": "Donner des ordres"
+       },
+       {
+        "id": "18a4a502-c882-565d-a42d-4321773ab0ef",
+        "position": 4,
+        "label": "Abandonner son poste"
+       }
+      ],
+      "correct": [
+       "6d49ec59-876e-597e-b387-b5b654f63db8"
+      ],
+      "explanation": "Le manager reste responsable du résultat même quand il délègue."
+     },
+     {
+      "id": "b7461677-ce3e-536d-aab7-c5e14f89f00e",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Quelles sont les étapes d'une délégation réussie ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f659f136-c35a-5f98-b106-6c2331ee2a76",
+        "position": 1,
+        "label": "Expliquer objectif, délai et moyens"
+       },
+       {
+        "id": "3db96858-3761-5ef0-b83a-7899fd1f3a33",
+        "position": 2,
+        "label": "Vérifier la compréhension"
+       },
+       {
+        "id": "a0c8a8c8-e120-56ca-a274-0f74d06c9f2e",
+        "position": 3,
+        "label": "Convenir de points d'étape"
+       },
+       {
+        "id": "6fbf0c77-d978-5f11-8c80-4925ac6ff7d6",
+        "position": 4,
+        "label": "Reprendre la main au premier obstacle"
+       }
+      ],
+      "correct": [
+       "f659f136-c35a-5f98-b106-6c2331ee2a76",
+       "3db96858-3761-5ef0-b83a-7899fd1f3a33",
+       "a0c8a8c8-e120-56ca-a274-0f74d06c9f2e"
+      ],
+      "explanation": "On laisse faire, on soutient et on fait le bilan ; reprendre la main décourage."
+     },
+     {
+      "id": "2439d4f2-ab4b-5a09-b44b-f26afa89e9ac",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que ne délègue-t-on pas ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7719d699-645a-5ac2-8b6f-4b6d12572fe9",
+        "position": 1,
+        "label": "Une analyse mensuelle"
+       },
+       {
+        "id": "55241899-61d9-5d38-a9b2-1163c7c04804",
+        "position": 2,
+        "label": "Une décision disciplinaire"
+       },
+       {
+        "id": "36e6df53-9e51-5f85-87ba-3b427f1b3dc5",
+        "position": 3,
+        "label": "La formation d'un collègue"
+       },
+       {
+        "id": "410cc2fe-9b6c-5d9c-a653-09c21925ad08",
+        "position": 4,
+        "label": "Un projet d'amélioration"
+       }
+      ],
+      "correct": [
+       "55241899-61d9-5d38-a9b2-1163c7c04804"
+      ],
+      "explanation": "Les décisions disciplinaires et sujets confidentiels relèvent du manager."
+     },
+     {
+      "id": "bbee0ddb-f03e-53af-8ea8-57a7f35fbb9a",
+      "position": 10,
+      "kind": "single",
+      "prompt": "« Décide, puis informe-moi » correspond à quel niveau d'autonomie ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "92f4bb89-a840-5b21-9fcd-ec42b2b59690",
+        "position": 1,
+        "label": "Le plus faible"
+       },
+       {
+        "id": "c9803c27-d85d-5967-a772-d44b9760eb65",
+        "position": 2,
+        "label": "Un niveau élevé"
+       },
+       {
+        "id": "976f6df1-aa9b-5ee2-a937-bff68c3a6c58",
+        "position": 3,
+        "label": "Aucune autonomie"
+       },
+       {
+        "id": "8631a196-c1ed-5c12-923c-3edb6f022e95",
+        "position": 4,
+        "label": "Une interdiction"
+       }
+      ],
+      "correct": [
+       "c9803c27-d85d-5967-a772-d44b9760eb65"
+      ],
+      "explanation": "Le collaborateur décide seul et informe ensuite : c'est un niveau d'autonomie avancé."
+     }
+    ]
+   }
+  },
+  {
+   "id": "4ef0576c-8647-5235-ad61-7b8173e85d9f",
+   "position": 3,
+   "title": "Accompagner et motiver",
+   "description": "Styles de management, feedback et motivation.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "6611dca9-a33a-5284-9219-4500113ef422",
+     "slug": "styles",
+     "title": "Adapter son style",
+     "summary": "Management situationnel.",
+     "content_md": "## Un style de management adapté\n\nIl n'existe pas un bon style de management, mais des styles **adaptés** à chaque situation et à chaque personne. Un modèle souvent utilisé, le **management situationnel**, croise deux dimensions du collaborateur pour une tâche donnée : sa **compétence** et sa **motivation** (ou son assurance).\n\n## Les quatre styles\n\n| Situation du collaborateur | Style adapté | Le manager… |\n|---|---|---|\n| Débutant, motivé mais peu compétent | **Directif** | explique précisément quoi faire et comment, contrôle souvent |\n| En apprentissage, compétence partielle, motivation fragile | **Persuasif** (coach) | explique, encourage, écoute, justifie ses choix |\n| Compétent mais hésitant ou démotivé | **Participatif** | associe aux décisions, soutient, valorise |\n| Compétent et motivé | **Délégatif** | confie la responsabilité, reste disponible |\n\nLe style s'adapte à la **personne et à la tâche** : Thomas est autonome sur les dossiers d'hospitalisation (style délégatif), mais débutant sur le nouvel outil de messagerie instantanée (style directif).\n\n## Les styles d'Aïcha\n\n- **Hugo**, arrivé il y a trois mois, découvre les emails : Aïcha (ou Sarah) lui montre les étapes, lui donne des réponses types et relit ses premiers emails.\n- **Karim** apprend les réclamations, mais se décourage après une erreur : elle l'encourage, explique ce qui s'est passé et l'accompagne sur les cas suivants.\n- **Inès**, compétente, a perdu sa motivation depuis une réorganisation : Aïcha l'associe à la refonte du planning et valorise son expérience.\n- **Léa**, experte et motivée, gère les dossiers complexes en autonomie : Aïcha lui fait confiance et reste disponible.\n\n## Les erreurs de style\n\n- Être **directif** avec un expert : il se sent infantilisé.\n- Être **délégatif** avec un débutant : il se sent abandonné et risque l'erreur.\n- Garder **le même style** avec tout le monde par habitude ou par personnalité.\n\n## Faire évoluer le style\n\nLe but est d'amener chaque collaborateur vers plus d'**autonomie**. À mesure que Hugo progresse, Aïcha passe du style directif au style persuasif, puis participatif, puis délégatif.\n\n## À retenir\n\n- Le style s'adapte à la compétence et à la motivation du collaborateur pour une tâche donnée.\n- Directif, persuasif, participatif, délégatif.\n- Une même personne peut appeler des styles différents selon les tâches.\n- L'objectif est d'amener chacun vers davantage d'autonomie.\n\n## Exercices\n\n### Exercice 1 — Choisir le style\n\nQuel style Aïcha adopte-t-elle avec : (a) Sarah, experte des emails, qui doit former Hugo pour la première fois et doute de ses capacités de formatrice ; (b) un intérimaire arrivé ce matin pour renforcer l'équipe pendant les congés ?\n\n```solution-text\n(a) Participatif : Sarah est compétente sur le métier mais hésitante dans ce nouveau rôle de formatrice.\nAïcha l'associe à la construction du parcours de formation, la rassure et valorise son expertise.\n(b) Directif : l'intérimaire débute sur le poste. Aïcha explique précisément les tâches, les outils et\nles règles, l'oriente vers un collègue référent et vérifie souvent son travail les premiers jours.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "2c79c315-d367-5301-af3d-12ebe57c9b7a",
+     "slug": "feedback",
+     "title": "Donner du feedback",
+     "summary": "Reconnaissance, méthode DESC.",
+     "content_md": "## Le feedback, un outil quotidien\n\nLe **feedback** est un retour fait à un collaborateur sur son travail ou son comportement. C'est l'outil le plus puissant du manager pour faire progresser l'équipe, à condition d'être **fréquent**, **précis** et **respectueux**. Attendre l'entretien annuel pour dire les choses est une erreur.\n\n## Le feedback positif\n\nLes managers oublient souvent de dire ce qui va bien. Pourtant, la **reconnaissance** est un levier majeur de motivation. Un feedback positif efficace est précis :\n\n```text\nVague : « Bon travail. »\nPrécis : « Karim, ta réponse à l'adhérente hospitalisée hier était remarquable : tu as vérifié\nsa prise en charge en direct et tu l'as rappelée avant midi. Elle nous a écrit pour remercier\nl'équipe. »\n```\n\nLe feedback positif précis dit **ce qui a été fait** et **pourquoi c'est important**, ce qui encourage à le refaire.\n\n## Le feedback correctif\n\nPour un comportement à améliorer, une méthode souvent utilisée est la méthode **DESC** :\n\n| Étape | Contenu | Exemple |\n|---|---|---|\n| **D**écrire | Les faits observés, sans jugement | « Cette semaine, tu es arrivé trois fois après le début de la permanence de 9 h. » |\n| **E**xprimer | L'impact, ce que l'on ressent | « Tes collègues ont dû absorber les appels en attente, et deux adhérents ont attendu plus de dix minutes. » |\n| **S**olution | Ce que l'on attend, coconstruit si possible | « Qu'est-ce qui se passe ? Comment peut-on faire pour que tu sois en poste à 9 h ? » |\n| **C**onséquences | Les effets positifs du changement | « Cela permettra à l'équipe de démarrer sereinement. » |\n\n## Les règles d'or\n\n- Parler des **faits** et des **comportements**, jamais de la personne (« tu es en retard » plutôt que « tu es négligent »).\n- Faire le feedback **rapidement**, quand les faits sont récents.\n- Le feedback correctif se fait **en privé** ; la reconnaissance peut être publique.\n- **Écouter** la version du collaborateur : il y a peut-être une raison (problème de transport, situation familiale).\n- Conclure par un **engagement** clair et un suivi.\n\n## Recevoir du feedback\n\nUn bon manager demande aussi du feedback à son équipe : « Qu'est-ce que je pourrais faire pour t'aider davantage ? Qu'est-ce que je devrais arrêter de faire ? » Il écoute sans se justifier et remercie.\n\n## À retenir\n\n- Le feedback est fréquent, précis et respectueux ; on n'attend pas l'entretien annuel.\n- Le feedback positif précis dit ce qui a été fait et pourquoi c'est important.\n- DESC : décrire, exprimer, solution, conséquences.\n- Faits et non personne, rapidement, en privé pour un correctif, en écoutant ; le manager demande aussi du feedback.\n\n## Exercices\n\n### Exercice 1 — Feedback correctif\n\nInès répond aux emails des adhérents avec des formules sèches et sans formule de politesse ; deux adhérents se sont plaints. Rédigez le feedback d'Aïcha avec la méthode DESC.\n\n```solution-text\nD : « Inès, j'ai relu plusieurs de tes emails cette semaine : certains n'ont pas de formule de politesse\net quelques phrases sont très directes, comme \"Votre demande est incomplète.\" »\nE : « Deux adhérents se sont plaints du ton, alors que tes réponses sont justes sur le fond, et cela nuit\nà l'image du service. »\nS : « Qu'en penses-tu ? Je te propose de reprendre ensemble nos réponses types et d'ajouter\nsystématiquement une formule d'accueil et de conclusion. »\nC : « Tes réponses seront aussi justes et mieux perçues, et les relances diminueront. »\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "34c0bc42-e349-5b3f-86fc-ad2c2cb51cef",
+     "slug": "motiver",
+     "title": "Motiver son équipe",
+     "summary": "Leviers, reconnaissance, démotivation.",
+     "content_md": "## Qu'est-ce qui motive ?\n\nLa **motivation** est ce qui pousse une personne à agir et à s'investir. Le manager ne peut pas « motiver » quelqu'un de force, mais il peut créer les **conditions** de la motivation.\n\n## Facteurs de motivation et d'insatisfaction\n\nUn modèle classique (Herzberg) distingue deux types de facteurs :\n\n| Facteurs d'hygiène (leur absence crée de l'insatisfaction) | Facteurs de motivation (leur présence motive) |\n|---|---|\n| Salaire, conditions de travail, sécurité de l'emploi | Reconnaissance du travail accompli |\n| Relations avec les collègues et le manager | Intérêt du travail, sens |\n| Politique de l'entreprise | Responsabilités, autonomie |\n| Matériel, horaires | Progression, apprentissage |\n\nUn bon salaire évite l'insatisfaction, mais ne suffit pas à motiver durablement. La reconnaissance, le sens, l'autonomie et la progression comptent beaucoup.\n\n## Les leviers du manager\n\nMême sans pouvoir sur les salaires, Aïcha dispose de nombreux leviers :\n\n- la **reconnaissance** : feedback positif précis, remerciements, valorisation devant la direction ;\n- le **sens** : expliquer l'impact du travail sur les adhérents ;\n- l'**autonomie** : laisser choisir la méthode, associer aux décisions ;\n- la **progression** : formations, nouvelles responsabilités, missions transverses ;\n- la **qualité de vie au travail** : organisation équilibrée, écoute, entraide ;\n- l'**équité** : traiter chacun avec justice.\n\n## Connaître chaque collaborateur\n\nChaque personne est motivée par des éléments différents. Thomas veut des responsabilités, Inès a besoin de reconnaissance, Hugo veut apprendre, Sarah tient à des horaires compatibles avec sa vie familiale. Les entretiens individuels permettent de comprendre ce qui compte pour chacun.\n\n## La reconnaissance au quotidien\n\nLa reconnaissance ne se limite pas aux primes. Elle prend des formes simples :\n\n- dire merci, précisément ;\n- souligner une réussite en réunion d'équipe ;\n- transmettre à la personne un compliment d'adhérent ;\n- confier une mission valorisante ;\n- demander l'avis d'un collaborateur sur un sujet qu'il maîtrise.\n\n## Repérer la démotivation\n\nRetards inhabituels, baisse de qualité, retrait en réunion, irritabilité, absences répétées : ces signaux méritent un échange individuel bienveillant. « J'ai l'impression que quelque chose a changé ces dernières semaines. Comment vas-tu ? » La cause peut être professionnelle (ennui, surcharge, conflit) ou personnelle.\n\n## À retenir\n\n- Le manager crée les conditions de la motivation, il ne l'impose pas.\n- Facteurs d'hygiène et facteurs de motivation : reconnaissance, sens, autonomie, progression.\n- Chaque collaborateur est motivé par des éléments différents.\n- La reconnaissance quotidienne est simple ; les signaux de démotivation appellent un échange bienveillant.\n\n## Exercices\n\n### Exercice 1 — Remotiver\n\nInès, conseillère expérimentée, semble démotivée depuis la dernière réorganisation : elle participe peu et ses délais augmentent. Proposez trois actions concrètes pour Aïcha.\n\n```solution-text\n1. Un entretien individuel bienveillant pour comprendre ce qui a changé, en écoutant sans juger.\n2. Valoriser son expérience en lui confiant une mission qui a du sens pour elle, par exemple la refonte\n   des réponses types ou le tutorat d'un nouvel arrivant, selon ce qu'elle exprime.\n3. Reconnaître précisément ses contributions en réunion d'équipe et faire un point régulier sur ses\n   souhaits d'évolution, avec une formation si elle le souhaite.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "93e3e625-04fe-5ea0-a65b-93cb51f3daf4",
+    "title": "Quiz — Accompagner et motiver",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "af09f481-2e1b-5c9b-b62e-9b96eb295daa",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Sur quoi repose le management situationnel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "779ce9f3-c57e-5998-9fa0-8051c30431be",
+        "position": 1,
+        "label": "L'ancienneté"
+       },
+       {
+        "id": "e29d5750-f017-5caa-a4d7-8fdb15ce6160",
+        "position": 2,
+        "label": "La compétence et la motivation du collaborateur pour une tâche"
+       },
+       {
+        "id": "006cfb55-467e-56de-8390-35c40e6bf623",
+        "position": 3,
+        "label": "Le salaire"
+       },
+       {
+        "id": "0f4307a0-c3b8-5865-9d3e-9c4b5af408a6",
+        "position": 4,
+        "label": "La taille de l'équipe"
+       }
+      ],
+      "correct": [
+       "e29d5750-f017-5caa-a4d7-8fdb15ce6160"
+      ],
+      "explanation": "Le style s'adapte à la personne et à la tâche."
+     },
+     {
+      "id": "6274f6bf-c493-56f7-9e52-7a46347e8c61",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel style adopter avec un débutant motivé ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "334deb8f-3698-548d-9823-41ab4f98aa50",
+        "position": 1,
+        "label": "Délégatif"
+       },
+       {
+        "id": "23b5e68b-0012-5226-851e-22710274124c",
+        "position": 2,
+        "label": "Directif"
+       },
+       {
+        "id": "496041a4-179e-5bc4-89e0-afb47aa74066",
+        "position": 3,
+        "label": "Participatif"
+       },
+       {
+        "id": "7006aa2b-6c8c-5d57-be59-9de1efd5013f",
+        "position": 4,
+        "label": "Aucun"
+       }
+      ],
+      "correct": [
+       "23b5e68b-0012-5226-851e-22710274124c"
+      ],
+      "explanation": "Le débutant a besoin d'instructions précises et d'un suivi rapproché."
+     },
+     {
+      "id": "ddc52ff4-07c6-5c5d-bfb4-c85bdfb47b67",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quel style adopter avec un collaborateur compétent et motivé ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "53cba456-5f3a-5a9a-ba56-85cdffa3874e",
+        "position": 1,
+        "label": "Directif"
+       },
+       {
+        "id": "1048938e-caca-5a38-b890-7c094da959d4",
+        "position": 2,
+        "label": "Délégatif"
+       },
+       {
+        "id": "6eb7974a-f18f-57df-8004-9e59cfdba071",
+        "position": 3,
+        "label": "Persuasif"
+       },
+       {
+        "id": "285a80a9-7559-530b-a737-1d0e3f80191b",
+        "position": 4,
+        "label": "Autoritaire"
+       }
+      ],
+      "correct": [
+       "1048938e-caca-5a38-b890-7c094da959d4"
+      ],
+      "explanation": "On lui confie la responsabilité et on reste disponible."
+     },
+     {
+      "id": "1f80fc6a-3ba2-51a3-a5d7-6b7602f26e9b",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Être directif avec un expert risque de :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3345670b-0aea-53c6-95ad-2a129825830b",
+        "position": 1,
+        "label": "Le rassurer"
+       },
+       {
+        "id": "bf569799-7c4d-5eeb-bd5b-f70c9bc2b4c1",
+        "position": 2,
+        "label": "L'infantiliser"
+       },
+       {
+        "id": "a3d4d1f2-9435-5bed-b6b0-88804022b067",
+        "position": 3,
+        "label": "Le former"
+       },
+       {
+        "id": "86b84032-e856-5f82-8fc3-53d3b4e4482e",
+        "position": 4,
+        "label": "Le motiver"
+       }
+      ],
+      "correct": [
+       "bf569799-7c4d-5eeb-bd5b-f70c9bc2b4c1"
+      ],
+      "explanation": "Un expert a besoin d'autonomie et de reconnaissance."
+     },
+     {
+      "id": "5ec6befa-319c-5804-a41d-8e4dd9459280",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Un feedback positif efficace est :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "189a0528-6dff-51c7-91b6-c3845d0909d5",
+        "position": 1,
+        "label": "Vague et rare"
+       },
+       {
+        "id": "fc2f2213-1743-542c-89e8-bdca97e112d5",
+        "position": 2,
+        "label": "Précis : ce qui a été fait et pourquoi c'est important"
+       },
+       {
+        "id": "deaa32d8-ce87-5ab6-8e42-aa9b51180220",
+        "position": 3,
+        "label": "Réservé à l'entretien annuel"
+       },
+       {
+        "id": "bc87aef9-fc39-59ec-aa92-2b81e36469d7",
+        "position": 4,
+        "label": "Toujours public"
+       }
+      ],
+      "correct": [
+       "fc2f2213-1743-542c-89e8-bdca97e112d5"
+      ],
+      "explanation": "La précision encourage à reproduire le comportement."
+     },
+     {
+      "id": "04e0eab0-1dba-55c4-8606-4d51ed4bc4d7",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que signifie le D de DESC ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3499bcd5-eb60-5104-a605-2fdffda8ed0e",
+        "position": 1,
+        "label": "Décider"
+       },
+       {
+        "id": "76475e64-f8c1-59c3-9ad6-e490417139bf",
+        "position": 2,
+        "label": "Décrire les faits"
+       },
+       {
+        "id": "d979b6e6-7575-551c-9877-19582e9da2c8",
+        "position": 3,
+        "label": "Demander"
+       },
+       {
+        "id": "d4cbc1fe-c6a4-5f81-940c-9247adb79cbd",
+        "position": 4,
+        "label": "Développer"
+       }
+      ],
+      "correct": [
+       "76475e64-f8c1-59c3-9ad6-e490417139bf"
+      ],
+      "explanation": "On commence par décrire les faits observés, sans jugement."
+     },
+     {
+      "id": "60584128-f4db-5222-a475-7920ce000add",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Quelles sont les règles d'un feedback correctif ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c5ccae7e-e423-5646-95a7-07e5e978a3fc",
+        "position": 1,
+        "label": "Parler des faits, pas de la personne"
+       },
+       {
+        "id": "7c491f06-ca97-5ac3-9c3a-dc016dd84105",
+        "position": 2,
+        "label": "Le faire rapidement"
+       },
+       {
+        "id": "69feba4f-935d-568e-bcea-2750247c3bd1",
+        "position": 3,
+        "label": "Le faire en privé"
+       },
+       {
+        "id": "e48011a0-76fc-5a7c-bb03-3412027b303c",
+        "position": 4,
+        "label": "Le faire devant toute l'équipe"
+       }
+      ],
+      "correct": [
+       "c5ccae7e-e423-5646-95a7-07e5e978a3fc",
+       "7c491f06-ca97-5ac3-9c3a-dc016dd84105",
+       "69feba4f-935d-568e-bcea-2750247c3bd1"
+      ],
+      "explanation": "Le correctif se fait en privé ; la reconnaissance peut être publique."
+     },
+     {
+      "id": "564e034a-f860-5630-844a-44a5179f5f1a",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Selon Herzberg, le salaire est surtout un facteur :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a90352dc-857b-5004-a350-dbe9b155bffe",
+        "position": 1,
+        "label": "De motivation durable"
+       },
+       {
+        "id": "9ba88962-15ec-5c4f-b058-97b62221ddd6",
+        "position": 2,
+        "label": "D'hygiène : son insuffisance crée de l'insatisfaction"
+       },
+       {
+        "id": "14f2ab77-dcc6-5c87-b733-821acb2b7969",
+        "position": 3,
+        "label": "Sans effet"
+       },
+       {
+        "id": "38af32ea-3e75-5737-9423-d1449de576d9",
+        "position": 4,
+        "label": "De conflit uniquement"
+       }
+      ],
+      "correct": [
+       "9ba88962-15ec-5c4f-b058-97b62221ddd6"
+      ],
+      "explanation": "Un bon salaire évite l'insatisfaction mais ne suffit pas à motiver durablement."
+     },
+     {
+      "id": "e30437ec-9479-55ab-aeff-d791f572ef2f",
+      "position": 9,
+      "kind": "multiple",
+      "prompt": "Quels leviers de motivation un manager peut-il activer sans budget ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ccc38d4e-dd03-5ac3-a272-0424f4e4d1b6",
+        "position": 1,
+        "label": "La reconnaissance"
+       },
+       {
+        "id": "7677ad76-8140-5154-a23c-ab3856f7459a",
+        "position": 2,
+        "label": "Le sens"
+       },
+       {
+        "id": "6e2396c4-2597-5165-a48f-5bf3902534c5",
+        "position": 3,
+        "label": "L'autonomie"
+       },
+       {
+        "id": "b303d25c-d83e-5cb9-8801-ad31588b9087",
+        "position": 4,
+        "label": "Une augmentation qu'il ne peut accorder"
+       }
+      ],
+      "correct": [
+       "ccc38d4e-dd03-5ac3-a272-0424f4e4d1b6",
+       "7677ad76-8140-5154-a23c-ab3856f7459a",
+       "6e2396c4-2597-5165-a48f-5bf3902534c5"
+      ],
+      "explanation": "Reconnaissance, sens, autonomie et progression sont à la portée de tout manager."
+     },
+     {
+      "id": "13a28749-8d69-5c5d-8893-110f206509ab",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Face à des signes de démotivation, que faire d'abord ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8009ce1b-3af4-548a-9626-6440a95ecb5d",
+        "position": 1,
+        "label": "Sanctionner"
+       },
+       {
+        "id": "d8c596f6-d48b-5653-bb97-730db3005b6a",
+        "position": 2,
+        "label": "Proposer un échange individuel bienveillant"
+       },
+       {
+        "id": "d5cf32b9-0d98-5a8f-bd40-73942dceec98",
+        "position": 3,
+        "label": "Ignorer"
+       },
+       {
+        "id": "453f274d-4fbf-5ee2-ad06-a2ed4700d4e9",
+        "position": 4,
+        "label": "En parler à toute l'équipe"
+       }
+      ],
+      "correct": [
+       "d8c596f6-d48b-5653-bb97-730db3005b6a"
+      ],
+      "explanation": "On cherche à comprendre la cause, professionnelle ou personnelle."
+     }
+    ]
+   }
+  },
+  {
+   "id": "c74e7d7c-d44e-5c54-98fc-97f3feaf3412",
+   "position": 4,
+   "title": "Entretiens et développement",
+   "description": "Entretiens, recrutement, intégration et développement des compétences.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "7b94cd0a-68e0-5947-bf55-933104a270bc",
+     "slug": "entretiens",
+     "title": "Les entretiens",
+     "summary": "Mensuel, annuel, professionnel, biais.",
+     "content_md": "## L'entretien individuel régulier\n\nEn plus des échanges quotidiens, un **entretien individuel régulier** (par exemple mensuel, souvent appelé « one-to-one ») permet de prendre du recul avec chaque collaborateur. C'est le moment du collaborateur autant que celui du manager.\n\n## Structure d'un entretien mensuel de 30 minutes\n\n```text\n1. Comment ça va ? (5 min) : météo personnelle, charge de travail\n2. Ce qui s'est bien passé ce mois-ci (5 min)\n3. Les difficultés et les besoins (10 min)\n4. Les objectifs et la progression (5 min)\n5. Actions convenues (5 min) : qui fait quoi, pour quand\n```\n\nAïcha laisse le collaborateur parler en premier sur chaque point et note les engagements pris de part et d'autre.\n\n## L'entretien annuel d'évaluation\n\nL'**entretien annuel** fait le bilan de l'année écoulée et fixe les objectifs de la suivante. Il se prépare des deux côtés : le collaborateur reçoit en général un support de préparation à remplir à l'avance.\n\nContenu habituel :\n\n- le **bilan** des objectifs de l'année : atteints, partiellement atteints, non atteints, et pourquoi ;\n- l'appréciation des **compétences** et des comportements professionnels, avec des exemples concrets ;\n- les **objectifs** de l'année suivante ;\n- les **besoins de formation** ;\n- les **souhaits d'évolution** du collaborateur.\n\nRien de ce qui est dit lors de l'entretien annuel ne doit être une surprise : les difficultés ont été abordées au fil de l'année grâce au feedback.\n\n## L'entretien professionnel\n\nEn France, le Code du travail prévoit un **entretien professionnel**, distinct de l'entretien d'évaluation, consacré aux **perspectives d'évolution professionnelle** du salarié (qualifications, emploi, formation). Il a lieu au moins tous les deux ans, avec un bilan récapitulatif tous les six ans ; ces règles peuvent évoluer et être aménagées par accord : le service RH précise le calendrier et le support applicables.\n\n## Les règles d'un bon entretien\n\n- Le planifier à l'avance, dans un lieu calme, sans interruption.\n- S'appuyer sur des **faits** et des exemples, pas sur des impressions.\n- **Écouter** davantage que parler.\n- Reconnaître les réussites avant d'aborder les points d'amélioration.\n- Conclure par des engagements clairs et un compte rendu partagé.\n\n## Éviter les biais\n\nL'évaluation est exposée à des biais : l'**effet de récence** (ne retenir que les dernières semaines), l'**effet de halo** (une qualité marquante colore toute l'évaluation), la **tendance centrale** (tout le monde « moyen »), la **similarité** (évaluer plus favorablement ceux qui nous ressemblent). Noter des faits tout au long de l'année aide à s'en protéger.\n\n## À retenir\n\n- L'entretien mensuel donne la parole au collaborateur et se conclut par des actions.\n- L'entretien annuel fait le bilan, apprécie les compétences, fixe les objectifs et les besoins de formation.\n- L'entretien professionnel, obligatoire, porte sur les perspectives d'évolution.\n- Faits, écoute, reconnaissance et attention aux biais (récence, halo, tendance centrale, similarité).\n\n## Exercices\n\n### Exercice 1 — Préparer un entretien annuel\n\nKarim a atteint son objectif de délai, mais pas celui de qualité (satisfaction de 78 % pour un objectif de 85 %). Il souhaite devenir référent réclamations. Préparez les trois points clés de l'entretien.\n\n```solution-text\n1. Bilan : reconnaître l'atteinte de l'objectif de délai avec des exemples, puis analyser ensemble\n   l'écart sur la satisfaction (motifs d'insatisfaction relevés, situations concrètes).\n2. Objectifs de l'année : un objectif de satisfaction à 85 % avec un plan d'action (formation à la\n   gestion des appels difficiles, réécoute d'appels avec Aïcha une fois par mois).\n3. Évolution : prendre en compte son souhait de devenir référent réclamations, en fixant une étape\n   (formation aux réclamations au premier semestre, puis prise en charge progressive des dossiers).\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "42bf66b2-e0d7-5207-8514-03935c2e3f66",
+     "slug": "recruter",
+     "title": "Recruter et intégrer",
+     "summary": "Besoin, entretien, non-discrimination.",
+     "content_md": "## Recruter dans son équipe\n\nLe manager participe souvent au **recrutement** de ses futurs collaborateurs, avec le service RH. Un mauvais recrutement coûte cher en temps, en énergie et en ambiance d'équipe. Aïcha doit remplacer Sarah, qui part pour un poste dans un autre service.\n\n## Définir le besoin\n\nAvant de publier une annonce, Aïcha précise :\n\n- les **missions** du poste ;\n- les **compétences** indispensables (savoir-faire) et souhaitées ;\n- les **qualités** recherchées (savoir-être) : écoute, calme, rigueur ;\n- le **contexte** : équipe, horaires, outils, conditions.\n\nElle distingue l'**indispensable** (sens du service, expression écrite claire) du **souhaitable** (connaissance du secteur de la santé). Exiger trop de critères réduit inutilement le nombre de candidats.\n\n## Mener un entretien de recrutement\n\nUne structure claire et identique pour tous les candidats permet de les comparer équitablement :\n\n1. **Accueil** et présentation du déroulé.\n2. **Présentation** du poste et de l'équipe.\n3. **Questions** sur le parcours et les compétences, à partir d'**exemples vécus** : « Racontez-moi une situation où vous avez dû gérer un client mécontent. Qu'avez-vous fait ? Quel a été le résultat ? » (méthode STAR : situation, tâche, action, résultat).\n4. **Mise en situation** : répondre par écrit à un email d'adhérent, ou simuler un appel.\n5. **Questions du candidat**.\n6. **Suite** du processus et délai de réponse.\n\n## La non-discrimination\n\nLe recrutement est strictement encadré. Le Code du travail interdit de prendre en compte des **critères discriminatoires**, parmi lesquels l'origine, le sexe, l'âge, la situation de famille, la grossesse, l'état de santé, le handicap, l'orientation sexuelle, les opinions politiques ou syndicales, les convictions religieuses, l'apparence physique, le lieu de résidence. Les questions doivent porter uniquement sur la **capacité à occuper le poste**.\n\n```text\nQuestion interdite : « Avez-vous des enfants ? Comptez-vous en avoir ? »\nQuestion possible : « Le poste comprend des permanences jusqu'à 19 h deux soirs par semaine.\nEst-ce compatible avec votre organisation ? »\n```\n\n## Intégrer le nouvel arrivant\n\nL'**intégration** commence avant le premier jour : poste de travail prêt, accès informatiques créés, planning des premières semaines. Le premier jour, Aïcha accueille personnellement la nouvelle recrue, la présente à l'équipe et lui désigne un **tuteur** (Léa). Un point à la fin de la première semaine, puis du premier mois, permet d'ajuster. Une bonne intégration réduit fortement les départs précoces.\n\n## À retenir\n\n- Définir le besoin : missions, compétences, qualités, en distinguant indispensable et souhaitable.\n- Entretien structuré et identique pour tous, avec questions sur des exemples vécus et mise en situation.\n- Aucun critère discriminatoire : seules comptent les capacités à occuper le poste.\n- L'intégration se prépare avant le premier jour et s'accompagne d'un tuteur et de points réguliers.\n\n## Exercices\n\n### Exercice 1 — Reformuler des questions\n\nReformulez en questions légales et pertinentes : (a) « Quel âge avez-vous ? » ; (b) « Êtes-vous souvent malade ? » ; (c) « Votre mari est d'accord pour que vous travailliez le soir ? »\n\n```solution-text\n(a) Inutile : l'âge n'est pas un critère. On peut demander : « Quelle expérience avez-vous de la relation\nclient ? »\n(b) Interdite (état de santé). On peut demander : « Le poste demande d'être présent aux permanences\nplanifiées ; avez-vous des questions sur l'organisation ? »\n(c) Interdite (situation de famille). On peut demander : « Le poste comprend deux permanences jusqu'à 19 h\npar semaine. Est-ce compatible avec votre organisation ? »\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "f3ceb890-0c66-55e9-9c33-997441f98d72",
+     "slug": "developper",
+     "title": "Développer les compétences",
+     "summary": "70-20-10, coaching, droit à l'erreur.",
+     "content_md": "## Développer les compétences de l'équipe\n\nFaire progresser ses collaborateurs est une mission essentielle du manager. Une équipe qui apprend est plus performante, plus autonome et plus motivée.\n\n## Identifier les besoins\n\nLes besoins de développement apparaissent :\n\n- dans les **entretiens** (souhaits exprimés, points d'amélioration) ;\n- dans la **matrice des compétences** (compétences à renforcer pour la polyvalence) ;\n- dans les **évolutions** du métier (nouvel outil, nouvelle réglementation) ;\n- dans les **indicateurs** (motifs de réclamations récurrents).\n\n## Les modes d'apprentissage\n\nUne règle souvent citée en formation, la règle **70-20-10**, rappelle que l'apprentissage vient principalement :\n\n- de l'**expérience** sur le terrain (environ 70 %) : nouvelles missions, projets, situations variées ;\n- des **échanges** avec les autres (environ 20 %) : tutorat, binômes, retours, observation ;\n- des **formations** structurées (environ 10 %) : cours, e-learning, ateliers.\n\nCes proportions sont des repères, pas des lois, mais elles soulignent que la formation seule ne suffit pas : il faut pratiquer et échanger.\n\n## Le tutorat et le binôme\n\nAïcha organise des **binômes** : Hugo observe Léa pendant une demi-journée sur les dossiers d'hospitalisation, puis traite des dossiers simples sous sa supervision. Le tuteur transmet un savoir-faire concret ; il est lui-même valorisé par ce rôle.\n\n## La posture de coach\n\nPlutôt que de donner toutes les réponses, le manager coach **pose des questions** qui aident le collaborateur à trouver ses propres solutions :\n\n```text\nCollaborateur : « Je ne sais pas comment répondre à cet adhérent qui conteste son remboursement. »\nManager coach : « Qu'as-tu déjà vérifié ? Quelles options vois-tu ? Que lui dirais-tu si c'était\nton proche ? Quelle option te paraît la meilleure ? »\n```\n\nCette posture prend un peu plus de temps au début, mais développe l'autonomie et la réflexion.\n\n## Le droit à l'erreur\n\nOn apprend en essayant, donc parfois en se trompant. Un manager qui sanctionne chaque erreur obtient une équipe qui ne prend plus aucune initiative et cache ses erreurs. Aïcha distingue l'**erreur d'apprentissage** (on l'analyse ensemble et on en tire une leçon) de la **négligence répétée** (qui appelle un recadrage).\n\n## Les dispositifs de formation\n\nLe manager s'appuie sur les dispositifs de l'entreprise : plan de développement des compétences, formations internes, e-learning. Le salarié dispose aussi en France d'un **compte personnel de formation** (CPF) qu'il peut mobiliser pour des formations certifiantes. Le service RH conseille sur les possibilités de financement.\n\n## À retenir\n\n- Les besoins de développement viennent des entretiens, de la matrice des compétences, des évolutions et des indicateurs.\n- On apprend surtout par l'expérience et les échanges, la formation complète.\n- Tutorat, binômes et posture de coach développent l'autonomie.\n- Le droit à l'erreur favorise l'initiative ; les dispositifs de formation se mobilisent avec les RH.\n\n## Exercices\n\n### Exercice 1 — Plan de développement\n\nHugo doit devenir autonome sur les réclamations en six mois. Proposez un plan qui combine expérience, échanges et formation.\n\n```solution-text\nFormation (10 %) : module e-learning sur la réglementation des remboursements et atelier interne sur la\ngestion des réclamations (mois 1).\nÉchanges (20 %) : binôme avec Léa une demi-journée par semaine pendant deux mois ; relecture de ses\nréponses par Léa ; point mensuel avec Aïcha en posture de coach.\nExpérience (70 %) : traitement progressif de réclamations simples dès le mois 2, puis de difficulté\ncroissante ; autonomie complète visée au mois 6, avec un bilan à mi-parcours.\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "275d30b3-9b31-5c4e-bde5-26c007f5ae64",
+    "title": "Quiz — Entretiens et développement",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "be251053-96e3-57eb-af69-d94dc5c59c6a",
+      "position": 1,
+      "kind": "single",
+      "prompt": "À qui appartient l'entretien individuel mensuel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7dd0bb23-ca44-5db7-a825-db316853436d",
+        "position": 1,
+        "label": "Au manager seul"
+       },
+       {
+        "id": "1f4c7375-d979-5b2b-a1e3-80ca0f5ae3f5",
+        "position": 2,
+        "label": "Au collaborateur autant qu'au manager"
+       },
+       {
+        "id": "a28d7b9b-8009-5d6c-88aa-12fb9990ae99",
+        "position": 3,
+        "label": "Aux RH"
+       },
+       {
+        "id": "0b9d0c1c-9180-50fe-8f9f-ccd4b8134fe9",
+        "position": 4,
+        "label": "À la direction"
+       }
+      ],
+      "correct": [
+       "1f4c7375-d979-5b2b-a1e3-80ca0f5ae3f5"
+      ],
+      "explanation": "Le collaborateur s'y exprime en premier sur chaque point."
+     },
+     {
+      "id": "72f659a6-a78c-5ca7-b11f-3007d5f60f65",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Que doit-on éviter lors de l'entretien annuel ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "67af6b14-68a0-5f7a-9a0f-16a958d0aad5",
+        "position": 1,
+        "label": "Les exemples concrets"
+       },
+       {
+        "id": "f61cc91c-5ef4-5397-a14d-0c2c480af182",
+        "position": 2,
+        "label": "Les surprises"
+       },
+       {
+        "id": "4b2be3d5-dc8d-50d3-aaf4-420a9b585c70",
+        "position": 3,
+        "label": "L'écoute"
+       },
+       {
+        "id": "c0e3c45d-7fcd-52c9-9bd3-bc5c66b9a321",
+        "position": 4,
+        "label": "La fixation d'objectifs"
+       }
+      ],
+      "correct": [
+       "f61cc91c-5ef4-5397-a14d-0c2c480af182"
+      ],
+      "explanation": "Les difficultés doivent avoir été abordées au fil de l'année par le feedback."
+     },
+     {
+      "id": "e4cedadd-aab1-54dd-af20-bccc30bffce8",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Sur quoi porte l'entretien professionnel prévu par le Code du travail ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "88264f4e-a446-524e-ae9e-359f95248c8e",
+        "position": 1,
+        "label": "Les sanctions"
+       },
+       {
+        "id": "7045525c-3b89-59dc-9fb6-d4af5938f76a",
+        "position": 2,
+        "label": "Les perspectives d'évolution professionnelle"
+       },
+       {
+        "id": "698ff4b8-c2db-551e-a2f3-6c04f1808442",
+        "position": 3,
+        "label": "Les congés"
+       },
+       {
+        "id": "3bfbafd0-a116-592d-a9ce-f55623e71da2",
+        "position": 4,
+        "label": "Le salaire uniquement"
+       }
+      ],
+      "correct": [
+       "7045525c-3b89-59dc-9fb6-d4af5938f76a"
+      ],
+      "explanation": "Il est distinct de l'évaluation et porte sur l'évolution, les qualifications et la formation."
+     },
+     {
+      "id": "f3172391-cd94-5e6a-873f-707fd51a2363",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Qu'est-ce que l'effet de récence ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c1462c43-c0d3-5300-b67d-264228f1bd9a",
+        "position": 1,
+        "label": "Évaluer sur les dernières semaines seulement"
+       },
+       {
+        "id": "10e39cbf-6c55-5382-be09-c9d7340070b2",
+        "position": 2,
+        "label": "Évaluer tout le monde moyen"
+       },
+       {
+        "id": "9c753d8e-3298-5772-ac33-b8bf03710d0f",
+        "position": 3,
+        "label": "Favoriser ceux qui nous ressemblent"
+       },
+       {
+        "id": "627c2e48-5dc8-5fc3-8d09-0c7e67569f36",
+        "position": 4,
+        "label": "Oublier l'entretien"
+       }
+      ],
+      "correct": [
+       "c1462c43-c0d3-5300-b67d-264228f1bd9a"
+      ],
+      "explanation": "Noter des faits toute l'année protège de ce biais."
+     },
+     {
+      "id": "7b8e7079-568c-5745-bba2-ab6b5775c83e",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Comment poser des questions en entretien de recrutement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "548de122-8c3a-5b4a-a3dc-bf06644f344b",
+        "position": 1,
+        "label": "Sur la vie privée"
+       },
+       {
+        "id": "8c45373b-ac10-5218-9075-041a484b2c48",
+        "position": 2,
+        "label": "À partir d'exemples vécus (situation, tâche, action, résultat)"
+       },
+       {
+        "id": "8c033f54-72f2-594c-8447-cbb8e68ef042",
+        "position": 3,
+        "label": "Au hasard"
+       },
+       {
+        "id": "d5c1ee1a-186a-5cb1-ae4b-d712a7d1d244",
+        "position": 4,
+        "label": "Sur les opinions politiques"
+       }
+      ],
+      "correct": [
+       "8c45373b-ac10-5218-9075-041a484b2c48"
+      ],
+      "explanation": "La méthode STAR permet d'évaluer les compétences réelles."
+     },
+     {
+      "id": "ba1f3afd-da81-58b5-9d15-0bb36069fad4",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Laquelle de ces questions est interdite en recrutement ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "190b42c4-9738-5ac3-ae86-d5df3717ac55",
+        "position": 1,
+        "label": "« Parlez-moi d'un client difficile »"
+       },
+       {
+        "id": "b450f918-1abe-5047-b6da-426651d5769f",
+        "position": 2,
+        "label": "« Avez-vous des enfants ? »"
+       },
+       {
+        "id": "8472f2dd-218a-5250-bea8-2e28bcfb0a0b",
+        "position": 3,
+        "label": "« Pourquoi ce poste ? »"
+       },
+       {
+        "id": "de80300c-0ca4-5c91-bd7a-d3ccee4f7e08",
+        "position": 4,
+        "label": "« Quelles sont vos compétences ? »"
+       }
+      ],
+      "correct": [
+       "b450f918-1abe-5047-b6da-426651d5769f"
+      ],
+      "explanation": "La situation de famille est un critère discriminatoire."
+     },
+     {
+      "id": "73660b1a-e0cb-5f5c-89f9-c278d2b9971b",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Que comprend une bonne intégration ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a042ced9-e318-5a28-a2c5-232ee1565c54",
+        "position": 1,
+        "label": "Poste et accès prêts avant l'arrivée"
+       },
+       {
+        "id": "dfee439d-6a92-5466-b141-62e5feca63a9",
+        "position": 2,
+        "label": "Un tuteur"
+       },
+       {
+        "id": "6f790f4e-93b5-58ff-a1e9-c5da81dd26e4",
+        "position": 3,
+        "label": "Des points à une semaine et un mois"
+       },
+       {
+        "id": "c0a3238e-d550-5848-99ce-f88c4f793396",
+        "position": 4,
+        "label": "Laisser la personne se débrouiller"
+       }
+      ],
+      "correct": [
+       "a042ced9-e318-5a28-a2c5-232ee1565c54",
+       "dfee439d-6a92-5466-b141-62e5feca63a9",
+       "6f790f4e-93b5-58ff-a1e9-c5da81dd26e4"
+      ],
+      "explanation": "Une intégration préparée réduit fortement les départs précoces."
+     },
+     {
+      "id": "81da40f3-cec5-5437-958c-d69bff8dd88a",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Selon la règle 70-20-10, la plus grande part de l'apprentissage vient :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8e413fc8-e2de-5108-9a8a-9ca38c2dea4d",
+        "position": 1,
+        "label": "Des formations"
+       },
+       {
+        "id": "f6c050c0-5c30-5ee6-bd75-209bad142c9b",
+        "position": 2,
+        "label": "De l'expérience sur le terrain"
+       },
+       {
+        "id": "6e3057b5-0675-5add-8e2f-4b97173d3935",
+        "position": 3,
+        "label": "Des livres"
+       },
+       {
+        "id": "0025d4eb-e0a4-527f-9b9b-d1d48c4fb9c1",
+        "position": 4,
+        "label": "Des réunions"
+       }
+      ],
+      "correct": [
+       "f6c050c0-5c30-5ee6-bd75-209bad142c9b"
+      ],
+      "explanation": "C'est un repère : on apprend surtout en pratiquant, puis par les échanges."
+     },
+     {
+      "id": "fa6c7b73-b13b-5a93-a527-220e32e9d6e8",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quelle est la posture du manager coach ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "94dec0a5-81db-5454-8420-e9f925304389",
+        "position": 1,
+        "label": "Donner toutes les réponses"
+       },
+       {
+        "id": "51882e3c-352d-5d17-b51c-d8a1bee45404",
+        "position": 2,
+        "label": "Poser des questions qui aident à trouver ses solutions"
+       },
+       {
+        "id": "e76927aa-c3ed-5af0-aa99-7693f0cd0aaf",
+        "position": 3,
+        "label": "Ne rien dire"
+       },
+       {
+        "id": "c248001b-f291-5d19-ab91-20d1e668c859",
+        "position": 4,
+        "label": "Sanctionner les erreurs"
+       }
+      ],
+      "correct": [
+       "51882e3c-352d-5d17-b51c-d8a1bee45404"
+      ],
+      "explanation": "Cette posture développe l'autonomie et la réflexion du collaborateur."
+     },
+     {
+      "id": "4dc6cd56-5e1f-5b75-903d-5540c3ddb3b3",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Pourquoi accorder un droit à l'erreur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1712506f-2a8e-5677-8808-f5bba11392b0",
+        "position": 1,
+        "label": "Pour éviter de manager"
+       },
+       {
+        "id": "1d1519bc-6278-585c-aab7-16dfeeb6eb37",
+        "position": 2,
+        "label": "Pour favoriser l'initiative et l'apprentissage"
+       },
+       {
+        "id": "856cf8d8-b5b1-5aae-a479-a47c3ae4b384",
+        "position": 3,
+        "label": "Pour tout accepter"
+       },
+       {
+        "id": "70b5e8bc-eea0-56fe-ab64-e9950e945b70",
+        "position": 4,
+        "label": "Par obligation légale"
+       }
+      ],
+      "correct": [
+       "1d1519bc-6278-585c-aab7-16dfeeb6eb37"
+      ],
+      "explanation": "On distingue l'erreur d'apprentissage, analysée ensemble, de la négligence répétée."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a3e5df6d-3a33-5c04-aec1-f33282317837",
+   "position": 5,
+   "title": "Situations difficiles",
+   "description": "Conflits, recadrage, décisions difficiles et mini-projet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "452e870e-c2ae-5a79-9859-07ce4ff71159",
+     "slug": "conflits",
+     "title": "Gérer les conflits",
+     "summary": "Médiation, posture, harcèlement.",
+     "content_md": "## Les conflits dans une équipe\n\nLes **conflits** sont normaux dans toute équipe : ils naissent de désaccords sur le travail, de différences de valeurs, de malentendus ou de tensions accumulées. Un conflit ignoré s'aggrave ; un conflit bien géré peut au contraire améliorer le fonctionnement de l'équipe.\n\nDans l'équipe d'Aïcha, Karim et Inès ne se parlent plus depuis une dispute sur la répartition des appels du vendredi après-midi.\n\n## Repérer les signaux\n\n- Échanges tendus ou absence d'échange.\n- Remarques ironiques, critiques en l'absence de l'intéressé.\n- Formation de clans.\n- Baisse de la coopération et de la qualité du travail.\n- Plaintes auprès du manager.\n\n## Les étapes de la médiation par le manager\n\n1. **Entretiens séparés** avec chaque personne : écouter sa version, ses ressentis, ses attentes, sans prendre parti.\n2. **Analyser** : quel est le vrai sujet ? Souvent, le conflit apparent (les appels du vendredi) cache un problème plus profond (sentiment d'injustice dans la répartition de la charge).\n3. **Réunion commune**, si les deux acceptent : rappeler le cadre (respect, écoute, chacun parle à son tour), faire exprimer chacun, rechercher des points d'accord.\n4. **Construire une solution** ensemble, concrète et équilibrée.\n5. **Suivre** : faire un point quelques semaines plus tard.\n\n```text\nSolution trouvée : une rotation équitable des permanences du vendredi après-midi, affichée un mois\nà l'avance, avec un échange possible entre collègues.\n```\n\n## La posture du manager\n\n- **Neutre** : ne pas prendre parti, même si l'on a un avis.\n- **Factuel** : s'appuyer sur des faits, pas sur des rumeurs.\n- **Ferme sur le cadre** : les insultes, l'humiliation ou les menaces ne sont jamais acceptables.\n- **Centré sur l'avenir** : l'objectif est de pouvoir travailler ensemble, pas de désigner un coupable.\n\n## Les situations qui dépassent le manager\n\nCertaines situations exigent d'aller plus loin : propos discriminatoires, agissements sexistes, violences, **harcèlement moral ou sexuel**. Le manager doit alors **alerter** sans attendre les RH et, selon les cas, les dispositifs internes prévus (référent harcèlement, représentants du personnel, médecine du travail). L'employeur a une obligation de prévention et d'action ; le manager ne peut pas laisser faire.\n\n## À retenir\n\n- Les conflits sont normaux ; ignorés, ils s'aggravent.\n- Entretiens séparés, analyse du vrai sujet, réunion commune, solution coconstruite, suivi.\n- Le manager reste neutre, factuel, ferme sur le cadre et tourné vers l'avenir.\n- Harcèlement, discrimination ou violence imposent d'alerter immédiatement les RH et les dispositifs internes.\n\n## Exercices\n\n### Exercice 1 — Préparer une médiation\n\nPréparez trois questions qu'Aïcha pose à Karim lors de l'entretien séparé, puis la règle qu'elle rappelle au début de la réunion commune.\n\n```solution-text\nQuestions à Karim : « Comment décrirais-tu ce qui s'est passé ? » ; « Qu'est-ce qui t'a le plus gêné\ndans cette situation ? » ; « Qu'est-ce qui te permettrait de retravailler sereinement avec Inès ? »\nRègle de la réunion commune : « Chacun parle à son tour, sans être interrompu, et on parle des faits et\nde ce qu'on ressent, sans attaque personnelle. L'objectif est de trouver ensemble une organisation qui\nconvienne à tous les deux. »\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "ba88c5ff-7256-5f48-8a0d-8de430aae92f",
+     "slug": "recadrer",
+     "title": "Performance et recadrage",
+     "summary": "Démarche, recadrage, décisions difficiles.",
+     "content_md": "## La baisse de performance\n\nUn collaborateur dont la performance baisse mérite d'abord d'être **compris** avant d'être recadré. La cause peut être un manque de compétence, une perte de motivation, une surcharge, un problème d'organisation, une difficulté personnelle ou de santé.\n\n## La démarche progressive\n\n1. **Observer et objectiver** : des faits précis (délais, erreurs, plaintes), sur une période.\n2. **Échanger** en entretien individuel : partager les faits, écouter la version du collaborateur, chercher la cause.\n3. **Construire un plan** : objectifs clairs, moyens (formation, accompagnement, aménagement), délai.\n4. **Suivre** régulièrement et reconnaître les progrès.\n5. Si rien ne change malgré l'accompagnement, **recadrer** formellement, avec l'appui des RH.\n\n## Le recadrage\n\nLe **recadrage** est un entretien ferme qui rappelle les règles et les attentes après un manquement : retards répétés, non-respect des procédures, comportement inapproprié.\n\n```text\nStructure d'un recadrage :\n1. Annoncer l'objet clairement : « Je t'ai demandé ce rendez-vous pour parler de tes retards. »\n2. Exposer les faits précis : dates, heures, conséquences.\n3. Rappeler la règle et les attentes.\n4. Écouter les explications.\n5. Fixer un engagement clair et un délai.\n6. Annoncer les conséquences si rien ne change, sans menace excessive.\n7. Conclure en exprimant sa confiance dans la capacité du collaborateur à changer.\n```\n\nLe ton est calme et ferme, l'échange se fait en privé, et un compte rendu peut être rédigé.\n\n## Le cadre disciplinaire\n\nSi le comportement persiste, une **sanction disciplinaire** peut être envisagée (avertissement, mise à pied…). La procédure est encadrée par le Code du travail et le règlement intérieur : délais, entretien préalable, notification écrite. Le manager **ne sanctionne jamais seul** : il s'appuie systématiquement sur le service RH.\n\n## Annoncer une décision difficile\n\nLe manager doit parfois porter une décision qu'il n'a pas prise et qui déplaît (réorganisation, changement d'horaires, refus d'une demande collective). La démarche :\n\n- annoncer **clairement** la décision, sans la travestir ;\n- **expliquer** les raisons connues ;\n- **écouter** les réactions et les inquiétudes ;\n- préciser ce qui est **négociable** et ce qui ne l'est pas ;\n- faire remonter les difficultés à la direction.\n\nOn évite de se désolidariser (« ce n'est pas moi, c'est la direction ») comme de défendre aveuglément une décision qu'on ne comprend pas : on peut dire honnêtement qu'on a posé des questions et ce qu'on a obtenu.\n\n## Prendre soin de soi\n\nGérer les situations difficiles est éprouvant. Le manager a aussi besoin de soutien : son propre responsable, les RH, des pairs managers, une formation. Reconnaître ses limites n'est pas une faiblesse.\n\n## À retenir\n\n- Face à une baisse de performance, on cherche d'abord la cause, puis on construit un plan.\n- Le recadrage est ferme, factuel, privé, avec un engagement et des conséquences annoncées.\n- Une sanction disciplinaire suit une procédure légale, toujours avec les RH.\n- Annoncer une décision difficile clairement, expliquer, écouter ; le manager a aussi besoin de soutien.\n\n## Exercices\n\n### Exercice 1 — Recadrer\n\nHugo ne respecte pas la procédure de vérification d'identité avant de communiquer des informations par téléphone, malgré deux rappels. Rédigez le début de l'entretien de recadrage (objet, faits, règle).\n\n```solution-text\n« Hugo, je t'ai demandé ce rendez-vous pour parler de la vérification d'identité au téléphone. Lundi et\njeudi, lors de la réécoute de tes appels, j'ai constaté que tu as donné des informations sur des\nremboursements sans vérifier la date de naissance et le numéro d'adhérent. Je te l'avais déjà rappelé le\n3 et le 10. Cette règle est obligatoire : elle protège les données de santé des adhérents et la mutuelle.\nJ'aimerais comprendre ce qui se passe de ton côté. »\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "f1cfdc6a-c912-58c6-af6a-2bb9d13c461f",
+     "slug": "mini-projet",
+     "title": "Mini-projet : votre plan de prise de poste",
+     "summary": "Trois mois pour réussir.",
+     "content_md": "## Le mini-projet\n\nVous allez construire **votre plan de prise de poste de manager** sur trois mois. Appuyez-vous sur une situation réelle (votre équipe actuelle ou future) ou sur celle d'Aïcha. Comptez environ deux heures.\n\n## Étape 1 : diagnostic\n\n- Décrivez l'équipe : nombre de personnes, missions, forces, difficultés.\n- Rédigez votre guide d'entretien d'arrivée (cinq questions).\n- Listez les attentes de votre propre responsable.\n\n## Étape 2 : cap et objectifs\n\n- Formulez le **sens** du travail de l'équipe en une phrase.\n- Fixez deux objectifs **SMART** d'équipe, dont un de qualité.\n- Choisissez trois indicateurs de suivi.\n\n## Étape 3 : organisation\n\n- Construisez la **matrice des compétences** de l'équipe.\n- Définissez vos **rituels** (point quotidien, réunion hebdomadaire, entretiens mensuels).\n- Identifiez **une délégation** à mettre en place, avec la formulation de la demande.\n\n## Étape 4 : accompagnement individuel\n\nPour trois collaborateurs (réels ou fictifs), précisez :\n\n- le **style de management** adapté et pourquoi ;\n- un **feedback** positif ou correctif à leur faire, rédigé avec la méthode appropriée ;\n- un **levier de motivation** et une action de développement.\n\n## Étape 5 : anticiper les difficultés\n\n- Une situation de **conflit** possible et votre démarche de médiation.\n- Les **ressources** sur lesquelles vous appuyer (RH, responsable, pairs).\n\n## Étape 6 : calendrier\n\nUn calendrier sur trois mois : écouter (mois 1), partager un diagnostic et agir sur deux priorités (mois 2), installer les rituels et faire un premier bilan (mois 3).\n\n## À retenir\n\n- Une prise de poste réussie combine écoute, cap clair, organisation et accompagnement individuel.\n- Les difficultés s'anticipent, avec des ressources identifiées.\n- Un calendrier réaliste évite de vouloir tout changer immédiatement.\n\n## Corrigé indicatif\n\n```solution-text\nUn plan réussi contient : un diagnostic fondé sur des entretiens ; une phrase de sens compréhensible ;\ndeux objectifs SMART équilibrés entre quantité et qualité ; une matrice des compétences qui fait apparaître\nles risques de dépendance à une personne ; des rituels courts et réguliers ; une délégation formulée avec\nobjectif, délai, moyens et points d'étape ; trois styles différenciés et justifiés ; des feedbacks factuels\n(méthode DESC pour un correctif) ; une démarche de médiation en étapes ; un calendrier en trois temps.\nErreurs fréquentes : vouloir tout changer le premier mois, objectifs uniquement chiffrés, même style pour tous.\n```\n\nBravo : vous avez les clés pour réussir votre rôle de manager et faire grandir votre équipe.",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "fa4af8bb-8224-5c22-ae10-84473a98a76d",
+    "title": "Quiz — Situations difficiles",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "ea4bbcd8-cfd6-56fc-a821-92f53387ef6f",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que se passe-t-il quand un conflit est ignoré ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fa50cf22-017b-522b-9bfd-7ec90dc7dfee",
+        "position": 1,
+        "label": "Il disparaît"
+       },
+       {
+        "id": "9923a76a-f32e-5a63-910c-661ed77f1625",
+        "position": 2,
+        "label": "Il s'aggrave souvent"
+       },
+       {
+        "id": "cae82723-dbf0-5b8a-948b-09b8913ae91a",
+        "position": 3,
+        "label": "Il se règle seul"
+       },
+       {
+        "id": "c3b4a10c-da95-5e5c-9091-fbe1fbffdff5",
+        "position": 4,
+        "label": "Il améliore l'équipe"
+       }
+      ],
+      "correct": [
+       "9923a76a-f32e-5a63-910c-661ed77f1625"
+      ],
+      "explanation": "Un conflit ignoré s'enracine et dégrade le travail et l'ambiance."
+     },
+     {
+      "id": "4b7a3b3e-a962-5b7c-818a-00d672dacf62",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle est la première étape d'une médiation par le manager ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "165096a2-b77b-5266-a5f1-259f2bb869b3",
+        "position": 1,
+        "label": "Une réunion commune immédiate"
+       },
+       {
+        "id": "4a3f1ed0-6f34-5d4c-8ce0-66399b267694",
+        "position": 2,
+        "label": "Des entretiens séparés avec chaque personne"
+       },
+       {
+        "id": "e65c2089-78a0-51d4-b41b-094c493e25be",
+        "position": 3,
+        "label": "Une sanction"
+       },
+       {
+        "id": "0a04109a-33f8-5bf5-bf5a-20da6fd4d933",
+        "position": 4,
+        "label": "Un email à l'équipe"
+       }
+      ],
+      "correct": [
+       "4a3f1ed0-6f34-5d4c-8ce0-66399b267694"
+      ],
+      "explanation": "Écouter chacun séparément permet de comprendre les versions et le vrai sujet."
+     },
+     {
+      "id": "a7210a0a-3073-5e9c-880f-f3a5cc13f982",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quelle posture adopter en médiation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "68e5d821-c57f-5a30-9d60-ed3616e32a8a",
+        "position": 1,
+        "label": "Neutre"
+       },
+       {
+        "id": "a2b6fd8d-8879-5d58-84c7-8be90685dc50",
+        "position": 2,
+        "label": "Factuelle"
+       },
+       {
+        "id": "068fc685-877a-541e-99b9-21e92176453b",
+        "position": 3,
+        "label": "Ferme sur le cadre"
+       },
+       {
+        "id": "37685b81-6c7f-58bb-b0d1-10b32ddca53d",
+        "position": 4,
+        "label": "Désigner rapidement un coupable"
+       }
+      ],
+      "correct": [
+       "68e5d821-c57f-5a30-9d60-ed3616e32a8a",
+       "a2b6fd8d-8879-5d58-84c7-8be90685dc50",
+       "068fc685-877a-541e-99b9-21e92176453b"
+      ],
+      "explanation": "L'objectif est de pouvoir travailler ensemble, pas de désigner un coupable."
+     },
+     {
+      "id": "59740249-3866-570e-a015-f43b9ef44f4e",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Face à des faits de harcèlement, le manager doit :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a764bf43-a4c8-568a-99e0-6e3484df4752",
+        "position": 1,
+        "label": "Attendre que ça passe"
+       },
+       {
+        "id": "a6e5cea9-f4a5-562d-a44d-867e3c335ce6",
+        "position": 2,
+        "label": "Alerter sans attendre les RH et les dispositifs internes"
+       },
+       {
+        "id": "8dcd8ba1-a444-5cb9-aa7b-e1bdb7179967",
+        "position": 3,
+        "label": "Régler seul"
+       },
+       {
+        "id": "37afe73c-5d39-5417-9107-946886f1f8c6",
+        "position": 4,
+        "label": "Ignorer"
+       }
+      ],
+      "correct": [
+       "a6e5cea9-f4a5-562d-a44d-867e3c335ce6"
+      ],
+      "explanation": "L'employeur a une obligation de prévention et d'action."
+     },
+     {
+      "id": "dd3eeb07-51f0-52a5-8475-4cf97f7295b0",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Face à une baisse de performance, que faire d'abord ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d438df49-c9d5-5e18-b9f6-f65e9532f990",
+        "position": 1,
+        "label": "Sanctionner"
+       },
+       {
+        "id": "4388da81-a5d2-5ff5-8b96-bcc43063c6e2",
+        "position": 2,
+        "label": "Comprendre la cause"
+       },
+       {
+        "id": "0c4255b2-6fb4-52ac-9296-66730929ee54",
+        "position": 3,
+        "label": "Ignorer"
+       },
+       {
+        "id": "1b611614-abc1-5b05-badc-92d16b6e7c2e",
+        "position": 4,
+        "label": "Changer le collaborateur de service"
+       }
+      ],
+      "correct": [
+       "4388da81-a5d2-5ff5-8b96-bcc43063c6e2"
+      ],
+      "explanation": "La cause peut être la compétence, la motivation, la charge, l'organisation ou une difficulté personnelle."
+     },
+     {
+      "id": "f00d227f-36d2-52f7-b7d8-99cdfb6dcc18",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Comment se déroule un recadrage ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f2a49364-37c1-543c-bc47-540f7f37556a",
+        "position": 1,
+        "label": "En public, avec colère"
+       },
+       {
+        "id": "8388b428-ac51-5fd6-b3a8-4ef887af7c74",
+        "position": 2,
+        "label": "En privé, de façon calme, ferme et factuelle"
+       },
+       {
+        "id": "9794dc2b-1191-562c-9e65-14879d5d278b",
+        "position": 3,
+        "label": "Par email uniquement"
+       },
+       {
+        "id": "20b01308-161b-5492-8ad2-3d8dbec8f777",
+        "position": 4,
+        "label": "Sans parler des faits"
+       }
+      ],
+      "correct": [
+       "8388b428-ac51-5fd6-b3a8-4ef887af7c74"
+      ],
+      "explanation": "Faits précis, rappel de la règle, écoute, engagement, conséquences annoncées."
+     },
+     {
+      "id": "b4128e97-b5cb-5b4b-8ec3-6e567b620cc7",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Le manager peut-il sanctionner seul un salarié ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "df4dae5b-6b3e-5699-a3db-45405a2eaed5",
+        "position": 1,
+        "label": "Oui, toujours"
+       },
+       {
+        "id": "4657fb42-a293-5456-9a62-bca63081fcd9",
+        "position": 2,
+        "label": "Non, il s'appuie systématiquement sur les RH"
+       },
+       {
+        "id": "0ad5575c-19ce-55a9-b1f2-65d327e8a46e",
+        "position": 3,
+        "label": "Oui, oralement"
+       },
+       {
+        "id": "6c816825-796b-50cf-b98b-c4e5bb0e17eb",
+        "position": 4,
+        "label": "Oui, s'il est en colère"
+       }
+      ],
+      "correct": [
+       "4657fb42-a293-5456-9a62-bca63081fcd9"
+      ],
+      "explanation": "La procédure disciplinaire est encadrée par le Code du travail et le règlement intérieur."
+     },
+     {
+      "id": "289f9420-4e4b-5be3-a11e-5ea858864200",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Comment annoncer une décision difficile venue de la direction ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cacd594b-0450-53e2-8ba2-3b54097e8e52",
+        "position": 1,
+        "label": "« Ce n'est pas moi, c'est la direction »"
+       },
+       {
+        "id": "6f57c2aa-e07d-58b6-b378-031fac551077",
+        "position": 2,
+        "label": "Clairement, en expliquant et en écoutant les réactions"
+       },
+       {
+        "id": "4fe34656-a26f-5652-a3da-8bda5ebee712",
+        "position": 3,
+        "label": "En la cachant"
+       },
+       {
+        "id": "c21b7e99-b864-5247-91b4-157714cdf6c3",
+        "position": 4,
+        "label": "En la critiquant"
+       }
+      ],
+      "correct": [
+       "6f57c2aa-e07d-58b6-b378-031fac551077"
+      ],
+      "explanation": "On ne se désolidarise pas et on fait remonter les difficultés."
+     },
+     {
+      "id": "74a6555c-0625-5e2e-abca-dfb5d845c835",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Pourquoi le manager doit-il aussi prendre soin de lui ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a2b22d50-44c5-59eb-a93b-bb3fea493b97",
+        "position": 1,
+        "label": "Ce n'est pas nécessaire"
+       },
+       {
+        "id": "68c22b08-317a-5dcc-ac00-02efad13e8a4",
+        "position": 2,
+        "label": "Gérer les situations difficiles est éprouvant ; il a besoin de soutien"
+       },
+       {
+        "id": "6d6154df-21fb-55fc-bf24-547b2751f92e",
+        "position": 3,
+        "label": "Pour éviter de travailler"
+       },
+       {
+        "id": "84567a5f-f3ec-58eb-abb7-481f78e998bb",
+        "position": 4,
+        "label": "Par obligation légale"
+       }
+      ],
+      "correct": [
+       "68c22b08-317a-5dcc-ac00-02efad13e8a4"
+      ],
+      "explanation": "Responsable, RH, pairs et formation sont des ressources précieuses."
+     },
+     {
+      "id": "b3ebebb1-1f3d-5226-95be-e36f9b0d9b92",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Quel calendrier convient à une prise de poste sur trois mois ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bdae930e-acba-5b05-9ddd-9adc400c0a24",
+        "position": 1,
+        "label": "Tout changer le premier mois"
+       },
+       {
+        "id": "941433c5-96a5-5eab-991b-db2104de2f53",
+        "position": 2,
+        "label": "Écouter, puis partager un diagnostic et agir, puis installer et faire le bilan"
+       },
+       {
+        "id": "2bca140b-0b7a-5c68-bbe0-7697b51e5829",
+        "position": 3,
+        "label": "Attendre six mois"
+       },
+       {
+        "id": "7c7b4758-a4fe-561a-9054-9cd98b61dd7f",
+        "position": 4,
+        "label": "Recruter immédiatement"
+       }
+      ],
+      "correct": [
+       "941433c5-96a5-5eab-991b-db2104de2f53"
+      ],
+      "explanation": "Un calendrier progressif évite de vouloir tout transformer d'emblée."
+     }
+    ]
+   }
+  }
+ ]
+}
