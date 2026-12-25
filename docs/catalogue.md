@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-59 formations publiées. 5 gratuites en entier, 54 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+60 formations publiées. 5 gratuites en entier, 55 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -531,6 +531,18 @@ Débouchés visés : .
 - Prérequis : Aucun prérequis
 - Programme : 1. Les fondamentaux de la vente → 2. Découvrir et argumenter → 3. Objections et conclusion → 4. Négocier et fidéliser → 5. Outils et mise en pratique
 - Compétences acquises : Préparer un rendez-vous et prospecter avec méthode; Mener un entretien de découverte et reformuler le besoin; Argumenter en bénéfices et traiter les objections; Conclure une vente et fidéliser le client; Négocier en préservant sa marge
+
+## gestion-de-projet
+
+Débouchés visés : .
+
+### Gestion de projet agile
+
+- Statut : **Premium** — module de découverte offert : « Comprendre la gestion de projet »
+- Niveau : Débutant · durée estimée : 6 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Comprendre la gestion de projet → 2. Scrum et le backlog → 3. Vivre un sprint → 4. Kanban et outils → 5. Piloter le projet
+- Compétences acquises : Cadrer un projet : objectifs, périmètre, parties prenantes; Comprendre les valeurs agiles, Scrum et Kanban; Rédiger des user stories et prioriser un backlog; Animer les événements d'un sprint; Suivre l'avancement et gérer les risques
 
 ## marketing-digital
 
