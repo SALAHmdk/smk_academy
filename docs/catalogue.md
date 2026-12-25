@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-68 formations publiées. 6 gratuites en entier, 62 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+69 formations publiées. 6 gratuites en entier, 63 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -519,6 +519,14 @@ Débouchés visés : .
 - Prérequis : Savoir utiliser un ordinateur et un navigateur
 - Programme : 1. Word : les fondamentaux → 2. Word : documents longs et collaboration → 3. PowerPoint → 4. Google Workspace → 5. Organisation et productivité
 - Compétences acquises : Mettre en forme un document avec les styles; Produire un document long : table des matières, sections, publipostage; Concevoir et présenter un diaporama clair; Collaborer en ligne avec Google Docs, Sheets et Drive; Organiser ses fichiers, ses emails et gagner du temps avec les raccourcis
+
+### Automatiser sans coder
+
+- Statut : **Premium** — module de découverte offert : « Penser automatisation »
+- Niveau : Débutant · durée estimée : 6 h · 15 leçons, 5 quiz
+- Prérequis : Utiliser couramment un tableur et une messagerie
+- Programme : 1. Penser automatisation → 2. Manipuler les données → 3. Connecter ses outils → 4. IA, erreurs et sécurité → 5. Faire vivre ses automatisations
+- Compétences acquises : Repérer les tâches à automatiser et concevoir un scénario; Comprendre déclencheurs, actions et transformation des données; Connecter formulaires, tableurs, emails et messageries; Ajouter conditions, boucles et étapes d'IA; Surveiller, sécuriser et maintenir une automatisation
 
 ## business-entrepreneuriat
 

@@ -1,0 +1,1934 @@
+{
+ "course": {
+  "slug": "automatisation-no-code",
+  "title": "Automatiser sans coder",
+  "subtitle": "Zapier, Make et n8n.",
+  "description": "Reliez vos outils et automatisez vos processus sans écrire de code : repérer les tâches à automatiser, comprendre déclencheurs et actions, manipuler les données, ajouter des conditions et des boucles, connecter formulaires, tableurs, emails et messageries, intégrer l'IA, puis surveiller, sécuriser et documenter vos scénarios. Vous suivez Léa, office manager d'une agence de communication. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 360,
+  "objectives": [
+   "Repérer les tâches à automatiser et concevoir un scénario",
+   "Comprendre déclencheurs, actions et transformation des données",
+   "Connecter formulaires, tableurs, emails et messageries",
+   "Ajouter conditions, boucles et étapes d'IA",
+   "Surveiller, sécuriser et maintenir une automatisation"
+  ],
+  "prerequisites": [
+   "Utiliser couramment un tableur et une messagerie"
+  ],
+  "is_premium": true,
+  "position": 72,
+  "status": "published",
+  "id": "25b6018b-edb7-56f7-abcf-e14124045b4a",
+  "category_slug": "bureautique-ia",
+  "topic": "No-code",
+  "cover_label": "NoCode"
+ },
+ "modules": [
+  {
+   "id": "921dcdfb-ea5a-5769-917b-7ce25dc4f78c",
+   "position": 1,
+   "title": "Penser automatisation",
+   "description": "Enjeux, choix des tâches et premiers scénarios.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "3518da58-b55e-5a2e-b145-60e053ab7f65",
+     "slug": "pourquoi",
+     "title": "Pourquoi automatiser ?",
+     "summary": "Bénéfices, limites, outils.",
+     "content_md": "## Pourquoi automatiser ?\n\nChaque semaine, Léa recopie les demandes de devis reçues par le formulaire du site dans un tableur, envoie un email de confirmation, prévient le commercial sur la messagerie de l'équipe et crée une tâche dans l'outil de gestion de projet. Quatre gestes, dix minutes par demande, quarante demandes par mois : près de sept heures de copier-coller, avec des oublis et des fautes de frappe.\n\nL'**automatisation no-code** consiste à relier des applications entre elles pour qu'une tâche répétitive s'exécute toute seule, sans écrire de code, grâce à des outils visuels comme **Zapier**, **Make** ou **n8n**.\n\n## Les bénéfices\n\n- **Du temps libéré** pour les tâches à valeur ajoutée.\n- **Moins d'erreurs** : pas de faute de recopie, pas d'oubli.\n- **De la réactivité** : le client reçoit une confirmation en quelques secondes, même le week-end.\n- **De la traçabilité** : chaque exécution est enregistrée.\n- **Des processus homogènes** : tout le monde suit la même procédure.\n\n## Ce qu'on peut automatiser\n\n| Domaine | Exemples chez Studio Kanoa |\n|---|---|\n| Ventes | Formulaire de devis → tableur, email, notification, tâche |\n| Administration | Facture reçue par email → enregistrée dans un dossier partagé et dans le tableau des dépenses |\n| Communication interne | Nouveau projet → canal de messagerie créé, équipe prévenue |\n| RH | Arrivée d'un salarié → comptes créés, email de bienvenue, rendez-vous planifiés |\n| Reporting | Chaque lundi → chiffres de la semaine compilés et envoyés |\n| Réseaux sociaux | Nouvel article de blog → publication programmée |\n\n## Les limites\n\nL'automatisation n'est pas une solution miracle :\n\n- un **processus confus** automatisé reste confus, et ses erreurs se multiplient plus vite ;\n- certaines tâches demandent du **jugement humain** (répondre à une réclamation délicate) ;\n- une automatisation se **maintient** : une application change, un champ est renommé, et le scénario casse ;\n- les outils ont un **coût** (abonnements au nombre d'exécutions ou d'opérations) ;\n- les **données personnelles** circulent entre plusieurs services : il faut respecter le RGPD.\n\n## Les trois outils de référence\n\n| Outil | Points forts | À savoir |\n|---|---|---|\n| **Zapier** | Très simple, des milliers d'applications connectées | Tarification selon le nombre de tâches ; scénarios complexes plus limités |\n| **Make** | Éditeur visuel puissant, logique fine (routeurs, itérateurs), bon rapport qualité-prix | Un peu plus technique |\n| **n8n** | Open source, auto-hébergeable, très flexible | Demande davantage de compétences, surtout en auto-hébergement |\n\nLes principes de cette formation s'appliquent aux trois. Léa commence avec Make, que l'agence a choisi.\n\n## À retenir\n\n- L'automatisation no-code relie des applications pour exécuter des tâches répétitives sans code.\n- Elle fait gagner du temps, réduit les erreurs et améliore la réactivité.\n- Elle a des limites : processus clair indispensable, jugement humain, maintenance, coût, données personnelles.\n- Zapier, Make et n8n reposent sur les mêmes principes.\n\n## Exercices\n\n### Exercice 1 — Estimer le gain\n\nUne tâche prend 6 minutes et se répète 25 fois par semaine. L'automatiser demande 4 heures de mise en place. Au bout de combien de semaines l'investissement est-il rentabilisé ?\n\n```solution-text\nTemps hebdomadaire : 6 x 25 = 150 minutes, soit 2,5 heures par semaine.\nRentabilisation : 4 / 2,5 = 1,6 semaine, soit environ deux semaines (hors coût de l'abonnement et temps\nde maintenance, à prendre en compte dans le calcul complet).\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "31b37a7d-5a9f-574b-9be7-e34165c3b3e3",
+     "slug": "reperer",
+     "title": "Repérer et cartographier",
+     "summary": "Choisir les tâches, dessiner le scénario.",
+     "content_md": "## Repérer les bonnes tâches\n\nToutes les tâches ne méritent pas d'être automatisées. Les meilleures candidates sont :\n\n- **répétitives** : elles reviennent souvent ;\n- **régulières** : elles suivent toujours les mêmes étapes ;\n- **basées sur des règles** : « si… alors… », sans jugement complexe ;\n- **numériques** : les données sont déjà dans des applications ;\n- **chronophages** ou **sources d'erreurs**.\n\n## La matrice fréquence / effort\n\nLéa liste les tâches répétitives de l'agence et les classe :\n\n| Tâche | Fréquence | Temps | Règles claires | Priorité |\n|---|---|---|---|---|\n| Traitement des demandes de devis | 40/mois | 10 min | Oui | Haute |\n| Classement des factures fournisseurs | 60/mois | 3 min | Oui | Haute |\n| Reporting hebdomadaire | 4/mois | 45 min | Oui | Moyenne |\n| Réponse aux réclamations clients | 5/mois | 30 min | Non (jugement) | À ne pas automatiser entièrement |\n\nElle commence par une tâche **simple** et **visible** : un premier succès convainc l'équipe.\n\n## Cartographier le processus\n\nAvant d'ouvrir l'outil, Léa décrit le processus actuel, étape par étape :\n\n```text\nProcessus « demande de devis » (actuel)\n1. Un prospect remplit le formulaire du site (nom, email, entreprise, besoin, budget)\n2. Léa reçoit un email de notification\n3. Elle copie les informations dans le tableur « Prospects »\n4. Elle envoie un email de confirmation au prospect\n5. Elle prévient le commercial sur la messagerie de l'équipe\n6. Elle crée une tâche « Rappeler sous 48 h » dans l'outil de gestion de projet\n```\n\nElle en profite pour **améliorer** le processus avant de l'automatiser : faut-il vraiment l'email intermédiaire ? Peut-on attribuer automatiquement le commercial selon le type de besoin ?\n\n## Les questions à se poser\n\n- **Quel événement** déclenche le processus ?\n- **Quelles données** circulent, d'où viennent-elles, où vont-elles ?\n- **Quelles décisions** sont prises (si le budget dépasse 10 000 €, prévenir aussi la directrice) ?\n- **Quelles exceptions** peuvent survenir (email invalide, champ vide, doublon) ?\n- **Qui** doit être informé si quelque chose échoue ?\n\n## Le schéma du scénario\n\nLéa dessine le scénario cible sur une feuille avant de le construire :\n\n```text\n[Formulaire soumis]\n      ↓\n[Ajouter une ligne au tableur]\n      ↓\n[Envoyer l'email de confirmation]\n      ↓\n[Budget > 10 000 € ?] ── oui ──→ [Notifier aussi la directrice]\n      ↓\n[Notifier le commercial]\n      ↓\n[Créer la tâche de rappel]\n```\n\nCe schéma sert de référence, de documentation et de base de discussion avec l'équipe.\n\n## À retenir\n\n- Les bonnes candidates sont répétitives, régulières, basées sur des règles, numériques et chronophages.\n- On priorise selon la fréquence, le temps gagné et la clarté des règles ; on commence simple.\n- On cartographie et on améliore le processus avant de l'automatiser.\n- On identifie déclencheur, données, décisions, exceptions et alertes, puis on dessine le scénario.\n\n## Exercices\n\n### Exercice 1 — Évaluer des tâches\n\nIndiquez si chaque tâche est une bonne candidate à l'automatisation : (a) envoyer chaque vendredi le planning de la semaine suivante ; (b) choisir le concept créatif d'une campagne ; (c) enregistrer dans un dossier les pièces jointes des emails contenant « facture ».\n\n```solution-text\n(a) Oui : tâche régulière, à date fixe, avec des données déjà numériques.\n(b) Non : décision créative qui demande du jugement humain (l'IA peut aider à générer des idées, mais le\n    choix reste humain).\n(c) Oui : règle claire (mot-clé, pièce jointe), tâche répétitive et chronophage. Prévoir un contrôle des\n    cas ambigus (emails mal classés).\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "5613550c-b61c-50a5-8671-21b39808113c",
+     "slug": "declencheurs",
+     "title": "Déclencheurs et actions",
+     "summary": "Types de déclencheurs, connexions, mapping.",
+     "content_md": "## Déclencheurs et actions\n\nTout scénario d'automatisation repose sur deux briques :\n\n- le **déclencheur** (trigger) : l'événement qui lance le scénario ;\n- les **actions** : ce que le scénario fait ensuite, dans une ou plusieurs applications.\n\n```text\nDéclencheur : « Nouvelle réponse au formulaire »\nAction 1 : « Ajouter une ligne dans le tableur »\nAction 2 : « Envoyer un email »\nAction 3 : « Publier un message dans un canal »\n```\n\nSelon l'outil, on parle de **Zap** (Zapier), de **scénario** (Make) ou de **workflow** (n8n). Chaque brique s'appelle une étape, un module ou un nœud.\n\n## Les types de déclencheurs\n\n| Type | Fonctionnement | Exemple |\n|---|---|---|\n| **Instantané (webhook)** | L'application prévient l'outil dès que l'événement se produit | Formulaire soumis, paiement reçu |\n| **Par interrogation (polling)** | L'outil vérifie régulièrement s'il y a du nouveau (toutes les 1 à 15 minutes selon l'offre) | Nouvel email, nouvelle ligne dans un tableur |\n| **Planifié** | Le scénario s'exécute à heure fixe | Chaque lundi à 8 h |\n| **Manuel** | On lance le scénario d'un clic | Générer un rapport à la demande |\n\nUn déclencheur par interrogation introduit un **délai** : pour des notifications urgentes, on préfère un déclencheur instantané si l'application le permet.\n\n## Les connexions\n\nPour agir dans une application, l'outil a besoin d'une **connexion** autorisée : Léa se connecte à son compte (souvent via une fenêtre d'autorisation OAuth) ou fournit une **clé d'API**. Bonnes pratiques :\n\n- utiliser un **compte de service** de l'agence plutôt qu'un compte personnel, pour que le scénario ne s'arrête pas quand quelqu'un quitte l'entreprise ;\n- n'accorder que les **autorisations nécessaires** ;\n- ne jamais partager une clé d'API par email ou dans un document public.\n\n## Construire et tester le premier scénario\n\nDans Make, Léa :\n\n1. crée un nouveau scénario et ajoute le module déclencheur du formulaire ;\n2. soumet une **réponse de test** pour que l'outil récupère un exemple de données ;\n3. ajoute le module « tableur – ajouter une ligne » et associe chaque colonne au champ correspondant du formulaire (c'est le **mapping**) ;\n4. ajoute l'envoi d'email en insérant le prénom du prospect dans le texte ;\n5. exécute le scénario **une fois** pour vérifier chaque étape ;\n6. contrôle le résultat : ligne ajoutée, email reçu, message publié ;\n7. **active** le scénario.\n\n## Le mapping des données\n\nLe **mapping** consiste à indiquer, pour chaque champ d'une action, quelle donnée issue d'une étape précédente utiliser. Les données apparaissent sous forme de « variables » ou de « pilules » à glisser : `Prénom`, `Email`, `Budget`. Un mapping incorrect (l'email du commercial au lieu de celui du prospect) est l'erreur la plus fréquente : on vérifie toujours avec une donnée de test réaliste.\n\n## À retenir\n\n- Un scénario = un déclencheur + des actions ; le vocabulaire varie selon l'outil.\n- Déclencheurs instantanés, par interrogation, planifiés ou manuels ; l'interrogation crée un délai.\n- Les connexions utilisent de préférence un compte de service et des autorisations minimales.\n- On teste avec une donnée réaliste, on vérifie le mapping, puis on active.\n\n## Exercices\n\n### Exercice 1 — Décomposer un scénario\n\nDécomposez en déclencheur et actions : « Quand un client signe un devis dans l'outil de signature électronique, créer le projet dans l'outil de gestion de projet, prévenir l'équipe et envoyer la facture d'acompte. »\n\n```solution-text\nDéclencheur : « Document signé » dans l'outil de signature électronique (idéalement instantané, par\nwebhook).\nAction 1 : créer un projet dans l'outil de gestion de projet avec le nom du client et le montant.\nAction 2 : publier un message dans le canal de l'équipe.\nAction 3 : créer et envoyer la facture d'acompte dans l'outil de facturation.\nAvant d'activer, Léa teste avec un document signé fictif et vérifie chaque mapping.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "78860ac1-d343-560c-bf91-f8bf118f0a1c",
+    "title": "Quiz — Penser automatisation",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "adcff05a-d57e-57f1-9ce1-353595f5d66d",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Qu'est-ce que l'automatisation no-code ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c0a09bdc-60ed-50cd-b0ff-28d4c48f5f20",
+        "position": 1,
+        "label": "Programmer une application"
+       },
+       {
+        "id": "b7a14db3-e902-53a2-a40d-7e5d518d185a",
+        "position": 2,
+        "label": "Relier des applications avec des outils visuels pour exécuter des tâches répétitives"
+       },
+       {
+        "id": "d9888447-3324-534d-a87e-4aa20c60e5e6",
+        "position": 3,
+        "label": "Supprimer des applications"
+       },
+       {
+        "id": "95fe6623-7446-5ad0-a934-efdae78893c0",
+        "position": 4,
+        "label": "Recruter un développeur"
+       }
+      ],
+      "correct": [
+       "b7a14db3-e902-53a2-a40d-7e5d518d185a"
+      ],
+      "explanation": "Zapier, Make et n8n permettent d'automatiser sans écrire de code."
+     },
+     {
+      "id": "7eda471d-f48c-5021-9acc-16041f658b5d",
+      "position": 2,
+      "kind": "multiple",
+      "prompt": "Quels sont des bénéfices de l'automatisation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c024b579-9ad2-5b03-81c4-10ae78da882e",
+        "position": 1,
+        "label": "Du temps libéré"
+       },
+       {
+        "id": "f3494005-1936-5f45-8e4b-444a4685bcbe",
+        "position": 2,
+        "label": "Moins d'erreurs de recopie"
+       },
+       {
+        "id": "866d27be-c35d-560e-8a0c-ab6044ff0a11",
+        "position": 3,
+        "label": "Une meilleure réactivité"
+       },
+       {
+        "id": "c5cd9e9a-86f0-5070-a61e-8b1744eac8f0",
+        "position": 4,
+        "label": "L'absence totale de maintenance"
+       }
+      ],
+      "correct": [
+       "c024b579-9ad2-5b03-81c4-10ae78da882e",
+       "f3494005-1936-5f45-8e4b-444a4685bcbe",
+       "866d27be-c35d-560e-8a0c-ab6044ff0a11"
+      ],
+      "explanation": "Une automatisation doit toujours être surveillée et maintenue."
+     },
+     {
+      "id": "c0fee5e6-9237-5ec4-89f9-1d19b97c2347",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que se passe-t-il si l'on automatise un processus confus ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "14aaf61d-1f67-5779-9523-f4263b954b84",
+        "position": 1,
+        "label": "Il devient clair"
+       },
+       {
+        "id": "eea702cd-8190-511c-9f36-b2f1c0e78b6f",
+        "position": 2,
+        "label": "Il reste confus et ses erreurs se multiplient plus vite"
+       },
+       {
+        "id": "69e030e8-e35c-5f8b-9333-62c0a699d0f0",
+        "position": 3,
+        "label": "Il disparaît"
+       },
+       {
+        "id": "2fe4eb72-874c-5e19-9d08-3ec35f2bf884",
+        "position": 4,
+        "label": "Il devient gratuit"
+       }
+      ],
+      "correct": [
+       "eea702cd-8190-511c-9f36-b2f1c0e78b6f"
+      ],
+      "explanation": "On clarifie et on améliore le processus avant de l'automatiser."
+     },
+     {
+      "id": "66fbb926-3754-5998-a03a-702821bfe400",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quel outil est open source et auto-hébergeable ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "333c310e-3ba6-52b2-8843-2069dc515091",
+        "position": 1,
+        "label": "Zapier"
+       },
+       {
+        "id": "851ae774-6356-506e-a334-9467307fd195",
+        "position": 2,
+        "label": "n8n"
+       },
+       {
+        "id": "75fcc23c-f3bc-579f-8156-545a0f308757",
+        "position": 3,
+        "label": "Un tableur"
+       },
+       {
+        "id": "7333b378-ff3d-591e-8743-4c18f4c5cbc2",
+        "position": 4,
+        "label": "Une messagerie"
+       }
+      ],
+      "correct": [
+       "851ae774-6356-506e-a334-9467307fd195"
+      ],
+      "explanation": "L'auto-hébergement transfère toutefois la responsabilité de la sécurité à l'entreprise."
+     },
+     {
+      "id": "8c0899ad-710c-5084-8b1b-371dd38d1165",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quelle tâche se prête mal à une automatisation complète ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "930f3ad7-a6e8-5911-b376-3852aed0031a",
+        "position": 1,
+        "label": "Classer des factures reçues par email"
+       },
+       {
+        "id": "53d3dc0c-defd-5bd4-8c97-1bbb20d1447a",
+        "position": 2,
+        "label": "Répondre à une réclamation délicate"
+       },
+       {
+        "id": "611b1d4b-c5a3-540a-be5a-ffe345988a15",
+        "position": 3,
+        "label": "Envoyer un rapport hebdomadaire"
+       },
+       {
+        "id": "d0a0de3e-fb9f-556e-8cd6-556537a1a574",
+        "position": 4,
+        "label": "Enregistrer un formulaire"
+       }
+      ],
+      "correct": [
+       "53d3dc0c-defd-5bd4-8c97-1bbb20d1447a"
+      ],
+      "explanation": "Elle demande du jugement humain ; l'automatisation peut seulement aider."
+     },
+     {
+      "id": "d3be99b7-ab2a-50eb-8f0b-75b9c950eb3d",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Par quoi commencer pour réussir sa première automatisation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2cfad3a2-a8da-58d9-88c7-38dccf218dba",
+        "position": 1,
+        "label": "Le scénario le plus complexe"
+       },
+       {
+        "id": "a39d1569-c4c4-5c4a-889f-71cee74830a8",
+        "position": 2,
+        "label": "Une tâche simple et visible"
+       },
+       {
+        "id": "ff0cabce-a50a-59c3-a227-29a2f97ea107",
+        "position": 3,
+        "label": "Toutes les tâches à la fois"
+       },
+       {
+        "id": "ab4c1a64-b203-5115-afe7-347b339ac5d5",
+        "position": 4,
+        "label": "Aucune tâche"
+       }
+      ],
+      "correct": [
+       "a39d1569-c4c4-5c4a-889f-71cee74830a8"
+      ],
+      "explanation": "Un premier succès convainc l'équipe."
+     },
+     {
+      "id": "39f168ab-7a8c-5817-bcb0-aefa1840f58c",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Que faire avant d'ouvrir l'outil d'automatisation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8e3e93ce-9265-5125-bcd3-3588d702d077",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "3bcb4a56-477a-587b-8a55-c089f35b9aef",
+        "position": 2,
+        "label": "Cartographier le processus et dessiner le scénario"
+       },
+       {
+        "id": "d092aca3-6f41-5922-843c-b84eaaa7a2b1",
+        "position": 3,
+        "label": "Acheter l'offre la plus chère"
+       },
+       {
+        "id": "58452186-b31a-5bd2-9765-c8696046260a",
+        "position": 4,
+        "label": "Supprimer le tableur"
+       }
+      ],
+      "correct": [
+       "3bcb4a56-477a-587b-8a55-c089f35b9aef"
+      ],
+      "explanation": "Le schéma sert aussi de documentation."
+     },
+     {
+      "id": "9bd50bbb-a430-56e6-8a81-5bebe395bb17",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un déclencheur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a0fc07fc-e54e-5d74-be28-f49abbc5688a",
+        "position": 1,
+        "label": "Une action finale"
+       },
+       {
+        "id": "c83fda6f-4ac6-5a7a-95b2-55bc49398fd5",
+        "position": 2,
+        "label": "L'événement qui lance le scénario"
+       },
+       {
+        "id": "5c25b020-2665-5857-bf5c-17f00fc8ba5f",
+        "position": 3,
+        "label": "Un tableur"
+       },
+       {
+        "id": "0553d4a6-131c-5fdb-bcd6-ded1d1cc7eeb",
+        "position": 4,
+        "label": "Une erreur"
+       }
+      ],
+      "correct": [
+       "c83fda6f-4ac6-5a7a-95b2-55bc49398fd5"
+      ],
+      "explanation": "Les actions s'exécutent ensuite, dans une ou plusieurs applications."
+     },
+     {
+      "id": "07954260-8c3e-56fa-b540-953f2bc83c7b",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quel est l'inconvénient d'un déclencheur par interrogation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7b6335f7-d8fb-5561-8e4a-ddec7b2890ec",
+        "position": 1,
+        "label": "Il est impossible à configurer"
+       },
+       {
+        "id": "ba36b82e-95fc-547b-b9cc-d653e19e237f",
+        "position": 2,
+        "label": "Il introduit un délai"
+       },
+       {
+        "id": "47d4fb5d-f2ce-5174-9afc-282312ae5edf",
+        "position": 3,
+        "label": "Il coûte toujours plus cher"
+       },
+       {
+        "id": "5670a645-4d7a-5e0e-8d3b-a58d9fd0c341",
+        "position": 4,
+        "label": "Il ne fonctionne que la nuit"
+       }
+      ],
+      "correct": [
+       "ba36b82e-95fc-547b-b9cc-d653e19e237f"
+      ],
+      "explanation": "L'outil vérifie à intervalles réguliers ; un webhook réagit instantanément."
+     },
+     {
+      "id": "30e3749e-e059-5d1e-8e8a-3b75726dd4bf",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Il vaut mieux connecter les applications avec un compte de service de l'entreprise plutôt qu'un compte personnel.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "74b91273-d982-5f2d-b451-42add8595cd0",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "073bff98-958f-5d11-82a8-8ca387cb2688",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "74b91273-d982-5f2d-b451-42add8595cd0"
+      ],
+      "explanation": "Vrai : le scénario ne s'arrête pas quand une personne quitte l'entreprise."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2c4c784e-23f0-5004-aef9-c7604f73bc06",
+   "position": 2,
+   "title": "Manipuler les données",
+   "description": "Types de données, conditions, routeurs et boucles.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "d4afd1dc-c342-5b64-8d61-1c5595e83dd7",
+     "slug": "donnees",
+     "title": "Les données qui circulent",
+     "summary": "Types, JSON, transformations.",
+     "content_md": "## Les données qui circulent\n\nUn scénario fait circuler des **données** d'une étape à l'autre. Les comprendre permet d'éviter la plupart des erreurs.\n\n## Les types de données\n\n| Type | Exemples | Pièges |\n|---|---|---|\n| Texte | Nom, email, description | Espaces en trop, majuscules incohérentes |\n| Nombre | Budget, quantité | « 10 000 € » est un texte, pas un nombre |\n| Date et heure | Date de la demande | Formats différents (25/12/2026 ou 2026-12-25), fuseaux horaires |\n| Booléen | Vrai / faux (case cochée) | Représenté parfois par « oui », « true », « 1 » |\n| Tableau (liste) | Plusieurs pièces jointes, plusieurs lignes de commande | Nécessite une boucle pour traiter chaque élément |\n| Objet (collection) | Un contact avec ses champs | Accès aux champs imbriqués |\n\n## Le format JSON\n\nLes applications échangent souvent leurs données au format **JSON**, que les outils no-code affichent de façon lisible :\n\n```json\n{\n  \"prenom\": \"Marc\",\n  \"email\": \"marc@exemple.fr\",\n  \"entreprise\": \"Boulangerie Dupin\",\n  \"budget\": 8500,\n  \"services\": [\"Logo\", \"Site web\"]\n}\n```\n\nIci, `budget` est un nombre et `services` est un tableau de deux éléments. Savoir lire ce format aide à comprendre ce que contient chaque étape.\n\n## Inspecter les exécutions\n\nChaque outil permet de voir, pour chaque exécution, les **données d'entrée et de sortie** de chaque étape. C'est le premier réflexe en cas de problème : Léa ouvre l'historique, clique sur l'étape et vérifie ce qui est réellement passé.\n\n## Les fonctions de transformation\n\nLes outils proposent des **fonctions** pour transformer les données sans code. Exemples typiques (la syntaxe exacte varie selon l'outil) :\n\n```text\nMettre en majuscule la première lettre :   capitalize(prenom)        → « Marc »\nMettre en minuscules :                     lower(email)              → « marc@exemple.fr »\nSupprimer les espaces en trop :            trim(entreprise)\nFormater une date :                        formatDate(date; \"DD/MM/YYYY\")\nAdditionner :                              budget * 1.2              → montant TTC\nRemplacer :                                replace(telephone; \" \"; \"\")\nValeur par défaut si vide :                ifempty(entreprise; \"Particulier\")\n```\n\nZapier propose des étapes « Formatter » dédiées ; Make et n8n offrent des fonctions directement dans les champs, et n8n permet aussi des expressions plus avancées.\n\n## Nettoyer les données en entrée\n\nLes données saisies par des humains sont souvent imparfaites : majuscules aléatoires, espaces, numéros de téléphone sous différents formats. Léa nettoie les données **dès le début** du scénario, pour que toutes les étapes suivantes reçoivent des valeurs propres. Elle ajoute aussi des **validations** au formulaire lui-même (champ email au bon format, budget numérique).\n\n## Les dates et les fuseaux horaires\n\nLes dates sont une source fréquente d'erreurs : une demande envoyée le 31 décembre à 23 h 30 en France peut apparaître le 31 à 22 h 30 en temps universel (UTC). On vérifie le **fuseau horaire** paramétré dans l'outil et dans chaque application connectée (Europe/Paris).\n\n## À retenir\n\n- Les données ont des types (texte, nombre, date, booléen, tableau, objet) aux pièges différents.\n- Le format JSON structure les données échangées ; l'historique des exécutions montre ce qui passe réellement.\n- Les fonctions de transformation nettoient, formatent et calculent sans code.\n- On nettoie les données dès l'entrée et on vérifie les fuseaux horaires.\n\n## Exercices\n\n### Exercice 1 — Nettoyer des données\n\nUn prospect a saisi « mARC », « Marc@Exemple.FR » et « 06 12 34 56 78 ». Indiquez les transformations à appliquer pour obtenir un prénom, un email et un téléphone propres.\n\n```solution-text\nPrénom : passer en minuscules puis mettre la première lettre en majuscule → « Marc ».\nEmail : supprimer les espaces et passer en minuscules → « marc@exemple.fr ».\nTéléphone : supprimer les espaces → « 0612345678 » (ou le convertir au format international « +33612345678 »\nsi l'outil de destination l'exige).\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "1431cf97-50db-55a4-97c7-079f1fe8d17d",
+     "slug": "conditions",
+     "title": "Conditions et filtres",
+     "summary": "Filtres, routeurs, doublons.",
+     "content_md": "## Les conditions et les filtres\n\nUn scénario ne doit pas toujours faire la même chose. Les **filtres** et les **conditions** permettent d'adapter le comportement selon les données.\n\n## Les filtres\n\nUn **filtre** laisse passer les données seulement si une condition est remplie ; sinon, le scénario s'arrête (pour cette exécution).\n\n```text\nFiltre : « Budget est supérieur ou égal à 2 000 »\n→ Les demandes inférieures ne sont pas transmises au commercial\n```\n\nLes opérateurs courants : égal à, différent de, contient, ne contient pas, commence par, supérieur, inférieur, existe, est vide, et pour les dates : avant, après.\n\nOn combine les conditions avec **ET** (toutes doivent être vraies) et **OU** (au moins une doit être vraie) :\n\n```text\n(Type de projet = « Site web » ET Budget ≥ 5 000) OU Client existant = vrai\n```\n\n## Les chemins et routeurs\n\nPour faire des choses **différentes** selon les cas, on crée plusieurs branches :\n\n- Zapier : les **Paths** ;\n- Make : le **Router**, avec un filtre sur chaque route ;\n- n8n : les nœuds **IF** et **Switch**.\n\n```text\n[Formulaire soumis]\n       ↓\n   [Routeur]\n   ├── Route 1 : Type = « Identité visuelle » → notifier Inès (directrice artistique)\n   ├── Route 2 : Type = « Site web » → notifier Hugo (chef de projet web)\n   ├── Route 3 : Type = « Réseaux sociaux » → notifier Sarah (social media)\n   └── Route de repli : autre → notifier Léa pour attribution manuelle\n```\n\nLa **route de repli** (fallback) traite les cas imprévus : sans elle, une demande atypique serait silencieusement ignorée.\n\n## Éviter les doublons\n\nUn prospect peut remplir deux fois le formulaire. Avant d'ajouter une ligne, Léa **recherche** si l'email existe déjà dans le tableur :\n\n```text\n[Rechercher une ligne où Email = email du formulaire]\n    ├── Trouvée → mettre à jour la ligne (nouvelle date, nouveau besoin)\n    └── Non trouvée → ajouter une nouvelle ligne\n```\n\nCe motif « rechercher puis créer ou mettre à jour » (parfois appelé upsert) est l'un des plus utiles en automatisation.\n\n## Les données manquantes\n\nQue se passe-t-il si un champ facultatif est vide ? Une action peut échouer ou produire un résultat étrange (« Bonjour , »). Léa prévoit :\n\n- des **valeurs par défaut** (« Bonjour » sans prénom si le champ est vide) ;\n- des **filtres** « existe » avant les étapes qui exigent une donnée ;\n- des champs **obligatoires** dans le formulaire.\n\n## Tester tous les cas\n\nChaque branche doit être testée avec une donnée qui l'active, y compris la route de repli et les cas limites (budget exactement égal à 2 000, champ vide, caractères spéciaux dans le nom).\n\n## À retenir\n\n- Un filtre laisse passer les données si une condition est remplie ; ET et OU combinent les conditions.\n- Routeurs, Paths, IF et Switch créent des branches ; une route de repli traite les cas imprévus.\n- Le motif « rechercher puis créer ou mettre à jour » évite les doublons.\n- On prévoit les données manquantes et on teste chaque branche et chaque cas limite.\n\n## Exercices\n\n### Exercice 1 — Écrire une condition\n\nLéa veut prévenir la directrice uniquement pour les demandes de plus de 10 000 € ou provenant d'un client existant, à condition que le formulaire ne soit pas marqué « test ». Écrivez la condition.\n\n```solution-text\n(Budget > 10 000 OU Client existant = vrai) ET Formulaire de test = faux.\nLes parenthèses sont essentielles : sans elles, la condition « ET Formulaire de test = faux » ne\ns'appliquerait qu'à une partie de l'expression, selon l'outil.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "3571abcb-3de0-52bf-9d30-82a8ced78154",
+     "slug": "boucles",
+     "title": "Boucles et listes",
+     "summary": "Itérateurs, agrégateurs, délais.",
+     "content_md": "## Les boucles et les listes\n\nCertaines données arrivent sous forme de **listes** : plusieurs pièces jointes dans un email, plusieurs lignes dans un tableur, plusieurs produits dans une commande. Pour traiter chaque élément, on utilise une **boucle**.\n\n## Itérer sur une liste\n\n- Make : l'**Iterator** découpe un tableau en éléments traités un par un ; l'**Aggregator** les rassemble ensuite.\n- Zapier : l'étape **Looping**.\n- n8n : traite nativement chaque élément ; le nœud **Loop Over Items** (ou Split in Batches) gère les lots.\n\n```text\n[Email reçu avec pièces jointes]\n       ↓\n[Itérateur sur les pièces jointes]\n       ↓  (pour chaque pièce jointe)\n[Filtre : type = PDF]\n       ↓\n[Enregistrer dans le dossier « Factures / 2027 »]\n       ↓\n[Agrégateur : liste des fichiers enregistrés]\n       ↓\n[Envoyer un récapitulatif à la comptabilité]\n```\n\n## Les opérations groupées\n\nLes opérations comptent dans la facturation des outils : traiter 500 lignes une par une peut coûter cher et dépasser les limites des applications (**quotas d'API**). Quand c'est possible, on utilise des actions **groupées** (ajouter plusieurs lignes en une fois) ou on traite par **lots**.\n\n## Les scénarios planifiés sur des listes\n\nLe reporting hebdomadaire de Léa fonctionne ainsi :\n\n```text\n[Chaque lundi à 8 h]\n       ↓\n[Rechercher les lignes du tableur « Prospects » créées depuis 7 jours]\n       ↓\n[Agréger : nombre de demandes, budget total, répartition par type]\n       ↓\n[Mettre en forme un message]\n       ↓\n[Envoyer dans le canal « direction »]\n```\n\nLe message obtenu :\n\n```text\nBilan de la semaine\n- 11 demandes de devis (budget total : 63 500 €)\n- Identité visuelle : 4 / Site web : 5 / Réseaux sociaux : 2\n- 3 demandes > 10 000 €\n```\n\n## Les délais et la planification\n\nCertaines actions doivent attendre : relancer un prospect **trois jours** après l'envoi d'un devis s'il n'a pas répondu. Les outils proposent des étapes de **délai** (Delay, Sleep, Wait). Pour des délais longs, il est souvent plus robuste d'enregistrer une **date de relance** dans le tableur et d'utiliser un scénario planifié quotidien qui traite les relances du jour : si le scénario est modifié entre-temps, aucune relance n'est perdue.\n\n## Les sous-scénarios\n\nQuand une même séquence est utilisée dans plusieurs scénarios (envoyer une notification formatée, journaliser une erreur), on peut la placer dans un **sous-scénario** appelé par les autres (via un webhook ou une fonction dédiée de l'outil). Les modifications se font alors en un seul endroit.\n\n## Les limites de volume\n\nLes outils limitent souvent la durée d'une exécution, la taille des fichiers et le nombre d'opérations. Les applications connectées limitent aussi le nombre de requêtes par minute. Pour les gros volumes, on découpe le traitement en lots et on surveille la consommation.\n\n## À retenir\n\n- Une boucle traite chaque élément d'une liste ; un agrégateur rassemble les résultats.\n- Les actions groupées et le traitement par lots réduisent les coûts et respectent les quotas.\n- Pour les délais longs, une date enregistrée et un scénario planifié quotidien sont plus robustes.\n- Les sous-scénarios mutualisent les séquences répétées ; on surveille les limites de volume.\n\n## Exercices\n\n### Exercice 1 — Concevoir une relance\n\nConcevez un scénario qui relance par email les prospects ayant reçu un devis il y a au moins 5 jours sans réponse, une seule fois.\n\n```solution-text\n1. Lors de l'envoi du devis, enregistrer dans le tableur la date d'envoi et le statut « Devis envoyé ».\n2. Scénario planifié chaque jour à 9 h : rechercher les lignes où statut = « Devis envoyé », date d'envoi\n   ≤ aujourd'hui - 5 jours et colonne « Relancé » vide.\n3. Itérer sur les lignes trouvées : envoyer l'email de relance personnalisé.\n4. Mettre à jour chaque ligne : « Relancé » = date du jour (ce qui garantit une seule relance).\n5. Agréger et envoyer au commercial la liste des prospects relancés.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "cf479504-85f7-5fe4-827e-93b597f12380",
+    "title": "Quiz — Manipuler les données",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "b769b6c7-d185-5b99-a66a-d552cb3fb2a5",
+      "position": 1,
+      "kind": "single",
+      "prompt": "« 10 000 € » saisi dans un champ texte est :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cb102fe4-2349-5514-9e78-cd8b183d5e16",
+        "position": 1,
+        "label": "Un nombre"
+       },
+       {
+        "id": "18b2b842-f3be-5222-83e0-c42dcdeb60ed",
+        "position": 2,
+        "label": "Un texte qu'il faut convertir avant de calculer"
+       },
+       {
+        "id": "dd05df7d-3850-5b4f-8553-ba093098fd10",
+        "position": 3,
+        "label": "Une date"
+       },
+       {
+        "id": "4cd5045f-c017-5568-881f-81c19a2c0a1c",
+        "position": 4,
+        "label": "Un booléen"
+       }
+      ],
+      "correct": [
+       "18b2b842-f3be-5222-83e0-c42dcdeb60ed"
+      ],
+      "explanation": "Les types de données sont une source fréquente d'erreurs."
+     },
+     {
+      "id": "1cabd565-81c3-5e62-b9d8-ca860803976d",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quel est le premier réflexe en cas de problème dans un scénario ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "499d7021-4167-542c-a545-e99436947231",
+        "position": 1,
+        "label": "Le supprimer"
+       },
+       {
+        "id": "2a28755a-f1d3-5111-86b0-52e18f6b421f",
+        "position": 2,
+        "label": "Inspecter les données d'entrée et de sortie de l'exécution"
+       },
+       {
+        "id": "d5b5f7b6-abbe-5e86-b762-ed7a42cd6c4b",
+        "position": 3,
+        "label": "Changer d'outil"
+       },
+       {
+        "id": "dd62530d-b279-5840-802e-563bd4356b1e",
+        "position": 4,
+        "label": "Attendre"
+       }
+      ],
+      "correct": [
+       "2a28755a-f1d3-5111-86b0-52e18f6b421f"
+      ],
+      "explanation": "L'historique montre ce qui est réellement passé à chaque étape."
+     },
+     {
+      "id": "3caafd21-ce3c-51e5-ad94-56e7e920e8fb",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Pourquoi nettoyer les données dès le début du scénario ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "49dcbb9a-3d63-5e91-8a61-dea4fccd23e1",
+        "position": 1,
+        "label": "Par esthétique"
+       },
+       {
+        "id": "ee57d68a-6b15-5575-a308-d51eb1f815e0",
+        "position": 2,
+        "label": "Pour que toutes les étapes suivantes reçoivent des valeurs propres"
+       },
+       {
+        "id": "b1269297-4ff5-5ecc-a777-5d6c4b9d02c4",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "f6fa0e3b-6794-5738-b60f-f4238e4856f4",
+        "position": 4,
+        "label": "Pour ralentir le scénario"
+       }
+      ],
+      "correct": [
+       "ee57d68a-6b15-5575-a308-d51eb1f815e0"
+      ],
+      "explanation": "Majuscules, espaces et formats variés sont fréquents dans les saisies humaines."
+     },
+     {
+      "id": "7218c71d-ef5a-55a3-98b7-114a7bac79a5",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que fait un filtre ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7a1d756c-bb4d-50e8-aa91-6c3211bdf06c",
+        "position": 1,
+        "label": "Il supprime des données"
+       },
+       {
+        "id": "e0c77e44-887b-50e3-a120-1e9aff553ad1",
+        "position": 2,
+        "label": "Il laisse passer les données seulement si une condition est remplie"
+       },
+       {
+        "id": "5b395647-7e41-5880-920a-46d884eed3ad",
+        "position": 3,
+        "label": "Il traduit le texte"
+       },
+       {
+        "id": "0b2fccb5-8c28-5682-a752-885f7abe6ba3",
+        "position": 4,
+        "label": "Il crée un tableur"
+       }
+      ],
+      "correct": [
+       "e0c77e44-887b-50e3-a120-1e9aff553ad1"
+      ],
+      "explanation": "Sinon, le scénario s'arrête pour cette exécution."
+     },
+     {
+      "id": "95843d5c-a883-5f58-9e6b-6e34820cb9f1",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Avec l'opérateur ET :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e6407f53-91f8-531b-b49b-8be852935afe",
+        "position": 1,
+        "label": "Une seule condition suffit"
+       },
+       {
+        "id": "f904d04d-933f-5865-ba50-c05b81d8017a",
+        "position": 2,
+        "label": "Toutes les conditions doivent être vraies"
+       },
+       {
+        "id": "b6676d73-4dcb-512f-ac4b-055df37074a8",
+        "position": 3,
+        "label": "Aucune condition ne compte"
+       },
+       {
+        "id": "127cca8a-2975-5395-95d7-67c637fc0917",
+        "position": 4,
+        "label": "Les conditions s'annulent"
+       }
+      ],
+      "correct": [
+       "f904d04d-933f-5865-ba50-c05b81d8017a"
+      ],
+      "explanation": "Avec OU, au moins une condition doit être vraie."
+     },
+     {
+      "id": "59549e1f-a4f8-5157-a0a3-d9d59f49080e",
+      "position": 6,
+      "kind": "single",
+      "prompt": "À quoi sert une route de repli dans un routeur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cf8a6bd1-7c61-5ab8-8cd1-4cad54e2cbab",
+        "position": 1,
+        "label": "À accélérer le scénario"
+       },
+       {
+        "id": "6b61c27d-5c0d-548b-af6a-4a117e1e4d4a",
+        "position": 2,
+        "label": "À traiter les cas imprévus"
+       },
+       {
+        "id": "b5e66a03-5dbb-5d21-8ef0-c0c7664d82ba",
+        "position": 3,
+        "label": "À supprimer les données"
+       },
+       {
+        "id": "f2e121c0-bef9-5922-b7c6-a9007d4bd218",
+        "position": 4,
+        "label": "À rien"
+       }
+      ],
+      "correct": [
+       "6b61c27d-5c0d-548b-af6a-4a117e1e4d4a"
+      ],
+      "explanation": "Sans elle, une donnée atypique serait silencieusement ignorée."
+     },
+     {
+      "id": "8c1f39dc-9608-5442-96e2-6e5840487c4f",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment éviter les doublons dans un tableur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "300a9805-9aa6-5033-9e9f-3b7cbb95fa19",
+        "position": 1,
+        "label": "Ajouter systématiquement une ligne"
+       },
+       {
+        "id": "21ab7738-56a3-5a5e-baca-22c1495d2db7",
+        "position": 2,
+        "label": "Rechercher d'abord, puis créer ou mettre à jour"
+       },
+       {
+        "id": "5696d27f-ccde-52bf-b013-316b6e37c86a",
+        "position": 3,
+        "label": "Supprimer le tableur chaque jour"
+       },
+       {
+        "id": "04349c60-e156-5587-a84f-bfcb39076e08",
+        "position": 4,
+        "label": "Désactiver le scénario"
+       }
+      ],
+      "correct": [
+       "21ab7738-56a3-5a5e-baca-22c1495d2db7"
+      ],
+      "explanation": "C'est le motif « rechercher puis créer ou mettre à jour »."
+     },
+     {
+      "id": "97191737-017e-54c3-8c59-160cc6ae2954",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un itérateur ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "ad2b9fb7-81bf-542e-befc-bd34b5bdbcc5",
+        "position": 1,
+        "label": "Un déclencheur"
+       },
+       {
+        "id": "a0036710-cbfd-5e31-85f8-18d631d78883",
+        "position": 2,
+        "label": "Un module qui traite un par un les éléments d'une liste"
+       },
+       {
+        "id": "6f9df787-3c50-52d3-bad7-4a3b48ed8b3e",
+        "position": 3,
+        "label": "Un tableur"
+       },
+       {
+        "id": "8d7f50b6-c236-55f6-b1e4-604575df9fed",
+        "position": 4,
+        "label": "Une alerte"
+       }
+      ],
+      "correct": [
+       "a0036710-cbfd-5e31-85f8-18d631d78883"
+      ],
+      "explanation": "Un agrégateur rassemble ensuite les résultats."
+     },
+     {
+      "id": "2779062b-e6f8-5809-a5a3-06fa3617bd4a",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Pour une relance à 5 jours, quelle approche est la plus robuste ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "0eac768b-785b-5c42-82a5-404fdd87f56d",
+        "position": 1,
+        "label": "Une étape d'attente de 5 jours"
+       },
+       {
+        "id": "4931cbca-d653-59d4-809c-77d1cc64ac9d",
+        "position": 2,
+        "label": "Enregistrer une date de relance et utiliser un scénario planifié quotidien"
+       },
+       {
+        "id": "e770b41a-5582-589e-8da3-1c9222bee2aa",
+        "position": 3,
+        "label": "Relancer à la main"
+       },
+       {
+        "id": "0a93e19a-8255-5527-9aaa-53b79642548f",
+        "position": 4,
+        "label": "Ne jamais relancer"
+       }
+      ],
+      "correct": [
+       "4931cbca-d653-59d4-809c-77d1cc64ac9d"
+      ],
+      "explanation": "Si le scénario est modifié entre-temps, aucune relance n'est perdue."
+     },
+     {
+      "id": "05d76dea-42c1-5ce2-87ce-507b2961f13c",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Comment réduire la consommation d'opérations ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "31d3872e-c7c1-58ca-8136-2b903bd3809a",
+        "position": 1,
+        "label": "Placer les filtres tôt"
+       },
+       {
+        "id": "06b4c372-2d44-5b31-b6c7-309549d52b93",
+        "position": 2,
+        "label": "Utiliser des actions groupées"
+       },
+       {
+        "id": "590930b6-8072-57da-85a4-66d92bae9ca7",
+        "position": 3,
+        "label": "Traiter par lots"
+       },
+       {
+        "id": "9d4a6c8d-0c25-5120-b4c6-2e52f190b5fe",
+        "position": 4,
+        "label": "Multiplier les étapes inutiles"
+       }
+      ],
+      "correct": [
+       "31d3872e-c7c1-58ca-8136-2b903bd3809a",
+       "06b4c372-2d44-5b31-b6c7-309549d52b93",
+       "590930b6-8072-57da-85a4-66d92bae9ca7"
+      ],
+      "explanation": "Les opérations comptent dans la facturation et les quotas d'API."
+     }
+    ]
+   }
+  },
+  {
+   "id": "e9fc4cec-21ba-52cf-a6bd-1aa815e8b95d",
+   "position": 3,
+   "title": "Connecter ses outils",
+   "description": "Formulaires, tableurs, emails, messageries, webhooks et API.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "7de09a21-a5cb-58b6-8adf-95f39ddac878",
+     "slug": "formulaires",
+     "title": "Formulaires et tableurs",
+     "summary": "Structurer, déclencher, mettre à jour.",
+     "content_md": "## Formulaires et tableurs\n\nLes **formulaires** (Google Forms, Typeform, Tally, formulaires du site) et les **tableurs** (Google Sheets, Excel en ligne, Airtable) sont au cœur de la plupart des automatisations de petites structures : le formulaire collecte, le tableur stocke.\n\n## Bien concevoir le formulaire\n\nUn formulaire bien conçu facilite l'automatisation :\n\n- des **champs structurés** (liste déroulante pour le type de projet plutôt qu'un champ libre) ;\n- des **validations** (format email, nombre pour le budget) ;\n- des champs **obligatoires** pour les données indispensables ;\n- un **identifiant** caché éventuel (source de la campagne) ;\n- une **case de consentement** et un lien vers la politique de confidentialité, conformément au RGPD.\n\n## Structurer le tableur comme une base\n\nUn tableur qui sert de base de données doit respecter quelques règles :\n\n```text\n- Une ligne = un enregistrement (un prospect)\n- Une colonne = un champ, avec un titre unique et stable sur la première ligne\n- Pas de cellules fusionnées, pas de lignes vides, pas de totaux au milieu des données\n- Une colonne identifiant unique (email ou numéro)\n- Une colonne date de création et une colonne statut\n- Les calculs et graphiques dans un autre onglet\n```\n\nRenommer ou déplacer une colonne utilisée par un scénario peut le **casser** : Léa protège la ligne de titres et prévient l'équipe.\n\n## Airtable et les bases no-code\n\nDes outils comme **Airtable** (ou des équivalents) combinent la simplicité d'un tableur et la rigueur d'une base de données : types de champs (date, email, liste, pièce jointe), liens entre tables (un client a plusieurs projets), vues filtrées, formulaires intégrés et automatisations natives. Pour des données plus structurées, Léa migre son suivi des prospects vers une base de ce type.\n\n## Les opérations courantes\n\n| Opération | Usage |\n|---|---|\n| Ajouter une ligne | Enregistrer une nouvelle demande |\n| Rechercher une ligne | Vérifier l'existence d'un prospect |\n| Mettre à jour une ligne | Changer un statut, ajouter une date |\n| Déclencher sur nouvelle ligne | Lancer un scénario quand une ligne est ajoutée |\n| Déclencher sur ligne modifiée | Réagir au passage d'un statut à « Gagné » |\n\n## Le déclencheur « ligne modifiée »\n\nC'est un déclencheur puissant mais délicat : une modification manuelle anodine peut relancer le scénario. Léa ajoute un **filtre** précis (le statut vient de passer à « Gagné » et la colonne « Projet créé » est vide) et met à jour cette colonne à la fin du scénario, pour ne pas créer deux projets.\n\n## Exemple complet\n\n```text\n[Nouvelle réponse au formulaire « Demande de devis »]\n   ↓\n[Nettoyer prénom, email, téléphone]\n   ↓\n[Rechercher dans « Prospects » par email]\n   ├── trouvé → mettre à jour (date, besoin, budget)\n   └── non trouvé → créer la ligne (statut « Nouveau »)\n   ↓\n[Routeur selon le type de projet → notifier le bon responsable]\n```\n\n## À retenir\n\n- Le formulaire collecte, le tableur stocke : ils sont au cœur des automatisations simples.\n- Un formulaire structuré et validé facilite l'automatisation ; le consentement RGPD est recueilli.\n- Le tableur suit les règles d'une base : une ligne par enregistrement, titres stables, identifiant unique.\n- Le déclencheur « ligne modifiée » exige des filtres précis pour éviter les exécutions en double.\n\n## Exercices\n\n### Exercice 1 — Corriger un tableur\n\nLe tableur de suivi de l'agence contient des cellules fusionnées par mois, des totaux en bas de chaque mois et des titres de colonnes qui changent selon les onglets. Proposez une structure adaptée à l'automatisation.\n\n```solution-text\nUn seul onglet « Données » avec une ligne par prospect et des colonnes fixes : ID, date de création,\nprénom, nom, email, entreprise, type de projet, budget, statut, responsable, date de relance.\nPas de fusion ni de totaux dans cet onglet ; le mois se déduit de la date de création.\nUn onglet « Synthèse » séparé calcule les totaux par mois avec des formules ou un tableau croisé\ndynamique. La ligne de titres est protégée.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "c1641881-3d1c-5e87-a97e-22670b8af8a8",
+     "slug": "emails",
+     "title": "Emails et messageries",
+     "summary": "Envois, délivrabilité, notifications.",
+     "content_md": "## Emails et messageries\n\nL'**email** et les **messageries d'équipe** (Slack, Microsoft Teams, Google Chat) sont les canaux les plus utilisés dans les automatisations : pour notifier, confirmer, relancer ou collecter des informations.\n\n## Envoyer des emails automatiques\n\nPour les emails envoyés aux clients, Léa veille à :\n\n- **personnaliser** : prénom, nom de l'entreprise, détails de la demande ;\n- utiliser une **adresse d'expédition** professionnelle et cohérente (par exemple contact@studiokanoa.fr) ;\n- soigner le **contenu** : clair, poli, avec les prochaines étapes ;\n- éviter l'aspect « robot » : ton humain, signature réelle ;\n- respecter le **RGPD** : les emails transactionnels (confirmation d'une demande) sont légitimes ; les emails de prospection obéissent à des règles de consentement.\n\n```text\nObjet : Votre demande de devis – Studio Kanoa\n\nBonjour {{prénom}},\n\nMerci pour votre demande concernant {{type de projet}} pour {{entreprise}}.\n{{responsable}} vous contactera d'ici 48 heures ouvrées pour échanger sur votre projet.\n\nEn attendant, vous pouvez découvrir nos réalisations : https://studiokanoa.fr/projets\n\nBien cordialement,\nLéa Martin – Studio Kanoa\n```\n\n## La délivrabilité\n\nPour que les emails ne finissent pas en indésirables :\n\n- envoyer depuis le **domaine** de l'agence, correctement configuré (enregistrements SPF, DKIM et DMARC, à paramétrer avec le prestataire de messagerie) ;\n- passer par un service d'envoi adapté pour les volumes importants ;\n- éviter les envois massifs depuis une boîte personnelle ;\n- limiter les liens et les pièces jointes lourdes.\n\n## Traiter les emails entrants\n\nUn scénario peut **surveiller une boîte** ou un libellé et agir sur les emails reçus :\n\n```text\n[Nouvel email dans la boîte « factures@ » avec pièce jointe]\n   ↓\n[Itérer sur les pièces jointes PDF]\n   ↓\n[Enregistrer dans « Comptabilité / Factures fournisseurs / {{année}}-{{mois}} »]\n   ↓\n[Ajouter une ligne dans le tableau des dépenses : date, expéditeur, nom du fichier]\n   ↓\n[Appliquer le libellé « Traité »]\n```\n\nUne adresse **dédiée** (factures@) simplifie énormément le tri.\n\n## Notifier l'équipe sur la messagerie\n\nLes notifications dans un canal d'équipe sont efficaces… tant qu'elles ne sont pas trop nombreuses. Léa applique quelques règles :\n\n- un **canal dédié** par type de notification (#prospects, #alertes-automatisations) ;\n- des messages **courts et actionnables** : qui, quoi, lien direct vers l'élément ;\n- **mentionner** la bonne personne uniquement quand une action est attendue ;\n- regrouper les informations non urgentes dans un **récapitulatif** quotidien plutôt qu'un message par événement.\n\n```text\nNouvelle demande de devis\nBoulangerie Dupin – Site web – 8 500 €\nResponsable : @Hugo – à rappeler avant jeudi\nVoir la fiche : https://...\n```\n\n## Les messages interactifs\n\nCertaines messageries permettent des **boutons** (« Accepter », « Refuser ») qui déclenchent un autre scénario : une note de frais soumise est validée d'un clic par la responsable. Cela crée des **processus d'approbation** simples.\n\n## À retenir\n\n- Les emails automatiques sont personnalisés, professionnels, humains et conformes au RGPD.\n- La délivrabilité repose sur un domaine bien configuré (SPF, DKIM, DMARC) et des envois adaptés.\n- Un scénario peut traiter les emails entrants ; une adresse dédiée simplifie le tri.\n- Les notifications d'équipe sont ciblées, courtes et actionnables ; les boutons permettent des approbations.\n\n## Exercices\n\n### Exercice 1 — Améliorer une notification\n\nRéécrivez cette notification envoyée dans le canal général à chaque nouvelle ligne : « Nouvelle ligne ajoutée dans le tableur ».\n\n```solution-text\nEnvoyer la notification dans un canal dédié (#prospects) avec les informations utiles et l'action :\n« Nouvelle demande : Boulangerie Dupin – Site web – 8 500 €. @Hugo, à rappeler avant jeudi.\nFiche : [lien] ». Pour les demandes non prioritaires, regrouper plutôt les informations dans un\nrécapitulatif quotidien.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "4146e4dd-ac99-5cbb-a572-1e621c5628e0",
+     "slug": "api",
+     "title": "Webhooks et API",
+     "summary": "Module HTTP, webhooks, codes de réponse.",
+     "content_md": "## Webhooks et API\n\nQuand une application n'a pas d'intégration prête à l'emploi dans l'outil no-code, on peut souvent la connecter grâce aux **webhooks** et aux **API**. Ces notions paraissent techniques, mais leur usage reste accessible sans programmer.\n\n## L'API\n\nUne **API** (interface de programmation) permet à deux logiciels de communiquer. L'application publie une documentation qui indique les **requêtes** possibles :\n\n| Méthode | Usage | Exemple |\n|---|---|---|\n| GET | Lire des données | Récupérer la liste des clients |\n| POST | Créer | Créer une facture |\n| PUT / PATCH | Modifier | Mettre à jour un contact |\n| DELETE | Supprimer | Supprimer une tâche |\n\nUne requête comporte une **adresse** (URL de l'endpoint), une **méthode**, des **en-têtes** (dont l'authentification, souvent une clé d'API) et parfois un **corps** en JSON.\n\n## Le module HTTP\n\nLes trois outils proposent un module **HTTP** (« Webhooks by Zapier » / « HTTP request », module HTTP de Make, nœud HTTP Request de n8n) qui permet d'appeler n'importe quelle API :\n\n```text\nMéthode : POST\nURL : https://api.outil-facturation.example/v1/invoices\nEn-têtes : Authorization: Bearer {{clé API stockée dans les connexions}}\n           Content-Type: application/json\nCorps :\n{\n  \"client\": \"{{entreprise}}\",\n  \"montant\": {{montant}},\n  \"description\": \"Acompte 30 % – {{nom du projet}}\"\n}\n```\n\nLa réponse de l'API (par exemple l'identifiant de la facture créée) peut être utilisée dans les étapes suivantes.\n\n## Le webhook\n\nUn **webhook** est une URL fournie par l'outil no-code, à laquelle une autre application **envoie** des données quand un événement se produit. C'est le principe des déclencheurs instantanés.\n\n```text\n1. Dans Make, Léa crée un module « Webhook personnalisé » → l'outil génère une URL unique.\n2. Dans l'outil de signature électronique, elle colle cette URL dans les paramètres de notification.\n3. À chaque document signé, l'outil envoie les données au webhook, ce qui lance le scénario.\n```\n\n## La sécurité des webhooks\n\nToute personne qui connaît l'URL d'un webhook peut lui envoyer des données. Précautions :\n\n- garder l'URL **confidentielle** ;\n- vérifier une **signature** ou un **secret** envoyé par l'application émettrice quand elle le propose ;\n- **valider** les données reçues (champs attendus, valeurs plausibles) avant d'agir.\n\n## Lire une documentation d'API\n\nLéa apprend à repérer dans une documentation : l'URL de base, la méthode d'**authentification**, les **endpoints** utiles, les champs obligatoires, les **limites** de requêtes, et les exemples de requêtes et de réponses. Elle teste d'abord ses requêtes sur des données fictives ou dans un environnement de test si l'application en propose un.\n\n## Les codes de réponse\n\n| Code | Signification |\n|---|---|\n| 200, 201 | Succès (201 : ressource créée) |\n| 400 | Requête incorrecte (champ manquant, format invalide) |\n| 401, 403 | Authentification refusée ou droits insuffisants |\n| 404 | Ressource introuvable (mauvaise URL ou identifiant) |\n| 429 | Trop de requêtes (limite atteinte) : attendre et réessayer |\n| 500 et plus | Erreur du serveur de l'application |\n\n## À retenir\n\n- Une API permet à deux logiciels de communiquer par des requêtes (GET, POST, PUT/PATCH, DELETE).\n- Le module HTTP appelle n'importe quelle API documentée, avec authentification et corps JSON.\n- Un webhook reçoit les données envoyées par une application lors d'un événement.\n- URL confidentielle, vérification de signature et validation des données sécurisent les webhooks ; les codes de réponse aident à diagnostiquer.\n\n## Exercices\n\n### Exercice 1 — Diagnostiquer une erreur d'API\n\nLe module HTTP de Léa renvoie successivement les codes 401, puis (après correction) 400 avec le message « field 'amount' is required ». Que doit-elle corriger à chaque étape ?\n\n```solution-text\n401 : l'authentification est refusée ; vérifier la clé d'API (expirée, mal copiée, mauvais format de\nl'en-tête Authorization) et ses droits.\n400 « field 'amount' is required » : la requête est incomplète ; le champ s'appelle « amount » dans\nl'API (et non « montant ») ; renommer le champ dans le corps JSON et vérifier qu'il contient bien un\nnombre.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "292e49fa-36db-55d2-a56c-a3f937c243b9",
+    "title": "Quiz — Connecter ses outils",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "3e874ad4-cba9-54c6-b67d-7a12661b954e",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Pourquoi utiliser une liste déroulante plutôt qu'un champ libre dans un formulaire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6ccea2c8-727c-5683-9874-937146e27393",
+        "position": 1,
+        "label": "Pour décorer"
+       },
+       {
+        "id": "ba19accf-47d0-52a6-932c-2077e33e45a8",
+        "position": 2,
+        "label": "Pour obtenir des données structurées faciles à traiter"
+       },
+       {
+        "id": "cb59ab44-816d-518e-9be2-da83ac069931",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "68d02d44-935e-5286-9345-1e53e4754c07",
+        "position": 4,
+        "label": "Pour ralentir la saisie"
+       }
+      ],
+      "correct": [
+       "ba19accf-47d0-52a6-932c-2077e33e45a8"
+      ],
+      "explanation": "Les validations et champs obligatoires facilitent aussi l'automatisation."
+     },
+     {
+      "id": "9bc214e5-b6b3-5cc5-a8c6-18cb251d5430",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Dans un tableur utilisé comme base, une ligne correspond à :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1a8c6652-bbad-57d0-86ae-01b9589cc0b5",
+        "position": 1,
+        "label": "Un mois"
+       },
+       {
+        "id": "5864801a-bc44-56f7-8c79-beb9bfd4d94b",
+        "position": 2,
+        "label": "Un enregistrement"
+       },
+       {
+        "id": "db28780b-68b2-52c8-821b-ea8c314f8280",
+        "position": 3,
+        "label": "Un total"
+       },
+       {
+        "id": "30bfd0ee-ddc9-55fd-8488-8b5d63b5481d",
+        "position": 4,
+        "label": "Un commentaire"
+       }
+      ],
+      "correct": [
+       "5864801a-bc44-56f7-8c79-beb9bfd4d94b"
+      ],
+      "explanation": "Les titres de colonnes doivent rester uniques et stables."
+     },
+     {
+      "id": "0be12bc7-403b-527a-b467-b2186f55751e",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Que risque-t-on en renommant une colonne utilisée par un scénario ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "50502f04-b6d8-52fd-8fea-7930b33ee109",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "21f4e1b4-2fc0-564f-a8fb-947fd2820272",
+        "position": 2,
+        "label": "Casser le scénario"
+       },
+       {
+        "id": "89d22472-815d-524a-a14c-f94392b95640",
+        "position": 3,
+        "label": "Accélérer le scénario"
+       },
+       {
+        "id": "def4d032-19f4-53a8-babe-9eaf8fdaffa7",
+        "position": 4,
+        "label": "Doubler les données"
+       }
+      ],
+      "correct": [
+       "21f4e1b4-2fc0-564f-a8fb-947fd2820272"
+      ],
+      "explanation": "On protège la ligne de titres et on prévient l'équipe."
+     },
+     {
+      "id": "11078ae2-6320-545d-accd-6b01258a5a7b",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Pourquoi le déclencheur « ligne modifiée » est-il délicat ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "97cae316-0b9b-5cab-9089-a5ba59f7d524",
+        "position": 1,
+        "label": "Il n'existe pas"
+       },
+       {
+        "id": "dec75213-2a8d-5fbc-b38e-75d12b4c5dc3",
+        "position": 2,
+        "label": "Une modification anodine peut relancer le scénario"
+       },
+       {
+        "id": "e6eca5de-1e9a-5aa5-a00f-7f5e62ec3d7b",
+        "position": 3,
+        "label": "Il est payant"
+       },
+       {
+        "id": "f261c4d2-cd7d-576e-bf35-2ec534b119b9",
+        "position": 4,
+        "label": "Il ne lit pas les dates"
+       }
+      ],
+      "correct": [
+       "dec75213-2a8d-5fbc-b38e-75d12b4c5dc3"
+      ],
+      "explanation": "Des filtres précis et une colonne de suivi évitent les doublons."
+     },
+     {
+      "id": "8aecef75-7a07-5b7f-9b7b-0ee47446c7db",
+      "position": 5,
+      "kind": "multiple",
+      "prompt": "Qu'est-ce qui améliore la délivrabilité des emails automatiques ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2c566fe6-1496-5608-87f7-3194b9575ba0",
+        "position": 1,
+        "label": "Un domaine configuré avec SPF, DKIM et DMARC"
+       },
+       {
+        "id": "8b0ae0a9-d600-506c-b9f5-f8fea6edd4f5",
+        "position": 2,
+        "label": "Un service d'envoi adapté aux volumes"
+       },
+       {
+        "id": "82cbbe47-2335-53fb-a773-701bbf6fbb9d",
+        "position": 3,
+        "label": "Des emails moins chargés en liens et pièces jointes"
+       },
+       {
+        "id": "6e0c9732-f6f3-5b9d-8413-589204a1eac7",
+        "position": 4,
+        "label": "Des envois massifs depuis une boîte personnelle"
+       }
+      ],
+      "correct": [
+       "2c566fe6-1496-5608-87f7-3194b9575ba0",
+       "8b0ae0a9-d600-506c-b9f5-f8fea6edd4f5",
+       "82cbbe47-2335-53fb-a773-701bbf6fbb9d"
+      ],
+      "explanation": "Les envois massifs depuis une boîte personnelle finissent souvent en indésirables."
+     },
+     {
+      "id": "f916ff39-5c5c-51cb-830c-f87d232d0227",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'une bonne notification d'équipe ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f425abfd-cd95-5253-8fb7-e0ae13299428",
+        "position": 1,
+        "label": "Un message par événement dans le canal général"
+       },
+       {
+        "id": "11af9974-6777-5ee7-84f0-bba6a3cd40e7",
+        "position": 2,
+        "label": "Un message court et actionnable dans un canal dédié"
+       },
+       {
+        "id": "5565cf44-41de-521c-8a5e-e83f2e40e340",
+        "position": 3,
+        "label": "Un long rapport"
+       },
+       {
+        "id": "ee6213b1-5042-5682-863e-4309673a5aeb",
+        "position": 4,
+        "label": "Une notification à tout le monde"
+       }
+      ],
+      "correct": [
+       "11af9974-6777-5ee7-84f0-bba6a3cd40e7"
+      ],
+      "explanation": "On mentionne la bonne personne uniquement quand une action est attendue."
+     },
+     {
+      "id": "87cc04c2-62c0-5c5a-a062-291636bf3477",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Quelle méthode HTTP sert à créer une ressource ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bf7c885e-31c4-540f-ace5-02c468df3938",
+        "position": 1,
+        "label": "GET"
+       },
+       {
+        "id": "80422e2b-3b3b-5146-82c2-c2583889c5b0",
+        "position": 2,
+        "label": "POST"
+       },
+       {
+        "id": "573eb3d2-2221-5c36-82f1-17a6aa94281a",
+        "position": 3,
+        "label": "DELETE"
+       },
+       {
+        "id": "77cdaf39-234e-545d-b113-c444ced06925",
+        "position": 4,
+        "label": "HEAD"
+       }
+      ],
+      "correct": [
+       "80422e2b-3b3b-5146-82c2-c2583889c5b0"
+      ],
+      "explanation": "GET lit, PUT/PATCH modifie, DELETE supprime."
+     },
+     {
+      "id": "9f6cab62-3915-56cd-abe1-ab8a41202159",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un webhook ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fd13b6f4-3638-5a4f-88b3-0932f12a6319",
+        "position": 1,
+        "label": "Un tableur"
+       },
+       {
+        "id": "d9236a6a-8c7c-5012-b841-00a0397f6c73",
+        "position": 2,
+        "label": "Une URL qui reçoit les données envoyées par une application lors d'un événement"
+       },
+       {
+        "id": "2b40e5ad-b0c7-5a21-a060-9fde90bca278",
+        "position": 3,
+        "label": "Un mot de passe"
+       },
+       {
+        "id": "e7494cd3-4e1e-5bcd-8ade-8f5c714aa671",
+        "position": 4,
+        "label": "Un type de graphique"
+       }
+      ],
+      "correct": [
+       "d9236a6a-8c7c-5012-b841-00a0397f6c73"
+      ],
+      "explanation": "C'est le principe des déclencheurs instantanés."
+     },
+     {
+      "id": "3f77265c-513f-5927-9e64-baffd90d1ec3",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que signifie le code de réponse 429 ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a4a8ec2d-65fc-5a2c-ab3c-2b19860160e0",
+        "position": 1,
+        "label": "Succès"
+       },
+       {
+        "id": "068c5c05-9902-5cf8-9799-de37afdb2169",
+        "position": 2,
+        "label": "Trop de requêtes : attendre et réessayer"
+       },
+       {
+        "id": "76ae1544-d5b0-53ce-9f55-94307d0c6ab0",
+        "position": 3,
+        "label": "Ressource créée"
+       },
+       {
+        "id": "0d487201-97eb-59e8-adcc-daec70f40560",
+        "position": 4,
+        "label": "Authentification réussie"
+       }
+      ],
+      "correct": [
+       "068c5c05-9902-5cf8-9799-de37afdb2169"
+      ],
+      "explanation": "La limite de requêtes de l'application est atteinte."
+     },
+     {
+      "id": "95aeb237-3178-53fc-b452-9769897f9288",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Comment sécuriser un webhook ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4f97227e-ef98-5af6-b766-e2ca7f577281",
+        "position": 1,
+        "label": "Publier son URL"
+       },
+       {
+        "id": "8fe7df7f-60de-5f9c-ab7f-8c2432a439ac",
+        "position": 2,
+        "label": "Garder l'URL confidentielle, vérifier la signature et valider les données"
+       },
+       {
+        "id": "4bcef97e-d93d-5c3f-9dfa-6f5e1b342750",
+        "position": 3,
+        "label": "Le désactiver"
+       },
+       {
+        "id": "7c69d8e2-3596-591e-baa6-441b0e57d2fc",
+        "position": 4,
+        "label": "Ne rien faire"
+       }
+      ],
+      "correct": [
+       "8fe7df7f-60de-5f9c-ab7f-8c2432a439ac"
+      ],
+      "explanation": "Toute personne qui connaît l'URL pourrait lui envoyer des données."
+     }
+    ]
+   }
+  },
+  {
+   "id": "d71af9d0-81c7-5a1d-acd8-9d7a55316cc4",
+   "position": 4,
+   "title": "IA, erreurs et sécurité",
+   "description": "Étapes d'IA, gestion des erreurs, sécurité et RGPD.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "92b56f48-331f-529a-a37f-d4825e4a4042",
+     "slug": "ia",
+     "title": "Intégrer l'IA",
+     "summary": "Classer, extraire, rédiger avec contrôle humain.",
+     "content_md": "## Intégrer l'IA dans les automatisations\n\nLes outils no-code proposent des modules pour appeler des **modèles d'IA générative** (comme Claude, GPT ou Gemini, via leur API ou des intégrations dédiées). L'IA peut traiter ce que les règles classiques gèrent mal : du **texte libre**.\n\n## Ce que l'IA apporte\n\n| Usage | Exemple chez Studio Kanoa |\n|---|---|\n| **Classer** | Déterminer le type de projet d'après la description libre d'un prospect |\n| **Extraire** | Récupérer le montant, la date et le fournisseur d'une facture |\n| **Résumer** | Résumer un long brief client en cinq points |\n| **Rédiger** | Proposer un brouillon de réponse personnalisée |\n| **Traduire** | Traduire un message d'un client étranger |\n| **Analyser le ton** | Repérer un email mécontent pour le traiter en priorité |\n\n## Un exemple de classement\n\n```text\n[Nouvelle demande du formulaire, champ « Décrivez votre projet » en texte libre]\n   ↓\n[Module IA – consigne :]\n   « Classe la demande suivante dans une seule catégorie parmi : Identité visuelle,\n   Site web, Réseaux sociaux, Autre. Réponds uniquement par le nom de la catégorie.\n   Demande : {{description}} »\n   ↓\n[Routeur selon la réponse de l'IA → responsable adapté ; route de repli si réponse inattendue]\n```\n\n## Obtenir des réponses exploitables\n\nPour qu'une étape d'IA s'intègre dans un scénario, sa réponse doit être **prévisible** :\n\n- donner une **consigne précise** et le contexte nécessaire ;\n- imposer un **format de sortie** : une catégorie parmi une liste, ou du JSON avec des champs définis ;\n- donner des **exemples** de réponses attendues ;\n- demander de répondre « Inconnu » quand l'information n'est pas présente, plutôt que d'inventer ;\n- utiliser, quand l'outil le permet, les fonctions de **sortie structurée** qui garantissent un JSON valide.\n\n```text\nConsigne d'extraction :\n« Extrais de la facture ci-dessous les informations suivantes et réponds uniquement en JSON :\n{\"fournisseur\": texte, \"date\": \"AAAA-MM-JJ\", \"montant_ttc\": nombre, \"numero\": texte}.\nSi une information est absente, mets null. Ne devine pas. »\n```\n\n## Garder l'humain dans la boucle\n\nL'IA peut se tromper ou inventer (« halluciner »). Léa applique une règle : **plus l'enjeu est élevé, plus le contrôle humain est fort**.\n\n- Classement d'une demande : automatique, avec route de repli et vérification hebdomadaire.\n- Extraction de montants de factures : vérifiée par la comptabilité avant paiement.\n- Réponse à un client : l'IA rédige un **brouillon**, un humain relit et envoie.\n\n## Données et confidentialité\n\nEnvoyer des données à un service d'IA, c'est les transmettre à un tiers. Léa vérifie les **conditions d'utilisation** du fournisseur (conservation des données, utilisation pour l'entraînement des modèles, localisation), privilégie les offres professionnelles adaptées, ne transmet que les données **nécessaires** et respecte le RGPD et la confidentialité des clients.\n\n## Le coût\n\nLes appels aux modèles d'IA sont généralement facturés selon le volume de texte traité. Léa choisit un modèle adapté à la tâche (un modèle léger suffit souvent pour classer) et surveille la consommation.\n\n## À retenir\n\n- L'IA traite le texte libre : classer, extraire, résumer, rédiger, traduire, analyser le ton.\n- Consignes précises, formats imposés, exemples et sorties structurées rendent les réponses exploitables.\n- Plus l'enjeu est élevé, plus le contrôle humain est fort ; l'IA peut se tromper.\n- On vérifie les conditions du fournisseur, on minimise les données transmises et on surveille les coûts.\n\n## Exercices\n\n### Exercice 1 — Écrire une consigne d'IA\n\nRédigez une consigne qui analyse un email client et renvoie un JSON indiquant s'il est urgent, son sujet et un résumé en une phrase.\n\n```solution-text\n« Analyse l'email client ci-dessous. Réponds uniquement avec un objet JSON de la forme :\n{\"urgent\": true ou false, \"sujet\": une valeur parmi \"devis\", \"projet en cours\", \"facturation\",\n\"réclamation\", \"autre\", \"resume\": une phrase de 20 mots maximum}.\nConsidère comme urgent un email qui signale un problème bloquant, une échéance de moins de 48 heures ou un\nmécontentement fort. Si tu hésites, mets \"urgent\": true. Email : {{corps de l'email}} »\nDans le scénario, prévoir une route de repli si le JSON est invalide ou le sujet inattendu.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "70fe80e5-0891-5281-9d07-c817630af1f3",
+     "slug": "erreurs",
+     "title": "Gérer les erreurs",
+     "summary": "Tentatives, alertes, idempotence.",
+     "content_md": "## Les erreurs et leur gestion\n\nUne automatisation finit toujours par rencontrer une erreur : application indisponible, données inattendues, connexion expirée. Un bon scénario **anticipe** les erreurs et **prévient** quand quelque chose ne va pas.\n\n## Les erreurs fréquentes\n\n| Erreur | Cause typique | Prévention |\n|---|---|---|\n| Connexion expirée | Mot de passe changé, autorisation révoquée | Compte de service, surveillance des connexions |\n| Champ manquant | Donnée vide en entrée | Validation, valeurs par défaut, filtres |\n| Format invalide | Texte au lieu d'un nombre, date mal formatée | Transformation et nettoyage |\n| Ressource introuvable | Élément supprimé, mauvais identifiant | Recherche préalable, gestion du « non trouvé » |\n| Limite atteinte | Trop de requêtes, quota dépassé | Lots, délais, offre adaptée |\n| Indisponibilité | Panne temporaire du service | Nouvelles tentatives automatiques |\n\n## Les mécanismes de gestion d'erreurs\n\nLes outils proposent des mécanismes pour traiter les erreurs (les noms varient) :\n\n- **Nouvelles tentatives** (retry) : réessayer automatiquement après un délai, utile pour les pannes temporaires.\n- **Gestionnaire d'erreur** : une branche spécifique qui s'exécute en cas d'échec d'une étape (Make : error handlers ; n8n : workflow d'erreur et sorties d'erreur ; Zapier : options de gestion des erreurs et alertes).\n- **Ignorer** l'erreur et continuer, si l'étape est facultative.\n- **Arrêter** le scénario et enregistrer l'exécution incomplète pour la relancer plus tard.\n\n## Être alerté\n\nLéa configure une **alerte** systématique :\n\n```text\nEn cas d'erreur dans un scénario :\n→ message dans le canal #alertes-automatisations avec :\n   nom du scénario, étape en échec, message d'erreur, lien vers l'exécution, données concernées\n→ email à Léa si l'erreur concerne un client (confirmation de devis non envoyée)\n```\n\nUne erreur silencieuse est la pire situation : un prospect n'a pas reçu de réponse et personne ne le sait.\n\n## Rendre le scénario idempotent\n\nUn scénario relancé après une erreur ne doit pas **créer de doublons** (deux factures, deux emails). On parle de scénario **idempotent** : l'exécuter deux fois produit le même résultat qu'une fois. Techniques : rechercher avant de créer, enregistrer un identifiant de traitement, mettre à jour un statut « traité ».\n\n## Les journaux\n\nPour les processus importants, Léa tient un **journal** dans un tableur : date, scénario, élément traité, résultat. Il complète l'historique de l'outil (souvent conservé pendant une durée limitée selon l'offre) et facilite les vérifications.\n\n## Diagnostiquer une erreur\n\n```text\n1. Lire le message d'erreur et identifier l'étape en échec\n2. Ouvrir l'exécution et comparer les données d'entrée avec ce qui est attendu\n3. Vérifier la connexion et les droits\n4. Reproduire avec une donnée de test\n5. Corriger (mapping, transformation, filtre) et retester\n6. Relancer les exécutions en échec, en vérifiant l'absence de doublons\n7. Noter la cause et la correction dans la documentation\n```\n\n## À retenir\n\n- Les erreurs sont inévitables : connexions, données manquantes ou invalides, limites, pannes.\n- Nouvelles tentatives, gestionnaires d'erreur, alertes et arrêts contrôlés les traitent.\n- Une alerte systématique évite les erreurs silencieuses.\n- Un scénario idempotent ne crée pas de doublons lorsqu'on le relance ; on diagnostique avec méthode.\n\n## Exercices\n\n### Exercice 1 — Concevoir une gestion d'erreur\n\nLe scénario de facturation d'acompte échoue parfois car l'outil de facturation est momentanément indisponible. Proposez une gestion d'erreur complète.\n\n```solution-text\n1. Activer des nouvelles tentatives automatiques sur l'étape de création de facture (par exemple trois\n   essais espacés de 5 minutes).\n2. En cas d'échec définitif : branche d'erreur qui publie une alerte dans #alertes-automatisations avec le\n   client, le montant et le lien vers l'exécution, et qui envoie un email à Léa.\n3. Enregistrer le projet dans le tableur avec le statut « Facture à créer » pour un traitement manuel ou\n   une relance.\n4. Avant de créer la facture, rechercher si une facture d'acompte existe déjà pour ce projet, pour éviter\n   un doublon lors d'une relance.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "3f5bce3c-fe30-5f06-b2be-e8de83a2e542",
+     "slug": "securite",
+     "title": "Sécurité et conformité",
+     "summary": "Accès, RGPD, inventaire.",
+     "content_md": "## Sécurité et conformité\n\nLes automatisations manipulent des **accès** à de nombreuses applications et des **données** parfois sensibles (clients, salariés, factures). Une mauvaise configuration peut exposer ces données ou permettre des actions non souhaitées.\n\n## Gérer les accès\n\n- Utiliser des **comptes de service** ou des comptes partagés de l'entreprise pour les connexions, avec une **authentification forte** (double facteur).\n- Appliquer le **moindre privilège** : n'accorder que les droits nécessaires (lecture seule si l'automatisation ne fait que lire).\n- Stocker les clés d'API dans les **connexions** ou le **coffre de secrets** de l'outil, jamais en clair dans un champ de texte ou un document.\n- Limiter le nombre de personnes qui peuvent **modifier** les scénarios.\n- **Révoquer** les accès d'un collaborateur qui quitte l'entreprise et vérifier que les scénarios ne dépendent pas de son compte personnel.\n\n## Le RGPD\n\nDès qu'une automatisation traite des **données personnelles**, le RGPD s'applique :\n\n- **finalité** : chaque traitement a un objectif légitime et défini (répondre à une demande de devis) ;\n- **minimisation** : ne faire circuler que les données nécessaires (pas besoin d'envoyer le téléphone dans la notification d'équipe) ;\n- **durée de conservation** : prévoir la suppression ou l'anonymisation des données anciennes (prospects non convertis après un délai défini) ;\n- **sous-traitants** : les outils no-code et les applications connectées traitent des données pour le compte de l'agence ; vérifier leurs engagements (accord de traitement des données, localisation, transferts hors Union européenne et garanties associées) ;\n- **registre des traitements** : documenter les traitements automatisés ;\n- **droits des personnes** : pouvoir retrouver et supprimer les données d'une personne dans toutes les applications.\n\n## Les décisions automatisées\n\nLe RGPD encadre les décisions **fondées exclusivement** sur un traitement automatisé qui produisent des effets importants sur les personnes (refuser une candidature, un crédit). Léa n'automatise pas ce type de décision sans intervention humaine.\n\n## Choisir les outils\n\nCritères de sécurité et de conformité :\n\n- localisation des données et possibilité d'hébergement dans l'Union européenne ;\n- certifications et pratiques de sécurité publiées ;\n- gestion des rôles et des permissions ;\n- journal d'audit des modifications ;\n- possibilité d'**auto-hébergement** (n8n), qui garde les données en interne mais transfère la responsabilité de la sécurité et des mises à jour à l'entreprise.\n\n## L'automatisation fantôme\n\nQuand chacun crée ses propres scénarios sans coordination, l'entreprise perd la visibilité : on parle d'**automatisation fantôme** (shadow IT). Léa met en place un **inventaire** des automatisations, des règles de création et une validation des scénarios qui touchent aux données clients ou financières.\n\n## À retenir\n\n- Comptes de service, double facteur, moindre privilège et secrets protégés sécurisent les accès.\n- Le RGPD impose finalité, minimisation, durée de conservation, maîtrise des sous-traitants et respect des droits.\n- Les décisions importantes ne sont pas laissées entièrement à un traitement automatisé.\n- On choisit les outils selon leurs garanties et on tient un inventaire pour éviter l'automatisation fantôme.\n\n## Exercices\n\n### Exercice 1 — Auditer un scénario\n\nUn scénario créé par un ancien stagiaire utilise son compte personnel, envoie l'intégralité des données des prospects (y compris téléphone et budget) dans le canal général de la messagerie, et conserve tout indéfiniment dans un tableur partagé avec un lien public. Listez les corrections.\n\n```solution-text\n1. Remplacer les connexions par un compte de service de l'agence et révoquer les accès du stagiaire.\n2. Minimiser les données de la notification (entreprise, type de projet, responsable, lien vers la fiche)\n   et la publier dans un canal restreint.\n3. Supprimer le lien public du tableur et limiter l'accès aux personnes concernées.\n4. Définir une durée de conservation et un scénario qui supprime ou anonymise les prospects anciens.\n5. Inscrire le scénario dans l'inventaire et le registre des traitements, et le documenter.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "75bb2d7a-5625-52a6-b5c0-70b767c6fbaa",
+    "title": "Quiz — IA, erreurs et sécurité",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "52c29519-316f-58b7-afb0-1a1f77e71911",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Qu'apporte l'IA dans une automatisation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c752f559-a1e9-5598-93b9-cef28897c2ed",
+        "position": 1,
+        "label": "Elle remplace toutes les règles"
+       },
+       {
+        "id": "23c30143-f105-5017-bf37-2c844c9c4a71",
+        "position": 2,
+        "label": "Elle traite le texte libre : classer, extraire, résumer, rédiger"
+       },
+       {
+        "id": "7470d46a-6a42-52a2-b541-453a958e2122",
+        "position": 3,
+        "label": "Elle supprime les erreurs"
+       },
+       {
+        "id": "41448156-6808-5639-8185-2b914e2872d2",
+        "position": 4,
+        "label": "Elle est toujours gratuite"
+       }
+      ],
+      "correct": [
+       "23c30143-f105-5017-bf37-2c844c9c4a71"
+      ],
+      "explanation": "Les règles classiques gèrent mal le texte libre."
+     },
+     {
+      "id": "6d2b5f8c-f0a1-578e-b0e0-9b7a5e1d4d4e",
+      "position": 2,
+      "kind": "multiple",
+      "prompt": "Comment obtenir des réponses d'IA exploitables ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f6a3b6af-df5e-5c7a-9d0a-d574b110696c",
+        "position": 1,
+        "label": "Une consigne précise"
+       },
+       {
+        "id": "40a4b4a0-efef-531f-955f-d08b0c8bd811",
+        "position": 2,
+        "label": "Un format de sortie imposé"
+       },
+       {
+        "id": "5d3483e6-5b58-5d58-a66b-a8cab97e287c",
+        "position": 3,
+        "label": "Des exemples"
+       },
+       {
+        "id": "c9dc2e9a-c69c-5549-a6a1-85e3b5613f55",
+        "position": 4,
+        "label": "Laisser l'IA deviner les informations absentes"
+       }
+      ],
+      "correct": [
+       "f6a3b6af-df5e-5c7a-9d0a-d574b110696c",
+       "40a4b4a0-efef-531f-955f-d08b0c8bd811",
+       "5d3483e6-5b58-5d58-a66b-a8cab97e287c"
+      ],
+      "explanation": "On demande « Inconnu » ou null plutôt qu'une invention."
+     },
+     {
+      "id": "4b4509b1-54a4-56b2-84ad-401ef3429fd0",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Quelle règle de contrôle humain appliquer ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b382e84d-0aaa-529f-9f79-47cc7e2f5bc8",
+        "position": 1,
+        "label": "Jamais de contrôle"
+       },
+       {
+        "id": "98a6e623-16af-5d2c-9470-702480c18f8d",
+        "position": 2,
+        "label": "Plus l'enjeu est élevé, plus le contrôle humain est fort"
+       },
+       {
+        "id": "39acf7ba-4a2b-5e7d-9197-e8e3d867230a",
+        "position": 3,
+        "label": "Contrôler uniquement le week-end"
+       },
+       {
+        "id": "e1d5c9d4-a4e0-5e84-8132-cb5b375fd7a7",
+        "position": 4,
+        "label": "Tout vérifier deux fois quelle que soit la tâche"
+       }
+      ],
+      "correct": [
+       "98a6e623-16af-5d2c-9470-702480c18f8d"
+      ],
+      "explanation": "Une réponse à un client peut être rédigée par l'IA mais relue par un humain."
+     },
+     {
+      "id": "b061d24d-4e50-5f19-96b0-a956cd0aa553",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Que vérifier avant d'envoyer des données à un service d'IA ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f84f1a37-57e4-5347-b53d-8ce82a08d7cd",
+        "position": 1,
+        "label": "Rien"
+       },
+       {
+        "id": "a9dcfe4f-3d9d-50d8-a7cb-7f4f339fcab8",
+        "position": 2,
+        "label": "Ses conditions d'utilisation, la conservation et l'usage des données"
+       },
+       {
+        "id": "9d12b077-172f-58e7-8471-4ac884f6dbb6",
+        "position": 3,
+        "label": "Sa couleur"
+       },
+       {
+        "id": "5bfced47-9dc6-5e7d-b0ca-a68be588c21d",
+        "position": 4,
+        "label": "Le nombre de ses employés"
+       }
+      ],
+      "correct": [
+       "a9dcfe4f-3d9d-50d8-a7cb-7f4f339fcab8"
+      ],
+      "explanation": "On ne transmet que les données nécessaires, dans le respect du RGPD."
+     },
+     {
+      "id": "f0c68c57-79ab-57ae-8df5-93653b1d71ec",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'une erreur silencieuse ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f899b042-d8e6-50cd-ab45-ea5d828a538d",
+        "position": 1,
+        "label": "Une erreur bruyante"
+       },
+       {
+        "id": "4053a7c8-ff22-5d9f-876e-93a01d167ba2",
+        "position": 2,
+        "label": "Une erreur dont personne n'est averti"
+       },
+       {
+        "id": "efcf43e4-c99d-5a70-8bda-50efdde5921f",
+        "position": 3,
+        "label": "Une erreur corrigée"
+       },
+       {
+        "id": "12ee10d8-b235-58b7-b141-40556888b7bf",
+        "position": 4,
+        "label": "Un message vide"
+       }
+      ],
+      "correct": [
+       "4053a7c8-ff22-5d9f-876e-93a01d167ba2"
+      ],
+      "explanation": "C'est la pire situation : une alerte systématique l'évite."
+     },
+     {
+      "id": "df0d7e4e-f408-5f21-af0e-d5f894028b61",
+      "position": 6,
+      "kind": "single",
+      "prompt": "À quoi servent les nouvelles tentatives automatiques ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fa56e90d-0763-53cd-ab58-7a5268ea74db",
+        "position": 1,
+        "label": "À doubler les données"
+       },
+       {
+        "id": "ef571f43-4bea-500b-bcc7-f1b160c3ceac",
+        "position": 2,
+        "label": "À surmonter les pannes temporaires"
+       },
+       {
+        "id": "bb0d57b4-eeb0-57e2-8ef8-8741527afdf5",
+        "position": 3,
+        "label": "À supprimer le scénario"
+       },
+       {
+        "id": "9b7235a2-aa40-5be8-86e5-363611caf368",
+        "position": 4,
+        "label": "À éviter les tests"
+       }
+      ],
+      "correct": [
+       "ef571f43-4bea-500b-bcc7-f1b160c3ceac"
+      ],
+      "explanation": "Elles réessaient après un délai."
+     },
+     {
+      "id": "1a909ce0-b9ef-5b96-be74-86c75603683d",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Un scénario idempotent :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "24a42e2a-30cb-5a9c-b8ef-040dc3a58e05",
+        "position": 1,
+        "label": "Ne s'exécute qu'une fois dans sa vie"
+       },
+       {
+        "id": "34433cf5-147d-5f7e-b2ef-3b66e3413d43",
+        "position": 2,
+        "label": "Produit le même résultat qu'on l'exécute une ou deux fois"
+       },
+       {
+        "id": "f2fd8303-9f07-5759-91fd-372ce9f507db",
+        "position": 3,
+        "label": "Est toujours en erreur"
+       },
+       {
+        "id": "f74fdafa-ef03-55f1-850f-0191cdad245f",
+        "position": 4,
+        "label": "N'a pas de déclencheur"
+       }
+      ],
+      "correct": [
+       "34433cf5-147d-5f7e-b2ef-3b66e3413d43"
+      ],
+      "explanation": "Il ne crée pas de doublons lorsqu'on le relance."
+     },
+     {
+      "id": "ef2da99d-5078-525b-b8ce-9af0f9eae106",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Où stocker une clé d'API ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "13dde8c5-b7d3-5618-ae95-ecf7bbae844f",
+        "position": 1,
+        "label": "Dans un document partagé"
+       },
+       {
+        "id": "553936da-8739-5b9c-a9ba-f61cb191e487",
+        "position": 2,
+        "label": "Dans les connexions ou le coffre de secrets de l'outil"
+       },
+       {
+        "id": "ae07e27a-881f-5193-83f6-b5f8291a47d4",
+        "position": 3,
+        "label": "Dans un email"
+       },
+       {
+        "id": "27334468-fa7a-5bc9-b076-552b08549cb1",
+        "position": 4,
+        "label": "Dans le nom du scénario"
+       }
+      ],
+      "correct": [
+       "553936da-8739-5b9c-a9ba-f61cb191e487"
+      ],
+      "explanation": "Une clé en clair peut être copiée et utilisée par n'importe qui."
+     },
+     {
+      "id": "d2eb7a0a-50b7-56b1-8c71-7c5314855234",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Que signifie le principe de minimisation du RGPD ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b7d65eba-bd59-58f5-89b5-a28f563c3a1b",
+        "position": 1,
+        "label": "Réduire la taille des fichiers"
+       },
+       {
+        "id": "f9aee971-1d33-5760-b8c6-51ca4f984dd9",
+        "position": 2,
+        "label": "Ne faire circuler que les données nécessaires"
+       },
+       {
+        "id": "d5de8659-b07b-5ff7-915f-e9f0e2da1537",
+        "position": 3,
+        "label": "Supprimer toutes les données"
+       },
+       {
+        "id": "dcb9dc41-4b07-55f1-b09d-3f2b1e6c156a",
+        "position": 4,
+        "label": "Limiter le nombre de scénarios"
+       }
+      ],
+      "correct": [
+       "f9aee971-1d33-5760-b8c6-51ca4f984dd9"
+      ],
+      "explanation": "Une notification d'équipe n'a pas besoin du téléphone du prospect."
+     },
+     {
+      "id": "35431814-c8a5-5e06-8cc8-f5a9c4e85750",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Qu'est-ce que l'automatisation fantôme ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4c0fb49e-8761-5ffc-81d9-19b40c3775d6",
+        "position": 1,
+        "label": "Un scénario invisible"
+       },
+       {
+        "id": "eb4cd75f-664d-50a2-a2af-b831d4485171",
+        "position": 2,
+        "label": "Des automatisations créées sans coordination ni visibilité"
+       },
+       {
+        "id": "0c62243a-8500-527b-bbd3-060d4ca023d1",
+        "position": 3,
+        "label": "Un outil gratuit"
+       },
+       {
+        "id": "f09207f5-2dff-5741-91a1-d2f435cb1b5f",
+        "position": 4,
+        "label": "Une automatisation nocturne"
+       }
+      ],
+      "correct": [
+       "eb4cd75f-664d-50a2-a2af-b831d4485171"
+      ],
+      "explanation": "Un inventaire et des règles de création la limitent."
+     }
+    ]
+   }
+  },
+  {
+   "id": "afafe14b-2fbc-59fd-8b33-b635f08ccded",
+   "position": 5,
+   "title": "Faire vivre ses automatisations",
+   "description": "Surveillance, maintenance, documentation et mini-projet.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "9de86498-177d-5097-847f-0966161411e9",
+     "slug": "maintenir",
+     "title": "Surveiller et maintenir",
+     "summary": "Indicateurs, maintenance, optimisation.",
+     "content_md": "## Surveiller et maintenir\n\nUne automatisation n'est pas terminée quand elle fonctionne : elle doit être **surveillée** et **maintenue** dans la durée. Les applications évoluent, les besoins changent, les volumes augmentent.\n\n## Le tableau de bord des automatisations\n\nLéa suit chaque mois :\n\n| Indicateur | Usage |\n|---|---|\n| Nombre d'exécutions par scénario | Repérer une hausse anormale ou un arrêt |\n| Taux d'erreur | Identifier les scénarios fragiles |\n| Consommation d'opérations ou de tâches | Anticiper le dépassement de l'offre |\n| Temps gagné estimé | Mesurer la valeur créée |\n| Coût (abonnements, appels d'IA) | Vérifier la rentabilité |\n\nUn scénario qui ne s'exécute plus depuis dix jours alors qu'il traitait trois demandes par jour signale un problème : le déclencheur ne fonctionne peut-être plus.\n\n## La maintenance préventive\n\n- **Vérifier les connexions** régulièrement (certaines autorisations expirent).\n- **Suivre les annonces** des applications connectées (changements d'API, fin de support d'une version).\n- **Tester** les scénarios critiques après toute modification d'une application ou d'un tableur.\n- **Nettoyer** : désactiver puis supprimer les scénarios inutilisés, qui consomment des ressources et compliquent la vision d'ensemble.\n\n## Modifier un scénario en production\n\nModifier un scénario actif comporte un risque. Léa suit une procédure :\n\n```text\n1. Dupliquer le scénario (ou utiliser l'environnement de test / le versionnage de l'outil)\n2. Modifier la copie et la tester avec des données fictives\n3. Désactiver l'ancienne version pendant la bascule, si nécessaire\n4. Activer la nouvelle version et surveiller les premières exécutions\n5. Conserver l'ancienne version désactivée quelques semaines avant de la supprimer\n6. Mettre à jour la documentation\n```\n\n## Optimiser\n\nAvec le temps, Léa améliore ses scénarios :\n\n- réduire le nombre d'opérations (filtres placés tôt, actions groupées) ;\n- remplacer un déclencheur par interrogation par un webhook ;\n- fusionner des scénarios redondants ;\n- recueillir les retours de l'équipe : l'automatisation répond-elle toujours au besoin ?\n\n## Mesurer la valeur\n\n```text\nScénario « demandes de devis » : 42 exécutions ce mois, 10 minutes gagnées par exécution\nTemps gagné : 420 minutes, soit 7 heures\nDélai de réponse moyen aux prospects : passé de 6 heures à moins d'une minute pour la confirmation\n```\n\nCes chiffres aident à justifier les abonnements et à prioriser les prochaines automatisations.\n\n## À retenir\n\n- Une automatisation se surveille : exécutions, erreurs, consommation, temps gagné, coût.\n- La maintenance préventive vérifie les connexions, suit les évolutions des applications et nettoie.\n- Toute modification se teste sur une copie avant la mise en production, puis on surveille.\n- On optimise régulièrement et on mesure la valeur créée.\n\n## Exercices\n\n### Exercice 1 — Interpréter des indicateurs\n\nLe scénario de classement des factures, qui traitait environ 60 factures par mois, n'a enregistré que 4 exécutions ce mois-ci, sans aucune erreur. Que vérifier ?\n\n```solution-text\nL'absence d'erreur ne signifie pas que tout va bien. Léa vérifie : le déclencheur (la boîte factures@\nreçoit-elle toujours les emails ? Le filtre sur le libellé ou l'expéditeur a-t-il changé ?), la\nconnexion à la messagerie (autorisation expirée ?), un changement dans les habitudes des fournisseurs\n(factures envoyées à une autre adresse ou via un portail), et l'historique des emails reçus pour comparer.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "de33d803-a519-5337-a2b1-6aeaef2f9c66",
+     "slug": "documenter",
+     "title": "Documenter et partager",
+     "summary": "Fiches, inventaire, formation.",
+     "content_md": "## Documenter et partager\n\nUne automatisation non documentée devient une **boîte noire** : si Léa part en congé ou quitte l'agence, personne ne sait comment elle fonctionne ni comment la réparer. La documentation est indispensable.\n\n## La fiche d'un scénario\n\nPour chaque scénario, Léa rédige une fiche courte :\n\n```text\nNom : Traitement des demandes de devis\nObjectif : enregistrer chaque demande, confirmer au prospect, notifier le responsable\nPropriétaire : Léa Martin (suppléant : Hugo)\nOutil : Make – dossier « Ventes »\nDéclencheur : nouvelle réponse au formulaire du site (webhook)\nÉtapes : nettoyage → recherche du prospect → création ou mise à jour → email de confirmation\n         → classement par type → notification du responsable\nApplications et comptes : formulaire du site, tableur « Prospects », messagerie contact@,\n                          canal #prospects (compte de service automatisations@)\nDonnées personnelles : nom, email, téléphone, entreprise, budget – conservation 3 ans\nGestion des erreurs : 3 tentatives, alerte #alertes-automatisations\nPoints d'attention : ne pas renommer les colonnes du tableur\nHistorique : v1 mars 2027, v2 mai 2027 (classement par IA)\n```\n\n## Nommer clairement\n\nDes noms explicites facilitent la gestion : `[Ventes] Demande de devis → tableur + notification` plutôt que `Scénario 7`. Léa nomme aussi chaque étape (« Rechercher le prospect par email »), ce qui rend le schéma lisible.\n\n## L'inventaire\n\nL'inventaire de toutes les automatisations de l'agence tient dans un tableur : nom, objectif, propriétaire, outil, applications connectées, données sensibles, criticité, date de dernière vérification. Il sert pour la maintenance, la sécurité et le RGPD.\n\n## Former l'équipe\n\nLéa organise de courtes sessions pour que l'équipe :\n\n- sache **quelles tâches** sont automatisées (pour ne pas les refaire à la main) ;\n- connaisse les **règles** à respecter (ne pas modifier la structure des tableurs, utiliser les bonnes adresses) ;\n- sache **signaler** un problème ;\n- puisse proposer de nouvelles idées d'automatisation.\n\nElle forme aussi un **suppléant** capable de diagnostiquer et de corriger les scénarios principaux.\n\n## Faire évoluer la démarche\n\nAvec le succès des premiers scénarios, d'autres collègues veulent automatiser. Léa met en place une démarche simple :\n\n1. Toute idée est proposée dans un tableau commun avec le temps estimé gagné.\n2. Les idées sont priorisées chaque mois.\n3. Les scénarios qui touchent aux données clients, financières ou RH sont validés par Léa.\n4. Chaque nouveau scénario est documenté et ajouté à l'inventaire.\n\n## À retenir\n\n- Sans documentation, une automatisation devient une boîte noire fragile.\n- Chaque scénario a une fiche : objectif, propriétaire, étapes, comptes, données, erreurs, historique.\n- Des noms explicites et un inventaire facilitent la gestion.\n- L'équipe est formée, un suppléant est désigné, et les nouvelles idées suivent une démarche claire.\n\n## Exercices\n\n### Exercice 1 — Rédiger une fiche\n\nRédigez la fiche du scénario de reporting hebdomadaire (rassembler les demandes de la semaine et envoyer un bilan à la direction le lundi).\n\n```solution-text\nNom : [Direction] Bilan hebdomadaire des demandes de devis.\nObjectif : informer la direction du volume et du budget des demandes de la semaine.\nPropriétaire : Léa (suppléant : Hugo). Outil : Make – dossier « Reporting ».\nDéclencheur : planifié chaque lundi à 8 h (fuseau Europe/Paris).\nÉtapes : rechercher les lignes créées depuis 7 jours → agréger (nombre, budget total, répartition par\ntype, demandes > 10 000 €) → mettre en forme → envoyer dans #direction.\nDonnées : agrégées, sans données personnelles dans le message.\nErreurs : alerte dans #alertes-automatisations ; en cas d'échec, relance manuelle.\nPoint d'attention : dépend des colonnes « Date de création », « Type » et « Budget » du tableur.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "980993e7-5ddf-50ab-8356-6a66497618b1",
+     "slug": "mini-projet",
+     "title": "Mini-projet : l'arrivée d'un collaborateur",
+     "summary": "Concevoir un scénario complet.",
+     "content_md": "## Le mini-projet\n\nVous allez concevoir, documenter et (si vous disposez d'un compte gratuit sur l'un des outils) construire une automatisation complète pour Studio Kanoa ou pour votre propre activité. Comptez deux à trois heures.\n\n## Le cas : l'arrivée d'un nouveau collaborateur\n\nAujourd'hui, l'arrivée d'un salarié chez Studio Kanoa demande une douzaine d'actions manuelles, souvent oubliées : créer les comptes, prévenir l'équipe, préparer le poste, planifier les rendez-vous, envoyer les informations pratiques.\n\n## Étape 1 : cartographier\n\n- Listez toutes les étapes actuelles de l'arrivée d'un collaborateur.\n- Identifiez celles qui sont automatisables, celles qui demandent une action humaine et celles qui doivent être validées.\n\n## Étape 2 : concevoir\n\n- Choisissez le **déclencheur** (par exemple une nouvelle ligne dans le tableau « Arrivées » remplie par la direction).\n- Dessinez le scénario : actions, conditions (CDI ou stage, poste), délais (email de bienvenue une semaine avant), boucles éventuelles.\n- Indiquez les **données** qui circulent et leur nettoyage.\n\n## Étape 3 : fiabiliser\n\n- Prévoyez la gestion des **erreurs** et les alertes.\n- Rendez le scénario **idempotent** (pas de doublon si on le relance).\n- Vérifiez la **sécurité** (comptes, droits) et le **RGPD** (données minimales, conservation).\n\n## Étape 4 : intégrer l'IA (facultatif)\n\nProposez une étape d'IA utile (par exemple générer un message de bienvenue personnalisé à partir du poste et des centres d'intérêt indiqués, relu avant envoi).\n\n## Étape 5 : documenter\n\nRédigez la fiche du scénario et l'entrée correspondante dans l'inventaire.\n\n## Étape 6 : mesurer\n\nEstimez le temps gagné par arrivée et la fréquence des arrivées, et calculez le gain annuel.\n\n## À retenir\n\n- Une bonne automatisation part d'un processus cartographié et amélioré.\n- Elle combine déclencheur, actions, conditions, délais, gestion des erreurs et sécurité.\n- Documentation et mesure de la valeur complètent le travail.\n\n## Corrigé indicatif\n\n```solution-text\nDéclencheur : nouvelle ligne « Arrivées » avec statut « Validé » (filtre pour ignorer les brouillons).\nActions : nettoyer les données → créer le compte de messagerie et l'accès aux outils (ou créer des tâches\npour l'administrateur si la création automatique n'est pas possible) → message dans #equipe → créer les\nrendez-vous d'intégration dans l'agenda → enregistrer une date d'envoi du message de bienvenue\n(J-7) traitée par un scénario planifié quotidien → créer la checklist de préparation du poste.\nConditions : routeur selon le type de contrat (stage : convention et tuteur ; CDI : mutuelle et visite\nmédicale) et selon le poste (accès spécifiques).\nFiabilité : colonne « Traité le » mise à jour en fin de scénario (idempotence), nouvelles tentatives,\nalertes en cas d'échec, compte de service avec droits limités, données minimales.\nIA : brouillon de message de bienvenue personnalisé, validé par la direction avant envoi.\nDocumentation : fiche complète et inventaire. Mesure : par exemple 1 h 30 gagnée par arrivée x 8 arrivées\npar an = 12 heures, sans compter la réduction des oublis.\n```\n\nBravo : vous savez concevoir, construire et maintenir des automatisations utiles et fiables, sans coder.",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "1a27861f-30c9-5fe8-9ff5-34157730db5c",
+    "title": "Quiz — Faire vivre ses automatisations",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "245da9b5-1e8a-51ea-9129-969e2129fa3e",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Un scénario qui ne s'exécute plus depuis dix jours sans erreur :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "47a44205-ad57-5d62-8ee1-78f1413106d7",
+        "position": 1,
+        "label": "Va parfaitement bien"
+       },
+       {
+        "id": "5153e810-247d-574f-92dc-68116af2105e",
+        "position": 2,
+        "label": "Signale peut-être un déclencheur qui ne fonctionne plus"
+       },
+       {
+        "id": "2e6e53ef-8755-51be-8926-57a3c8c3e8b2",
+        "position": 3,
+        "label": "Est plus rapide"
+       },
+       {
+        "id": "3a3da434-9246-5653-b201-1da92b16d9f8",
+        "position": 4,
+        "label": "Est terminé"
+       }
+      ],
+      "correct": [
+       "5153e810-247d-574f-92dc-68116af2105e"
+      ],
+      "explanation": "L'absence d'erreur ne prouve pas le bon fonctionnement."
+     },
+     {
+      "id": "6a343a5c-ea78-531f-8324-ab25668415ad",
+      "position": 2,
+      "kind": "multiple",
+      "prompt": "Quels indicateurs suivre pour les automatisations ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c504c333-af7c-5137-9379-b5f8935f5443",
+        "position": 1,
+        "label": "Nombre d'exécutions"
+       },
+       {
+        "id": "f8b621d2-15c9-5515-b752-bd4cf389f329",
+        "position": 2,
+        "label": "Taux d'erreur"
+       },
+       {
+        "id": "2bd283d3-9335-561d-9a7e-662cdfac2598",
+        "position": 3,
+        "label": "Consommation d'opérations"
+       },
+       {
+        "id": "96251375-14a3-5522-a575-1018327a4189",
+        "position": 4,
+        "label": "Nombre de couleurs utilisées"
+       }
+      ],
+      "correct": [
+       "c504c333-af7c-5137-9379-b5f8935f5443",
+       "f8b621d2-15c9-5515-b752-bd4cf389f329",
+       "2bd283d3-9335-561d-9a7e-662cdfac2598"
+      ],
+      "explanation": "Le temps gagné et le coût complètent le tableau de bord."
+     },
+     {
+      "id": "72bbd898-e935-5666-b488-8bc09deb5b31",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Comment modifier un scénario actif ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "44fdb658-dd95-5344-a8d8-7635b04bd9c5",
+        "position": 1,
+        "label": "Directement, sans test"
+       },
+       {
+        "id": "68ce1c76-eb7b-55ac-ab99-90c0ec5b027e",
+        "position": 2,
+        "label": "Sur une copie testée avant la mise en production"
+       },
+       {
+        "id": "5321e2d1-6070-5836-8279-1122a7d89272",
+        "position": 3,
+        "label": "En le supprimant d'abord"
+       },
+       {
+        "id": "cd7f7621-9598-54e8-a8e7-3e962bd057e8",
+        "position": 4,
+        "label": "Le vendredi soir sans surveillance"
+       }
+      ],
+      "correct": [
+       "68ce1c76-eb7b-55ac-ab99-90c0ec5b027e"
+      ],
+      "explanation": "On surveille ensuite les premières exécutions."
+     },
+     {
+      "id": "d2f35113-d0a6-5440-b601-4438de95b448",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Pourquoi supprimer les scénarios inutilisés ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fa08ca3c-9cef-5b76-bb34-e06778bf4be3",
+        "position": 1,
+        "label": "Par superstition"
+       },
+       {
+        "id": "eb4b7da4-e92b-5d06-bc77-e8f8c1611f30",
+        "position": 2,
+        "label": "Ils consomment des ressources et compliquent la vision d'ensemble"
+       },
+       {
+        "id": "aeb377ce-b8b1-58fe-9467-0d77394232ec",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "03646c4d-761f-5525-8f69-655a4b7d6ac6",
+        "position": 4,
+        "label": "Pour accélérer Internet"
+       }
+      ],
+      "correct": [
+       "eb4b7da4-e92b-5d06-bc77-e8f8c1611f30"
+      ],
+      "explanation": "On les désactive d'abord, puis on les supprime."
+     },
+     {
+      "id": "c4f418d2-74a0-51d7-9347-f0f87e229dfc",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'une automatisation non documentée ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a6a527e1-b64c-53a2-b98c-8142be3d694f",
+        "position": 1,
+        "label": "Une automatisation rapide"
+       },
+       {
+        "id": "42f654aa-131a-5e2c-9b9c-5e0497862237",
+        "position": 2,
+        "label": "Une boîte noire fragile"
+       },
+       {
+        "id": "f8017305-0f3c-5023-91e5-cd74df853c07",
+        "position": 3,
+        "label": "Une automatisation sécurisée"
+       },
+       {
+        "id": "e2f66454-760c-5ecd-b1f4-60ba459cb955",
+        "position": 4,
+        "label": "Une automatisation gratuite"
+       }
+      ],
+      "correct": [
+       "42f654aa-131a-5e2c-9b9c-5e0497862237"
+      ],
+      "explanation": "Personne ne sait la réparer en l'absence de son créateur."
+     },
+     {
+      "id": "72ac4848-699a-5a62-b33c-7cf054dd67bf",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que contient la fiche d'un scénario ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7417fa70-9583-5bf6-9e93-f5595153bb2f",
+        "position": 1,
+        "label": "Uniquement son nom"
+       },
+       {
+        "id": "4dfe794d-4df8-5fb5-b029-d81072953d9b",
+        "position": 2,
+        "label": "Objectif, propriétaire, déclencheur, étapes, comptes, données, erreurs, historique"
+       },
+       {
+        "id": "e48d1a31-5eb8-564d-be19-868034d23f6a",
+        "position": 3,
+        "label": "Le mot de passe des comptes"
+       },
+       {
+        "id": "11f8cac6-e20e-5ff9-ab5e-15dea14cb67a",
+        "position": 4,
+        "label": "Le salaire du propriétaire"
+       }
+      ],
+      "correct": [
+       "4dfe794d-4df8-5fb5-b029-d81072953d9b"
+      ],
+      "explanation": "Les secrets ne figurent jamais dans la documentation."
+     },
+     {
+      "id": "b8915992-3d6e-5b5d-bec9-063dd9b5634c",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Lequel est un nom de scénario explicite ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c695642f-47a6-5f62-bebc-6366f471d196",
+        "position": 1,
+        "label": "Scénario 7"
+       },
+       {
+        "id": "448b870c-6c11-5d09-a9bb-61fec3bd21ff",
+        "position": 2,
+        "label": "[Ventes] Demande de devis → tableur + notification"
+       },
+       {
+        "id": "d95e1a48-e309-5519-be80-4fb3ed9156c6",
+        "position": 3,
+        "label": "Test final final"
+       },
+       {
+        "id": "fd0bc6d9-c161-5a26-8830-3d4a4034e48b",
+        "position": 4,
+        "label": "Nouveau"
+       }
+      ],
+      "correct": [
+       "448b870c-6c11-5d09-a9bb-61fec3bd21ff"
+      ],
+      "explanation": "Des noms explicites facilitent la gestion et la maintenance."
+     },
+     {
+      "id": "ad9e9162-4b10-5e0e-af92-cbb334d0ca29",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Pourquoi former un suppléant ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "28fcbb25-ff41-5267-9f8b-ee09afae2ad3",
+        "position": 1,
+        "label": "Pour remplacer définitivement le créateur"
+       },
+       {
+        "id": "db6e39f8-1e67-5573-ac7b-ff7f143d1d04",
+        "position": 2,
+        "label": "Pour pouvoir diagnostiquer et corriger en son absence"
+       },
+       {
+        "id": "2ec542a2-046a-56ab-9403-bcadf0a3ec57",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "32fd9169-2bf4-5473-b47f-bf3fb5680c3b",
+        "position": 4,
+        "label": "Pour réduire les coûts d'abonnement"
+       }
+      ],
+      "correct": [
+       "db6e39f8-1e67-5573-ac7b-ff7f143d1d04"
+      ],
+      "explanation": "La continuité de service ne doit pas dépendre d'une seule personne."
+     },
+     {
+      "id": "2be0267f-2436-5e50-b5f8-271d62f216f5",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment mesurer la valeur d'un scénario ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "877071bf-4abe-56ea-bd35-1055a48a7c99",
+        "position": 1,
+        "label": "Impossible"
+       },
+       {
+        "id": "ec9e052f-b770-595e-b510-1b70dd9d7ff6",
+        "position": 2,
+        "label": "Exécutions x temps gagné par exécution, et effets sur la qualité"
+       },
+       {
+        "id": "ec21bfc2-800d-5481-b27d-916caba1092d",
+        "position": 3,
+        "label": "Par le nombre d'étapes"
+       },
+       {
+        "id": "897ac8a2-3778-57c1-b949-b356c8e5614d",
+        "position": 4,
+        "label": "Par la couleur des modules"
+       }
+      ],
+      "correct": [
+       "ec9e052f-b770-595e-b510-1b70dd9d7ff6"
+      ],
+      "explanation": "Ces chiffres justifient les abonnements et guident les priorités."
+     },
+     {
+      "id": "2a66c458-50b0-59ef-911e-a31cbe3ab663",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Les scénarios qui touchent aux données clients ou financières méritent une validation avant leur mise en service.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bb42ee13-647b-5043-a4fe-38df533327eb",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "7c25e5e6-dfd8-595c-a1d2-95d633bf2b51",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "bb42ee13-647b-5043-a4fe-38df533327eb"
+      ],
+      "explanation": "Vrai : leur impact en cas d'erreur ou de fuite est plus important."
+     }
+    ]
+   }
+  }
+ ]
+}
