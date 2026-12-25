@@ -1,0 +1,1918 @@
+{
+ "course": {
+  "slug": "vente-negociation",
+  "title": "Vente et négociation",
+  "subtitle": "Convaincre et conclure.",
+  "description": "Apprenez les étapes d'une vente réussie : préparer, découvrir le besoin, argumenter, traiter les objections, conclure et fidéliser, puis négocier sans brader. Vous suivez Samir, commercial junior qui vend des logiciels de caisse aux commerçants. Chaque leçon propose des exercices corrigés et chaque module se termine par un quiz noté sur 20.",
+  "level": "debutant",
+  "duration_minutes": 360,
+  "objectives": [
+   "Préparer un rendez-vous et prospecter avec méthode",
+   "Mener un entretien de découverte et reformuler le besoin",
+   "Argumenter en bénéfices et traiter les objections",
+   "Conclure une vente et fidéliser le client",
+   "Négocier en préservant sa marge"
+  ],
+  "prerequisites": [
+   "Aucun prérequis"
+  ],
+  "is_premium": true,
+  "position": 80,
+  "status": "published",
+  "id": "7aef6d24-24e3-57bb-a6de-59ac8bbd716d",
+  "category_slug": "business-entrepreneuriat",
+  "topic": "Vente",
+  "cover_label": "Vente"
+ },
+ "modules": [
+  {
+   "id": "078b96d9-ce9c-5445-afd2-1a0a2ecdefed",
+   "position": 1,
+   "title": "Les fondamentaux de la vente",
+   "description": "Les étapes d'une vente, la préparation et la prise de contact.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "886d0d0b-f960-55c1-ab62-72a21d80d0d3",
+     "slug": "etapes-vente",
+     "title": "Les étapes d'une vente",
+     "summary": "Écoute, étapes, état d'esprit.",
+     "content_md": "## La vente, un métier d'écoute\n\nOn imagine souvent le vendeur comme quelqu'un qui parle beaucoup. Les meilleurs commerciaux font l'inverse : ils **écoutent** et posent des questions. Vendre, c'est aider un client à prendre une bonne décision pour lui, en lui montrant comment votre solution répond à son problème.\n\nSamir vient d'intégrer Caisseo. Son produit : un logiciel de caisse avec gestion des stocks et fidélité client, vendu sous forme d'abonnement mensuel aux commerçants indépendants. Sa responsable lui confie un portefeuille de boulangeries et d'épiceries fines.\n\n## Les étapes d'une vente\n\n| Étape | Objectif |\n|---|---|\n| Préparation | Connaître le prospect et fixer l'objectif du rendez-vous |\n| Prise de contact | Créer un climat de confiance dès les premières secondes |\n| Découverte | Comprendre la situation, les problèmes, les enjeux |\n| Argumentation | Montrer comment la solution répond au besoin exprimé |\n| Traitement des objections | Lever les doutes |\n| Conclusion | Obtenir l'engagement |\n| Suivi et fidélisation | Faire réussir le client et développer la relation |\n\nLes débutants sautent souvent la **découverte** pour passer directement à l'argumentation : ils présentent toutes les fonctions du produit, alors que le client ne s'intéresse qu'à deux d'entre elles.\n\n## B2B et B2C\n\nSamir vend aux **professionnels** (B2B). La décision y est plus rationnelle et réfléchie : retour sur investissement, fiabilité, accompagnement. Elle peut impliquer plusieurs personnes (le gérant, son associé, son comptable). En vente aux particuliers (B2C), la décision est souvent plus rapide et plus émotionnelle. Les principes de cette formation valent pour les deux, avec des adaptations.\n\n## L'état d'esprit du commercial\n\n- **Curiosité** : s'intéresser vraiment au métier du client.\n- **Honnêteté** : ne jamais promettre ce que le produit ne fait pas. Une vente obtenue par une promesse fausse se transforme en résiliation et en mauvais avis.\n- **Persévérance** : beaucoup de « non » précèdent un « oui ». Ce n'est pas un rejet personnel.\n- **Rigueur** : noter chaque échange dans l'outil de gestion de la relation client (CRM).\n\n## À retenir\n\n- Vendre, c'est aider le client à décider, en écoutant plus qu'en parlant.\n- Les étapes : préparation, contact, découverte, argumentation, objections, conclusion, suivi.\n- La découverte est l'étape la plus souvent négligée.\n- Honnêteté, curiosité, persévérance et rigueur sont les qualités clés.\n\n## Exercices\n\n### Exercice 1 — Identifier l'erreur\n\nSamir arrive chez une boulangère et présente pendant vingt minutes les quinze fonctions du logiciel. Elle répond : « C'est très bien, je vais réfléchir. » Quelle étape a-t-il négligée et que devait-il faire ?\n\n```solution-text\nIl a sauté la découverte. Il aurait dû commencer par des questions : comment elle encaisse aujourd'hui,\nce qui lui fait perdre du temps, ses difficultés (stocks, fidélité, comptabilité). Il aurait ensuite\nprésenté uniquement les deux ou trois fonctions qui répondent à ses problèmes. « Je vais réfléchir »\nsignale souvent qu'aucun besoin précis n'a été relié à la solution.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "467ca626-9247-5d33-9bc2-7061acdaf32b",
+     "slug": "preparer-prospecter",
+     "title": "Préparer et prospecter",
+     "summary": "Objectifs, canaux, accroche.",
+     "content_md": "## Préparer un rendez-vous\n\nUn rendez-vous se gagne souvent **avant** d'y aller. Samir consacre quinze minutes à chaque préparation :\n\n- **Le prospect** : type de commerce, taille, emplacement, avis en ligne, présence sur les réseaux.\n- **L'historique** : a-t-il déjà été contacté ? Par qui ? Qu'a-t-il dit ? (le CRM le dit)\n- **Les hypothèses de besoin** : une boulangerie avec une longue file le samedi a probablement un problème de rapidité d'encaissement.\n- **L'objectif du rendez-vous** : pas forcément signer. Pour un premier rendez-vous, l'objectif peut être d'obtenir une démonstration avec l'associé.\n\n## Fixer un objectif réaliste\n\nUn objectif de rendez-vous doit être **précis et atteignable** :\n\n```text\nFlou : « Présenter Caisseo. »\nPrécis : « Comprendre ses trois principales difficultés et obtenir un essai gratuit\nde 14 jours démarrant la semaine prochaine. »\n```\n\nPréparer aussi un **objectif de repli** : si l'essai n'est pas possible, obtenir un second rendez-vous avec la personne qui gère la comptabilité.\n\n## Prospecter\n\nProspecter, c'est trouver de nouveaux clients potentiels. Les canaux de Samir :\n\n| Canal | Exemple |\n|---|---|\n| Visite terrain | Passer dans une rue commerçante en dehors des heures de pointe |\n| Téléphone | Appeler pour obtenir un rendez-vous de 20 minutes |\n| Email et LinkedIn | Message personnalisé avec un bénéfice concret |\n| Recommandation | Demander à un client satisfait trois commerçants à contacter |\n| Salons professionnels | Salons de la boulangerie, de l'alimentation fine |\n\nLa **recommandation** est le canal le plus efficace : un prospect recommandé accorde plus facilement sa confiance.\n\n## Le pitch d'introduction\n\nEn quelques secondes, il faut donner une raison d'écouter. Samir prépare une accroche centrée sur le client :\n\n```text\n« Bonjour, je suis Samir de Caisseo. Nous aidons les boulangeries à réduire l'attente\nen caisse le samedi matin et à savoir chaque soir ce qu'il reste en stock. Auriez-vous\ndix minutes en fin de matinée pour que je comprenne votre organisation ? »\n```\n\nOn évite de parler d'abord de soi (« Caisseo est une entreprise fondée en… ») : le prospect veut savoir ce que cela lui apporte.\n\n## À retenir\n\n- Un rendez-vous se prépare : prospect, historique, hypothèses de besoin.\n- L'objectif est précis et réaliste, avec un objectif de repli.\n- Visite, téléphone, messages, recommandation et salons sont les canaux de prospection.\n- L'accroche parle d'un bénéfice pour le client, pas de l'entreprise.\n\n## Exercices\n\n### Exercice 1 — Préparer un rendez-vous\n\nSamir rencontre jeudi le gérant d'une épicerie fine qui vend aussi en ligne et propose des paniers garnis à Noël. Formulez deux hypothèses de besoin, un objectif principal et un objectif de repli.\n\n```solution-text\nHypothèses : (1) difficulté à synchroniser les stocks entre la boutique et le site en ligne ;\n(2) pic d'activité à Noël avec beaucoup de paniers garnis à préparer et à encaisser.\nObjectif principal : valider ces difficultés et obtenir une démonstration de la synchronisation des stocks\navec ses données réelles la semaine suivante.\nObjectif de repli : obtenir l'accord pour envoyer une étude de cas d'une épicerie similaire et un rappel\naprès Noël.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "09a04f4b-1483-568c-8e27-6585acd8580b",
+     "slug": "premier-contact",
+     "title": "Le premier contact",
+     "summary": "Confiance, communication, synthèse.",
+     "content_md": "## Les premières secondes\n\nL'impression se forme très vite. Quelques règles simples :\n\n- **Être ponctuel**, voire légèrement en avance.\n- **Respecter le contexte** : ne pas arriver chez un boulanger à 7 h 30 un samedi.\n- **Se présenter clairement** : nom, entreprise, raison de la visite.\n- **Remercier** pour le temps accordé et **annoncer le déroulé** : « Je vous propose de vous poser quelques questions sur votre organisation, puis, si c'est pertinent, de vous montrer comment d'autres boulangeries ont réglé ce problème. Cela vous convient ? »\n\nAnnoncer le déroulé rassure et donne au client le sentiment de garder la main.\n\n## Créer la confiance\n\nLa confiance naît de signaux concrets :\n\n- **l'écoute** réelle (prendre des notes, ne pas couper la parole) ;\n- **la connaissance du métier** du client (vocabulaire, contraintes du fournil, rythme de la journée) ;\n- **la transparence** (« Notre logiciel ne gère pas la paie, mais il exporte les données vers votre comptable ») ;\n- **les preuves** (clients comparables, témoignages).\n\n## Communication verbale et non verbale\n\nUne grande partie du message passe par le ton et l'attitude. Samir veille à :\n\n- un ton posé et un débit modéré ;\n- un regard franc, une posture ouverte ;\n- des mots simples, sans jargon technique (« synchronisation API » devient « vos ventes en ligne se mettent à jour toutes seules dans votre stock ») ;\n- s'adapter au rythme du client : un gérant pressé veut l'essentiel, un autre aime prendre le temps.\n\n## Le rendez-vous à distance\n\nDe plus en plus de rendez-vous se font en visioconférence. Bonnes pratiques : tester sa connexion, cadrer la caméra à hauteur des yeux, un fond neutre, partager uniquement la fenêtre utile, envoyer le lien et l'ordre du jour à l'avance, et regarder la caméra quand on parle.\n\n## La synthèse et la prochaine étape\n\nChaque rendez-vous se termine par une **prochaine étape datée** : un essai, une démonstration, un devis, un rappel. Le jour même, Samir envoie un email de synthèse :\n\n```text\nObjet : Suite à notre échange - Boulangerie Les Blés d'Or\nMerci pour votre accueil ce matin. Je retiens trois points : l'attente en caisse le samedi,\nles invendus difficiles à suivre, et le souhait de fidéliser les clients du quartier.\nComme convenu, je reviens mardi 10 h avec la tablette de démonstration et vos produits\ndéjà saisis. Bonne journée, Samir\n```\n\n## À retenir\n\n- Ponctualité, respect du contexte, présentation claire et annonce du déroulé.\n- La confiance vient de l'écoute, de la connaissance du métier, de la transparence et des preuves.\n- Ton, posture et vocabulaire simple comptent autant que le contenu.\n- Chaque rendez-vous finit par une prochaine étape datée et un email de synthèse.\n\n## Exercices\n\n### Exercice 1 — Email de synthèse\n\nAprès un rendez-vous avec la gérante d'un salon de coiffure, Samir retient : rendez-vous notés sur un cahier, oublis de clientes, envie de vendre plus de produits de soin. Prochaine étape : démonstration du module de prise de rendez-vous lundi 14 h. Rédigez l'email.\n\n```solution-text\n« Objet : Suite à notre rencontre - Salon Hair'Monie\nBonjour Madame Diallo, merci pour votre accueil. Je retiens trois priorités : remplacer le cahier de\nrendez-vous, réduire les oublis grâce aux rappels par SMS, et développer la vente de vos produits de soin.\nComme convenu, je vous présente lundi à 14 h le module de prise de rendez-vous, avec un exemple de rappel\nautomatique. Bonne journée, Samir »\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "b3560b7a-5669-5992-813a-b2b30c5f8d49",
+    "title": "Quiz — Les fondamentaux de la vente",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "189654ad-ab46-51dd-bccf-c2070a1c4e8d",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que font avant tout les meilleurs commerciaux ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3d6accdf-1d05-5bbc-8146-fb40e67a1808",
+        "position": 1,
+        "label": "Ils parlent beaucoup"
+       },
+       {
+        "id": "e42d9896-0e11-58c6-9aa7-56960e52cc00",
+        "position": 2,
+        "label": "Ils écoutent et posent des questions"
+       },
+       {
+        "id": "ba3d1363-5d36-54d3-8e69-eee8797d4a23",
+        "position": 3,
+        "label": "Ils baissent leurs prix"
+       },
+       {
+        "id": "15d2a6f3-f79e-566d-96d5-1e6c98c4b3da",
+        "position": 4,
+        "label": "Ils insistent"
+       }
+      ],
+      "correct": [
+       "e42d9896-0e11-58c6-9aa7-56960e52cc00"
+      ],
+      "explanation": "Vendre, c'est aider le client à décider : cela passe d'abord par l'écoute et les questions."
+     },
+     {
+      "id": "123dc913-430c-5d1a-82f0-72ba2c1311e6",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle étape les débutants sautent-ils le plus souvent ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fd79772b-5714-5136-a006-7fa249187c42",
+        "position": 1,
+        "label": "La préparation"
+       },
+       {
+        "id": "3fabe92d-3379-5fa3-bdf0-855e1790fad6",
+        "position": 2,
+        "label": "La découverte"
+       },
+       {
+        "id": "6e238587-604d-579e-bdbe-ac0cf3ff7314",
+        "position": 3,
+        "label": "La conclusion"
+       },
+       {
+        "id": "05c7f412-5221-51c9-a5ec-5823912d8f4c",
+        "position": 4,
+        "label": "Le suivi"
+       }
+      ],
+      "correct": [
+       "3fabe92d-3379-5fa3-bdf0-855e1790fad6"
+      ],
+      "explanation": "Ils passent directement à l'argumentation et présentent toutes les fonctions au lieu de comprendre le besoin."
+     },
+     {
+      "id": "fd5009e2-3fc2-5c1a-b948-43a41437c129",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Quelles qualités sont essentielles au commercial ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e1edc78c-0c67-5460-8a11-5023ad831eda",
+        "position": 1,
+        "label": "Curiosité"
+       },
+       {
+        "id": "7cd2e286-4930-579d-a51e-a548985d50e4",
+        "position": 2,
+        "label": "Honnêteté"
+       },
+       {
+        "id": "50cfca8c-324a-57a5-a0a8-599063d84459",
+        "position": 3,
+        "label": "Persévérance"
+       },
+       {
+        "id": "d8ea5692-7fa6-5bbd-bc4f-cb91788df8bb",
+        "position": 4,
+        "label": "Promettre ce que le produit ne fait pas"
+       }
+      ],
+      "correct": [
+       "e1edc78c-0c67-5460-8a11-5023ad831eda",
+       "7cd2e286-4930-579d-a51e-a548985d50e4",
+       "50cfca8c-324a-57a5-a0a8-599063d84459"
+      ],
+      "explanation": "Une promesse fausse se transforme en résiliation et en mauvaise réputation."
+     },
+     {
+      "id": "1d794938-5185-5cf9-800e-8d97ba0605f7",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Quel est un objectif de rendez-vous bien formulé ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "34192437-b520-5253-adbc-c2fca8ea3674",
+        "position": 1,
+        "label": "Présenter l'entreprise"
+       },
+       {
+        "id": "73da9261-87db-5dbd-b136-1444be46fc9c",
+        "position": 2,
+        "label": "Obtenir un essai de 14 jours démarrant la semaine prochaine"
+       },
+       {
+        "id": "4d320f39-131a-5d99-9745-48db4fb76c36",
+        "position": 3,
+        "label": "Faire bonne impression"
+       },
+       {
+        "id": "982064fb-0bc5-5e02-865c-2eb496681f9a",
+        "position": 4,
+        "label": "Parler du produit"
+       }
+      ],
+      "correct": [
+       "73da9261-87db-5dbd-b136-1444be46fc9c"
+      ],
+      "explanation": "Un objectif précis et réaliste guide l'entretien ; on prévoit aussi un objectif de repli."
+     },
+     {
+      "id": "cbf6b465-538d-54a5-b3ea-de1dcd9b79a1",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Quel canal de prospection est généralement le plus efficace ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "35722bb9-ae23-54ee-bfee-c1bff8f88bda",
+        "position": 1,
+        "label": "L'annuaire"
+       },
+       {
+        "id": "b92fe197-4d04-52f5-8bd2-a6ca5caa7279",
+        "position": 2,
+        "label": "La recommandation d'un client satisfait"
+       },
+       {
+        "id": "bee3d3c2-9528-5f32-9359-2aa0dc812484",
+        "position": 3,
+        "label": "Le courrier non ciblé"
+       },
+       {
+        "id": "bc6dae89-1a83-5cbb-b91e-8cb91516713e",
+        "position": 4,
+        "label": "La publicité radio"
+       }
+      ],
+      "correct": [
+       "b92fe197-4d04-52f5-8bd2-a6ca5caa7279"
+      ],
+      "explanation": "Un prospect recommandé accorde plus facilement sa confiance."
+     },
+     {
+      "id": "6e3b9cde-7c2b-5e8d-b2cb-9a93688ea4bb",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Une bonne accroche parle d'abord :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "e5d27953-7a4b-530f-9a8e-4388de4dfae3",
+        "position": 1,
+        "label": "De l'histoire de l'entreprise"
+       },
+       {
+        "id": "6d80126a-04be-5535-a076-6a880ee86db4",
+        "position": 2,
+        "label": "D'un bénéfice pour le client"
+       },
+       {
+        "id": "f53681c9-91c0-58dc-b254-bfe19ff3b9e9",
+        "position": 3,
+        "label": "Du prix"
+       },
+       {
+        "id": "ebe678a5-7870-5789-88a4-c3797a5f82d1",
+        "position": 4,
+        "label": "Des concurrents"
+       }
+      ],
+      "correct": [
+       "6d80126a-04be-5535-a076-6a880ee86db4"
+      ],
+      "explanation": "Le prospect veut savoir ce que cela lui apporte avant de s'intéresser à l'entreprise."
+     },
+     {
+      "id": "4c968fe2-1d4c-5935-8b65-01759f290376",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Pourquoi annoncer le déroulé du rendez-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "459aec01-f489-5043-bdf3-707c104758a2",
+        "position": 1,
+        "label": "Pour gagner du temps"
+       },
+       {
+        "id": "2426312e-6790-537d-86d0-0815e7bfa4fa",
+        "position": 2,
+        "label": "Pour rassurer et laisser au client le sentiment de garder la main"
+       },
+       {
+        "id": "4d1a160c-6f31-55ea-9c53-6b6776a3ac18",
+        "position": 3,
+        "label": "Par obligation légale"
+       },
+       {
+        "id": "4ddf5f7b-065e-5494-bc4d-2689e26f4c37",
+        "position": 4,
+        "label": "Pour éviter les questions"
+       }
+      ],
+      "correct": [
+       "2426312e-6790-537d-86d0-0815e7bfa4fa"
+      ],
+      "explanation": "Annoncer le déroulé et demander l'accord installe un climat de confiance."
+     },
+     {
+      "id": "d16b31d2-c918-5bac-8d46-ce8e4e2b7f34",
+      "position": 8,
+      "kind": "multiple",
+      "prompt": "Qu'est-ce qui crée la confiance ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1b0f5039-cb95-5e30-bf5c-3a5f42744de2",
+        "position": 1,
+        "label": "L'écoute réelle"
+       },
+       {
+        "id": "0f57db3a-a6bc-57c2-8a51-f06b0c63f74b",
+        "position": 2,
+        "label": "La connaissance du métier du client"
+       },
+       {
+        "id": "d537568f-20a3-57df-abde-016f51e431e8",
+        "position": 3,
+        "label": "La transparence sur les limites du produit"
+       },
+       {
+        "id": "3709a5a7-4824-5804-8979-d2ea6f51c895",
+        "position": 4,
+        "label": "Le jargon technique"
+       }
+      ],
+      "correct": [
+       "1b0f5039-cb95-5e30-bf5c-3a5f42744de2",
+       "0f57db3a-a6bc-57c2-8a51-f06b0c63f74b",
+       "d537568f-20a3-57df-abde-016f51e431e8"
+      ],
+      "explanation": "Le jargon éloigne le client ; l'écoute, la connaissance du métier et la transparence rapprochent."
+     },
+     {
+      "id": "ee983d8a-6f91-5650-884c-1fbbccb40f0c",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Comment se termine chaque rendez-vous ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "8ea63bce-3f1a-5811-a1e2-2a8798a6e8b7",
+        "position": 1,
+        "label": "Par une poignée de main seulement"
+       },
+       {
+        "id": "020ed15a-0530-5b98-af4b-840496d71cc7",
+        "position": 2,
+        "label": "Par une prochaine étape datée"
+       },
+       {
+        "id": "23f00fb9-f657-5293-be28-73f0e1372666",
+        "position": 3,
+        "label": "Par une remise"
+       },
+       {
+        "id": "165eccb4-cbe1-5fa9-96bf-92b79fac0e7c",
+        "position": 4,
+        "label": "Par une documentation"
+       }
+      ],
+      "correct": [
+       "020ed15a-0530-5b98-af4b-840496d71cc7"
+      ],
+      "explanation": "Une prochaine étape datée et un email de synthèse maintiennent la dynamique."
+     },
+     {
+      "id": "433af273-c8fe-5436-aa0c-e04bcbdc45f7",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "En B2B, la décision peut impliquer plusieurs personnes.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b4074d2a-363e-53a4-95d0-fd2fcaecdb54",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "15e579fb-e84a-55c6-b8b9-db2909d102a5",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "b4074d2a-363e-53a4-95d0-fd2fcaecdb54"
+      ],
+      "explanation": "Vrai : gérant, associé ou comptable peuvent participer ; il faut identifier tous les décideurs."
+     }
+    ]
+   }
+  },
+  {
+   "id": "870676fc-265d-592b-9207-de7d0ce772eb",
+   "position": 2,
+   "title": "Découvrir et argumenter",
+   "description": "Questions, reformulation, motivations et argumentation en bénéfices.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "1b754b75-c4c6-531d-b2eb-ec5c0b016ea8",
+     "slug": "decouverte",
+     "title": "La découverte",
+     "summary": "Questions ouvertes, méthode SPIN.",
+     "content_md": "## Le cœur de la vente : la découverte\n\nLa **découverte** consiste à comprendre la situation du client, ses problèmes et ce qu'ils lui coûtent. C'est l'étape qui fait la différence : un client qui a lui-même exprimé son problème est déjà à moitié convaincu.\n\n## Questions ouvertes et fermées\n\n| Type | Exemple | Usage |\n|---|---|---|\n| Ouverte | « Comment se passe l'encaissement le samedi matin ? » | Faire parler, explorer |\n| Fermée | « Utilisez-vous une caisse enregistreuse ? » | Vérifier un fait |\n| Alternative | « Préférez-vous un essai cette semaine ou la suivante ? » | Faire choisir |\n\nOn commence large avec des questions **ouvertes**, puis on précise.\n\n## La méthode SPIN\n\nUne méthode classique de vente consultative structure les questions en quatre familles :\n\n- **Situation** : « Combien de clients servez-vous le samedi ? Comment suivez-vous vos stocks ? »\n- **Problème** : « Qu'est-ce qui vous fait perdre du temps ? Qu'est-ce qui vous agace ? »\n- **Implication** : « Que se passe-t-il quand la file s'allonge ? Combien de clients repartent ? Combien d'invendus jetez-vous chaque semaine ? »\n- **Need-payoff** (bénéfice attendu) : « Si l'encaissement était deux fois plus rapide, qu'est-ce que cela changerait pour vous ? »\n\nLes questions d'**implication** sont les plus puissantes : elles font prendre conscience du **coût** du problème. Une boulangère qui réalise qu'elle jette 40 € d'invendus par jour, soit plus de 1 000 € par mois, regarde le logiciel autrement.\n\n## Écouter activement\n\n- Laisser des **silences** : le client complète souvent sa pensée.\n- **Prendre des notes** avec les mots du client.\n- **Relancer** : « C'est-à-dire ? », « Pouvez-vous me donner un exemple ? »\n- Ne pas interrompre pour argumenter dès qu'un problème apparaît : on garde ses arguments pour plus tard.\n\n## Identifier le processus de décision\n\nAvant de finir la découverte, Samir vérifie trois choses :\n\n1. **Qui décide ?** (le gérant seul, avec un associé, avec le comptable)\n2. **Quand ?** (urgence, contraintes de calendrier, fin de contrat avec l'ancien fournisseur)\n3. **Avec quel budget ?** (même approximatif)\n\n## À retenir\n\n- La découverte fait exprimer au client ses problèmes et leur coût.\n- On commence par des questions ouvertes, puis on précise.\n- SPIN : situation, problème, implication, bénéfice attendu ; l'implication révèle le coût du problème.\n- Écoute active et identification du décideur, du calendrier et du budget.\n\n## Exercices\n\n### Exercice 1 — Questions SPIN\n\nPour une épicerie fine qui vend en boutique et en ligne, rédigez une question de chaque type SPIN.\n\n```solution-text\nSituation : « Comment mettez-vous à jour le stock de votre site quand vous vendez en boutique ? »\nProblème : « Vous est-il arrivé de vendre en ligne un produit qui n'était plus en stock ? »\nImplication : « Que se passe-t-il dans ce cas ? Combien de temps passez-vous à prévenir et rembourser\nle client, et quel effet sur vos avis ? »\nBénéfice attendu : « Si le stock se mettait à jour tout seul entre la boutique et le site, que\nferiez-vous du temps gagné ? »\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "f5d1c650-3a6f-5d5a-9ccb-d31a900e5da3",
+     "slug": "reformuler",
+     "title": "Reformuler et comprendre les motivations",
+     "summary": "Reformulation, SONCAS.",
+     "content_md": "## Reformuler pour valider\n\nAprès la découverte, Samir **reformule** ce qu'il a compris. C'est une étape courte mais décisive :\n\n```text\n« Si je résume : le samedi, la file s'allonge et certains clients repartent ; vous jetez\nenviron 40 € d'invendus par jour parce que vous ne savez pas précisément ce qui se vend\nselon les jours ; et vous aimeriez récompenser les habitués du quartier. Est-ce bien cela ?\nAi-je oublié quelque chose ? »\n```\n\nLa reformulation montre que l'on a écouté, permet au client de corriger, et obtient un premier **« oui »**. La dernière question (« Ai-je oublié quelque chose ? ») fait souvent émerger un besoin caché.\n\n## Hiérarchiser les besoins\n\nTous les besoins n'ont pas le même poids. Samir demande : « Parmi ces trois points, lequel est le plus important pour vous ? » Il construira son argumentation autour de la priorité du client, pas autour de la fonction préférée de Caisseo.\n\n## Les motivations d'achat\n\nAu-delà du besoin rationnel, les décisions sont influencées par des **motivations** personnelles. Une grille souvent utilisée en formation commerciale, **SONCAS**, en distingue six :\n\n| Motivation | Ce que le client recherche | Exemple d'argument |\n|---|---|---|\n| Sécurité | Éviter les risques | « Vos données sont sauvegardées chaque nuit » |\n| Orgueil | Être reconnu, à la pointe | « Les meilleures boulangeries du quartier l'utilisent » |\n| Nouveauté | La modernité | « La dernière version intègre le paiement sans contact » |\n| Confort | La simplicité | « Vos vendeuses le maîtrisent en une matinée » |\n| Argent | Gagner ou économiser | « Moins d'invendus : le logiciel se rembourse en un mois » |\n| Sympathie | La relation humaine | « Votre conseiller vous rend visite chaque trimestre » |\n\nRepérer les motivations dominantes (par les mots employés, les questions posées) aide à choisir les arguments qui toucheront.\n\n## Le besoin non exprimé\n\nParfois, le client ne voit pas un problème. Samir peut le faire émerger avec une question ou un exemple : « Certaines boulangeries ont découvert qu'elles perdaient 5 % de chiffre d'affaires à cause des erreurs de rendu de monnaie. Comment gérez-vous les écarts de caisse ? » On reste honnête : on ne crée pas un faux problème.\n\n## À retenir\n\n- La reformulation valide la compréhension, obtient un premier accord et révèle des besoins cachés.\n- On fait hiérarchiser les besoins et on argumente sur la priorité du client.\n- SONCAS : sécurité, orgueil, nouveauté, confort, argent, sympathie.\n- On peut faire émerger un besoin non exprimé, sans jamais inventer un faux problème.\n\n## Exercices\n\n### Exercice 1 — Reformuler\n\nPendant la découverte, une gérante de salon de coiffure dit : « Je perds un temps fou au téléphone pour les rendez-vous, j'ai deux ou trois clientes par semaine qui oublient de venir, et je n'arrive pas à vendre mes shampoings. » Rédigez la reformulation de Samir.\n\n```solution-text\n« Si je comprends bien : les appels pour prendre rendez-vous vous interrompent pendant vos prestations,\ndeux ou trois rendez-vous non honorés par semaine vous font perdre du chiffre d'affaires, et vous aimeriez\ndévelopper la vente de vos produits de soin. C'est bien cela ? Lequel de ces points est le plus\nimportant pour vous ? Ai-je oublié quelque chose ? »\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "aa5c6513-da5f-5efe-9d69-c4f45bbbe6b4",
+     "slug": "argumenter",
+     "title": "Argumenter en bénéfices",
+     "summary": "CAB, preuves, démonstration.",
+     "content_md": "## Du besoin à la solution\n\nUne fois le besoin validé, Samir construit sa **proposition** : il ne présente que ce qui répond aux besoins exprimés, dans l'ordre de priorité du client. Les autres fonctions pourront être découvertes plus tard.\n\n## Caractéristique, avantage, bénéfice\n\nLa méthode **CAB** transforme une caractéristique technique en bénéfice pour le client :\n\n| Caractéristique (ce que c'est) | Avantage (ce que ça permet) | Bénéfice (ce que ça apporte au client) |\n|---|---|---|\n| Écran tactile avec boutons produits | Encaissement en deux touches | Une file qui avance deux fois plus vite le samedi |\n| Rapport des ventes par heure | Savoir ce qui se vend et quand | Moins d'invendus, environ 1 000 € économisés par mois |\n| Carte de fidélité intégrée | Récompenser automatiquement | Des habitués qui reviennent plus souvent |\n\nLe client achète des **bénéfices**, pas des caractéristiques. « Écran 15 pouces » ne dit rien ; « vos vendeuses servent plus vite » parle immédiatement.\n\n## Relier chaque argument au besoin\n\nLa formule la plus efficace reprend les mots du client :\n\n```text\n« Vous m'avez dit que des clients repartaient le samedi à cause de l'attente.\nAvec les boutons produits, une vente se fait en deux touches : la boulangerie\nAu Fournil a réduit son temps d'attente de moitié. »\n```\n\nStructure : **rappel du besoin, réponse, preuve**.\n\n## Les preuves\n\nUn argument sans preuve reste une promesse. Les preuves possibles :\n\n- une **démonstration** sur les produits réels du client ;\n- un **témoignage** ou une étude de cas d'un client comparable ;\n- des **chiffres** vérifiables ;\n- un **essai gratuit** ;\n- des garanties (sans engagement, accompagnement à l'installation).\n\n## La démonstration\n\nLa démonstration est un moment clé. Samir prépare les produits du client à l'avance, fait **manipuler** le client lui-même (« Essayez d'encaisser une baguette et deux croissants »), et ne montre que les fonctions utiles. Un client qui a touché l'outil se projette beaucoup plus facilement.\n\n## À retenir\n\n- On ne présente que ce qui répond aux besoins exprimés, par ordre de priorité.\n- CAB : caractéristique, avantage, bénéfice ; le client achète des bénéfices.\n- Un argument efficace rappelle le besoin, y répond et apporte une preuve.\n- Démonstration personnalisée et manipulation par le client renforcent la conviction.\n\n## Exercices\n\n### Exercice 1 — Transformer en bénéfices\n\nTransformez en bénéfices pour une épicerie fine ces deux caractéristiques : (a) synchronisation automatique du stock avec le site en ligne ; (b) export comptable mensuel.\n\n```solution-text\n(a) Avantage : le stock du site se met à jour à chaque vente en boutique. Bénéfice : vous ne vendez plus\nen ligne un produit épuisé, vous évitez remboursements et avis négatifs, et vous gagnez le temps des\nmises à jour manuelles.\n(b) Avantage : les ventes du mois sont envoyées au comptable en un clic. Bénéfice : vous ne passez plus\nvos dimanches à ressaisir les tickets et vous réduisez les erreurs et les frais de comptabilité.\n```",
+     "duration_minutes": 25,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "01ac03e5-4aee-56cf-9a22-24f9fa0b223f",
+    "title": "Quiz — Découvrir et argumenter",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "3e0ba07e-e2dc-5da2-adeb-3fe34e664163",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel est le but de la découverte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "6f878a19-c306-5974-9487-f111e115657f",
+        "position": 1,
+        "label": "Présenter le produit"
+       },
+       {
+        "id": "8829a647-0b7a-574c-a236-5a8dc7ad22b9",
+        "position": 2,
+        "label": "Faire exprimer au client ses problèmes et leur coût"
+       },
+       {
+        "id": "cbb4c246-aeb0-59ca-a455-b35715e555f4",
+        "position": 3,
+        "label": "Annoncer le prix"
+       },
+       {
+        "id": "c5619f83-b779-5263-a8ca-c207348eafc1",
+        "position": 4,
+        "label": "Signer"
+       }
+      ],
+      "correct": [
+       "8829a647-0b7a-574c-a236-5a8dc7ad22b9"
+      ],
+      "explanation": "Un client qui a exprimé son problème et son coût est déjà à moitié convaincu."
+     },
+     {
+      "id": "38081d54-7075-5b94-969c-7fa60457a451",
+      "position": 2,
+      "kind": "single",
+      "prompt": "« Comment se passe l'encaissement le samedi ? » est une question :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3fffe16b-5804-592e-8e1e-a7b900affdcb",
+        "position": 1,
+        "label": "Fermée"
+       },
+       {
+        "id": "1f5dbf13-9595-5d36-a771-f6a531d1a038",
+        "position": 2,
+        "label": "Ouverte"
+       },
+       {
+        "id": "2a2a8cd7-26b5-5aab-b45d-bc064281f00a",
+        "position": 3,
+        "label": "Alternative"
+       },
+       {
+        "id": "184c65ab-0cf9-5820-8873-cee7e66e781e",
+        "position": 4,
+        "label": "Rhétorique"
+       }
+      ],
+      "correct": [
+       "1f5dbf13-9595-5d36-a771-f6a531d1a038"
+      ],
+      "explanation": "Une question ouverte fait parler le client et explore sa situation."
+     },
+     {
+      "id": "612074ad-dbc5-5fcb-b543-d8c718039d21",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Dans SPIN, que font les questions d'implication ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2f820778-85d6-5f44-a2c3-33fec5b3ad7b",
+        "position": 1,
+        "label": "Décrire la situation"
+       },
+       {
+        "id": "972a29a3-3cc8-52f4-90b6-13a4cc686057",
+        "position": 2,
+        "label": "Faire prendre conscience du coût du problème"
+       },
+       {
+        "id": "d575d813-71f6-5859-a386-90f6c172520d",
+        "position": 3,
+        "label": "Annoncer le prix"
+       },
+       {
+        "id": "71ea4d48-96bf-5f92-8d26-b1beaad31471",
+        "position": 4,
+        "label": "Conclure"
+       }
+      ],
+      "correct": [
+       "972a29a3-3cc8-52f4-90b6-13a4cc686057"
+      ],
+      "explanation": "Elles chiffrent les conséquences du problème : clients perdus, invendus, temps."
+     },
+     {
+      "id": "cc5b4d84-bca2-548f-970e-cf210f07f82a",
+      "position": 4,
+      "kind": "multiple",
+      "prompt": "Que faut-il identifier avant de finir la découverte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "2179cdf7-8bb0-58f1-b06f-9efa647d2693",
+        "position": 1,
+        "label": "Qui décide"
+       },
+       {
+        "id": "15c5191e-0a3f-5e7d-9a0c-7cb9702a952e",
+        "position": 2,
+        "label": "Le calendrier"
+       },
+       {
+        "id": "3a0db934-7704-558d-9d32-3c98f9d0e88b",
+        "position": 3,
+        "label": "Le budget approximatif"
+       },
+       {
+        "id": "0296e0d3-76e8-5841-8ddf-2a38a2335403",
+        "position": 4,
+        "label": "La couleur préférée du client"
+       }
+      ],
+      "correct": [
+       "2179cdf7-8bb0-58f1-b06f-9efa647d2693",
+       "15c5191e-0a3f-5e7d-9a0c-7cb9702a952e",
+       "3a0db934-7704-558d-9d32-3c98f9d0e88b"
+      ],
+      "explanation": "Décideur, calendrier et budget évitent les mauvaises surprises au moment de conclure."
+     },
+     {
+      "id": "9056c801-46c7-598d-aa61-633a6788c737",
+      "position": 5,
+      "kind": "single",
+      "prompt": "À quoi sert la reformulation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "79703b54-196b-547b-9e49-2265dfa5e15b",
+        "position": 1,
+        "label": "À gagner du temps"
+       },
+       {
+        "id": "f432483d-4bcb-5448-a04a-814d4af6f317",
+        "position": 2,
+        "label": "À valider la compréhension et obtenir un premier accord"
+       },
+       {
+        "id": "907d8258-7aec-50d1-b3d8-d6a3d0ac0f10",
+        "position": 3,
+        "label": "À contredire le client"
+       },
+       {
+        "id": "6dd3fcd4-56f2-5384-b0a6-3d31519109d2",
+        "position": 4,
+        "label": "À annoncer le prix"
+       }
+      ],
+      "correct": [
+       "f432483d-4bcb-5448-a04a-814d4af6f317"
+      ],
+      "explanation": "Elle montre l'écoute, permet de corriger et fait souvent émerger un besoin caché."
+     },
+     {
+      "id": "843ddf80-1820-5561-90db-9851075563d8",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Que signifie le A de SONCAS ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "9d34c70a-dbf9-525f-a392-4df2b69c1f48",
+        "position": 1,
+        "label": "Attention"
+       },
+       {
+        "id": "4045cc5b-794b-5016-90a9-3c727d20d30a",
+        "position": 2,
+        "label": "Argent"
+       },
+       {
+        "id": "f769b282-34a5-5406-a782-0a9083ed38bb",
+        "position": 3,
+        "label": "Autorité"
+       },
+       {
+        "id": "81786d02-b44b-5044-8a53-4c460ed204e9",
+        "position": 4,
+        "label": "Ambition"
+       }
+      ],
+      "correct": [
+       "4045cc5b-794b-5016-90a9-3c727d20d30a"
+      ],
+      "explanation": "SONCAS : sécurité, orgueil, nouveauté, confort, argent, sympathie."
+     },
+     {
+      "id": "fcd3fc83-28fb-56ce-a042-1b97675d1bea",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Faire émerger un besoin non exprimé est acceptable si :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "723dea6c-9a8c-5abc-bd50-ffca34a7c73f",
+        "position": 1,
+        "label": "On invente un faux problème"
+       },
+       {
+        "id": "3eb689e7-52e0-5899-b11a-13309a07e369",
+        "position": 2,
+        "label": "Le problème existe réellement"
+       },
+       {
+        "id": "d2255b46-07c1-5759-96c4-220fa5410489",
+        "position": 3,
+        "label": "Le client est pressé"
+       },
+       {
+        "id": "177199ab-0337-52d5-8af3-d29b9dadbba6",
+        "position": 4,
+        "label": "On vend plus cher"
+       }
+      ],
+      "correct": [
+       "3eb689e7-52e0-5899-b11a-13309a07e369"
+      ],
+      "explanation": "On peut révéler un vrai problème que le client ne voyait pas, jamais en inventer un."
+     },
+     {
+      "id": "d680352f-6a30-5749-bc14-cdcc5f5ee9ca",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Dans la méthode CAB, que représente le B ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "61b0321e-8cbb-52da-a533-728d287b17cc",
+        "position": 1,
+        "label": "Le budget"
+       },
+       {
+        "id": "dcb4aa78-4dc8-5c2e-999f-e55517daff4c",
+        "position": 2,
+        "label": "Le bénéfice pour le client"
+       },
+       {
+        "id": "ca52cf26-1ce3-53a7-88bf-edee26ddb0b2",
+        "position": 3,
+        "label": "Le besoin du vendeur"
+       },
+       {
+        "id": "124f0157-17c5-5880-81c8-98f499d4f9ff",
+        "position": 4,
+        "label": "La boutique"
+       }
+      ],
+      "correct": [
+       "dcb4aa78-4dc8-5c2e-999f-e55517daff4c"
+      ],
+      "explanation": "Caractéristique, avantage, bénéfice : le client achète des bénéfices."
+     },
+     {
+      "id": "9d889ebc-f174-5cfd-a03c-4a1d9f21e82c",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Quelle est la structure d'un argument efficace ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b9f07d43-1d4a-57a6-b166-516cbd0b6980",
+        "position": 1,
+        "label": "Prix, remise, signature"
+       },
+       {
+        "id": "e4efd348-f188-5c43-ae2d-861e90042b7c",
+        "position": 2,
+        "label": "Rappel du besoin, réponse, preuve"
+       },
+       {
+        "id": "0fd3561d-3e89-5cde-a85b-2ac5e156be95",
+        "position": 3,
+        "label": "Histoire, chiffres, slogan"
+       },
+       {
+        "id": "de74671e-bce1-507e-9634-3031becbf066",
+        "position": 4,
+        "label": "Question, silence, départ"
+       }
+      ],
+      "correct": [
+       "e4efd348-f188-5c43-ae2d-861e90042b7c"
+      ],
+      "explanation": "On reprend les mots du client, on y répond et on apporte une preuve."
+     },
+     {
+      "id": "de2b5041-221b-558c-a1dc-d6317d675c65",
+      "position": 10,
+      "kind": "true_false",
+      "prompt": "Pendant une démonstration, il vaut mieux montrer toutes les fonctions du produit.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1853f7c7-6238-5053-96fe-6f5017b9c5cc",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "9181f175-b734-504c-957d-f719729c04cd",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "9181f175-b734-504c-957d-f719729c04cd"
+      ],
+      "explanation": "Faux : on montre uniquement les fonctions utiles, sur les données du client, en le faisant manipuler."
+     }
+    ]
+   }
+  },
+  {
+   "id": "dde2f52d-897c-5930-9781-344a44b4983b",
+   "position": 3,
+   "title": "Objections et conclusion",
+   "description": "Traiter les objections, l'objection prix, conclure la vente.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "090d6877-ecd3-53cb-9951-25e47e4aea9d",
+     "slug": "objections",
+     "title": "Traiter les objections",
+     "summary": "Méthode en quatre temps.",
+     "content_md": "## L'objection, un signe d'intérêt\n\nUne **objection** est une réserve exprimée par le client : prix, timing, doute sur le produit, habitude. Ce n'est pas un refus : un client qui objecte s'intéresse encore. Le vrai danger, c'est le client poli qui ne dit rien et ne rappelle jamais.\n\n## Les objections les plus fréquentes\n\n| Objection | Ce qu'elle cache souvent |\n|---|---|\n| « C'est trop cher. » | La valeur n'est pas encore perçue, ou un vrai problème de budget |\n| « Je n'ai pas le temps de changer. » | Peur de la complexité, du changement |\n| « J'ai déjà un fournisseur. » | Habitude, peur de perdre ce qui fonctionne |\n| « Je dois en parler à mon associé. » | Un autre décideur, ou un moyen poli de différer |\n| « Je vais réfléchir. » | Un doute non exprimé |\n\n## La méthode en quatre temps\n\n1. **Écouter** jusqu'au bout, sans interrompre.\n2. **Accueillir** : « Je comprends, c'est une question importante. » On ne contredit pas frontalement.\n3. **Questionner** pour comprendre la vraie raison : « Trop cher par rapport à quoi ? »\n4. **Répondre** avec un argument ou une preuve adaptés, puis **vérifier** : « Est-ce que cela répond à votre question ? »\n\n```text\nClient : « Je n'ai pas le temps de changer de caisse. »\nSamir : « Je comprends, vous êtes déjà très pris. Qu'est-ce qui vous inquiète le plus :\nla saisie des produits ou la formation de vos vendeuses ? »\nClient : « La saisie, j'ai 150 produits. »\nSamir : « Nous saisissons vos 150 produits pour vous à partir de votre ancienne caisse,\net la formation dure une matinée. Cela vous rassure-t-il ? »\n```\n\n## Anticiper\n\nLes objections reviennent souvent. Samir tient une **liste des objections** rencontrées et des meilleures réponses, enrichie avec ses collègues. Il peut aussi traiter une objection prévisible **avant** qu'elle surgisse : « Vous vous demandez peut-être combien de temps prend l'installation… »\n\n## L'objection « Je vais réfléchir »\n\nElle signale un doute non exprimé. Réponse possible : « Bien sûr, c'est une décision importante. Pour vous aider à réfléchir, qu'est-ce qui vous fait encore hésiter : le prix, l'installation ou autre chose ? » Si le client souhaite réellement du temps, on convient d'une **date de rappel** précise.\n\n## À retenir\n\n- Une objection est un signe d'intérêt, pas un refus.\n- Écouter, accueillir, questionner, répondre, puis vérifier.\n- On cherche la vraie raison derrière l'objection.\n- Une liste partagée d'objections et de réponses prépare aux situations fréquentes.\n\n## Exercices\n\n### Exercice 1 — Traiter une objection\n\nUn client dit : « J'ai déjà un fournisseur de caisse depuis dix ans, il marche très bien. » Rédigez la réponse de Samir en appliquant la méthode.\n\n```solution-text\n« Je comprends, dix ans de confiance, c'est précieux, et je ne vous propose pas de changer pour changer.\nQu'est-ce que votre caisse actuelle ne vous permet pas de faire aujourd'hui ? Par exemple, savez-vous\nfacilement quels produits restent invendus selon les jours ? » Si un manque apparaît, Samir montre la\nréponse correspondante avec une preuve, puis demande si cela répond à la préoccupation.\nSi aucun manque n'apparaît, il laisse une porte ouverte (rappel dans six mois) sans insister.\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "d03b450a-4195-57c8-8753-c43e59582959",
+     "slug": "objection-prix",
+     "title": "L'objection prix",
+     "summary": "Valeur, retour sur investissement, offre adaptée.",
+     "content_md": "## L'objection prix\n\n« C'est trop cher » est l'objection la plus fréquente. Elle mérite une méthode particulière, car la tentation est grande de baisser immédiatement le prix, ce qui détruit la marge et la crédibilité.\n\n## Comprendre avant de répondre\n\n« Trop cher » peut signifier :\n\n- **par rapport au concurrent** : il faut alors comparer ce qui est comparable ;\n- **par rapport à la valeur perçue** : la découverte ou l'argumentation n'ont pas montré assez de bénéfices ;\n- **par rapport au budget disponible** : il faut adapter l'offre ou l'échéancier.\n\nLa question clé : « Trop cher par rapport à quoi ? »\n\n## Raisonner en valeur et en retour sur investissement\n\nSamir ramène la discussion à ce que le client gagne :\n\n```text\nAbonnement Caisseo : 69 € par mois.\nInvendus réduits de 25 % sur 40 € par jour : 10 € par jour, soit environ 300 € par mois.\nClients qui ne repartent plus le samedi : au moins quelques ventes supplémentaires.\nLe logiciel coûte 69 € et en rapporte plus de 300 : il est rentable dès le premier mois.\n```\n\nLes chiffres viennent de la **découverte** : ce sont ceux du client, pas des moyennes inventées.\n\n## Fractionner et comparer\n\n- **Ramener à l'unité** : « 69 € par mois, c'est un peu plus de 2 € par jour, moins qu'une baguette et un croissant. »\n- **Comparer au coût du problème** : « Vous jetez 40 € d'invendus par jour. »\n- **Comparer le total** et non seulement le prix : installation, formation, assistance, mises à jour incluses ou non.\n\n## Adapter l'offre plutôt que baisser le prix\n\nSi le budget est vraiment le frein, Samir propose de **modifier le contenu** plutôt que de brader :\n\n| Option | Prix | Contenu |\n|---|---|---|\n| Essentielle | 49 € par mois | Caisse et stocks |\n| Complète | 69 € par mois | Caisse, stocks et fidélité |\n\nLe client choisit, la marge est préservée, et une montée en gamme reste possible plus tard.\n\n## Ne pas s'excuser de son prix\n\nAnnoncer son prix avec assurance, sans formule d'excuse (« je sais que c'est un peu cher, mais… »), puis se taire et laisser le client réagir. Le silence après l'annonce du prix est souvent inconfortable, mais il est utile.\n\n## À retenir\n\n- Ne jamais baisser le prix immédiatement : comprendre d'abord « trop cher par rapport à quoi ».\n- Raisonner en valeur et en retour sur investissement, avec les chiffres du client.\n- Fractionner, comparer au coût du problème et au coût total.\n- Adapter le contenu de l'offre plutôt que brader ; annoncer son prix avec assurance.\n\n## Exercices\n\n### Exercice 1 — Calculer un retour sur investissement\n\nUn salon de coiffure perd trois rendez-vous non honorés par semaine, à 35 € en moyenne. Le module de rappels par SMS coûte 25 € par mois et réduit les oublis des deux tiers. Calculez le gain mensuel et rédigez l'argument de Samir.\n\n```solution-text\nPertes actuelles : 3 x 35 € x 4 semaines = 420 € par mois. Réduction des deux tiers : 280 € récupérés.\nGain net : 280 - 25 = 255 € par mois.\nArgument : « Vous m'avez dit perdre environ trois rendez-vous par semaine. Avec les rappels automatiques,\nles salons comme le vôtre en récupèrent deux sur trois, soit environ 280 € par mois pour un module à 25 €.\nIl se rembourse dès la première semaine. »\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "16b58a70-975e-5518-ac74-e4e626703019",
+     "slug": "conclure",
+     "title": "Conclure la vente",
+     "summary": "Signaux d'achat, techniques, après le oui.",
+     "content_md": "## Conclure : demander l'engagement\n\nBeaucoup de ventes échouent simplement parce que le commercial **n'ose pas demander**. Conclure, c'est proposer clairement au client de passer à l'étape suivante : signer, démarrer un essai, fixer la date d'installation.\n\n## Repérer les signaux d'achat\n\nLe client envoie souvent des signaux :\n\n- des questions pratiques : « Combien de temps pour l'installation ? », « Et si j'ai un problème le dimanche ? » ;\n- une projection : « Mes vendeuses vont adorer », « On pourrait le mettre près de la vitrine » ;\n- des signes non verbaux : il manipule la tablette, se penche, hoche la tête.\n\nQuand ces signaux apparaissent, il est temps de conclure, sans continuer à argumenter.\n\n## Les techniques de conclusion\n\n| Technique | Exemple |\n|---|---|\n| Question directe | « On démarre l'installation lundi prochain ? » |\n| Alternative | « Préférez-vous l'installation lundi ou mardi ? » |\n| Récapitulatif | « Vous gagnez du temps en caisse, réduisez les invendus et fidélisez vos clients : on lance la mise en place ? » |\n| Essai | « Je vous propose de l'essayer gratuitement 14 jours. » |\n\nLa technique de l'**alternative** fonctionne bien : le client choisit entre deux options positives.\n\n## Les techniques à éviter\n\nCertaines techniques sont **manipulatrices** et dangereuses pour la relation et, parfois, illégales : fausse urgence (« offre valable seulement aujourd'hui » si c'est faux), pression insistante, informations trompeuses sur le produit. Le Code de la consommation sanctionne les pratiques commerciales trompeuses ou agressives. Une vente forcée se transforme en résiliation et en mauvaise réputation.\n\n## Après le « oui »\n\nUne fois l'accord obtenu :\n\n1. **Remercier** et confirmer ce qui a été décidé.\n2. **Formaliser** rapidement : bon de commande, contrat, signature électronique.\n3. **Expliquer la suite** : installation, formation, interlocuteur.\n4. **Ne pas réargumenter** : continuer à vendre après le oui fait parfois naître des doutes.\n\n## Accepter un « non »\n\nUn refus clair est une information. Samir demande : « Qu'est-ce qui vous a fait choisir de ne pas avancer ? » Il note la réponse dans le CRM, remercie, et propose de garder le contact. Un « non » aujourd'hui peut devenir un « oui » dans six mois, si la relation est restée bonne.\n\n## À retenir\n\n- Conclure, c'est oser demander clairement l'étape suivante.\n- Questions pratiques et projection sont des signaux d'achat.\n- Question directe, alternative, récapitulatif ou essai ; jamais de manipulation.\n- Après le oui : remercier, formaliser, expliquer la suite ; un non se comprend et se respecte.\n\n## Exercices\n\n### Exercice 1 — Repérer et conclure\n\nPendant la démonstration, la boulangère demande : « Et si la tablette tombe en panne un samedi ? » puis : « On pourrait la mettre à côté de la vitrine des gâteaux. » Que fait Samir ?\n\n```solution-text\nCe sont deux signaux d'achat (question pratique et projection). Samir répond à la question (assistance\ntéléphonique le samedi et remplacement du matériel sous 24 heures, si c'est bien prévu par l'offre),\npuis conclut sans réargumenter : « Préférez-vous que nous installions la caisse lundi ou mardi matin,\navant l'ouverture ? »\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "bbc602a4-62e5-5dfb-b3d9-f39aa5c4b0ad",
+    "title": "Quiz — Objections et conclusion",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "4c3ba434-61bd-50b2-9796-814737bafb9e",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Que signale une objection ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "85ab5edd-e4d6-5818-a11d-fa2be5dc4de7",
+        "position": 1,
+        "label": "Un refus définitif"
+       },
+       {
+        "id": "a167bed6-a66d-56a6-8a08-593d4ed2539d",
+        "position": 2,
+        "label": "Un intérêt encore présent"
+       },
+       {
+        "id": "8b4d715a-9d1d-545d-83fd-d1ef948be001",
+        "position": 3,
+        "label": "Une impolitesse"
+       },
+       {
+        "id": "2c813079-ac73-5706-ac69-7150ca35dc07",
+        "position": 4,
+        "label": "Une fin d'entretien"
+       }
+      ],
+      "correct": [
+       "a167bed6-a66d-56a6-8a08-593d4ed2539d"
+      ],
+      "explanation": "Un client qui objecte s'intéresse encore ; le silence poli est plus inquiétant."
+     },
+     {
+      "id": "6d265e13-3bdf-5d1c-8e37-eba204b96e78",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle est la première étape du traitement d'une objection ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "333f6d2a-3352-54c6-a2df-f4c9727b2965",
+        "position": 1,
+        "label": "Contredire"
+       },
+       {
+        "id": "9176ae29-fa61-512d-a35d-8cdd6608ed86",
+        "position": 2,
+        "label": "Écouter jusqu'au bout"
+       },
+       {
+        "id": "52c206a0-6e0e-5bbc-bd8e-ea9122331242",
+        "position": 3,
+        "label": "Baisser le prix"
+       },
+       {
+        "id": "fed20822-8d31-5dff-b7a8-cefa904a5b55",
+        "position": 4,
+        "label": "Changer de sujet"
+       }
+      ],
+      "correct": [
+       "9176ae29-fa61-512d-a35d-8cdd6608ed86"
+      ],
+      "explanation": "On écoute sans interrompre, puis on accueille, questionne, répond et vérifie."
+     },
+     {
+      "id": "35b4c770-9e02-59d3-a338-0669ebd6767c",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Face à « C'est trop cher », quelle question poser ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1287b35c-779e-5390-98df-acea5d20e5bf",
+        "position": 1,
+        "label": "« Combien voulez-vous ? »"
+       },
+       {
+        "id": "c7bb63b9-5a44-5cd0-b31c-42b77549fb08",
+        "position": 2,
+        "label": "« Trop cher par rapport à quoi ? »"
+       },
+       {
+        "id": "0e0b6df3-95c8-5cfe-bd06-361cf55ae262",
+        "position": 3,
+        "label": "« Vous plaisantez ? »"
+       },
+       {
+        "id": "313d2e1a-62ee-599f-9f44-b6365f0a9106",
+        "position": 4,
+        "label": "« On fait 30 % ? »"
+       }
+      ],
+      "correct": [
+       "c7bb63b9-5a44-5cd0-b31c-42b77549fb08"
+      ],
+      "explanation": "Comprendre la comparaison (concurrent, valeur perçue, budget) oriente la bonne réponse."
+     },
+     {
+      "id": "f54d601f-227f-5924-be7d-413f0340fbf4",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Abonnement 69 €/mois, économies de 300 €/mois : quel argument utiliser ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1974b336-57ea-54f0-ad3b-8c3c91b71db8",
+        "position": 1,
+        "label": "Le prix est bas"
+       },
+       {
+        "id": "c6ed9f3c-a324-553b-946b-223f030fb4e1",
+        "position": 2,
+        "label": "Le retour sur investissement dès le premier mois"
+       },
+       {
+        "id": "1fd2a8a4-25b3-5aa8-ae27-3f4d1374093c",
+        "position": 3,
+        "label": "La couleur de l'écran"
+       },
+       {
+        "id": "8543795b-4359-50c4-b4af-ef6d43a0b140",
+        "position": 4,
+        "label": "L'ancienneté de l'entreprise"
+       }
+      ],
+      "correct": [
+       "c6ed9f3c-a324-553b-946b-223f030fb4e1"
+      ],
+      "explanation": "Le logiciel rapporte plus qu'il ne coûte : on raisonne en valeur avec les chiffres du client."
+     },
+     {
+      "id": "b86f935c-f454-52f2-b774-a1a5466f803f",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Si le budget est vraiment insuffisant, que faire ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "f2c8ec6a-b703-5d70-a997-b0e21f0babc6",
+        "position": 1,
+        "label": "Brader immédiatement"
+       },
+       {
+        "id": "d9c611cc-9a78-5824-a931-e19b4b1adfad",
+        "position": 2,
+        "label": "Adapter le contenu de l'offre"
+       },
+       {
+        "id": "7d596cbf-ce8d-54c9-944c-bf9f85c7c8e9",
+        "position": 3,
+        "label": "Abandonner le client"
+       },
+       {
+        "id": "f89f09d8-594b-5b82-b906-b2bf0e43c029",
+        "position": 4,
+        "label": "Mentir sur le prix"
+       }
+      ],
+      "correct": [
+       "d9c611cc-9a78-5824-a931-e19b4b1adfad"
+      ],
+      "explanation": "Une offre allégée préserve la marge et laisse une montée en gamme possible plus tard."
+     },
+     {
+      "id": "1775093b-9f24-5de9-845f-b7c08870c283",
+      "position": 6,
+      "kind": "multiple",
+      "prompt": "Quels sont des signaux d'achat ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "c8df211a-f959-5c14-853f-adde3fd4e755",
+        "position": 1,
+        "label": "« Combien de temps pour l'installation ? »"
+       },
+       {
+        "id": "44d76577-5f7a-5828-ad31-9875657beb4c",
+        "position": 2,
+        "label": "« Mes vendeuses vont adorer »"
+       },
+       {
+        "id": "8a38337b-afa9-523c-9549-28f333d77c36",
+        "position": 3,
+        "label": "Le client manipule le produit"
+       },
+       {
+        "id": "6d5d9396-d2b8-5e54-9170-d48a70d2816c",
+        "position": 4,
+        "label": "Le client regarde sa montre et se lève"
+       }
+      ],
+      "correct": [
+       "c8df211a-f959-5c14-853f-adde3fd4e755",
+       "44d76577-5f7a-5828-ad31-9875657beb4c",
+       "8a38337b-afa9-523c-9549-28f333d77c36"
+      ],
+      "explanation": "Questions pratiques, projection et manipulation montrent que le client se voit déjà utiliser la solution."
+     },
+     {
+      "id": "88579811-9e0f-595d-9728-681511987ec6",
+      "position": 7,
+      "kind": "single",
+      "prompt": "« Préférez-vous l'installation lundi ou mardi ? » est une conclusion par :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "47578702-2f3a-5e93-bbf3-a979ce3b6ae5",
+        "position": 1,
+        "label": "Question directe"
+       },
+       {
+        "id": "23ecc081-ec9d-5534-bd40-3746f8b66953",
+        "position": 2,
+        "label": "Alternative"
+       },
+       {
+        "id": "08331154-04f6-518e-afff-f000726b307a",
+        "position": 3,
+        "label": "Récapitulatif"
+       },
+       {
+        "id": "24e7e516-08c3-54ca-b1ca-b6844dc20522",
+        "position": 4,
+        "label": "Ultimatum"
+       }
+      ],
+      "correct": [
+       "23ecc081-ec9d-5534-bd40-3746f8b66953"
+      ],
+      "explanation": "L'alternative fait choisir entre deux options positives."
+     },
+     {
+      "id": "22b722d1-0478-5761-8956-b0abe5ef8802",
+      "position": 8,
+      "kind": "true_false",
+      "prompt": "Une fausse urgence (« offre valable aujourd'hui seulement », si c'est faux) est une bonne technique de conclusion.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "897dbb03-cfec-51c6-9579-b4b21d74d3d8",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "af4686f0-9704-5815-a5c9-8ff8f655413d",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "af4686f0-9704-5815-a5c9-8ff8f655413d"
+      ],
+      "explanation": "Faux : c'est une pratique trompeuse, qui détruit la confiance et peut être sanctionnée."
+     },
+     {
+      "id": "5ab9b1e1-72b6-5d0f-adba-d0f0fe655fa0",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Après le « oui » du client, que faut-il éviter ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1a2bf38f-27d4-5a6c-bf5f-a6b35fcae99e",
+        "position": 1,
+        "label": "Remercier"
+       },
+       {
+        "id": "9f3af98d-7489-5274-866c-64c67a39f78f",
+        "position": 2,
+        "label": "Formaliser"
+       },
+       {
+        "id": "6d239d18-c351-51f5-9dd4-ec5f5ded4670",
+        "position": 3,
+        "label": "Réargumenter longuement"
+       },
+       {
+        "id": "c7cfc5e2-f6bd-5ca1-bb59-db16d706917e",
+        "position": 4,
+        "label": "Expliquer la suite"
+       }
+      ],
+      "correct": [
+       "6d239d18-c351-51f5-9dd4-ec5f5ded4670"
+      ],
+      "explanation": "Continuer à vendre après l'accord peut faire naître des doutes."
+     },
+     {
+      "id": "ec863f29-55b3-59b5-af33-394cee175615",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Face à un refus clair, que fait le commercial ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "3d7c09d7-40e7-5779-80ed-45a2d6cd1974",
+        "position": 1,
+        "label": "Il insiste"
+       },
+       {
+        "id": "88635e26-1d53-518e-a6a1-3ad523b1484c",
+        "position": 2,
+        "label": "Il demande la raison, la note et garde le contact"
+       },
+       {
+        "id": "411db254-5489-5588-911b-1e8f6e217ad3",
+        "position": 3,
+        "label": "Il se fâche"
+       },
+       {
+        "id": "b208098d-b7dc-5de7-8d44-be8d24a2d5d0",
+        "position": 4,
+        "label": "Il supprime le contact"
+       }
+      ],
+      "correct": [
+       "88635e26-1d53-518e-a6a1-3ad523b1484c"
+      ],
+      "explanation": "Un refus est une information ; un non aujourd'hui peut devenir un oui plus tard."
+     }
+    ]
+   }
+  },
+  {
+   "id": "9d52b3bd-4c63-5204-a7db-6a05fb795cdc",
+   "position": 4,
+   "title": "Négocier et fidéliser",
+   "description": "Préparer une négociation, concéder avec méthode, développer la relation.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "2d3523da-cf02-53e5-8888-e19ea687739e",
+     "slug": "preparer-negociation",
+     "title": "Préparer une négociation",
+     "summary": "Positions, intérêts, zone d'accord.",
+     "content_md": "## Qu'est-ce que négocier ?\n\n**Négocier**, c'est rechercher un accord entre deux parties qui ont des intérêts en partie différents. En vente, la négociation porte sur le prix, mais aussi sur les délais, la durée d'engagement, les services inclus, les conditions de paiement.\n\nSamir négocie avec le gérant d'une chaîne de trois boulangeries, qui veut équiper ses trois boutiques et demande une remise importante.\n\n## Position et intérêt\n\nLa distinction la plus utile de la négociation : la **position** (ce que l'on demande) et l'**intérêt** (pourquoi on le demande).\n\n```text\nPosition du client : « Je veux 30 % de remise. »\nIntérêts possibles : maîtriser son budget cette année, obtenir un traitement de grand compte,\nêtre sûr que le logiciel convient avant de s'engager sur trois boutiques.\n```\n\nEn travaillant sur les intérêts, on trouve des solutions que la simple bataille de positions ne permet pas : par exemple, un tarif progressif (une boutique d'abord, puis les deux autres), ou un engagement plus long contre une remise modérée.\n\n## Préparer sa négociation\n\nSamir prépare quatre éléments :\n\n1. **Son objectif** : le résultat idéal réaliste (par exemple, 10 % de remise pour un engagement de 24 mois).\n2. **Son point de rupture** : la limite en dessous de laquelle il ne signe pas (validée avec sa responsable).\n3. **Sa meilleure solution de rechange** (souvent appelée MESORE ou BATNA en anglais) : que se passe-t-il si l'accord échoue ? Plus elle est bonne, plus on négocie sereinement.\n4. **Ses monnaies d'échange** : ce qu'il peut concéder qui coûte peu à Caisseo mais a de la valeur pour le client (formation supplémentaire, installation offerte, matériel en prêt).\n\n## La zone d'accord possible\n\nSi le client est prêt à payer au maximum 190 € par mois pour trois boutiques et que Caisseo accepte au minimum 170 €, la **zone d'accord** se situe entre 170 et 190 €. Si le minimum du vendeur dépasse le maximum de l'acheteur, aucun accord n'est possible sans changer le contenu de l'offre.\n\n## À retenir\n\n- Négocier, c'est trouver un accord sur le prix, mais aussi sur les délais, services et conditions.\n- Derrière chaque position se cache un intérêt ; travailler sur les intérêts ouvre des solutions.\n- Préparer : objectif, point de rupture, solution de rechange, monnaies d'échange.\n- La zone d'accord se situe entre le minimum du vendeur et le maximum de l'acheteur.\n\n## Exercices\n\n### Exercice 1 — Préparer une négociation\n\nLe gérant des trois boulangeries demande 30 % de remise. Listez trois intérêts possibles derrière cette position et trois monnaies d'échange que Samir peut proposer.\n\n```solution-text\nIntérêts possibles : tenir le budget d'investissement de l'année ; être traité comme un client important ;\nlimiter le risque si le logiciel ne convient pas dans les trois boutiques.\nMonnaies d'échange : installation et formation offertes dans les trois boutiques ; un démarrage dans une\nboutique pilote avant d'étendre ; un engagement de 24 mois contre une remise modérée ; un interlocuteur\ndédié. Chacune coûte peu à Caisseo mais répond à un intérêt du client.\n```",
+     "duration_minutes": 25,
+     "position": 1
+    },
+    {
+     "id": "f0442d32-51e7-5821-bd89-0212f3ab3a48",
+     "slug": "concessions",
+     "title": "Concessions et tactiques",
+     "summary": "Contreparties, ancrage, tactiques.",
+     "content_md": "## La règle d'or : ne rien donner sans contrepartie\n\nChaque concession doit être **échangée** contre quelque chose. Sinon, le client apprend qu'il suffit de demander pour obtenir, et il redemandera.\n\n```text\n« Je peux vous accorder l'installation offerte dans les trois boutiques, si vous vous\nengagez sur 24 mois au lieu de 12. »\n```\n\nLa formule « **si vous… alors je…** » rend l'échange explicite.\n\n## Concéder lentement et de moins en moins\n\nLes concessions doivent être :\n\n- **petites** et **décroissantes** (5 %, puis 2 %, puis 1 %) : le client comprend qu'on approche de la limite ;\n- **justifiées** : chaque concession a une raison (volume, durée, paiement anticipé) ;\n- **conditionnelles** : elles ne valent que si l'accord est conclu dans son ensemble.\n\nUne grosse remise accordée d'emblée laisse croire qu'il y avait beaucoup de marge, et le client en demandera davantage.\n\n## Ancrer la discussion\n\nLe premier chiffre posé sur la table influence toute la négociation : c'est l'**ancrage**. Samir présente d'abord l'offre complète à son prix normal, avec sa valeur, avant toute discussion de remise. S'il commençait par « on peut faire un geste », il ancrerait la discussion sur une remise.\n\n## Gérer les tactiques de l'acheteur\n\n| Tactique | Réponse |\n|---|---|\n| « Votre concurrent est 30 % moins cher. » | Comparer le contenu réel des deux offres, ligne par ligne |\n| Ultimatum (« c'est oui maintenant ou jamais ») | Garder son calme, rappeler son point de rupture, accepter de perdre la vente si nécessaire |\n| Grignotage en fin de négociation (« et vous m'offrez aussi… ») | « Je peux l'ajouter si… » ou rappeler que l'accord est équilibré |\n| Silence prolongé | Ne pas combler le silence par une nouvelle concession |\n\n## Conclure la négociation\n\nQuand un accord se dessine, Samir **récapitule** tous les points (prix, durée, services, dates) et les fait valider, puis les formalise par écrit. Un accord oral flou crée des malentendus. Une négociation réussie laisse les deux parties satisfaites : le client a obtenu des avantages, Caisseo a préservé sa marge et gagné un client durable.\n\n## À retenir\n\n- Ne rien concéder sans contrepartie : « si vous… alors je… ».\n- Concessions petites, décroissantes, justifiées et conditionnelles.\n- Le premier chiffre ancre la négociation : présentez la valeur avant toute remise.\n- Répondre calmement aux tactiques de l'acheteur et récapituler l'accord par écrit.\n\n## Exercices\n\n### Exercice 1 — Formuler une contrepartie\n\nLe client demande en fin de négociation : « Et vous m'offrez aussi le deuxième écran pour la boutique principale ? » Rédigez la réponse de Samir.\n\n```solution-text\n« Je comprends que ce deuxième écran vous serait utile pour les jours d'affluence. Je peux vous l'inclure\nsi nous fixons ensemble l'installation des trois boutiques avant la fin du mois. Sinon, je vous propose\nde garder l'accord tel que nous l'avons construit, qui inclut déjà l'installation et la formation offertes. »\nLa concession est échangée contre une contrepartie (calendrier), ou refusée calmement.\n```",
+     "duration_minutes": 25,
+     "position": 2
+    },
+    {
+     "id": "af07fa04-1cb4-59b6-baa1-a9d6ac43d480",
+     "slug": "fideliser",
+     "title": "Fidéliser et développer",
+     "summary": "Démarrage, réclamations, recommandation.",
+     "content_md": "## Une relation, pas une transaction\n\nLa vente ne s'arrête pas à la signature. Pour un abonnement comme Caisseo, le client peut résilier : la **satisfaction** après la vente conditionne le chiffre d'affaires sur la durée. Un client fidèle coûte bien moins cher à conserver qu'un nouveau client à conquérir, et il recommande.\n\n## Réussir le démarrage\n\nLes premières semaines sont décisives :\n\n1. **Installation** à la date promise, sans mauvaise surprise.\n2. **Formation** adaptée aux vendeuses, sur leurs vrais produits.\n3. **Appel à J+7** : « Comment se passent vos premiers jours ? Une question ? »\n4. **Bilan à J+30** : les premiers résultats (temps d'attente, invendus) comparés aux objectifs exprimés en découverte.\n\nRappeler au client les problèmes qu'il avait et les résultats obtenus renforce sa satisfaction.\n\n## Gérer une réclamation\n\nUn problème bien traité peut renforcer la fidélité. La méthode :\n\n- **écouter** sans se justifier ;\n- **s'excuser** pour la gêne ;\n- **agir** vite et tenir le client informé ;\n- **vérifier** ensuite que le problème est résolu.\n\n## Développer le compte\n\nUn client satisfait peut avoir d'autres besoins : un module supplémentaire, une deuxième boutique. On parle de **vente additionnelle** (ajouter un produit complémentaire, en anglais *cross-selling*) et de **montée en gamme** (passer à une offre supérieure, *upselling*). Ces propositions doivent répondre à un vrai besoin : proposer la fidélité à une boulangère qui l'a demandée en découverte est utile, pas insistant.\n\n## La recommandation\n\nLe meilleur moment pour demander une recommandation est après un résultat positif :\n\n```text\n« Je suis ravi que vos invendus aient baissé ce mois-ci. Connaissez-vous deux ou trois\ncommerçants du quartier qui pourraient avoir le même besoin ? Puis-je leur dire\nque je viens de votre part ? »\n```\n\n## Suivre son activité\n\nSamir suit chaque semaine ses indicateurs : nombre de rendez-vous, taux de transformation (rendez-vous vers signatures), panier moyen, taux de résiliation de ses clients. Ces chiffres montrent où progresser : beaucoup de rendez-vous et peu de signatures signalent un problème de découverte ou de conclusion.\n\n## À retenir\n\n- La satisfaction après la vente conditionne le chiffre d'affaires et la recommandation.\n- Installation, formation, appel à J+7 et bilan à J+30 réussissent le démarrage.\n- Une réclamation se traite par l'écoute, les excuses, l'action rapide et la vérification.\n- Vente additionnelle et recommandation reposent sur de vrais besoins et des résultats obtenus.\n\n## Exercices\n\n### Exercice 1 — Bilan à J+30\n\nEn découverte, la boulangère avait dit : attente trop longue le samedi, 40 € d'invendus par jour, envie de fidéliser. Après un mois, l'attente a baissé de moitié et les invendus sont passés à 28 € par jour. Rédigez les trois phrases clés du bilan de Samir.\n\n```solution-text\n« Il y a un mois, vous m'aviez parlé de l'attente du samedi et de 40 € d'invendus par jour. Aujourd'hui,\nl'attente a été divisée par deux et vos invendus sont à 28 € par jour, soit environ 360 € économisés ce\nmois-ci. Vous m'aviez aussi parlé de fidéliser vos habitués : voulez-vous que nous activions la carte de\nfidélité le mois prochain ? »\n```",
+     "duration_minutes": 20,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "eea7f541-86be-5746-b2f1-13ea9c9eb44f",
+    "title": "Quiz — Négocier et fidéliser",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "fbb38145-1dd4-5237-a29e-3dffb98f80e3",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Sur quoi porte une négociation commerciale ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "fc433683-2f5c-5176-aa2f-181352c449b1",
+        "position": 1,
+        "label": "Uniquement le prix"
+       },
+       {
+        "id": "30d3ff06-673f-5a63-924c-c1a5928629a4",
+        "position": 2,
+        "label": "Le prix, mais aussi les délais, services, durée et conditions"
+       },
+       {
+        "id": "8b9ee0c2-63a8-5800-9f72-95f081a74781",
+        "position": 3,
+        "label": "La couleur du logo"
+       },
+       {
+        "id": "2ec7a6a8-5b3a-5052-bfa5-ad26809a43bc",
+        "position": 4,
+        "label": "Le salaire du vendeur"
+       }
+      ],
+      "correct": [
+       "30d3ff06-673f-5a63-924c-c1a5928629a4"
+      ],
+      "explanation": "Tous ces éléments sont des leviers pour construire un accord équilibré."
+     },
+     {
+      "id": "b265faab-48f8-50c1-9c64-4e59fe540424",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Quelle est la différence entre position et intérêt ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cb7763af-a84e-5bb9-b271-859fbb2c628a",
+        "position": 1,
+        "label": "Aucune"
+       },
+       {
+        "id": "634b0f55-c3f6-5c5e-a60f-0849dea350a5",
+        "position": 2,
+        "label": "La position est ce qu'on demande, l'intérêt est pourquoi on le demande"
+       },
+       {
+        "id": "baf87e71-2223-5aca-84b6-9dd5d18f16e0",
+        "position": 3,
+        "label": "L'intérêt est le taux bancaire"
+       },
+       {
+        "id": "e0daf092-98d7-5fd2-8f19-ccc73fea4fae",
+        "position": 4,
+        "label": "La position est l'emplacement du magasin"
+       }
+      ],
+      "correct": [
+       "634b0f55-c3f6-5c5e-a60f-0849dea350a5"
+      ],
+      "explanation": "Travailler sur les intérêts ouvre des solutions que la bataille de positions empêche."
+     },
+     {
+      "id": "46945ebd-b28d-552e-b25c-06efca92244f",
+      "position": 3,
+      "kind": "multiple",
+      "prompt": "Que faut-il préparer avant une négociation ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bc276995-b0d1-5572-bbce-0f955df63dfe",
+        "position": 1,
+        "label": "Son objectif"
+       },
+       {
+        "id": "e144a0f8-3f8c-502d-aa67-ce23e0224c84",
+        "position": 2,
+        "label": "Son point de rupture"
+       },
+       {
+        "id": "e75d4aae-08dd-5930-86a3-c1277e61c38f",
+        "position": 3,
+        "label": "Ses monnaies d'échange"
+       },
+       {
+        "id": "c406ce46-232f-57d9-992c-b57afcc2bf06",
+        "position": 4,
+        "label": "Une remise maximale annoncée d'emblée"
+       }
+      ],
+      "correct": [
+       "bc276995-b0d1-5572-bbce-0f955df63dfe",
+       "e144a0f8-3f8c-502d-aa67-ce23e0224c84",
+       "e75d4aae-08dd-5930-86a3-c1277e61c38f"
+      ],
+      "explanation": "On prépare objectif, limite, solution de rechange et concessions possibles, sans les dévoiler d'emblée."
+     },
+     {
+      "id": "07bb8404-b100-531a-a646-00ce708ae64e",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'une monnaie d'échange ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7c08b59f-26d4-5a4d-8a47-c331af65b470",
+        "position": 1,
+        "label": "Une devise étrangère"
+       },
+       {
+        "id": "743b8510-ef2f-54f5-8850-529ab37cbb7a",
+        "position": 2,
+        "label": "Une concession qui coûte peu au vendeur mais a de la valeur pour le client"
+       },
+       {
+        "id": "d2321a37-20fc-58f4-b064-b12abafacd50",
+        "position": 3,
+        "label": "Un pourboire"
+       },
+       {
+        "id": "533c1314-d49b-57cd-aeaa-d5f690d0b568",
+        "position": 4,
+        "label": "Une pénalité"
+       }
+      ],
+      "correct": [
+       "743b8510-ef2f-54f5-8850-529ab37cbb7a"
+      ],
+      "explanation": "Formation, installation offerte ou interlocuteur dédié sont des exemples."
+     },
+     {
+      "id": "0360a0e3-b607-54d7-a87d-e04e2dc921f2",
+      "position": 5,
+      "kind": "single",
+      "prompt": "Le vendeur accepte au minimum 170 €, l'acheteur paie au maximum 190 €. La zone d'accord est :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5f77ff55-9a0e-5aba-a306-a0a3c0ca16fa",
+        "position": 1,
+        "label": "Inexistante"
+       },
+       {
+        "id": "c0254608-bb5b-5dab-8c92-8907867f941e",
+        "position": 2,
+        "label": "Entre 170 et 190 €"
+       },
+       {
+        "id": "f8cf3ac2-fb47-56f0-8371-c071eddff3a2",
+        "position": 3,
+        "label": "Au-dessus de 190 €"
+       },
+       {
+        "id": "952d3e5f-2e68-55f0-9e1c-136075f2c0f4",
+        "position": 4,
+        "label": "En dessous de 170 €"
+       }
+      ],
+      "correct": [
+       "c0254608-bb5b-5dab-8c92-8907867f941e"
+      ],
+      "explanation": "La zone d'accord se situe entre le minimum du vendeur et le maximum de l'acheteur."
+     },
+     {
+      "id": "2f36a7c9-df86-5ea1-b25e-5ce73f51011c",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quelle est la règle d'or des concessions ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "7694eaac-6fd3-5cde-ab4f-9e95f716c3a4",
+        "position": 1,
+        "label": "Tout accorder vite"
+       },
+       {
+        "id": "b8129078-2cdf-5238-9781-a8d48fa88ce8",
+        "position": 2,
+        "label": "Ne rien donner sans contrepartie"
+       },
+       {
+        "id": "db39bf6f-d5cb-549b-9a39-09c94c90c6aa",
+        "position": 3,
+        "label": "Ne jamais rien concéder"
+       },
+       {
+        "id": "bfcf21f4-1fe9-56e7-b5a5-e972f3f419d1",
+        "position": 4,
+        "label": "Concéder plus à chaque fois"
+       }
+      ],
+      "correct": [
+       "b8129078-2cdf-5238-9781-a8d48fa88ce8"
+      ],
+      "explanation": "La formule « si vous… alors je… » rend l'échange explicite."
+     },
+     {
+      "id": "eb7609c4-db19-5455-9113-3932936a9b6e",
+      "position": 7,
+      "kind": "single",
+      "prompt": "Comment doivent évoluer les concessions ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a09f3dbc-d94d-5676-9b71-8b69dab73045",
+        "position": 1,
+        "label": "De plus en plus grandes"
+       },
+       {
+        "id": "c0a8134e-9411-5d21-94ff-a1e86d9be4f4",
+        "position": 2,
+        "label": "Petites et décroissantes"
+       },
+       {
+        "id": "178bd5f3-64e7-546c-8586-e9aef127b7ee",
+        "position": 3,
+        "label": "Toutes identiques"
+       },
+       {
+        "id": "1984dcf0-def1-5fda-86fe-3a0dfc936b35",
+        "position": 4,
+        "label": "Aléatoires"
+       }
+      ],
+      "correct": [
+       "c0a8134e-9411-5d21-94ff-a1e86d9be4f4"
+      ],
+      "explanation": "Des concessions décroissantes signalent qu'on approche de la limite."
+     },
+     {
+      "id": "bbee4bd8-a367-5ba6-849f-e6fe249fdf35",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Qu'est-ce que l'ancrage ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b7cf796a-6fc7-5d4b-a8c4-8776da24fd29",
+        "position": 1,
+        "label": "Le premier chiffre posé, qui influence la suite"
+       },
+       {
+        "id": "087241a3-13b8-56fe-ac60-bcff178ebd24",
+        "position": 2,
+        "label": "Un contrat long"
+       },
+       {
+        "id": "b7c2cafa-a3a3-557d-8c7e-d65f0ae34010",
+        "position": 3,
+        "label": "Une clause de résiliation"
+       },
+       {
+        "id": "454ccd81-d06d-5619-b594-2c0cffb0fdd5",
+        "position": 4,
+        "label": "Un salon professionnel"
+       }
+      ],
+      "correct": [
+       "b7cf796a-6fc7-5d4b-a8c4-8776da24fd29"
+      ],
+      "explanation": "Présenter d'abord l'offre à son prix normal avec sa valeur évite d'ancrer la discussion sur une remise."
+     },
+     {
+      "id": "7930dadd-7f5e-564e-9204-09c99c9c6946",
+      "position": 9,
+      "kind": "single",
+      "prompt": "Face au grignotage en fin de négociation, que répondre ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "05f4f1e3-8360-55aa-b995-62acc925c5ce",
+        "position": 1,
+        "label": "Accepter tout"
+       },
+       {
+        "id": "0d960b00-da3d-5be9-a4bb-592abdc3d4d4",
+        "position": 2,
+        "label": "« Je peux l'ajouter si… » ou rappeler l'équilibre de l'accord"
+       },
+       {
+        "id": "a95f7f47-b076-5ef9-bfcf-b9e1db6f349e",
+        "position": 3,
+        "label": "Rompre immédiatement"
+       },
+       {
+        "id": "8d3efb68-b25d-50d8-ad1c-c95688b05711",
+        "position": 4,
+        "label": "Ignorer"
+       }
+      ],
+      "correct": [
+       "0d960b00-da3d-5be9-a4bb-592abdc3d4d4"
+      ],
+      "explanation": "On échange la demande contre une contrepartie ou on la refuse calmement."
+     },
+     {
+      "id": "572ce13a-939d-51f5-b22f-bce0c4daff22",
+      "position": 10,
+      "kind": "multiple",
+      "prompt": "Que comprend un bon démarrage après la vente ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "b3684ee0-f362-5853-9be2-a211d2e091cd",
+        "position": 1,
+        "label": "Installation à la date promise"
+       },
+       {
+        "id": "c6f2b92e-bdfe-5193-aa17-5cd99e20a5f1",
+        "position": 2,
+        "label": "Appel à J+7"
+       },
+       {
+        "id": "f31c5334-65cf-5857-ad70-d898816bc8a3",
+        "position": 3,
+        "label": "Bilan à J+30 avec les résultats"
+       },
+       {
+        "id": "0dc5a3f0-bfe7-5152-8bbc-7f5b611478d0",
+        "position": 4,
+        "label": "Disparaître jusqu'au renouvellement"
+       }
+      ],
+      "correct": [
+       "b3684ee0-f362-5853-9be2-a211d2e091cd",
+       "c6f2b92e-bdfe-5193-aa17-5cd99e20a5f1",
+       "f31c5334-65cf-5857-ad70-d898816bc8a3"
+      ],
+      "explanation": "Le suivi des premières semaines conditionne la satisfaction et la fidélité."
+     }
+    ]
+   }
+  },
+  {
+   "id": "6c036003-76f2-5ece-b3d5-466653b5af6f",
+   "position": 5,
+   "title": "Outils et mise en pratique",
+   "description": "Téléphone, CRM, pipeline et simulation de vente complète.",
+   "status": "published",
+   "lessons": [
+    {
+     "id": "ccbc71c3-d30f-5517-b7d6-4c545fe1c6cf",
+     "slug": "telephone",
+     "title": "Vendre au téléphone",
+     "summary": "Prise de rendez-vous, objections, règles.",
+     "content_md": "## Le téléphone, un outil puissant\n\nMalgré les emails et les réseaux, le **téléphone** reste très efficace pour obtenir un rendez-vous ou relancer un devis. Il permet un vrai échange, rapide et personnel. Beaucoup de débutants le redoutent : une bonne préparation change tout.\n\n## Structure d'un appel de prise de rendez-vous\n\n```text\n1. Présentation : « Bonjour, Samir de Caisseo. »\n2. Vérifier la disponibilité : « Vous avez deux minutes ? »\n3. Accroche : « Nous aidons les boulangeries à réduire l'attente en caisse le samedi et les invendus. »\n4. Question : « Comment gérez-vous vos encaissements le samedi matin ? »\n5. Proposition : « Je passe dans votre quartier jeudi. Je vous propose 20 minutes à 11 h ou 15 h ? »\n6. Confirmation : date, heure, envoi d'un SMS de confirmation.\n```\n\nL'objectif de l'appel est le **rendez-vous**, pas la vente. Vouloir tout expliquer au téléphone fait perdre l'occasion.\n\n## Le barrage\n\nSouvent, une autre personne répond (vendeuse, assistante). On la respecte : on se présente, on explique brièvement la raison de l'appel et on demande le meilleur moment pour joindre le gérant. Être courtois avec la personne qui répond est aussi une question de respect, et elle peut devenir une alliée.\n\n## Les objections au téléphone\n\n| Objection | Réponse |\n|---|---|\n| « Je n'ai pas le temps. » | « Je comprends. Quel serait le meilleur moment pour vous rappeler deux minutes ? » |\n| « Envoyez-moi une documentation. » | « Avec plaisir. Pour vous envoyer ce qui vous concerne, une question : … » |\n| « Ça ne m'intéresse pas. » | « Je comprends. Puis-je vous demander comment vous gérez aujourd'hui… ? » puis respecter un refus clair |\n\n## Respecter les règles\n\nLe démarchage téléphonique est encadré. Vers les **particuliers**, il faut notamment respecter la liste d'opposition **Bloctel** et des jours et horaires autorisés. Vers les **professionnels**, les règles sont plus souples, mais il faut rester respectueux, ne pas harceler et respecter une demande de ne plus être appelé. Vérifiez les règles en vigueur sur service-public.fr ou economie.gouv.fr.\n\n## Gérer son énergie\n\nSamir regroupe ses appels sur des plages de 45 minutes, se lève pour parler (la voix est plus dynamique), sourit (cela s'entend), et note chaque appel dans le CRM. Il suit son ratio appels vers rendez-vous pour mesurer ses progrès.\n\n## À retenir\n\n- Le téléphone sert à obtenir un rendez-vous, pas à tout vendre.\n- Structure : présentation, disponibilité, accroche, question, proposition, confirmation.\n- La personne qui répond se respecte et peut devenir une alliée.\n- Le démarchage est encadré, notamment vers les particuliers (Bloctel, horaires).\n\n## Exercices\n\n### Exercice 1 — Préparer un script d'appel\n\nRédigez le script d'un appel de Samir à la gérante d'un salon de coiffure pour obtenir une démonstration du module de prise de rendez-vous en ligne.\n\n```solution-text\n« Bonjour, Samir de Caisseo. Je vous appelle à un mauvais moment ? (si non) Nous aidons les salons de\ncoiffure à recevoir leurs rendez-vous en ligne et à réduire les oublis grâce à des rappels par SMS.\nComment prenez-vous vos rendez-vous aujourd'hui ? (écoute) Je vous propose de vous montrer en 20 minutes\ncomment fonctionne la prise de rendez-vous en ligne : lundi 14 h ou mardi 10 h, qu'est-ce qui vous arrange ?\nParfait, je vous envoie une confirmation par SMS. »\n```",
+     "duration_minutes": 20,
+     "position": 1
+    },
+    {
+     "id": "a2240070-7e58-543c-b39d-699270889f2f",
+     "slug": "crm-pipeline",
+     "title": "CRM et pipeline",
+     "summary": "Organisation, relances, RGPD.",
+     "content_md": "## L'outil de gestion de la relation client\n\nLe **CRM** (*customer relationship management*) centralise les informations sur les prospects et clients : coordonnées, historique des échanges, rendez-vous, devis, besoins exprimés, prochaine action. Même un tableur bien tenu peut faire office de CRM au début.\n\nSamir y note après chaque échange : la date, ce qui a été dit, les besoins identifiés, la prochaine étape et sa date. Ainsi, s'il est absent, un collègue peut reprendre le dossier sans rien redemander au client.\n\n## Le pipeline des ventes\n\nLe **pipeline** (ou tunnel de vente) montre où en est chaque opportunité :\n\n| Étape | Nombre d'opportunités | Montant potentiel |\n|---|---|---|\n| Premier contact | 40 | — |\n| Rendez-vous réalisé | 18 | — |\n| Démonstration | 10 | 8 280 € par an |\n| Devis envoyé | 6 | 4 968 € par an |\n| Signé | 3 | 2 484 € par an |\n\nCe tableau permet de **prévoir** les ventes et de repérer les blocages : ici, beaucoup de premiers contacts mais seulement 45 % deviennent des rendez-vous.\n\n## Organiser sa semaine\n\nSamir structure sa semaine :\n\n- **lundi matin** : revue du pipeline et planification ;\n- **mardi à jeudi** : rendez-vous terrain regroupés par quartier ;\n- **fins de matinée** : appels de prospection ;\n- **vendredi** : relances de devis, mises à jour du CRM, préparation de la semaine suivante.\n\n## Relancer un devis\n\nUn devis sans relance est souvent un devis perdu. Samir relance à J+3 par téléphone (« Avez-vous pu le parcourir ? Des questions ? »), puis à J+8 si besoin. Il rappelle les bénéfices exprimés par le client et propose une prochaine étape concrète.\n\n## Les données personnelles\n\nUn CRM contient des données personnelles : il est soumis au **RGPD**. Ne collecter que ce qui est utile, sécuriser l'accès, ne pas noter de commentaires désobligeants ou sensibles, et supprimer les données des prospects inactifs au bout d'une durée raisonnable (la CNIL recommande en général trois ans après le dernier contact pour un prospect).\n\n## À retenir\n\n- Le CRM centralise l'historique et la prochaine action de chaque prospect.\n- Le pipeline permet de prévoir les ventes et de repérer les étapes bloquantes.\n- Une semaine organisée regroupe rendez-vous, appels, relances et mises à jour.\n- Un devis se relance ; le CRM respecte le RGPD.\n\n## Exercices\n\n### Exercice 1 — Analyser un pipeline\n\nLe pipeline de Samir sur un mois : 50 premiers contacts, 10 rendez-vous, 8 démonstrations, 7 devis, 2 signatures. Où se situe le principal blocage et que lui conseillez-vous ?\n\n```solution-text\nDeux points faibles : le passage du premier contact au rendez-vous (20 % seulement) et la conversion des\ndevis en signatures (2 sur 7). Priorité : retravailler l'accroche et l'appel de prise de rendez-vous, et\nmettre en place une relance systématique des devis à J+3 et J+8, en vérifiant que la découverte a bien\nchiffré le coût du problème avant d'envoyer un devis.\n```",
+     "duration_minutes": 20,
+     "position": 2
+    },
+    {
+     "id": "306e34d9-77c5-59b8-bd05-27d633777041",
+     "slug": "mini-projet",
+     "title": "Mini-projet : une vente complète",
+     "summary": "Préparer et simuler une vente.",
+     "content_md": "## Le mini-projet\n\nVous allez préparer et simuler **une vente complète**, de la préparation à la conclusion. Choisissez un produit ou service que vous connaissez (votre entreprise, un projet personnel, ou Caisseo). Si possible, faites la simulation à deux, l'un jouant le client. Prévoyez environ une heure et demie.\n\n## Étape 1 : préparation\n\n- Décrivez le prospect (activité, taille, situation).\n- Formulez deux hypothèses de besoin.\n- Fixez un objectif principal et un objectif de repli.\n- Rédigez votre accroche en deux phrases.\n\n## Étape 2 : guide de découverte\n\nPréparez au moins huit questions selon la méthode SPIN (deux par famille), dont au moins deux questions d'implication qui chiffrent le coût du problème.\n\n## Étape 3 : argumentation\n\nPréparez trois arguments au format **rappel du besoin, réponse, preuve**, en transformant chaque caractéristique en bénéfice (méthode CAB).\n\n## Étape 4 : objections\n\nListez les quatre objections les plus probables (dont le prix) et vos réponses en quatre temps (écouter, accueillir, questionner, répondre). Pour le prix, préparez un calcul de retour sur investissement.\n\n## Étape 5 : conclusion et négociation\n\n- Choisissez votre technique de conclusion.\n- Préparez votre négociation : objectif, point de rupture, solution de rechange, trois monnaies d'échange.\n\n## Étape 6 : simulation et auto-évaluation\n\nAprès la simulation, évaluez-vous sur dix points : préparation, accroche, part de parole du client, questions d'implication, reformulation, arguments en bénéfices, traitement des objections, demande d'engagement, absence de concession gratuite, prochaine étape datée.\n\n## À retenir\n\n- Une vente se prépare entièrement : prospect, objectifs, découverte, arguments, objections, conclusion.\n- La simulation à deux est le meilleur entraînement.\n- L'auto-évaluation sur dix critères montre où progresser.\n\n## Corrigé indicatif\n\n```solution-text\nUne préparation réussie contient : un prospect décrit précisément ; des objectifs principal et de repli\nréalistes ; une accroche centrée sur un bénéfice ; huit questions SPIN dont deux qui chiffrent le coût du\nproblème ; trois arguments CAB avec preuve ; quatre objections traitées, dont un calcul de retour sur\ninvestissement pour le prix ; une conclusion par alternative ; une préparation de négociation avec monnaies\nd'échange. Pendant la simulation, le client doit parler la majorité du temps pendant la découverte, et\nl'entretien doit finir par une prochaine étape datée.\n```\n\nBravo : vous maîtrisez maintenant les étapes d'une vente et d'une négociation réussies.",
+     "duration_minutes": 40,
+     "position": 3
+    }
+   ],
+   "quiz": {
+    "id": "6af7d81a-20ee-5b30-8248-2d592c1ff089",
+    "title": "Quiz — Outils et mise en pratique",
+    "pass_mark": 10,
+    "questions": [
+     {
+      "id": "0f2d74ab-353b-5778-88ec-ce7dd02c769a",
+      "position": 1,
+      "kind": "single",
+      "prompt": "Quel est l'objectif d'un appel de prospection ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "cf8e6e6f-05c4-5d21-9579-43eedb42c68d",
+        "position": 1,
+        "label": "Signer au téléphone"
+       },
+       {
+        "id": "b0a63540-96a1-53b9-a735-92a2876b9eba",
+        "position": 2,
+        "label": "Obtenir un rendez-vous"
+       },
+       {
+        "id": "909402de-0831-59bf-b92b-13e46189a2be",
+        "position": 3,
+        "label": "Lire la documentation"
+       },
+       {
+        "id": "ea0f616b-96f2-531f-bdce-be1648b8fd0b",
+        "position": 4,
+        "label": "Annoncer le prix"
+       }
+      ],
+      "correct": [
+       "b0a63540-96a1-53b9-a735-92a2876b9eba"
+      ],
+      "explanation": "Vouloir tout expliquer au téléphone fait perdre l'occasion du rendez-vous."
+     },
+     {
+      "id": "81ca6552-0b3c-5ecb-8b17-6d3d464289d9",
+      "position": 2,
+      "kind": "single",
+      "prompt": "Comment traiter la personne qui répond à la place du gérant ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "1ca61245-b1f4-5972-aa82-f844985a4345",
+        "position": 1,
+        "label": "L'ignorer"
+       },
+       {
+        "id": "16580d61-031d-557d-8b5f-2c5276930d5d",
+        "position": 2,
+        "label": "Avec respect : se présenter et demander le meilleur moment"
+       },
+       {
+        "id": "ea63f973-3f1d-5d45-ae2e-8444617f8c4d",
+        "position": 3,
+        "label": "Insister pour passer"
+       },
+       {
+        "id": "7b15a234-b7af-59f1-b0ab-9db33fbf4999",
+        "position": 4,
+        "label": "Raccrocher"
+       }
+      ],
+      "correct": [
+       "16580d61-031d-557d-8b5f-2c5276930d5d"
+      ],
+      "explanation": "La personne qui répond se respecte et peut devenir une alliée."
+     },
+     {
+      "id": "927119f8-53f1-52da-88b2-b6cc0b045665",
+      "position": 3,
+      "kind": "single",
+      "prompt": "Vers les particuliers, quelle liste d'opposition au démarchage faut-il respecter ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "5b995a77-eb46-5f69-a566-7de8ad0c6fc5",
+        "position": 1,
+        "label": "Bloctel"
+       },
+       {
+        "id": "08da6f1f-8907-5a4f-926b-76144dc16011",
+        "position": 2,
+        "label": "Le RCS"
+       },
+       {
+        "id": "8546b51a-cd36-52ae-a5d5-6127d2d5e745",
+        "position": 3,
+        "label": "Le cadastre"
+       },
+       {
+        "id": "95fdb1b0-39aa-5a7e-b00a-8d1b812bd3cb",
+        "position": 4,
+        "label": "Le registre des marques"
+       }
+      ],
+      "correct": [
+       "5b995a77-eb46-5f69-a566-7de8ad0c6fc5"
+      ],
+      "explanation": "Bloctel recense les consommateurs qui refusent le démarchage téléphonique."
+     },
+     {
+      "id": "f4922102-26bb-580d-802e-ea141b09334e",
+      "position": 4,
+      "kind": "single",
+      "prompt": "Qu'est-ce qu'un CRM ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "da8ebd69-dfe7-5f6b-ae50-20c7b6dfea44",
+        "position": 1,
+        "label": "Un logiciel de dessin"
+       },
+       {
+        "id": "6c1b5081-6493-5b1f-9e7b-f8ac2c6b83d5",
+        "position": 2,
+        "label": "Un outil qui centralise les informations et l'historique des clients"
+       },
+       {
+        "id": "10ec94d0-46af-55d3-b64e-8d09fb1ce8c7",
+        "position": 3,
+        "label": "Un contrat"
+       },
+       {
+        "id": "0893f59d-bde8-5fdd-bb34-7c575eb8659f",
+        "position": 4,
+        "label": "Une remise"
+       }
+      ],
+      "correct": [
+       "6c1b5081-6493-5b1f-9e7b-f8ac2c6b83d5"
+      ],
+      "explanation": "Il permet à chacun de reprendre un dossier sans redemander les informations au client."
+     },
+     {
+      "id": "74429ad4-e7a8-5b39-a39e-a91378c0dcf2",
+      "position": 5,
+      "kind": "single",
+      "prompt": "À quoi sert le pipeline des ventes ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "4c51f5c2-a018-5de0-b0ba-26d68fc2bd21",
+        "position": 1,
+        "label": "À décorer le bureau"
+       },
+       {
+        "id": "ba63a12f-6234-51bd-a084-a39eda47379c",
+        "position": 2,
+        "label": "À prévoir les ventes et repérer les étapes bloquantes"
+       },
+       {
+        "id": "7c0b5e87-4cf5-5a7f-bd8c-a0c4efe01508",
+        "position": 3,
+        "label": "À calculer les impôts"
+       },
+       {
+        "id": "e618858b-6f4e-5915-9706-018c405c073d",
+        "position": 4,
+        "label": "À recruter"
+       }
+      ],
+      "correct": [
+       "ba63a12f-6234-51bd-a084-a39eda47379c"
+      ],
+      "explanation": "Le nombre d'opportunités par étape montre où les prospects se perdent."
+     },
+     {
+      "id": "b5599ec7-8e7a-5630-99af-3a504a4de812",
+      "position": 6,
+      "kind": "single",
+      "prompt": "Quand relancer un devis ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "bfee29e6-b75e-5f1d-921c-43be34e2a0a8",
+        "position": 1,
+        "label": "Jamais"
+       },
+       {
+        "id": "efcfb927-2ab1-54b6-9f82-b898867b4fba",
+        "position": 2,
+        "label": "Vers J+3 puis J+8"
+       },
+       {
+        "id": "e546c978-eac0-59dc-9738-84d7980862bb",
+        "position": 3,
+        "label": "Après six mois"
+       },
+       {
+        "id": "3ceff23c-dafd-526f-b7b3-261b73a17e31",
+        "position": 4,
+        "label": "Toutes les heures"
+       }
+      ],
+      "correct": [
+       "efcfb927-2ab1-54b6-9f82-b898867b4fba"
+      ],
+      "explanation": "Un devis sans relance est souvent un devis perdu ; deux relances courtoises sont raisonnables."
+     },
+     {
+      "id": "ad9c4296-b75a-57cc-b8a9-6033e1865472",
+      "position": 7,
+      "kind": "multiple",
+      "prompt": "Quelles règles RGPD s'appliquent à un CRM ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "897792e5-0065-5aad-8c4a-197a4ef0a289",
+        "position": 1,
+        "label": "Ne collecter que l'utile"
+       },
+       {
+        "id": "f1e732d9-9dc9-50a5-8417-d1e1ece4ead3",
+        "position": 2,
+        "label": "Sécuriser l'accès"
+       },
+       {
+        "id": "46c805a5-79f3-5742-8c2b-3cad3ba282d3",
+        "position": 3,
+        "label": "Supprimer les prospects inactifs après une durée raisonnable"
+       },
+       {
+        "id": "9090d770-9951-5234-8e2e-1b15f7d0f4b4",
+        "position": 4,
+        "label": "Noter des commentaires désobligeants"
+       }
+      ],
+      "correct": [
+       "897792e5-0065-5aad-8c4a-197a4ef0a289",
+       "f1e732d9-9dc9-50a5-8417-d1e1ece4ead3",
+       "46c805a5-79f3-5742-8c2b-3cad3ba282d3"
+      ],
+      "explanation": "Minimisation, sécurité et durée de conservation limitée ; aucun commentaire désobligeant ou sensible."
+     },
+     {
+      "id": "d903a4b4-189f-55d1-88a5-abc357c67236",
+      "position": 8,
+      "kind": "single",
+      "prompt": "Beaucoup de rendez-vous mais peu de signatures indique surtout :",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "a7837bca-ac00-51c4-89f9-bfc46f3201f0",
+        "position": 1,
+        "label": "Un problème de prospection"
+       },
+       {
+        "id": "181ab6de-e20b-5fb2-9805-26d91661f8d0",
+        "position": 2,
+        "label": "Un problème de découverte ou de conclusion"
+       },
+       {
+        "id": "c7cb146b-a399-5454-91ac-f7cef7e40f2c",
+        "position": 3,
+        "label": "Un prix trop bas"
+       },
+       {
+        "id": "90e7b1dd-675d-5f27-bbfb-9d22bdf05b7a",
+        "position": 4,
+        "label": "Trop de clients"
+       }
+      ],
+      "correct": [
+       "181ab6de-e20b-5fb2-9805-26d91661f8d0"
+      ],
+      "explanation": "Le taux de transformation mesure la qualité de l'entretien de vente lui-même."
+     },
+     {
+      "id": "4d4faaff-07a9-5c99-8dca-23cbc5e2e9b1",
+      "position": 9,
+      "kind": "true_false",
+      "prompt": "Se lever et sourire pendant un appel rend la voix plus dynamique.",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "362816c7-1e1a-54ea-b45b-c20ae4204793",
+        "position": 1,
+        "label": "Vrai"
+       },
+       {
+        "id": "a9457345-0223-5333-815b-f43e4e218964",
+        "position": 2,
+        "label": "Faux"
+       }
+      ],
+      "correct": [
+       "362816c7-1e1a-54ea-b45b-c20ae4204793"
+      ],
+      "explanation": "Vrai : la posture et le sourire s'entendent dans la voix."
+     },
+     {
+      "id": "fe841f5d-dbc4-58c1-bf65-c38e83d0d63d",
+      "position": 10,
+      "kind": "single",
+      "prompt": "Dans l'auto-évaluation d'une simulation, quel critère concerne la découverte ?",
+      "code": null,
+      "points": 2,
+      "options": [
+       {
+        "id": "d642882e-8862-5bd3-8728-c3fbaf2e7123",
+        "position": 1,
+        "label": "Les questions d'implication"
+       },
+       {
+        "id": "f3eb25eb-ec5c-5ab0-81cd-93db28c8e15f",
+        "position": 2,
+        "label": "La couleur de la présentation"
+       },
+       {
+        "id": "c46ae630-c03d-5990-8d23-68304eafacce",
+        "position": 3,
+        "label": "La longueur du devis"
+       },
+       {
+        "id": "45a3c303-cb62-5819-8d7e-4c608d9779c6",
+        "position": 4,
+        "label": "Le nombre d'emails"
+       }
+      ],
+      "correct": [
+       "d642882e-8862-5bd3-8728-c3fbaf2e7123"
+      ],
+      "explanation": "Les questions d'implication chiffrent le coût du problème, cœur de la découverte."
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Catalogue SMK Academy — formations gratuites et Premium
 
-58 formations publiées. 5 gratuites en entier, 53 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
+59 formations publiées. 5 gratuites en entier, 54 Premium avec module de découverte offert (module 1 par défaut, réglable par formation dans l'administration).
 
 Statut au moment de la génération du fichier (scripts : content/build/*.json). Le statut définitif se règle dans l'administration.
 
@@ -523,6 +523,14 @@ Débouchés visés : .
 - Prérequis : Une compétence à proposer (développement, design, rédaction, marketing…)
 - Programme : 1. Se lancer → 2. Construire son offre → 3. Trouver des clients → 4. Devis, contrat et facturation → 5. Durer en freelance
 - Compétences acquises : Choisir un statut adapté et accomplir les démarches de création; Construire une offre claire et calculer un tarif journalier rentable; Trouver ses premiers clients par les plateformes, le réseau et la prospection; Rédiger un devis, un contrat et des factures conformes; Gérer sa trésorerie, ses charges et la relation client dans la durée
+
+### Vente et négociation
+
+- Statut : **Premium** — module de découverte offert : « Les fondamentaux de la vente »
+- Niveau : Débutant · durée estimée : 6 h · 15 leçons, 5 quiz
+- Prérequis : Aucun prérequis
+- Programme : 1. Les fondamentaux de la vente → 2. Découvrir et argumenter → 3. Objections et conclusion → 4. Négocier et fidéliser → 5. Outils et mise en pratique
+- Compétences acquises : Préparer un rendez-vous et prospecter avec méthode; Mener un entretien de découverte et reformuler le besoin; Argumenter en bénéfices et traiter les objections; Conclure une vente et fidéliser le client; Négocier en préservant sa marge
 
 ## marketing-digital
 
