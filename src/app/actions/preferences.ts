@@ -5,6 +5,7 @@ import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { createClient, getCurrentUser } from "@/lib/supabase/server";
 import type { FormState } from "@/app/actions/auth";
+import { CONSENT_COOKIE } from "@/lib/consent";
 
 const THEME_COOKIE = "smk-theme";
 
@@ -13,6 +14,15 @@ export async function setTheme(form: FormData): Promise<void> {
   const store = await cookies();
   if (theme === "auto") store.delete(THEME_COOKIE);
   else store.set(THEME_COOKIE, theme, { path: "/", maxAge: 60 * 60 * 24 * 365, sameSite: "lax" });
+  revalidatePath("/", "layout");
+}
+
+/** Bandeau cookies : « accepte » ou « refuse », mémorisé 6 mois (durée recommandée par la CNIL) ; « reset » rouvre le bandeau. */
+export async function setConsent(form: FormData): Promise<void> {
+  const choice = z.enum(["accepte", "refuse", "reset"]).catch("reset").parse(form.get("choix"));
+  const store = await cookies();
+  if (choice === "reset") store.delete(CONSENT_COOKIE);
+  else store.set(CONSENT_COOKIE, choice, { path: "/", maxAge: 60 * 60 * 24 * 182, sameSite: "lax", secure: process.env.NODE_ENV === "production" });
   revalidatePath("/", "layout");
 }
 

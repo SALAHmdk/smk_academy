@@ -543,6 +543,15 @@
     font-weight: 650;
     color: var(--ink-2);
   }
+  /* Pages légales : tableaux de phrases, les cellules passent à la ligne. */
+  .legal .lesson table {
+    display: table;
+  }
+  .legal .lesson th,
+  .legal .lesson td {
+    white-space: normal;
+    vertical-align: top;
+  }
 
   .code-block {
     background: var(--code-bg);

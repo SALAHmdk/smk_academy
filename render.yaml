@@ -38,3 +38,12 @@ services:
         sync: false
       - key: PAYMENTS_WEBHOOK_TOKEN
         sync: false
+      # Offres d'emploi (facultatif) : clés des API officielles, lues uniquement côté serveur.
+      - key: FT_CLIENT_ID
+        sync: false
+      - key: FT_CLIENT_SECRET
+        sync: false
+      - key: ADZUNA_APP_ID
+        sync: false
+      - key: ADZUNA_APP_KEY
+        sync: false

@@ -1,3 +1,5 @@
+import "server-only";
+
 /**
  * Offres d'emploi affichées directement, depuis des API officielles uniquement (aucune aspiration de site).
  * - Sans clé : Remotive et Jobicy (télétravail, attribution et lien vers l'annonce obligatoires).

@@ -50,7 +50,11 @@ export function SignUpForm({ next }: { next?: string }) {
       </div>
       <label className="flex items-start gap-3 text-[0.95rem] text-ink-2">
         <input type="checkbox" name="terms" className="mt-1 h-5 w-5 shrink-0 accent-[var(--smk-blue)]" required />
-        <span>J&apos;accepte que SMK Academy conserve mes données de compte et de progression pour me fournir le service.</span>
+        <span>
+          J&apos;accepte les{" "}
+          <Link href="/conditions" className="text-blue underline">conditions générales</Link> et j&apos;ai lu la{" "}
+          <Link href="/confidentialite" className="text-blue underline">politique de confidentialité</Link>.
+        </span>
       </label>
       {next && <input type="hidden" name="suite" value={next} />}
       <Feedback state={state} />

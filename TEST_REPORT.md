@@ -194,3 +194,14 @@ chacune) ; plus aucune formation « Bientôt disponible » (77 formations publi�
 **Non exécutés** : relecture humaine des contenus (droit, fiscalité, santé : les leçons renvoient vers les sites
 officiels car les taux et seuils évoluent) ; parcours complet sur le site Render pour ces formations (le bac à
 sable ne joint pas onrender.com).
+
+## 27/12/2026 — Pages légales, cookies, HTTPS, secrets
+
+**Exécutés** : `/confidentialite` et `/conditions` servies en 200 (build de production local), liens dans le pied de
+page et le formulaire d'inscription ; bandeau cookies affiché sans choix, masqué avec `smk-consent=refuse` ou
+`accepte`, choix affiché sur `/confidentialite` ; captures mobile et ordinateur (boutons Refuser/Accepter identiques,
+bandeau au-dessus de la barre d'onglets) ; en-tête `Strict-Transport-Security` présent ; recherche de secrets dans
+`.next/static`, les fichiers suivis et l'historique Git : aucun (seul un exemple factice de cours) ; typecheck, lint,
+55 tests, build OK.
+**Non exécutés** : clic réel sur les boutons du bandeau dans un navigateur (action serveur vérifiée par le code) ;
+redirection http → https sur Render (assurée par Render, non testable depuis le bac à sable).

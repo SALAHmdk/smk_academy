@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { setConsent } from "@/app/actions/preferences";
 
 export function SiteFooter() {
   return (
@@ -26,6 +27,17 @@ export function SiteFooter() {
             <Link href="/connexion" className="hover:text-ink hover:underline">
               Connexion
             </Link>
+            <Link href="/conditions" className="hover:text-ink hover:underline">
+              Conditions générales
+            </Link>
+            <Link href="/confidentialite" className="hover:text-ink hover:underline">
+              Confidentialité
+            </Link>
+            <form action={setConsent}>
+              <button type="submit" name="choix" value="reset" className="hover:text-ink hover:underline">
+                Gérer les cookies
+              </button>
+            </form>
           </nav>
         </div>
       </div>
