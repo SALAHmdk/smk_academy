@@ -7,7 +7,7 @@ export const OG_IMAGE = {
   url: "/og-image.png",
   width: 1200,
   height: 630,
-  alt: "SMK Academy : formations en informatique, exercices corrigés et quiz notés sur 20",
+  alt: "SMK Academy : formations en ligne, du code aux langues, avec quiz notés sur 20",
 };
 
 /**

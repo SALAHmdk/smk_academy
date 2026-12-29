@@ -7,7 +7,7 @@ import { COURSE_LOGOS } from "@/components/course-logos";
 import { filterCatalog, formatDuration, LEVEL_LABEL, LEVELS, type Course, type Level } from "@/lib/learning";
 import { getCatalog, getCategories } from "@/lib/queries";
 
-export const metadata: Metadata = pageMetadata({ title: "Catalogue des formations", description: "Toutes les formations SMK Academy : programmation, web, data, cloud, IA, langues et bureautique, du niveau débutant, avec modules gratuits.", path: "/formations" });
+export const metadata: Metadata = pageMetadata({ title: "Catalogue des formations", description: "Les 16 domaines de SMK Academy : programmation, data, IA, cloud, langues, marketing, business, management et bureautique, avec modules gratuits.", path: "/formations" });
 
 type Props = { searchParams: Promise<Record<string, string | undefined>> };
 

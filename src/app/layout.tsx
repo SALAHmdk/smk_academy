@@ -14,11 +14,11 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "SMK Academy · Formations en informatique en ligne",
+    default: "SMK Academy · Formations en ligne, du code aux langues",
     template: "%s · SMK Academy",
   },
   description:
-    "SMK Academy, la plateforme de formation de SMKTECH : cours de programmation progressifs, exercices corrigés et quiz notés sur 20.",
+    "SMK Academy, la plateforme de formation de SMKTECH : code, data, IA, langues, business et bureautique, avec exercices corrigés et quiz notés sur 20.",
   applicationName: "SMK Academy",
   openGraph: {
     type: "website",

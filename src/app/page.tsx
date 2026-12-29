@@ -8,7 +8,7 @@ import { CourseCover } from "@/components/course-cover";
 import { getCatalog, getCategories } from "@/lib/queries";
 import { getCurrentUser } from "@/lib/supabase/server";
 
-export const metadata: Metadata = pageMetadata({ title: "SMK Academy · Formations en informatique en ligne", description: "Apprenez la programmation, la data, le cloud et l'IA : cours progressifs, exercices corrigés et quiz notés sur 20. Inscription gratuite.", path: "/", absoluteTitle: true });
+export const metadata: Metadata = pageMetadata({ title: "SMK Academy · Formations en ligne, du code aux langues", description: "Programmation, data, IA, langues, marketing, gestion, bureautique : cours progressifs, exercices corrigés et quiz notés sur 20. Inscription gratuite.", path: "/", absoluteTitle: true });
 
 /** Écran de leçon miniature, présenté dans un cadre de téléphone (visuel du héros). */
 function LessonScreen() {
@@ -113,7 +113,7 @@ export default async function HomePage() {
             Learn. Practice. Succeed.
           </h1>
           <p className="subhead rise mx-auto mt-6 max-w-[34em]" style={{ "--i": 3 } as React.CSSProperties}>
-            Des cours de programmation clairs, des exercices corrigés et des quiz notés sur 20. Sur ordinateur comme sur
+            Des cours clairs, du code aux langues en passant par le business, des exercices corrigés et des quiz notés sur 20. Sur ordinateur comme sur
             téléphone.
           </p>
           <div className="rise mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3" style={{ "--i": 4 } as React.CSSProperties}>
@@ -222,7 +222,7 @@ export default async function HomePage() {
         <div className="mx-auto max-w-[1024px]">
           <div className="reveal mx-auto max-w-[800px] text-center">
             <p className="eyebrow">Le catalogue</p>
-            <h2 className="t-display mt-2">Dix domaines, du premier programme à l&apos;IA.</h2>
+            <h2 className="t-display mt-2">Seize domaines, du premier programme au management.</h2>
             <p className="subhead mx-auto mt-5 max-w-[34em]">
               Les formations s&apos;ouvrent au fur et à mesure de leur rédaction. Chacune indique son niveau et sa durée.
             </p>
