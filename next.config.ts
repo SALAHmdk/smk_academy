@@ -13,6 +13,8 @@ const nextConfig: NextConfig = {
   // Rendu dynamique classique : les pages dépendent de la session (cookies).
   cacheComponents: false,
   poweredByHeader: false,
+  // CSS intégrée à la page : supprime la requête qui bloquait le premier affichage (PageSpeed mobile).
+  experimental: { inlineCss: true },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },

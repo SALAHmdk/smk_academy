@@ -159,7 +159,7 @@ export default async function CoursePage({ params }: Props) {
             ) : null}
             {!upcoming && (
               <p className="mt-3 text-sm text-ink-2">
-                <Link href={`/formations/${slug}/examen`} className="text-blue">
+                <Link href={`/formations/${slug}/examen`} className="text-blue underline underline-offset-2">
                   Examen final et attestation de réussite
                 </Link>{" "}
                 (SMK Premium)
@@ -168,11 +168,11 @@ export default async function CoursePage({ params }: Props) {
             {!upcoming && course.is_premium && !hasPremium && (
               <p className="mt-3 text-sm text-ink-2">
                 {course.free_modules > 0 ? "Les modules de découverte sont offerts. " : ""}La suite est incluse dans{" "}
-                <Link href="/tarifs" className="text-blue">
+                <Link href="/tarifs" className="text-blue underline underline-offset-2">
                   SMK Premium, 14,99 € par an
                 </Link>
                 . Vous avez un code promo ? Saisissez-le dans{" "}
-                <Link href="/compte/abonnement" className="text-blue">
+                <Link href="/compte/abonnement" className="text-blue underline underline-offset-2">
                   Mon compte → Abonnement
                 </Link>
                 .

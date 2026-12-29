@@ -19,7 +19,7 @@ function AnswerView({ answer, onNavigate }: { answer: AssistantAnswer; onNavigat
         <p>
           Je n&apos;ai rien trouvé dans les formations pour « {answer.question} ». Essayez avec un mot-clé plus simple
           (par exemple « boucle », « jointure », « Docker »), ou parcourez le{" "}
-          <Link href="/formations" onClick={onNavigate} className="text-blue">
+          <Link href="/formations" onClick={onNavigate} className="text-blue underline underline-offset-2">
             catalogue
           </Link>
           .
@@ -88,7 +88,7 @@ function AnswerView({ answer, onNavigate }: { answer: AssistantAnswer; onNavigat
           <ul className="mt-1 grid gap-1">
             {answer.courses.map((c) => (
               <li key={c.slug}>
-                <Link href={`/formations/${c.slug}`} onClick={onNavigate} className="text-blue">
+                <Link href={`/formations/${c.slug}`} onClick={onNavigate} className="text-blue underline underline-offset-2">
                   {c.title}
                 </Link>{" "}
                 <span className="text-[13px] text-ink-3">{c.is_premium ? "· découverte offerte" : "· gratuite"}</span>

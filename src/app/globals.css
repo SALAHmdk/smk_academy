@@ -344,6 +344,7 @@
     --smk-blue-soft: rgba(61, 125, 255, 0.18);
     --smk-green: #30d6a6;
     --smk-green-soft: rgba(48, 214, 166, 0.15);
+    --smk-red: #ff7a82;
   }
   .eyebrow {
     font-size: clamp(1.1rem, 2vw, 1.5rem);
@@ -456,30 +457,25 @@
   }
 
   /*
-   * Apparition au défilement (style pages produit Apple) : uniquement en CSS, piloté par la position de
+   * Mouvement au défilement (style pages produit Apple) : uniquement en CSS, piloté par la position de
    * l'élément dans l'écran. Sans prise en charge du navigateur ou avec « réduire les animations », le
    * contenu s'affiche simplement, sans effet.
    */
+  /* transform seul : animation composée par le GPU, sans effet sur l'opacité (contraste) ni la mise en page */
   @keyframes reveal-up {
     from {
-      opacity: 0;
-      transform: translateY(48px) scale(0.97);
+      transform: translateY(56px) scale(0.96);
     }
     to {
-      opacity: 1;
       transform: none;
     }
   }
   @keyframes reveal-zoom {
     from {
-      opacity: 0.2;
-      transform: scale(0.86);
-      filter: blur(6px);
+      transform: scale(0.84);
     }
     to {
-      opacity: 1;
       transform: none;
-      filter: none;
     }
   }
   @supports (animation-timeline: view()) {

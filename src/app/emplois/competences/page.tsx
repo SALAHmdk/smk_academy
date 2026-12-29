@@ -98,7 +98,7 @@ export default async function SkillsPage({ searchParams }: Props) {
           {next && (
             <p className="mt-4 text-ink-2">
               Prochaine étape conseillée :{" "}
-              <Link href={`/formations/${next.slug}`} className="text-blue">
+              <Link href={`/formations/${next.slug}`} className="text-blue underline underline-offset-2">
                 {next.title}
               </Link>
             </p>

@@ -32,7 +32,7 @@ export function PremiumGate({ courseSlug, compact = false }: { courseSlug: strin
         </Link>
       </div>
       <p className="mt-6 text-sm">
-        <Link href={`/formations/${courseSlug}`} className="text-blue">
+        <Link href={`/formations/${courseSlug}`} className="text-blue underline underline-offset-2">
           Retour au programme
         </Link>
       </p>

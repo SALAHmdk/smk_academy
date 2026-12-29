@@ -129,7 +129,7 @@ export default async function PricingPage({ searchParams }: Props) {
           <h2 className="font-semibold">Vous avez un code promo ?</h2>
           <p className="mt-1 text-ink-2">
             Saisissez-le dans{" "}
-            <Link href={user ? "/compte/abonnement" : "/connexion?suite=/compte/abonnement"} className="text-blue">
+            <Link href={user ? "/compte/abonnement" : "/connexion?suite=/compte/abonnement"} className="text-blue underline underline-offset-2">
               Mon compte → Abonnement
             </Link>
             . Les mois offerts s&apos;ajoutent à votre accès en cours.

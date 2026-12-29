@@ -59,7 +59,7 @@ export default async function ExamPage({ params, searchParams }: Props) {
       {cert && (
         <p className="surface mt-6 p-5">
           Formation validée avec {formatScore(Number(cert.score_20))}/20.{" "}
-          <Link href={`/attestation/${cert.certificate_code}`} className="text-blue">
+          <Link href={`/attestation/${cert.certificate_code}`} className="text-blue underline underline-offset-2">
             Voir mon attestation
           </Link>
         </p>

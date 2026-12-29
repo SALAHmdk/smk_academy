@@ -8,7 +8,7 @@ import { CourseCover } from "@/components/course-cover";
 import { getCatalog, getCategories } from "@/lib/queries";
 import { getCurrentUser } from "@/lib/supabase/server";
 
-export const metadata: Metadata = pageMetadata({ title: "SMK Academy — Formations en informatique en ligne", description: "Apprenez la programmation, la data, le cloud et l'IA : cours progressifs, exercices corrigés et quiz notés sur 20. Inscription gratuite.", path: "/", absoluteTitle: true });
+export const metadata: Metadata = pageMetadata({ title: "SMK Academy · Formations en informatique en ligne", description: "Apprenez la programmation, la data, le cloud et l'IA : cours progressifs, exercices corrigés et quiz notés sur 20. Inscription gratuite.", path: "/", absoluteTitle: true });
 
 /** Écran de leçon miniature, présenté dans un cadre de téléphone (visuel du héros). */
 function LessonScreen() {
