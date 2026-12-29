@@ -14,7 +14,7 @@ const contact = legal("contactEmail", "adresse e-mail de contact");
 const POLICY = `
 Dernière mise à jour : ${LEGAL_UPDATED}.
 
-SMK Academy est éditée par ${legal("name", "nom de l'éditeur")} (${legal("legalForm", "forme juridique")}), ${legal("address", "adresse du siège")}, responsable du traitement de vos données. Pour toute question ou demande : ${contact}.
+SMK Academy est éditée par ${legal("name", "nom de l'éditeur")} (${legal("legalForm", "forme juridique")}), ${legal("address", "adresse de l'établissement")}, responsable du traitement de vos données. Pour toute question ou demande : ${contact}.
 
 ## En bref
 
@@ -61,9 +61,8 @@ Les liens vers des sites d'offres d'emploi ou d'autres sites ouvrent des service
 | Données | Durée |
 |---|---|
 | Compte, progression, notes, candidatures suivies | Tant que votre compte existe ; supprimées dans un délai d'un mois après votre demande de suppression |
-| Comptes inactifs | Pas de suppression automatique à ce jour. **[à compléter : durée après laquelle un compte inactif est supprimé, par exemple 3 ans sans connexion, après un e-mail de prévenance]** |
 | Attestations de réussite | Tant que votre compte existe, pour permettre leur vérification |
-| Offres consultées (limite quotidienne) | Utilisées pour le jour en cours, conservées tant que le compte existe. **[à compléter : durée de conservation, par exemple 30 jours]** |
+| Offres consultées (limite quotidienne) | Utilisées pour le jour en cours ; conservées tant que votre compte existe |
 | Paiements et factures | 10 ans, durée imposée par les obligations comptables (article L123-22 du Code de commerce) |
 | Données techniques de connexion | Selon la durée de conservation des journaux de nos hébergeurs (quelques jours à quelques semaines) |
 | Cookies | Voir le tableau des cookies ci-dessus |
@@ -78,7 +77,7 @@ Vos données sont accessibles uniquement à l'équipe de SMK Academy habilitée 
 | Render | Hébergement du site | Francfort (Allemagne) |
 | Stripe | Paiement et gestion des abonnements | Union européenne et États-Unis |
 
-Certains de ces prestataires sont établis hors de l'Union européenne. Les transferts sont encadrés par les garanties prévues par le RGPD (décision d'adéquation de la Commission européenne ou clauses contractuelles types). **[à vérifier : garanties de transfert indiquées dans les contrats de traitement de chaque prestataire]**
+Certains de ces prestataires sont établis hors de l'Union européenne. Les transferts sont encadrés par les clauses contractuelles types de la Commission européenne prévues dans leurs contrats de traitement des données et, pour les États-Unis, le cas échéant, par le cadre de protection des données UE–États-Unis (Data Privacy Framework).
 
 Les offres d'emploi affichées sont récupérées par nos serveurs auprès de services publics d'offres : aucune donnée vous concernant ne leur est transmise.
 

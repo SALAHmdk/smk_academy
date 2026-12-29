@@ -205,3 +205,8 @@ bandeau au-dessus de la barre d'onglets) ; en-tête `Strict-Transport-Security` 
 55 tests, build OK.
 **Non exécutés** : clic réel sur les boutons du bandeau dans un navigateur (action serveur vérifiée par le code) ;
 redirection http → https sur Render (assurée par Render, non testable depuis le bac à sable).
+
+## 29/12/2026 — Mentions légales complétées depuis le Kbis
+
+Exécuté : `src/lib/legal.ts` rempli (EI, 130 529 571 R.C.S. Bobigny, adresse de l'établissement, directeur de la publication, âge minimum 15 ans) ; adresses des hébergeurs vérifiées sur leurs sites (Render : 525 Brannan St, Suite 300, San Francisco ; Supabase Pte. Ltd., Singapour) ; typecheck, lint, 55 tests, build OK ; rendu local de /conditions et /confidentialite contrôlé. Date de naissance, lieu de naissance et nationalité volontairement non publiés.
+Restent à fournir par le propriétaire : e-mail de contact, numéro de TVA (ou franchise en base), médiateur de la consommation.

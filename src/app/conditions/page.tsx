@@ -16,13 +16,13 @@ Les présentes conditions encadrent l'utilisation de la plateforme de formation 
 
 ## 1. Éditeur du Service
 
-${legal("name", "nom de l'éditeur")}, ${legal("legalForm", "forme juridique et capital")}, dont le siège est situé ${legal("address", "adresse du siège")}, immatriculée sous le numéro ${legal("registration", "SIREN / RCS")}. TVA intracommunautaire : ${legal("vatNumber", "numéro de TVA ou « non applicable »")}.
+${legal("name", "nom de l'éditeur")}, ${legal("legalForm", "forme juridique")}, établie au ${legal("address", "adresse de l'établissement")}, immatriculée au registre du commerce et des sociétés sous le numéro ${legal("registration", "SIREN / RCS")}. TVA intracommunautaire : ${legal("vatNumber", "numéro de TVA ou « non applicable »")}.
 
 Directeur ou directrice de la publication : ${legal("publicationDirector", "nom du responsable de la publication")}.
 
 Contact : ${contact}.
 
-Hébergement : Render Services, Inc., 525 Brannan Street, Suite 300, San Francisco, CA 94107, États-Unis (serveurs à Francfort, Allemagne). Base de données : Supabase, Inc. (serveurs à Londres, Royaume-Uni). **[à vérifier : adresses des hébergeurs à la date de publication]**
+Hébergement : Render Services, Inc., 525 Brannan Street, Suite 300, San Francisco, CA 94107, États-Unis (serveurs à Francfort, Allemagne). Base de données : Supabase Pte. Ltd., 65 Chulia Street #38-02/03, OCBC Centre, Singapour 049513 (serveurs à Londres, Royaume-Uni).
 
 ## 2. Le Service
 
