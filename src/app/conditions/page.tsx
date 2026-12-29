@@ -16,7 +16,7 @@ Les présentes conditions encadrent l'utilisation de la plateforme de formation 
 
 ## 1. Éditeur du Service
 
-${legal("name", "nom de l'éditeur")}, ${legal("legalForm", "forme juridique")}, établie au ${legal("address", "adresse de l'établissement")}, immatriculée au registre du commerce et des sociétés sous le numéro ${legal("registration", "SIREN / RCS")}. TVA intracommunautaire : ${legal("vatNumber", "numéro de TVA ou « non applicable »")}.
+${legal("name", "nom de l'éditeur")}, ${legal("legalForm", "forme juridique")}, établie à ${legal("address", "adresse de l'établissement")}, immatriculée au registre du commerce et des sociétés sous le numéro ${legal("registration", "SIREN / RCS")}. TVA intracommunautaire : ${legal("vatNumber", "numéro de TVA ou « non applicable »")}.
 
 Directeur ou directrice de la publication : ${legal("publicationDirector", "nom du responsable de la publication")}.
 

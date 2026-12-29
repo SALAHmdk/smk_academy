@@ -5,7 +5,7 @@
 const OWNER = {
   name: "SMKTECH",
   legalForm: "entreprise individuelle de Salah MOHAND KACI (EI)",
-  address: "130 avenue de la Dhuys, 93170 Bagnolet",
+  address: "Bagnolet",
   registration: "130 529 571 R.C.S. Bobigny", // Kbis du 19/11/2026
   vatNumber: "", // n° de TVA intracommunautaire, ou « non applicable »
   publicationDirector: "Salah MOHAND KACI",
