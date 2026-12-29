@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { SubmitButton } from "@/components/pending";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -5,6 +7,8 @@ import { createLesson, createQuiz, updateModule } from "@/app/admin/actions";
 import { ActionForm, Field, TextArea } from "@/components/admin/action-form";
 import { StatusBadge } from "@/components/admin/status-badge";
 import { requireAdmin } from "@/lib/admin";
+
+export const metadata: Metadata = pageMetadata({ title: "Modifier un module", description: "Administration d'un module.", index: false });
 
 type Props = { params: Promise<{ id: string }>; searchParams: Promise<{ erreur?: string }> };
 

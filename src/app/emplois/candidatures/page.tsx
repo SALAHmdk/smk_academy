@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { deleteApplication, saveApplication } from "@/app/actions/applications";
@@ -8,7 +9,7 @@ import { formatDate } from "@/lib/format";
 import { APPLICATION_STATUS } from "@/lib/jobs";
 import { createClient, getCurrentUser } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Suivi des candidatures", robots: { index: false } };
+export const metadata: Metadata = pageMetadata({ title: "Suivi de vos candidatures", description: "Notez les offres auxquelles vous postulez, leur statut et vos relances, au même endroit.", index: false });
 
 type Status = keyof typeof APPLICATION_STATUS;
 
@@ -43,7 +44,7 @@ export default async function ApplicationsPage() {
 
   return (
     <div className="mx-auto max-w-3xl px-5 pt-10">
-      <Link href="/emplois" className="text-sm text-blue">
+      <Link href="/emplois" className="inline-flex min-h-11 items-center text-sm text-blue">
         ← Rechercher des offres
       </Link>
       <h1 className="t-1 mt-2">Suivi des candidatures</h1>

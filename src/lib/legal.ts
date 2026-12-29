@@ -7,9 +7,9 @@ const OWNER = {
   legalForm: "entreprise individuelle de Salah MOHAND KACI (EI)",
   address: "Bagnolet",
   registration: "130 529 571 R.C.S. Bobigny", // Kbis du 19/11/2026
-  vatNumber: "", // n° de TVA intracommunautaire, ou « non applicable »
+  vatNumber: "non applicable, art. 293 B du CGI",
   publicationDirector: "Salah MOHAND KACI",
-  contactEmail: "", // adresse qui reçoit les demandes RGPD et de support
+  contactEmail: "salahmohandkaci.pro@gmail.com",
   mediator: "", // médiateur de la consommation : nom et site web
   minimumAge: "15 ans", // âge de la majorité numérique en France ; à ajuster si besoin
 };

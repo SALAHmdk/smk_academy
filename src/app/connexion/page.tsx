@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { AuthShell } from "@/components/auth-shell";
@@ -6,7 +7,7 @@ import { SignInForm } from "@/components/auth-forms";
 import { safeNextPath } from "@/lib/learning";
 import { getCurrentUser } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Connexion" };
+export const metadata: Metadata = pageMetadata({ title: "Connexion à votre compte", description: "Connectez-vous à SMK Academy pour reprendre vos formations, vos quiz et votre progression là où vous les avez laissés.", path: "/connexion" });
 
 type Props = { searchParams: Promise<{ suite?: string; lien?: string }> };
 

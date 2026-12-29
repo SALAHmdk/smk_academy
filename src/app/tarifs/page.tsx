@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { CheckoutButton } from "@/components/billing-forms";
 import { CheckIcon } from "@/components/icons";
@@ -6,10 +7,7 @@ import { formatPlanPrice, formatPrice, type Access } from "@/lib/format";
 import { stripeConfig } from "@/lib/stripe";
 import { createClient, getCurrentUser } from "@/lib/supabase/server";
 
-export const metadata: Metadata = {
-  title: "Tarifs",
-  description: "SMK Free gratuit, SMK Premium à 14,99 € par an ou 2,99 € par mois. Sans engagement, votre progression est toujours conservée.",
-};
+export const metadata: Metadata = pageMetadata({ title: "Tarifs : SMK Free et SMK Premium", description: "Comparez SMK Free et SMK Premium : toutes les formations, les examens finaux et les outils emploi pour 2,99 € par mois ou 14,99 € par an.", path: "/tarifs" });
 
 type Props = { searchParams: Promise<{ paiement?: string }> };
 
@@ -53,7 +51,7 @@ export default async function PricingPage({ searchParams }: Props) {
         </p>
       )}
 
-      <div className="mt-12 grid gap-5 lg:grid-cols-3">
+      <div className="reveal-group mt-12 grid gap-5 lg:grid-cols-3">
         {(plans ?? []).map((p) => {
           const featured = p.id === "premium_yearly";
           return (
@@ -63,7 +61,7 @@ export default async function PricingPage({ searchParams }: Props) {
               className={`surface relative flex flex-col p-7 ${featured ? "ring-2 ring-[var(--smk-blue)]" : ""}`}
             >
               {featured && (
-                <span className="absolute -top-3 left-7 rounded-full bg-blue px-3 py-1 text-[12px] font-semibold text-white">
+                <span className="absolute -top-3 left-7 rounded-full bg-blue-solid px-3 py-1 text-[12px] font-semibold text-white">
                   Recommandé
                 </span>
               )}
@@ -126,7 +124,7 @@ export default async function PricingPage({ searchParams }: Props) {
         })}
       </div>
 
-      <section className="mx-auto mt-14 grid max-w-4xl gap-8 sm:grid-cols-2" aria-label="Questions fréquentes">
+      <section className="reveal-group mx-auto mt-14 grid max-w-4xl gap-8 sm:grid-cols-2" aria-label="Questions fréquentes">
         <div>
           <h2 className="font-semibold">Vous avez un code promo ?</h2>
           <p className="mt-1 text-ink-2">

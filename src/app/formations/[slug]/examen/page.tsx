@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { startFinalExam } from "@/app/actions/learning";
@@ -8,7 +9,7 @@ import { formatScore } from "@/lib/learning";
 import { getCourseOutline } from "@/lib/queries";
 import { createClient, getCurrentUser } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Examen final", robots: { index: false } };
+export const metadata: Metadata = pageMetadata({ title: "Examen final", description: "Conditions et lancement de l'examen final de la formation.", index: false });
 
 type Props = { params: Promise<{ slug: string }>; searchParams: Promise<{ erreur?: string }> };
 
@@ -40,7 +41,7 @@ export default async function ExamPage({ params, searchParams }: Props) {
 
   return (
     <div className="mx-auto max-w-2xl px-5 pt-10">
-      <Link href={`/formations/${slug}`} className="text-sm text-blue">
+      <Link href={`/formations/${slug}`} className="inline-flex min-h-11 items-center text-sm text-blue">
         ← {outline.course.title}
       </Link>
       <h1 className="t-1 mt-2">Examen final</h1>

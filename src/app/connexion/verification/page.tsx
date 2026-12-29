@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { redirect } from "next/navigation";
 import { AuthShell } from "@/components/auth-shell";
 import { TotpLoginForm } from "@/components/mfa-forms";
 import { safeNextPath } from "@/lib/learning";
 import { createClient, getCurrentUser } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Vérification en deux étapes", robots: { index: false } };
+export const metadata: Metadata = pageMetadata({ title: "Vérification en deux étapes", description: "Saisissez le code de votre application d'authentification pour terminer la connexion.", index: false });
 
 type Props = { searchParams: Promise<{ suite?: string }> };
 

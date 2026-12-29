@@ -51,7 +51,7 @@ export function RedeemForm() {
             maxLength={40}
             required
           />
-          <button type="submit" disabled={pending} aria-busy={pending} className="btn btn-primary">
+          <button type="submit" disabled={pending} aria-busy={pending} className="btn btn-secondary">
             <PendingLabel pending={pending} busy={"Vérification…"} idle={"Utiliser le code"} />
           </button>
         </div>

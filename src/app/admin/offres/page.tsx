@@ -1,7 +1,11 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ActionForm, Field, TextArea } from "@/components/admin/action-form";
 import { updatePlan } from "@/app/admin/premium-actions";
 import { requireAdmin } from "@/lib/admin";
 import { formatDate, formatPlanPrice } from "@/lib/format";
+
+export const metadata: Metadata = pageMetadata({ title: "Offres et prix", description: "Administration des offres.", index: false });
 
 export default async function AdminPlans() {
   const { supabase } = await requireAdmin("/admin/offres");
@@ -50,7 +54,7 @@ export default async function AdminPlans() {
               />
               {p.id !== "free" && (
                 <label className="flex items-center gap-3 text-[15px]">
-                  <input type="checkbox" name="is_active" defaultChecked={p.is_active} className="h-5 w-5 accent-[var(--smk-blue)]" />
+                  <input type="checkbox" name="is_active" defaultChecked={p.is_active} className="h-6 w-6 accent-[var(--smk-blue)]" />
                   Offre proposée à la vente
                 </label>
               )}

@@ -1,9 +1,14 @@
 import type { MetadataRoute } from "next";
+import { env } from "@/lib/env";
 
+/** Espaces personnels, administration et liens techniques exclus ; catalogue, tarifs, emplois et pages légales ouverts. */
 export default function robots(): MetadataRoute.Robots {
-  const site = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
   return {
-    rules: { userAgent: "*", allow: "/", disallow: ["/tableau-de-bord", "/resultats/", "/compte/", "/auth/"] },
-    sitemap: `${site}/sitemap.xml`,
+    rules: {
+      userAgent: "*",
+      allow: "/",
+      disallow: ["/admin", "/tableau-de-bord", "/compte", "/resultats/", "/examens/", "/auth/", "/api/", "/connexion/verification", "/emplois/candidatures", "/attestation/"],
+    },
+    sitemap: `${env.siteUrl}/sitemap.xml`,
   };
 }

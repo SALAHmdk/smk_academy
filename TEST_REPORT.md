@@ -210,3 +210,13 @@ redirection http → https sur Render (assurée par Render, non testable depuis 
 
 Exécuté : `src/lib/legal.ts` rempli (EI, 130 529 571 R.C.S. Bobigny, adresse de l'établissement, directeur de la publication, âge minimum 15 ans) ; adresses des hébergeurs vérifiées sur leurs sites (Render : 525 Brannan St, Suite 300, San Francisco ; Supabase Pte. Ltd., Singapour) ; typecheck, lint, 55 tests, build OK ; rendu local de /conditions et /confidentialite contrôlé. Date de naissance, lieu de naissance et nationalité volontairement non publiés.
 Restent à fournir par le propriétaire : e-mail de contact, numéro de TVA (ou franchise en base), médiateur de la consommation.
+
+## 29/12/2026 — Sécurité, SEO, accessibilité, mobile
+
+Exécuté (serveur de production local + API Supabase simulée, Chrome 375 px) :
+- sécurité : voir SECURITE.md (limite au 6e essai, cookies HttpOnly/Secure/SameSite, CSP sans violation, garde admin) ;
+- bandeau cookies : « Tout refuser », « Tout accepter » et « Personnaliser » enregistrent le choix et masquent le bandeau sur mobile, ordinateur et sans JavaScript ; « Tout refuser » vérifié aussi sur le site Render ;
+- 17 pages : titre unique < 60 caractères, description < 155, og:image 1200 × 630, aucun défilement horizontal, aucune image sans alt ;
+- 32 liens internes : aucun en erreur ; sitemap (pages publiques + formations publiées) et robots.txt servis ;
+- validation : messages sous chaque champ (inscription, connexion, mot de passe oublié, nouveau mot de passe), champ piège.
+Préparé, non vérifié : liens externes (sites d'emploi, inaccessibles depuis le bac à sable), animations au défilement sur Safari, mesures PageSpeed.

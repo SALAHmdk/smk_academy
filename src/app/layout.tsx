@@ -6,6 +6,7 @@ import { CookieBanner } from "@/components/cookie-banner";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { getTheme } from "@/lib/theme";
+import { OG_IMAGE } from "@/lib/seo";
 import "./globals.css";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
@@ -23,8 +24,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "fr_FR",
     siteName: "SMK Academy",
-    images: [{ url: "/icons/icon-512.png", width: 512, height: 512, alt: "Logo SMKTECH" }],
+    images: [OG_IMAGE],
   },
+  twitter: { card: "summary_large_image", images: [OG_IMAGE] },
 };
 
 export const viewport: Viewport = {

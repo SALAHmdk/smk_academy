@@ -53,7 +53,7 @@ export function CourseFields({ categories, values = {}, slugHint }: { categories
         </div>
         <Field label="Durée estimée (minutes)" name="duration_minutes" type="number" inputMode="numeric" defaultValue={values.duration_minutes ?? 300} />
         <label className="flex min-h-[48px] items-center gap-3 self-end">
-          <input type="checkbox" name="is_premium" defaultChecked={values.is_premium} className="h-5 w-5 accent-[var(--smk-blue)]" />
+          <input type="checkbox" name="is_premium" defaultChecked={values.is_premium} className="h-6 w-6 accent-[var(--smk-blue)]" />
           Réservée à l&apos;offre Premium
         </label>
         <Field

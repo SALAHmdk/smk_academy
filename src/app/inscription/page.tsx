@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { AuthShell } from "@/components/auth-shell";
@@ -6,10 +7,7 @@ import { SignUpForm } from "@/components/auth-forms";
 import { safeNextPath } from "@/lib/learning";
 import { getCurrentUser } from "@/lib/supabase/server";
 
-export const metadata: Metadata = {
-  title: "Créer un compte",
-  description: "Créez gratuitement votre compte SMK Academy pour suivre les formations et enregistrer votre progression.",
-};
+export const metadata: Metadata = pageMetadata({ title: "Créer un compte gratuit", description: "Créez votre compte SMK Academy gratuitement en une minute et suivez les premiers modules de chaque formation, sans carte bancaire.", path: "/inscription" });
 
 type Props = { searchParams: Promise<{ suite?: string }> };
 

@@ -1,4 +1,5 @@
 import { SubmitButton } from "@/components/pending";
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
@@ -10,7 +11,7 @@ import { createClient, getCurrentUser } from "@/lib/supabase/server";
 import { getTheme } from "@/lib/theme";
 import type { Access } from "@/lib/format";
 
-export const metadata: Metadata = { title: "Mon compte", robots: { index: false } };
+export const metadata: Metadata = pageMetadata({ title: "Mon compte", description: "Modifiez votre nom, votre thème d'affichage et accédez à votre abonnement et à la sécurité de votre compte.", index: false });
 
 export default async function AccountPage() {
   const user = await getCurrentUser();

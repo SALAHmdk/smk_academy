@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { CheckIcon, ChevronIcon, CrossIcon } from "@/components/icons";
@@ -5,6 +7,8 @@ import { formatDuration, LEVEL_LABEL } from "@/lib/learning";
 import { CourseCover } from "@/components/course-cover";
 import { getCatalog, getCategories } from "@/lib/queries";
 import { getCurrentUser } from "@/lib/supabase/server";
+
+export const metadata: Metadata = pageMetadata({ title: "SMK Academy — Formations en informatique en ligne", description: "Apprenez la programmation, la data, le cloud et l'IA : cours progressifs, exercices corrigés et quiz notés sur 20. Inscription gratuite.", path: "/", absoluteTitle: true });
 
 /** Écran de leçon miniature, présenté dans un cadre de téléphone (visuel du héros). */
 function LessonScreen() {
@@ -50,7 +54,7 @@ function LessonScreen() {
           </li>
         </ul>
         <div className="mt-auto">
-          <span className="btn btn-primary w-full min-h-[40px] text-[13px]">Terminer et continuer</span>
+          <span className="btn btn-secondary w-full min-h-[40px] text-[13px]">Terminer et continuer</span>
         </div>
       </div>
     </div>
@@ -133,8 +137,8 @@ export default async function HomePage() {
       {/* Section sombre : la note sur 20 */}
       <section className="section section-dark mt-[-120px] px-5 pt-[calc(clamp(72px,11vw,140px)+120px)] text-center">
         <div className="mx-auto max-w-[980px]">
-          <p className="eyebrow">Quiz notés</p>
-          <h2 className="t-display mt-2">
+          <p className="eyebrow reveal">Quiz notés</p>
+          <h2 className="t-display reveal mt-2">
             <span className="text-gradient">Une note sur 20.</span>
             <br />
             Calculée, jamais devinée.
@@ -143,7 +147,7 @@ export default async function HomePage() {
             Chaque module se valide par un quiz. La correction est faite sur nos serveurs, puis chaque erreur est
             expliquée. Repassez-le autant de fois que nécessaire : votre meilleure note est conservée.
           </p>
-          <div className="mt-14">
+          <div className="reveal-zoom mt-14">
             <ResultCard />
           </div>
         </div>
@@ -152,7 +156,7 @@ export default async function HomePage() {
       {/* Bento : la méthode */}
       <section className="section px-5">
         <div className="mx-auto max-w-[1024px]">
-          <div className="mx-auto max-w-[800px] text-center">
+          <div className="reveal mx-auto max-w-[800px] text-center">
             <p className="eyebrow">La méthode</p>
             <h2 className="t-display mt-2">Comprendre, s&apos;exercer, réussir.</h2>
           </div>
@@ -216,14 +220,14 @@ export default async function HomePage() {
       {/* Domaines du catalogue */}
       <section className="px-5 pb-20">
         <div className="mx-auto max-w-[1024px]">
-          <div className="mx-auto max-w-[800px] text-center">
+          <div className="reveal mx-auto max-w-[800px] text-center">
             <p className="eyebrow">Le catalogue</p>
             <h2 className="t-display mt-2">Dix domaines, du premier programme à l&apos;IA.</h2>
             <p className="subhead mx-auto mt-5 max-w-[34em]">
               Les formations s&apos;ouvrent au fur et à mesure de leur rédaction. Chacune indique son niveau et sa durée.
             </p>
           </div>
-          <ul className="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+          <ul className="reveal-group mt-12 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
             {categories.map((cat) => {
               const inCat = catalog.filter((c) => c.categories?.slug === cat.slug);
               const open = inCat.filter((c) => c.status === "published").length;
@@ -255,7 +259,7 @@ export default async function HomePage() {
       {/* Formation phare */}
       {featured && (
         <section className="px-5 pb-6">
-          <div className="mx-auto max-w-[1024px] rounded-[var(--radius-xl)] bg-surface px-6 py-14 text-center sm:px-12 sm:py-20">
+          <div className="reveal-zoom mx-auto max-w-[1024px] rounded-[var(--radius-xl)] bg-surface px-6 py-14 text-center sm:px-12 sm:py-20">
             <p className="eyebrow">Disponible gratuitement</p>
             <h2 className="t-display mt-2">{featured.title}</h2>
             <p className="subhead mx-auto mt-5 max-w-[34em]">{featured.subtitle}</p>
@@ -264,7 +268,7 @@ export default async function HomePage() {
               formation.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
-              <Link href={`/formations/${featured.slug}`} className="btn btn-primary">
+              <Link href={`/formations/${featured.slug}`} className="btn btn-secondary">
                 Découvrir la formation
               </Link>
               <Link href="/formations" className="link-more">

@@ -1,11 +1,9 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { Markdown } from "@/components/markdown";
 import { legal, LEGAL_UPDATED } from "@/lib/legal";
 
-export const metadata: Metadata = {
-  title: "Conditions générales",
-  description: "Conditions générales d'utilisation et de vente de SMK Academy, et mentions légales.",
-};
+export const metadata: Metadata = pageMetadata({ title: "Conditions générales et mentions légales", description: "Conditions d'utilisation et de vente de SMK Academy : compte, abonnement Premium, rétractation, responsabilité et mentions légales.", path: "/conditions" });
 
 const contact = legal("contactEmail", "adresse e-mail de contact");
 

@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { SubmitButton } from "@/components/pending";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -7,6 +9,8 @@ import { CourseFields } from "@/components/admin/course-fields";
 import { StatusBadge } from "@/components/admin/status-badge";
 import { ChevronIcon } from "@/components/icons";
 import { requireAdmin } from "@/lib/admin";
+
+export const metadata: Metadata = pageMetadata({ title: "Modifier une formation", description: "Administration d'une formation.", index: false });
 
 type Props = { params: Promise<{ id: string }>; searchParams: Promise<{ cree?: string }> };
 

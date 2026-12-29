@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { formatDate } from "@/lib/format";
 import { formatDuration, formatScore, LEVEL_LABEL, type Level } from "@/lib/learning";
 import { createClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Attestation de réussite", robots: { index: false } };
+export const metadata: Metadata = pageMetadata({ title: "Vérifier une attestation", description: "Vérifiez l'authenticité d'une attestation de réussite SMK Academy grâce à son code unique.", index: false });
 
 type Props = { params: Promise<{ code: string }> };
 type Cert = { name: string; course: string; level: Level; duration_minutes: number; date: string; score_20: number; code: string };

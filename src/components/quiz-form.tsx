@@ -74,7 +74,7 @@ export function QuizForm({ quizId, questions, exam = false }: { quizId: string; 
                   type={q.kind === "multiple" ? "checkbox" : "radio"}
                   name={`q_${q.id}`}
                   value={o.id}
-                  className="h-5 w-5 shrink-0 accent-[var(--smk-blue)]"
+                  className="h-6 w-6 shrink-0 accent-[var(--smk-blue)]"
                 />
                 <span className={/[=()"+%/]|^\d/.test(o.label) ? "font-mono text-[0.95rem]" : ""}>{o.label}</span>
               </label>

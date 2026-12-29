@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { averageOfBest, formatScore, orderLessons, percent, type Module } from "@/lib/learning";
 import { lessonHref } from "@/lib/queries";
 import { createClient, getCurrentUser } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Tableau de bord", robots: { index: false } };
+export const metadata: Metadata = pageMetadata({ title: "Tableau de bord", description: "Vos formations en cours, votre progression et vos dernières notes.", index: false });
 
 type Props = { searchParams: Promise<{ mdp?: string }> };
 

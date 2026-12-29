@@ -1,9 +1,13 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { SubmitButton } from "@/components/pending";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { deleteQuestion, saveQuestion, updateQuiz } from "@/app/admin/actions";
 import { ActionForm, Field, TextArea } from "@/components/admin/action-form";
 import { requireAdmin } from "@/lib/admin";
+
+export const metadata: Metadata = pageMetadata({ title: "Modifier un quiz", description: "Administration d'un quiz.", index: false });
 
 type Props = { params: Promise<{ id: string }>; searchParams: Promise<{ erreur?: string }> };
 type Question = { id: string; position: number; kind: string; prompt: string; code: string | null; points: number; quiz_options: { id: string; position: number; label: string }[] };

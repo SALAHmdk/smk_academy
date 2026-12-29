@@ -186,7 +186,7 @@ export function Assistant() {
             )}
             {messages.map((m, i) =>
               m.role === "user" ? (
-                <p key={i} className="ml-auto w-fit max-w-[85%] rounded-2xl bg-blue px-3 py-2 text-[15px] text-white">
+                <p key={i} className="ml-auto w-fit max-w-[85%] rounded-2xl bg-blue-solid px-3 py-2 text-[15px] text-white">
                   {m.text}
                 </p>
               ) : (

@@ -1,7 +1,11 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { StatusBadge } from "@/components/admin/status-badge";
 import { requireAdmin } from "@/lib/admin";
 import { formatScore } from "@/lib/learning";
+
+export const metadata: Metadata = pageMetadata({ title: "Administration", description: "Gestion des formations SMK Academy.", index: false });
 
 type Props = { searchParams: Promise<{ statut?: string; q?: string; supprime?: string }> };
 

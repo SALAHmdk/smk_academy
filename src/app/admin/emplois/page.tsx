@@ -1,4 +1,8 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { requireAdmin } from "@/lib/admin";
+
+export const metadata: Metadata = pageMetadata({ title: "Conversion et emplois", description: "Administration de la rubrique emplois.", index: false });
 
 type Stats = {
   users: number; premium_users: number; subs_active: number; subs_ending: number; subs_past_due: number;

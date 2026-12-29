@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { Markdown } from "@/components/markdown";
 import { ConsentControls } from "@/components/cookie-banner";
 import { legal, LEGAL_UPDATED } from "@/lib/legal";
 
-export const metadata: Metadata = {
-  title: "Politique de confidentialité",
-  description: "Les données collectées par SMK Academy, pourquoi, combien de temps, et comment exercer vos droits.",
-};
+export const metadata: Metadata = pageMetadata({ title: "Politique de confidentialité", description: "Données collectées par SMK Academy, finalités, durées de conservation, cookies et démarche pour exercer vos droits ou supprimer votre compte.", path: "/confidentialite" });
 
 const contact = legal("contactEmail", "adresse e-mail de contact");
 

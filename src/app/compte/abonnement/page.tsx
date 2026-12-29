@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { PortalButton, RedeemForm } from "@/components/billing-forms";
 import { formatDate, formatPrice, type Access } from "@/lib/format";
 import { createClient, getCurrentUser } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Abonnement", robots: { index: false } };
+export const metadata: Metadata = pageMetadata({ title: "Mon abonnement", description: "Consultez votre formule, gérez votre abonnement SMK Premium ou utilisez un code promo.", index: false });
 
 type Props = { searchParams: Promise<{ paiement?: string }> };
 
@@ -39,7 +40,7 @@ export default async function SubscriptionPage({ searchParams }: Props) {
 
   return (
     <div className="mx-auto max-w-2xl px-5 pt-10">
-      <Link href="/compte" className="text-sm text-blue">
+      <Link href="/compte" className="inline-flex min-h-11 items-center text-sm text-blue">
         ← Mon compte
       </Link>
       <h1 className="t-1 mt-2">Abonnement</h1>

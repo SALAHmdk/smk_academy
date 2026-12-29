@@ -1,4 +1,5 @@
 import { SubmitButton } from "@/components/pending";
+import { clip, pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -14,8 +15,14 @@ type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const outline = await getCourseOutline((await params).slug);
-  if (!outline) return { title: "Formation introuvable" };
-  return { title: outline.course.title, description: outline.course.description };
+  if (!outline) return { title: "Formation introuvable", robots: { index: false } };
+  const { course } = outline;
+  return pageMetadata({
+    title: clip(`Formation ${course.title}`, 45),
+    description: clip(course.description || course.subtitle || `Formation ${course.title} sur SMK Academy.`, 154),
+    path: `/formations/${course.slug}`,
+    index: course.status === "published",
+  });
 }
 
 export default async function CoursePage({ params }: Props) {

@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { SubmitButton } from "@/components/pending";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -5,6 +7,8 @@ import { deleteLesson, updateLesson } from "@/app/admin/actions";
 import { ActionForm, Field, TextArea } from "@/components/admin/action-form";
 import { Markdown } from "@/components/markdown";
 import { requireAdmin } from "@/lib/admin";
+
+export const metadata: Metadata = pageMetadata({ title: "Modifier une leçon", description: "Administration d'une leçon.", index: false });
 
 type Props = { params: Promise<{ id: string }> };
 

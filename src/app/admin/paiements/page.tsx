@@ -1,6 +1,10 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { requireAdmin } from "@/lib/admin";
 import { formatDate, formatPrice } from "@/lib/format";
 import { stripeStatus } from "@/lib/stripe";
+
+export const metadata: Metadata = pageMetadata({ title: "Paiements", description: "Suivi des paiements.", index: false });
 
 type Overview = {
   payments: { id: string; email: string | null; provider: string; provider_ref: string; plan_id: string | null; amount_cents: number; status: string; created_at: string }[];

@@ -8,9 +8,19 @@ import { authAllowed, clientIp } from "@/lib/rate-limit";
 import { safeNextPath } from "@/lib/learning";
 import { createClient } from "@/lib/supabase/server";
 
-export type FormState = { error?: string; message?: string; fields?: Record<string, string> };
+export type FormState = { error?: string; message?: string; fields?: Record<string, string>; fieldErrors?: Record<string, string> };
 
-const email = z.email("Adresse email invalide").max(254).transform((v) => v.trim().toLowerCase());
+/** Première erreur de chaque champ, affichée sous le champ concerné. */
+function fieldErrors(error: z.ZodError): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const issue of error.issues) out[String(issue.path[0] ?? "form")] ??= issue.message;
+  return out;
+}
+
+/** Champ piège rempli : envoi d'un robot. */
+const isBot = (form: FormData) => Boolean(String(form.get("site_web") ?? "").trim());
+
+const email = z.email("Saisissez une adresse e-mail valide, par exemple nom@exemple.fr.").max(254).transform((v) => v.trim().toLowerCase());
 const password = z
   .string()
   .min(8, "Le mot de passe doit contenir au moins 8 caractères")
@@ -20,7 +30,7 @@ const signUpSchema = z.object({
   fullName: z.string().trim().min(2, "Indiquez votre nom (2 caractères minimum)").max(120),
   email,
   password,
-  terms: z.literal("on", { error: "Vous devez accepter les conditions d'utilisation" }),
+  terms: z.literal("on", { error: "Cochez cette case pour accepter les conditions générales." }),
 });
 
 /**
@@ -62,7 +72,8 @@ export async function signUp(_prev: FormState, form: FormData): Promise<FormStat
     terms: form.get("terms"),
   });
   const fields = { fullName: String(form.get("fullName") ?? ""), email: String(form.get("email") ?? "") };
-  if (!parsed.success) return { error: parsed.error.issues[0].message, fields };
+  if (isBot(form)) return { message: "Compte créé. Un email de confirmation vous a été envoyé." };
+  if (!parsed.success) return { error: "Corrigez les champs signalés.", fields, fieldErrors: fieldErrors(parsed.error) };
   if (!(await allowed("inscription", parsed.data.email))) return { error: TOO_MANY, fields };
 
   const next = safeNextPath(form.get("suite"));
@@ -90,7 +101,8 @@ const signInSchema = z.object({ email, password: z.string().min(1, "Saisissez vo
 export async function signIn(_prev: FormState, form: FormData): Promise<FormState> {
   const parsed = signInSchema.safeParse({ email: form.get("email"), password: form.get("password") });
   const fields = { email: String(form.get("email") ?? "") };
-  if (!parsed.success) return { error: parsed.error.issues[0].message, fields };
+  if (isBot(form)) return { error: "Email ou mot de passe incorrect.", fields };
+  if (!parsed.success) return { error: "Corrigez les champs signalés.", fields, fieldErrors: fieldErrors(parsed.error) };
   if (!(await allowed("connexion", parsed.data.email))) return { error: TOO_MANY, fields };
 
   const supabase = await createClient();
@@ -113,8 +125,10 @@ export async function signOut(): Promise<void> {
 }
 
 export async function requestPasswordReset(_prev: FormState, form: FormData): Promise<FormState> {
+  const ok = { message: "Si un compte existe pour cette adresse, un lien de réinitialisation vient d'être envoyé." };
+  if (isBot(form)) return ok;
   const parsed = email.safeParse(form.get("email"));
-  if (!parsed.success) return { error: "Adresse email invalide" };
+  if (!parsed.success) return { fieldErrors: { email: "Saisissez une adresse e-mail valide, par exemple nom@exemple.fr." } };
   if (!(await allowed("reinitialisation", parsed.data))) return { error: TOO_MANY };
 
   const supabase = await createClient();
@@ -122,15 +136,15 @@ export async function requestPasswordReset(_prev: FormState, form: FormData): Pr
     redirectTo: `${await siteOrigin()}/auth/confirm?suite=/compte/nouveau-mot-de-passe`,
   });
   // Réponse identique que le compte existe ou non (pas d'énumération des comptes).
-  return { message: "Si un compte existe pour cette adresse, un lien de réinitialisation vient d'être envoyé." };
+  return ok;
 }
 
 export async function updatePassword(_prev: FormState, form: FormData): Promise<FormState> {
   const parsed = z
     .object({ password, confirm: z.string() })
-    .refine((v) => v.password === v.confirm, "Les deux mots de passe ne correspondent pas")
+    .refine((v) => v.password === v.confirm, { message: "Les deux mots de passe ne correspondent pas.", path: ["confirm"] })
     .safeParse({ password: form.get("password"), confirm: form.get("confirm") });
-  if (!parsed.success) return { error: parsed.error.issues[0].message };
+  if (!parsed.success) return { fieldErrors: fieldErrors(parsed.error) };
 
   const supabase = await createClient();
   const { error } = await supabase.auth.updateUser({ password: parsed.data.password });

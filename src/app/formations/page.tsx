@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { AccessBadge } from "@/components/access-badge";
@@ -6,11 +7,7 @@ import { COURSE_LOGOS } from "@/components/course-logos";
 import { filterCatalog, formatDuration, LEVEL_LABEL, LEVELS, type Course, type Level } from "@/lib/learning";
 import { getCatalog, getCategories } from "@/lib/queries";
 
-export const metadata: Metadata = {
-  title: "Formations",
-  description:
-    "Le catalogue SMK Academy : programmation, développement web, données, IA, cloud, cybersécurité, BI, mobile et langues.",
-};
+export const metadata: Metadata = pageMetadata({ title: "Catalogue des formations", description: "Toutes les formations SMK Academy : programmation, web, data, cloud, IA, langues et bureautique, du niveau débutant, avec modules gratuits.", path: "/formations" });
 
 type Props = { searchParams: Promise<Record<string, string | undefined>> };
 
@@ -181,7 +178,7 @@ export default async function CatalogPage({ searchParams }: Props) {
             </select>
           </div>
           <label className="flex min-h-[48px] items-center gap-2.5 px-1 text-[15px]">
-            <input type="checkbox" name="dispo" value="1" defaultChecked={filters.dispo === "1"} className="h-5 w-5 accent-[var(--smk-blue)]" />
+            <input type="checkbox" name="dispo" value="1" defaultChecked={filters.dispo === "1"} className="h-6 w-6 accent-[var(--smk-blue)]" />
             Disponibles uniquement
           </label>
           <div className="ml-auto flex gap-2">
@@ -190,7 +187,7 @@ export default async function CatalogPage({ searchParams }: Props) {
                 Réinitialiser
               </Link>
             )}
-            <button type="submit" className="btn btn-primary">
+            <button type="submit" className="btn btn-secondary">
               Rechercher
             </button>
           </div>
@@ -262,7 +259,7 @@ export default async function CatalogPage({ searchParams }: Props) {
           <h2 id="dispo" className="t-2">
             Disponibles
           </h2>
-          <ul className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="reveal-group mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {available.map((c) => (
               <CourseCard key={c.id} course={c} />
             ))}
@@ -278,7 +275,7 @@ export default async function CatalogPage({ searchParams }: Props) {
           <p className="mt-2 text-ink-2">
             Ces formations sont annoncées : leur programme est défini, leur contenu est en cours de rédaction.
           </p>
-          <ul className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="reveal-group mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {upcoming.map((c) => (
               <CourseCard key={c.id} course={c} />
             ))}

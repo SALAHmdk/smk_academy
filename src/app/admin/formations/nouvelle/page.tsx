@@ -1,8 +1,12 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { createCourse } from "@/app/admin/actions";
 import { ActionForm } from "@/components/admin/action-form";
 import { CourseFields } from "@/components/admin/course-fields";
 import { requireAdmin } from "@/lib/admin";
+
+export const metadata: Metadata = pageMetadata({ title: "Nouvelle formation", description: "Création d'une formation.", index: false });
 
 export default async function NewCoursePage() {
   const { supabase } = await requireAdmin("/admin/formations/nouvelle");

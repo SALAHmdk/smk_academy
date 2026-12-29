@@ -1,15 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { formatDate } from "@/lib/format";
 import { fetchJobs } from "@/lib/job-feeds";
 import { CONTRACT_LABEL, coursesForJob, jobSearchLinks } from "@/lib/jobs";
 import { createClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = {
-  title: "Offres d'emploi juniors",
-  description:
-    "Offres d'emploi, stages et alternances affichées directement, plus une recherche sur tous les grands sites d'emploi français, avec les formations SMK Academy qui y préparent.",
-};
+export const metadata: Metadata = pageMetadata({ title: "Offres d'emploi juniors en informatique", description: "Offres d'emploi et de stage pour débutants en développement, data et réseaux, mises à jour chaque jour depuis des sources publiques.", path: "/emplois" });
 
 type Props = { searchParams: Promise<{ q?: string; ville?: string; contrat?: string }> };
 

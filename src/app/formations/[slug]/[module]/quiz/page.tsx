@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PremiumGate } from "@/components/premium-gate";
@@ -9,7 +10,7 @@ import { createClient } from "@/lib/supabase/server";
 
 type Props = { params: Promise<{ slug: string; module: string }> };
 
-export const metadata: Metadata = { title: "Quiz", robots: { index: false } };
+export const metadata: Metadata = pageMetadata({ title: "Quiz du module", description: "Quiz noté sur 20 pour valider le module.", index: false });
 
 export default async function QuizPage({ params }: Props) {
   const { slug, module } = await params;

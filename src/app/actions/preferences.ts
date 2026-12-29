@@ -17,9 +17,13 @@ export async function setTheme(form: FormData): Promise<void> {
   revalidatePath("/", "layout");
 }
 
-/** Bandeau cookies : « accepte » ou « refuse », mémorisé 6 mois (durée recommandée par la CNIL) ; « reset » rouvre le bandeau. */
+/**
+ * Bandeau cookies, mémorisé 6 mois (durée recommandée par la CNIL) ; « reset » rouvre le bandeau.
+ * « personnalise » : la seule catégorie facultative (mesure d'audience) est acceptée si sa case est cochée.
+ */
 export async function setConsent(form: FormData): Promise<void> {
-  const choice = z.enum(["accepte", "refuse", "reset"]).catch("reset").parse(form.get("choix"));
+  const raw = z.enum(["accepte", "refuse", "reset", "personnalise"]).catch("reset").parse(form.get("choix"));
+  const choice = raw === "personnalise" ? (form.get("audience") === "on" ? "accepte" : "refuse") : raw;
   const store = await cookies();
   if (choice === "reset") store.delete(CONSENT_COOKIE);
   else store.set(CONSENT_COOKIE, choice, { path: "/", maxAge: 60 * 60 * 24 * 182, sameSite: "lax", secure: process.env.NODE_ENV === "production" });

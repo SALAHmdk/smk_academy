@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { QuizForm, type QuizQuestion } from "@/components/quiz-form";
 import { formatScore } from "@/lib/learning";
 import { createClient, getCurrentUser } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Examen final", robots: { index: false } };
+export const metadata: Metadata = pageMetadata({ title: "Examen final en cours", description: "Répondez aux questions de l'examen final de la formation.", index: false });
 
 type Props = { params: Promise<{ id: string }> };
 

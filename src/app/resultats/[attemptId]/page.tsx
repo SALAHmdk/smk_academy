@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { z } from "zod";
@@ -8,7 +9,7 @@ import { createClient } from "@/lib/supabase/server";
 
 type Props = { params: Promise<{ attemptId: string }> };
 
-export const metadata: Metadata = { title: "Résultat du quiz", robots: { index: false } };
+export const metadata: Metadata = pageMetadata({ title: "Résultat du quiz", description: "Votre note sur 20 et la correction détaillée de chaque question.", index: false });
 
 export default async function ResultPage({ params }: Props) {
   const { attemptId } = await params;

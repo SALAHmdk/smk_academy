@@ -1,8 +1,12 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ActionForm, Field } from "@/components/admin/action-form";
 import { DurationSelect } from "@/components/admin/duration-select";
 import { createPromoCode, disablePromoCode } from "@/app/admin/premium-actions";
 import { requireAdmin } from "@/lib/admin";
 import { formatDate, formatMonths } from "@/lib/format";
+
+export const metadata: Metadata = pageMetadata({ title: "Codes promo", description: "Administration des codes promo.", index: false });
 
 function codeStatus(c: {
   disabled_at: string | null;

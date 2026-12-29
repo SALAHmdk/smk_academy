@@ -1,4 +1,5 @@
 import { SubmitButton } from "@/components/pending";
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
@@ -6,7 +7,7 @@ import { removeTotpFactor } from "@/app/actions/mfa";
 import { TotpEnrollment } from "@/components/mfa-forms";
 import { createClient, getCurrentUser } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Sécurité du compte", robots: { index: false } };
+export const metadata: Metadata = pageMetadata({ title: "Sécurité du compte", description: "Activez la double authentification et gérez la sécurité de votre compte SMK Academy.", index: false });
 
 type Props = { searchParams: Promise<{ admin?: string; retire?: string; erreur?: string }> };
 

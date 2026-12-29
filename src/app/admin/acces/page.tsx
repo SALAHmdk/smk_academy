@@ -1,8 +1,12 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ActionForm, Field } from "@/components/admin/action-form";
 import { DurationSelect } from "@/components/admin/duration-select";
 import { grantPremium, revokePremium } from "@/app/admin/premium-actions";
 import { requireAdmin } from "@/lib/admin";
 import { formatDate } from "@/lib/format";
+
+export const metadata: Metadata = pageMetadata({ title: "Accès Premium offerts", description: "Administration des accès Premium.", index: false });
 
 export default async function AdminGrants() {
   const { supabase } = await requireAdmin("/admin/acces");
