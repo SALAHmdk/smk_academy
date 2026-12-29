@@ -4,6 +4,7 @@ import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { env } from "@/lib/env";
+import { authAllowed, clientIp } from "@/lib/rate-limit";
 import { safeNextPath } from "@/lib/learning";
 import { createClient } from "@/lib/supabase/server";
 
@@ -33,6 +34,12 @@ async function siteOrigin(): Promise<string> {
   return env.siteUrl;
 }
 
+const TOO_MANY = "Trop de tentatives. Patientez quelques minutes avant de réessayer.";
+
+async function allowed(action: Parameters<typeof authAllowed>[0], email: string): Promise<boolean> {
+  return authAllowed(action, email, clientIp(await headers()));
+}
+
 function translateAuthError(message: string): string {
   const m = message.toLowerCase();
   if (m.includes("invalid login credentials")) return "Email ou mot de passe incorrect.";
@@ -56,6 +63,7 @@ export async function signUp(_prev: FormState, form: FormData): Promise<FormStat
   });
   const fields = { fullName: String(form.get("fullName") ?? ""), email: String(form.get("email") ?? "") };
   if (!parsed.success) return { error: parsed.error.issues[0].message, fields };
+  if (!(await allowed("inscription", parsed.data.email))) return { error: TOO_MANY, fields };
 
   const next = safeNextPath(form.get("suite"));
   const supabase = await createClient();
@@ -83,6 +91,7 @@ export async function signIn(_prev: FormState, form: FormData): Promise<FormStat
   const parsed = signInSchema.safeParse({ email: form.get("email"), password: form.get("password") });
   const fields = { email: String(form.get("email") ?? "") };
   if (!parsed.success) return { error: parsed.error.issues[0].message, fields };
+  if (!(await allowed("connexion", parsed.data.email))) return { error: TOO_MANY, fields };
 
   const supabase = await createClient();
   const { error } = await supabase.auth.signInWithPassword(parsed.data);
@@ -106,6 +115,7 @@ export async function signOut(): Promise<void> {
 export async function requestPasswordReset(_prev: FormState, form: FormData): Promise<FormState> {
   const parsed = email.safeParse(form.get("email"));
   if (!parsed.success) return { error: "Adresse email invalide" };
+  if (!(await allowed("reinitialisation", parsed.data))) return { error: TOO_MANY };
 
   const supabase = await createClient();
   await supabase.auth.resetPasswordForEmail(parsed.data, {

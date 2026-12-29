@@ -1,5 +1,3 @@
-import { PageLoading } from "@/components/page-loading";
-
 export default function Loading() {
   return (
     <div className="mx-auto max-w-6xl px-5 pt-12" role="status">

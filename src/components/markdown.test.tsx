@@ -42,6 +42,14 @@ describe("Markdown des leçons", () => {
     expect(html).toContain("Texte");
   });
 
+  it("neutralise les liens javascript: et les attributs d'événement", () => {
+    const html = renderToStaticMarkup(
+      <Markdown source={'[clic](javascript:alert(1)) <img src=x onerror="alert(1)">'} />,
+    );
+    expect(html).not.toContain("javascript:");
+    expect(html).not.toContain("onerror");
+  });
+
   it("rend les tableaux GFM", () => {
     const html = renderToStaticMarkup(<Markdown source={"| a | b |\n|---|---|\n| 1 | 2 |"} />);
     expect(html).toContain("<table>");

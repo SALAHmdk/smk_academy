@@ -13,7 +13,7 @@ export async function setTheme(form: FormData): Promise<void> {
   const theme = z.enum(["auto", "light", "dark"]).catch("auto").parse(form.get("theme"));
   const store = await cookies();
   if (theme === "auto") store.delete(THEME_COOKIE);
-  else store.set(THEME_COOKIE, theme, { path: "/", maxAge: 60 * 60 * 24 * 365, sameSite: "lax" });
+  else store.set(THEME_COOKIE, theme, { path: "/", maxAge: 60 * 60 * 24 * 365, sameSite: "lax", secure: process.env.NODE_ENV === "production" });
   revalidatePath("/", "layout");
 }
 

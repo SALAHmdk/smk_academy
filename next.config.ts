@@ -12,6 +12,7 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   // Rendu dynamique classique : les pages dépendent de la session (cookies).
   cacheComponents: false,
+  poweredByHeader: false,
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },
